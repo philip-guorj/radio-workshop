@@ -131,12 +131,17 @@
   }
 
   // ── 播放（HLS → hls.js；其余 → 原生 audio）──
+  function notifyNowPlaying(title, playing) {
+    if (global.RW_NowPlaying && global.RW_NowPlaying.update) global.RW_NowPlaying.update(title, playing);
+  }
+
   function stopPlay() {
     if (hlsInstance) { try { hlsInstance.destroy(); } catch (e) {} hlsInstance = null; }
     if (audio) { audio.pause(); audio.src = ''; }
     $('btn-toggle').textContent = '▶';
     playingUuid = null;
     $('player').classList.remove('show');
+    notifyNowPlaying('', false);
   }
 
   function playStation(s) {
@@ -147,34 +152,32 @@
     $('player-title').textContent = s.name || s.url;
     $('player-err').textContent = '';
     playingUuid = s.uuid;
+    var title = s.name || s.url;
 
     if (type === 'hls' && window.Hls && Hls.isSupported()) {
-      hls = null;
       var hls = new Hls();
       hlsInstance = hls;
       hls.loadSource(resolved.url);
       hls.attachMedia(audio);
-      hls.on(Hls.Events.MANIFEST_PARSED, function () { audio.play(); });
+      hls.on(Hls.Events.MANIFEST_PARSED, function () { audio.play(); notifyNowPlaying(title, true); });
       hls.on(Hls.Events.ERROR, function (ev, data) {
         $('player-err').textContent = 'HLS 错误：' + (data.type || '');
-        // 直连失败 → 降级代理引擎
         if (data.fatal && resolved.fallbackProxy) {
           hls.destroy();
           var hls2 = new Hls();
           hlsInstance = hls2;
           hls2.loadSource(resolved.fallbackProxy);
           hls2.attachMedia(audio);
-          hls2.on(Hls.Events.MANIFEST_PARSED, function () { audio.play(); });
+          hls2.on(Hls.Events.MANIFEST_PARSED, function () { audio.play(); notifyNowPlaying(title, true); });
           hls2.on(Hls.Events.ERROR, function (e2, d2) { $('player-err').textContent = '播放失败（代理也失败）：' + (d2.type || ''); });
         }
       });
     } else {
       audio.src = resolved.url;
-      audio.play().catch(function () {
-        // 直连失败 → 代理引擎
+      audio.play().then(function () { notifyNowPlaying(title, true); }).catch(function () {
         if (resolved.fallbackProxy) {
           audio.src = resolved.fallbackProxy;
-          audio.play().catch(function () { $('player-err').textContent = tr('diagBad', { detail: tr('diagProxy') }); });
+          audio.play().then(function () { notifyNowPlaying(title, true); }).catch(function () { $('player-err').textContent = tr('diagBad', { detail: tr('diagProxy') }); });
         } else {
           $('player-err').textContent = tr('diagBad', { detail: tr('diagProxy') });
         }
@@ -185,10 +188,22 @@
 
   function togglePlay() {
     if (!playingUuid) return;
-    if (audio.paused) audio.play();
+    if (audio.paused) audio.play().then(function () { notifyNowPlaying($('player-title').textContent, true); });
     else audio.pause();
     $('btn-toggle').textContent = audio.paused ? '▶' : '⏸';
+    notifyNowPlaying($('player-title').textContent, !audio.paused);
   }
+
+  // 原生锁屏/控制中心命令 → web audio（由 rw-bridge.js 转接）
+  global.__rwAudioAction = function (action) {
+    if (!audio || !playingUuid) return;
+    switch (action) {
+      case 'play': audio.play(); $('btn-toggle').textContent = '⏸'; notifyNowPlaying($('player-title').textContent, true); break;
+      case 'pause': audio.pause(); $('btn-toggle').textContent = '▶'; notifyNowPlaying($('player-title').textContent, false); break;
+      case 'stop': stopPlay(); break;
+      case 'toggle': togglePlay(); break;
+    }
+  };
 
   // ── 体检（添加面板内）──
   function diagnoseCurrent() {
