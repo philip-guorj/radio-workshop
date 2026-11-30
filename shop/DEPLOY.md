@@ -7,17 +7,21 @@
 
 ```
 shop/
-  packs.json        包目录 + 选台规则（select.any_tag / lang / limit / price）
+  packs.json        包目录 + 选台规则（select.any_tag / lang / limit / price，支持每包独立 master）
   catalog.json      build-packs 生成的商店目录（含各包台数，前端读它）
-  master/*.json     master 池（寰宇听风离线导出文件，非连库）
+  master/*.json     master 池（寰宇听风离线导出文件，非连库；rw-200.json + 华语 rw-zh.json）
   packages/*.m3u8|json   build-packs 生成的可下载包文件
-  web/              商店前端（index.html / shop.js / styles.css）
+  web/              商店前端（index.html / shop.js / styles.css + wechat-pay-qr.png 收款码占位）
   server/
-    server.js       零依赖 Node 服务端（静态 + /api + /download）
-    gateway.js      可插拔支付网关（manual 默认 / stripe / wechat / alipay 占位）
+    server.js       零依赖 Node 服务端（静态 + /api + /download + 订单轮询/核账）
+    gateway.js      可插拔支付网关（manual 默认 / wechat 收款码已实现 / stripe / alipay 占位）
   orders/           订单 + 一次性下载 token（.gitignore，不入库）
   DEPLOY.md         本文
 ```
+
+当前包目录（5 个）：free-experience（体验 ¥0）/ news-talk（¥18）/ classical-jazz（¥22）/ pop-rock（¥28）/ chinese-mandarin（华语 ¥26，500 台，出自 `master/rw-zh.json`）。
+
+环境变量（`server.js`）：`GATEWAY`（manual|wechat|stripe|alipay）、`RW_ADMIN_TOKEN`（wechat 人工核账口令）、`PORT`。
 
 ## 1. 本机全流程（零依赖，可立即验证）
 
@@ -92,17 +96,41 @@ server {
 
 商店前端 `shop/web/shop.js` 顶部 `var API = ''`（同源）。线上部署后一般同源无需改；若前后端分离，把它设为 `https://radiolist.ccbreeze.cloud`。
 
-## 3. 接入真实支付（替换 manual 网关）
+## 3. 接入真实支付
 
-`gateway.js` 已留三个占位实现，配置后把对应 `createOrder` 写实 + `GATEWAY` 切过去：
+### 3.1 微信个人收款码（当前已实现，国内首发）
+
+`GATEWAY=wechat` + 个人/小微商家微信收款码，**人工核账**模型：
+
+1. 把你的**微信收款码图片**放到 `shop/web/wechat-pay-qr.png`（前端展示；没放时买家看到「请放置收款码」提示）。
+2. 买家点「购买」→ 后端下单为 `pending`，前端展示收款码 + 订单号，并每 5s 轮询 `/api/order/status`。
+3. 你在微信里核到账后，调 `/api/order/confirm`（带 `RW_ADMIN_TOKEN` 口令）放行 → 买家页自动解锁下载。
+4. 免费包（¥0）走 wechat 网关直接签发，无需扫码。
+
+```bash
+GATEWAY=wechat RW_ADMIN_TOKEN=<你的口令> node shop/server/server.js 8090
+# 卖家核账（命令行/脚本）：
+curl -X POST http://localhost:8090/api/order/confirm \
+  -H 'Content-Type: application/json' \
+  -d '{"orderId":"<买家订单号>","token":"<你的口令>"}'
+```
+
+**安全边界**：
+- `confirm` 必须带 `RW_ADMIN_TOKEN`，否则 503；`/api/order/confirm` 无口令请求会被 401 拒，**买家无法自助解锁**。
+- 个人收款码无官方查单 API，到账靠人工核对，务必在微信里逐笔核对「金额 = 包价 + 订单对应」再 confirm，防漏收/错收。
+- 若以后升级「微信商户号 + 支付 API」（扫码下单 + 回调自动核账），只需把 `gateway.js` 的 `wechat.createOrder` 换成商户下单、把 `confirm` 换成 webhook 校验，**前端流程不变**。
+
+### 3.2 其他网关占位
+
+`gateway.js` 另留 `stripe` / `alipay` 占位，配置后把对应 `createOrder` 写实 + `GATEWAY` 切过去：
 
 | 网关 | 需要的凭据（放 `.env`，别入库） | 实现要点 |
 |---|---|---|
-| `stripe`（国际卡） | `STRIPE_SECRET_KEY` + 每包一个 `price_id` | 建 Payment Link/Checkout，webhook 校验支付成功 → 才签发 `downloadUrl`；防未付款白下 |
-| `wechat`（微信支付） | 商户号 + API 证书 | JSAPI/扫码下单 + 支付回调验签通过 → 签发下载 |
+| `stripe`（国际卡） | `STRIPE_SECRET_KEY` + 每包一个 `price_id` | 建 Payment Link/Checkout，webhook 校验支付成功 → 才签发 `downloadUrl` |
+| `wechat`（商户号） | 商户号 + API 证书 | JSAPI/扫码下单 + 支付回调验签通过 → 自动签发下载（升级 3.1 用） |
 | `alipay`（支付宝） | 应用公钥/私钥 | 当面付/手机网站支付 + 回调验签 → 签发下载 |
 
-**关键点**：manual 是「下单即发」，生产接 Stripe/微信/支付宝时必须**先验款、后签发 `downloadUrl`**（webhook/回调里校验订单金额与状态），否则等于免费白送包。
+**关键点**：manual 是「下单即发」，任何真实网关必须**先验款、后签发 `downloadUrl`**（webhook/人工核账校验订单金额与状态），否则等于免费白送包。
 
 ## 4. 合规红线（部署后别破，源自 BUSINESS-LEGAL §2/§4）
 
@@ -115,6 +143,7 @@ server {
 
 ```bash
 /usr/bin/python3 scripts/build-packs.py            # 重新生成包 + catalog（改了 packs.json / master 后）
-GATEWAY=manual node shop/server/server.js 8090     # 本地跑商店
-node shop/server/server.js 8090                    # 默认也是 manual
+GATEWAY=manual node shop/server/server.js 8090     # 本地跑商店（下单即发，演示/兜底）
+GATEWAY=wechat RW_ADMIN_TOKEN=<口令> node shop/server/server.js 8090   # 微信收款码 + 人工核账
+curl -X POST :8090/api/order/confirm -H 'Content-Type: application/json' -d '{"orderId":"<单号>","token":"<口令>"}'
 ```

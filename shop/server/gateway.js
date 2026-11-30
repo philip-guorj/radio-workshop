@@ -28,19 +28,55 @@ function saveOrders(list) {
 
 /** 生成一个短随机 token（下载链接用） */
 function token() {
-  let h = '';
   const bytes = require('crypto').randomBytes(8);
   return bytes.toString('hex');
 }
 
+/** 生成一个可读订单号（短，方便卖家在微信里肉眼对账） */
+function orderIdNow() {
+  return 'RW' + Date.now().toString(36).toUpperCase() + '-' + token().slice(0, 4).toUpperCase();
+}
+
+/** 收款码图片相对路径（前端展示；卖家把真实微信收款码放到 shop/web/wechat-pay-qr.png） */
+const WECHAT_QR_URL = '/wechat-pay-qr.png';
+
 /**
- * 通用下单：返回 { orderId, status, downloadUrl?, note? }
- *  - 文件由 build-packs.py 预先生成在 shop/packages/，此处只签发一次性下载链接。
- *  - downloadUrl 形如 /download/<token>，服务端按 token 找到对应包文件。
+ * 通用下单：返回 { orderId, status, downloadUrl?, qrUrl?, amount_cny?, note? }
+ *  - 免费包（price 0）：任何网关都直接签发一次性下载链接，无需支付。
+ *  - 付费 + manual：下单即「已支付」，生成一次性下载链接（演示/兜底通道）。
+ *  - 付费 + wechat（个人收款码）：下单为「pending」，返回收款码给买家扫；
+ *      卖家核到账后调 confirm() 才签发 downloadUrl；买家侧轮询 status() 自动解锁。
  */
 function order(pack, payerInfo, gateway) {
   const gatewayImpl = gateways[gateway] || gateways.manual;
-  return gatewayImpl.createOrder(pack, payerInfo, { token, loadOrders, saveOrders });
+  const ctx = { token, orderIdNow, loadOrders, saveOrders, WECHAT_QR_URL };
+  return gatewayImpl.createOrder(pack, payerInfo, ctx);
+}
+
+/** 查询订单状态（买家轮询用）：返回 { found, status, downloadUrl? } */
+function status(orderId, gateway) {
+  const rec = loadOrders().find(o => o.orderId === orderId);
+  if (!rec) return { found: false, status: 'not_found' };
+  return {
+    found: true,
+    status: rec.status,
+    downloadUrl: rec.status === 'paid' && rec.dlToken ? '/download/' + rec.dlToken : null,
+    gateway: rec.gateway,
+    amount_cny: rec.amount_cny,
+  };
+}
+
+/** 卖家核账：确认「这笔订单收到钱」后签发下载链接（个人收款码无 webhook，靠人工核到账） */
+function confirm(orderId, gateway) {
+  const list = loadOrders();
+  const rec = list.find(o => o.orderId === orderId);
+  if (!rec) return { found: false };
+  if (rec.status === 'paid') return { found: true, already: true, downloadUrl: rec.dlToken ? '/download/' + rec.dlToken : null };
+  rec.status = 'paid';
+  rec.dlToken = token();
+  rec.confirmed_at = new Date().toISOString();
+  saveOrders(list);
+  return { found: true, orderId, downloadUrl: '/download/' + rec.dlToken };
 }
 
 const gateways = {
@@ -48,7 +84,7 @@ const gateways = {
   manual: {
     createOrder(pack, payer, ctx) {
       const list = ctx.loadOrders();
-      const orderId = 'RW' + Date.now().toString(36).toUpperCase();
+      const orderId = ctx.orderIdNow();
       const dlToken = ctx.token();
       const rec = {
         orderId, pack: pack.id, title: pack.title, gateway: 'manual',
@@ -76,12 +112,41 @@ const gateways = {
     },
   },
 
-  /** 微信支付 / 支付宝（国内）：占位——需商户号 + 证书/密钥，接入后实现扫码 + 回调校验 */
+  /**
+   * 微信收款码（国内，个人/小微商家收款码）：
+   * 免费包直接放行；付费包生成 pending 订单 + 展示卖家收款码，卖家核到账后 confirm() 解锁。
+   * 个人收款码无官方查单 API，故用「人工核账」模型；若要全自动核账，改走「微信商户号 + 支付 API」
+   * （扫码下单 + 回调/查单），把 confirm 换成 webhook 校验即可，前端流程不变。
+   */
   wechat: {
     createOrder(pack, payer, ctx) {
+      const list = ctx.loadOrders();
+      const orderId = ctx.orderIdNow();
+      const price = pack.price_cny || 0;
+      // 免费包 / 0 元：直接签发，无需扫码
+      if (price === 0) {
+        const dlToken = ctx.token();
+        const rec = {
+          orderId, pack: pack.id, title: pack.title, gateway: 'wechat',
+          amount_cny: 0, status: 'paid', payer: payer || {}, dlToken,
+          created_at: new Date().toISOString(),
+        };
+        list.push(rec);
+        ctx.saveOrders(list);
+        return { orderId, status: 'paid', amount_cny: 0, downloadUrl: '/download/' + dlToken, note: '免费包，已直接签发下载链接。' };
+      }
+      // 付费：pending，展示收款码，等卖家核到账
+      const rec = {
+        orderId, pack: pack.id, title: pack.title, gateway: 'wechat',
+        amount_cny: price, status: 'pending', payer: payer || {},
+        created_at: new Date().toISOString(),
+      };
+      list.push(rec);
+      ctx.saveOrders(list);
       return {
-        orderId: null, status: 'not_configured',
-        note: '微信支付未配置：需微信商户号 + API 证书，实现 JSAPI/扫码下单 + 支付回调校验后签发 downloadUrl。',
+        orderId, status: 'pending', amount_cny: price,
+        qrUrl: ctx.WECHAT_QR_URL,
+        note: '请用微信扫上方收款码付款 ¥' + price + '。卖家到账确认后本页自动解锁下载链接；也可稍后凭订单号回来取。',
       };
     },
   },
@@ -95,4 +160,8 @@ const gateways = {
   },
 };
 
-module.exports = { order, gateways, GATEWAYS: Object.keys(gateways) };
+module.exports = {
+  order, status, confirm, gateways,
+  GATEWAYS: Object.keys(gateways),
+  WECHAT_QR_URL,
+};

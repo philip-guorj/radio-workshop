@@ -24,6 +24,8 @@ const CATALOG = path.join(SHOP, 'catalog.json');
 const ORDERS = path.join(SHOP, 'orders', 'orders.json');
 const PORT = parseInt(process.argv[2] || process.env.PORT || '8090', 10);
 const GATEWAY = process.env.GATEWAY || 'manual';
+// 卖家核账口令（wechat 个人收款码场景）：confirm 端点必须携带，防买家自助解锁
+const ADMIN_TOKEN = process.env.RW_ADMIN_TOKEN || '';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
@@ -68,6 +70,28 @@ http.createServer(async (req, res) => {
     if (!pack) return sendJSON(res, 404, { error: 'unknown pack: ' + body.packId });
     const result = gateway.order(pack, body.payer, GATEWAY);
     return sendJSON(res, 200, { packId: pack.id, gateway: GATEWAY, ...result });
+  }
+
+  // 买家轮询订单状态（pending → 卖家核到账后变 paid 并带 downloadUrl）
+  if (p === '/api/order/status' && req.method === 'GET') {
+    const orderId = u.searchParams.get('orderId') || '';
+    const s = gateway.status(orderId, GATEWAY);
+    return sendJSON(res, s.found ? 200 : 404, s);
+  }
+
+  // 卖家核账（个人收款码：核到账后放行）；必须带 ADMIN_TOKEN 才允许，防买家自助解锁
+  if (p === '/api/order/confirm' && req.method === 'POST') {
+    if (!ADMIN_TOKEN) {
+      return sendJSON(res, 503, {
+        found: false,
+        error: '卖家核账需配置环境变量 RW_ADMIN_TOKEN（口令），未配置时禁止 confirm。',
+      });
+    }
+    const body = await readBody(req);
+    if (body.token !== ADMIN_TOKEN) return sendJSON(res, 401, { found: false, error: 'admin token mismatch' });
+    const c = gateway.confirm(body.orderId, GATEWAY);
+    if (!c.found) return sendJSON(res, 404, c);
+    return sendJSON(res, 200, c);
   }
 
   // ── 一次性下载 /download/<token>?fmt= ──
