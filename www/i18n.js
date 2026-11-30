@@ -14,8 +14,9 @@
       addStation: '添加电台',
       importM3u: '导入 M3U',
       loadSample: '加载示例清单',
-      stationName: '电台名称',
-      streamUrl: '流地址',
+      stationName: '名称（可选 · 批量时作默认名）',
+      streamUrl: '流地址（每行一个台）',
+      inUrlHint: '格式：名称,URL 或 仅URL；每行一个台，批量去重入库。',
       diagnose: '体检',
       addToLibrary: '加入电台库',
       cancel: '取消',
@@ -47,8 +48,9 @@
       addStation: 'Add station',
       importM3u: 'Import M3U',
       loadSample: 'Load samples',
-      stationName: 'Station name',
-      streamUrl: 'Stream URL',
+      stationName: 'Name (optional · default for batch)',
+      streamUrl: 'Stream URLs (one per line)',
+      inUrlHint: 'Format: name,URL or just URL; one station per line, batch dedup on save.',
       diagnose: 'Diagnose',
       addToLibrary: 'Add to library',
       cancel: 'Cancel',
@@ -88,4 +90,17 @@
   function setLang(l) { if (DICT[l]) _lang = l; }
 
   global.RW_I18N = { t: t, setLang: setLang, getLang: function () { return _lang; } };
+
+  // 应用静态文本 i18n（[data-i18n]）：DOM 就绪时按当前语言替换一次。
+  // t() 找不到 key 时返回 key 本身（安全），故对缺失属性无副作用。
+  (function applyDom() {
+    var run = function () {
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        var key = el.getAttribute('data-i18n');
+        if (key) el.textContent = t(key);
+      });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+    else run();
+  })();
 })(window);

@@ -81,19 +81,21 @@
     });
   }
 
-  // ── 添加电台（手填）──
+  // ── 添加电台（手填，支持一次多行批量）──
   function addStation() {
-    var name = $('in-name').value.trim();
-    var url = $('in-url').value.trim();
-    if (!url) { alert(tr('streamUrl')); return; }
-    global.StationStore.save({
-      name: name || url.split('/').pop() || '未命名',
-      url: url,
-      source: 'manual',
-    }).then(function () {
+    var defaultName = $('in-name').value.trim();
+    var list = global.BatchParse.parseLines($('in-url').value, defaultName).map(function (e) {
+      return {
+        name: e.name, url: e.url, source: 'manual',
+        stream_type: global.StreamRouter.detectType(e.url),
+      };
+    });
+    if (!list.length) { alert(tr('importNone')); return; }
+    global.StationStore.addMany(list).then(function (r) {
       $('add-panel').classList.remove('open');
       $('in-name').value = ''; $('in-url').value = '';
       $('diag-inline').textContent = '';
+      if (r.added + r.skipped > 0) alert(tr('imported', { added: r.added, skipped: r.skipped }));
       renderLibrary();
     });
   }
@@ -205,10 +207,14 @@
     }
   };
 
-  // ── 体检（添加面板内）──
+  // ── 体检（添加面板内，多行时只体检第一行）──
   function diagnoseCurrent() {
-    var url = $('in-url').value.trim();
-    if (!url) return;
+    var lines = $('in-url').value.split(/\r?\n/).map(function (l) { return l.trim(); });
+    var line = lines.find(function (l) { return l && l.charAt(0) !== '#'; }) || '';
+    // `名称,URL` 取逗号后 URL
+    var comma = line.indexOf(',');
+    var url = (comma > 0 ? line.substring(comma + 1) : line).trim();
+    if (!/^https?:\/\//i.test(url)) return;
     var el = $('diag-inline');
     el.textContent = tr('diagChecking');
     global.StreamDiagnose.diagnose(url).then(function (r) {
@@ -248,11 +254,6 @@
     $('btn-sample-news').onclick = function () { loadSample('news'); };
     $('btn-sample-music').onclick = function () { loadSample('music'); };
     $('btn-toggle').onclick = togglePlay;
-
-    // 回车在 URL 输入框里直接体检
-    $('in-url').addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') diagnoseCurrent();
-    });
 
     renderLibrary();
   }

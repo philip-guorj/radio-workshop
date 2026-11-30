@@ -51,6 +51,13 @@ header .tag { color: var(--muted); font-size: 13px; }
   border-radius: 9px; padding: 10px 12px; color: var(--text); font-size: 14px;
 }
 .field input:focus { outline: none; border-color: var(--accent); }
+.field textarea {
+  width: 100%; background: var(--card); border: 1px solid var(--line);
+  border-radius: 9px; padding: 10px 12px; color: var(--text); font-size: 14px;
+  line-height: 1.5; resize: vertical; font-family: inherit;
+}
+.field textarea:focus { outline: none; border-color: var(--accent); }
+.hint { color: var(--muted); font-size: 12px; margin: -6px 0 12px; }
 .row { display: flex; gap: 8px; }
 .diag-inline { font-size: 13px; color: var(--muted); min-height: 18px; margin-bottom: 10px; }
 .diag-inline .ok { color: var(--ok); }

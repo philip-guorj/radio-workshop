@@ -33,13 +33,14 @@
     <!-- 添加电台面板 -->
     <section id="add-panel" class="add-panel">
       <div class="field">
-        <label data-i18n="stationName">电台名称</label>
+        <label data-i18n="stationName">名称（可选 · 批量时作默认名）</label>
         <input id="in-name" type="text" placeholder="My Station" />
       </div>
       <div class="field">
-        <label data-i18n="streamUrl">流地址</label>
-        <input id="in-url" type="text" placeholder="https://.../live.m3u8" />
+        <label data-i18n="streamUrl">流地址（每行一个台）</label>
+        <textarea id="in-url" rows="4" placeholder="My News,https://.../live.m3u8&#10;https://.../live.mp3"></textarea>
       </div>
+      <div id="in-url-hint" class="hint" data-i18n="inUrlHint">格式：名称,URL 或 仅URL；每行一个台，批量去重入库。</div>
       <div id="diag-inline" class="diag-inline"></div>
       <div class="row">
         <button id="btn-diagnose" class="btn" data-i18n="diagnose">体检</button>
@@ -76,6 +77,7 @@
   <script src="engine/stream-router.js"></script>
   <script src="engine/station-store.js"></script>
   <script src="engine/m3u-parse.js"></script>
+  <script src="engine/batch-parse.js"></script>
   <script src="engine/stream-diagnose.js"></script>
   <script src="i18n.js"></script>
   <script src="rw-bridge.js"></script>

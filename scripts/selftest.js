@@ -13,6 +13,7 @@ global.location = { href: 'https://radioworkshop.local/', origin: 'https://radio
 global.RW_PROXY_BASE = 'https://breezeradio.com.cn/proxy/audio?url=';
 require('../www/engine/stream-router.js');
 require('../www/engine/m3u-parse.js');
+require('../www/engine/batch-parse.js');
 require('../www/engine/station-store.js');
 require('../www/engine/stream-diagnose.js');
 
@@ -61,7 +62,22 @@ ok('同源同哈希', StationStore.uuidOf('http://A.com/live', 'X') === StationS
 ok('normUrl 归一化', StationStore.normUrl('  HTTP://X.COM/live ') === StationStore.normUrl('https://x.com/live'));
 ok('不同台不同哈希', StationStore.uuidOf('http://a.com', 'a') !== StationStore.uuidOf('http://b.com', 'b'));
 
-console.log('\n[5] 体检 API 存在');
+console.log('\n[5] 手填批量解析（batch-parse）');
+const batchText = [
+  'My News,https://news.example.com/live',
+  'https://music.example.com/stream.m3u8',
+  '',
+  '# comment line',
+  'Bad Line Not A URL',
+  'Radio,https://radio.example.com:8000/live',
+].join('\n');
+let b = BatchParse.parseLines(batchText, 'Default');
+ok('解析出 3 台（跳过空/注释/非URL）', b.length === 3, 'got ' + b.length);
+ok('名称,URL 取逗号前名', b[0] && b[0].name === 'My News' && b[0].url === 'https://news.example.com/live');
+ok('仅URL 行用默认名', b[1] && b[1].url === 'https://music.example.com/stream.m3u8' && b[1].name === 'Default');
+ok('带端口 ICEcast 行', b[2] && b[2].name === 'Radio' && b[2].url === 'https://radio.example.com:8000/live');
+
+console.log('\n[6] 体检 API 存在');
 ok('diagnose 可调用', typeof StreamDiagnose.diagnose === 'function');
 
 console.log('\n' + (fail === 0 ? '✅ 全部通过' : '❌ ' + fail + ' 项失败') + '  （' + pass + ' passed, ' + fail + ' failed）\n');
