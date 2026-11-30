@@ -3,7 +3,7 @@
 > 独立新项目，与「寰宇听风」完全隔离，单独上架 App Store。
 > 定位：用户自建电台信息处理工具（空库起步，策展权归用户）。
 > 基线：`0.1.0`，commit `e55e700`。
-> 商业模式见 `BUSINESS-LEGAL.md`（Route A：App 免费 + 零付费入口 + 官网卖类型包）。
+> 商业模式见 `BUSINESS-LEGAL.md`（Route A：App 免费 + 字幕高级功能走 StoreKit IAP + 官网卖类型包）。
 
 ---
 
@@ -103,8 +103,10 @@ br-api 流代理 `https://breezeradio.com.cn/proxy/audio?url=` 只作**技术转
 
 ## 5. 合规红线（提审前逐条自查，源自 BUSINESS-LEGAL §2）
 
-- ❌ 无 IAP/StoreKit 购买代码；无 `cordova-plugin-purchase`
-- ❌ 无「购买/充值/订阅/解锁/VIP/去官网领」字样
+- ✅ 唯一 IAP 是字幕高级功能（StoreKit 月卡 + 1 小时体验 + 恢复购买）；无第三方支付 SDK
+- ⏸ 首提版本 IAP 整体屏蔽（`rw-config.js` subtitlePremium=false + `IAPBridge.featureEnabled=false`），上架后再开
+- ❌ iOS 端无激活码输入框、无官网购买链接/二维码、无「去官网更便宜」引导
+- ❌ 除字幕卡片外，不出现「购买/充值/VIP/去官网领」字样
 - ❌ 不做「连接共享全球目录」功能
 - ✅ 导入功能**通用化命名**（「导入 M3U / 导入清单」，任何 M3U 可导）
 - ✅ 免费 App 有**独立完整价值**（手填+导入+体检+库管理+播放），非「壳+付费数据」
@@ -118,7 +120,8 @@ br-api 流代理 `https://breezeradio.com.cn/proxy/audio?url=` 只作**技术转
 |---|---|
 | 官网类型包仍是「你策展的分发」，残留 TuneIn 式暴露 | 用户主动下载+导入（策展权归用户）；takedown 兜底；优先低商业性类型（新闻/谈话>流行乐）；不做跨地域 targeting |
 | 出声链路未实测 | M1 优先 |
-| 灰度模式（绕 IAP）有下架不确定性 | App 零付费入口守住 + 免费价值独立，被拒时按红线申诉 |
+| 官网类型包仍有策展暴露 | 用户主动下载+导入；takedown 兜底；App 只做通用导入 |
+| 字幕 IAP 审核 | 严格走 StoreKit：无码、无外链、提供恢复购买与完整订阅披露 |
 
 ---
 

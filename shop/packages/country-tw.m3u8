@@ -1,0 +1,280 @@
+#EXTM3U
+# PACK: 中国台湾电台包
+#EXTINF:0,中央廣播電台 country="Taiwan, Province of China" countrycode="TW" hls="1" codec="UNKNOWN"
+https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
+#EXTINF:0,中廣新聞網 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n03.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:0,臺北電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
+#EXTINF:0,中廣流行網 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n03.rcs.revma.com/aw9uqyxy2tzuv
+#EXTINF:0,九八新聞台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n17a-eu.rcs.revma.com/pntx1639ntzuv
+#EXTINF:0,Hit FM台北之音廣播 country="Taiwan, Province of China" countrycode="TW" language="Chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000036/chunklist.m3u8
+#EXTINF:0,寶島新聲廣播電台 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://125.227.87.206:8000/FM98.5
+#EXTINF:0,台北健康電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://fm901.cityfm.tw:8080/901.mp3
+#EXTINF:0,佳音電台 90.9 FM country="Taiwan, Province of China" countrycode="TW" hls="1" codec="AAC"
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm909/playlist.m3u8
+#EXTINF:0,台北流行音樂廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
+#EXTINF:0,台中廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://211.20.119.101:8081/
+#EXTINF:0,HappyRadio country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+https://happyradio.com.tw/live
+#EXTINF:0,Classical 古典音樂台 FM 97.7 country="Taiwan, Province of China" countrycode="TW" language="chinese,mandarin" codec="MP3"
+http://59.120.88.155:8000/live.mp3
+#EXTINF:0,Ai Radio TAIWAN 台灣AI電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n10.rcs.revma.com/h4ta80hbqwuvv
+#EXTINF:0,漁業廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://n03.rcs.revma.com/mk0c5vq122hvv
+#EXTINF:0,中廣音樂網 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n03.rcs.revma.com/ndk05tyy2tzuv
+#EXTINF:0,中國華藝廣播公司 AM873 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3
+#EXTINF:0,大漢之音 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://taiwan-radio.tw:8000/ML.FM97.1
+#EXTINF:0,嘉義環球廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://60.248.53.115:8081/
+#EXTINF:0,M Radio 全國廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n03.rcs.revma.com/044q61ha7a0uv
+#EXTINF:0,城市廣播網•台南知音 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://fm971.cityfm.tw:8080/971.mp3
+#EXTINF:0,台北古典廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+https://stream.zeno.fm/w66d3dp6ynhvv
+#EXTINF:0,桃園GO GO104.3 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8
+#EXTINF:0,AsiaFM 亞洲電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n13.rcs.revma.com/xpgtqc74hv8uv
+#EXTINF:0,民本電台-1 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/chunklist.m3u8
+#EXTINF:0,臺北電台AM country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
+#EXTINF:0,大愛網路電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/DaAiRadio
+#EXTINF:0,1766線上電臺-百家知識 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://livestream.1766.today:1768/live1.mp3
+#EXTINF:0,飛碟聯播網 南台灣之聲 country="Taiwan, Province of China" countrycode="TW" codec="AAC"
+http://cast.uforadio.com.tw:8000/kao-stream
+#EXTINF:0,人人電台 好事聯播網FM98.9 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
+#EXTINF:0,飛碟聯播網 飛碟電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n10.rcs.revma.com/em90w4aeewzuv
+#EXTINF:0,漢聲調頻 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
+#EXTINF:0,台灣廣播 中興台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/NT.AM963
+#EXTINF:0,AsiaFM 亞太電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n13.rcs.revma.com/kydend74hv8uv
+#EXTINF:0,漢聲中波 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000074/chunklist.m3u8
+#EXTINF:0,領袖廣播 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="AAC"
+https://n14.rcs.revma.com/hpeqh9mkc6hvv
+#EXTINF:0,台灣廣播 台北一台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TP.AM1323
+#EXTINF:0,飛揚調頻FM89.5 country="Taiwan, Province of China" countrycode="TW" language="chinese,hokkien" codec="AAC"
+https://n13.rcs.revma.com/e0tdah74hv8uv
+#EXTINF:0,中广新闻网 country="Taiwan, Province of China" countrycode="TW"
+http://stream.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:0,佳音經典音樂網 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8
+#EXTINF:0,Phate country="Taiwan, Province of China" countrycode="TW" language="japanese" codec="MP3"
+http://phate.io/listen
+#EXTINF:0,正聲廣播電台FM104 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8
+#EXTINF:0,高雄港都廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n10.rcs.revma.com/q2m07dc59duvv
+#EXTINF:0,Needs Radio 全球華語廣播網 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
+#EXTINF:0,民本電台-2 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am855/chunklist.m3u8
+#EXTINF:0,中廣 I GO country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="AAC"
+https://n03.rcs.revma.com/1qxn2vg3qtzuv
+#EXTINF:0,連花廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n05.rcs.revma.com/vh0xgcc59duvv
+#EXTINF:0,高雄廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n13.rcs.revma.com/pet2dvug1bkvv
+#EXTINF:0,益世廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
+#EXTINF:0,正聲廣播公司 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
+#EXTINF:0,南方之音 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://43.254.16.40:8000/KS.FM89.3
+#EXTINF:0,新竹好聽廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000124/chunklist.m3u8
+#EXTINF:0,Radio ICRT country="Taiwan, Province of China" countrycode="TW" language="english" codec="AAC"
+https://n27a-eu.rcs.revma.com/nkdfurztxp3vv
+#EXTINF:0,好事聯播網 高雄港都 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
+#EXTINF:0,牽手之聲網路台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://us3.internet-radio.com:8232/stream
+#EXTINF:0,農鄉廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/YL.FM106.3
+#EXTINF:0,好家庭廣播電台（Classical 台中古典音樂台） country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TC.FM97.7
+#EXTINF:0,飛碟聯播網 台中真善美 country="Taiwan, Province of China" countrycode="TW" codec="AAC"
+http://cast.uforadio.com.tw:8000/tai-stream
+#EXTINF:0,華聲2台 AM1224 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/TP.AM1224
+#EXTINF:0,台南建國廣播公司 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TN.AM801
+#EXTINF:0,A-Line Radio country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
+#EXTINF:0,太陽電台 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://211.20.119.102:8081/
+#EXTINF:0,下港之聲FM90.5 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://59.120.255.155:8081/
+#EXTINF:0,台灣廣播 台中台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TC.AM774
+#EXTINF:0,資悠網路廣播實驗電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/GUIDECast.AH
+#EXTINF:0,山海屯青少年之聲 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n02.rcs.revma.com/zr7xzec59duvv
+#EXTINF:0,幸福廣播電台TR Radio FM102.5 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://61.218.61.251:8080/
+#EXTINF:0,佳音音樂網 country="Taiwan, Province of China" countrycode="TW" hls="1" codec="AAC"
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/modern/playlist.m3u8
+#EXTINF:0,台中古典音樂台 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://onair.family977.com.tw:8000/live.mp3
+#EXTINF:0,台中歡喜之聲FM105.5 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://59.125.41.65:8081/
+#EXTINF:0,Supreme Master TV country="Taiwan, Province of China" countrycode="TW" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" codec="MP3"
+https://radio.suprememastertv.com/128K
+#EXTINF:0,天南AM999 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/TP.AM999
+#EXTINF:0,彰化國聲廣播AM810 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://test.taiwan-radio.tw:8000/CH.AM810
+#EXTINF:0,潮州之聲 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://59.120.255.170:8081/
+#EXTINF:0,台灣廣播 台北二台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TP.AM1188
+#EXTINF:0,飞碟电台 country="Taiwan, Province of China" countrycode="TW"
+http://stream.rcs.revma.com/em90w4aeewzuv
+#EXTINF:0,環宇廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n06.rcs.revma.com/srn5f9kmwxhvv
+#EXTINF:0,中廣鄉親網 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="AAC"
+https://n03.rcs.revma.com/p2e3rfg3qtzuv
+#EXTINF:0,苗栗客家文化廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/ML.FM91.7
+#EXTINF:0,華聲1台 AM1152 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/TP.AM1152
+#EXTINF:0,雲端新廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/KS.FM99.5
+#EXTINF:0,金聲廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://60.249.186.105:9000/;
+#EXTINF:0,美聲廣播電臺 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://1.34.23.16:8080/broadwavehigh.mp3
+#EXTINF:0,屏東大武山廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://59.120.255.171:8081/
+#EXTINF:0,先聲廣播電台 (基北桃竹苗) country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://43.254.16.40:8000/TY.AM774
+#EXTINF:0,彰化靉友廣播電台 FM97.3 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/CH.FM97.3
+#EXTINF:0,飛碟聯播網 雲嘉民生展望 country="Taiwan, Province of China" countrycode="TW" codec="AAC"
+http://cast.uforadio.com.tw:8000/yun-stream
+#EXTINF:0,濁水溪FM90.1 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/YL.FM90.1
+#EXTINF:0,嘉義北回廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/CY.FM91.7
+#EXTINF:0,每日廣播公司SAKURA RADIO country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TC.FM98.7
+#EXTINF:0,勝利之聲台南1台AM774 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TN.AM774
+#EXTINF:0,基隆輕鬆電台 Chillax Radio country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://n03.rcs.revma.com/k41z6wadu5hvv
+#EXTINF:0,天聲AM1314 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/ML.AM1314
+#EXTINF:0,海峽之聲廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://ls.qingting.fm/live/1744.m3u8
+#EXTINF:0,燕聲AM1044 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/HL.AM1044
+#EXTINF:0,陽光電台 country="Taiwan, Province of China" countrycode="TW" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000079/chunklist.m3u8
+#EXTINF:0,中广流行网 country="Taiwan, Province of China" countrycode="TW"
+http://stream.rcs.revma.com/aw9uqyxy2tzuv
+#EXTINF:0,人人廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n01.rcs.revma.com/fkdywbc59duvv
+#EXTINF:0,正聲台北調幅台 AM819 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TP.AM819
+#EXTINF:0,世新廣播電台-2 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="MP3"
+https://stream.ginnet.cloud/live0115lo-89xv/_definst_/am729/playlist.m3u8
+#EXTINF:0,世新廣播電台-1 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="MP3"
+https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
+#EXTINF:0,B&B RADIO 幫幫廣播網 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="AAC"
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
+#EXTINF:0,新客家廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hakka" codec="MP3"
+http://live.fm935newhakka.com.tw:5006/live
+#EXTINF:0,彰化國聲廣播AM1179 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://test.taiwan-radio.tw:8000/CH.AM1179
+#EXTINF:0,城市廣播網-大苗栗廣播 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+https://fm983.cityfm.com.tw:8083/983
+#EXTINF:0,苗栗正義電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://211.20.119.103:8081/
+#EXTINF:0,ICRT country="Taiwan, Province of China" countrycode="TW" language="english" codec="AAC"
+http://n03.rcs.revma.com/x27mfpztxp3vv
+#EXTINF:0,MCBS 銘傳廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://radio.mcu.edu.tw:8080/radio?1747274117052
+#EXTINF:0,噶瑪蘭廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://61.220.209.152:8081/
+#EXTINF:0,竹塹廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://211.72.230.118:8081/
+#EXTINF:0,IC之音竹科廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+http://n01a-eu.rcs.revma.com/7mnq8rt7k5zuv
+#EXTINF:0,新竹勞工之聲 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000101/chunklist.m3u8
+#EXTINF:0,好事聯播網 蓮花電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" hls="1" codec="UNKNOWN"
+http://202.39.43.67:1935/live/RA000011/chunklist.m3u8
+#EXTINF:0,台灣廣播 大溪一台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/TY.AM621
+#EXTINF:0,新竹之音 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://test.taiwan-radio.tw:8000/HC.FM97.9
+#EXTINF:0,城市廣播網-城市廣播 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://fm929.cityfm.tw:8080/929.mp3
+#EXTINF:0,都會聲音FM99.7 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TN.FM99.7
+#EXTINF:0,彰化花園廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/CH.FM88.7
+#EXTINF:0,屏東之聲廣播電台FM92.5 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://59.120.255.169:8081/
+#EXTINF:0,嘉義之音 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/CY.FM91.3
+#EXTINF:0,Stars RADIO星蹤之愛廣播網 country="Taiwan, Province of China" countrycode="TW" hls="1" codec="AAC"
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/stars/playlist.m3u8
+#EXTINF:0,天聲AM1215 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/ML.AM1215
+#EXTINF:0,凱旋廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://59.125.209.209:8081/
+#EXTINF:0,台灣廣播 大溪二台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="MP3"
+http://43.254.16.40:8000/TY.AM1062
+#EXTINF:0,桃園先聲廣播AM774 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TY.AM774
+#EXTINF:0,勝利之聲AM756 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/PH.AM756
+#EXTINF:0,台灣廣播 松嶺台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/NT.AM630
+#EXTINF:0,勝利之聲台南2台AM1188 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/TN.AM1188
+#EXTINF:0,電台測試2 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://125.227.87.206:8000/SuperUS
+#EXTINF:0,FM 90.5 大樹下電台 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://60.250.148.112:8000/live
+#EXTINF:0,新聲廣播FM99.3 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/HC.FM99.3
+#EXTINF:0,燕聲AM1242 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/HL.AM1242
+#EXTINF:0,高雄廣播電台AM1089 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n05.rcs.revma.com/4r99rt1g1bkvv
+#EXTINF:0,彰化關懷電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="MP3"
+http://test.taiwan-radio.tw:8000/CH.FM91.1
+#EXTINF:0,神農廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hokkien" codec="AAC"
+https://n03.rcs.revma.com/uyaghqmdm3hvv
+#EXTINF:0,講客廣播電台 country="Taiwan, Province of China" countrycode="TW" language="hakka" codec="AAC"
+https://n08.rcs.revma.com/akqrbx94gbkvv
+#EXTINF:0,曾文溪廣播電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+https://n09.rcs.revma.com/9ssfduqkr0hvv
+#EXTINF:0,寶島客家廣播電台 country="Taiwan, Province of China" countrycode="TW" codec="MP3"
+http://taiwan-radio.tw:8000/TP.FM93.7
+#EXTINF:0,中广音乐网 country="Taiwan, Province of China" countrycode="TW"
+http://stream.rcs.revma.com/ks4vsmg3qtzuv

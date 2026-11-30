@@ -1,0 +1,82 @@
+#EXTM3U
+# PACK: Puerto Rico电台包
+#EXTINF:0,RADIO TROPICAL PR country="Puerto Rico" countrycode="PR" codec="MP3"
+https://cast.miradio.in/proxy/radiotropical/stream
+#EXTINF:0,Radio Costa country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://radio.archipielago.uno/radiocosta
+#EXTINF:0,Pura Gracia Radio | WRPG-DB country="Puerto Rico" countrycode="PR" language="Spanish" codec="MP3"
+https://26343.live.streamtheworld.com:443/SAM05AAC459_SC
+#EXTINF:0,CNN en Español country="Puerto Rico" countrycode="PR" codec="MP3"
+https://tunein.cdnstream1.com/3517_96_nn.mp3
+#EXTINF:0,La Mega 106.9 country="Puerto Rico" countrycode="PR" hls="1" codec="AAC+"
+https://liveaudio.lamusica.com/PR_WMEG/playlist.m3u8
+#EXTINF:0,Zeta 93 country="Puerto Rico" countrycode="PR" codec="AAC+"
+https://liveaudio.lamusica.com/PR_WZNT_icy
+#EXTINF:0,Cumbre 1470 AM - 106.3 FM country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://sp.unoredcdn.net/8158/stream
+#EXTINF:0,WUNO 630 "Noti Uno" San Juan country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+http://68.235.35.243:9027/;stream.mp3
+#EXTINF:0,Hot 102 country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+https://server7.servistreaming.com/proxy/hot?mp=%2Fstream%3Ftype%3D.mp3&_=1
+#EXTINF:0,Fidelity 95.7 fm PR country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://server7.servistreaming.com/proxy/fidelity?mp=%2Fstream%3Ftype%3D.mp3&_=1
+#EXTINF:0,Radio Pozo de la Salsa country="Puerto Rico" countrycode="PR" codec="MP3"
+https://cast4.my-control-panel.com/proxy/elpozosalsa/;
+#EXTINF:0,WPAB 550 PONCE country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+http://68.235.35.243:9059/stream
+#EXTINF:0,Catolica Radio country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://live.turadio.stream:7017/catolicaradiopr
+#EXTINF:0,PR Radio Oro country="Puerto Rico" countrycode="PR" codec="MP3"
+https://streams.proftsc.com/listen/woro/woro.mp3
+#EXTINF:0,Rockabilly Radio country="Puerto Rico" countrycode="PR" language="English" codec="MP3"
+http://rradio.fastserv.com:80/lowfi
+#EXTINF:0,Radio Casa Pueblo country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+http://s1.voscast.com:9906/;stream1523840050300/1
+#EXTINF:0,OldiVille country="Puerto Rico" countrycode="PR" language="american english" codec="MP3"
+https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3
+#EXTINF:0,La Onda Caribe Jazz country="Puerto Rico" countrycode="PR" codec="MP3"
+http://panel.laondatropikal.com/listen/la_onda_caribe_jazz/radio.mp3
+#EXTINF:0,Batanga Radio country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+https://radio.wowzahosting.com/listen/batanga_radio/radio.mp3
+#EXTINF:0,WUPR Éxitos 1530 country="Puerto Rico" countrycode="PR" codec="MP3"
+https://exitos1530.radioca.st/stream
+#EXTINF:0,PR Magic 97.3 country="Puerto Rico" countrycode="PR" codec="MP3"
+https://a4.asurahosting.com:6760/radio.mp3
+#EXTINF:0,WABA country="Puerto Rico" countrycode="PR" hls="1" codec="AAC"
+https://stream.eleden.com/waba.aac/waba.aac.stream/playlist.m3u8
+#EXTINF:0,104.1 FM Redentor country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+https://livestreamcdn.net:2000/stream/Redentor104.1FM/stream
+#EXTINF:0,Spot Radio country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+https://c9.radioboss.fm/stream/141
+#EXTINF:0,AZ Rock country="Puerto Rico" countrycode="PR" language="english" codec="MP3"
+http://cassini.shoutca.st:9300/stream
+#EXTINF:0,Vid 90 country="Puerto Rico" countrycode="PR" codec="MP3"
+http://s3.voscast.com:7720/;stream1726930102886/1
+#EXTINF:0,Fuzed Club Radio country="Puerto Rico" countrycode="PR" codec="MP3"
+https://radio.fuzedclubradio.com/listen/fuzed_club_radio/stream
+#EXTINF:0,La Nueva 94 (WODA FM) country="Puerto Rico" countrycode="PR" codec="AAC+"
+https://liveaudio.lamusica.com/PR_WODA_icy
+#EXTINF:0,Amor 90.9 country="Puerto Rico" countrycode="PR" language="spanish" codec="AAC"
+https://stream.eleden.com:8360/amor909.aac
+#EXTINF:0,Isla Rock country="Puerto Rico" countrycode="PR" language="spanol" codec="MP3"
+https://listen.radioking.com/radio/418162/stream/471250?n=1
+#EXTINF:0,Radio Paraiso 92.9 FM country="Puerto Rico" countrycode="PR" language="castellano. español,español - latinoamerica,espaňol" codec="AAC+"
+http://stream.eleden.com:8240/wtpm.aac
+#EXTINF:0,Yunque93 country="Puerto Rico" countrycode="PR" codec="MP3"
+http://server7.servistreaming.com:10021/stream?type=.mp3
+#EXTINF:0,Radio Isla 1320 AM (WSKN 1320 AM) country="Puerto Rico" countrycode="PR" codec="MP3"
+https://server7.servistreaming.com/proxy/radioisla?mp=/stream?type=.mp3&_=1
+#EXTINF:0,WALO 1240 "Radio Oriental" Humacao country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+http://68.235.35.243:9031/stream?type=.mp3
+#EXTINF:0,WIAC 740 AM country="Puerto Rico" countrycode="PR" codec="MP3"
+https://sp.unoredcdn.net:8044/stream
+#EXTINF:0,Caribe Clásico country="Puerto Rico" countrycode="PR" codec="MP3"
+https://das-edge12-live365-dal02.cdnstream.com/a59816
+#EXTINF:0,Samui Island Radio country="Puerto Rico" countrycode="PR" codec="MP3"
+https://us2new.listen2myradio.com:2199/listen.php?port=10040&type=s2&mount=/stream
+#EXTINF:0,Radio Atenas 1500 AM country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://radioatenas-webctgena.radioca.st/stream
+#EXTINF:0,WMDD 1480 AM EL 1480 country="Puerto Rico" countrycode="PR" codec="MP3"
+https://audio.livecastnet.com:2105/stream
+#EXTINF:0,Radio Cosmos Fm San Juan country="Puerto Rico" countrycode="PR"
+https://s28.myradiostream.com/:28240/;

@@ -1,0 +1,912 @@
+#EXTM3U
+# PACK: 哥伦比亚电台包
+#EXTINF:0,Caracol Radio Colombia (HJGL 100.9 / HJCY 810 AM， Bogotá) [AAC] country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://27323.live.streamtheworld.com:3690/CARACOL_RADIOAAC_SC
+#EXTINF:0,Radio Policia Nacional 96.4 FM Medellín country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio35.virtualtronics.com/proxy/radiopolicia964?mp=/stream
+#EXTINF:0,JuanKiss Radio country="Colombia" countrycode="CO" codec="AAC+"
+https://emisorasdigitales2.com/8172/stream
+#EXTINF:0,Veracruz Estereo Medellín country="Colombia" countrycode="CO" language="english,spanish" codec="AAC"
+https://radio.veracruzstereo.com:8000/live
+#EXTINF:0,La Capital Del Reggaeton country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/hf24gpx2p0quv
+#EXTINF:0,Salsa y mas Cali country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/42w3pfn7pzzuv
+#EXTINF:0,Champeta online country="Colombia" countrycode="CO" language="castellano. español" codec="MP3"
+https://stream.zeno.fm/ptqtr8urtfiuv
+#EXTINF:0,Candela Estéreo Bogotá (HJPU 101.9) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://24403.live.streamtheworld.com:3690/CANDELAESTEREO_SC
+#EXTINF:0,Radio La Mega (Barranquilla) country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632c9ae6660fef03fe3855fe/live.m3u8
+#EXTINF:0,40 principales FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC_SC
+#EXTINF:0,RADIO SUPER FIESTA country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/2aek8bfhewzuv
+#EXTINF:0,Colombia Salsa Dura country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://play10.tikast.com/proxy/colsalsadura?mp=/stream
+#EXTINF:0,ZonaSalsa country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://cast6.asurahosting.com/proxy/salsafou/stream
+#EXTINF:0,88.9 Super Estación country="Colombia" countrycode="CO" language="english,spanish" codec="MP3"
+https://servidor40-5.brlogic.com:7006/live
+#EXTINF:0,Radio UNAL Bogota country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio.unal.edu.co/streaming/bogota/;stream.mp3
+#EXTINF:0,Tropicana Cali 93.1 fm country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/TR_CALI.mp3
+#EXTINF:0,Baladas Rs country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/fxzt1r5rp2zuv
+#EXTINF:0,Javeriana Estéreo 91.9 (Bogotá) country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://radio06.cehis.net/proxy/javerian?mp=%2Fstream
+#EXTINF:0,Tropicana FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/TROPICANA_SC
+#EXTINF:0,SALSA Y CHARANGA 24/7 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/3wxfyaqc1rhvv
+#EXTINF:0,Javeriana Etéreo country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://radio06.cehis.net:9001/stream
+#EXTINF:0,Villavo FM country="Colombia" countrycode="CO" codec="MP3"
+https://emisorasdigitales2.com/8062/stream
+#EXTINF:0,La Kalle country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://26683.live.streamtheworld.com/LA_KALLE_SC
+#EXTINF:0,Viejoteca y algo más country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-282.surfernetwork.com/mtfnuz2day8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdGZudXoyZGF5OHV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InBzTXJ4OHl6VEZHUUtLOWJ4OTFSZmciLCJpYXQiOjE3OTAzODUxODQsImV4cCI6MTc5MDM4NTI0NH0.RMLxh608tZb41JcB44IdnmOTkixJswmXsZZ144NghzE
+#EXTINF:0,Radio Mas RocknPop country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming.masrocknpop.com/8188/stream
+#EXTINF:0,Radio Nacional de Colombia country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://streaming.rtvc.gov.co/Radio_Radionacional/Radionacional.stream/playlist.m3u8
+#EXTINF:0,RADIO POLICÍA BUCARAMANGA 91.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-156.zeno.fm/fzddg2ybssuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmemRkZzJ5YnNzdXV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiMV9wOFpmV2hUSmF5SjVNcjlVTDBGUSIsImlhdCI6MTc2ODQ1Nzg0MywiZXhwIjoxNzY4NDU3OTAzfQ.iUVNzZkEZTWLyj2IbJdqZ_Z41RpgNPIj2ifsoeW_KOc
+#EXTINF:0,Radio El Sol RCN country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632c9b89aa9ace684913b815/live.m3u8
+#EXTINF:0,Barranquilla Estéreo country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio.yaservers.com:6060/stream/1/
+#EXTINF:0,Radio 1 FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632c9bbcaa9ace684913b81b/live.m3u8
+#EXTINF:0,Baladas Inglés... RDC Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-286.surfernetwork.com/a0zv4rck04gvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHp2NHJjazA0Z3Z2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkF2ZTBIWFpjVG55WDlQMWlNaUN5RWciLCJpYXQiOjE3OTA0MTM0NTQsImV4cCI6MTc5MDQxMzUxNH0.Y64H2sy9JZVTAJLt3sc97vzXIVqRkJcr69Sqkoj33fc
+#EXTINF:0,Radio Chipazaque Junín Cundinamarca country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/ig1twwgxkiavv
+#EXTINF:0,Blu Radio Bogotá 89.9 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO.mp3
+#EXTINF:0,Radio Uniautónoma FM 94.1 FM En Vivo country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://cast6.my-control-panel.com/proxy/unica/stream
+#EXTINF:0,Radioaktiva country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVA.mp3
+#EXTINF:0,Olimpica Stereo Bucaramanga 97.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BUCARAMANGAAAC.aac
+#EXTINF:0,Boom FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streamming.dobitsoluciones.com/livestream/1
+#EXTINF:0,Tropicanal 98.9 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/kmnekh2929duv
+#EXTINF:0,Radio Ipuc country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiohd4.streaminghd.co:8190/stream
+#EXTINF:0,vallenata stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/08qxk717fd0uv
+#EXTINF:0,Mundo Retro - Rock & Pop en Español country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-280.surfernetwork.com/3y2q8paptqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeTJxOHBhcHRxcnV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdQZDNvdHNOUmRXSS0tVGJwYThTWFEiLCJpYXQiOjE3OTAzODg2NTUsImV4cCI6MTc5MDM4ODcxNX0.vuaopUNiVHuphVRFsk6ZrbhUCdQFUFdRnIcDQ0ZBs0I
+#EXTINF:0,Verdad y Vida Radio AM 870 En Vivo Medellín country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/zznllllp06cuv
+#EXTINF:0,123 Vallenato country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://radiolatina.info:7087/;
+#EXTINF:0,Vibra (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIBRA_SC
+#EXTINF:0,la Voz del Tao 4 country="Colombia" countrycode="CO" language="español internacional" codec="MP3"
+http://mediacp15.rootservers.co:18068/stream
+#EXTINF:0,SALSA CRISTIANA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/131byu0uvmzuv
+#EXTINF:0,Charalá Estéreo 103.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-158.zeno.fm/4ili1p9hiyktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0aWxpMXA5aGl5a3R2IiwiaG9zdCI6InN0cmVhbS0xNTguemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoienJfamZzVExRX1diRVk4bUg3ZUI2QSIsImlhdCI6MTc2ODQ1NDIzNywiZXhwIjoxNzY4NDU0Mjk3fQ.R0grH45LsBUN7Oo3cJvogUoN_ogNKINknfShxfvfZGI
+#EXTINF:0,Fiesta Stereo La Plata 95.8 FM country="Colombia" countrycode="CO" language="castellano. español" codec="MP3"
+https://radiohd2.streaminghd.co:7095/stream
+#EXTINF:0,6.90 RADIO ROMANTICAS country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/wdg5vb9hwy8uv
+#EXTINF:0,Fuego AM 1130 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio35.virtualtronics.com:20017/stream
+#EXTINF:0,Final Fantasy Radio country="Colombia" countrycode="CO" codec="MP3"
+http://finalfantasystation.com:8000/stream
+#EXTINF:0,La X Medellín 103.9 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://tupanel.info:8000/stream
+#EXTINF:0,Amor Stereo country="Colombia" countrycode="CO" codec="AAC"
+https://stream.zeno.fm/aycnet07h0hvv
+#EXTINF:0,Internacional fm country="Colombia" countrycode="CO" language="español - latinoamerica" codec="MP3"
+https://cloud8.vsgtech.co/8110/stream
+#EXTINF:0,Viejitas pero Bonitas Radio country="Colombia" countrycode="CO" language="español - latinoamerica" codec="AAC"
+https://stream.zeno.fm/fpzw6c6ootzvv
+#EXTINF:0,La Ochentera Medellin Colombia country="Colombia" countrycode="CO" codec="AAC+"
+https://tupanel.info/stream/emisora919fm
+#EXTINF:0,BBC 80s country="Colombia" countrycode="CO" codec="MP3"
+https://18093.live.streamtheworld.com/SAM03AAC226_SC?Bravo?Bogota?Colombia&80s
+#EXTINF:0,EdMateo's Radio country="Colombia" countrycode="CO" language="english,spanish" codec="MP3"
+https://radio.edmateo.site/live
+#EXTINF:0,123vallenato country="Colombia" countrycode="CO" codec="AAC+"
+https://radiolatina.info:10903/;
+#EXTINF:0,Radio Acktiva FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVA_SC
+#EXTINF:0,W Radio Colombia， Bogotá (HJCZ 690 AM; HJLN 99.9 MHz FM) Caracol Estéreo / Caracol Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://26653.live.streamtheworld.com/WRADIO_SC
+#EXTINF:0,Radio Uno Tunja Boyaca country="Colombia" countrycode="CO" hls="1" codec="AAC"
+https://mdstrm.com/audio/632cea145b9b38085221d5e1/live.m3u8
+#EXTINF:0,la costeña 91.0 montería country="Colombia" countrycode="CO" codec="MP3"
+https://radiohd4.streaminghd.co:8015/stream
+#EXTINF:0,Radio Viva Fenix Pasto (HJFV， 780 kHz AM) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/8166/stream
+#EXTINF:0,Cartago Stereo Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://51.15.160.78:8584/stream
+#EXTINF:0,Super Clásica country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://sclasica-stream.sytes.net:8012/;
+#EXTINF:0,LA ESTACION VALLENATA FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/zpm4h7k2znhvv
+#EXTINF:0,SOLO BALADAS RADIO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/fnsco8ngeszvv
+#EXTINF:0,Balada FM Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/4d2et4w314zuv
+#EXTINF:0,radio buenaventura 1240 am country="Colombia" countrycode="CO" codec="AAC"
+https://panel2.intermediahost.co:8050/stream
+#EXTINF:0,B Mor country="Colombia" countrycode="CO" codec="MP3"
+http://streamingmediaradio.live/8086/stream
+#EXTINF:0,Vos Online Radio country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://stream.zeno.fm/8udbfmshxy8uv
+#EXTINF:0,Brisas del San Juan 106.3 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://virtualtronics.net/proxy/brisasdelsanjuan
+#EXTINF:0,La Voz De La Jagua 95.7 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiohd3.streaminghd.co:8082/stream
+#EXTINF:0,Latina Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.latinastereo.com/proxy/latina/stream
+#EXTINF:0,RENCORDRADIO country="Colombia" countrycode="CO" language="español ecuador" codec="MP3"
+https://sonicpanel.streaming10.net:8164/stream
+#EXTINF:0,La Máxima 89.1 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streamming.dobitsoluciones.com:7032/live
+#EXTINF:0,Capital Salsa country="Colombia" countrycode="CO" language="español colombia,spanish" codec="MP3"
+https://stream.integracionvirtual.com/proxy/capitalsalsa?mp=/stream
+#EXTINF:0,Colombia Mundo Estéreo country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://streampanel.online/8032/stream
+#EXTINF:0,Radio Urantia country="Colombia" countrycode="CO" codec="MP3"
+https://colombiawebs.com.co/proxy/radiour2?mp=/;
+#EXTINF:0,Bandida country="Colombia" countrycode="CO" codec="AAC"
+https://latina.streeemer.com/listen/latina/radio.aac
+#EXTINF:0,Radio Tiempo (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_BARRANQUILLAAAC_SC
+#EXTINF:0,Mega Fiesta country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://listen.radioexpresolatino.com/megafiesta
+#EXTINF:0,Techno Live Sets country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streamlive1.hearthis.at:8000/1329668.ogg?time=1783357004
+#EXTINF:0,RADIO EXPRESO LATINO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zenolive.com/qren9t8qd6quv.aac
+#EXTINF:0,Romance Radio Cali country="Colombia" countrycode="CO" codec="MP3"
+https://davidflorproducciones.fasthostunlimited.com/listen/romance_cali/radio.mp3
+#EXTINF:0,Costa Radio Barranquilla En Vivo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/hcdc0qxgafmuv
+#EXTINF:0,Emisora Vallenata Cristiana country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/06ksznkhns8uv
+#EXTINF:0,Nevermore Radio - Nevermore Network country="Colombia" countrycode="CO" language="english,español - latinoamerica,spanish" codec="MP3"
+https://panel.nevermorenetwork.com/listen/nevermorenetwork.com/radio.mp3
+#EXTINF:0,INCIRadio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streaming0103.sonicpanelradio.com:8082/stream/1/
+#EXTINF:0,Salsa Latina country="Colombia" countrycode="CO" codec="AAC"
+https://play10.tikast.com/proxy/zsalsalatina?mp=/stream
+#EXTINF:0,Armonias Boyacenses 950 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://virtualtronics.net/proxy/armoniasboyacenses?mp=/;
+#EXTINF:0,Guarida Hip Hop country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/sp1x3mye474tv
+#EXTINF:0,La Pachanguera FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/cc6vqgx4kv8uv
+#EXTINF:0,Radio Cristiana Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/a3y646rxcfhvv
+#EXTINF:0,Mas Baladas Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-280.surfernetwork.com/5mqdcrn07pkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1bXFkY3JuMDdwa3V2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InYtclBZdVNSVG4yZ1VJRERGaUo0YVEiLCJpYXQiOjE3OTA0MTMxNTUsImV4cCI6MTc5MDQxMzIxNX0.C-w72gtD8hFJlR2eqhZ9JTg_o31yfYx4zCYbAs3fsWc
+#EXTINF:0,Ambiente Stereo 88.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio06.cehis.net:9036/stream
+#EXTINF:0,La FM Noticias Medellín country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632c9d81bc02c60329991f25
+#EXTINF:0,La FM Plus 96.9 - Medellín country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d
+#EXTINF:0,La Discoteca Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streamingmediaradio.live:8002/stream
+#EXTINF:0,Colombia Lounge country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://play10.tikast.com/proxy/collounge?mp=/stream
+#EXTINF:0,radio delfín 1060 am riohacha country="Colombia" countrycode="CO" codec="MP3"
+https://virtualtronics.net/proxy/vcertain?mp=/;
+#EXTINF:0,Radiónica (HJYM 99.1 Bogotá) RTVC country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://shoutcast.rtvc.gov.co:8010/;
+#EXTINF:0,Abaco Libros y Café Radio country="Colombia" countrycode="CO" language="english,spanish" codec="AAC+"
+http://radio30.virtualtronics.com:8638/;
+#EXTINF:0,CROSSOVER ESTEREO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/9rxqd1fndkeuv
+#EXTINF:0,Alfa Stereo 107.8 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.integracionvirtual.com:8114/autodj
+#EXTINF:0,Alerta Bogotá 104.4 fm country="Colombia" countrycode="CO" language="español colombia" hls="1" codec="UNKNOWN"
+http://179.1.139.84:8000/play/a041/index.m3u8
+#EXTINF:0,villanueva mía 102.8 fm country="Colombia" countrycode="CO" codec="MP3"
+https://streaming.radiosenlinea.com.ar/8890/stream/;type=mp3
+#EXTINF:0,ABC La Emisora del Pueblo 1250AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://mars.streamerr.co/8022/stream
+#EXTINF:0,Marandua Stereo 100.7 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radiolatina.info/9430/stream
+#EXTINF:0,Anorí Estéreo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-159.zeno.fm/x7bboxazwdytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4N2Jib3hhendkeXR2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiX19aSmUtR2RSTFNBOFFZZFotRy0tQSIsImlhdCI6MTc2ODQ0NzQxMywiZXhwIjoxNzY4NDQ3NDczfQ.JcfENsFCCK_b1Vb--y2X_qiRQS3Jv0OuTHMcp73rknE
+#EXTINF:0,el gran lobo country="Colombia" countrycode="CO" codec="MP3"
+https://radio.elgranlobo.com/listen/el_gran_lobo/radio.mp3
+#EXTINF:0,caracol girardot 1230 am country="Colombia" countrycode="CO" codec="MP3"
+https://radio.mipanel.stream:6786/stream.mp3
+#EXTINF:0,viva fm 88.2 villanueva la guajira country="Colombia" countrycode="CO" codec="MP3"
+https://radio25.virtualtronics.com:20049/stream
+#EXTINF:0,LA DESPECHADA STÉREO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-155.zeno.fm/ul8iy0iedlauv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1bDhpeTBpZWRsYXV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiTldHRVZIb19RdWFrSDFRV19mOVp6dyIsImlhdCI6MTc2ODQ1MDE4OCwiZXhwIjoxNzY4NDUwMjQ4fQ.a3drYcU6fZYvIva1aXYe_o23y6KxrnECtqUyiydQrGo
+#EXTINF:0,Refrigerio para el Alma country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ccpylahpmg4uv
+#EXTINF:0,Pedazo de Acordeón country="Colombia" countrycode="CO" codec="MP3"
+http://62.210.38.137:8446/stream?utm_source=chatgpt.com
+#EXTINF:0,ELSYMAR GUACHETA country="Colombia" countrycode="CO" codec="AAC+"
+https://sonic.paulatina.co:10929/stream
+#EXTINF:0,omega stereo 105.0 saagún country="Colombia" countrycode="CO" codec="MP3"
+https://radiohd.streaminghd.co:7369/stream
+#EXTINF:0,Energia 102.5 FM country="Colombia" countrycode="CO" language="Spanish" codec="MP3"
+https://audio1.energia1025.com/radio/8000/stream.mp3
+#EXTINF:0,Radio Chipazaque country="Colombia" countrycode="CO" codec="MP3"
+https://stream-280.surfernetwork.com/ig1twwgxkiavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpZzF0d3dneGtpYXZ2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ6SktzTkc2aFFEV3pyb2MyckgxcFJBIiwiaWF0IjoxNzg1MzYzOTMzLCJleHAiOjE3ODUzNjM5OTN9.02uSH9v7134nJUMwlakUyfZTzQ4hiP-C-652k-7hLA8
+#EXTINF:0,radio nacional el tambo 96.7 fm country="Colombia" countrycode="CO" hls="1" codec="AAC"
+https://streaming.rtvc.gov.co/Radio_Paz_El_Tambo/Paz_El_Tambo.stream/playlist.m3u8
+#EXTINF:0,La x Bogota country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://www.laxmasmusica.com/static/web_dataNormal.mp3
+#EXTINF:0,La Kalle FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/LA_KALLE.mp3
+#EXTINF:0,Q hubo Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/QHUBO_BOGOTA_SC
+#EXTINF:0,104.1 Emisora Comunitaria - La Radio de Todos country="Colombia" countrycode="CO" language="spanish" hls="1" codec="UNKNOWN"
+https://streamyes.alsolnet.com/comunitariafm/live/chunklist_w7037173.m3u8
+#EXTINF:0,Candela Estéreo Cali En Vivo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CANDELA_CALI_SC
+#EXTINF:0,Candela Estéreo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CANDELAESTEREO_SC
+#EXTINF:0,Fuego y Sabor Radio country="Colombia" countrycode="CO" language="espanish" codec="MP3"
+https://radiohd3.streaminghd.co:8090/
+#EXTINF:0,Tropicana (Medellín) 98.9 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/TR_MEDELLINAAC.aac
+#EXTINF:0,Class FM country="Colombia" countrycode="CO" codec="MP3"
+http://stream4.mcvhost.com/classfm
+#EXTINF:0,La Reina country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_BARRANQUILLA_SC
+#EXTINF:0,el gran lobo link alterno country="Colombia" countrycode="CO" codec="MP3"
+https://n0b.radiojar.com/e42v4sbt08nwv
+#EXTINF:0,Ambiente stereo 88.5 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://play8.tikast.com/proxy/ambiente?mp=/stream
+#EXTINF:0,Barranquilla AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/8u9dmttw0ceuv
+#EXTINF:0,Cerinza FM 100.6 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio25.virtualtronics.com/proxy/cerinzafm?mp=/;
+#EXTINF:0,Kalamary - Radio Cultural Online country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/clxflencimitv
+#EXTINF:0,Mega St☆r Colombia country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+http://stream.zeno.fm/h9x7hs6aqs8uv
+#EXTINF:0,Musical Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://sonic.paulatina.co/8156/stream/;
+#EXTINF:0,La Enamorada FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://laenamoradafm.com/live/
+#EXTINF:0,EMISORA TROPICAL DE ORO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/b7tg0hqhnkhvv
+#EXTINF:0,ROCK POP LATINO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/6wna3u3m21zuv
+#EXTINF:0,Pechichon Radio Vallenato country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/1h4etup3cveuv
+#EXTINF:0,Colmundo Radio Bogota country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+http://master.shoutcast.com:8000/colmundo-radio-bogota
+#EXTINF:0,Cacica Stereo (Valledupar) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://sonic.paulatina.co:7062/stream/1/
+#EXTINF:0,Tu 95.5 FM country="Colombia" countrycode="CO" codec="MP3"
+https://stream20.usastreams.com:7094/stream
+#EXTINF:0,Donka Estereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://icy.cloudrad.io/b24a5754
+#EXTINF:0,La Voz de Bogotá country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://tupanel.info:2000/stream/lavozdebogota/stream/1/
+#EXTINF:0,Candela Casanare 94.7 Fm country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://cloudoledgo.com:8026/stream
+#EXTINF:0,Radio Autentica Villavicencio 1080 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radio35.virtualtronics.com:8285/;
+#EXTINF:0,Delfín Stereo 106.3 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://www.rads2.com/radio/8060/radio.mp3
+#EXTINF:0,Radio Vida Nueva (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream10.usastreams.com/8040/stream/1/
+#EXTINF:0,CLÁSICOS REGGAETON 24_7 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/2g1qkn4cbpeuv
+#EXTINF:0,Radio Eco Cali country="Colombia" countrycode="CO" codec="AAC"
+https://stream.zeno.fm/5gdds772w2quv
+#EXTINF:0,La Voz de la Patria Celestial (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://cast5.my-control-panel.com:8478/stream/1/
+#EXTINF:0,Radio Fuente de Vida (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/2utzcgyukm0uv
+#EXTINF:0,BMor Medellín En Vivo 91.9 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streamingmediaradio.live/8086/stream/1/
+#EXTINF:0,Cristianas viejitas Isaías radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-280.surfernetwork.com/x8k74kh1hwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4OGs3NGtoMWh3enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IldsUjdvZnR2UVBLMlp3MTJhaXRhbHciLCJpYXQiOjE3OTA0MzE3NTksImV4cCI6MTc5MDQzMTgxOX0.nLmOZqLdO8ox7LaI_aTa_nQCDvOh2kg7OaMyU2jFUiE
+#EXTINF:0,Popular Stereo FM (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio30.virtualtronics.com/proxy/popularst?mp=/stream
+#EXTINF:0,La Voz de Jesús country="Colombia" countrycode="CO" codec="MP3"
+http://stream-155.zeno.fm/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoialZvdTNBWWdUME9SeGdROXAwZnhJQSIsImlhdCI6MTc2ODQ0MDA2OSwiZXhwIjoxNzY4NDQwMTI5fQ.jxjFavcFFpTNxnas9G3dzfEbwSlKKF67aGJOhlnR_BY
+#EXTINF:0,Vibra Radio country="Colombia" countrycode="CO" codec="MP3"
+https://radio35.virtualtronics.com:20152/;?type=http&nocache=107036
+#EXTINF:0,Radio Emisora HJUT (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiohd2.streaminghd.co:7098/stream
+#EXTINF:0,Animecol Radio country="Colombia" countrycode="CO" language="japanese,spanish" codec="MP3"
+https://stream.zeno.fm/6bfysacxc6quv
+#EXTINF:0,La Sonora 88.1 Sogamoso country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/8126/stream
+#EXTINF:0,La Pachanguera country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radiolatina.info:8772/stream/1/
+#EXTINF:0,La X 96.5 country="Colombia" countrycode="CO" codec="MP3"
+https://tupanel.info/stream/2digitalradioHDsslLIVE040
+#EXTINF:0,Nueva Era Algeciras Sterio 107.8 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://radiohd.streaminghd.co:7154/stream
+#EXTINF:0,Radio Viva Fenix Ipiales (HJB29， 89.1 MHz FM) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/8170/stream
+#EXTINF:0,Armonías del Caquetá 970 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://broadcasting.enlacestic.com/radio/8020/radio.mp3
+#EXTINF:0,La Cariñosa country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/627c1c39637d89088290f64d/live.m3u8
+#EXTINF:0,Guarne Estéreo 88.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://streamingmediaradio.live:8046/stream
+#EXTINF:0,WOR FM Latin Pop country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/4z0tf23wm0hvv
+#EXTINF:0,Dosis Electrónica Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/1zc80p7dyzzuv
+#EXTINF:0,Balboa Stereo 88.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.integracionvirtual.com:8010/live
+#EXTINF:0,Javeriana Estéreo (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radio06.cehis.net:8001/stream
+#EXTINF:0,Ya Radio Barranquilla Online country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://streaming.radiosenlinea.com.ar/9526/stream
+#EXTINF:0,Apartadó Stereo 103.3 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://radiohd.streaminghd.co:7226/live
+#EXTINF:0,Música Tropical... RDC Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-288.surfernetwork.com/4fcavsowcdvvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0ZmNhdnNvd2NkdnZ2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im0tXzltTFpMVEJtNXl5M3JIWUc4a0EiLCJpYXQiOjE3OTAzNjY3MzAsImV4cCI6MTc5MDM2Njc5MH0.xRD3AdkRVJne0bDyWB_IeC4_ICwk3Y6Ssy_akI3ZFqI
+#EXTINF:0,La Troja Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming01.shockmedia.com.ar:8034/stream
+#EXTINF:0,PRECURSOR RADIO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/14zkzvzn7s8uv
+#EXTINF:0,Metrópolis Stereo country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming.radiosenlinea.com.ar:10898/stream
+#EXTINF:0,Playa Blanca Estéreo 97.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream.zeno.fm/txrl9mo5gkbuv
+#EXTINF:0,Ciudad Stereo Tunja 94.7 FM country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/5g2k2a6wd5zuv
+#EXTINF:0,WOR FM Pre Recording Sessions Bogotá country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/x5zfbbtt83ktv
+#EXTINF:0,Univalle Estereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://uv-stereo.univalle.edu.co:8000/envivo.mp3
+#EXTINF:0,Madrigal Stereo (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming.radiosenlinea.com.ar/8096/stream/1/
+#EXTINF:0,Yolombo Estereo country="Colombia" countrycode="CO" language="español colombia" codec="AAC"
+https://a12.asurahosting.com/listen/yolomb%C3%B3_est%C3%A9rep/radio.mp3
+#EXTINF:0,Arauquita Stereo 88.3fm country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://cp.sonicpanel.stream/8266/stream
+#EXTINF:0,Radio El Sol (Barranquilla) country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632cbdb5202d6801a31785b0/live.m3u8
+#EXTINF:0,la que te gusta 100.5 becerril cesar country="Colombia" countrycode="CO" codec="AAC+"
+https://streaming.radiosenlinea.com.ar/9014/stream
+#EXTINF:0,Cayena TV Fundación Magdalena country="Colombia" countrycode="CO" hls="1" codec="AAC"
+https://lbgo.bozztv.com/ssh101/ssh101/cayenaenvivo/playlist.m3u8
+#EXTINF:0,radio nacional ituango 92.3 fm country="Colombia" countrycode="CO" hls="1" codec="AAC"
+https://streaming.rtvc.gov.co/Radio_Paz_Ituango/Paz_Ituango.stream/playlist.m3u8
+#EXTINF:0,Cool-D Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://condor1760.startdedicated.com:8031/live
+#EXTINF:0,Celestial stereo pereira country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://stream2.305stream.com/proxy/client059?mp=/stream
+#EXTINF:0,ALR Jazz Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio30.virtualtronics.com/proxy/abaco?mp=/stream/
+#EXTINF:0,La FM Bogotá country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632c9b23d1dcd7027f32f7fe/live.m3u8
+#EXTINF:0,Olímpica Stereo Pereira country="Colombia" countrycode="CO" language="español colombia" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_PEREIRAAAC.aac?dist=oro_web
+#EXTINF:0,Celestial stereo link alterno country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://stream2.305stream.com:8114/live
+#EXTINF:0,Radio 1 FM (Barranquilla) country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632cbb54ebfe48089b0c504d/live.m3u8
+#EXTINF:0,Buenisima Stereo - Barranquilla country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://centova.hostingelectrica.net/proxy/buenisim?mp=/stream
+#EXTINF:0,Estrella Estéreo (Medellín) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://securestreams3.autopo.st:1404/stream/1/
+#EXTINF:0,Radio Caracol FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO_SC
+#EXTINF:0,Cayena stereo 96.3 Fundación magdalena country="Colombia" countrycode="CO" codec="MP3"
+https://server1.intermediacolombia.com:8112/stream
+#EXTINF:0,Emisora Atlántico (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_BARRANQUILLA_SC
+#EXTINF:0,La FM country="Colombia" countrycode="CO" language="spanish" hls="1" codec="UNKNOWN"
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio/6271a4d5d206c3172f3c9a9c/632c9b23d1dcd7027f32f7fe/chunks.m3u8
+#EXTINF:0,Bésame country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC_SC
+#EXTINF:0,Bésame FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA_SC
+#EXTINF:0,W Radio FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/WRADIO_SC
+#EXTINF:0,Radio Fantástica FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://mdstrm.com/audio/632c9c1cbc02c60329991efa/live.m3u8
+#EXTINF:0,Bésame 90.7 FM Armenia country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_ARMENIAAAC.aac
+#EXTINF:0,la mía stereo 103.4 guamal magdalena country="Colombia" countrycode="CO" codec="AAC"
+https://streaming.radiosenlinea.com.ar/9208//stream
+#EXTINF:0,Rumbera Estéreo (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sc10.conectarhosting.com/proxy/rumberastereo?mp=/stream
+#EXTINF:0,Mixradio En Línea Bogotá country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_BOGOTA_SC
+#EXTINF:0,Candela Estéreo FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://27323.live.streamtheworld.com/CANDELAESTEREO_SC
+#EXTINF:0,Vida country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIDA_BOGOTA_SC
+#EXTINF:0,Radio Bolivariana FM (HJA94， 92.4 MHz FM， Medellín) Universidad Pontificia Bolivariana country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://streaming.radiobolivarianavirtual.com:7630/
+#EXTINF:0,Radio Olímpica (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BARRANQUILLA_SC
+#EXTINF:0,Radio Olímpica country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTA_SC
+#EXTINF:0,Boyaca Radio Balada Pop country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://impactodigitalcol.com:8010/stream/1/
+#EXTINF:0,Andina Stereo 95.1 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://impactodigitalcol.com/8018/stream
+#EXTINF:0,la Voz del Tao 6 country="Colombia" countrycode="CO" language="español internacional" codec="MP3"
+http://mediacp15.rootservers.co:18136/stream
+#EXTINF:0,Bacatá Stereo 94.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radio25.virtualtronics.com:8356/;
+#EXTINF:0,Celeste Estéreo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://play8.tikast.com/proxy/celeste?mp=/stream
+#EXTINF:0,Radio Tango country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/uxxf2xaxdzzuv
+#EXTINF:0,RADIO PALMIRA 1050 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/3e6q693tnd0uv
+#EXTINF:0,Coral FM Stereo 107.4 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/9ouribnm9cjvv
+#EXTINF:0,LA VOZ DE LA LIBERACION IBAGUÉ country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/2wyefrmuruhvv
+#EXTINF:0,Cerro Azul Stereo 107.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radiolatina.info:9025/;
+#EXTINF:0,The Beatles Radio country="Colombia" countrycode="CO" language="espaňol" codec="MP3"
+http://stream.zenolive.com/g91u6ddb86duv
+#EXTINF:0,Africa All Stars country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/udhh2v1itqxtv
+#EXTINF:0,Banana Stereo 88.5 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/3r0rnyasc72vv
+#EXTINF:0,La Exitosa Medellin 89.5 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/h5u3b6unxk8uv
+#EXTINF:0,Radio Santa Barbara 1310 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/2a68q1cr0c9uv
+#EXTINF:0,Angelópolis Stereo 107.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-152.zeno.fm/8k5715rkh5zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4azU3MTVya2g1enV2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoicnZURzRDbThSRkN3OEt1Uld4VTRVQSIsImlhdCI6MTc2ODQ2NDYzMCwiZXhwIjoxNzY4NDY0NjkwfQ.7MIjSwbBGcddgj4whbXOTP6c9yg1tMNVkf_F89abh4s
+#EXTINF:0,Café Estéreo 92.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/vwiypsezvanvv
+#EXTINF:0,PASION CRISTIANA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ff5at146ctzuv
+#EXTINF:0,Bohemia RAVEL country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/qypbs4hv9p2tv
+#EXTINF:0,ACORD ANTIOQUIA RADIO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio25.virtualtronics.com:20061/;
+#EXTINF:0,EMISORA FARALLONES DIGITAL FM STEREO 95.4 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radio45.virtualtronics.com:8112/;
+#EXTINF:0,Radio Laodicea country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/thpvjfgwiuquv
+#EXTINF:0,Emisora nueva época country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://stream-152.zeno.fm/c1knbfegny8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjMWtuYmZlZ255OHV2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoicEI0QVdyUldSVnVxQ2k5T1hMUkdHUSIsImlhdCI6MTc2ODQ1MDk4MywiZXhwIjoxNzY4NDUxMDQzfQ.wJR99gAaiNhV6dvwkWIC8RCnRb4y7CPqnru2zKRV77c
+#EXTINF:0,Cascada Stereo 107.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://play8.tikast.com/proxy/cascada?mp=/stream
+#EXTINF:0,Canela Estereo 99.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://sv2.globalhostlive.com/proxy/canela/stream
+#EXTINF:0,La Sonora 100.6 Valle de Tenza country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/8088/stream
+#EXTINF:0,Cacica Stereo 89.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://sonic.paulatina.co:7062/;
+#EXTINF:0,Colombia Crossover country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio35.virtualtronics.com/proxy/colombiacrossover?mp=/;
+#EXTINF:0,Calidad Stereo 100.6 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/7070/stream.mp3/live
+#EXTINF:0,Colombia Pop Rock country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://play10.tikast.com/proxy/colpoprock?mp=/stream
+#EXTINF:0,LA CLÁSICA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-284.surfernetwork.com/vbp236a2qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2YnAyMzZhMnF6enV2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlUcXJuVExMU3FXWFBsMXM0TTRCTnciLCJpYXQiOjE3OTAzNjkxMjMsImV4cCI6MTc5MDM2OTE4M30.tyS3sqXcGHDg9qTxzxRZj4R5bLeVcvq-svFvjjHgO5s
+#EXTINF:0,Colombia Urbana country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://play10.tikast.com/proxy/colurbana?mp=/stream
+#EXTINF:0,Radio Auténtica Cali 660 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://play10.tikast.com:20113/stream
+#EXTINF:0,La voz de mi tierrita 94.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiohd4.streaminghd.co:8040/stream
+#EXTINF:0,Emisora Nueva Época 1200 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/c1knbfegny8uv
+#EXTINF:0,Brisa FM 93.1 country="Colombia" countrycode="CO" codec="MP3"
+https://radio25.virtualtronics.com:20057/;
+#EXTINF:0,RADIO INFORMATIVA DE COLOMBIA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/uhaugz8qk3rtv
+#EXTINF:0,La Voz Del Cañaguate 860 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/7278/stream/;
+#EXTINF:0,Radio Rock Colombia country="Colombia" countrycode="CO" language="english,spanish" codec="AAC"
+https://stream-164.zeno.fm/cbw0z9hzy68uv
+#EXTINF:0,La Max Vallenata country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/nbcpokz3q3wvv
+#EXTINF:0,Power Online country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/s41r4my8uwzuv
+#EXTINF:0,RADIO POLICÍA NACIONAL" "106.0 FM (CARTAGENA) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/7uec7b5ukm0uv
+#EXTINF:0,Eco Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://149.56.22.27:8022/stream
+#EXTINF:0,HuilaGeek Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-50.zeno.fm/8smiwwvtfxxvv?zs=NsXtZkTESOS8WG3fMfF0hQ
+#EXTINF:0,Mi%Vallenatísima country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streaming.radiosenlinea.com.ar:10865/stream
+#EXTINF:0,Pereira Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/anv472sq0wzuv?1745577773388
+#EXTINF:0,elbaulsalsero country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/tpsecnamx4zuv
+#EXTINF:0,Frecuencia Bolivariana 1160 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/9326/stream
+#EXTINF:0,Cactus FM Tunja country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/frz47rqv4f0uv
+#EXTINF:0,La Voz del Cinaruco 1050 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/7438/stream/
+#EXTINF:0,Himnos Cristianos del ayer (Radio) country="Colombia" countrycode="CO" language="español - latinoamerica" codec="MP3"
+https://stream.zeno.fm/vkancadp2v8uv
+#EXTINF:0,La Super Estación Online country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-286.surfernetwork.com/udaw685yezzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZGF3Njg1eWV6enV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InFfT0FKN1FhUjR5QmQ3bHJlZXJ1Y3ciLCJpYXQiOjE3OTA4NjQ0NjQsImV4cCI6MTc5MDg2NDUyNH0.k_vcmdSVLBEQ0ZTyVzkCwwtQ7-XpxVjwnewFC_Dw8_Y
+#EXTINF:0,Inci Radio country="Colombia" countrycode="CO" codec="MP3"
+https://radiolatina.live/8038/stream
+#EXTINF:0,Edward Ortega Radio - Mas + Popular country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://cloud11.vsgtech.co/proxy/maspopular/stream
+#EXTINF:0,Tropicalisima FM Tunja country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/vp6ab0schg8uv
+#EXTINF:0,Improvisando Radio country="Colombia" countrycode="CO" codec="MP3"
+https://radio25.virtualtronics.com/proxy/improvisandoradio?mp=/stream
+#EXTINF:0,Radio Auténtica Bogotá 540 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info:10835/;
+#EXTINF:0,mix 100.5 montería country="Colombia" countrycode="CO" codec="MP3"
+https://radio25.virtualtronics.com/proxy/emisoramix?mp=/stream
+#EXTINF:0,Radiónica Bogotá country="Colombia" countrycode="CO" language="spanish" hls="1" codec="AAC"
+https://streaming.rtvc.gov.co/Radio_Radionica/Radionica.stream/playlist.m3u8
+#EXTINF:0,Radio Recuerdos 1230 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio35.virtualtronics.com/proxy/radiorecuerdos?mp=/;
+#EXTINF:0,Cartago Stereo 89.0 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radio40.virtualtronics.com:8584/;
+#EXTINF:0,La Jefa 1300 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/7046/stream
+#EXTINF:0,Verdades Eternas Radio country="Colombia" countrycode="CO" codec="MP3"
+https://live.voltajedigital.com/listen/verdades_eternas_radio/radio.mp3
+#EXTINF:0,Su Presencia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://supresenciaradio.out.airtime.pro:8000/supresenciaradio_a
+#EXTINF:0,Parranda Vallenata country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/yvkdptxuo5ivv
+#EXTINF:0,Alfa y Omega. country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ebsnme8phdovv
+#EXTINF:0,Radio tropical cristiano country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/vwqjwmcm8cfuv
+#EXTINF:0,Radio Chipazaque Tunja country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/9k31xz9004zuv
+#EXTINF:0,Impacto Stereo 98.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ezes9wd0ag8uv
+#EXTINF:0,Techno Record FM Tunja country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/r3d2u9pu87zuv
+#EXTINF:0,sasagordaradio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/s4s85axxaseuv
+#EXTINF:0,WOR FM Love Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/3zmse170p48uv
+#EXTINF:0,FIESTA ESTEREO DIGITAL country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/exccakv632quv
+#EXTINF:0,Fuego y Sabor Radio Online country="Colombia" countrycode="CO" language="castellano. español" codec="AAC"
+https://stream.zeno.fm/zjufeg9fhgptv
+#EXTINF:0,Radio INEM Popayán country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-179.zeno.fm/wmpttle6ysmtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3bXB0dGxlNnlzbXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiZllFNkZGb2dUb1dQQmxrRU1tUzA4dyIsImlhdCI6MTc2ODQ2MTY4MywiZXhwIjoxNzY4NDYxNzQzfQ.jryHqutKPGpmVRSFm1O1GT_KbWQWtOOLgdB56yGGe3Q
+#EXTINF:0,Ambientarte Radio country="Colombia" countrycode="CO" codec="MP3"
+https://radio35.virtualtronics.com:20116/stream
+#EXTINF:0,Radio Meridiano 70 1170 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://mediacp15.rootservers.co/stream/8018
+#EXTINF:0,Global Estéreo 96.8 FM La Plata， Huila country="Colombia" countrycode="CO" codec="MP3"
+http://radiolatina.info/9840/stream
+#EXTINF:0,Caribe Rumba country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/gq47fz6ewg0uv
+#EXTINF:0,Radio Universidad Nacional country="Colombia" countrycode="CO" language="Spanish" codec="MP3"
+https://radio.unal.edu.co/streaming/bogota/stream.mp3
+#EXTINF:0,Radio Cristiano Bíblico country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-283.surfernetwork.com/jth8it4lbfmuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJqdGg4aXQ0bGJmbXV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImQ4RkVMWlNLUV9HSEVtanZQejFrYVEiLCJpYXQiOjE3OTAzNjE5NzgsImV4cCI6MTc5MDM2MjAzOH0.bzLwb40EhHjUnECc_gC4XDxFYWzlTaiH9xyG911KQ5c
+#EXTINF:0,FIESTA ESTEREO VALLENATA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/c9bc24nmp3quv
+#EXTINF:0,Angular Stereo 97.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://colombiawebs.com.co/proxy/juanpabl/stream
+#EXTINF:0,Diciembre Radio Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/8mklmefaucjuv
+#EXTINF:0,Radio Viva Fenix Ipiales (HJNM， 1220 kHz AM) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/8172/stream
+#EXTINF:0,Conectando Estéreo 91.5 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://cloudstream2036.conectarhosting.com/8200/stream
+#EXTINF:0,Colmundo Radio 1040 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streaming.shoutcast.com/colmundo-radio-bogota
+#EXTINF:0,mas radio pb country="Colombia" countrycode="CO" codec="MP3"
+https://radiolatina.info/8076/stream
+#EXTINF:0,Estrella Estéreo (HJTD 104.3 MHz， La Estrella/Medellín， Antioquia) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://68.233.236.92:8006/;
+#EXTINF:0,Betuliana Stereo 107.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/u1rp10yuis1vv
+#EXTINF:0,Radio Planeta Cali country="Colombia" countrycode="CO" codec="AAC"
+https://sp4.colombiatelecom.com.co/8098/stream
+#EXTINF:0,Radio María Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://dreamsiteradiocp.com:8076/
+#EXTINF:0,Fiesta Stereo 88.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streaming.radiosenlinea.com.ar/8800/stream
+#EXTINF:0,LA SALSERA RADIO country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming01.shockmedia.com.ar/8912/stream
+#EXTINF:0,Ecos Prensa Radio La Calera Cundinamarca country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/a8fgubmrv98uv
+#EXTINF:0,auténtica radio 97.1 el copey cesar country="Colombia" countrycode="CO" codec="MP3"
+https://radio35.virtualtronics.com/proxy/autenticaradio?mp=/stream
+#EXTINF:0,((La Reina Putumayo 106.3 Fm)) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio25.virtualtronics.com/proxy/reinaputumayo?mp=/stream
+#EXTINF:0,Omega Digital Sterio Hispania 107.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/bb7ctrzeyy8uv
+#EXTINF:0,angrybabyarm.com country="Colombia" countrycode="CO" codec="MP3"
+https://cast.angrybabyarm.com:8000/stream
+#EXTINF:0,energía 103.7 country="Colombia" countrycode="CO" codec="AAC"
+https://radiostreamcolombia.albpo.com:8070/radio.mp3
+#EXTINF:0,Radio Capital 1250 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radiolatina.info/9322/;
+#EXTINF:0,Buturama Stereo 101.7 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://tupanel.info:2000/stream/ButuramaStereo
+#EXTINF:0,Cisneros Stereo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://server2.ejeserver.com:8430/live
+#EXTINF:0,la cordobesa 96.0 saagún country="Colombia" countrycode="CO" codec="MP3"
+https://radiohd4.streaminghd.co:8187/stream
+#EXTINF:0,La Ciento 7 Digital - FM 107.8 country="Colombia" countrycode="CO" codec="MP3"
+https://radiohd.streaminghd.co:7190/live
+#EXTINF:0,Briceño Stereo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streamingmediaradio.live/8026/stream
+#EXTINF:0,Alegría y Gozo Radio Católica country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://server2.ejeserver.com:8890/stream
+#EXTINF:0,Mi Ruta Mi Musica Retro country="Colombia" countrycode="CO" language="english,spanish" codec="AAC"
+http://stream.zeno.fm/whvx8sy8hv8uv
+#EXTINF:0,HuilaGeek Radop country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/8smiwwvtfxxvv
+#EXTINF:0,La Voz del Rio Grande 910 AM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://tupanel.info:8410/stream
+#EXTINF:0,Fiesta 106.2 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://server1.intermediacolombia.com:8006/stream
+#EXTINF:0,HJMO - La FM Bogotá 94.9 FM country="Colombia" countrycode="CO" language="español colombia" codec="AAC"
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/632c9b23d1dcd7027f32f7fe?aid=6271a4d5d206c3172f3c9a9c&pid=sR66otPFYVH3COaPvQsDYgj4TC1khK3P&sid=rd3blGfLcEBmEeiXR7YfQyOM0r0dWIfi&uid=pNLRZjrYOCf71dkLTshHFJVkLOYHJzUY&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1768543304362&ot=Z9sYngzRnYabwKpTcjO1Vg&proto=https&pz=us&cP=128000&awCollectionId=6271a4d5d206c3172f3c9a9c&aw_0_1st.playerId=demo-rcn-app-web&liveId=632c9b23d1dcd7027f32f7fe&propertyName=demo-rcn-app-web&listenerId=pNLRZjrYOCf71dkLTshHFJVkLOYHJzUY
+#EXTINF:0,Romántica Stereo 88.1 FM Pasto country="Colombia" countrycode="CO" codec="MP3"
+http://radiolatina.info:7096/stream?type=http&nocache=24848
+#EXTINF:0,mix 103.0 cereté country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/x3sxe2nv0p8uv
+#EXTINF:0,Durisima Radio Online country="Colombia" countrycode="CO" language="español internacional,spanish" codec="MP3"
+http://stream.laut.fm/durisimaradio
+#EXTINF:0,EBENEZER STEREO country="Colombia" countrycode="CO" codec="MP3"
+http://s30.myradiostream.com:32622/listen.mp3
+#EXTINF:0,Son Latino Medellín country="Colombia" countrycode="CO" language="español mexico" codec="MP3"
+https://sonlatinomedellin.com/envivo
+#EXTINF:0,Estrella FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://radiolatina.info:7084/;
+#EXTINF:0,Paisa Estereo country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://radiolatina.info:7094/
+#EXTINF:0,BACANA 93.3 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream.zeno.fm/z3c6nhq2bjkvv
+#EXTINF:0,Pingüino Estéreo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://radiolatina.info:9750/
+#EXTINF:0,Exitosa Stereo 107.8 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/zx3zzt5vvjdtv
+#EXTINF:0,Ebenezer stereo 88.2 la Paz Cesar country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://sonic.paulatina.co/7128/stream
+#EXTINF:0,Vilmar Stereo country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/pfrwo2fzcbktv?zt=
+#EXTINF:0,Aro Radio country="Colombia" countrycode="CO" language="espaňol" codec="MP3"
+http://62.210.38.137:8132/stream
+#EXTINF:0,Madrigal Stereo 881 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streaming.radiosenlinea.com.ar/8096/stream
+#EXTINF:0,Espiritu Rock country="Colombia" countrycode="CO" language="english,spanish" codec="AAC"
+https://centova92.instainternet.com/proxy/santiago/stream
+#EXTINF:0,Salsa Magistral country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://cloud8.vsgtech.co/8004/stream
+#EXTINF:0,BELEN STEREO 95.3 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://server2.ejeserver.com:9976/stream
+#EXTINF:0,Salmistas Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://servers58.com/proxy/salmista?mp=/stream
+#EXTINF:0,Fanática Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream-179.surfernetwork.com/virlugnz0nmvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2aXJsdWduejBubXZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9WV18zZ0dTUXFhMVY3WVppcjVRTWciLCJpYXQiOjE3OTA4MzMxNTAsImV4cCI6MTc5MDgzMzIxMH0.xzzZ2geaQoODP6SVDNzIa5pcRHLXFvUc_i9XE6RxL7U
+#EXTINF:0,PENTECOSTES ESTEREO country="Colombia" countrycode="CO" language="inglés/portugués/español" codec="MP3"
+https://stream.zeno.fm/7hmh4gwy9gltv
+#EXTINF:0,colvalencia radio 97.7 country="Colombia" countrycode="CO" codec="MP3"
+https://radiohd.streaminghd.co:7763/stream
+#EXTINF:0,King country="Colombia" countrycode="CO" language="español - latinoamerica" codec="MP3"
+https://acortar.link/RadioNezuxKingMoralesPermanent
+#EXTINF:0,Vida 890 a.m. crvradio country="Colombia" countrycode="CO" language="Spanish" codec="MP3"
+https://26283.live.streamtheworld.com/VIDA_BOGOTA_SC
+#EXTINF:0,Toca Stereo 105.3 fm country="Colombia" countrycode="CO" codec="AAC+"
+https://colombiawebs.com.co/proxy/tocaestereo/stream/1/
+#EXTINF:0,Radio 1040 (1040 AM) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://streamming.dobitsoluciones.com:7036/live
+#EXTINF:0,YEIKON.DEMONIO country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/60nboncgcmavv
+#EXTINF:0,Impacto Radio country="Colombia" countrycode="CO" codec="MP3"
+https://radiolatina.info/8080/stream
+#EXTINF:0,DiscoRumba 95.4 FM country="Colombia" countrycode="CO" language="espaňol" codec="MP3"
+https://virtual1.emisorasvirtuales.com:8050/live
+#EXTINF:0,Frecuencia Arena country="Colombia" countrycode="CO" language="español colombia,spanish" codec="AAC+"
+http://88.198.9.174:8854/stream?icy=https
+#EXTINF:0,Bésame 91.7 FM Manizales country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MANIZALESAAC.aac
+#EXTINF:0,Contando Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.integracionvirtual.com/proxy/contando?mp=/stream
+#EXTINF:0,Emisora Fusaonline country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://stream-158.zeno.fm/mupcgbmwqhruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdXBjZ2Jtd3FocnV2IiwiaG9zdCI6InN0cmVhbS0xNTguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilh5S18xSzJ2UzFpTVc2Y20xOFJhUkEiLCJpYXQiOjE3MTkzNzA2NzksImV4cCI6MTcxOTM3MDczOX0.82He79g1M6eBCgS8v75g0wNahk5HjZLRt3qPPE2Vkx8
+#EXTINF:0,LOS40 Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIA.mp3
+#EXTINF:0,Diciebre Stereo country="Colombia" countrycode="CO" codec="AAC"
+https://c23.radioboss.fm:8195/stream
+#EXTINF:0,Ecos 1360 Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://conectadosmultimedia.com.co/proxy/ecos/stream
+#EXTINF:0,buenísima radio tv country="Colombia" countrycode="CO" codec="AAC"
+https://radiohd.streaminghd.co:7319/stream
+#EXTINF:0,Bésame 106.9 FM Popayán country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_POPAYANAAC.aac
+#EXTINF:0,La Voz Del Caribe country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://streaming.radiosenlinea.com.ar:10886/stream
+#EXTINF:0,fiesta stereo 107.7 fm Barrancas country="Colombia" countrycode="CO" language="español colombia" codec="AAC+"
+https://streaming.radiosenlinea.com.ar/8744/stream
+#EXTINF:0,Cerro murillo stereo country="Colombia" countrycode="CO" codec="AAC+"
+https://sonic.paulatina.co/8048/stream
+#EXTINF:0,Mix Radio Barranquilla country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_BARRANQUILLAAAC.aac
+#EXTINF:0,La FM plus country="Colombia" countrycode="CO" codec="AAC"
+https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/627c1c39637d89088290f64d
+#EXTINF:0,WRadio Colombia country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://27403.live.streamtheworld.com/WRADIOAAC.aac?csegid=2000&dist=wradio_co-web-playperm-live_str_play&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=a073ee70-7fed-4b4c-80d2-7a4d57fe52f6
+#EXTINF:0,Voz de la capilla country="Colombia" countrycode="CO" codec="MP3"
+https://sonic.paulatina.co/7446/stream
+#EXTINF:0,La FM- Barranquilla country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://cl-a3-p-e-av11-audio.cdn.mdstrm.com/live-audio-aw/632cbdb5202d6801a31785b0
+#EXTINF:0,UN Radio Bogotá country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://radio.unal.edu.co/streaming/bogota/
+#EXTINF:0,La 1070 de Radio Santa Fe (Q'Hubo Radio， HJCG， 1070 kHz， Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+http://27413.live.streamtheworld.com/QHUBO_BOGOTAAAC_SC
+#EXTINF:0,UdeC Radio country="Colombia" countrycode="CO" codec="AAC+"
+http://190.242.62.236:8000/;
+#EXTINF:0,Radio Uno (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://mdstrm.com/audio/632cbb54ebfe48089b0c504d/icecast.audio
+#EXTINF:0,El Sol (Barranquilla) country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://mdstrm.com/audio/632cbdb5202d6801a31785b0/icecast.audio
+#EXTINF:0,Aires De Timbio FM 88.9 "La Gente con la Radio" country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.integracionvirtual.com/proxy/airesdetimbio?mp=/stream
+#EXTINF:0,BB Radio Rock country="Colombia" countrycode="CO" codec="MP3"
+http://streambbr.ir-media-tec.com/rock/mp3-128
+#EXTINF:0,Constellations Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://usa19.fastcast4u.com:6640/live
+#EXTINF:0,TAME FM STEREO 88.3 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/yxhbza3fndpuv
+#EXTINF:0,Creativa Stereo 88.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ysktfqbbx58uv
+#EXTINF:0,La Sonora 89.6 Márquez country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://sonic.paulatina.co/8128/stream
+#EXTINF:0,Ondas de Ibagué 1470 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/3cng9cx5eeruv
+#EXTINF:0,Verdad y Vida Radio 100.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/vvon5xkmvhwvv
+#EXTINF:0,CANUTAL ESTEREO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ajgwsujd9eatv
+#EXTINF:0,PaseitoRadio country="Colombia" countrycode="CO" language="español mexico" codec="MP3"
+https://stream.zeno.fm/pdtq1ksbcnruv
+#EXTINF:0,Oyente Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://server2.ejeserver.com:8364/stream
+#EXTINF:0,CIELO CARTAGENA 103.0 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/v2pspfgm54zuv
+#EXTINF:0,Cerros Estéreo 107.4 Fm country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-285.surfernetwork.com/m543v7sds2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtNTQzdjdzZHMyenV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNwVnNzOXlfVGQ2NXdXQlhxYW9OM3ciLCJpYXQiOjE3OTA4NzUzMDUsImV4cCI6MTc5MDg3NTM2NX0.xbP32RWQD3Qng384OPAlgRvpWp_W0SFwRVDsPf0qquM
+#EXTINF:0,SupaJamz Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://usa19.fastcast4u.com:6210/live
+#EXTINF:0,Santa Barbara Stereo 106.6 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://sonic.paulatina.co/7376/;
+#EXTINF:0,Cooservicios Stereo Tunja country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/27g88q2snd0uv
+#EXTINF:0,Walkman Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://colombiawebs.com.co/proxy/walkmanradio?mp=/stream
+#EXTINF:0,Ctb stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/r4t5dkavfzzuv
+#EXTINF:0,La Sonora 100.6 Samacá country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://sonic.paulatina.co/8122/stream
+#EXTINF:0,La Voz De Amagá 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream-289.surfernetwork.com/b7g2zzskh5zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiN2cyenpza2g1enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjJWNldyOVpfVDl5UVM4WV91NkhGX2ciLCJpYXQiOjE3OTA3ODAzOTAsImV4cCI6MTc5MDc4MDQ1MH0.xfTLJDbJkA9ka4B4btj04ZnLEaljzKL3C2Gqp4CNj8U
+#EXTINF:0,WOR FM Dance Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/650pdt7z24zuv
+#EXTINF:0,Worproducer Radio Bogotá country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/d8mxhnset7zuv
+#EXTINF:0,La voz del Norte 1040 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://play10.tikast.com:20021/stream
+#EXTINF:0,la triple a 97.2 fm country="Colombia" countrycode="CO" codec="MP3"
+https://play14.tikast.com:22079/;?_=1776090282498
+#EXTINF:0,Tres Fronteras FM 96.3 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://play8.tikast.com/proxy/frontera?mp=/stream
+#EXTINF:0,Sabor Boricua Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://usa19.fastcast4u.com:6170/live
+#EXTINF:0,RCS. Cartagena Stereo country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+http://stream.zeno.fm/get7vdy9dchvv
+#EXTINF:0,Rosareña stereo 93.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-285.surfernetwork.com/74w6xdg9wf9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NHc2eGRnOXdmOXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9CWU1aWDlXU0VhYXk1NDBtNnlzd2ciLCJpYXQiOjE3OTA4MTkzNDUsImV4cCI6MTc5MDgxOTQwNX0.FyyrJJ2N9P2zhYErU8q1zXpaiYihVkM4OITKfQgo9OU
+#EXTINF:0,Champeta Cartagena Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/2rdvb6tuwchvv
+#EXTINF:0,Wilos Stereo Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream-286.surfernetwork.com/acbe04shgf9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhY2JlMDRzaGdmOXV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikx4WXZ6RjluUk1Dck94dWRZbGJMRkEiLCJpYXQiOjE3OTA4MTY1MjAsImV4cCI6MTc5MDgxNjU4MH0.xeqEiW1qwCfdsrxzS1cz-mHJ3hL9CpPA5ee9_ZnsmNQ
+#EXTINF:0,WOR FM Retro Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream-282.surfernetwork.com/9r2umrrt97zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cjJ1bXJydDk3enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjRjVnk1d0tJUWZtemZJSEJFUG5rb1EiLCJpYXQiOjE3OTA4MzM2MzAsImV4cCI6MTc5MDgzMzY5MH0.XQbJGuaX5RODcCGlLl6EOtRldLlr7bGkSZvice0J-e0
+#EXTINF:0,campo serrano radio 96.7 aguachica country="Colombia" countrycode="CO" codec="MP3"
+https://virtual5.emisorasvirtuales.com:8150/live
+#EXTINF:0,La Sonora 89.1 Tunja country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://sonic.paulatina.co/7068/stream
+#EXTINF:0,WOR FM Tunja Rock y Pop country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/5mss6vk214zuv
+#EXTINF:0,La Radio Estación ZaS Radio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream-176.surfernetwork.com/axxxe1rs2nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJheHh4ZTFyczJuaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImhJOTB1VU4yUVZDSDhzN1JhOHFfeXciLCJpYXQiOjE3OTA0NDE1ODEsImV4cCI6MTc5MDQ0MTY0MX0.VGYYCyUp-VErcI8fHxa4TDJJDOJ3eDPNG722f0IVn_c
+#EXTINF:0,R2 Audiovisual - Radio Tunja country="Colombia" countrycode="CO" codec="MP3"
+https://stream-280.surfernetwork.com/bufaptza04zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJidWZhcHR6YTA0enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhXc2hiTnRyU3dPQkJXR1YxWUg4T0EiLCJpYXQiOjE3OTA3OTQ5NjAsImV4cCI6MTc5MDc5NTAyMH0.UwzBqS8zTTiMrjg9FQA5e6NRkJPIITNyB5q68PAVzvo
+#EXTINF:0,Corazón1220 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zeno.fm/ahn5c8k56wquv
+#EXTINF:0,ORIENTAL STEREO 105.6 FM (Santo Tomas) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.zenolive.com/4fp466sp46duv
+#EXTINF:0,Violeta Stereo Casanare 89.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://stream.zeno.fm/qtlh7auu9m7uv
+#EXTINF:0,WOR FM Croosover Bogota country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/um30vzk214zuv
+#EXTINF:0,Radio Voces del Pacífico (106.6 FM) country="Colombia" countrycode="CO" codec="MP3"
+https://virtualtronics.net/proxy/pacifico?mp=/stream
+#EXTINF:0,Radio María (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://dreamsiteradiocp2.com/proxy/rmcolombia2?mp=/stream/1/
+#EXTINF:0,la cordobesa 96.0 link alterno country="Colombia" countrycode="CO" codec="MP3"
+http://192.99.169.136:8187/stream
+#EXTINF:0,Universal Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/zs01y0bv1reuv
+#EXTINF:0,radio uno Valledupar 100.7 country="Colombia" countrycode="CO" hls="1" codec="AAC"
+https://mdstrm.com/audio/69ca82282eb98b3410aad7d9/live.m3u8?_=1776720627418&dnt=true&player=6865fe1cb8f25d7257c85a93&uid=sNRVJu8ra1Gtv4rEC8P5XdCTw0wbYabl&sid=dd5rvfetTioiExm3wtnq14E34J2E5Vvt&pid=TB8KYyUNUNbY0HDFw2bgBYVdjFJ2Xljb&an=player-audio-ott-rcn&at=web-app&av=v1.0.62&sc=0&ref=www.rcnradio.com&res=1920x1080&CMCD=cid%3D%2269ca82282eb98b3410aad7d9%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22TB8KYyUNUNbY0HDFw2bgBYVdjFJ2Xljb%22%2Csu
+#EXTINF:0,WOR FM Bogotá ZM country="Colombia" countrycode="CO" codec="MP3"
+http://stream-281.surfernetwork.com/zksuzty7z4zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6a3N1enR5N3o0enV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IktOVDZoakdTUjBhLU13anZfWXUwMFEiLCJpYXQiOjE3OTA4MjQxODMsImV4cCI6MTc5MDgyNDI0M30.T6POeeifFJFGkGSNUW6Srq9364eZxSLkg3H4kgOOnCA
+#EXTINF:0,m radio 106.3 corozal country="Colombia" countrycode="CO" codec="MP3"
+https://s1.free-shoutcast.com/stream/18188/
+#EXTINF:0,Aviva2 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://stream.avivamientoradio.net/radio/8000/radio.mp3
+#EXTINF:0,yumbo estereo country="Colombia" countrycode="CO" language="español colombia" codec="AAC+"
+http://209.126.119.28:8303/stream?type=http&nocache=4
+#EXTINF:0,Toque Latino country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+https://radiohd.streaminghd.co:7077/stream
+#EXTINF:0,Calentura stereo country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://emisorasdigitales2.com/8174/stream
+#EXTINF:0,Caribe Sports Radio country="Colombia" countrycode="CO" codec="MP3"
+https://play14.tikast.com:22048/
+#EXTINF:0,PUERTO ESTEREO 98.4 FM country="Colombia" countrycode="CO" codec="AAC"
+https://radiohd.streaminghd.co:7286/stream
+#EXTINF:0,POPAYAN FM 105.1 country="Colombia" countrycode="CO" language="español colombia" codec="AAC"
+http://148.72.152.176:8018/stream
+#EXTINF:0,Bolche radio country="Colombia" countrycode="CO" codec="MP3"
+http://stream.zeno.fm/hn61akk9up8uv
+#EXTINF:0,RADIO MARIA COLOMBIA - 128 kbit/s country="Colombia" countrycode="CO"
+http://dreamsiteradiocp2.com:8100/stream/1/
+#EXTINF:0,Claridad Stereo Cali radio country="Colombia" countrycode="CO"
+https://cloud9.vsgtech.co/8032/stream
+#EXTINF:0,Radio Freestyle Cali country="Colombia" countrycode="CO"
+http://163.172.77.142:8552/stream
+#EXTINF:0,Majuy Stereo country="Colombia" countrycode="CO" codec="MP3"
+https://yesfm.vip:8010/laquemegusta.mp3/stream
+#EXTINF:0,Cafe Stereo 96.7 FM country="Colombia" countrycode="CO" language="spanish" codec="OGG"
+https://stremo.decibeles.net:8443/CafeStereo
+#EXTINF:0,Electro Colombia Radio - 128 kbit/s country="Colombia" countrycode="CO"
+http://servers58.com:9340/autodj
+#EXTINF:0,la voz de marquezote 103.9 la jagua del pilar country="Colombia" countrycode="CO" codec="AAC+"
+https://streaming.radiosenlinea.com.ar/8016/stream
+#EXTINF:0,latina stereo 107.1 cicuco bolivar country="Colombia" countrycode="CO" codec="MP3"
+https://stream.zeno.fm/2y8ebb4x6hhvv
+#EXTINF:0,Radioclick Colombia country="Colombia" countrycode="CO"
+http://163.172.198.16:8756/
+#EXTINF:0,Radio Autentica Cali - 64 kbit/s country="Colombia" countrycode="CO"
+http://163.172.198.16:8068/stream/1/
+#EXTINF:0,UNIMINUTO Radio Bogotá country="Colombia" countrycode="CO"
+http://uniminutoradiobogota.out.airtime.pro:8000/uniminutoradiobogota_b
+#EXTINF:0,Aires de Colombia fm country="Colombia" countrycode="CO" codec="MP3"
+https://radio.milivingradio.com/listen/aires_colombia/radio.mp3
+#EXTINF:0,La Isla 89.5 Fm country="Colombia" countrycode="CO" codec="AAC"
+https://radiohd.streaminghd.co:7238/stream?1708935217
+#EXTINF:0,Radio Bolivariana AM 1110 kHz country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+https://streaming.codigoe-marketing.co:8620/test.mp3
+#EXTINF:0,La FM Plus Medellín country="Colombia" countrycode="CO"
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d?
+#EXTINF:0,radioparallevar country="Colombia" countrycode="CO" codec="AAC+"
+https://laradio.stream/proxy/rumbafm/stream
+#EXTINF:0,Radio Uno Cali country="Colombia" countrycode="CO"
+https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/632cb505a057b90249b9dcc8?
+#EXTINF:0,La Voz del Tao 5 country="Colombia" countrycode="CO" language="español mexico" codec="MP3"
+http://mediacp15.rootservers.co:18070/stream
+#EXTINF:0,Radio Uno Medellín country="Colombia" countrycode="CO"
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/632cb505a057b90249b9dcc8?
+#EXTINF:0,Mad Radio - Bogotá country="Colombia" countrycode="CO"
+https://c25.radioboss.fm/stream/171

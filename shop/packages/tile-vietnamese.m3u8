@@ -1,0 +1,144 @@
+#EXTM3U
+# PACK: 越南语电台包
+#EXTINF:0,Chillax FM country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+https://streams.chillaxfm.lv/chillaxfm
+#EXTINF:0,VOV Giao thông Hà Nội country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+https://play.vovgiaothong.vn/live/gthn/playlist.m3u8
+#EXTINF:0,Megapolis Fm country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="MP3"
+https://megapolisfm.md:8443/886
+#EXTINF:0,Star Fm country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://starfm.live.advailo.com/audio/mp3/icecast.audio
+#EXTINF:0,VOV1 country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="AAC"
+https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
+#EXTINF:0,Radio Maharani country="India" countrycode="IN" language="haryanvi,hindi,punjabi" codec="AAC"
+https://streamasiacdn.atc-labs.com/radiomaharani.aac
+#EXTINF:0,Latvijas Radio 2 country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://lr2mp1.latvijasradio.lv:8002/;
+#EXTINF:0,Hrvatski Katolički Radio country="Croatia" countrycode="HR" language="bosnian,croatian,yugoslavian" codec="MP3"
+https://stream.hkr.hr/hkr.mp3
+#EXTINF:0,Radio SWH country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://80.232.162.149:8000/swh96mp3
+#EXTINF:0,Radio Alesia country="Belarus" countrycode="BY" language="belarusian,moldovian,polish,russian,ukrainian" hls="1" codec="UNKNOWN"
+https://hls.alesia.live/alesia/aac_hifi.m3u8
+#EXTINF:0,TOP radio country="Latvia" countrycode="LV" language="english,latvian,russian" codec="MP3"
+https://topradio.live.advailo.com/topradio/mp3/icecast.audio
+#EXTINF:0,Radio Record Moldova country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC"
+http://212.56.220.74:8000/RecordMD
+#EXTINF:0,Dance Fm Moldova country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC"
+http://37.233.41.76:8000/dancefm
+#EXTINF:0,Chillax country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+https://streams.chillaxfm.lv/chillax
+#EXTINF:0,Pūkas 2 country="Lithuania" countrycode="LT" language="lietuvių" codec="MP3"
+http://212.95.39.164:8074/stream
+#EXTINF:0,Radio TEV country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.radiotev.lv:8002/radiov
+#EXTINF:0,European Hit Radio - Top 40 country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_27.aac
+#EXTINF:0,Jurnal Fm country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC+"
+https://audio.jurnalfm.md/hq
+#EXTINF:0,Radio Liepāja country="Latvia" countrycode="LV" language="english,latvian" hls="1" codec="MP4"
+https://stream.radioliepaja.lv/live/playlist.m3u8
+#EXTINF:0,99.8 Radio country="Vietnam" countrycode="VN" language="vietnamese" codec="MP3"
+https://stream.zeno.fm/jxniabwipmhtv
+#EXTINF:0,Kiss FM Moldova country="Moldova" countrycode="MD" language="moldovian" codec="AAC"
+https://live.kissfm.md/kissfm.chisinau
+#EXTINF:0,European Hit Radio - Dance country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_24.aac
+#EXTINF:0,European Hit Radio - SuperHits country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_21.aac
+#EXTINF:0,EHR Fresh country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_25.mp3
+#EXTINF:0,Talsi Lounge country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://radio.kuums.lv:5555/;
+#EXTINF:0,Radio SWH LV country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+https://live.radioswh.lv:8443/swh_lv
+#EXTINF:0,Supreme Master TV country="Taiwan, Province of China" countrycode="TW" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" codec="MP3"
+https://radio.suprememastertv.com/128K
+#EXTINF:0,Radio Studentus country="Moldova" countrycode="MD" language="moldovian" codec="MP3"
+http://radiolive.studentus.md:8000/live
+#EXTINF:0,Latvijas Kristīgais Radio country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+https://radio.lkr.lv/;?type=http&nocache=40
+#EXTINF:0,VOV2 (HD + for copyrighted contents) country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+https://audio-lss.vov.vn/live/vov2.m3u8
+#EXTINF:0,VOV GTHN (HD + for copyrighted contents) country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+https://tfx70gr4nhct1gwzdrcttfa5urmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8
+#EXTINF:0,RFI Tieng Viet country="France" countrycode="FR" language="vietnamese" codec="MP3"
+http://live02.rfi.fr/rfivietnamien-96k.mp3
+#EXTINF:0,EHR Festivālu Hiti country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_73.mp3
+#EXTINF:0,Radio SWH Rock country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://80.232.162.149:8000/rock96mp3
+#EXTINF:0,Lustīgs Radio country="Latvia" countrycode="LV" language="english,latvian" codec="AAC"
+http://stream.lustigsradio.lv/live
+#EXTINF:0,True Life in God Latvian country="United States" countrycode="US" language="Latvian" codec="MP3"
+https://stream.tligradio.org/listen/latvian/radio.mp3
+#EXTINF:0,Schwendermarkt country="Austria" countrycode="AT" language="english,german,hungarian,polish,yugoslavian" codec="MP3"
+https://laut.fm/schwendermarkt
+#EXTINF:0,HIT FM Eurovision Hits country="Moldova" countrycode="MD" language="english,moldovian,romanian" codec="AAC"
+https://radio7.dixi.md/listen/hit_fm_eurovision_hits/eurovisionhits.aac
+#EXTINF:0,Radio Kasoot Live country="India" countrycode="IN" language="haryanvi" codec="AAC"
+https://azuracast.radiokasoot.com/radio/8000/listen
+#EXTINF:0,European Hit Radio - Fresh country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_25.aac
+#EXTINF:0,Divu Krastu Radio country="Latvia" countrycode="LV" language="latvian" codec="AAC"
+https://live.dkradio.lv/01
+#EXTINF:0,EHR TOP 40 country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.europeanhitradio.com:8000/Stream_27.mp3
+#EXTINF:0,EHR Party Service country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_12.mp3
+#EXTINF:0,Radio Capital 101.7 FM country="Paraguay" countrycode="PY" language="coronel oviedo" codec="MP3"
+http://ic2489.c1788.fastserv.com/stream
+#EXTINF:0,云南国际广播 Yunnan International Radio country="China" countrycode="CN" language="chinese,vietnamese" hls="1" codec="AAC"
+https://gbw.ynradio.cn/radio/gjgb.stream/playlist.m3u8
+#EXTINF:0,Talsi Remix country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://radio.kuums.lv:5555/
+#EXTINF:0,RADIO MARIA LATVIA country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://dreamsiteradiocp2.com:8046/stream
+#EXTINF:0,Your City Padio country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+https://c28.radioboss.fm:18234/stream
+#EXTINF:0,Radio SWH Gold country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://80.232.162.149:8000/gold96mp3
+#EXTINF:0,Radio ZUM 1 country="Moldova" countrycode="MD" language="moldovian,romanian" codec="AAC"
+https://streams.radiozum.md/listen/zum1/ZUM1
+#EXTINF:0,gradio.lv ONE country="Latvia" countrycode="LV" language="english,latvian" codec="AAC"
+https://stream.gradio.lv/gradio-one.mp4a
+#EXTINF:0,Radio ZUM 2 country="Moldova" countrycode="MD" language="moldovian,romanian" codec="AAC"
+https://streams.radiozum.md/listen/zum2/ZUM2
+#EXTINF:0,Radio SWH - Spin FM country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://80.232.162.149:8000/spin96mp3
+#EXTINF:0,Radio ENERGY.LV country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://www.radioenergy.lv:8000/
+#EXTINF:0,Radio 7 country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.radio7.lv:8024/Radio7
+#EXTINF:0,Radio NABA country="Latvia" countrycode="LV" language="latvian" codec="AAC"
+http://nabamp0.latvijasradio.lv:8016/;
+#EXTINF:0,Latgales Radio country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://www.radiolg.lv:8000/128_aac
+#EXTINF:0,CBC Radio One - Inuvik， NT (MP3 stream) country="Canada" countrycode="CA" language="english,gwich'in,inuvialuktun,north slavey" codec="MP3"
+https://26373.live.streamtheworld.com/CHAK_CBC_SC
+#EXTINF:0,European Hit Radio - Eurochart country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_31.aac
+#EXTINF:0,EHR Gold country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_64.mp3
+#EXTINF:0,Eiropas Hītu Radio country="Latvia" countrycode="LV" language="latviešu" codec="MP3"
+http://stream.europeanhitradio.com:8000/ehr.mp3
+#EXTINF:0,TOP radio lv country="Latvia" countrycode="LV" language="latvia" hls="1" codec="AAC"
+https://live.advailo.com/topradio/live/playlist.m3u8
+#EXTINF:0,EHR Rise & Shine country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_36.mp3
+#EXTINF:0,EHR Ice Ice Party country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_67.mp3
+#EXTINF:0,EHR Darbam country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_23.mp3
+#EXTINF:0,EHR iDeal Music country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_78.mp3
+#EXTINF:0,European Hit Radio - Party Service country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_12.aac
+#EXTINF:0,EHR Remixes country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.ehrhiti.lv:8000/Stream_32.mp3
+#EXTINF:0,EHR Dance country="Latvia" countrycode="LV" language="latvian" codec="MP3"
+http://stream.europeanhitradio.com:8000/Stream_24.mp3
+#EXTINF:0,European Hit Radio - Latviešu Hiti country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/Stream_22.aac
+#EXTINF:0,European Hit Radio country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+http://stream.europeanhitradio.com:8000/ehr.aac

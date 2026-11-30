@@ -1,0 +1,788 @@
+#EXTM3U
+# PACK: 葡萄牙电台包
+#EXTINF:0,CMR - Correio da Manhã Rádio country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="UNKNOWN"
+https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
+#EXTINF:0,Antena 1 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:0,Record 95，5 FM country="Portugal" countrycode="PT" codec="MP3"
+https://nl.digitalrm.pt:8028/stream
+#EXTINF:0,M80 rádio country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://stream-icy.bauermedia.pt/m80.mp3
+#EXTINF:0,Smooth FM (AAC) country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/smooth.aac
+#EXTINF:0,alt country="Portugal" countrycode="PT" codec="OGG"
+https://nigga.pt/alt.ogg
+#EXTINF:0,Rádio Comercial country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+#EXTINF:0,RFM Oceano Pacifico country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
+#EXTINF:0,novecinco3cinco country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
+#EXTINF:0,Rádio Renascença country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://22653.live.streamtheworld.com/RADIO_RENASCENCA_SC
+#EXTINF:0,M80 Rádio – Rock country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80rock.aac
+#EXTINF:0,TOP 80 - Todos Os Exitos De 80 A 2000 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://live.top80.fm:8086/
+#EXTINF:0,MFM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radios.justweb.pt/8074/stream
+#EXTINF:0,Antena 3 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR
+#EXTINF:0,Antena 2 (AAC) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8
+#EXTINF:0,TSF Rádio Notícias country="Portugal" countrycode="PT" language="portuguese,português  brasil" codec="MP3"
+https://directo.tsf.pt/tsfdirecto.mp3
+#EXTINF:0,Wonder 80's country="Portugal" countrycode="PT" codec="MP3"
+https://80.streeemer.com/listen/80s/radio.mp3
+#EXTINF:0,4Drive Jazz country="Portugal" countrycode="PT" codec="MP3"
+http://radio.streemlion.com:1150/stream
+#EXTINF:0,Antena 3 - Main country="Portugal" countrycode="PT" codec="MP3"
+https://radiocast.rtp.pt/antena380a.mp3
+#EXTINF:0,Rádio Nova Era country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9478/
+#EXTINF:0,Orbital FM country="Portugal" countrycode="PT" codec="MP3"
+https://ec2.yesstreaming.net:3025/stream
+#EXTINF:0,Record 101，4 FM country="Portugal" countrycode="PT" codec="MP3"
+https://nl.digitalrm.pt:8010/stream
+#EXTINF:0,Rádio Amália country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9496/;
+#EXTINF:0,Rádio Popular Madeira (101.0 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://audio.serv.pt/8018/stream.mp3
+#EXTINF:0,Deep Mix Radio country="Portugal" countrycode="PT" codec="MP3"
+https://stream-new.deepmix.net/deep-mix-radio-320.mp3
+#EXTINF:0,ORBITAL country="Portugal" countrycode="PT" codec="MP3"
+http://centova.radios.pt:8401/;listen.pls
+#EXTINF:0,FUTURA - Rádio de Autor country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://s4.radio.co/s7e7b6c165/listen
+#EXTINF:0,Rádio Santiago country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+http://eu6.fastcast4u.com:5002/stream
+#EXTINF:0,M80 Rádio – 60s country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m8060.aac
+#EXTINF:0,Rádio Planície 92.8 Moura country="Portugal" countrycode="PT" language="Portuguese" codec="MP3"
+http://109.71.41.6:8026/stream
+#EXTINF:0,Antena 2 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR
+#EXTINF:0,Rap/Hip Hop country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://185.32.188.17:8097/stream
+#EXTINF:0,Radio Comercial Rock country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/rcrock.aac
+#EXTINF:0,Deep in Radio country="Portugal" countrycode="PT" language="english" codec="MP3"
+http://s3.viastreaming.net:8525/
+#EXTINF:0,Radar country="Portugal" countrycode="PT" codec="AAC"
+http://proic1.redeaudio.com/radar_aac
+#EXTINF:0,Rádio Regional - Bragança country="Portugal" countrycode="PT" codec="MP3"
+https://play.radioregional.pt/stream/5/
+#EXTINF:0,Radio Nova country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radios.pt:9528/
+#EXTINF:0,RFM LATINAS country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac
+#EXTINF:0,RDP Africa (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
+#EXTINF:0,Rádio MEO Music country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8495/;
+#EXTINF:0,Hiper FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://195.23.85.126:9500/;
+#EXTINF:0,Radio Vibe country="Portugal" countrycode="PT" codec="MP3"
+https://radio-vibe-101-stream-render-4tnt.onrender.com/live
+#EXTINF:0,JOVEMBSK MIX country="Portugal" countrycode="PT" codec="MP3"
+http://stream.zeno.fm/4nc1mzdp81xuv
+#EXTINF:0,Radio Fado de Coimbra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://nl.digitalrm.pt:8048/stream
+#EXTINF:0,RFM DANCE IT country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac
+#EXTINF:0,M80 Rádio – Indie country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80indie.aac
+#EXTINF:0,FOQO country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://185.32.188.17:8003/stream
+#EXTINF:0,Rádio Regional - Mirandela country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://play.radioregional.pt/stream/4/
+#EXTINF:0,Rádio Atalaia country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://mpc.my-control-panel.eu/stream/radioatalaia
+#EXTINF:0,Record FM 91，8 Algarve country="Portugal" countrycode="PT" codec="MP3"
+https://nl.digitalrm.pt:8020/stream
+#EXTINF:0,Posto Emissor do Funchal (PEF) - Canal 1 OM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://centova.radio.com.pt/proxy/422?mp=/stream;
+#EXTINF:0,ABC Portugal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8547/;
+#EXTINF:0,Antena 1 Fado country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://radiocast.rtp.pt/antena1fado80a.mp3
+#EXTINF:0,Rádio clube de Colares country="Portugal" countrycode="PT" codec="MP3"
+https://rs3.ptservidor.net/8012/live
+#EXTINF:0,Rádio NoAr country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radios.justweb.pt/8034/stream
+#EXTINF:0,M80 Rádio – Pop country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80pop.aac
+#EXTINF:0,M80 Rádio – Dance country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80dance.aac
+#EXTINF:0,Radio Viseu country="Portugal" countrycode="PT" codec="MP3"
+https://s2.radio.co/sf5c3ab01d/listen
+#EXTINF:0,Rádio Zig Zag country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+#EXTINF:0,MSFS Radio country="Portugal" countrycode="PT" codec="MP3"
+https://radio.msfsradio.com/listen/msfs/radio.mp3
+#EXTINF:0,Rádio Universitária do Minho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9558/;
+#EXTINF:0,NiTfm country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://sp0.redeaudio.com/8028/stream/
+#EXTINF:0,Rádio Universitária UMinho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9558/stream
+#EXTINF:0,antena 1 portugal country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+http://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:0,Radio Rock Pirata country="Portugal" countrycode="PT" language="english" codec="MP3"
+https://radio.softshell-octatonic.ts.net/stream
+#EXTINF:0,Rádio Terra Nova country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9404/;
+#EXTINF:0,Rádio Vida FM 97.1 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9482/;
+#EXTINF:0,Radio Metal On: The Thrasher country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3
+#EXTINF:0,Rádio Marinahais country="Portugal" countrycode="PT" language="portuguêsa" codec="MP3"
+https://radios2.justweb.pt/8052/stream
+#EXTINF:0,Rádio XL country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radios.justweb.pt/8002/stream
+#EXTINF:0,Radio Cantinho da Madeira country="Portugal" countrycode="PT" language="Portuguese" codec="MP3"
+http://109.71.41.6:8129/stream
+#EXTINF:0,97fm Rádio Clube de Pombal country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radios.com.pt/proxy/410?mp=/stream
+#EXTINF:0,Cool FM Albufeira country="Portugal" countrycode="PT" codec="AAC"
+https://cool-fm.link/listen/stream/live.mp3
+#EXTINF:0,M80 Rádio – Portugal country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80nacional.aac
+#EXTINF:0,4DJ 4Drive Jazz country="Portugal" countrycode="PT" codec="MP3"
+https://radio.streemlion.com:4870/stream
+#EXTINF:0,radiofutura.pt country="Portugal" countrycode="PT" codec="AAC"
+https://s4.radio.co/s7e7b6c165/low
+#EXTINF:0,Antena 3 Madeira (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
+#EXTINF:0,Antena 1 Madeira (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+#EXTINF:0,105.4 Cascais - O Rock da Linha country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://play.radioregional.pt:8220/stream/2/;;/stream.mp3
+#EXTINF:0,Rádio Clube de Sintra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8445/;
+#EXTINF:0,Antena 2 Jazzin (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:0,MetalON - The Heavy country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/radio/8000/radio.mp3
+#EXTINF:0,Rádio Marginal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8499/;
+#EXTINF:0,Rádio Portalegre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9492/;
+#EXTINF:0,GoloFM country="Portugal" countrycode="PT" codec="MP3"
+https://sp0.redeaudio.com/8154/stream
+#EXTINF:0,RFM TOCA PORTUGAL country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac
+#EXTINF:0,OXIGÉNIO 102.6 FM country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+http://proic1.evspt.com/oxigenio_aac
+#EXTINF:0,Smooth Jazz Portugal country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
+#EXTINF:0,Rádio Valdevez country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radios.pt:9508/stream
+#EXTINF:0,Rádio Clube Foz do Mondego country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+http://nl.digitalrm.pt:8216/stream
+#EXTINF:0,Radio Nova Porto 98.9FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radios.pt:9528/stream
+#EXTINF:0,Radio Portuguesa do Var country="Portugal" countrycode="PT" codec="MP3"
+https://sonic.servsonic.com:7003/;
+#EXTINF:0,cidade hiphop country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8
+#EXTINF:0,Gongas Radio country="Portugal" countrycode="PT" language="english" codec="MP3"
+https://a6.asurahosting.com:7930/radio.mp3
+#EXTINF:0,Rádio Ondas do Lima country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8407/;
+#EXTINF:0,M80 Rádio – 70s country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m8070.aac
+#EXTINF:0,radio orbital country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/401?mp=/stream
+#EXTINF:0,Radio Metal On: Toxic country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
+#EXTINF:0,Rádio Clube da Feira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9544/;
+#EXTINF:0,Radio EnterMedia country="Portugal" countrycode="PT" codec="MP3"
+http://radio.radioentermedia.com/listen/entermedia/radio.mp3
+#EXTINF:0,Rádio Popular Afifense country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8471/;
+#EXTINF:0,Rádio RDS country="Portugal" countrycode="PT" codec="MP3"
+https://s9.yesstreaming.net:7070/stream
+#EXTINF:0,RÁDIO EU SOU GOIÁS country="Portugal" countrycode="PT" language="brasil" codec="AAC+"
+https://live9.livemus.com.br:27374/stream
+#EXTINF:0,80ROCK country="Portugal" countrycode="PT" codec="MP3"
+http://rs2.ptservidor.com:8003/stream?type=.mp3
+#EXTINF:0,REWIND 2000's country="Portugal" countrycode="PT" codec="AAC"
+https://2000.streeemer.com/listen/2000s/radio.aac
+#EXTINF:0,RTP Antena 3 Madeira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radiocast.rtp.pt/antena3madeira80a.mp3
+#EXTINF:0,Antena 1 - Main country="Portugal" countrycode="PT" codec="MP3"
+https://radiocast.rtp.pt/antena180a.mp3
+#EXTINF:0,Torres Novas FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8475/;
+#EXTINF:0,TLA Rádio country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8545/;
+#EXTINF:0,Rádio do Concelho de Mafra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8551/;
+#EXTINF:0,SuperFM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://play.radioregional.pt:8210/stream/2/;/stream.mp3
+#EXTINF:0,Geice FM country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+https://ec2.yesstreaming.net:3275/stream
+#EXTINF:0,Rádio Sol Madeira (103.7 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://audio.serv.pt/8010/stream.mp3
+#EXTINF:0,Rádio Castrense country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8431/;
+#EXTINF:0,Alvor FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8469/;
+#EXTINF:0,Ultra FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9506/;
+#EXTINF:0,Rádio Condestável country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8427/;
+#EXTINF:0,Voz do Neiva country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://sp0.redeaudio.com/8092/stream
+#EXTINF:0,Rádio Lisboa country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://radiolisboa.ddns.net:8080/stream/1/
+#EXTINF:0,Antena 2 Ópera country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
+#EXTINF:0,Beat FM country="Portugal" countrycode="PT" codec="MP3"
+http://185.32.188.17:8043/stream
+#EXTINF:0,Rádio Clube Madeira (106.8 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://audio.serv.pt/8020/stream.mp3
+#EXTINF:0,Antena 1 Açores (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
+#EXTINF:0,Cascais FM 105.4 country="Portugal" countrycode="PT" codec="MP3"
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
+#EXTINF:0,Antena 3 (AAC) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+http://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8
+#EXTINF:0,Orbital Rádio country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+http://centova.radios.pt:8401/;
+#EXTINF:0,Diana FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9460/;
+#EXTINF:0,Rádio Cister country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8453/;
+#EXTINF:0,Rádio Horizonte Algarve country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9458/;
+#EXTINF:0,TSF Rádio Açores country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8243/;
+#EXTINF:0,Rádio Calheta country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://player.radiocalheta.pt/listen/radiocalheta/live
+#EXTINF:0,TSF Rádio Madeira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9470/;
+#EXTINF:0,Antena Livre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9456/;
+#EXTINF:0,Rádio nove3cinco country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9522/;
+#EXTINF:0,Universidade FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8405/;
+#EXTINF:0,RFM NOVAS country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://22733.live.streamtheworld.com/RFM_FRESCASAAC.aac
+#EXTINF:0,Rádio Clube de Arganil country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://176.9.43.216:8135/stream
+#EXTINF:0,Rádio Ansiães country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8419/;
+#EXTINF:0,Rádio Baía country="Portugal" countrycode="PT" language="English, Portuguese" codec="MP3"
+https://streamingv2.shoutcast.com/observador_64.aac
+#EXTINF:0,Rádio RCS 91.2 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8445/stream
+#EXTINF:0,Rádio Regional - Vila Real country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://play.radioregional.pt/stream/3/
+#EXTINF:0,Rádio Vidigueira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8567/;
+#EXTINF:0,Singa FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8487/;
+#EXTINF:0,Rádio Lusitânia country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
+#EXTINF:0,Rádio Hertz country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radios2.justweb.pt/8042/stream
+#EXTINF:0,Terra Quente FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9402/;
+#EXTINF:0,Radio Metal On: The Heavy country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3
+#EXTINF:0,Rádio Antena Livre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8571/;
+#EXTINF:0,Rádio Clube de Grândola country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://link.radios.pt/rcg
+#EXTINF:0,Posto Emissor do Funchal FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9426/;
+#EXTINF:0,Rádio Alto Minho country="Portugal" countrycode="PT" codec="MP3"
+https://ec2.yesstreaming.net:3705/stream
+#EXTINF:0,Rádio Vizela country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://proxy-audio.ptisp.com:8100/stream
+#EXTINF:0,Rádio Regional - Portugal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://play.radioregional.pt/stream/1/
+#EXTINF:0,Rádio Cidade Hoje country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8119/;
+#EXTINF:0,Rádio Sudoeste country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://centova.radios.pt/proxy/495?mp=/stream
+#EXTINF:0,Estação Diária Rádio， Viseu – 96.8 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://centova.radio.com.pt/proxy/430?mp=/stream
+#EXTINF:0,Rádio Pico country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radios.pt:9420/stream
+#EXTINF:0,Rádio Onda Viva country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9524/;
+#EXTINF:0,Rádio Lagoa country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9488/;
+#EXTINF:0,Record FM 105，5 santuário country="Portugal" countrycode="PT" codec="MP3"
+https://nl.digitalrm.pt:8018/stream
+#EXTINF:0,Radio Marginal 98.1 FM country="Portugal" countrycode="PT" codec="MP3"
+http://centova.radios.pt:8499/stream
+#EXTINF:0,Rádio Pax country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/484?mp=/stream
+#EXTINF:0,RADIO CAMPO MAIOR country="Portugal" countrycode="PT" codec="MP3"
+https://radios2.justweb.pt:8064/stream?type=http&nocache=32
+#EXTINF:0,porão da nau 2 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://uk20freenew.listen2myradio.com:5382/
+#EXTINF:0,Tejo Rádio Jornal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8531/;
+#EXTINF:0,Rádio Barca country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8483/;
+#EXTINF:0,Rádio Riba-Távora country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9542/;
+#EXTINF:0,Rádio Popular de Source country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://nl.digitalrm.pt:8072/stream?1671016403075=
+#EXTINF:0,Rádio Montalegre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9566/;
+#EXTINF:0,Radio Metal On: 80s HNH country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3
+#EXTINF:0,Radio Guadiana country="Portugal" countrycode="PT" codec="MP3"
+http://sp0.redeaudio.com:9844/
+#EXTINF:0,Antenna 2 Opera country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://radiocast.rtp.pt/antena2opera80a.mp3
+#EXTINF:0,BBN Portuguese country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
+#EXTINF:0,Rádio Barcelos country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8563/;
+#EXTINF:0,Radio Meio Do Mato country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+https://radio.meiodomato.com/stream
+#EXTINF:0,Rádio Elmo country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8463/;
+#EXTINF:0,Posto Emissor do Funchal (Canal 1 - OM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9422/
+#EXTINF:0,Radio Amigos do Mundo country="Portugal" countrycode="PT" codec="MP3"
+https://sonic.servsonic.com:7004/stream
+#EXTINF:0,Posto Emissor do Funchal country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/426?mp=/stream.mp3
+#EXTINF:0,ESR - East Side Radio country="Portugal" countrycode="PT" language="english,portuguese" codec="AAC"
+https://ice.ether.esr.li/esr-ch1.aac
+#EXTINF:0,Rádio Cova da Beira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8467/;
+#EXTINF:0,Antena Livre de Gouveia country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/456?mp=/stream
+#EXTINF:0,Rádio Clube de Mafra country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/551?mp=/stream
+#EXTINF:0,Radio Metal On: The Brutal country="Portugal" countrycode="PT" codec="MP3"
+https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3
+#EXTINF:0,RUC Rádio Universidade de Coimbra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://stream.ruc.pt/high
+#EXTINF:0,Rádio Miudos country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://109.71.41.6:8020/live
+#EXTINF:0,Radio Maria Portugal country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://dreamsiteradiocp5.com/proxy/rmportugal1?mp=/stream
+#EXTINF:0,REPLAY NEWS - Português country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://replaynewspt.ice.infomaniak.ch/replaynewspt-128.mp3
+#EXTINF:0,Rádio Nova 98.9 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9528/
+#EXTINF:0,Radio Linear country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://nl.digitalrm.pt:8184/stream
+#EXTINF:0,Rádio Antena Minho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9464/;
+#EXTINF:0,MRR Manitu Rock Radio country="Portugal" countrycode="PT" codec="MP3"
+https://radio.streemlion.com:4515/stream
+#EXTINF:0,RADIO NOVA ANTENA country="Portugal" countrycode="PT" codec="MP3"
+https://radios2.justweb.pt:8068/stream?type=http&nocache=82
+#EXTINF:0,Terranova 105 country="Portugal" countrycode="PT" codec="MP3"
+http://centova.radios.pt/proxy/404?mp=/stream
+#EXTINF:0,RFM JAZZY country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac
+#EXTINF:0,RDS Romantica country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://s9.yesstreaming.net:9066/stream
+#EXTINF:0,SmoothFM Soul country="Portugal" countrycode="PT" codec="AAC"
+https://stream-icy.bauermedia.pt/smoothsoul.aac
+#EXTINF:0,Rádio Maiorca country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://nl.digitalrm.pt:8182/stream
+#EXTINF:0,RADIO RCP-VAR country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://sonic.servsonic.com/8028/stream
+#EXTINF:0,Rádio Comercial Kids country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/rckids.aac
+#EXTINF:0,Rádio Marcoense country="Portugal" countrycode="PT" codec="MP3"
+http://137.74.160.250:8000/stream
+#EXTINF:0,Antena 2 - Main country="Portugal" countrycode="PT" codec="MP3"
+https://radiocast.rtp.pt/antena280a.mp3
+#EXTINF:0,Rádio Comercial Dance country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/rcdance.aac
+#EXTINF:0,RUA FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://centova.radio.com.pt/proxy/037?mp=/stream
+#EXTINF:0,NOITE FM country="Portugal" countrycode="PT" codec="MP3"
+https://servidor.noite.pt:9002/stream
+#EXTINF:0,RDP Internacional - Main country="Portugal" countrycode="PT" codec="MP3"
+https://radiocast.rtp.pt/rdpint80a.mp3
+#EXTINF:0,M80 Rádio (AAC) country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/m80.aac
+#EXTINF:0,Radio FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3
+#EXTINF:0,Radio Portugal Mais country="Portugal" countrycode="PT" codec="AAC+"
+https://sv15.hdradios.net:7432/stream
+#EXTINF:0,VFM 94.6 country="Portugal" countrycode="PT" codec="MP3"
+http://cast.redewt.net:9141/live
+#EXTINF:0,Rádio Comercial Natal country="Portugal" countrycode="PT" codec="AAC"
+https://stream-icy.bauermedia.pt/rcxmas.aac
+#EXTINF:0,Lusophonica country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+https://stream.radiojar.com/dxkmh6hv1f8uv?1651072328
+#EXTINF:0,Rádio Altitude FM country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+http://centova.radios.pt:9034/;
+#EXTINF:0,Rádio Zarco Madeira (89.6 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://audio.serv.pt/8014/stream.mp3
+#EXTINF:0,powerfm.org country="Portugal" countrycode="PT" codec="MP3"
+http://icecast.powerfm.org:8000/mp3
+#EXTINF:0,NTR - Network Radio country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+https://is.ntradio.pt/ntr
+#EXTINF:0,Rádio FLUX country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+http://148.251.43.149:8181/stream
+#EXTINF:0,Total FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://eu57-sonic.instainternet.com:8068/stream
+#EXTINF:0,hitspowerfm country="Portugal" countrycode="PT" codec="MP3"
+http://hostingbudgeteverestcast.nl:1120/stream
+#EXTINF:0,Rádio Felgueiras country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8459/;
+#EXTINF:0,Estação Diária country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9430/;
+#EXTINF:0,SFTD RADIO country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://hyades.shoutca.st:8270/stream/1/
+#EXTINF:0,Onda Livre country="Portugal" countrycode="PT" codec="MP3"
+https://centova.radio.com.pt/proxy/572?mp=/stream
+#EXTINF:0,jovembsk dance country="Portugal" countrycode="PT" codec="MP3"
+https://stream.zeno.fm/1wux17cbfkcuv
+#EXTINF:0,Posto Emissor do Funchal OM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:9422/stream
+#EXTINF:0,Rádio Granada FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8549/;
+#EXTINF:0,Rádio Antena 1 country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="UNKNOWN"
+https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8
+#EXTINF:0,Radio SOL HOT country="Portugal" countrycode="PT" codec="MP3"
+https://audio.serv.pt/8010/stream.mp3?_=5
+#EXTINF:0,Radio Atlantida - Portugal - Ponta Delgada country="Portugal" countrycode="PT" codec="MP3"
+https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
+#EXTINF:0,Wave Vibes country="Portugal" countrycode="PT" language="english" codec="AAC+"
+https://a6.asurahosting.com/listen/wave_vibes/radio.mp3
+#EXTINF:0,Caria - Rádio Natal country="Portugal" countrycode="PT" codec="MP3"
+https://stream-177.surfernetwork.com/zb5w8yybqxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6YjV3OHl5YnF4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklZMC1HRGktVGYyRXVkWkw3RUh3RnciLCJpYXQiOjE3OTA4NDQzODAsImV4cCI6MTc5MDg0NDQ0MH0._HBURnxvyPMC8z9tpQKFcxyMF7EtrVTTbc9GTeoTRr4
+#EXTINF:0,Radio Festival country="Portugal" countrycode="PT" codec="MP3"
+https://audio.serv.pt/8012/stream.mp3?_=5
+#EXTINF:0,Rádio Antena Nove country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8565/stream/1/
+#EXTINF:0,Rádio Elvas country="Portugal" countrycode="PT" codec="MP3"
+https://radios2.justweb.pt:8066/stream?type=http&nocache=297
+#EXTINF:0,Rádio Fronteira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+https://radios2.justweb.pt/8074/stream
+#EXTINF:0,RCL 99fm country="Portugal" countrycode="PT"
+https://sp0.redeaudio.com/8116/stream
+#EXTINF:0,Radio Manchete - Portugal - Penacova country="Portugal" countrycode="PT"
+https://radios.justweb.pt/8008/stream
+#EXTINF:0,Portugal Star country="Portugal" countrycode="PT" codec="MP3"
+http://185.118.112.12:8028/live
+#EXTINF:0,Rádio Transmundial de Portugal - Portugal - Lisbon country="Portugal" countrycode="PT"
+https://radio.midiaserverbr.com/8008/stream
+#EXTINF:0,oceano Pacifico country="Portugal" countrycode="PT" language="inglés/portugués/español" codec="MP3"
+https://stm7.xradios.com.br:6944/live
+#EXTINF:0,Classic Rock Portugal country="Portugal" countrycode="PT"
+https://online.classicrock.pt/?type=http&ampnocache=67
+#EXTINF:0,Rádio 100% Love Songs - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8058/stream/1/
+#EXTINF:0,R - 128 kbit/s country="Portugal" countrycode="PT"
+http://195.23.85.126:8495/stream/1/
+#EXTINF:0,Rádio Horizonte - Açores country="Portugal" countrycode="PT"
+https://horizonte-radiohorizonte.radioca.st/stream
+#EXTINF:0,Rádio Amália FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:9496/stream
+#EXTINF:0,Rádio Nova Antena - Portugal - Montemor-o-Novo country="Portugal" countrycode="PT"
+https://radios2.justweb.pt/8068/stream
+#EXTINF:0,Radio Antena Livre Gouveia radio country="Portugal" countrycode="PT"
+http://centova.radios.pt:9456/stream/
+#EXTINF:0,Rádio Popular de Soure 104.4 FM country="Portugal" countrycode="PT"
+http://nl.digitalrm.pt:8072/stream
+#EXTINF:0,Radio Pico 100.2 country="Portugal" countrycode="PT"
+http://centova.radios.pt:9420/stream?type=.mp3
+#EXTINF:0,Radio Telefonia do Alentejo radio country="Portugal" countrycode="PT"
+http://centova.radios.pt:8561/stream
+#EXTINF:0,RUM 97.5 FM - Rádio Universitária do Minho country="Portugal" countrycode="PT"
+http://centova.radios.pt:9558/stream/1/
+#EXTINF:0,Rádio Autónoma - Portugal - Lisbon country="Portugal" countrycode="PT"
+https://spaudio.servers.pt/8006/stream
+#EXTINF:0,TSF Madeira 100.0 country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:9470/stream
+#EXTINF:0,Radio Diário de Notícias Madeira country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:9470/stream/;
+#EXTINF:0,Zoom Lusófona country="Portugal" countrycode="PT"
+https://audio.serv.pt/8030/stream
+#EXTINF:0,Radio Nova Oeste country="Portugal" countrycode="PT" codec="MP3"
+https://s1.stmxp.net:7164/stream.mp3
+#EXTINF:0,Radio Popular Afifense 87.6 FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:8471/stream
+#EXTINF:0,TSF Rádio Acores 99.4 FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:8243/stream
+#EXTINF:0,Rádio Portugal News AM radio country="Portugal" countrycode="PT"
+https://ecmanager4.pro-fhi.net:3175/stream
+#EXTINF:0,La French Radio  Portugal country="Portugal" countrycode="PT" codec="MP3"
+https://www.radioking.com/play/lfr-portugal
+#EXTINF:0,Radio Dueca - 96 kbit/s country="Portugal" countrycode="PT"
+http://109.71.41.6:8008/stream/1/
+#EXTINF:0,SPAR - 128 kbit/s country="Portugal" countrycode="PT"
+http://sp0.redeaudio.com:8022/stream/1/
+#EXTINF:0,Rude Party Web Radio – PT-01 country="Portugal" countrycode="PT"
+http://176.9.43.216:8346/
+#EXTINF:0,Radio Clube de Grandola - RCG country="Portugal" countrycode="PT"
+http://centova.radios.pt:9474/;
+#EXTINF:0,Antena2 Jazzin country="Portugal" countrycode="PT"
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/chunklist_DVR.m3u8
+#EXTINF:0,HIPER FM // PORTUGAL - 128 kbit/s country="Portugal" countrycode="PT"
+http://195.23.85.126:9500/stream/1/
+#EXTINF:0,Antena3 Madeira country="Portugal" countrycode="PT"
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/chunklist_DVR.m3u8
+#EXTINF:0,Rádio Vidigueira 90 FM country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8567/stream
+#EXTINF:0,Rádio 100% Portuguesa - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8040/stream/1/
+#EXTINF:0,Atlântida FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:8505/stream/
+#EXTINF:0,Rádio 100% Rock - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8046/stream/1/
+#EXTINF:0,Monsanto country="Portugal" countrycode="PT" codec="MP3"
+https://s9.yesstreaming.net:9029/
+#EXTINF:0,JOCAVI Radio - Portugal - Cascais country="Portugal" countrycode="PT"
+https://sp0.redeaudio.com/9930/stream
+#EXTINF:0,Hard & Heavy Metal Hits Radio country="Portugal" countrycode="PT"
+https://audio.serv.pt/8040/stream
+#EXTINF:0,Radio Sénior da Misericórdia – PT-06 country="Portugal" countrycode="PT"
+https://sp0.redeaudio.com/8198/stream
+#EXTINF:0,Rádio Urbana FM 97.5 - Portugal - Castelo Branco country="Portugal" countrycode="PT"
+https://radios2.justweb.pt/8038/stream
+#EXTINF:0,RCPFM 92.6 - Portugal - Pampilhosa country="Portugal" countrycode="PT"
+https://sp0.redeaudio.com/9802/stream
+#EXTINF:0,Sintonia Feirense - Portugal - Santa Maria da Feira country="Portugal" countrycode="PT"
+https://sp0.redeaudio.com/9832/stream;
+#EXTINF:0,Radio Hertz 92 FM - Portugal - Tomar country="Portugal" countrycode="PT"
+https://radios2.justweb.pt/8042/stream;
+#EXTINF:0,Rádio Amizade Viva radio country="Portugal" countrycode="PT"
+https://stream2.svrdedicado.org/8434/stream
+#EXTINF:0,Radio Forum Boticas country="Portugal" countrycode="PT"
+http://188.93.231.97:9300/
+#EXTINF:0,Mega Hits 92.4 FM - Portugal - Lisbon country="Portugal" countrycode="PT"
+https://22653.live.streamtheworld.com:443/MEGA_HITSAAC.aac
+#EXTINF:0,Rádio Nova Estrela country="Portugal" countrycode="PT"
+http://sonic.h2.pt:8008/stream
+#EXTINF:0,Torres Novas FM 100.8 radio country="Portugal" countrycode="PT"
+http://centova.radios.pt:8475/
+#EXTINF:0,Rdio Voz da Ria country="Portugal" countrycode="PT"
+http://centova.radios.pt:8541/stream
+#EXTINF:0,RADIO RLCB TUGA - 96 kbit/s country="Portugal" countrycode="PT"
+http://stm6.conectastreaming.com:8272/stream/1/
+#EXTINF:0,Radio FM Online country="Portugal" countrycode="PT"
+https://ssl.ndvendas.eu:9932/stream
+#EXTINF:0,Radio Nova Era FM - Porangatu GO - 128 kbit/s country="Portugal" countrycode="PT"
+http://centova.radios.pt:9478
+#EXTINF:0,Favor Radio (Portugal) country="Portugal" countrycode="PT" codec="MP3"
+https://a10.asurahosting.com:7660/portugal.mp3
+#EXTINF:0,Everything Is New country="Portugal" countrycode="PT" codec="MP3"
+http://proic1.redeaudio.com/ein
+#EXTINF:0,Rádio Cister FM country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8453/stream/1/
+#EXTINF:0,RDP Internacional country="Portugal" countrycode="PT"
+https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u8
+#EXTINF:0,Rádio 100% Oldies - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8052/stream/1/
+#EXTINF:0,Estrela do Sul - 128 kbit/s country="Portugal" countrycode="PT"
+http://176.9.43.216:8027/stream/1/
+#EXTINF:0,Radio Cova Da Beira 107.0 country="Portugal" countrycode="PT"
+http://centova.radios.pt:8467/stream
+#EXTINF:0,Radio Nuvem Branca country="Portugal" countrycode="PT"
+https://s2.stmxp.net:7096/stream
+#EXTINF:0,Iris FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:8529/stream
+#EXTINF:0,Radio Vone country="Portugal" countrycode="PT"
+http://noasrv.caster.fm:10028/live
+#EXTINF:0,Radio Rádio Terranova country="Portugal" countrycode="PT"
+http://centova.radios.pt:9404/stream/;
+#EXTINF:0,Radio Marginal - 128 kbit/s country="Portugal" countrycode="PT"
+http://195.23.85.126:8499/stream/1/
+#EXTINF:0,Rádio Clube Asas do Atlântico country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:9544/stream
+#EXTINF:0,Rádio Vendas Lotus country="Portugal" countrycode="PT"
+http://server.vendaslotus.pt:9988/stream/
+#EXTINF:0,Rádio Tranquilidade – Lisbon – Lisbon District – PT country="Portugal" countrycode="PT"
+http://www.iasdcoimbra.tv:8000/stream/1/
+#EXTINF:0,Radio Quando Portugal Canta country="Portugal" countrycode="PT"
+https://ssl.ndvendas.eu:7148/;
+#EXTINF:0,RADIO 100% DANCE - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8064
+#EXTINF:0,Radio Voz do Sorraia country="Portugal" countrycode="PT"
+http://centova.radios.pt:8511/stream/;
+#EXTINF:0,Informédia 106.3 – 106.3 FM – São João da Madeira – Aveiro District – PT country="Portugal" countrycode="PT"
+http://server.zibiz.net:8000/stream1/stream1
+#EXTINF:0,Radio Rádio Amizade Viva country="Portugal" countrycode="PT"
+https://cc1.streammaximum.com:20070/;
+#EXTINF:0,Estacao Diaria 96.8 FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:9430/
+#EXTINF:0,Mega Hits – PT-13 country="Portugal" countrycode="PT"
+https://27793.live.streamtheworld.com/MEGA_HITSAAC_SC
+#EXTINF:0,Rádio Clube da Madeira 106.8 FM country="Portugal" countrycode="PT"
+http://radiosmadeira.net:8020/
+#EXTINF:0,Radio Comercial Santos Populares country="Portugal" countrycode="PT"
+https://stream-hls.bauermedia.pt/rcsantos.aac/playlist.m3u8
+#EXTINF:0,Radio Folclore Portugal country="Portugal" countrycode="PT"
+https://sonic.servsonic.com:7002/;
+#EXTINF:0,Web Radio Acoriana country="Portugal" countrycode="PT"
+https://sslradio.servsonic.com:7013/stream
+#EXTINF:0,Mega Hits FM 92.4 country="Portugal" countrycode="PT"
+http://25553.live.streamtheworld.com/MEGA_HITS_SC
+#EXTINF:0,Rádio Antena Tejo – PT-15 country="Portugal" countrycode="PT"
+https://stm21.srvaudio.com.br:11418/stream
+#EXTINF:0,Rádio Palmeira – Santa Cruz – Madeira – PT country="Portugal" countrycode="PT"
+http://radiosmadeira.net:8018
+#EXTINF:0,Schwabbelfm Listen live country="Portugal" countrycode="PT"
+https://schwabbelfm.stream.laut.fm/schwabbelfm?ref=radiode&t302=2026-08-09_13-43-53&uuid=070d1e25-e2b6-4abb-bbee-711de28bc0ff
+#EXTINF:0,Mega Hits country="Portugal" countrycode="PT"
+https://29003.live.streamtheworld.com/MEGA_HITSAAC.aac
+#EXTINF:0,Hip Hop Rádio Listen live country="Portugal" countrycode="PT"
+https://hiphopradio.pt/stream/index.php
+#EXTINF:0,Rádio Regional Chaves - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8008/stream/1/
+#EXTINF:0,Radio Clube Da Meda country="Portugal" countrycode="PT"
+http://195.23.85.126:8493/stream
+#EXTINF:0,Rádio Regional Bragança - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8012/stream/1/
+#EXTINF:0,Rádio Regional Vila Real - 128 kbit/s country="Portugal" countrycode="PT"
+http://54.36.98.201:8004/stream/1/
+#EXTINF:0,SomaSubir - 128 kbit/s country="Portugal" countrycode="PT"
+http://109.71.41.6:8004
+#EXTINF:0,Rádio Barca 99.6 FM country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8483/stream
+#EXTINF:0,1 - 128 kbit/s country="Portugal" countrycode="PT"
+http://195.23.85.126:8485/stream/1/
+#EXTINF:0,Radio Cova da Beira - 128 kbit/s country="Portugal" countrycode="PT"
+http://195.23.85.126:8467/stream/1/
+#EXTINF:0,Songs For The Deaf Radio country="Portugal" countrycode="PT"
+http://hyades.shoutca.st:8270/stream
+#EXTINF:0,Antena Minho country="Portugal" countrycode="PT"
+http://centova.radios.pt:9464
+#EXTINF:0,RADIO M.R.A country="Portugal" countrycode="PT"
+https://stm1.marioaleixo.top:7002/;
+#EXTINF:0,RFM – 80s RFM country="Portugal" countrycode="PT"
+http://20133.live.streamtheworld.com:80/GR80SRFMAAC_SC
+#EXTINF:0,RFM - On The Rock country="Portugal" countrycode="PT"
+https://29043.live.streamtheworld.com/RFMONTHEROCKAAC.aac
+#EXTINF:0,Radio Miradouro.pt - 128 kbit/s country="Portugal" countrycode="PT"
+http://radio.miradouro.pt:8000/stream/1/
+#EXTINF:0,Radio Cartaxo country="Portugal" countrycode="PT"
+http://centova.radios.pt:8531/
+#EXTINF:0,Rádio Portalegre 100.5 FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:9492/
+#EXTINF:0,Rádio Nova Paivense FM – Castelo de Paiva – Aveiro District – PT country="Portugal" countrycode="PT"
+http://paivense.no-ip.info:8080
+#EXTINF:0,Best of Rock.FM - Soft Rock.FM Listen live country="Portugal" countrycode="PT"
+https://radio21.streamabc.net/radio21-softrock-mp3-256-8445450
+#EXTINF:0,TSF Rádio Notícias 89.5 country="Portugal" countrycode="PT"
+http://centova.radios.pt:8405/
+#EXTINF:0,Radio RFM - 80s RFM country="Portugal" countrycode="PT"
+https://29043.live.streamtheworld.com/GR80SRFMAAC_SC?dist=onlineradiobox
+#EXTINF:0,Rádio Voz do Sorraia – 94.7 FM – Coruche – PT-14 country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8511
+#EXTINF:0,RTP - Radio ZigZag country="Portugal" countrycode="PT" codec="MP3"
+https://radiocast.rtp.pt/zigzag80a.mp3
+#EXTINF:0,Radio Da Maria country="Portugal" countrycode="PT"
+https://server.vendaslotus.pt:7020/stream?icy=http
+#EXTINF:0,RFM Latinas Radio country="Portugal" countrycode="PT" codec="MP3"
+https://25583.live.streamtheworld.com/RFM_LATINAS.mp3
+#EXTINF:0,Rádio Marcoense FM - Portugal - Marco de Canaveses country="Portugal" countrycode="PT"
+https://streaming.shoutcast.com/marcoense-fm
+#EXTINF:0,Sesimbra FM country="Portugal" countrycode="PT"
+http://centova.radios.pt:9444/stream?type=.mp3
+#EXTINF:0,Zig Zag country="Portugal" countrycode="PT"
+https://streaming-live.rtp.pt/liveradio/zigzag80a/chunklist.m3u8
+#EXTINF:0,Coffee House - Rádio Orbital Portugal country="Portugal" countrycode="PT"
+http://centova.radios.pt:8401/stream/1/?radiode
+#EXTINF:0,Rádio Sesimbra FM country="Portugal" countrycode="PT"
+http://195.23.85.126:9444/stream
+#EXTINF:0,Radio Vone – Cascais – Lisbon District – PT country="Portugal" countrycode="PT"
+http://noasrv.caster.fm:10028/stream
+#EXTINF:0,Costa Verde Radio country="Portugal" countrycode="PT"
+https://sonic1.transmissaodigital.com/8062/stream;stream.nsv
+#EXTINF:0,RFM 80's country="Portugal" countrycode="PT"
+http://28563.live.streamtheworld.com/RFM_SC
+#EXTINF:0,RFM - 00's - Portugal - Lisbon country="Portugal" countrycode="PT"
+https://27793.live.streamtheworld.com:443/LIVESTREAMAAC.aac
+#EXTINF:0,RFM - Dance IT - Portugal - Lisbon country="Portugal" countrycode="PT"
+https://27903.live.streamtheworld.com:443/DANCEONTHEFLOORAAC.aac
+#EXTINF:0,Cabriz Radio – Lisbon – Lisbon District – PT country="Portugal" countrycode="PT"
+http://stm1.xcast.com.br:10996
+#EXTINF:0,RadioImpec country="Portugal" countrycode="PT"
+https://stm8.xcast.com.br:8296/stream
+#EXTINF:0,Radio Online Adorando Jesus country="Portugal" countrycode="PT"
+https://stm3.srvif.com:8088/stream
+#EXTINF:0,RadiOeste 97.8 FM country="Portugal" countrycode="PT"
+http://radios2.justweb.pt:8004/stream
+#EXTINF:0,Radio Deixem Passar a Musica country="Portugal" countrycode="PT"
+https://ssl.radiodpm.com:7000/;
+#EXTINF:0,Radio Voz de Leça da Palmeira country="Portugal" countrycode="PT"
+http://centova.radios.pt:9476/stream/;
+#EXTINF:0,Rádio Cister FM – 95.5 FM – Alcobaça – PT-10 country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8453
+#EXTINF:0,Rádio Alto Ave country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8517/
+#EXTINF:0,Rádio 94FM country="Portugal" countrycode="PT"
+https://22593.live.streamtheworld.com/RFMAAC.aac
+#EXTINF:0,Antenne Bayern - 70er Hits Listen live country="Portugal" countrycode="PT"
+https://s3-webradio.webradio.de/70er-hits
+#EXTINF:0,MKLab FM country="Portugal" countrycode="PT"
+https://streamlive1.hearthis.at:8000/26450.ogg?latency=high
+#EXTINF:0,Radio lisboa live country="Portugal" countrycode="PT"
+https://sonicpanel.oficialserver.com/8326/stream
+#EXTINF:0,realname - 128 kbit/s country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:9548/stream/1/
+#EXTINF:0,Rádio Vida Nova – Ansião – PT-10 country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:8061
+#EXTINF:0,Rádio Praia Porto Santo 91.6FM country="Portugal" countrycode="PT"
+http://centova.radio.com.pt:9548/stream
+#EXTINF:0,Portimão fm line country="Portugal" countrycode="PT"
+https://stream1.svrdedicado.org/8336/stream
+#EXTINF:0,Ribatejo Online country="Portugal" countrycode="PT"
+https://tonyvendas.top/8514/stream
+#EXTINF:0,Radio Fundacao country="Portugal" countrycode="PT"
+https://radios2.justweb.pt:8092/stream
+#EXTINF:0,Regional do Centro (Condeixa-a-Nova) country="Portugal" countrycode="PT"
+https://nl.digitalrm.pt:8030/stream
+#EXTINF:0,Rádio Inquieta - Portugal - Guimaraes country="Portugal" countrycode="PT"
+https://servidor20-3.brlogic.com:7022//live
+#EXTINF:0,Radio Clube de Angra country="Portugal" countrycode="PT"
+https://nl.digitalrm.pt:8104/stream
+#EXTINF:0,Rádio Amparo country="Portugal" countrycode="PT"
+https://servidor23.brlogic.com:7470/live
+#EXTINF:0,Evolução Radio .PT country="Portugal" countrycode="PT"
+https://server.vendaslotus.pt:7025/
+#EXTINF:0,YÉYÉ rádio country="Portugal" countrycode="PT"
+https://s4.radio.co/s32bfb521e/listen
+#EXTINF:0,Radio Deixem Passar a Musica radio country="Portugal" countrycode="PT"
+https://ssl.radiodpm.com:7000/
+#EXTINF:0,RBO FM country="Portugal" countrycode="PT"
+https://tonyvendas.top/8300/stream
+#EXTINF:0,Radio Comercial - 2000s - Pop Hits from Portugal country="Portugal" countrycode="PT"
+https://stream-icy.bauermedia.pt/rcbest2000.aac
+#EXTINF:0,Smooth FM - Bossa Nova country="Portugal" countrycode="PT"
+https://stream-icy.bauermedia.pt/smobossa.aac
+#EXTINF:0,Radio Marinhais country="Portugal" countrycode="PT"
+https://radios.justweb.pt/8026/stream
+#EXTINF:0,Smooth FM - Cool country="Portugal" countrycode="PT"
+https://stream-icy.bauermedia.pt/smocool.aac
+#EXTINF:0,Radio Mundo Portugal - 128 kbit/s country="Portugal" countrycode="PT"
+http://sp0.redeaudio.com:8022
+#EXTINF:0,Radio Nova Antena RNA country="Portugal" countrycode="PT"
+https://radios2.justweb.pt:8068/
+#EXTINF:0,Rádio São Miguel FM 93.4 - Portugal - Penela country="Portugal" countrycode="PT"
+https://nl.digitalrm.pt:8140/stream
+#EXTINF:0,Radio vila country="Portugal" countrycode="PT"
+https://stream1.svrdedicado.org:7152/stream
+#EXTINF:0,Radioeste country="Portugal" countrycode="PT"
+https://radios2.justweb.pt:8004/:8000/
+#EXTINF:0,Radio Comercial - By Night country="Portugal" countrycode="PT"
+https://stream-icy.bauermedia.pt/rcsoft.aac?source=bauerptWebplayer&aw_0_1st.playerId=bauerptWebplayer
+#EXTINF:0,Rádio Renascença – PT-04 country="Portugal" countrycode="PT"
+https://25643.live.streamtheworld.com/RADIO_RENASCENCAAAC_SC?pname=tdwidgets&dist=triton-widget
+#EXTINF:0,radio divina online country="Portugal" countrycode="PT"
+https://stream1.svrdedicado.org:7179/
+#EXTINF:0,Smooth FM - Blues country="Portugal" countrycode="PT"
+https://stream-icy.bauermedia.pt/smoblues.aac

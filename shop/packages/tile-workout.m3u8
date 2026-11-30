@@ -1,0 +1,44 @@
+#EXTM3U
+# PACK: 健身运动电台包
+#EXTINF:0,Mixadance FM Fitness country="Russia" countrycode="RU" codec="MP3"
+https://stream.mixadance.fm/fitness
+#EXTINF:0,WorkoutTime USA country="United States" countrycode="US" language="english" codec="MP3"
+https://stream.zeno.fm/60pg6mi67hytv
+#EXTINF:0,Antenne Bayern - Workout hits country="Germany" countrycode="DE" language="german" codec="MP3"
+http://mp3channels.webradio.antenne.de/workout-hits
+#EXTINF:0,FFH Workout country="Germany" countrycode="DE" codec="MP3"
+http://streams.ffh.de/ffhchannels/mp3/hqworkout.mp3
+#EXTINF:0,__WORKOUT__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://workout-high.rautemusik.fm/?ref=radiobrowser
+#EXTINF:0,1A Fitness Hits country="Germany" countrycode="DE" language="german" codec="AAC"
+http://stream.1a-webradio.de/saw-fitness/mp3-128/radio-browser-1a/stream.mp3
+#EXTINF:0,Positively Running -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/running/icecast.audio
+#EXTINF:0,Hotmix Sport Workout country="France" countrycode="FR" codec="MP3"
+https://streaming.hotmixradio.com/hotmix-sport-plus-en-mp3?provider=radiobrowser
+#EXTINF:0,Ultra Gym & Fitness (Mexicali) - Online - El Toque FM - Mexicali， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+http://us10a.serverse.com:8183/
+#EXTINF:0,Sunshine Live - Workout country="Germany" countrycode="DE" codec="MP3"
+http://sunsl.streamabc.net/sunsl-workout-mp3-192-3330865?sABC=5nr16rqq%230%23q40266oo6p321s1695o82262nq851ppo%23Jroenqvb-Cynlre&amsparams=playerid:Webradio-Player;skey:1524723421
+#EXTINF:0,Radios 100FM country="Israel" countrycode="IL" codec="AAC+"
+http://gb25.streamgates.net/radios-audio/100Workout/icecast.audio
+#EXTINF:0,Radio S Gym country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+https://stream.radios.rs:9068/stream
+#EXTINF:0,Fitness Music (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR32_s01AAC.aac
+#EXTINF:0,Allzic Radio Fitness country="France" countrycode="FR" language="French" codec="MP3"
+http://allzic13.ice.infomaniak.ch/allzic13.mp3
+#EXTINF:0,Workout Time country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+https://stream-175.surfernetwork.com/60pg6mi67hytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MHBnNm1pNjdoeXR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrX0dzOEU3Q1JKU0piU2NoZFYwY0NBIiwiaWF0IjoxNzg2OTIwNTgzLCJleHAiOjE3ODY5MjA2NDN9.EVpOGXMTOtGNydRMlQzIUO8rfhG5KYRyBSNaF6kU46s
+#EXTINF:0,LiSTNR - Fit Hits (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+http://sa46.scastream.com.au/live/7fithits_128.stream/playlist.m3u8
+#EXTINF:0,Radios 100FM - 100% Workout country="Israel" countrycode="IL" hls="1" codec="AAC"
+https://gb25.streamgates.net/radios-audio/100Workout/playlist.m3u8
+#EXTINF:0,FMV FIT Radio High Energy country="Romania" countrycode="RO" language="english" codec="MP3"
+https://radio.webicdp.com/listen/fmvfitradiohighenergy/radio.mp3
+#EXTINF:0,Radio ROKS (Moldova) - Workout country="Moldova" countrycode="MD" codec="AAC"
+https://radio6.dixi.md/listen/workout_rock/workout.aac
+#EXTINF:0,RMF Fitness country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/FITNESS
+#EXTINF:0,Workout country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/workout/radio.mp3

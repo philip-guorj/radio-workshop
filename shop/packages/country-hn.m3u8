@@ -1,0 +1,54 @@
+#EXTM3U
+# PACK: Honduras电台包
+#EXTINF:0,Vox FM Honduras - Tegucigalpa 101.7 FM - San Pedro Sula 106.1 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+https://ice42.securenetsystems.net/VOXFM
+#EXTINF:0,EXA FM Honduras: Tegucigalpa 100.5 FM / San Pedro Sula 89.3 FM / Choluteca 95.9 FM / Litoral 93.9 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+https://stream.zeno.fm/0n4tnx3wd5zuv
+#EXTINF:0,XY 90.5 FM - Tegucigalpa， Honduras country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://ice42.securenetsystems.net/XY905
+#EXTINF:0,DCR Difusora Cristiana de Radio 103.1 FM country="Honduras" countrycode="HN" language="English, Spanish" codec="AAC+"
+http://stream.playerlive.info:8165/
+#EXTINF:0,GD Dubai country="Honduras" countrycode="HN" codec="MP3"
+https://streaming.exclusive.radio/er/gratefuldead/icecast.audio
+#EXTINF:0,NUEVA VISIÓN 88.3 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://159.69.43.96:9304/;
+#EXTINF:0,La Top 102.9 FM - San Pedro Sula， Honduras country="Honduras" countrycode="HN" language="spanish" codec="AAC+"
+https://us9.maindigitalstream.com/ssl/latop102
+#EXTINF:0,Dee Jay country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+https://stream.zeno.fm/6wpxyt9htg0uv
+#EXTINF:0,Stereo Dimensión - La 96 country="Honduras" countrycode="HN" language="español - latinoamerica" codec="MP3"
+https://rr5100.globalhost1.com:7328/stream
+#EXTINF:0,Girasol Stereo 102.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+https://stream.playerlive.info:8037/live.aac
+#EXTINF:0,94 SU FM 94.1 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://ice42.securenetsystems.net/94SUFM
+#EXTINF:0,Otoro Radio country="Honduras" countrycode="HN" language="español - latinoamerica" codec="AAC"
+https://stream.playerlive.info:8089/live.aac
+#EXTINF:0,Neformatnoe Radio country="Honduras" countrycode="HN" language="english,russian" codec="MP3"
+http://neformatnoe.ru:8777/live
+#EXTINF:0,HRYW 95.9 Radio Panamericana - Tegucigalpa country="Honduras" countrycode="HN" language="spanish" hls="1" codec="AAC"
+http://online.radiodifusion.net:1935/panam-hn/panam.stream/master.m3u8
+#EXTINF:0,Radio Globo 88.5 HN country="Honduras" countrycode="HN" language="Spanish" codec="AAC+"
+https://stream.radiosmundiales.com:8016/GLOBO885
+#EXTINF:0,1 FM Hits Radio country="Honduras" countrycode="HN" language="ingles español,spanish" codec="MP3"
+https://stream.zeno.fm/yg1gkzwabzzuv
+#EXTINF:0,Estereo Sur 91.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+https://cast.az-streamingserver.com/proxy/estereosur2?mp=/stream
+#EXTINF:0,RADIO FÉNIX INTERNACIONAL country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://listen.usuarios.space:8036/live
+#EXTINF:0,LA RADIO GLOBAL country="Honduras" countrycode="HN" codec="MP3"
+https://sonicpanel.us/8022/stream
+#EXTINF:0,Cadena Radial del Centro 89.7 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+https://sonic.portalfoxmix.cl/8442/stream
+#EXTINF:0,Stereo Exitos 88.1 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://ice42.securenetsystems.net/EXITOS
+#EXTINF:0,Suave FM 102.5 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+http://ice42.securenetsystems.net/SUAVE
+#EXTINF:0,Estereo Clásica country="Honduras" countrycode="HN" language="english,spanish" codec="MP3"
+https://streaming.radio.co/s0c06b7076/listen
+#EXTINF:0,Cortes FM country="Honduras" countrycode="HN" language="español - latinoamerica" codec="AAC+"
+https://cortesfm-zikoxweb.radioca.st/stream/1/
+#EXTINF:0,Stereo Luz country="Honduras" countrycode="HN" language="Spanish" codec="MP3"
+https://stream.playerlive.info:8081/;
+#EXTINF:0,Spitalradio LUZ country="Honduras" countrycode="HN" codec="MP3"
+http://s10.streamingcloud.online:13552/radioluz128.mp3

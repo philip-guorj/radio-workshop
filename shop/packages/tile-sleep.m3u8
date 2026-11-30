@@ -1,0 +1,66 @@
+#EXTM3U
+# PACK: 静夜安眠电台包
+#EXTINF:0,Ambient Sleeping Pill country="United States" countrycode="US" language="english" codec="MP3"
+http://radio.stereoscenic.com/asp-h
+#EXTINF:0,Cryosleep country="United States" countrycode="US" language="english" codec="MP3"
+http://streams.echoesofbluemars.org:8000/cryosleep
+#EXTINF:0,SomaFM Groove Salad (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+https://ice5.somafm.com/groovesalad-128-mp3
+#EXTINF:0,sleep radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://65.109.81.84:9851/stream
+#EXTINF:0,dinamo.fm sleep country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+http://channels.dinamo.fm/sleep-mp3
+#EXTINF:0,NATURE RADIO SLEEP country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
+#EXTINF:0,Positively Sleep Baby -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/sleepbaby/icecast.audio
+#EXTINF:0,SomaFM Groove Salad (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice5.somafm.com/groovesalad-128-aac
+#EXTINF:0,SomaFM Groove Salad (HLS FLAC) country="United States" countrycode="US" language="english" hls="1" codec="MP4"
+https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
+#EXTINF:0,Radio Art - Guitar for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+https://air.radioart.online/fGuitar_for_sleep.mp3
+#EXTINF:0,Positively Sleep Classical -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/sleepclassical/icecast.audio
+#EXTINF:0,Positively Sleep Max Richter -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/maxrichter/icecast.audio
+#EXTINF:0,ГУСЬ-Релакс country="Russia" countrycode="RU" language="english" codec="AAC"
+https://stream4.radiogoose.ru/listen/relax/play
+#EXTINF:0,雨声 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://stream.zeno.fm/ckptaagp6x8uv
+#EXTINF:0,Radio Art - Baby Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+https://air.radioart.online/fBaby_sleep.mp3
+#EXTINF:0,Luxury Lounge Radio - Late Night， Deep Sleep and Meditation country="Russia" countrycode="RU" codec="MP3"
+http://188.40.109.114:8000/ices3
+#EXTINF:0,SomaFM Groove Salad (16k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice1.somafm.com/groovesalad-16-aac
+#EXTINF:0,Brown Noise country="United States" countrycode="US" language="english" codec="MP3"
+http://uk1.internet-radio.com:8280/listen.pls&t=.m3u
+#EXTINF:0,Radio Art - Piano for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fPiano_for_sleep.mp3
+#EXTINF:0,Radio Art - Sleep(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fSleep.mp3
+#EXTINF:0,Positively Sleep Kids -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/sleepkids/icecast.audio
+#EXTINF:0,Positively Sleep Tones -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/sleeptones/icecast.audio
+#EXTINF:0,Calm N Chill Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://stream.zeno.fm/yvcddifycietv
+#EXTINF:0,R.SA Das Schnarchnasenradio country="Germany" countrycode="DE" language="german" codec="MP3"
+http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6n88on92%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1787345554
+#EXTINF:0,Positively Sleepy -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/posisleepy/icecast.audio
+#EXTINF:0,Alswin Ambient Music country="Netherlands" countrycode="NL" language="english" codec="AAC"
+https://server7.radio-streams.net/proxy/jwoiiktx/stream
+#EXTINF:0,Radio Art - Lullaby country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fLullaby.mp3
+#EXTINF:0,FluxFM traumerei | 64k AAC country="Germany" countrycode="DE" language="german" codec="AAC"
+https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.aac?quality=1
+#EXTINF:0,Real World Sounds country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+http://uk5.internet-radio.com:8260/;stream
+#EXTINF:0,FluxFM traumerei | 64k MP3 country="Germany" countrycode="DE" language="german" codec="MP3"
+https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.mp3?quality=1
+#EXTINF:0,SomaFM Groove Salad (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice2.somafm.com/groovesalad-64-aac
+#EXTINF:0,Radio Art - Jazz for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fJazz_for_sleep.mp3

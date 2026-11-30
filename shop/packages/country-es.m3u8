@@ -1,0 +1,2200 @@
+#EXTM3U
+# PACK: 西班牙电台包
+#EXTINF:0,Cadena 100 country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://cadena100-cope.flumotion.com/chunks.m3u8
+#EXTINF:0,Free FM country="Spain" countrycode="ES" language="english,japanese,spanish" codec="MP3"
+https://rocafmadrid.radioca.st/
+#EXTINF:0,Free FM 80s country="Spain" countrycode="ES" language="English, Spanish" codec="MP3"
+https://freefm80.radioca.st/
+#EXTINF:0,_80 EXITOS country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://80sexitos.stream.laut.fm/80sexitos
+#EXTINF:0,RockFM country="Spain" countrycode="ES" codec="AAC+"
+http://flucast-rb04-01.flumotion.com/cope/rockfm.aac
+#EXTINF:0,Café del Mar country="Spain" countrycode="ES" codec="MP3"
+https://streams.radio.co/se1a320b47/listen
+#EXTINF:0,Rock FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://flucast31-h-cloud.flumotion.com/cope/rockfm-low.mp3
+#EXTINF:0,Absolute Chillout country="Spain" countrycode="ES" language="English" codec="MP3"
+http://edge4.peta.live365.net/b05055_128mp3
+#EXTINF:0,EsRadio Principal country="Spain" countrycode="ES" codec="MP3"
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3
+#EXTINF:0,ROCK FM (España) country="Spain" countrycode="ES" language="castellano. español" hls="1" codec="AAC"
+http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8
+#EXTINF:0,esRadio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://livestreaming.esradio.fm/stream64.mp3
+#EXTINF:0,COPE + Sevilla country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
+#EXTINF:0,Cadena Dial country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3
+#EXTINF:0,Los 40 Urban country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3
+#EXTINF:0,Catalunya Radio country="Spain" countrycode="ES" codec="AAC"
+https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
+#EXTINF:0,Café del Mar CALM country="Spain" countrycode="ES" language="castellano. español,catalan,english" codec="AAC"
+https://streamer.radio.co/sb748f24ad/listen
+#EXTINF:0,RAC1 country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3
+#EXTINF:0,Los 40 Dance country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC
+#EXTINF:0,24h RTVE Televisión country="Spain" countrycode="ES" language="Spanish" hls="1" codec="AAC,H.264"
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+#EXTINF:0,Pure Ibiza Radio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio
+#EXTINF:0,RNE Andalucía country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://f141.rndfnk.com/star/crtve/rne5/gra/mp3/128/stream.mp3?cid=01GEPXW032X3Y2SXM6M4X4F1X4&sid=2ar1MBXpFkcnL6WuaxAXO1hEITa&token=L_nTm1RjUems0IjZMMQ_ZzFu3XQ_1_faFzfSM3OR5t8&tvf=06JeYFmsqRdmMTQxLnJuZGZuay5jb20
+#EXTINF:0,Radio Nacional de España - Radio 5 Todo noticias country="Spain" countrycode="ES" language="castellano. español,español internacional,spanish" codec="MP3"
+https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20
+#EXTINF:0,Ibiza Global Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://ibizaglobalradio.streaming-pro.com:8024/
+#EXTINF:0,Free FM Chill country="Spain" countrycode="ES" language="Spanish, English" codec="MP3"
+https://freefmchill.radioca.st/
+#EXTINF:0,Euskadi irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+http://mp3-eitb.stream.flumotion.com/eitb/euskadiirratia.mp3
+#EXTINF:0,INFORMA RADIO country="Spain" countrycode="ES" language="castellano. español,españa,español internacional,espaňol,spanish" codec="MP3"
+https://24x7.red:42045/informa
+#EXTINF:0,RNE - R1 --> Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20
+#EXTINF:0,MariskalRock Radio country="Spain" countrycode="ES" codec="MP3"
+https://media.profesionalhosting.com:8047/stream
+#EXTINF:0,Perfect Deep House country="Spain" countrycode="ES" language="German, Spanish" codec="MP3"
+https://stream.radiojar.com/asngk2sg798uv?1659885393
+#EXTINF:0,Ibiza Relax country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://54.38.43.201:8036/stream-128kmp3-IbizaRelax
+#EXTINF:0,1000 HITS 80s country="Spain" countrycode="ES" language="english" codec="MP3"
+http://c2.auracast.net:8048/stream
+#EXTINF:0,COPE Cartagena country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://wecast19-h-cloud.flumotion.com/copesedes/cartagena.mp3
+#EXTINF:0,COPE Málaga country="Spain" countrycode="ES" codec="MP3"
+http://flucast28-h-cloud.flumotion.com/cope/net1.mp3
+#EXTINF:0,EDM Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://laut.fm/edmradio
+#EXTINF:0,LOCA FM Techno country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8050/live
+#EXTINF:0,RNE Radio 3 country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
+#EXTINF:0,Free FM Classics country="Spain" countrycode="ES" language="basque,catalan,galician,spanish" codec="MP3"
+https://xxdelgado.radioca.st/
+#EXTINF:0,Ibiza Radios Deep House country="Spain" countrycode="ES" language="English" codec="MP3"
+http://radio2.vip-radios.fm:8027/stream-64kmp3-IbizaDeep_autodj
+#EXTINF:0,Cadena SER pontevedra country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_PONTEVEDRA.mp3
+#EXTINF:0,Costa Del Mar - Chillout (AAC 96kbps) country="Spain" countrycode="ES" language="Spanish" codec="AAC"
+http://stream.cdm-chillout.com:8020/stream-AAC-Chill
+#EXTINF:0,FlaixBAC country="Spain" countrycode="ES" language="Catalan, Spanish" codec="AAC"
+https://stream.flaixbac.cat/icecast
+#EXTINF:0,Radio 90 country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://giss.tv:666/r90.mp3
+#EXTINF:0,Catalunya Informació (Catinfo) country="Spain" countrycode="ES" language="catalan" codec="AAC"
+https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3
+#EXTINF:0,Loca FM Ambient country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8036/live
+#EXTINF:0,Radiolé country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://23613.live.streamtheworld.com/RADIOLEAAC_SC
+#EXTINF:0,1000 Hits Spain country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://c2.auracast.net:8022/;
+#EXTINF:0,Radio Nature country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/3ac97ysh6f0uv.aac
+#EXTINF:0,1000 HITS Classical country="Spain" countrycode="ES" language="English" codec="MP3"
+https://ais-sa2.cdnstream1.com/2208_128.mp3
+#EXTINF:0,Chocolate FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming5.elitecomunicacion.es:8082/live.mp3
+#EXTINF:0,Ibiza X Radio country="Spain" countrycode="ES" language="english" codec="AAC"
+https://stream.radiojar.com/p1f2vpv37reuv
+#EXTINF:0,Loca FM Urban country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://locafm02.we4stream.com:8015/live
+#EXTINF:0,RAC1 +1 country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3
+#EXTINF:0,LOCA FM 80s country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8075/live
+#EXTINF:0,RADIO MARÍA ESPAÑA country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://dreamsiteradiocp2.com:8006/stream
+#EXTINF:0,Muy buena country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/listen/muybuena/muybuena.mp3
+#EXTINF:0,Canal Fiesta Radio country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/cfr.mp3
+#EXTINF:0,Radio Planeta Costa del Sol country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radioplaneta.emitironline.com/radio
+#EXTINF:0,100 % SALSA country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stm01.streammaximum.com:8194/;
+#EXTINF:0,Loca FM chillout country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8006/live
+#EXTINF:0,ElectroDanceWorld Radio country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+http://stream.zeno.fm/s70bvdgqks8uv
+#EXTINF:0,Radio Nacional de España - Valencia country="Spain" countrycode="ES" language="Spanish" hls="1" codec="UNKNOWN"
+https://rnelivestream.rtve.es/rne1/val/128/seglist.m3u8
+#EXTINF:0,LOCA FM country="Spain" countrycode="ES" codec="MP3"
+http://s3.we4stream.com:8045/live
+#EXTINF:0,80s 90s Absolute Hits country="Spain" countrycode="ES" language="english" codec="MP3"
+https://live.streamthe.world/absolutehits
+#EXTINF:0,RTPA country="Spain" countrycode="ES" language="Asturian, Spanish" hls="1" codec="AAC"
+https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/index.m3u8
+#EXTINF:0,Los 40 classic country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3
+#EXTINF:0,La Jungla Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es:8626/stream?type=.mp3
+#EXTINF:0,Rock FM Espana Hi-Res country="Spain" countrycode="ES" language="Spanish" hls="1" codec="UNKNOWN"
+https://rockfm-cope.flumotion.com/chunks.m3u8
+#EXTINF:0,Radio Euskadi country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://mp3-eitb.stream.flumotion.com/eitb/radioeuskadi.mp3
+#EXTINF:0,Canal Sur Radio Andalucía country="Spain" countrycode="ES" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/csr.mp3
+#EXTINF:0,Cope Granada country="Spain" countrycode="ES" language="espaňol,spanish" codec="MP3"
+http://flucast13-h-cloud.flumotion.com/cope/net1.mp3
+#EXTINF:0,Radio Marca Barcelona country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radioweb.radiomarcabarcelona.com:9000/stream
+#EXTINF:0,Hits 1 Ibiza country="Spain" countrycode="ES" language="english" codec="MP3"
+https://hits1spain-audiomediaradio.radioca.st/hits1mallorca
+#EXTINF:0,Blue Marlin Ibiza country="Spain" countrycode="ES" codec="MP3"
+https://ibizasonica.streaming-pro.com:8001/bluemarlin
+#EXTINF:0,S+ ibiza country="Spain" countrycode="ES" codec="AAC"
+https://ice.studiopiu.net/studiopiuibiza.aac
+#EXTINF:0,Chocolate FM HD country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming5.elitecomunicacion.es:8030/live.mp3
+#EXTINF:0,RNE 1 - Zaragoza country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rne5/zgz/mp3/high?idasset=3894741
+#EXTINF:0,Chocolate FM [calidad móvil-low bandwidth] country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://streaming5.elitecomunicacion.es:8082/live32.aac
+#EXTINF:0,Cadena SER - Radio Valencia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://27833.live.streamtheworld.com:3690/SER_VALENCIA_SC
+#EXTINF:0,Canarias Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://rtvc-radio.flumotion.com/rtvc-radio/radio1-high.mp3
+#EXTINF:0,Flamenco Radio Art country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://air.radioart.online/hFlamenco.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
+#EXTINF:0,Ràdio Seu country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+https://streaming.enacast.com/radiolaseu128.mp3
+#EXTINF:0,MegaStarFM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://flucast-bl05.flumotion.com/cope/megastar.mp3
+#EXTINF:0,Free FM Sports country="Spain" countrycode="ES" language="englsih,german,spanish" codec="AAC"
+https://stream.zeno.fm/31nnibfpnxktv
+#EXTINF:0,EME Radio fm country="Spain" countrycode="ES" language="Spanish, Galician" codec="MP3"
+https://streaming.enacast.com/emeradiofmHD.mp3
+#EXTINF:0,Cadena SER Sevilla country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SEVILLA.mp3
+#EXTINF:0,MegaStar FM country="Spain" countrycode="ES" language="Spanish" hls="1" codec="UNKNOWN"
+https://megastar-cope.flumotion.com/chunks.m3u8
+#EXTINF:0,Onda Cero Granada country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
+#EXTINF:0,La Diez Capital Radio country="Spain" countrycode="ES" language="Spanish" codec="AAC"
+https://panel5.soydigital.fm/8030/stream
+#EXTINF:0,Los 40 Catalunya country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
+#EXTINF:0,Trespatines Radio country="Spain" countrycode="ES" codec="MP3"
+https://s1.nexuscast.com:8054/1
+#EXTINF:0,RNE - R5 --> Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d121.rndfnk.com/star/crtve/rne5/mad/mp3/128/stream.mp3?cid=01GEP4QN2TSXQQDS2JQA783NYX&sid=2HgHkKUje0YQl468xMDmJHKhDmz&token=bRjUW1ZmpjTaF8EgRmo3u6OCUep9WTHKjib0rpzUUzw&tvf=FG8P7Wd9KBdkMTIxLnJuZGZuay5jb20
+#EXTINF:0,LOCAFM REMEMBER country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8035/live
+#EXTINF:0,Radio Exterior de España country="Spain" countrycode="ES" language="arabic,english,french,ladino,portuguese,russian,spanish" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rneree/main/mp3/high
+#EXTINF:0,Loca FM live country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://s3.we4stream.com:8045/liv
+#EXTINF:0,华夏之声China FM·西班牙马德里FM92.9 country="Spain" countrycode="ES" language="chinese" codec="AAC+"
+https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream
+#EXTINF:0,Cadena Ser + Madrid country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3
+#EXTINF:0,Remember Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sm1.streamingmovil.com:2199/proxy/webrr?mp=/WEB
+#EXTINF:0,Cafe Mambo Ibiza Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+http://streamer.radio.co/sd7b28e5f3/listen
+#EXTINF:0,#1 Splash 90s Dance country="Spain" countrycode="ES" language="english" codec="MP3"
+https://c6.auracast.net/radio/8090/radio.mp3
+#EXTINF:0,Capital Radio Madrid country="Spain" countrycode="ES" language="castellano. español,españa,español internacional,spanish" hls="1" codec="AAC+"
+https://mdstrm.com/audio/67d2a8685ae4234de49e40f6/live.m3u8?_=1748201428470&dnt=true&player=67bf8d9eb8fdbbe59cb3dc1e&uid=ZGjN46saKhxpR9l4R89Rah2jvFyKlii2&sid=Ylu5J6JhzLU9YYjHNlrKub2B78xqLdvG&pid=FM2735sWw0sy8ShSstpnBPcUEKzC3DWC&an=lightning-player&at=web-app&av=v1.0.19&sc=0&ds=67bf8b74ff9cc60dd3e575b4&ref=www.capitalradio.es&res=1600x900
+#EXTINF:0,Cadena Ser - Las Palmas country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LAS_PALMAS.mp3
+#EXTINF:0,A Super Radio - myradio.com/08opip0u0i8pio9i9i country="Spain" countrycode="ES" language="españa" codec="MP3"
+https://caster05.streampakket.com/proxy/8321/stream
+#EXTINF:0,EDM FESTIVAL - Online Radio country="Spain" countrycode="ES" language="English, Spanish, Russian, French, Italian" codec="MP3"
+https://stream.0nlineradio.com/edm-festival?ref=radiobrowser
+#EXTINF:0,Ibiza Radio - Chill country="Spain" countrycode="ES" codec="MP3"
+https://radio2.vip-radios.fm:18018/stream-128kmp3-IbizaChill
+#EXTINF:0,Zona Rap Radio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://radio.zonarap.es/listen/zona_rap_radio/radio.mp3
+#EXTINF:0,MixFM Gran Canaria country="Spain" countrycode="ES" language="German" codec="MP3"
+https://mixfm.radionetz.de/mixfm.mp3
+#EXTINF:0,Radio Marca Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC
+#EXTINF:0,Chanquete FM 102.5 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://185.23.192.118:8014/;
+#EXTINF:0,Radio Remember country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-164.zeno.fm/vth4gamdntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2dGg0Z2FtZG50enV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjBwMjdydG5LU1J5Uk1WdHVCSkJjcEEiLCJpYXQiOjE3NDA4NzY2ODksImV4cCI6MTc0MDg3Njc0OX0.C895dopT7rEuOlpWiF7fF2IwhjTj5Oje8WzcLOdV0G0
+#EXTINF:0,Cadena SER Coruña country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_CORUNA.mp3
+#EXTINF:0,Loca FM Deep Techno country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8066/live
+#EXTINF:0,Cadena Ser + Córdoba country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_CORDOBA.mp3
+#EXTINF:0,Ràdio l'Hospitalet de l'Infant en directe Ràdio l'Hospitalet de l'Infant country="Spain" countrycode="ES" language="catalán" codec="MP3"
+https://streaming.enacast.com/radiohospitalet56.mp3
+#EXTINF:0,Intimidad Relax country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://eu1.lhdserver.es:9121/stream
+#EXTINF:0,Radio Primavera GC 107.3 FM country="Spain" countrycode="ES" language="German" codec="MP3"
+https://stream.radio-pv.com/
+#EXTINF:0,Cadena SER Radio MADRID country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+http://server7.20comunicacion.com:8040/
+#EXTINF:0,Radio España country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNZbjJqMERBVFd1SW8wSUJaV0dOcFEiLCJpYXQiOjE3OTA0MjY1MzAsImV4cCI6MTc5MDQyNjU5MH0.bcwaIIJxrzcxLo7mmbm8dkqiKBxzTY3DsOqbSQXlBXQ
+#EXTINF:0,Cadena SER Málaga country="Spain" countrycode="ES" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/SER_MALAGA.mp3
+#EXTINF:0,Chanquete FM 99.5 country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://185.23.192.118:8008/;
+#EXTINF:0,Costa Del Mar Madrid country="Spain" countrycode="ES" codec="AAC"
+https://radio2.vip-radios.fm:18064/stream-RadioDNS-ST
+#EXTINF:0,_Funky Corner Radio (Spain) country="Spain" countrycode="ES" language="english" codec="AAC+"
+https://ais-sa2.cdnstream1.com/2447_96.aac
+#EXTINF:0,RNE - Radio Clásica country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8
+#EXTINF:0,RNE Radio 5 Galicia country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://f131.rndfnk.com/star/crtve/rne5/lcg/mp3/128/stream.mp3?cid=01GEP53FAF08XXF9WHNDFYA8SJ&sid=38HJAGZ6rSProR2woSIoBS6RxTu&token=Dx6kVclbEBfoUL0cUfo3BrWpDi2Icy5uBPjIQtnr3RY&tvf=06fLNe7fihhmMTMxLnJuZGZuay5jb20
+#EXTINF:0,Pop Music Station [RU] country="Spain" countrycode="ES" language="English, Spanish, Russian, French, Italian" codec="MP3"
+https://stream.vyshka24.ru/radio24
+#EXTINF:0,Adagio Radio HD country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3
+#EXTINF:0,Ibiza Sonica country="Spain" countrycode="ES" language="english,spain" codec="MP3"
+https://ibizasonica.streaming-pro.com:8000/ibizasonica
+#EXTINF:0,K-Rock Europe country="Spain" countrycode="ES" codec="MP3"
+http://tv.radiohosting.online:8982/stream
+#EXTINF:0,Remember VIP Radio country="Spain" countrycode="ES" language="spanish" codec="AAC"
+http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417
+#EXTINF:0,#1 Splash Lounge country="Spain" countrycode="ES" language="english" codec="MP3"
+https://ais-sa2.cdnstream1.com/2209_128.mp3
+#EXTINF:0,FLOW RADIO country="Spain" countrycode="ES" language="Spanish" codec="AAC+"
+https://flow.urbanrevolution.es:8445/flow
+#EXTINF:0,Radio Libertad country="Spain" countrycode="ES" language="español internacional" codec="MP3"
+https://server9.emitironline.com:19482/stream?cb=1708722000350
+#EXTINF:0,Radio Flow Santander country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://topradio.uno:8018/live?1780468523684
+#EXTINF:0,Chanquete Costa del Sol 105.2 FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://185.23.192.118:8012/;
+#EXTINF:0,Digital Hits FM country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://dhits.frilab.com:8443/dhits
+#EXTINF:0,Ibiza Radios Hits country="Spain" countrycode="ES" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18024/stream-128kmp3-IbizaHits
+#EXTINF:0,Fiesta 89.1 FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://acp2.lorini.net:36050/stream
+#EXTINF:0,Radio Galega Música country="Spain" countrycode="ES" language="galician" hls="1" codec="AAC"
+https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8
+#EXTINF:0,Radio Intereconomía country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://intereconomia.emitironline.com/
+#EXTINF:0,Dark City Signal country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://audiostream.hkprime.com/stream
+#EXTINF:0,Fiebre Latina Radio 96.6 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://eu1.lhdserver.es:9035/stream
+#EXTINF:0,Onda Wantuki country="Spain" countrycode="ES" language="inglés/portugués/español" codec="MP3"
+https://stream-53.zeno.fm/5dfkzqm70s8uv?zs=7mVurCDLSPy5bKKzKX0EYQ
+#EXTINF:0,99.9 Plaza Radio Valencia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream1.solstreaming.com:8112/stream
+#EXTINF:0,PabloMix Music country="Spain" countrycode="ES" language="español - latinoamerica" codec="MP3"
+https://sonic2.sistemahost.es/8068/stream
+#EXTINF:0,COPE Santander country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://wecast01-h-cloud.flumotion.com/copesedes/santander.mp3
+#EXTINF:0,Verbena FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es:8222/stream
+#EXTINF:0,Ser - Segovia 20241023 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://20073.live.streamtheworld.com:3690/SER_ASO_SEGOVIA_SC
+#EXTINF:0,El Toro TV country="Spain" countrycode="ES" language="español internacional" hls="1" codec="UNKNOWN"
+https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
+#EXTINF:0,Amor FM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://stream.zeno.fm/fqmu9c005hhvv
+#EXTINF:0,Ibiza.fm country="Spain" countrycode="ES" language="english" codec="AAC"
+https://streaming.radiostreamlive.com/ibizafm
+#EXTINF:0,DEEP NU HOUSE Radio by SO&SO country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+https://c4.radioboss.fm:18286/dnh
+#EXTINF:0,Antena 2000 country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://eu1.fastcast4u.com/proxy/antena2000?mp=/1
+#EXTINF:0,FIESTA FM LEVANTE - ALICANTE 88，4 / ELCHE 95.2 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://cdn4.onstream.audio:9181/stream
+#EXTINF:0,90 FM (95.2( country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://185.23.192.118:8010/;
+#EXTINF:0,Jazz Crusader country="Spain" countrycode="ES" language="german" codec="MP3"
+https://jazzcrusader.stream.laut.fm/jazzcrusader
+#EXTINF:0,DiscomanÍa country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://server5.mediasector.es:8060/discomania
+#EXTINF:0,+Buena FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/8156/stream
+#EXTINF:0,LOCA FM TechHouse country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8046/live
+#EXTINF:0,Radio Sierra Norte COPE country="Spain" countrycode="ES" codec="MP3"
+https://sonic.mediatelekom.net/8096/stream
+#EXTINF:0,RNE Radio Nacional Almería country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rne1/alm/mp3/high
+#EXTINF:0,Otaku MusicRadio country="Spain" countrycode="ES" language="japanese" codec="MP3"
+http://kathy.torontocast.com:2880/;
+#EXTINF:0,Cadena 100 Barcelona country="Spain" countrycode="ES" hls="1" codec="MP3"
+https://cadena100bcn-cope.flumotion.com/playlist.m3u8
+#EXTINF:0,Ràdio Arrels country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://stream.radios-arra.fr:8000/radioarrels
+#EXTINF:0,Radio Voz (A Coruña) country="Spain" countrycode="ES" language="Galician, Spanish" codec="MP3"
+https://live.radiovoz.es/mp3/stream_coruna.mp3
+#EXTINF:0,Europa FM Guipuzcoa country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://stream.zeno.fm/se76qau1hc9uv
+#EXTINF:0,Radio Ibizing country="Spain" countrycode="ES" language="English, Spanish" codec="MP3"
+https://a8.asurahosting.com:6850/radio.mp3
+#EXTINF:0,Swing latinos FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://eu1.lhdserver.es:9033/stream
+#EXTINF:0,RNE Radio 5 Valencia country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://d131.rndfnk.com/star/crtve/rne5/vlc/aac/128/stream.aac?cid=01GEP70HQKHM3WJB5GHG662KX3&sid=2MHsjXUN7pFK03vBbXrL08rOPRJ&token=Gu5PoCVPt238lI_sOeSzHZPRNJrKj8eeS4mPRqXzSX4&tvf=AvB-hceGRxdkMTMxLnJuZGZuay5jb20
+#EXTINF:0,Hit radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stm1.emiteonline.com:8004/hitelgrado
+#EXTINF:0,COPE Albacete country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://wecast27-o-cloud.flumotion.com/copesedes/albacete.mp3
+#EXTINF:0,Radio DOS 84 country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://188.93.73.7:8064/
+#EXTINF:0,HKM radio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://stream.zenolive.com/rhf9cqkz3yzuv.aac
+#EXTINF:0,RADIO ZAFIRO country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/k5hwh3uuanxtv
+#EXTINF:0,Catalunya Música (CatMúsica) country="Spain" countrycode="ES" language="catalan" codec="AAC"
+https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3
+#EXTINF:0,COPE Granada-Sta.Fe country="Spain" countrycode="ES" codec="MP3"
+https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3
+#EXTINF:0,Cadena SER Radio San Sebastián country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_PONTEVEDRAAAC.aac
+#EXTINF:0,RFC Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://lyra.shoutca.st:8151/rfcmp3
+#EXTINF:0,naiz:irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://zuzenean.naizirratia.eus/naiz_irratia.mp3
+#EXTINF:0,Inolvidable FM country="Spain" countrycode="ES" codec="MP3"
+https://uk1.streamingpulse.com/ssl/inolvidablefm
+#EXTINF:0,Radio Almaina 64kbps country="Spain" countrycode="ES" language="espanish" codec="MP3"
+https://radiobot.radioslibres.info/listen/radio_almaina/radio.mp3
+#EXTINF:0,Dynamis Radio (87.5 FM) Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://control.streaming-pro.com:8014/stream
+#EXTINF:0,BigTunesRadio -  Oldschool country="Spain" countrycode="ES" codec="MP3"
+http://185.183.35.33:8000/oldschool.mp3
+#EXTINF:0,Talk Radio Europe country="Spain" countrycode="ES" language="english" codec="MP3"
+http://s3.yesstreaming.net:7014/stream
+#EXTINF:0,RadioTop20 Terrassa country="Spain" countrycode="ES" language="castellano. español,catalán" codec="MP3"
+https://app.sonicpanelradio.com/8448/stream
+#EXTINF:0,BikiniFM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.emisorasmusicales.net/listen/bikini_fm/bikinifm.mp3
+#EXTINF:0,Sonaos fm country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://centova.streamrdm.com:4449/stream
+#EXTINF:0,Cuac FM country="Spain" countrycode="ES" language="castellano. español,galego,galician,spanish" codec="MP3"
+https://streaming.cuacfm.org/cuacfm-128k.mp3
+#EXTINF:0,Remember the music FM 96.6 country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://eu1.lhdserver.es:9041/stream
+#EXTINF:0,Radio Guateque FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://eu1.lhdserver.es:3219/stream
+#EXTINF:0,1 Slow-Radio - laut.fm country="Spain" countrycode="ES" language="english" codec="MP3"
+https://1slowradio.stream.laut.fm/1_slowradio
+#EXTINF:0,Radio Bluesflac country="Spain" countrycode="ES" codec="OGG"
+https://audio-edge-jfbmv.sin.d.radiomast.io/radioblues-flac?t=nightvision%3Fs%3D88baf5be-4b2d-416a-afc6-b0d9be7c9f1e&cachebuster=5213503296919065
+#EXTINF:0,RNE - Radio Nacional de España country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rne1/mad/mp3/high
+#EXTINF:0,Ibiza Global Classics country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://control.streaming-pro.com:8000/ibizaglobalclassics.mp3
+#EXTINF:0,Cadena Ser + Valencia country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_VALENCIA.mp3
+#EXTINF:0,Costa Del Mar Smooth Jazz country="Spain" countrycode="ES" language="espanish,spanish" codec="MP3"
+https://radio4.cdm-radio.com:18024/stream-mp3-Smooth
+#EXTINF:0,COPE A CORUÑA country="Spain" countrycode="ES" language="espaňol" codec="MP3"
+https://wecast-bl01.flumotion.com/copesedes/lacoruna.mp3
+#EXTINF:0,Radio Tirso Libertaria country="Spain" countrycode="ES" language="castilian,spanish" codec="OGG"
+https://giss.tv:666/tirsolibertaria.ogg
+#EXTINF:0,Cadena Ser Madrid Sur country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://25453.live.streamtheworld.com/SER_MAS_MADRID_SC
+#EXTINF:0,Cadena Ser + Mallorca country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MALLORCA.mp3
+#EXTINF:0,RADIOLE (España) country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://20043.live.streamtheworld.com/RADIOLE.mp3
+#EXTINF:0,Radio Intercontinental - Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://cast5.servcast.net/proxy/inter/stream
+#EXTINF:0,limite fm country="Spain" countrycode="ES" codec="MP3"
+https://radio.serviciosderadio.com/listen/limite_fm/radio.mp3
+#EXTINF:0,Radio THE CLUB - Mallorca 92.0 FM country="Spain" countrycode="ES" codec="AAC"
+https://relay.stream.enacast-cloud.com:30256/radioclubmovilHD.mp3
+#EXTINF:0,Radio Nervión country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://gruponervion.streaming-pro.com:6131/
+#EXTINF:0,Canal Sur Radio Musica country="Spain" countrycode="ES" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/csm.mp3
+#EXTINF:0,Xtra FM (South) country="Spain" countrycode="ES" language="dutch,english" hls="1" codec="AAC"
+https://hls1.eu.peppermindmedia.com/xtrafm/south/XtraFMSouth.m3u8
+#EXTINF:0,La MIX Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://lamixradio.com/radio
+#EXTINF:0,80s Super Dancefloor country="Spain" countrycode="ES" language="english,spanish" codec="AAC+"
+https://s41.myradiostream.com:33604/;
+#EXTINF:0,IdòFM country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://ido.omedia.cat/listen/idofm/idofm.mp3
+#EXTINF:0,esRadio Granada country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://azura.abcorp.es/listen/esradio_granada/radio.mp3
+#EXTINF:0,Qfm country="Spain" countrycode="ES" codec="MP3"
+http://51.255.235.165:5092/;
+#EXTINF:0,Estéreo Latino 103.8 FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://server3.20comunicacion.com:8028/;
+#EXTINF:0,EITB Euskal Kantak country="Spain" countrycode="ES" language="Basque" hls="1" codec="AAC"
+http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
+#EXTINF:0,Radio Radio Network Jazz country="Spain" countrycode="ES" codec="MP3"
+https://premium.streams.gr/sc/rrnjazz/stream
+#EXTINF:0,Ycoden Daute Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://pr1cen101.emisionlocal.com:8060/live
+#EXTINF:0,Radio Dance o Matic country="Spain" countrycode="ES" language="english" codec="MP3"
+http://76.13.48.233/listen/dance_o_matic/radio.mp3
+#EXTINF:0,Hitz Latino FM country="Spain" countrycode="ES" codec="MP3"
+http://stream.zeno.fm/aq899a53rs8uv
+#EXTINF:0,EsRadio Asturias country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://server9.emitironline.com:8822/radio
+#EXTINF:0,PlayTrance Radio-TV (Main Channel Normal Quality) country="Spain" countrycode="ES" codec="AAC"
+http://s1.pprj.link:8000/playtrance-main-low
+#EXTINF:0,Marbescop country="Spain" countrycode="ES" language="French" codec="MP3"
+https://play.radioking.io/marbescop
+#EXTINF:0,LOS40 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://20103.live.streamtheworld.com/LOS40_SC
+#EXTINF:0,GBR - Gamebytesradio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://broadcast.shoutcheap.com/proxy/gbrgameb/stream
+#EXTINF:0,La flamenca country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/listen/la_flamenca/laflamenca.mp3
+#EXTINF:0,Radio Sierra de Aracena country="Spain" countrycode="ES" codec="MP3"
+https://server10.emitironline.com:10044/radio.mp3
+#EXTINF:0,Cadena SER - Radio Vigo country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3
+#EXTINF:0,esRadio Castilla y León country="Spain" countrycode="ES" language="castellano. español,spanish" codec="AAC+"
+https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac
+#EXTINF:0,Cope Zaragoza country="Spain" countrycode="ES" codec="MP3"
+https://zaragoza-copesedes-rrcast.flumotion.com/copesedes/zaragoza-low.mp3
+#EXTINF:0,SONS iradio country="Spain" countrycode="ES" language="galician" codec="MP3"
+https://pl.crystalweb.net:6640/stream
+#EXTINF:0,Radio Galega country="Spain" countrycode="ES" hls="1" codec="AAC"
+https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
+#EXTINF:0,Xtra FM (North) country="Spain" countrycode="ES" language="dutch,english" hls="1" codec="AAC"
+https://hls1.eu.peppermindmedia.com/xtrafm/north/XtraFMNorth.m3u8
+#EXTINF:0,Ibiza World Club Tour Channel country="Spain" countrycode="ES" language="english" codec="MP3"
+https://ibiza-audiomediaradio.radioca.st/ibiza
+#EXTINF:0,Ecuashyri Radio 103.7 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.hdserver.biz:9336/;/stream
+#EXTINF:0,Holiday Gym FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://holidaygym.emitironline.com/
+#EXTINF:0,Cinema Radio country="Spain" countrycode="ES" codec="MP3"
+https://stream.tunerplay.com/listen/hit24radio/cinemaradio
+#EXTINF:0,AIthropology Lab FM country="Spain" countrycode="ES" language="english,french,portuguese,spanish" codec="MP3"
+https://it.tail7acb88.ts.net/aithropology.mp3
+#EXTINF:0,Cadena SER Radio Menorca country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+http://server10.emitironline.com:8040/
+#EXTINF:0,Nadal iradio country="Spain" countrycode="ES" codec="MP3"
+https://pl.crystalweb.net:5112/stream
+#EXTINF:0,Cadena Ser + Alicante country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ALICANTE.mp3
+#EXTINF:0,Radio Topo country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radiobot.radioslibres.info/radio/8060/radio.mp3
+#EXTINF:0,Radio Universitaria León country="Spain" countrycode="ES" language="spanish" codec="OGG"
+http://radio.unileon.es:8000/radio-unileon-320
+#EXTINF:0,Radio Espinosa Merindades country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://srv7021.dns-lcinternet.com/8072/stream
+#EXTINF:0,Classic Old Time Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream.zeno.fm/b6v6nu8uhnruv
+#EXTINF:0,Xing Liming Palace - FengHuang FM country="Spain" countrycode="ES" language="chinese" codec="MP3"
+https://stream.zeno.fm/mqk26vrxshstv
+#EXTINF:0,Canal Ebro Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.capsulaimposible.com:8000/stream/2/canalebro.mp3
+#EXTINF:0,Kora country="Spain" countrycode="ES" codec="AAC"
+http://myradio24.org/koraradio
+#EXTINF:0,RNE Radio 1 Galicia country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rne1/gal/mp3/high
+#EXTINF:0,#1 Splash Spa country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+https://ais-sa2.cdnstream1.com/2347_128.mp3
+#EXTINF:0,Canal Axarquía 89.6 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radioserver11.profesionalhosting.com:9177/live
+#EXTINF:0,Smooth Jazz Classics by Cloud Jazz country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/w3phtkukfg8uv
+#EXTINF:0,Radio Calella country="Spain" countrycode="ES" codec="MP3"
+https://sonic.sistemahost.es:8100/stream
+#EXTINF:0,CON LETRA MAYÚSCULA RADIO country="Spain" countrycode="ES" language="español españa" codec="MP3"
+https://stream.zeno.fm/1uk1bcorzuhvv
+#EXTINF:0,Ruud Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://ruudradio.duckdns.org/ruudradio/stream
+#EXTINF:0,Fiesta FM 87.6 country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://radio.fiestamallorca.com/fiesta?1724972882139
+#EXTINF:0,Flamenco Radio country="Spain" countrycode="ES" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3
+#EXTINF:0,Cadena Ser + country="Spain" countrycode="ES" language="espaňol" codec="AAC+"
+https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac
+#EXTINF:0,[REE]   Radio Exterior de España country="Spain" countrycode="ES" hls="1" codec="UNKNOWN"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
+#EXTINF:0,Radio Nostalgia Spain country="Spain" countrycode="ES" language="English, Spanish" codec="MP3"
+http://streamingv2.shoutcast.com/nostalgiaspain
+#EXTINF:0,OndaCero Castellón country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://19993.live.streamtheworld.com/OC_CASTELLONAAC/HLS/playlist.m3u8
+#EXTINF:0,Onda 80 Radio Bellvitge country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radiostreamingserver.com/listen/onda80bellvitge/radio.mp3
+#EXTINF:0,IB3 Ràdio Mallorca country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://icecast.ib3radio.com/ib3radio.mp3
+#EXTINF:0,#1 Splash 90s country="Spain" countrycode="ES" language="english" codec="MP3"
+https://c4.auracast.net/radio/8050/radio.mp3
+#EXTINF:0,Los 40 Asturias country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://27913.live.streamtheworld.com/LOS40_ASO_ASTURIASAAC.aac
+#EXTINF:0,Tormes FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://str1.mediatelekom.net/proxy/tormesfm/stream
+#EXTINF:0,RNE Murcia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d121.rndfnk.com/star/crtve/rne1/mur/mp3/128/stream.mp3?cid=01GEP3ZKY6YSV20P6RMNTKNDD6&sid=2ar2W2AJRHCleglLtfnn6nLklsU&token=25qdZ9PRjFVlFZkLiFrLLCHGs5cDbRXkhlVCjXwNN8Q&tvf=kGi_U96sqRdkMTIxLnJuZGZuay5jb20
+#EXTINF:0,Radio Terrícola. Onda Superviviente. country="Spain" countrycode="ES" codec="MP3"
+https://radios.blumhost.es:8070/stream
+#EXTINF:0,Khaos FM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://streaming0103.sonicpanelradio.com:8050/stream
+#EXTINF:0,GRX BIT RADIO on line country="Spain" countrycode="ES" language="Spanish" codec="AAC"
+https://streaming.elitecomunicacion.cloud:8350/stream
+#EXTINF:0,RockStar Madrid country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://stream.emisorasmusicales.net/radio/8060/rockstar.mp3
+#EXTINF:0,Catalunya Música country="Spain" countrycode="ES" language="catalan" hls="1" codec="UNKNOWN"
+https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
+#EXTINF:0,Radio MARCA Asturias country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.enacast.com/radiomarcaasturiasHD.mp3
+#EXTINF:0,Cadena Ser + Bilbao country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_BILBAO.mp3
+#EXTINF:0,Radio Sierra FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://srv7031.dns-lcinternet.com/8050/stream
+#EXTINF:0,Cope Madrid FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3
+#EXTINF:0,Formula Hit Galicia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://s18.myradiostream.com/:8074/stream/1/
+#EXTINF:0,Corazón FM 89.2 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream2.emisorasmusicales.net/listen/corazon_fm/corazonfm.mp3
+#EXTINF:0,Pollença country="Spain" countrycode="ES" language="Spanish, Catalan" codec="MP3"
+https://stream.recasound.es/proxy/radiopollensa/stream
+#EXTINF:0,Mataró Ràdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://relay.stream.enacast-cloud.com:30049/mataroradioHD.mp3
+#EXTINF:0,Radio Vilasound Ibiza 92.7 FM country="Spain" countrycode="ES" codec="AAC"
+https://s9.citrus3.com:8174/stream
+#EXTINF:0,7TV CADIZ country="Spain" countrycode="ES" language="español internacional" hls="1" codec="UNKNOWN"
+https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+#EXTINF:0,Onda Tenerife country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radioserver11.profesionalhosting.com/proxy/pkg90177?mp=/stream
+#EXTINF:0,Cadena SER - Radio Salamanca country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://27903.live.streamtheworld.com/SER_SALAMANCAAAC.aac
+#EXTINF:0,Radio Marca Malaga country="Spain" countrycode="ES" codec="MP3"
+https://malagafm.streaming-pro.com:8131/malagafmmobile
+#EXTINF:0,Cadena Ser Radio Galicia country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+http://25543.live.streamtheworld.com/SER_GALICIA_SC
+#EXTINF:0,Ibiza Sonica Club country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://ibizasonica.streaming-pro.com:8011/sonicaclub
+#EXTINF:0,esRadio_AAC country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://livestreaming9.esradio.fm/aaclive32
+#EXTINF:0,Ibiza Sonica | Sonica Futura country="Spain" countrycode="ES" codec="MP3"
+https://n10.radiojar.com/vt992kyru72vv
+#EXTINF:0,onda digital fm guadalajara country="Spain" countrycode="ES" codec="MP3"
+https://radio.serviciosderadio.com/listen/onda_digital_fm_guadalajara/radio.mp3
+#EXTINF:0,Ataria Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://server8.emitironline.com:18444/stream
+#EXTINF:0,Free FM Classical country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://stream.zeno.fm/x5jlpogsaedvv
+#EXTINF:0,40.200 Radio Villa country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://sonic.sistemahost.es/40200radiovilla/stream
+#EXTINF:0,Queer Uno country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.queer.uno/main.mp3
+#EXTINF:0,Deluxe Radio - Flamenco Flow country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://stream.zeno.fm/z9fm6v2d6ehvv
+#EXTINF:0,Ràdio Capital country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.martiproduccions.com:8000/capitalhd
+#EXTINF:0,Radio España - Directo country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+http://stream-156.zeno.fm/ocinyyji4rntv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvY2lueXlqaTRybnR2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoidDc4X1N2bFRRamFDc2drbWI4MEtUZyIsImlhdCI6MTc2ODQ1OTA4NCwiZXhwIjoxNzY4NDU5MTQ0fQ.CCTHpaSX8NRfLXGtKsTxDD41V-88RgRrjItVaTtyAgU
+#EXTINF:0,Bakanos FM 97.0 - 97.1 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/cxmx1evtzwzuv
+#EXTINF:0,Ona 92 FM country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://ona92fm.es/radio
+#EXTINF:0,Canal Sur radio Granada country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/csrgra.mp3
+#EXTINF:0,Cadena Ser + Toledo country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_TOLEDO.mp3
+#EXTINF:0,Radio Poniente country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://broadcast.radioponiente.org:8036/;
+#EXTINF:0,La Cheverisima Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://samuel.i-radio.co:8000/lacheverisima
+#EXTINF:0,Cadena Digital 97.8 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://185.23.192.118:8006/;
+#EXTINF:0,Antena Cemu Radio 89.2 FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://str1.mediatelekom.net:8110/;
+#EXTINF:0,DABClassic Radio country="Spain" countrycode="ES" hls="1" codec="AAC"
+https://studio.dabclassic.com/hls/dabclassic/live.m3u8
+#EXTINF:0,Formula Hit country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.sistemahost.es/8176/stream?1785319144024
+#EXTINF:0,Efecto FM 89.0Mhz country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://directo.efectofm.es:19000/;
+#EXTINF:0,La Bomba Radio Asturias country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stm2.emiteonline.com:9014/labomba
+#EXTINF:0,Hola 95.7 FM 1 Costa Calma country="Spain" countrycode="ES" language="english,german" codec="MP3"
+http://5.135.183.124:8207/stream
+#EXTINF:0,Durango Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://control.streaming-pro.com:6006/durangoirratia.mp3
+#EXTINF:0,FeLove Biblia en Español country="Spain" countrycode="ES" language="español internacional" codec="MP3"
+http://radio.produccionescasaverde.com:8696/autodj
+#EXTINF:0,Onda Aragonesa country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://eu1.lhdserver.es:9046/stream
+#EXTINF:0,7.7 RADIO LA PALMA (FM 88.3 - 99.8) country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radioserver11.profesionalhosting.com/proxy/suoqgqzc?mp=/stream
+#EXTINF:0,LOCA FM House country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8026/live
+#EXTINF:0,Flamenco FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/8534/;
+#EXTINF:0,Remember Vip Techno country="Spain" countrycode="ES" language="castellano. español,spanish" codec="AAC"
+https://stream-153.zeno.fm/xilwjn4t17qvv
+#EXTINF:0,FÓRMULA FUN country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://s30.myradiostream.com/30464/listen.mp3
+#EXTINF:0,http://str3.openstream.co/273 country="Spain" countrycode="ES" codec="MP3"
+http://str3.openstream.co/273
+#EXTINF:0,Mad Radio Barcelona country="Spain" countrycode="ES" codec="MP3"
+https://c2.radioboss.fm/stream/588
+#EXTINF:0,pp country="Spain" countrycode="ES" hls="1" codec="MP4"
+https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
+#EXTINF:0,Dunas FM 94.4 y 94.2 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/8424/stream/;
+#EXTINF:0,Radio Maria Spain Espana country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://dreamsiteradiocp.com:8060/;stream.mp3
+#EXTINF:0,Loca FM Industrial country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8076/live
+#EXTINF:0,Blackstreet Radio country="Spain" countrycode="ES" language="spain" codec="AAC"
+https://listen.antonioesteve.es/listen/blackstreet_radio/live128.aac
+#EXTINF:0,Xorroxin Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://control.streaming-pro.com:6002/xorroxinirratia.mp3
+#EXTINF:0,Hits 1 Mallorca country="Spain" countrycode="ES" language="afrikaans,english,sotho,spanish" codec="MP3"
+https://radio7.pro-fhi.net/radio/9006/hits1ibiza
+#EXTINF:0,Vaughan Radio country="Spain" countrycode="ES" codec="MP3"
+https://cdn-peer021.streaming-pro.com:8058/vaughanradio.mp3
+#EXTINF:0,Taronja ràdio Girona country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://radio.martiproduccions.com/listen/taronjagirona/taronjagirona
+#EXTINF:0,Radio FilispiM country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://streaming.cuacfm.org/filispim.mp3
+#EXTINF:0,OndaCERO Murcia country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://28563.live.streamtheworld.com/OC_MURCIAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Amas-de-uno
+#EXTINF:0,Play Trance Radio Uplifting Only Channel (High Quality) country="Spain" countrycode="ES" codec="AAC"
+https://streaming.playtrance.com/playtrance-uplifting-high
+#EXTINF:0,Jazz FM Spain country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://ns1.estaciondigital.es/listen/jazzfmspain/live
+#EXTINF:0,Ibiza - Funky country="Spain" countrycode="ES" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18030/stream-128kmp3-IbizaFunky
+#EXTINF:0,Radio Esport 94.1 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.radioesport914.com:8000/stream
+#EXTINF:0,RAP 107 country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+http://relay.stream.enacast-cloud.com:30048/rap56.mp3
+#EXTINF:0,Canal Extremadura Radio country="Spain" countrycode="ES" language="spanish" hls="1" codec="MP4"
+https://dpdcrurkn82q1.cloudfront.net/wct-24e14bfa-c6bf-4b58-9b12-dda97484f818/continuous/4d975a39-0232-43e0-9277-9503453777a9/radio-live/radio_128k-aac.m3u8
+#EXTINF:0,Radio La Granja 102.1 FM country="Spain" countrycode="ES" codec="MP3"
+https://radiobot.radioslibres.info/listen/radio_la_granja/rlg.mp3
+#EXTINF:0,Inthemix FM 96.2 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.enantena.com:8000/radiosentmenat96.mp3
+#EXTINF:0,Ràdio Arenys country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/radioarenysdemar128.mp3
+#EXTINF:0,Misterio FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g
+#EXTINF:0,Radio Murta country="Spain" countrycode="ES" language="catalan,espaňol,spanish" codec="MP3"
+https://stream.recasound.es/proxy/radiomurta/stream
+#EXTINF:0,Radio Serranía country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-175.surfernetwork.com/suyydyfgwf9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzdXl5ZHlmZ3dmOXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ino3MlU2UExyVDgtTldMZ2R6UWRxZUEiLCJpYXQiOjE3OTAzNzQ1OTksImV4cCI6MTc5MDM3NDY1OX0.5ckw4GFTnCRSfyAaHWne_F06G_eae8UgvZhUmLtmRns
+#EXTINF:0,Ibiza - Smooth Jazz country="Spain" countrycode="ES" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18033/stream-128kmp3-IbizaSmooth
+#EXTINF:0,Zintzilik Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://aizu.maritxusarea.eus/listen/zintzilik_irratia/radio.mp3
+#EXTINF:0,Vuelve el Remember country="Spain" countrycode="ES" language="spain" codec="MP3"
+https://cast1.asurahosting.com/proxy/javier1/stream
+#EXTINF:0,Hitz 90s FM country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/1q3dwmd6yf8uv
+#EXTINF:0,Mixadance Fm country="Spain" countrycode="ES" language="English" codec="MP3"
+http://stream.mixadance.fm:8000/mixadance
+#EXTINF:0,Radio Guardo country="Spain" countrycode="ES" codec="MP3"
+http://server10.emitironline.com:10654/radi
+#EXTINF:0,Cadena Ser + Granada country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_MAS_GRANADA.mp3
+#EXTINF:0,Almodóvar en La Onda 107.2 FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://nrf1.newradio.it:9972/stream
+#EXTINF:0,Flash Radio country="Spain" countrycode="ES" codec="AAC"
+https://flashradioserver.es/radio/8000/radio.mp3
+#EXTINF:0,Salvaje FM country="Spain" countrycode="ES" codec="MP3"
+http://164.138.208.21:8154/
+#EXTINF:0,Radio Guijuelo country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radio.guijuelo.es/emision/directo.mp3
+#EXTINF:0,LocaFM Melodic Deep country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8056/live
+#EXTINF:0,AdagioRadio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.tunerplay.com/radio/8010/adagioradio.mp3
+#EXTINF:0,PLAY FM country="Spain" countrycode="ES" codec="AAC"
+https://radioplaneta.emitironline.com:9000/radio
+#EXTINF:0,Onda Bierzo country="Spain" countrycode="ES" codec="MP3"
+https://pr1cen101.emisionlocal.com/proxy/ondabierzo?mp=/stream
+#EXTINF:0,Marca Valladolid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radiomarcavalladolid.streaming-pro.com:6106/radiomarca.mp3
+#EXTINF:0,Radio Piratona 106.1 FM Vigo country="Spain" countrycode="ES" language="galego" codec="OGG"
+https://zeppelin.streampunk.cc/_stream/radiopiratona.ogg
+#EXTINF:0,Tarragona Ràdio country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+https://enacast.com/tarragonaradio/streams/SD
+#EXTINF:0,Oasis FM Tenerife country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream3.themediasite.co.uk:8128/
+#EXTINF:0,Cadena SER Santander country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SANTANDER.mp3
+#EXTINF:0,RNE Radio 5 Cartagena country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d121.rndfnk.com/star/crtve/rne5/crt/mp3/128/stream.mp3?cid=01GEPY85J4FZ50K0956C6QZ4TT&sid=2ar1h9FifG7sqNVZxCzJSo1f7fk&token=TVD8UCJOI3n7sREjfbHHyvVozfE9KGpEyZVnRwsqUsU&tvf=k-AvSYCsqRdkMTIxLnJuZGZuay5jb20
+#EXTINF:0,Radio Cowabunga country="Spain" countrycode="ES" language="Spanish" codec="AAC"
+https://hello.citrus3.com:2020/stream/radiocowabunga
+#EXTINF:0,Makina Fm country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/roqewn7dp4gtv
+#EXTINF:0,La Indie Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.emisorasmusicales.net/listen/la_indie/laindie-madrid.mp3
+#EXTINF:0,La mega country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/listen/la_mega/lamega.mp3
+#EXTINF:0,EsRadio Tenerife country="Spain" countrycode="ES" codec="MP3"
+https://panel5.soydigital.fm/8024/live?1678446871465
+#EXTINF:0,Ibiza Live Radio country="Spain" countrycode="ES" codec="MP3"
+https://uksoutha.streaming.broadcast.radio/ibiza-live-radio
+#EXTINF:0,RM Radio country="Spain" countrycode="ES" codec="MP3"
+https://rmradio.es/icecast/web
+#EXTINF:0,RADIO BOB country="Spain" countrycode="ES" codec="MP3"
+https://regiocast.streamabc.net/regc-boblivenational-mp3-192-4076554?sABC=6968604p%231%23p47683ss451oqs8ror068qrn8n897o50%23ubzrcntr&mode=preroll&aw_0_1st.skey=1671400102&cb=286873666&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=["vz9c46692"]&listenerid=c47683ff451bdf8ebe068dea8a897b50&amsparams=playerid:homepage;skey:1768448076
+#EXTINF:0,Radio Malva 104.9FM country="Spain" countrycode="ES" language="catalan,spanish" codec="OGG"
+http://radiomalva.ddns.net:8000/rmbc.ogg
+#EXTINF:0,Costa Del Mar Dance country="Spain" countrycode="ES" codec="MP3"
+https://radio4.cdm-radio.com:18000/stream-mp3-Dance
+#EXTINF:0,Los Megaexitos country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://losmegaexitos.radioca.st/lms
+#EXTINF:0,Mi Amigo Radio， de échte country="Spain" countrycode="ES" language="british english,dutch,flemish" codec="MP3"
+https://stan319bisbis.radioca.st/stream
+#EXTINF:0,Cadena SER - Radio Zamora country="Spain" countrycode="ES" language="castilian,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ZAMORA.mp3
+#EXTINF:0,Radio Aguilar country="Spain" countrycode="ES" codec="MP3"
+https://pr1cen101.emisionlocal.com/proxy/radioaguilar?mp=/stream
+#EXTINF:0,Onda Avilés Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-179.surfernetwork.com/ptzhy52dcchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwdHpoeTUyZGNjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ii1GTlR3eTh2UWhXZG9NQ0Vabi12bEEiLCJpYXQiOjE3OTAwNDA0MjEsImV4cCI6MTc5MDA0MDQ4MX0.qlREFh00JUwW0tcgrGxP8DpuUlsUbHpZhIfsGwaK9sc
+#EXTINF:0,SER Gijón country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GIJON.mp3
+#EXTINF:0,Los 40 Sur country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ASO_MORON.mp3
+#EXTINF:0,Cadena SER - Radio Bierzo country="Spain" countrycode="ES" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_BIERZO.mp3
+#EXTINF:0,RNE - R5 --> Valencia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://f131.rndfnk.com/star/crtve/rne5/vlc/mp3/128/stream.mp3?cid=01GEP70HQKHM3WJB5GHG662KX3&sid=2HgIGK1NtDDUVhSnKN9RWpCUKWE&token=r4st34giurxRWd0CMkMBmwayGa2nB6j_aUgMn_xD7vs&tvf=RH0CSKN9KBdmMTMxLnJuZGZuay5jb20
+#EXTINF:0,Cadena SER Radio Murcia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://25433.live.streamtheworld.com/SER_MURCIA_SC
+#EXTINF:0,Onda Vasca Gipuzkoa country="Spain" countrycode="ES" language="basque,spanish" codec="MP3"
+http://www.ondavasca.com:8000/gipuzkoa
+#EXTINF:0,Cadena Dial - Arahal country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3
+#EXTINF:0,Cadena Ser Guadix country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_GUADIXAAC_SC
+#EXTINF:0,Onda Madrid country="Spain" countrycode="ES" language="spanish" hls="1" codec="MP4"
+https://live.telemadrid.cross-media.es/6389770485112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNDg1MTEyIn0.MZsybG7gZngXIa5TKgjC4kKqA5hzM_oyShyMLKKaohQ/chunklist_audio0.m3u8
+#EXTINF:0,AI Global News country="Spain" countrycode="ES" codec="MP3"
+https://aiglobalnewsradio.com/stream.mp3
+#EXTINF:0,Gaztea Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+http://mp3-eitb.stream.flumotion.com/eitb/gaztea.mp3
+#EXTINF:0,Cadena SER - Miranda de Ebro country="Spain" countrycode="ES" language="castilian,español españa,spanish" codec="AAC+"
+https://25483.live.streamtheworld.com/SER_ASO_MIRANDA_EBROAAC_SC
+#EXTINF:0,SER - Radio Zaragoza country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ZARAGOZA.mp3
+#EXTINF:0,REPLAY NEWS - Español          La radio de información cada 5 minutos country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://replaynewses.ice.infomaniak.ch/replaynewses-128.mp3
+#EXTINF:0,AB95FM country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://stream-280.surfernetwork.com/dwqgk9dxs98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkd3FnazlkeHM5OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImlQODZoN2NyUmp1MFRhb2N1bndnMWciLCJpYXQiOjE3OTAzNzY1MjUsImV4cCI6MTc5MDM3NjU4NX0.h-XOhf19Vs47tFNpI-Mk4wQ1ze4AY40ovC-k-RCrIVw
+#EXTINF:0,copesal country="Spain" countrycode="ES" codec="MP3"
+https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3
+#EXTINF:0,Gozadera Fm country="Spain" countrycode="ES" codec="MP3"
+https://streaming.shoutcast.com/gozadera
+#EXTINF:0,Radio Begur country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com:8000/radiobegurHD.mp3
+#EXTINF:0,Radio Calima country="Spain" countrycode="ES" language="italian" codec="MP3"
+https://escucha.calima.fm/stream
+#EXTINF:0,limite fm guadalajara country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.serviciosderadio.com/listen/limite_fm_guadalajara/radio.mp3
+#EXTINF:0,Los 40 Santander country="Spain" countrycode="ES" language="castellano. español,españa,spanish" codec="AAC+"
+https://22183.live.streamtheworld.com/LOS40_SANTANDERAAC.aac
+#EXTINF:0,Onda Cero Cádiz country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://atres-live.ondacero.es/live/delegaciones/oc/cadiz/master.m3u8
+#EXTINF:0,ANTENITA country="Spain" countrycode="ES" codec="MP3"
+https://vps-9f1e2662.vps.ovh.net/antenitafm
+#EXTINF:0,DMT-FM Psytrance - EU Server country="Spain" countrycode="ES" codec="AAC+"
+https://eu2-centova.serverse.com/proxy/ywycfrxn/stream
+#EXTINF:0,Radio Vitoria country="Spain" countrycode="ES" hls="1" codec="UNKNOWN"
+https://multimedia.eitb.eus/live-content/radiovitoria-hls/bitrate_1.m3u8
+#EXTINF:0,La Antiradio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.laantiradio.com/listen/la_antiradio/laantiradio.mp3
+#EXTINF:0,DMT-FM - EU Server 320k country="Spain" countrycode="ES" language="english" codec="AAC+"
+https://dc1.serverse.com/proxy/ywycfrxn/live
+#EXTINF:0,radio 65 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-166.zeno.fm/sf0qn4ddftktv
+#EXTINF:0,RADIOPERMU country="Spain" countrycode="ES" codec="MP3"
+https://stream.radiopermu.org/listen/radiopermu/radio.mp3
+#EXTINF:0,Sorgintxu Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://stream.zeno.fm/42qzmgdu4tzuv
+#EXTINF:0,Forever The Beatles (MP3) country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream.zeno.fm/bucptksk6ebtv
+#EXTINF:0,Energía Vintage country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://axarquia.emisiononline.es/radio/8000/radio.mp3
+#EXTINF:0,La Clave Stereo 93.6 country="Spain" countrycode="ES" language="espaňol" codec="MP3"
+https://stream.integracionvirtual.com/proxy/laclavestereo?mp=/stream
+#EXTINF:0,Radio Star Terrassa country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming2.elitecomunicacion.es:8202/;
+#EXTINF:0,Remember4U country="Spain" countrycode="ES" language="espanish,español colombia" codec="AAC"
+https://radio.remember4u.es/live
+#EXTINF:0,Canal Sur Radio Sevilla country="Spain" countrycode="ES" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/csrsev.mp3
+#EXTINF:0,Radio Espiritrompa country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radiobot.radioslibres.info/listen/radio_espiritrompa/radio.mp3
+#EXTINF:0,Segura irratia country="Spain" countrycode="ES" language="Basque" codec="MP3"
+https://soporte.ikernet.net:6443/listen/segura_irratia/radio.mp3
+#EXTINF:0,Hala Bedi 1 country="Spain" countrycode="ES" language="euskera" codec="AAC+"
+https://stream.halabedi.eus/1B
+#EXTINF:0,Ràdio Platja d'Aro country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://stream.internetgirona.com:8008/onair
+#EXTINF:0,Xtra FM country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://stream.internetgirona.com:8000/;
+#EXTINF:0,Atlántico Radio 88.3 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.atlanticoradio.es/atlanticoradio
+#EXTINF:0,Decada FM 100.1 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming5.elitecomunicacion.es:8230/;
+#EXTINF:0,Makina _ WiFon Fm country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://pegasus.nucast.co.uk:2020/stream/8024/live
+#EXTINF:0,La Mega Radio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://streaming2.elitecomunicacion.es:8220//stream?type=.mp3
+#EXTINF:0,Radio Oro Marbella country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://185.23.192.118:8004/;stream.mp3
+#EXTINF:0,Cantabria FM 89.9 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream.zeno.fm/jndgdm0esn9vv
+#EXTINF:0,Energía Flamenca country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://axarquia.emisiononline.es/radio/8020/radio.mp3
+#EXTINF:0,Boom FM Granada 103.8 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.elitecomunicacion.es:8086/;
+#EXTINF:0,Radio Europa country="Spain" countrycode="ES" language="german" codec="MP3"
+https://server9.emitironline.com:19144/
+#EXTINF:0,Olimpica Stereo Alicante country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://eu1.lhdserver.es:3083/stream
+#EXTINF:0,Radio San Borondón country="Spain" countrycode="ES" codec="MP3"
+https://cast5.my-control-panel.com/proxy/carlosal/stream
+#EXTINF:0,Pakito FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://nodo102.liveradio.com.es/8016/stream
+#EXTINF:0,Gladys Palmera Radio Online country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streamer.radio.co/sb28a7fb81/listen
+#EXTINF:0,Radio Villaba country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://srv7041.dns-lcinternet.com/8042/stream
+#EXTINF:0,Mozoilo Irratia country="Spain" countrycode="ES" language="castellano. español,euskera" codec="MP3"
+https://a10.asurahosting.com:9060/radio.mp3
+#EXTINF:0,Radio Matorral country="Spain" countrycode="ES" language="spain" codec="MP3"
+https://topradio.uno/proxy/radiomatorral/stream
+#EXTINF:0,Radio Faro de Gracia country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://radiorfg.com/listen/radio_faro_de_gracia/radio.mp3
+#EXTINF:0,Canal Sur Noticias Andalucia country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+#EXTINF:0,Radio Rytmica country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://streamingtumusicaonline.ispgestion.com/listen/rytmica/radio.mp3
+#EXTINF:0,Onda Cero La Bañeza y Astorga country="Spain" countrycode="ES" codec="MP3"
+https://srv7021.dns-lcinternet.com/8012/stream
+#EXTINF:0,Radio Vallekas country="Spain" countrycode="ES" codec="MP3"
+https://radio.radiobot.org/listen/rvk/rvk.mp3
+#EXTINF:0,LOCA FM DANCE country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8025/live
+#EXTINF:0,Radio Salut Catalunya country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://51.38.57.199:9001/stream
+#EXTINF:0,Radio Sevillanas country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radio.wesped.com:8000/stream
+#EXTINF:0,Astra FM country="Spain" countrycode="ES" codec="MP3"
+https://listen.astra.fm/listen/riot/radio.mp3
+#EXTINF:0,Radixu Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://radixu.info/zuzenean/radixu-live-128
+#EXTINF:0,!MODA country="Spain" countrycode="ES" language="hits,spanish" codec="MP3"
+https://server5.mediasector.es:8180/moda.mp3
+#EXTINF:0,RadioTop20.es country="Spain" countrycode="ES" language="american english,espanish,french,online radio" codec="MP3"
+https://sonic.sistemahost.es/8014/stream
+#EXTINF:0,Oro country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://185.23.192.118:8002/;
+#EXTINF:0,Medea Fm Asturias country="Spain" countrycode="ES" codec="MP3"
+https://sonic.mediatelekom.net/8562/;
+#EXTINF:0,Yuh FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/9012/stream
+#EXTINF:0,Ucrania FM country="Spain" countrycode="ES" language="ukranian" codec="MP3"
+https://sonicpanel.streaming10.net:8084/stream
+#EXTINF:0,OpenLab Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://ice04.fluidstream.net/openlab.mp3
+#EXTINF:0,Master FM - Guadalhorce country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radios.lamaster.es:8000/guadalhorce
+#EXTINF:0,Hitz Funky Radio country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/azgx0ktf4p8uv
+#EXTINF:0,Radio Guadaira country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://control.streaming-pro.com:8052/stream
+#EXTINF:0,LOVE RADIO - LOVE.radio country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://loveradio.streamingmedia.it/espana
+#EXTINF:0,Ondamar80 country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://radiostreamingserver.com/listen/ondamar80/live
+#EXTINF:0,Doble V radio 107.9 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/x7wm4rrv5yzuv
+#EXTINF:0,Hispanidad Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stm2.emiteonline.com:9002/hr
+#EXTINF:0,Son Galicia Radio country="Spain" countrycode="ES" language="galego" hls="1" codec="UNKNOWN"
+https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8
+#EXTINF:0,ONE DANCE country="Spain" countrycode="ES" codec="MP3"
+https://stream.onefm.es:8030/one-dance.mp3
+#EXTINF:0,Comboi - La ràdio de la terreta country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://stream.emisorasmusicales.net/listen/comboi/comboi.mp3
+#EXTINF:0,#1 Splash Coffee country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+https://ais-sa2.cdnstream1.com/2345_128.mp3
+#EXTINF:0,Radio Guadalix country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://topradio.uno:8054/autodj
+#EXTINF:0,Cadena Ser + Extremadura country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_EXTREMADURA.mp3
+#EXTINF:0,La Indie country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.emisorasmusicales.net/listen/la_indie/laindie.mp3
+#EXTINF:0,Radio Remember Last country="Spain" countrycode="ES" codec="MP3"
+https://node-25.zeno.fm/5nvz43btqg8uv?rj-ttl=5&rj-tok=AAABd24dwXQAYQSRcz9whBAeXA
+#EXTINF:0,Radio Popular country="Spain" countrycode="ES" codec="MP3"
+https://stream.mediasector.es/listen/radio_popular/radiopopular.mp3
+#EXTINF:0,Beach Grooves Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.beachgrooves.com:9000/;
+#EXTINF:0,Radio Estepona-Costa del Sol country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming2.elitecomunicacion.es:8602/stream
+#EXTINF:0,Radio Ateos de Barcelona country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://servidor25.brlogic.com:7054/live
+#EXTINF:0,Free FM X-Mas country="Spain" countrycode="ES" language="english,french,italian,japanese,spanish" codec="AAC"
+http://stream.zeno.fm/h60er015v68uv
+#EXTINF:0,Radio Villafranca country="Spain" countrycode="ES" language="spanish" codec="OGG"
+http://emisoras.dip-badajoz.es:8072/stream
+#EXTINF:0,AFN 360 Rota country="Spain" countrycode="ES" language="english" codec="MP3"
+http://25603.live.streamtheworld.com/AFNE_RTA_SC
+#EXTINF:0,RusRadio Marbella country="Spain" countrycode="ES" language="russian" codec="MP3"
+http://streaming.enacast.com:8000/rusradiomarbellaHD.mp3
+#EXTINF:0,RADIO LAS PALMAS 97.3FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://uk1.streamingpulse.com:7066/stream
+#EXTINF:0,Kairos FM country="Spain" countrycode="ES" language="english" codec="MP3"
+http://c7.radioboss.fm:8255/autodj
+#EXTINF:0,Costa del Mar - Chillout country="Spain" countrycode="ES" codec="MP3"
+https://radio4.cdm-radio.com:18020/stream-mp3-Chill
+#EXTINF:0,RadioMV Español El Antiguo Testamento country="Spain" countrycode="ES" language="espaňol" codec="MP3"
+https://stream.radiomv.com/spanish-ot/stream.mp3
+#EXTINF:0,C. DIAL Baladas country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3
+#EXTINF:0,Ibiza - Deep House country="Spain" countrycode="ES" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18027/stream-128kmp3-IbizaDeep
+#EXTINF:0,A Rádio POP country="Spain" countrycode="ES" codec="AAC+"
+https://pop.jmvstream.com/stream
+#EXTINF:0,Toma Radio country="Spain" countrycode="ES" codec="MP3"
+http://stvt.dynu.net:7008/directo
+#EXTINF:0,RadioMV Español El Nuevo Testamento country="Spain" countrycode="ES" language="espaňol" codec="MP3"
+https://stream.radiomv.com/spanish-nt/stream.mp3
+#EXTINF:0,Radio 5 Alicante country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://f141.rndfnk.com/star/crtve/rne5/ali/aac/128/stream.aac?cid=01GEPV1RQWM6FBR5D3JWNZ4NAT&sid=2doJPSzrCWJNnhkcMyUScdD9XE5&token=ccUK_6DiP-vqS9k6R8cqcDpJBqPgeK8FLtD4qc1aDBU&tvf=44FI4I6XvRdmMTQxLnJuZGZuay5jb20
+#EXTINF:0,MASTER FM MADRID 93.7 FM country="Spain" countrycode="ES" codec="MP3"
+https://radios.lamaster.es:8000/web24
+#EXTINF:0,Star People country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://2.139.144.101:8020/2?1508151505
+#EXTINF:0,Fibwi Radio country="Spain" countrycode="ES" language="castellano. español,español internacional,spanish" codec="MP3"
+https://sound.gigaradius.eu/proxy/fibwiradio/stream
+#EXTINF:0,Calimbre Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://control.streaming-pro.com:6048/stream
+#EXTINF:0,MortalFM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://server6.20comunicacion.com:8044/;
+#EXTINF:0,Radio Esport Valencia country="Spain" countrycode="ES" codec="MP3"
+https://streaming.radioesport914.com:58000/stream
+#EXTINF:0,MDT RADIO Murcia 97.1 FM country="Spain" countrycode="ES" codec="MP3"
+https://streams1.mdtradio.com:8443/MdtMurciaEstudio
+#EXTINF:0,Radio Alhama (i) country="Spain" countrycode="ES" codec="MP3"
+http://stream.alhama.com/live
+#EXTINF:0,TVLeganés country="Spain" countrycode="ES" hls="1" codec="UNKNOWN"
+https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
+#EXTINF:0,Cadena Ser + Gandia country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_GANDIA.mp3
+#EXTINF:0,La Cuarta FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+http://radio.amgroupmkt.com:1050/stream
+#EXTINF:0,A Xente de Teo country="Spain" countrycode="ES" language="galician" codec="MP3"
+https://axentedeteo.ddns.net/radio/8000/radio.mp3
+#EXTINF:0,EITB Irratia country="Spain" countrycode="ES" language="euskera" codec="MP3"
+http://mp3-eitb.stream.flumotion.com/eitb/eitbmusika.mp3
+#EXTINF:0,IB3 Ràdio Menorca country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming01.ib3radio.com:8000/ib3radio_menorca
+#EXTINF:0,Cadena Ser - Radio León country="Spain" countrycode="ES" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_LEON.mp3
+#EXTINF:0,Voltaje country="Spain" countrycode="ES" codec="MP3"
+https://stream.tunerplay.com/listen/voltaje/voltaje.mp3
+#EXTINF:0,Sie7e Spain country="Spain" countrycode="ES" codec="MP3"
+http://stream.sieteradio.com:8020/stream
+#EXTINF:0,Jazz Radio Bcn country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://stream.zeno.fm/u40kkya8hg8uv
+#EXTINF:0,EDENEX country="Spain" countrycode="ES" codec="MP3"
+http://164.138.210.62:13121/stream
+#EXTINF:0,Radio QK 107.2FM country="Spain" countrycode="ES" language="asturian,spanish" codec="MP3"
+http://212.231.231.169:8000/radioqk_master.mp3
+#EXTINF:0,MotivaHit country="Spain" countrycode="ES" codec="MP3"
+https://play.lallans.media/listen/motivahit/radio.mp3
+#EXTINF:0,Coast FM Tenerife Spain country="Spain" countrycode="ES" codec="MP3"
+https://securestreams.autopo.st:1209/tenerife?_=303402
+#EXTINF:0,Radio Campillos country="Spain" countrycode="ES" codec="MP3"
+https://srv7031.dns-lcinternet.com:8074/stream
+#EXTINF:0,Radio Kras country="Spain" countrycode="ES" codec="MP3"
+http://www.giss.tv:8000/RadioKras.mp3
+#EXTINF:0,Cadena SER Ceuta country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://21223.live.streamtheworld.com/SER_CEUTA.mp3
+#EXTINF:0,Eguzki Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+https://streaming.eguzki.eus/eguzki.mp3
+#EXTINF:0,Radio Hora country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://s5.radio.co/s58f5759a4/listen
+#EXTINF:0,Lola FM 80`s country="Spain" countrycode="ES" codec="AAC+"
+https://digitalcreative.es:9000/lolafm_80s
+#EXTINF:0,Cadena Mix FM Cantabria country="Spain" countrycode="ES" codec="MP3"
+https://ns100.emisionlocal.com/proxy/radiomix?mp=/;stream.mp3
+#EXTINF:0,Radio TX country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radiotx.radioca.st/stream
+#EXTINF:0,Onda Cero Más + country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://agregadores-atres-live.atresmedia.com/tunein/live/ondaceroeventos1/bitrate_1.m3u8
+#EXTINF:0,Camino FM country="Spain" countrycode="ES" codec="MP3"
+https://www.radioking.com/play/camino-fm/668404
+#EXTINF:0,Ser Soria country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SORIA.mp3
+#EXTINF:0,Classic Rock Granada country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+https://streaming2.elitecomunicacion.es:8054/stream
+#EXTINF:0,La Mega Estación Madrid 98.2 FM country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/b4ct2g5e0chvv
+#EXTINF:0,Kaibo Radio country="Spain" countrycode="ES" codec="MP3"
+https://ibizasonica.streaming-pro.com:8013/kaiboradio
+#EXTINF:0,Cadena Ser + Alcoy country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_ALCOY.mp3
+#EXTINF:0,Cappuccino Radio Station country="Spain" countrycode="ES" codec="MP3"
+https://stream.recasound.es/proxy/breakfast/stream
+#EXTINF:0,Cadena SER - Radio Morón country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_MORON.mp3
+#EXTINF:0,Cadena Ser + Rioja country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_RIOJA.mp3
+#EXTINF:0,FIESTA El Vigia 101.1 FM country="Spain" countrycode="ES" codec="AAC"
+https://acp2.lorini.net:28058/stream
+#EXTINF:0,BENICARLO RADIO by Xopo country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radiobenicarlo128.mp3
+#EXTINF:0,Radio 5 RNE Almería country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d131.rndfnk.com/star/crtve/rne5/alm/mp3/128/stream.mp3?cid=01GEPXZ8ZTFMN07R4EJZ955R9W&sid=38HaGqdb77NBk307NrDb2yzrSIG&token=ImNRQn16tD2RKxYDYV8EqY8Am8NyX-d-ICiVKc8ynuo&tvf=9JScGpvnihhkMTMxLnJuZGZuay5jb20
+#EXTINF:0,Waiting Room country="Spain" countrycode="ES" language="english" codec="MP3"
+https://streaming.coolmusicradio.com/listen/waiting-room/radio
+#EXTINF:0,Urban Revolution country="Spain" countrycode="ES" language="english,spanish" codec="OGG"
+https://st1.urbanrevolution.es:8443/zonaelectronica
+#EXTINF:0,Radio Cadena Stereo España country="Spain" countrycode="ES" codec="AAC"
+http://stream-179.zeno.fm/kpe30u471mruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrcGUzMHU0NzFtcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiVjFlamJMTVJSMXlrYURWRXZYampOdyIsImlhdCI6MTc2ODQ0OTU5NiwiZXhwIjoxNzY4NDQ5NjU2fQ.uvtvUUkwol4JWAUTOZVefJE64iDxlDcsQUoMSl2wiTQ
+#EXTINF:0,Radio Marina Blanes country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radiomarina128.mp3
+#EXTINF:0,Radio Humor FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.radiohumorfm.com/stream
+#EXTINF:0,Radio Pineda 94.6 country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radiopineda56.mp3
+#EXTINF:0,Onda Sevilla Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming2.elitecomunicacion.es:8630/stream?type=.mp3
+#EXTINF:0,RNE - Radio 5 Teruel country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://f111.rndfnk.com/star/crtve/rne1/ara/mp3/128/ct/stream.mp3?cid=01GENZWHP8NT4XFGV9EAFXK644&sid=38HMKLWsUY28J5FxQUoWC1YCAuZ&token=ul_zhGH_HgAoo2QPe2R-f9Jh5tZOAGHskNac0qVpCME&tvf=ONFUbVnhihhmMTExLnJuZGZuay5jb20
+#EXTINF:0,Gente Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://pr1cen101.emisionlocal.com/proxy/genteradio?mp=/live
+#EXTINF:0,Ocean Radio Spain country="Spain" countrycode="ES" codec="MP3"
+https://s5.radio.co/s9e758ff20/listen
+#EXTINF:0,SER Asturias country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ASTURIAS.mp3
+#EXTINF:0,RNE Radio 5 Barcelona country="Spain" countrycode="ES" language="catalan,spanish" codec="AAC"
+https://f111.rndfnk.com/star/crtve/rne5/bcn/aac/128/stream.aac?cid=01GEP66PD2Z35HZMWWYTNPZDNA&sid=3FcfW2W3jdWkXz7vkD72zU2Ngq6&token=LHRzylmDW8bb20dv4Y5loVc683Q4WaYIA3aHusJnd9Q&tvf=VK9SHi5cvBhmMTExLnJuZGZuay5jb20
+#EXTINF:0,Ràdio Llançà country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://relay.stream.enacast-cloud.com:40323/radiollancaHD.mp3
+#EXTINF:0,RNE 1 Catalunya country="Spain" countrycode="ES" language="Catalan, Spanish" codec="AAC"
+https://d111.rndfnk.com/star/crtve/rne1/cat/aac/128/stream.aac?cid=01GENZDZK4J83RJDJ5M3RK3CXJ&sid=3G91J9fDzttCpaeqZbcOAjjOnW9&token=NhlCo1_omO36XiC-ySQI1XQeSraltHm6X6mDX4mwJZI&tvf=KkCGOzXgvxhkMTExLnJuZGZuay5jb20
+#EXTINF:0,Radio Sintonia country="Spain" countrycode="ES" codec="MP3"
+https://eu1.lhdserver.es:8055/stream
+#EXTINF:0,Cadena Ser Radio Nordes country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://25483.live.streamtheworld.com/SER_ASO_CEE.mp3
+#EXTINF:0,Radio Clásica country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://f121.rndfnk.com/star/crtve/rnerc/main/mp3/128/stream.mp3?cid=01GEM633TKTAHEB3GYTNAEZB90&sid=3DJW7d1vUQTr2MlFDR5fBHG2joq&token=cCVkCc78Nf0V3xu63dhQYE5HKMw3WnJ9HKWaNSk-MUQ&tvf=pCEh3arNrBhmMTIxLnJuZGZuay5jb20
+#EXTINF:0,RNE Ràdio 4 country="Spain" countrycode="ES" hls="1" codec="UNKNOWN"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main_dvr.m3u8?hdnts=exp=1782392866~hmac=8ebec3f5f9443fbf60b0b65e094ee9e561e3dc720b976e24a3000d0a68687b14&idasset=1712438
+#EXTINF:0,LOCA FM Trance country="Spain" countrycode="ES" codec="MP3"
+http://s02.fjperezdj.com:8055/live
+#EXTINF:0,Cadena Ser Castellón country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://27833.live.streamtheworld.com/SER_ASO_CASTELLON.mp3
+#EXTINF:0,Costa Blanca FM country="Spain" countrycode="ES" language="dutch,english,spanish" codec="MP3"
+https://costablancafm.stream:18106/
+#EXTINF:0,RTV Mogán country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.elitecomunicacion.cloud:8334/stream
+#EXTINF:0,iCat FM country="Spain" countrycode="ES" language="catalan" codec="AAC"
+https://shoutcast.ccma.cat/ccma/icatHD.mp3
+#EXTINF:0,Cadena100 country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://cadena100-cope.flumotion.com/playlist.m3u8
+#EXTINF:0,EsRadio (MP3 HQ) country="Spain" countrycode="ES" codec="MP3"
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.mp3
+#EXTINF:0,Onda Cero Valladolid country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://atres-live.ondacero.es/live/delegaciones/oc/valladolid/master.m3u8
+#EXTINF:0,Radio Bolero (Alcoy 97.7 FM) country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://romanticafm.radioca.st/
+#EXTINF:0,esRadio Sevilla country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://libertaddigital-radio-live3.flumotion.com/libertaddigital/ld-live3-low.aac
+#EXTINF:0,Perfect Chillout live country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream.radiojar.com/whwyhz188a0uv
+#EXTINF:0,Intimidad Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://eu1.lhdserver.es:9119/stream
+#EXTINF:0,À Punt country="Spain" countrycode="ES" language="catalan" hls="1" codec="AAC"
+https://fastly.live.brightcove.com/1854461588069069227/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NTQ0NjE1ODgwNjkwNjkyMjcifQ.RKqA-z0MRntFVph2G3tE9YzBp7vfdMXcynOKpyqvZTg/playlist-hls-dvr.m3u8
+#EXTINF:0,INOLVIDABLE FM   95.8FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://uk1.streamingpulse.com:7115/stream
+#EXTINF:0,Graba Radio Ibiza country="Spain" countrycode="ES" language="italian" codec="MP3"
+https://radio.grabamusic.com/gmr-hd
+#EXTINF:0,BSide country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+https://flow.emisiononline.es/radio/8010/bside.aac
+#EXTINF:0,Ràdio Pineda country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://streaming.enantena.com:8000/radiopineda56.mp3
+#EXTINF:0,Ràdio Palafrugell country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://radio.martiproduccions.com/radiopalafrugell
+#EXTINF:0,Radio Carrizal country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.enantena.com:8000/radiocarrizal128.mp3
+#EXTINF:0,Onda Torrente Radio country="Spain" countrycode="ES" codec="MP3"
+http://5.135.183.124:8073/stream
+#EXTINF:0,Ràdio Marina country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/radiomarina128.mp3
+#EXTINF:0,Radio Cehel Albuñol country="Spain" countrycode="ES" language="espaňol" codec="MP3"
+http://topradio.one:8054/stream
+#EXTINF:0,Únika FM country="Spain" countrycode="ES" codec="MP3"
+https://server1.easystreaming.pro:8443/unika
+#EXTINF:0,Euskalerria Irratia country="Spain" countrycode="ES" language="basque" codec="MP3"
+http://server4.beatproducciones.com:8014/
+#EXTINF:0,Sky.Net -Radiosky Manele country="Spain" countrycode="ES" language="romania" codec="MP3"
+https://stream.gestiondeservidor.com/8100/stream
+#EXTINF:0,Olimpica country="Spain" countrycode="ES" codec="MP3"
+http://eu1.lhdserver.es:3080/stream
+#EXTINF:0,Dipalme Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.indalteco.net/proxy/dipalmerad?mp=/stream
+#EXTINF:0,Radio Universidad de Navarra 98.3 FM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://s2.radio.co/sb23429e9f/listen
+#EXTINF:0,Aqua Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://quincy.torontocast.com:2260/;
+#EXTINF:0,Xanadú Radio Tenerife country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server8.emitironline.com:10852/radio.mp3?1646071824637
+#EXTINF:0,RADIO ZONA BENETUSSER country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/31tbhym5cm8uv
+#EXTINF:0,Radio Linguas country="Spain" countrycode="ES" language="Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish" codec="MP3"
+https://radiolinguas.eu:8001/radiolinguas
+#EXTINF:0,Radio Valencianismo country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://stream.zeno.fm/oqux7fanb3lvv
+#EXTINF:0,Ràdio l'Om country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://radiolom.es:8800/;stream.mp3
+#EXTINF:0,Radio 7 Barakaldo country="Spain" countrycode="ES" language="euskera,spanish" codec="MP3"
+http://radio7.streaming-pro.com:6146/radio7.mp3
+#EXTINF:0,JFK Radio Ibiza country="Spain" countrycode="ES" codec="MP3"
+https://stream.aiir.com/7dsjltmny8cvv
+#EXTINF:0,Cadena SER Canarias country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.globalstreaming.net/8146/stream
+#EXTINF:0,Remember Ràdio Joventut country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://stream.idelta.es/listen/radio_joventut/stream
+#EXTINF:0,Free FM Love country="Spain" countrycode="ES" language="english,japanese,spanish" codec="AAC"
+http://stream.zeno.fm/umsptm6rvy8uv
+#EXTINF:0,Multicanal Radio country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://a2.asurahosting.com:8800/radio.mp3
+#EXTINF:0,Radio Mai country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radio.indaloweb.es:8001/live
+#EXTINF:0,Eixample Barcelona Radio country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://directe.eixamplebarcelonaradio.com:8443/radioOnline
+#EXTINF:0,Radio Hostafrancs country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://relay.stream.enacast-cloud.com:30276/radiohostafrancsHD.mp3
+#EXTINF:0,Radio Unión Catalunya country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://srv0435.lcinternet.com:9522/stream
+#EXTINF:0,RadioMV Español country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://stream.radiomv.com/spanish/stream.mp3
+#EXTINF:0,Radio Valencia country="Spain" countrycode="ES" codec="MP3"
+https://listen.radiovalencia.fm/live
+#EXTINF:0,Radio Andalucía Información Sevilla country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://rtva-live-radio.flumotion.com/rtva/raisev.mp3
+#EXTINF:0,Radio Compañia country="Spain" countrycode="ES" codec="MP3"
+https://sonic.mediatelekom.net/8276/stream
+#EXTINF:0,Pontevedra Viva country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://server8.emitironline.com:9402/radio
+#EXTINF:0,Cadena Ser Haro Rioja Alta Radio Haro country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.capsulaimposible.com:8000/radioharo.mp3
+#EXTINF:0,Ràdio Abrera country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://streaming.enantena.com:8000/radioabrera128.mp3
+#EXTINF:0,Ática FM 106.4 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server8.emitironline.com:18571/atica
+#EXTINF:0,Ràdio Litoral country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.serviciospararadios.es/radio/8310/litoralfm.mp3
+#EXTINF:0,La Disco Radio country="Spain" countrycode="ES" codec="AAC+"
+https://sonic.sistemahost.es/8086/stream;
+#EXTINF:0,Calafell Ràdio country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://streaming.enantena.com:8000/calafellradio128.mp3?_=1
+#EXTINF:0,Distinta FM SANTANDER - CANTABRIA89.6LLUCMAJOR - MALLORCA107.9 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://ns100.emisionlocal.com:8050/;stream.mp3
+#EXTINF:0,Ràdio Capital de l'Empordà country="Spain" countrycode="ES" codec="MP3"
+https://radio.martiproduccions.com/capitalhd
+#EXTINF:0,Laciana FM country="Spain" countrycode="ES" language="lliones,spanish" codec="MP3"
+https://nodo102.liveradio.com.es/8004/stream
+#EXTINF:0,HITZ 91.0 country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/f2qmny74gd0uv
+#EXTINF:0,Radio Encuentro country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://www.rkmradio.com:8000/stream/4/
+#EXTINF:0,Radio Averroes country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streamer.flexitech.se:8080/radioa
+#EXTINF:0,Radio Xata country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.radiobot.org/listen/xata/radio.mp3
+#EXTINF:0,Olimpica Stereo Zaragoza country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://eu1.lhdserver.es:3081/stream
+#EXTINF:0,Ràdio Sant Fruitós country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://ascella.streamerr.co/listen/radiosantfruitos/radio.mp3
+#EXTINF:0,RTVCE country="Spain" countrycode="ES" language="castellano. español,spanish" hls="1" codec="AAC"
+https://5924d3ad0efcf.streamlock.net/ceutaradio/ceutaradiolive/playlist.m3u8
+#EXTINF:0,Davisow Radio country="Spain" countrycode="ES" codec="MP3"
+https://stream-47.zeno.fm/gdyhnx3xem8uv?zs=P6gskFAET8a6NB_nzturug
+#EXTINF:0,Ràdio Mollet country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://streaming.enantena.com:8000/radiomollet56.mp3
+#EXTINF:0,Spektra FM Valencia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stm1.emiteonline.com:8008/spektrafm
+#EXTINF:0,RÀDIO BOCAIRENT 107.8FM country="Spain" countrycode="ES" codec="MP3"
+https://a10.asurahosting.com:7680/radio.mp3
+#EXTINF:0,Antena CEMU country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/9980/stream
+#EXTINF:0,Lola FM Dance country="Spain" countrycode="ES" codec="AAC+"
+https://digitalcreative.es:9000/lolafm_dance
+#EXTINF:0,Play Radio Valencia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio1.serviciosderadio.com/listen/playradio/web.mp3
+#EXTINF:0,Radio Teletaxi Valencia country="Spain" countrycode="ES" codec="MP3"
+https://eu1.lhdserver.es:3167/stream
+#EXTINF:0,Ràdio Molins de Rei country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/radiomolins.mp3
+#EXTINF:0,Cadena Energía ÁGUILAS 99.1 - CARAVACA DE LA CRUZ 90.0 - LORCA 93.1 - MURCIA 89.3 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.elitecomunicacion.es:8122/aguilas
+#EXTINF:0,Radio country="Spain" countrycode="ES" language="online radio" codec="MP3"
+https://laut.fm/radio
+#EXTINF:0,ES RADIO LAS PALMAS 91.1 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://uk1.streamingpulse.com:7039/stream
+#EXTINF:0,Radio El Palmar country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://topradio.one:8027/autodj
+#EXTINF:0,Rock Radioo country="Spain" countrycode="ES" codec="MP3"
+https://a10.asurahosting.com:7570/radio.mp3
+#EXTINF:0,Radio Hogar de la Brisa country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://stream.zeno.fm/ra4a8ebe0rhvv
+#EXTINF:0,Radio Hallo country="Spain" countrycode="ES" language="german" codec="MP3"
+https://stream.emisorasmusicales.net/listen/hallo_fm/hallofm.mp3
+#EXTINF:0,Zeno FM Dire Straits Radio country="Spain" countrycode="ES" codec="MP3"
+http://stream.zeno.fm/bvgq21uu1zhvv
+#EXTINF:0,Radio Todo Exitos country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://cervera.eldialdigital.com:7999/autodj
+#EXTINF:0,Antena Caro country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/antenacaro128.mp3
+#EXTINF:0,Asón FM 96.4 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://ns100.emisionlocal.com:8064/stream
+#EXTINF:0,Exito Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://5.135.183.124:9252/stream
+#EXTINF:0,Radio Líder Santiago country="Spain" countrycode="ES" language="galego,galician,spanish" codec="MP3"
+https://server8.emitironline.com:18520/stream
+#EXTINF:0,TotRàdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://www.totradio.com:8000/128kbps
+#EXTINF:0,Ràdio Premià de Mar country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/radiopremiademar128.mp3
+#EXTINF:0,Ecuatoriana  FM 88.4 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radioserver9.profesionalhosting.com:55332/;stream
+#EXTINF:0,Nova Radio Lloret country="Spain" countrycode="ES" codec="MP3"
+https://lloret.frilab.com:8443/lloret
+#EXTINF:0,Cugat Ràdio country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://directe.cugat.cat/directeHQ.mp3
+#EXTINF:0,Radio Moscatel 107.1 FM Axarquía - España country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://axarquia.emisiononline.es/radio/8040/radio.mp3
+#EXTINF:0,Radio 5 Zamora country="Spain" countrycode="ES" codec="AAC"
+https://dispatcher.rndfnk.com/crtve/rne5/zam/aac/high?=&&___cb=615514255358732
+#EXTINF:0,hits1 country="Spain" countrycode="ES" language="español internacional,spanish" codec="MP3"
+https://radio12.pro-fhi.net:19018/Starley%20-%20Signs%20(Eden%20Prince%20Remix)
+#EXTINF:0,Radio Balear 99.9 Palma de Mallorca country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+http://server6.20comunicacion.com:8076/
+#EXTINF:0,RADIO TINAMAR country="Spain" countrycode="ES" codec="MP3"
+https://radiostreaming.online/8012/stream
+#EXTINF:0,Radio Argayo country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://radiobot.radioslibres.info/radio/8030/radio.ogg
+#EXTINF:0,ZENO FM - XoneFM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/dnukwf7q3a0uv
+#EXTINF:0,Cadena Mix FM country="Spain" countrycode="ES" codec="MP3"
+https://ns6.emisionlocal.com/proxy/radiomix?mp=/stream
+#EXTINF:0,Agro Radio 103.0 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonicpanel.streamsolutions.us/8038/stream
+#EXTINF:0,La Patrona 102.9 FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://lapatrona-zikoxweb2.radioca.st/stream
+#EXTINF:0,Radiocable country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://radio.radiobot.org/listen/radiocable/radio.mp3
+#EXTINF:0,Sol Radio country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://azura.abcorp.es/radio/8220/solradio
+#EXTINF:0,Canal Metropol 102.6 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radioserver11.profesionalhosting.com/proxy/pkg78607?mp=/stream
+#EXTINF:0,El 9 FM country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+http://radio.el9fm.cat:8000/stream
+#EXTINF:0,Ràdio Litoral Oro country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.serviciospararadios.es/listen/litoral_oro/litoral-oro.mp3
+#EXTINF:0,Azul FM Murcia country="Spain" countrycode="ES" codec="MP3"
+https://azura5.emisiononline.es:8000/azulfm986
+#EXTINF:0,ApopcalipsisRadio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.sistemahost.es:7002/;
+#EXTINF:0,Esencia Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://stream.zenolive.com/qaxnuxap0rquv
+#EXTINF:0,Melodia Para Dos country="Spain" countrycode="ES" codec="MP3"
+https://sp.totalstreaming.net:8170/stream
+#EXTINF:0,Ràdio 90 (128k) country="Spain" countrycode="ES" codec="MP3"
+https://giss.tv:666/r90-128.mp3
+#EXTINF:0,OMC Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.radiobot.org/listen/omc/directo.mp3
+#EXTINF:0,Radio Taberna country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream.zeno.fm/7h0bc4fb5tqvv
+#EXTINF:0,GTA SA:  K-Rose country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream-165.zeno.fm/hvnu0rfuifguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodm51MHJmdWlmZ3V2IiwiaG9zdCI6InN0cmVhbS0xNjUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ijl6b1VUSVJ4UUhPRlNiUkJmaUJXQkEiLCJpYXQiOjE3NjkyNjEzNjMsImV4cCI6MTc2OTI2MTQyM30.0Tfu80xMnbHmdrbJlsrABdokqoab9_35SQiusVbcuLU
+#EXTINF:0,Armonía Duero 107.7 FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://s5.myradiostream.com:42840/listen.mp3
+#EXTINF:0,Cope Cieza country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036
+#EXTINF:0,Onda Aranjuez country="Spain" countrycode="ES" codec="MP3"
+http://server8.emitironline.com:18544/stream
+#EXTINF:0,RNE - Radio 5 Huesca country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://dispatcher.rndfnk.com/crtve/rne5/ter/mp3/high?idasset=6116428
+#EXTINF:0,Candil Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://candilradio.com/liveradio/candil/live.mp3
+#EXTINF:0,Cristianos - Christen auf Spanisch country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://cristianos.stream.laut.fm/cristianos?pl=pls&t302=2026-01-15_00-06-05&uuid=a2e3b06c-a0f6-4fe9-bbef-a871081124f2
+#EXTINF:0,ONDA ZAMORA country="Spain" countrycode="ES" codec="AAC"
+https://eu1.lhdserver.es:8003/stream
+#EXTINF:0,SoundDigital country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radio.hostlagarto.com:9770/;
+#EXTINF:0,Radio Callao Madrid country="Spain" countrycode="ES" codec="MP3"
+https://server8.emitironline.com:18176/stream
+#EXTINF:0,Radio Aspe country="Spain" countrycode="ES" language="español internacional" codec="MP3"
+http://streaming.enantena.com:8000/radioaspe128.mp3
+#EXTINF:0,staronlineradio country="Spain" countrycode="ES" language="alemanha,catalan,frances,ingles español,russian,spanish" codec="MP3"
+https://strcdn.klm99.com/8100/stream
+#EXTINF:0,Fedi Drama Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://dramaradio.tuiter.ovh/listen/fedi_drama_radio/radio.mp3
+#EXTINF:0,Radio La Roda country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://94.76.165.97:9830/;stream.mp3
+#EXTINF:0,Cadena Azul Radio country="Spain" countrycode="ES" codec="MP3"
+https://azura5.emisiononline.es/listen/cadena_azul_radio/cadenaazuldirecto
+#EXTINF:0,Cadena Ser + Elche country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_ELCHE.mp3
+#EXTINF:0,Our Music Hub Spain country="Spain" countrycode="ES" codec="MP3"
+https://azuracast.ourmusichub.com/listen/our_music_hub_radio_-_spain/spain.mp3
+#EXTINF:0,RADIO LUZ CLASSIC DALIAS country="Spain" countrycode="ES" codec="MP3"
+https://broadcast.radioponiente.org:8034/;listen.pls
+#EXTINF:0,Boybands Radio country="Spain" countrycode="ES" codec="MP3"
+https://boybandsradio.stream.laut.fm/boybandsradio?t302=2026-05-10_14-52-14&uuid=ed79dd30-bc72-4806-b42b-646a708f9375
+#EXTINF:0,Radio Casares country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://srv0435.lcinternet.com:9507/stream
+#EXTINF:0,Manantial fm country="Spain" countrycode="ES" codec="MP3"
+https://cast4.prosandoval.com/listen/bcn_gospel_channel/radio.mp3
+#EXTINF:0,Spectrum FM Costa Almeria country="Spain" countrycode="ES" language="english" codec="MP3"
+https://eu8.fastcast4u.com/proxy/almeria2?mp=/1
+#EXTINF:0,SI RADIO DE GALICIA CONDADO country="Spain" countrycode="ES" codec="AAC+"
+http://82.223.29.65:8080/vcbm_siradio
+#EXTINF:0,Radio Líder country="Spain" countrycode="ES" language="spanish" codec="AAC"
+http://server9.emitironline.com:8200/stream
+#EXTINF:0,Radio Oro country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://185.23.192.118:8002/;stream.mp3
+#EXTINF:0,Radio Espacio country="Spain" countrycode="ES" language="castellano. español" codec="AAC+"
+https://eu1.lhdserver.es:8037/stream
+#EXTINF:0,Radio Maktub NJ country="Spain" countrycode="ES" codec="MP3"
+http://str1.mediatelekom.net:8077/live
+#EXTINF:0,Radio Negreira country="Spain" countrycode="ES" language="castellano. español,gallego" codec="MP3"
+https://srv7031.dns-lcinternet.com/8030/stream
+#EXTINF:0,Onda Valencia Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es:8148/stream
+#EXTINF:0,Radio Tomares country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream1.aljamir.com:8174/stream.mp3
+#EXTINF:0,Wifon FM country="Spain" countrycode="ES" language="castellano. español" codec="AAC+"
+https://betelgeuse.nucast.co.uk:8044/wifonfm
+#EXTINF:0,Eñe Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-175.zeno.fm/am74zvzksv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhbTc0enZ6a3N2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiTUxIUEhkY3FUTUNFMldJNkQwakdIQSIsImlhdCI6MTc2ODQ0NjkyOCwiZXhwIjoxNzY4NDQ2OTg4fQ.2HvPy_5RJnjsFQWQd7zS0tnAAND30LRudD97bCEztjQ
+#EXTINF:0,24FM Axarquía 103.9 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://axarquia.emisiononline.es:8030/radio.mp3
+#EXTINF:0,Ràdio Silenci country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enacast.com:8000/radiosilenci56.mp3
+#EXTINF:0,Ibiza SoniCalm country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://ibizasonica.streaming-pro.com:8014/sonicalm
+#EXTINF:0,Radio Fanática country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio1-zikoxweb.radioca.st/stream
+#EXTINF:0,Castro Punto Radio 88.2 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server8.emitironline.com:10891/;
+#EXTINF:0,dj mapache country="Spain" countrycode="ES" codec="MP3"
+http://stream.zeno.fm/tr9qda8tz7zuv
+#EXTINF:0,JazzChillRadio country="Spain" countrycode="ES" codec="MP3"
+https://solid48.streamupsolutions.com/proxy/hjphrupx/stream
+#EXTINF:0,Ràdio Pego 107.8 country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://www.radiopego.com:8000/stream
+#EXTINF:0,Mucho Baile country="Spain" countrycode="ES" codec="MP3"
+https://str1.mediatelekom.net/proxy/muchobaileradio/stream
+#EXTINF:0,Central FM country="Spain" countrycode="ES" codec="MP3"
+https://s29.myradiostream.com/4922/listen.mp3
+#EXTINF:0,Mad Radio Medellín country="Spain" countrycode="ES" codec="MP3"
+https://c25.radioboss.fm/stream/181
+#EXTINF:0,Revive FM country="Spain" countrycode="ES" codec="MP3"
+https://radio.revivefm.es/stream
+#EXTINF:0,La Villa Fm country="Spain" countrycode="ES" codec="MP3"
+https://sonic.mediatelekom.net:10907/stream
+#EXTINF:0,Radio Ribagorza country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+http://85.25.217.22:8210/stream
+#EXTINF:0,Mitch.FM country="Spain" countrycode="ES" codec="MP3"
+https://s31.myradiostream.com/64442/listen.mp3
+#EXTINF:0,Radio Marca Zaragoza country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://c6.auracast.net/radio/8020/radio.mp3
+#EXTINF:0,La Movida Latina country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server2.ejeserver.com:8400/stream
+#EXTINF:0,Cadena Élite country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.elitecomunicacion.es:8000/stream
+#EXTINF:0,Scotlander Radio country="Spain" countrycode="ES" codec="MP3"
+https://play.lallans.media/listen/scotlander_radio/radio.mp3
+#EXTINF:0,MDT RADIO Alicante 90.4 FM country="Spain" countrycode="ES" codec="MP3"
+https://streams1.mdtradio.com:8443/MdtAlicante
+#EXTINF:0,Onda Musical de Yecla country="Spain" countrycode="ES" language="espana,spanish" codec="AAC"
+https://stream.zeno.fm/89t31p4mdwzuv
+#EXTINF:0,Globo FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://sonic.sistemahost.es:8200/
+#EXTINF:0,Dos FM Radio 97.7 / 101.0 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://control.streaming-pro.com:8008/stream
+#EXTINF:0,Radio Vilafant country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://sonic.mediatelekom.net/9986/stream
+#EXTINF:0,Ona Cat Ràdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://server8.emitironline.com:10824/
+#EXTINF:0,Espacio4FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream-64.zeno.fm/fz0bc82wn0hvv?zs=KXaURSY1Roe-rptKdjdkkw
+#EXTINF:0,Onda 40 music country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radioonda40music.es:8000/radio.mp3
+#EXTINF:0,ENERGIA FM - CARAVACA DE LA CRUZ 90.0 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming5.elitecomunicacion.es:8128/caravaca?type=.mp3
+#EXTINF:0,Shock FM country="Spain" countrycode="ES" codec="AAC"
+https://streaming2.shock.fm:8040/normal
+#EXTINF:0,Radio Voz (Compostela) country="Spain" countrycode="ES" language="galego,galician,spanish" codec="MP3"
+https://live.radiovoz.es/mp3/stream_santiago.mp3?source=web&JSESSIONID=B2F48ECDF937FC52DF9C6620C5562234&station=7&dial=Santiago_de_Compostela
+#EXTINF:0,MDT Radio country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://streams1.mdtradio.com:8020/mdtweb
+#EXTINF:0,Portu Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server8.emitironline.com:18593/stream
+#EXTINF:0,RADIO QK 107.2fm UVIÉU country="Spain" countrycode="ES" codec="MP3"
+https://icecast.radioqk.org:8443/radioqk_master.mp3?1772282735529
+#EXTINF:0,Radio Estel country="Spain" countrycode="ES" codec="MP3"
+https://srv6021.dns-lcinternet.com:10244/stream
+#EXTINF:0,Radio Crónicas Folk country="Spain" countrycode="ES" codec="MP3"
+http://antares.dribbcast.com/proxy/rcfm?mp=/stream
+#EXTINF:0,Jazler FM country="Spain" countrycode="ES" codec="MP3"
+http://solid48.streamupsolutions.com:8091/stream
+#EXTINF:0,Radio Palafolls country="Spain" countrycode="ES" codec="MP3"
+http://streaming.enantena.com:8000/radiopalafolls128.mp3
+#EXTINF:0,Radio Arte 107.7 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://relay.stream.enacast-cloud.com:30253/arteradioHD.mp3
+#EXTINF:0,Radio Ebro country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://s2.prositel.net:7010/ebrofm
+#EXTINF:0,FORMULA 10 MUSICA country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://formula10musica.stream.laut.fm/formula10musica
+#EXTINF:0,Play Trance Radio Main Channel (High Quality) country="Spain" countrycode="ES" codec="AAC"
+https://streaming.playtrance.com/playtrance-main-high
+#EXTINF:0,iMusica Rock country="Spain" countrycode="ES" codec="MP3"
+https://stream-175.surfernetwork.com/4wu2dwa6krruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0d3UyZHdhNmtycnV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik02MlB4TF8tVFFxdXh0RnlBeTl0X2ciLCJpYXQiOjE3OTA0MjU2MDQsImV4cCI6MTc5MDQyNTY2NH0.Q-bB1TNKmlkqcPpgtLw39L6couLJ_kSBWa_aQMfvFf0
+#EXTINF:0,delicious.beach - formentera lounge radio country="Spain" countrycode="ES" language="english,german,spanish" codec="MP3"
+https://server31435.streamplus.de/;stream.mp3
+#EXTINF:0,Armonia Duero country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://s5.myradiostream.com:42840/stream
+#EXTINF:0,Misterium II country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://streamingv2.shoutcast.com/misterium-ii
+#EXTINF:0,Radio del Hogar de la Brisa country="Spain" countrycode="ES" language="basque,english,spanish" codec="MP3"
+http://stream.zeno.fm/4vwgvyq82k8uv
+#EXTINF:0,Radio Albolote country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming2.elitecomunicacion.es:8144/stream
+#EXTINF:0,Ser Gandia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream.radiogandia.com:8080/ser_high
+#EXTINF:0,Radio Alhendín FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming2.elitecomunicacion.es:8002/stream?type=.mp3
+#EXTINF:0,Cope Carballiño country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://radio.copecarballino.es:8000/directo.mp3
+#EXTINF:0,LATINA FM CANARIAS country="Spain" countrycode="ES" codec="MP3"
+https://radiostreaming.online:8002/stream?type=http&nocache=8
+#EXTINF:0,Carrusel FM country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://server6.20comunicacion.com:8921/;
+#EXTINF:0,Miramar Multimedia country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://eu1.lhdserver.es:8097/stream
+#EXTINF:0,HOUSE Radio Spain country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+http://house.urbanrevolution.es:8446/houseaac?ver=970478
+#EXTINF:0,Costa Calida International Radio country="Spain" countrycode="ES" codec="MP3"
+https://tucker-radiohosting2.radioca.st/stream
+#EXTINF:0,Radio sin barreras country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://live.radiosinbarreras.com/radio/8020/stream
+#EXTINF:0,MDT RADIO Castellón 102.4 FM country="Spain" countrycode="ES" codec="MP3"
+https://streams1.mdtradio.com:8443/MdtCastellon
+#EXTINF:0,La Más FM country="Spain" countrycode="ES" codec="MP3"
+https://streaming2.elitecomunicacion.es:8142/stream
+#EXTINF:0,Radio Jerez country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_JEREZ.mp3
+#EXTINF:0,Gracia Celestial country="Spain" countrycode="ES" codec="MP3"
+https://stream4.305stream.com:9463/stream
+#EXTINF:0,Radio Radio Network España country="Spain" countrycode="ES" codec="MP3"
+https://cast5.magicstreams.gr/sc/rrn/stream.mp3
+#EXTINF:0,RNE Radio 5 Las Palmas country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://d121.rndfnk.com/star/crtve/rne5/lpa/mp3/128/stream.mp3?cid=01GEP4X9Y3EYSQDV2G2MRTWGGZ&sid=2KXdzbu8f6MPAaCmdrAfA7scSHY&token=wiTLRflaxoLHseM8UraPggqszRT9NNr2mUoTnKi8TdU&tvf=6Up4UpPDOxdkMTIxLnJuZGZuay5jb20
+#EXTINF:0,PlayFM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+http://radioplaneta.emitironline.com:8000/
+#EXTINF:0,Only Romantic Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream.laut.fm/only-romantic-radio
+#EXTINF:0,Sifm Almeria country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://broadcast.radioponiente.org:8030/
+#EXTINF:0,RadioMV Spanish country="Spain" countrycode="ES" language="español internacional,spanish" codec="MP3"
+https://ice.radiomv.co:8440/spanish.mp3
+#EXTINF:0,VILASSAR RADIO country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://relay.stream.enacast-cloud.com:40226/radiovilassardemarHD.mp3?us_privacy=1YNY56.mp3
+#EXTINF:0,EMISORA DIOCESANA  Radios Tamaraceite country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://enacast.com/radiotamaraceite/streams/HD
+#EXTINF:0,Alpicat Ràdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://enacast.com/alpicatradio/streams/SD
+#EXTINF:0,Emision moviles country="Spain" countrycode="ES" language="spanish" codec="AAC"
+http://stream.produccionesdale.com:8899/moviles
+#EXTINF:0,Cadena Ser + Pamplona country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_PAMPLONA.mp3
+#EXTINF:0,Cadena Ser + Murcia country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MURCIA.mp3
+#EXTINF:0,EAJ Radio country="Spain" countrycode="ES" codec="MP3"
+https://radios.blumhost.es:8214/stream
+#EXTINF:0,SER - Radio Pamplona country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PAMPLONA.mp3
+#EXTINF:0,Formula 30 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stm1.emiteonline.com:8001/formula30
+#EXTINF:0,RadioVoz Pontevedra country="Spain" countrycode="ES" language="galego,spanish" codec="MP3"
+http://live.radiovoz.es/mp3/stream_vigo.mp3
+#EXTINF:0,musicBox country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stm1.emiteonline.com:8025/musicbox
+#EXTINF:0,Lola Fm country="Spain" countrycode="ES" codec="AAC+"
+https://srv7031.dns-lcinternet.com/8096/stream
+#EXTINF:0,Radio Santa Susanna country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://uk14freenew.listen2myradio.com:28229/
+#EXTINF:0,Русское радио Тенерифе country="Spain" countrycode="ES" codec="AAC+"
+http://fra-pioneer08.dedicateware.com:3170/stream
+#EXTINF:0,Radio Laciana country="Spain" countrycode="ES" language="lliones,spanish" codec="AAC"
+https://server8.emitironline.com:18528/stream
+#EXTINF:0,Bilbo Hiria Irratia country="Spain" countrycode="ES" codec="AAC"
+https://server8.emitironline.com:18392//stream
+#EXTINF:0,TKO Radio Costa Blanca country="Spain" countrycode="ES" language="english" codec="MP3"
+http://centauri.shoutca.st:8300/stream
+#EXTINF:0,RAC 1 country="Spain" countrycode="ES" codec="MP3"
+https://28973.live.streamtheworld.com/RAC_1.mp3
+#EXTINF:0,Cadena Ser + Jerez country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_JEREZ.mp3
+#EXTINF:0,Cadena Ser + Valladolid country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_VALLADOLID.mp3
+#EXTINF:0,Radio Genil country="Spain" countrycode="ES" codec="MP3"
+https://stream.positivafm.es:8102/genil
+#EXTINF:0,Radio Despi country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es:8228/stream?type=.mp3
+#EXTINF:0,Mix80Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.tunerplay.com/radio/8040/radio.mp3
+#EXTINF:0,VENEZUELA STEREO country="Spain" countrycode="ES" codec="MP3"
+https://mediastreamm.com/8244/stream
+#EXTINF:0,GameOver Music Radio country="Spain" countrycode="ES" codec="MP3"
+https://gameover-radio.com:8000/gameover-radio
+#EXTINF:0,Radio Agalaria country="Spain" countrycode="ES" codec="MP3"
+http://stream-177.zeno.fm/u7u1gx32608uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1N3UxZ3gzMjYwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiVm5TdmVGQktULXFQNjlCTEtoQnFhUSIsImlhdCI6MTc2ODQzNzIxNCwiZXhwIjoxNzY4NDM3Mjc0fQ.v-TUN978EdeFc2s9OaEIGNYwszZWaa7Mz9XJ3ou5Uic
+#EXTINF:0,Alto Jalon Radio country="Spain" countrycode="ES" codec="MP3"
+https://streaming2.elitecomunicacion.es:8012/stream
+#EXTINF:0,VEU D'ONDARA RADIO by Xopo country="Spain" countrycode="ES" codec="MP3"
+https://relay.stream.enacast-cloud.com:40235/laveudondaraSD.mp3
+#EXTINF:0,Esencia Radio Tres Cantos country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://stream.zenolive.com/51nrp77pbsquv
+#EXTINF:0,Lleida Radio Ua1 104.5 FM country="Spain" countrycode="ES" codec="MP3"
+https://panel5.soydigital.fm/8032/stream
+#EXTINF:0,Contrabanda FM country="Spain" countrycode="ES" codec="MP3"
+http://www.contrabanda.org:8000/contrabanda
+#EXTINF:0,Mediterrani FM Barcelona country="Spain" countrycode="ES" language="spanish" codec="AAC"
+https://listen1.myradio24.com/37511
+#EXTINF:0,Emoción Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://topradio.one:8057/autodj
+#EXTINF:0,RadioVoz Ourense country="Spain" countrycode="ES" language="castellano. español,galego" codec="MP3"
+http://live.radiovoz.es/mp3/stream_orense.mp3
+#EXTINF:0,Gladys Palmera Coleccion country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streams.radio.co/s496c4d2e8/listen
+#EXTINF:0,Radio Vila-real country="Spain" countrycode="ES" language="castellano. español,catalan" codec="MP3"
+https://pr1cen101.emisionlocal.com/proxy/radiovilareal?mp=/live
+#EXTINF:0,Diversia Radio Activa country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://vivo.miradio.in/8120/stream
+#EXTINF:0,Radio Redondela country="Spain" countrycode="ES" codec="MP3"
+https://stream.visualtec.host:8000/redondela.mp3
+#EXTINF:0,Radio Sant Andreu country="Spain" countrycode="ES" codec="MP3"
+https://www.radiosantandreu.com:8443/online
+#EXTINF:0,Radio Sol LP-35100 country="Spain" countrycode="ES" codec="MP3"
+http://solactualidad.com:8000/;
+#EXTINF:0,MDT RADIO Madrid DAB+ country="Spain" countrycode="ES" codec="MP3"
+https://streams1.mdtradio.com:8443/MdtMadrid
+#EXTINF:0,Cadena SER Almería 88.2 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ALMERIA.mp3
+#EXTINF:0,Radio Tordera country="Spain" countrycode="ES" codec="MP3"
+https://relay.stream.enacast-cloud.com:40295/radiotorderaHD.mp3
+#EXTINF:0,Cadena SER Radio Ferrol country="Spain" countrycode="ES" language="galician,spanish" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_FERROL.mp3
+#EXTINF:0,Nostalgia country="Spain" countrycode="ES" codec="AAC"
+https://azura.abcorp.es/listen/nostalgia/live
+#EXTINF:0,SER - Henares 20241023 country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_HENARES.mp3
+#EXTINF:0,Cadena Ser + Tenerife country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_TENERIFE.mp3
+#EXTINF:0,Mega St☆r Spain country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stream-280.surfernetwork.com/04uk5f3aqs8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwNHVrNWYzYXFzOHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklBaERtaE00UU51Q2Z5WnI0WmZmQ0EiLCJpYXQiOjE3OTA0Mzg3OTAsImV4cCI6MTc5MDQzODg1MH0.vB85iYUINFtTaHaqMWRfEvvBH7Yi55bO2MgKIXRwwps
+#EXTINF:0,Radio Jesus Internacional country="Spain" countrycode="ES" codec="MP3"
+http://s7.voscast.com:7618/;stream1699883723182/1
+#EXTINF:0,Radio Castelldefels country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming.enacast.com/radiocastelldefels128.mp3
+#EXTINF:0,Ràdio Cornellà country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+https://enacast.com/radiocornella/streams/SD
+#EXTINF:0,Rumberos FM country="Spain" countrycode="ES" codec="MP3"
+https://str1.mediatelekom.net:9952/live
+#EXTINF:0,Ràdio Ràpita country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://enacast.com/radiorapita/streams/SD
+#EXTINF:0,Radio Agueda country="Spain" countrycode="ES" codec="AAC+"
+http://str1.mediatelekom.net:8736/live
+#EXTINF:0,Elite Radio Guadix country="Spain" countrycode="ES" codec="AAC+"
+http://streaming2.elitecomunicacion.es:8606/stream
+#EXTINF:0,La Urban Radio country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+https://st1.urbanrevolution.es:8443/laurbanfm.mp3
+#EXTINF:0,Activate FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://streaming12.elitecomunicacion.es:8085/stream
+#EXTINF:0,Ràdio Desvern country="Spain" countrycode="ES" codec="MP3"
+https://enacast.com/radiodesvern/streams/HD
+#EXTINF:0,RNE Radio 5 country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://d131.rndfnk.com/star/crtve/rne5/cad/mp3/128/stream.mp3?cid=01GEPXNR2GD70SEGJYN9G1TQCA&sid=3AQsJvQaXpuFt9WvAkPj2Qr1SOF&token=3D0z2F754Rqrmtv8l4d2QZnqpt5hhFTxR-HUu_qJFvE&tvf=Q55Ds8xjmRhkMTMxLnJuZGZuay5jb20
+#EXTINF:0,Antena Huelva 97.3 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://stm1.emiteonline.com:8024/antenahuelva
+#EXTINF:0,Radio Sefarad country="Spain" countrycode="ES" codec="MP3"
+https://www2.radiosefarad.com/joomla/images/mp3/sefaradparaweb.mp3
+#EXTINF:0,Espana Network country="Spain" countrycode="ES" codec="MP3"
+https://cast3.asurahosting.com/proxy/paolo/stream
+#EXTINF:0,Radio Marca Lanzarote country="Spain" countrycode="ES" hls="1" codec="AAC"
+https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8
+#EXTINF:0,Radio SantVi 107.4FM country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://dhits.frilab.com:8443/santvi
+#EXTINF:0,Radio Red country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streams.radio.co/s450f67578/listen
+#EXTINF:0,Ona Mediterrània country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://streaming.enacast.com/onamediterrania128.mp3
+#EXTINF:0,Ràdio Olot country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://chrome.frilab.com:8000/radiolot
+#EXTINF:0,Imagina Radio country="Spain" countrycode="ES" codec="MP3"
+https://relay.stream.enacast-cloud.com:30286/imaginaradioHD.mp3
+#EXTINF:0,Ushuaia Radio (87.7 FM) Madrid country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://s4.radio.co/sc6f29e098/listen
+#EXTINF:0,MDT RADIO Valencia 107.3 FM country="Spain" countrycode="ES" codec="MP3"
+https://streams1.mdtradio.com:8443/mdtnewapp
+#EXTINF:0,Radio Utopía country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://streaming.radioutopia.org.es:8000/radio-utopia.mp3
+#EXTINF:0,CADENA SER (Aviles) country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_AVILES.mp3
+#EXTINF:0,SKYLINE RADIO ELECTRONIC MUSIC country="Spain" countrycode="ES" codec="MP3"
+https://pureibizaradio.streaming-pro.com:8028/stream.mp3
+#EXTINF:0,RadioVoz Lugo country="Spain" countrycode="ES" language="galego,spanish" codec="MP3"
+http://live.radiovoz.es/mp3/stream_lugo.mp3
+#EXTINF:0,Onda Vasca country="Spain" countrycode="ES" language="basque,spanish" codec="MP3"
+http://www.ondavasca.com:8000/bizkaia
+#EXTINF:0,Radio Almendralejo country="Spain" countrycode="ES" codec="MP3"
+http://srv0510.lcinternet.com:8004/stream
+#EXTINF:0,Mortal FM country="Spain" countrycode="ES" codec="MP3"
+https://server10.emitironline.com:8044/;
+#EXTINF:0,SER Lucena country="Spain" countrycode="ES" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_LUCENAAAC.aac
+#EXTINF:0,Cadena SER Palencia country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PALENCIA.mp3
+#EXTINF:0,Onda Cero A Coruña country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://radio-atres-live.ondacero.es/api/livestream-redirect/OCAAC.m3u8
+#EXTINF:0,ILoveMusicRadio country="Spain" countrycode="ES" codec="MP3"
+https://ilm.stream18.radiohost.de/ilm_dance-2023-jahrescharts_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzY4NDQxNDA1JmQ9ZDhiZmUxOWRhZTk3OWJjYmI4YTE
+#EXTINF:0,Flow Radio (320kbps MP3) country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://st1.urbanrevolution.es:8445/flow.mp3
+#EXTINF:0,Alzira ràdio 107.9 FM country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3
+#EXTINF:0,Radio Marca La Coruña country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://27793.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb
+#EXTINF:0,Radio Marca Coruña country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb
+#EXTINF:0,RNE - R5 --> CYL country="Spain" countrycode="ES" codec="MP3"
+https://d131.rndfnk.com/star/crtve/rne5/vll/mp3/128/stream.mp3?cid=01GEPV7WKAZ76GE8RY96MABK2Q&sid=2KOwF9j2zTSpS2d7Vzm2JlIGObT&token=OFo8rpIZ5IV_j9VLJVCWOFNFyzX5dnsD1-yebzJNl7Q&tvf=uIWMDWLROhdkMTMxLnJuZGZuay5jb20
+#EXTINF:0,Maximusic Radio country="Spain" countrycode="ES" codec="MP3"
+https://maximusicradio.stream.laut.fm/maximusicradio
+#EXTINF:0,Cadena Ser + Ontiyent country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_ONTIYENT.mp3
+#EXTINF:0,Euskal Sintonia country="Spain" countrycode="ES" language="basque" codec="AAC+"
+http://online.arrateirratia.eus/zuzenean
+#EXTINF:0,Vinilo FM Bizkaia country="Spain" countrycode="ES" codec="MP3"
+https://radio.vinilofm.es/radio/8000/bizkaia.mp3
+#EXTINF:0,Onda Cero Cinca country="Spain" countrycode="ES" codec="AAC+"
+https://sonando-us.digitalproserver.com/litera.aac
+#EXTINF:0,La Plana Ràdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://enacast.com/laplanaradio/streams/HD
+#EXTINF:0,Ràdio Tàrrega country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+https://enacast.com/radiotarrega/streams/HD
+#EXTINF:0,Estudio Radio country="Spain" countrycode="ES" codec="AAC+"
+https://streaming3.locucionar.com/proxy/hemisferios?mp=/stream
+#EXTINF:0,Tenerife sur Adeje country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radiosuradeje128.mp3
+#EXTINF:0,LOS 40 Lanzarote country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://22183.live.streamtheworld.com/LOS40_LANZAROTEAAC.aac
+#EXTINF:0,Onda Cero (Eventos 1) country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
+#EXTINF:0,Ràdio Vilablareix country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://enacast.com/radiovilablareix/streams/SD
+#EXTINF:0,C. DIAL Latino country="Spain" countrycode="ES" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_02AAC_SC
+#EXTINF:0,Ràdio la Selva country="Spain" countrycode="ES" language="Catalan" codec="MP3"
+https://streaming.enacast.com/radiolaselva56.mp3
+#EXTINF:0,LocaFM 90's country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://s2.we4stream.com/listen/loca_90s_/live
+#EXTINF:0,SER Murcia country="Spain" countrycode="ES" language="spanish" codec="FLV"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MURCIA
+#EXTINF:0,Ràdio Ponts country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://enacast.com/radioponts/streams/HD
+#EXTINF:0,Ushuaia Radio English country="Spain" countrycode="ES" codec="AAC"
+https://s4.radio.co/sc6f29e098/low
+#EXTINF:0,EsRadio (AAC HQ) country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.aac
+#EXTINF:0,Sunshine FM Costa Blanca country="Spain" countrycode="ES" codec="AAC"
+https://ice31.securenetsystems.net/SRFM?playSessionID=552CF0B4-E79E-4B4A-AC21DBC50B679DC6
+#EXTINF:0,SER -- CUELLAR country="Spain" countrycode="ES" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_CUELLAR.mp3
+#EXTINF:0,Onda Jerez Radio country="Spain" countrycode="ES" language="castellano. español,spanish" codec="MP3"
+https://radio.ondajerez.com:8443/Ondajerez.mp3
+#EXTINF:0,Holland FM Gran Canaria country="Spain" countrycode="ES" language="dutch" codec="MP3"
+https://panel.amediastream.eu:8500/live#.mp3
+#EXTINF:0,Onda Cero Ourense country="Spain" countrycode="ES" language="castellano. español" hls="1" codec="AAC"
+https://atres-live.ondacero.es/live/delegaciones/oc/ourense/master.m3u8
+#EXTINF:0,Radio Marca Donostia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://marca-sansebastian.streaming-pro.com:6101/live
+#EXTINF:0,Radio Cret 1080 AM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+http://radiocret.net:8000/live
+#EXTINF:0,Ondacero Badajo country="Spain" countrycode="ES" language="spanish" hls="1" codec="AAC"
+https://atres-live.ondacero.es/live/delegaciones/oc/badajoz/bitrate_1.m3u8
+#EXTINF:0,Classic Rock I country="Spain" countrycode="ES" codec="MP3"
+http://quincy.torontocast.com:1710/stream
+#EXTINF:0,Radio tremolina country="Spain" countrycode="ES" codec="MP3"
+http://ec4.yesstreaming.net:1530/stream
+#EXTINF:0,Radio Esperantia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radios.solumedia.com/6526/stream
+#EXTINF:0,Master FM Asturias country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://82.223.102.59:8010/
+#EXTINF:0,Onda Poligono country="Spain" countrycode="ES" codec="AAC"
+https://icecast.ondapoligono.org/stream
+#EXTINF:0,WZQR.FM Big Band country="Spain" countrycode="ES" codec="MP3"
+http://c3.radioboss.fm:8065/autodj
+#EXTINF:0,scannerFM country="Spain" countrycode="ES" language="espanish,spanish" codec="MP3"
+https://eu10.fastcast4u.com/scannerfm
+#EXTINF:0,La Mega FM Asturias https://lamegafmasturias.com La Mega FM Asturias country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es/proxy/lamegafmastur/stream
+#EXTINF:0,Golden Classic Rock country="Spain" countrycode="ES" codec="MP3"
+http://quincy.torontocast.com:1410/stream
+#EXTINF:0,DanceVibesRadio country="Spain" countrycode="ES" codec="MP3"
+http://everestcast.live-streams.nl:8020/stream
+#EXTINF:0,Onda Mencía Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://streaming12.elitecomunicacion.es:8146/stream
+#EXTINF:0,Radio Gáldar country="Spain" countrycode="ES" codec="MP3"
+http://195.77.177.94:8000/stream
+#EXTINF:0,Berea FM 92.1 country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+https://eu1.lhdserver.es:8039/stream
+#EXTINF:0,Hard Rock & Classic Rock country="Spain" countrycode="ES" codec="MP3"
+http://168.119.74.185:9858/autodj
+#EXTINF:0,Sky.Net -RadioSky.Net HITS country="Spain" countrycode="ES" language="romania" codec="MP3"
+https://stream.gestiondeservidor.com/8000/stream
+#EXTINF:0,1Radio.mk - Classic Rock country="Spain" countrycode="ES" codec="MP3"
+http://ais-edge66-ams02.cdnstream.com:80/1radio_classicrock_128?fromyp=true
+#EXTINF:0,Lista Los40 country="Spain" countrycode="ES" codec="MP3"
+http://radio.amgroupmkt.com:1610/stream
+#EXTINF:0,Kiss FM Galicia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://server8.emitironline.com:18394/stream
+#EXTINF:0,ESTACION ANDORRA FM MUNICIPAL (TERUEL) country="Spain" countrycode="ES" codec="MP3"
+http://topradio.one:8066/autodj
+#EXTINF:0,Rock 104 Classic Rock - A Star104.net Station country="Spain" countrycode="ES" codec="MP3"
+http://das-edge27-sa23-lax02.cdnstream.com:80/1074_128?fromyp=true
+#EXTINF:0,Tunino.net country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radio.hostlagarto.com/8054/stream
+#EXTINF:0,Pepe Radio country="Spain" countrycode="ES" codec="AAC"
+http://server10.emitironline.com:8032/
+#EXTINF:0,RADIO VIVA ITALIA country="Spain" countrycode="ES" codec="MP3"
+http://quincy.torontocast.com:1510/stream
+#EXTINF:0,Betis Radio country="Spain" countrycode="ES" codec="MP3"
+https://comcast03-h-cloud.flumotion.com/betistv/radio1.mp3
+#EXTINF:0,Color Estéreo 103.7 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://azura5.emisiononline.es/listen/colorestereo/radio.mp3
+#EXTINF:0,POWERHITZ.COM - Pure Classic Rock country="Spain" countrycode="ES" codec="MP3"
+http://live.powerhitz.com:80/pureclassicrock?fromyp=true
+#EXTINF:0,CLASSIC ROCK MIAMI country="Spain" countrycode="ES" codec="MP3"
+http://streaming501.radionomy.com:80/classic-rock-miami
+#EXTINF:0,L'OM PICASSENT RADIO by Xopo country="Spain" countrycode="ES" codec="MP3"
+http://radiolom.es:8800/;&type=mp3
+#EXTINF:0,Ona Malgrat country="Spain" countrycode="ES" language="catalan" codec="MP3"
+http://streaming.enantena.com:8000/onamalgrat128.mp3
+#EXTINF:0,Uturn Radio: Classic Rock Music country="Spain" countrycode="ES" codec="MP3"
+http://listen.uturnradio.com:7000/classic_rock
+#EXTINF:0,ANTENNE THÃœRINGEN Classic Rock country="Spain" countrycode="ES" codec="AAC"
+http://frontend.streamonkey.net/antthue-classicsrock/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,Olimpica Stereo - Burgos country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://sonic2.sistemahost.es:7036/stream
+#EXTINF:0,1000 HITS Spain live country="Spain" countrycode="ES" codec="MP3"
+https://c2.auracast.net/listen/1000spain/radio.mp3
+#EXTINF:0,WORLDWIDE RADIO country="Spain" countrycode="ES" codec="MP3"
+https://realserver.es/listen/worldwide/radio.mp3
+#EXTINF:0,NOSTALGIE Classic Rock country="Spain" countrycode="ES" codec="AAC"
+http://frontend.streamonkey.net/nostalgie-classicrock/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,CalamarRradio country="Spain" countrycode="ES" codec="OGG"
+http://www.calamarrradio.org:8000/stream
+#EXTINF:0,Radio She WSHE Classic Rock   Ft. Lauderdale - Miami country="Spain" countrycode="ES" codec="MP3"
+https://s25.ssl-stream.com:8100/sheradio.mp3
+#EXTINF:0,Classic Rock Planet country="Spain" countrycode="ES" codec="MP3"
+https://s25.ssl-stream.com:8130/radio.mp3
+#EXTINF:0,TROPICAL FM VILLARROBLEDO country="Spain" countrycode="ES"
+http://radios.blumhost.es/8014/stream
+#EXTINF:0,Segenswelle Espanol country="Spain" countrycode="ES" language="español internacional" codec="MP3"
+http://segenswelle.de:8000/espanol
+#EXTINF:0,RetroSwing FM radio country="Spain" countrycode="ES"
+https://mars.streamerr.co/8108/stream
+#EXTINF:0,A1 Classic Rock country="Spain" countrycode="ES" codec="MP3"
+https://s25.ssl-stream.com:8010/radio.mp3
+#EXTINF:0,Radio Populair - Soft radio country="Spain" countrycode="ES" codec="MP3"
+http://cast1.torontocast.com:5050/stream
+#EXTINF:0,Radio Marca Zaragoza Listen live country="Spain" countrycode="ES"
+https://c6.auracast.net/radio/8020/rmzgz?1528909135
+#EXTINF:0,Color Estéreo 103.7 &ampamp 104.0 country="Spain" countrycode="ES" codec="MP3"
+https://azura5.emisiononline.es/listen/color_estereo/radio.mp3
+#EXTINF:0,Radio Tamaraceite FM country="Spain" countrycode="ES" codec="MP3"
+http://streaming.enantena.com:8000/radiotamaraceite128.mp3
+#EXTINF:0,Costa Del Mar - Zen country="Spain" countrycode="ES" codec="MP3"
+http://radio4.cdm-radio.com:8004/stream-mp3-Zen_autodj
+#EXTINF:0,Aliento De Vida radio country="Spain" countrycode="ES"
+https://alientodevidaradio.somoselmundo.es/stream
+#EXTINF:0,Sonoramente Radio country="Spain" countrycode="ES" language="castellano. español" codec="AAC"
+https://stream-179.surfernetwork.com/zkbtmkgkechuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6a2J0bWtna2VjaHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkUtdGxMQlBaVGRLX0lHejNtdld0Y2ciLCJpYXQiOjE3OTA4NTE2NDQsImV4cCI6MTc5MDg1MTcwNH0.Lld5m7Dz7eX6LaELury7UrBb83sIMcds1Ype34my8KQ
+#EXTINF:0,Badlands Classic Rock country="Spain" countrycode="ES" codec="MP3"
+http://ec3.yesstreaming.net:2040/stream
+#EXTINF:0,Onda 15 - Spain - Castalla country="Spain" countrycode="ES" codec="MP3"
+https://azc.standfy.com/radio/8200/onda15#.mp3
+#EXTINF:0,Essere Web Radio country="Spain" countrycode="ES" codec="MP3"
+https://nr9.newradio.it/proxy/essereas?mp=/stream?ext=.mp3
+#EXTINF:0,Radio Benidorm Live – Benidorm – ES-V country="Spain" countrycode="ES"
+https://djraymondster.radioca.st/stream?type=http&nocache=331
+#EXTINF:0,Nostalgia Latino Radio country="Spain" countrycode="ES"
+https://azura.abcorp.es/radio/8180/latino
+#EXTINF:0,Radio Brand country="Spain" countrycode="ES" language="hungarian" codec="MP3"
+https://radiobrand.es:8084/RadioBrand
+#EXTINF:0,AtopeSound Radio country="Spain" countrycode="ES"
+https://atopesound.sytes.net/?type=.mp3
+#EXTINF:0,Gozadera Black country="Spain" countrycode="ES"
+https://azura.abcorp.es/radio/8000/aac?ver=404973
+#EXTINF:0,Vaughan Radio (HD) for mobile devices : country="Spain" countrycode="ES" codec="AAC+"
+http://cdn-peer022.streaming-pro.com:8050/vaughanradio.aacp
+#EXTINF:0,La Veu de Sant Joan 107.4 FM country="Spain" countrycode="ES" codec="MP3"
+http://streaming.enantena.com:8000/laveu128.mp3
+#EXTINF:0,Cadena SER Tudela - Spain - Tudela country="Spain" countrycode="ES" codec="MP3"
+https://25653.live.streamtheworld.com:443/SER_TUDELA.mp3
+#EXTINF:0,Konecta Radio country="Spain" countrycode="ES" codec="MP3"
+https://konectaradio.es:8000/radio.mp3
+#EXTINF:0,Cadena SER Vitoria FM 88.2 - Spain - Vitoria-Gasteiz country="Spain" countrycode="ES" codec="MP3"
+https://25433.live.streamtheworld.com:443/SER_VITORIA.mp3
+#EXTINF:0,La Mega Costa Del Sol country="Spain" countrycode="ES" codec="MP3"
+https://streaming2.elitecomunicacion.es:8220/stream
+#EXTINF:0,La bacanisima del ecuador radio country="Spain" countrycode="ES"
+https://radio.labacanisimadelecuador.es/8016/stream
+#EXTINF:0,Radio 3Sur FM country="Spain" countrycode="ES"
+https://vivo.miradio.in/8072/stream/
+#EXTINF:0,Onda Cieza country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://sonic.mediatelekom.net/8436/stream
+#EXTINF:0,ENERGY Classic Rock country="Spain" countrycode="ES" codec="AAC"
+http://frontend.streamonkey.net/energy-classicrock/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,Loca FM Melodic House Radio country="Spain" countrycode="ES"
+https://s2.we4stream.com/listen/loca_melodic_house/live
+#EXTINF:0,Free FM Chill Madrid Radio country="Spain" countrycode="ES"
+https://freefmchill.radioca.st/stream
+#EXTINF:0,Radio Star Terrassa - 256 kbit/s country="Spain" countrycode="ES"
+http://streaming6.elitecomunicacion.es:8202/stream/1/
+#EXTINF:0,TrapSpain.com country="Spain" countrycode="ES"
+https://sonic.sistemahost.es/8062/stream
+#EXTINF:0,LATINO FM EN DIRECTO (www.latinofm.es) MALAGA ANDALUCIA ESPANA SPAIN ESPANOL - 128 kbit/s country="Spain" countrycode="ES"
+http://185.23.192.118:8000/stream/1/
+#EXTINF:0,Futuro FM - Spain - Cabezamesada country="Spain" countrycode="ES"
+https://server1.emitironline.com:8040/;
+#EXTINF:0,Potencia Music country="Spain" countrycode="ES"
+https://radios.blumhost.es/8004/stream
+#EXTINF:0,XGHM &amp#34Primera Radio&amp#34 country="Spain" countrycode="ES"
+https://radios.blumhost.es/8016/stream
+#EXTINF:0,Star 80 country="Spain" countrycode="ES"
+https://cloudstream2036.conectarhosting.com/8252/stream/cp/widgets/player/single/
+#EXTINF:0,Lockout Radio country="Spain" countrycode="ES"
+https://radios.blumhost.es/8002/stream
+#EXTINF:0,Rebote FM 107.7 - Spain - San Adrián country="Spain" countrycode="ES"
+https://sc.host-live.com/8744/stream
+#EXTINF:0,Dial Comercial Radio Listen live country="Spain" countrycode="ES" codec="MP3"
+https://sonic.sistemahost.es:7000/dialcomercial.mp3
+#EXTINF:0,Imagina Ràdio 103.9 FM - Spain - Tortosa country="Spain" countrycode="ES" codec="MP3"
+https://relay.stream.enacast-cloud.com:40286/imaginaradioHD.mp3
+#EXTINF:0,Bikini FM Valencia Radio country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/listen/bikini_fm/bikinifm-valencia.mp3
+#EXTINF:0,Muy Buena Torrevieja country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/listen/muybuena/muybuena-torrevieja.mp3
+#EXTINF:0,AdagioRadio - 128 kbit/s country="Spain" countrycode="ES" codec="MP3"
+https://server5.mediasector.es:8070/adagioradiohd.mp3?lang=*
+#EXTINF:0,Cadena SER Lleida country="Spain" countrycode="ES" codec="MP3"
+http://25483.live.streamtheworld.com/SER_LLEIDA.mp3
+#EXTINF:0,Muy Buena Alzira y la Ribera Radio country="Spain" countrycode="ES" codec="MP3"
+https://stream.emisorasmusicales.net/radio/8010/muybuena-laribera.mp3
+#EXTINF:0,Mallorca Zwei laut.fm country="Spain" countrycode="ES"
+http://mallorcazwei.stream.laut.fm/mallorca_zwei?ref=vtuner
+#EXTINF:0,Chanquete Costa del Sol country="Spain" countrycode="ES"
+http://185.23.192.118:8012/
+#EXTINF:0,Radio Paranoia Station Beat country="Spain" countrycode="ES"
+https://paranoia.radioca.st/;
+#EXTINF:0,La Jungla Cieza 92.7FM radio country="Spain" countrycode="ES"
+https://central.radiolocal.eu/radio/8020/lajunglacieza128
+#EXTINF:0,RadioSky Dance country="Spain" countrycode="ES"
+http://radiosky.zapto.org:8000/
+#EXTINF:0,OE Radio - 128 kbit/s country="Spain" countrycode="ES"
+http://eu1.fastcast4u.com:10936/stream/1/
+#EXTINF:0,RADIO BALAGUER - 128 kbit/s country="Spain" countrycode="ES"
+http://79.148.125.91:8020/stream/2/
+#EXTINF:0,13 TV country="Spain" countrycode="ES"
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#EXTINF:0,Holiday Gym Rock country="Spain" countrycode="ES"
+https://holidaygym.emitironline.com:9130/stream
+#EXTINF:0,Radio Rute country="Spain" countrycode="ES"
+https://stream.radiofutura.es:8070/stream
+#EXTINF:0,Murcia FM country="Spain" countrycode="ES"
+http://c18.radioboss.fm/stream/300
+#EXTINF:0,esRadio Murcia country="Spain" countrycode="ES"
+https://sonic.mediatelekom.net/8274/stream
+#EXTINF:0,Radio Alcalá 107.6 FM country="Spain" countrycode="ES"
+http://streaming5.elitecomunicacion.es:8076/stream
+#EXTINF:0,COPE Tierra Estella 93.4 FM - Spain - Estella country="Spain" countrycode="ES"
+https://server1.emitironline.com:9866/radio
+#EXTINF:0,Ràdio Gavà country="Spain" countrycode="ES" language="catalan" codec="MP3"
+https://streaming.enacast.com/radiogava56.mp3
+#EXTINF:0,RadioBoss country="Spain" countrycode="ES" codec="MP3"
+http://178.32.146.187:5001/live
+#EXTINF:0,Nostalgia 60s 70s country="Spain" countrycode="ES"
+https://azura.abcorp.es/radio/8200/sesentas
+#EXTINF:0,Cadena Ser Cartagena country="Spain" countrycode="ES" codec="MP3"
+https://21223.live.streamtheworld.com/SER_CARTAGENA.mp3
+#EXTINF:0,Radio Giralda radio country="Spain" countrycode="ES"
+https://server1.radiocast.es/listen/radio_giralda/giraldaweb
+#EXTINF:0,XHGM "Radio Archipiélago" country="Spain" countrycode="ES"
+https://radios.blumhost.es/8006/stream
+#EXTINF:0,Onda Capital country="Spain" countrycode="ES"
+https://server1.radiocast.es/listen/onda_capital/capitalweb
+#EXTINF:0,Jazz Radio Spain HQ country="Spain" countrycode="ES"
+https://stream.tunerplay.com/radio/8020/jazz%20radio%20spain%20hq
+#EXTINF:0,La Mega Valencia country="Spain" countrycode="ES"
+http://ur58.lorini.net:15004/stream
+#EXTINF:0,Los 40 Úbeda Radio country="Spain" countrycode="ES"
+https://23543.live.streamtheworld.com/LOS40_ASO_UBEDAAAC.aac
+#EXTINF:0,Radio SER Roquetas country="Spain" countrycode="ES"
+https://20073.live.streamtheworld.com/SER_ASO_ROQUETASAAC.aac?dist=onlineradiobox
+#EXTINF:0,1000 Oldies country="Spain" countrycode="ES"
+http://c3.auracast.net:8010/stream#PLAYLIST:Online radio: STATION_T_web Music (www.radio.pervii.com)
+#EXTINF:0,LOS40 - Jerez country="Spain" countrycode="ES"
+https://23603.live.streamtheworld.com/LOS40AAC.aac?csegid=12000&gdpr=1&gdpr_consent=false&dist=los40-web-live_streaming_play&tdsdk=js-2.9&pname=TDSdk&pversion=2.9&banners=300x250&st=351241ca-e66f-4196-82eb-77ceab838878&sbmid=96e437de-038a-444d-df8e-d91d7f74f260
+#EXTINF:0,Onda Marina Radio country="Spain" countrycode="ES" codec="MP3"
+https://srv7031.dns-lcinternet.com/8052/stream
+#EXTINF:0,Ràdio Ciutat Barcelona country="Spain" countrycode="ES" language="español in catalán" codec="MP3"
+https://stream-178.surfernetwork.com/uxz8vzvdbw3vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eHo4dnp2ZGJ3M3Z2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlY2UkNCQnN1UkktQWtWWk43aHpXTkEiLCJpYXQiOjE3OTA3ODgzNzcsImV4cCI6MTc5MDc4ODQzN30.sMEUN1csCQ34BHI3b_FKPCyX-imPgADw1xyHFeeGkeU
+#EXTINF:0,H Sound Radio country="Spain" countrycode="ES"
+https://sonic.sistemahost.es/8148/stream
+#EXTINF:0,Radio Radio Network - Marbella v2 - 128 kbit/s country="Spain" countrycode="ES"
+http://www.radioradio.es:8000/stream/1/
+#EXTINF:0,Radio Los 40 Las Palmas country="Spain" countrycode="ES"
+https://23623.live.streamtheworld.com/LOS40_LAS_PALMASAAC.aac?dist=onlineradiobox
+#EXTINF:0,Radio Los 40 Vegas Altas country="Spain" countrycode="ES"
+https://20103.live.streamtheworld.com/LOS40_VEGAS_ALTASAAC.aac?dist=onlineradiobox
+#EXTINF:0,Radio Asturias - Spain - Oviedo country="Spain" countrycode="ES"
+https://19993.live.streamtheworld.com:443/SER_ASO_ASTURIASAAC.aac
+#EXTINF:0,Onda Libre Valencia radio country="Spain" countrycode="ES"
+https://radios.lamaster.es:8030/tocatafm
+#EXTINF:0,Los 40 Cuenca country="Spain" countrycode="ES"
+https://29053.live.streamtheworld.com/LOS40_ASO_CUENCAAAC.aac
+#EXTINF:0,weltradio Listen live country="Spain" countrycode="ES"
+https://weltradio.stream.laut.fm/weltradio?ref=radiode&t302=2026-08-09_13-46-06&uuid=97d818f3-2e03-456f-8a66-d411f7a388d6
+#EXTINF:0,Joe Listen live country="Spain" countrycode="ES" codec="MP3"
+https://22333.live.streamtheworld.com/JOE.mp3
+#EXTINF:0,Radio Canet Del Mar country="Spain" countrycode="ES" codec="MP3"
+https://relay.stream.enacast-cloud.com:40149/radiocanetdemar128.mp3
+#EXTINF:0,Cristo Vive La Radio - 160 kbit/s country="Spain" countrycode="ES" codec="MP3"
+http://radiotvstream.com:8000/stream.mp3
+#EXTINF:0,Radio Maxima Fm country="Spain" countrycode="ES" codec="MP3"
+https://maxradio.azuracast.com.es:8020/AQP.mp3
+#EXTINF:0,Radio SER Lanzarote country="Spain" countrycode="ES" codec="MP3"
+https://27903.live.streamtheworld.com/SER_LANZAROTE.mp3?dist=onlineradiobox
+#EXTINF:0,RIBA-ROJA RADIO by Xopo country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radioribarroja128.mp3
+#EXTINF:0,Più 39 FM country="Spain" countrycode="ES" language="english,italian,spanish" codec="MP3"
+http://sr7.inmystream.it/proxy/antonio?mp=/stream
+#EXTINF:0,Radio MIRAGE ITALODANCE - 256 kbit/s country="Spain" countrycode="ES"
+http://s0.radiohost.pl:9569/stream/1/
+#EXTINF:0,Spectrum 92.6 FM Mojacar country="Spain" countrycode="ES"
+http://51.255.235.165:5108/
+#EXTINF:0,Pilots Radio - 128 kbit/s country="Spain" countrycode="ES"
+http://pilots-radio.stream.laut.fm/pilots-radio?t302=2025-10-29_11-40-44&uuid=9312854c-c1b7-49b0-9149-9e278965b9be
+#EXTINF:0,EuskaDigital country="Spain" countrycode="ES"
+http://5.135.155.232:8000/stream
+#EXTINF:0,Relax FM – ES-V country="Spain" countrycode="ES"
+http://server9.emitironline.com:19288/
+#EXTINF:0,Free FM Classics radio country="Spain" countrycode="ES"
+http://protostar.shoutca.st:8370/;Madrid
+#EXTINF:0,Delreino Show country="Spain" countrycode="ES"
+https://sonic.sistemahost.es/8138/stream
+#EXTINF:0,Best 50s Radio - 128 kbit/s country="Spain" countrycode="ES"
+http://c4.auracast.net:8010/stream/1/
+#EXTINF:0,Radiosilenci country="Spain" countrycode="ES" codec="MP3"
+https://enacast.com/radiosilenci/streams/HD
+#EXTINF:0,Dance One Radio San Francisco - 128 kbit/s country="Spain" countrycode="ES"
+http://s9.myradiostream.com:14296/stream/1/
+#EXTINF:0,Radio INDOMITA Classics country="Spain" countrycode="ES"
+https://sonic.sistemahost.es/8094/stream
+#EXTINF:0,Nostalgia Fm - 60s - 70s country="Spain" countrycode="ES"
+http://azura.abcorp.es:8200/sesentas
+#EXTINF:0,vivofm country="Spain" countrycode="ES"
+https://vivofm.stream.laut.fm/vivofm?t302=2020-04-23_22-56-19&uuid=69d56f68-b77f-4a43-abfa-899a916cedff
+#EXTINF:0,Christmas FM Spain - Spectrum FM country="Spain" countrycode="ES"
+http://51.255.235.165:5192/
+#EXTINF:0,Radio MARCA Bilbao country="Spain" countrycode="ES"
+https://server8.emitironline.com:18475/stream
+#EXTINF:0,Efecto FM - 128 kbit/s country="Spain" countrycode="ES"
+http://84.232.4.5:19000/stream/1/
+#EXTINF:0,Futura Latina FM 100.0 country="Spain" countrycode="ES"
+http://163.172.198.16:8120/live.aacplus
+#EXTINF:0,Radio Archipiélago country="Spain" countrycode="ES"
+http://radios.blumhost.es:8006/stream
+#EXTINF:0,Radio Paz Cartagena radio country="Spain" countrycode="ES"
+https://s42.myradiostream.com/:35032/
+#EXTINF:0,Onda Cero Extremadura Sur Radio country="Spain" countrycode="ES"
+https://20043.live.streamtheworld.com/OCAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Radio Antorva Canal 2 country="Spain" countrycode="ES"
+http://str1.mediatelekom.net:8004/
+#EXTINF:0,Rumbarete radio country="Spain" countrycode="ES"
+https://sp.totalstreaming.net:8132/stream
+#EXTINF:0,Onda Cero Puente Genil Radio country="Spain" countrycode="ES"
+https://atres-live.ondacero.es/live/delegaciones/oc/aso_puentegenil/master.m3u8
+#EXTINF:0,SER Baixo Miño - Spain - Tui country="Spain" countrycode="ES"
+https://21223.live.streamtheworld.com:443/SER_ASO_BAIXOMINOAAC.aac
+#EXTINF:0,StereoChic Barcelona Listen live country="Spain" countrycode="ES"
+https://listen.radioking.com/radio/2079/stream/6533
+#EXTINF:0,Los 40 Indalo Radio country="Spain" countrycode="ES"
+https://27873.live.streamtheworld.com/LOS40_ASO_INDALOAAC.aac
+#EXTINF:0,9Radio country="Spain" countrycode="ES"
+https://app.sonicpanelradio.com/8072/stream
+#EXTINF:0,Loca FM  Big Room country="Spain" countrycode="ES"
+https://s2.we4stream.com/listen/loca_big_room/live
+#EXTINF:0,Kandela FM country="Spain" countrycode="ES"
+https://securestream.radioshd.info:7067/stream
+#EXTINF:0,Radio Rociana country="Spain" countrycode="ES"
+http://streaming.radiorociana.com:8000
+#EXTINF:0,RusRadioMarbella 106.2 FM - Spain - Marbella country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/rusradiomarbellaSD.mp3
+#EXTINF:0,Radio Vitigudino radio country="Spain" countrycode="ES" codec="MP3"
+http://198.100.145.187:13840/listen.mp3
+#EXTINF:0,Cadena SER - Torrelavega country="Spain" countrycode="ES" codec="MP3"
+http://25483.live.streamtheworld.com/SER_TORRELAVEGA.mp3
+#EXTINF:0,onda 10 country="Spain" countrycode="ES" codec="MP3"
+https://onda10.stream.laut.fm/onda10?t302=2026-10-01_09-16-08&uuid=e2bea433-f9ab-f81a-2fb7-9ad6442e19f0
+#EXTINF:0,Radio Abaran country="Spain" countrycode="ES" codec="AAC"
+https://streaming2.elitecomunicacion.es:8064/stream
+#EXTINF:0,PaganMetalRadio country="Spain" countrycode="ES"
+http://s1.streaming10.com:9000/stream
+#EXTINF:0,Aire Radio country="Spain" countrycode="ES"
+http://94.23.85.189:8022/
+#EXTINF:0,Spectrum Beats country="Spain" countrycode="ES"
+http://51.255.235.165:5040/live
+#EXTINF:0,Vigilante country="Spain" countrycode="ES"
+http://streaming2.elitecomunicacion.es:8622/
+#EXTINF:0,Airtime! - 128 kbit/s country="Spain" countrycode="ES"
+http://kqof.out.airtime.pro:8000/kqof_a
+#EXTINF:0,Onda Cero Valencia Radio country="Spain" countrycode="ES"
+https://23603.live.streamtheworld.com/OC_VALENCIAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,SER Lanzarote (Cadena SER) 89.7 FM country="Spain" countrycode="ES"
+http://21223.live.streamtheworld.com/SER_LANZAROTE_SC
+#EXTINF:0,Onda Cero Infiesto Radio country="Spain" countrycode="ES"
+https://23553.live.streamtheworld.com/OC_INFIESTOAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Estado de Trance Radio country="Spain" countrycode="ES"
+https://secure.tempo-radio.com:1090/stream
+#EXTINF:0,Radio Maria Spain - 48 kbit/s country="Spain" countrycode="ES"
+http://dreamsiteradiocp.com:8060/stream/1/
+#EXTINF:0,Bo´s Cool Music Radio country="Spain" countrycode="ES" codec="MP3"
+https://str3.openstream.co/708
+#EXTINF:0,La Propia Valencia country="Spain" countrycode="ES"
+https://ofivlc.com.es/listen/propia/lapropiaapp
+#EXTINF:0,Perfect SoftRock country="Spain" countrycode="ES" language="english" codec="MP3"
+https://stream.radiojar.com/eq8txpg1b5zuv
+#EXTINF:0,Radio Los 40 Andorra country="Spain" countrycode="ES"
+https://27903.live.streamtheworld.com/LOS40_ANDORRAAAC.aac?dist=onlineradiobox
+#EXTINF:0,Fribit Radio country="Spain" countrycode="ES"
+https://s2.audioroadie.com/skillrisbackup123938
+#EXTINF:0,La Unica FM country="Spain" countrycode="ES"
+https://stream.radiofutura.es:8010/stream
+#EXTINF:0,Urban con Ñ country="Spain" countrycode="ES"
+https://st1.urbanrevolution.es:8443/hispano
+#EXTINF:0,Color People country="Spain" countrycode="ES"
+http://server6.globalhostla.com:9134/stream
+#EXTINF:0,Master FM Alija country="Spain" countrycode="ES"
+https://radios.lamaster.es:8000/alija
+#EXTINF:0,Radio Puertollano country="Spain" countrycode="ES" codec="MP3"
+https://20043.live.streamtheworld.com/SER_PUERTOLLANO.mp3?dist=onlineradiobox
+#EXTINF:0,Cadena Ser + Cadiz country="Spain" countrycode="ES" codec="MP3"
+https://25503.live.streamtheworld.com/SER_MAS_CADIZ.mp3
+#EXTINF:0,Dial Andalucia Centro country="Spain" countrycode="ES" codec="MP3"
+https://27743.live.streamtheworld.com/DIAL_ASO_ESTEPA.mp3
+#EXTINF:0,baden.fm Relax country="Spain" countrycode="ES" codec="MP3"
+http://frontend.streams.baden.fm/badenfm-relax/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,Ser Mérida - Spain - Mérida country="Spain" countrycode="ES" codec="MP3"
+https://22593.live.streamtheworld.com:443/SER_MERIDA.mp3
+#EXTINF:0,Radio Segovia country="Spain" countrycode="ES" codec="MP3"
+https://25493.live.streamtheworld.com/SER_ASO_SEGOVIA.mp3
+#EXTINF:0,SERCat Radio country="Spain" countrycode="ES" codec="MP3"
+https://25653.live.streamtheworld.com/SER_CAT.mp3
+#EXTINF:0,Radio Vilablareix FM 107.5 - Spain - Vilablareix country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/radiovilablareix128.mp3
+#EXTINF:0,Star People - 256 kbit/s country="Spain" countrycode="ES"
+http://2.139.144.101:8020/stream/1/
+#EXTINF:0,Cadena SER Poniente - Spain - El Ejido country="Spain" countrycode="ES"
+https://27903.live.streamtheworld.com:443/SER_ASO_PONIENTEAAC.aac
+#EXTINF:0,Radio Nordés country="Spain" countrycode="ES"
+https://19993.live.streamtheworld.com/SER_ASO_CEEAAC.aac
+#EXTINF:0,Radio Asturias SER country="Spain" countrycode="ES"
+https://25593.live.streamtheworld.com/SER_ASO_ASTURIASAAC_SC
+#EXTINF:0,Radio Galicia Cadena SER - Spain - Santiago de Compostela country="Spain" countrycode="ES"
+https://25593.live.streamtheworld.com:443/SER_GALICIAAAC.aac
+#EXTINF:0,Elvis 24/7 Radio country="Spain" countrycode="ES"
+https://strw3.openstream.co/2401?aw_0_1st.collectionid%3D6340%26stationId%3D6340%26publisherId%3D2425%26k%3D1786283152
+#EXTINF:0,Solo Elektronika Radio country="Spain" countrycode="ES"
+https://18213.live.streamtheworld.com/XHSONFM_SC
+#EXTINF:0,Radio Rádio Barcelona country="Spain" countrycode="ES"
+https://25633.live.streamtheworld.com/SER_BARCELONA_SC?dist=onlineradiobox
+#EXTINF:0,Radio Peñafiel country="Spain" countrycode="ES"
+https://20073.live.streamtheworld.com/SER_ASO_PENAFIELAAC.aac?dist=onlineradiobox
+#EXTINF:0,Radio MARCA (España) country="Spain" countrycode="ES"
+https://25653.live.streamtheworld.com/RADIOMARCA_NACIONAL_SC
+#EXTINF:0,Radio Los 40 Extremadura country="Spain" countrycode="ES"
+https://23623.live.streamtheworld.com/LOS40_EXTREMADURAAAC.aac?dist=onlineradiobox
+#EXTINF:0,Cadena SER Radio Lugo - Spain - Lugo country="Spain" countrycode="ES"
+https://25593.live.streamtheworld.com:443/SER_LUGOAAC.aac
+#EXTINF:0,Radio Esquina country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://argentina.republicahosting.com:8138/stream
+#EXTINF:0,Radio Ibiza SER – Ibiza Town – Balearic Islands – ES country="Spain" countrycode="ES"
+https://19993.live.streamtheworld.com/SER_ASO_IBIZAAAC_SC?dist=cadenaser
+#EXTINF:0,Radio Club Tenerife Cadena SER - Spain - Santa Cruz de Tenerife country="Spain" countrycode="ES"
+https://27943.live.streamtheworld.com:443/SER_TENERIFEAAC.aac
+#EXTINF:0,Alicante line country="Spain" countrycode="ES"
+https://stream1.svrdedicado.org:7123/
+#EXTINF:0,Mistikha Radio country="Spain" countrycode="ES"
+https://guri.tepuyserver.net:7049/stream
+#EXTINF:0,Radio Jaén country="Spain" countrycode="ES"
+https://25483.live.streamtheworld.com/SER_JAENAAC.aac?dist=onlineradiobox
+#EXTINF:0,Cadena SER - Oviedo (Radio Asturias) country="Spain" countrycode="ES"
+https://27903.live.streamtheworld.com/SER_ASO_ASTURIASAAC_SC
+#EXTINF:0,Onda Cero Zaragoza country="Spain" countrycode="ES"
+https://20043.live.streamtheworld.com/OC_ZARAGOZAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Los 40 Andalucia Centro Radio country="Spain" countrycode="ES"
+https://25703.live.streamtheworld.com/LOS40_ASO_ESTEPAAAC.aac
+#EXTINF:0,Radio Eibar country="Spain" countrycode="ES" codec="MP3"
+https://20043.live.streamtheworld.com/SER_EIBAR.mp3
+#EXTINF:0,Perfect Italian Hits country="Spain" countrycode="ES" codec="MP3"
+https://n02.radiojar.com/9fdycttep7uvv?1709395524=&rj-tok=AAABjf_zWwMApNXs9BnZjBKlwQ&rj-ttl=5
+#EXTINF:0,Cadena Dial - Spain - Madrid country="Spain" countrycode="ES"
+https://27913.live.streamtheworld.com:443/CADENADIALAAC.aac
+#EXTINF:0,Cadena SER – Radio Club Tenerife country="Spain" countrycode="ES"
+http://25503.live.streamtheworld.com/SER_TENERIFE
+#EXTINF:0,www.01global.com  RADIOCIEN Rivera Uruguay - 128 kbit/s country="Spain" countrycode="ES"
+http://radios-online.info:3290
+#EXTINF:0,Onda Cero Costa de Huelva country="Spain" countrycode="ES"
+https://25503.live.streamtheworld.com/OC_COSTA_HUELVAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Onda Cero Yecla Radio country="Spain" countrycode="ES"
+https://25703.live.streamtheworld.com/OCAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Cadena SER Lanzarote – 89.7 FM – Arrecife – Canary Islands – ES country="Spain" countrycode="ES"
+https://27903.live.streamtheworld.com/SER_LANZAROTE_SC
+#EXTINF:0,Radio Málaga SER country="Spain" countrycode="ES"
+https://25653.live.streamtheworld.com/SER_MALAGAAAC_SC?csegid=12000&dist=cadenaser-web-live_streaming_play&pname=TDSdk
+#EXTINF:0,Onda Cero Cadiz Radio country="Spain" countrycode="ES"
+https://27913.live.streamtheworld.com/OC_CADIZAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Onda Cero Costa de Huelva Radio country="Spain" countrycode="ES"
+https://21223.live.streamtheworld.com/OC_COSTA_HUELVAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Acomo-el-perro-y-el-gato
+#EXTINF:0,Radio La Escandalosa - 64 kbit/s country="Spain" countrycode="ES"
+https://securestream.radioshd.info:7095/stream/1/
+#EXTINF:0,Radio Axarquía SER – 91.9 FM – Vélez-Málaga – Andalusia – ES country="Spain" countrycode="ES"
+https://21633.live.streamtheworld.com/SER_AXARQUIA_SC
+#EXTINF:0,Calafell Ràdio 107.9FM - Spain - Calafell country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/calafellradio128.mp3
+#EXTINF:0,Ràdio el Vendrell country="Spain" countrycode="ES" codec="MP3"
+https://streaming.enacast.com/rtvelvendrell56.mp3
+#EXTINF:0,Los 40 Segovia Radio country="Spain" countrycode="ES"
+https://21223.live.streamtheworld.com/LOS40_ASO_SEGOVIAAAC.aac
+#EXTINF:0,Cadena Dance Spain country="Spain" countrycode="ES"
+https://sonic.streamingchilenos.com:8138/;
+#EXTINF:0,PulsRadio 2000 - 192 kbit/s country="Spain" countrycode="ES"
+https://str3.openstream.co/2142
+#EXTINF:0,RUMBA STEREO 94.7 FM - 48 kbit/s country="Spain" countrycode="ES"
+https://server6.globalhostla.com:9302/stream

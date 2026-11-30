@@ -1,0 +1,546 @@
+#EXTM3U
+# PACK: 奥地利电台包
+#EXTINF:0,ORF Hitradio Ö3 | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/oe3-q2a
+#EXTINF:0,ORF Hitradio Ö3 country="Austria" countrycode="AT" language="german" codec="MP3"
+https://ors-sn03.ors-shoutcast.at/oe3-q1a
+#EXTINF:0,halil haydar telci country="Austria" countrycode="AT" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC?/
+#EXTINF:0,ORF Radio Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/wie-q1a
+#EXTINF:0,FM4 | ORF | HQ country="Austria" countrycode="AT" language="english,german" codec="MP3"
+https://orf-live.ors-shoutcast.at/fm4-q2a
+#EXTINF:0,Ö1 | ORF | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/oe1-q2a
+#EXTINF:0,Radio Vorarlberg HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/vbg-q2a
+#EXTINF:0,museumsradio country="Austria" countrycode="AT" language="german" codec="MP3"
+https://museum.streamserver24.com:8080/stream
+#EXTINF:0,oe1 surround country="Austria" countrycode="AT" language="german" hls="1" codec="UNKNOWN"
+https://oe1dd.mdn.ors.at/out/u/oe1dd/manifest.m3u8
+#EXTINF:0,Antenna Österreich country="Austria" countrycode="AT" codec="AAC"
+https://edge70.streamonkey.net/antoesterreich-live
+#EXTINF:0,Kronehit country="Austria" countrycode="AT" language="german" codec="MP3"
+http://onair.krone.at/kronehit.mp3
+#EXTINF:0,Orange 94.0 secure country="Austria" countrycode="AT" language="german" codec="MP3"
+https://securestream.o94.at/live.mp3
+#EXTINF:0,Antenne Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.antenne.at/as
+#EXTINF:0,ORF Radio Niederösterreich | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/noe-q2a
+#EXTINF:0,FM4 | ORF country="Austria" countrycode="AT" language="english,german" codec="MP3"
+https://orf-live.ors-shoutcast.at/fm4-q1a
+#EXTINF:0,KroneHit Digital country="Austria" countrycode="AT" language="german" codec="MP3"
+http://onair-ha1.krone.at/kronehit1058.mp3
+#EXTINF:0,Austrian Rock Radio country="Austria" countrycode="AT" codec="MP3"
+http://live.antenne.at/arr
+#EXTINF:0,Radino - Mein Kinderradio Wien 103，2 country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream01.zogl.net:8906/stream
+#EXTINF:0,Ö1 | ORF country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/oe1-q1a
+#EXTINF:0,Antenne Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.antenne.at/ak
+#EXTINF:0,Rock Antenne Österreich (AAC) country="Austria" countrycode="AT" codec="AAC"
+https://s7-webradio.rockantenne.at/rockantenne-oesterreich/stream/aacp
+#EXTINF:0,ORF Hitradio Ö3 (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-oe3.mdn.ors.at/out/u/oe3/q4a/manifest.m3u8
+#EXTINF:0,ORF Radio Oberösterreich | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/ooe-q2a
+#EXTINF:0,ORF Radio Steiermark | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/stm-q2a
+#EXTINF:0,ORF Radio Wien | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/wie-q2a
+#EXTINF:0,ORF Tirol HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/tir-q2a
+#EXTINF:0,Radio Flamingo country="Austria" countrycode="AT" language="german" codec="AAC"
+http://live.antenne.at/rf
+#EXTINF:0,Eurodance-X-Press country="Austria" countrycode="AT" language="german" codec="AAC"
+https://secureonair.krone.at/eurodance.aac
+#EXTINF:0,Antenne Kärnten 80er Pop country="Austria" countrycode="AT" codec="MP3"
+https://live.antenne.at/80s
+#EXTINF:0,Life Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream1.liferadio.at/
+#EXTINF:0,ORF Radio Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/stm-q1a
+#EXTINF:0,Radio Max Penny country="Austria" countrycode="AT" language="german" codec="MP3"
+http://listen.radiomax.technology/penny
+#EXTINF:0,ViyanaFM country="Austria" countrycode="AT" language="türkisch" codec="AAC+"
+https://radyo.viyanafm.at/1453/stream
+#EXTINF:0,28Radio - Rock country="Austria" countrycode="AT" language="English, German" codec="MP3"
+https://streaming.28radio.cc:8000/rock.mp3
+#EXTINF:0,Flash90s country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.flash90s.at/flash90s/mp3-192/
+#EXTINF:0,Rockantenne Vorarlberg country="Austria" countrycode="AT" codec="MP3"
+https://web.radio.antennevorarlberg.at/av-rock/stream/mp3
+#EXTINF:0,ORF Ö1 (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-oe1.mdn.ors.at/out/u/oe1/q4a/manifest.m3u8
+#EXTINF:0,KroneHit Radio country="Austria" countrycode="AT" language="german" codec="AAC"
+http://onair-ha1.krone.at/kronehit64.aac
+#EXTINF:0,Blechradio 1 country="Austria" countrycode="AT" codec="MP3"
+https://streamt.at/radio/8000/blechradio1.mp3
+#EXTINF:0,Radio Agora 105，5 country="Austria" countrycode="AT" language="English, German, Slovenian" codec="MP3"
+https://livestream.agora.at/agora
+#EXTINF:0,1000 ELECTRONIC DANCE MUSIC country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.laut.fm/1000-electronic-dance-music
+#EXTINF:0,Yves Joseph country="Austria" countrycode="AT" codec="MP3"
+https://us1.streamingpulse.com/stream/trinity3
+#EXTINF:0,Rock Antenne Österreich country="Austria" countrycode="AT" language="german" codec="MP3"
+http://s1-webradio.webradio.de/rockantenne-oesterreich
+#EXTINF:0,LoungeFM country="Austria" countrycode="AT" codec="MP3"
+http://188.138.9.183/digital.mp3
+#EXTINF:0,Antenne Vorarlberg Chillout Lounge country="Austria" countrycode="AT" language="german" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-chillout
+#EXTINF:0,Freies Radio Salzkammergut country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.xaok.org:8000/frs.mp3
+#EXTINF:0,Radio Rot Weiß Rot country="Austria" countrycode="AT" language="german" codec="AAC"
+https://secureonair.krone.at/rwr.aac
+#EXTINF:0,Arabella schlager country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-schlager/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Radio Grün Weiß - HQ country="Austria" countrycode="AT" language="german" codec="AAC+"
+http://live.gruen-weiss.at/rgw.aac
+#EXTINF:0,Radio Arabella Oberösterreich country="Austria" countrycode="AT" language="german" codec="AAC"
+https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
+#EXTINF:0,AUSTRIA FIRST – Österreichs Patriotenradio country="Austria" countrycode="AT" language="german" codec="MP3"
+https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q
+#EXTINF:0,ORF Radio Salzburg HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/sbg-q2a
+#EXTINF:0,ORF Radio Kärnten HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/ktn-q2a
+#EXTINF:0,ORF Radio Niederösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/noe-q1a
+#EXTINF:0,ORF Radio Oberösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/ooe-q1a
+#EXTINF:0,Radio Xmas country="Austria" countrycode="AT" language="english" codec="MP3"
+http://www.radio-xmas.at:443/xmas?1512905036085
+#EXTINF:0,ORF Radio Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+http://ors-sn02.ors-shoutcast.at/ktn-q1a
+#EXTINF:0,ORF Tirol country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/tir-q1a
+#EXTINF:0,City Jazz country="Austria" countrycode="AT" codec="MP3"
+https://stream.radiotechnikum.at/CITYJAZZ
+#EXTINF:0,ORF Radio Burgenland country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/bgl-q1a
+#EXTINF:0,Radio GÖD country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radiogoed.securestream.kapper.net/stream
+#EXTINF:0,Darksynth Radio country="Austria" countrycode="AT" codec="MP3"
+http://stream.laut.fm/darksynthradio
+#EXTINF:0,Radio886 country="Austria" countrycode="AT" language="deutsch fränkisch" codec="MP3"
+https://frontend.streamonkey.net/radio886-onair/stream/mp3
+#EXTINF:0,Radio Nachtvogel country="Austria" countrycode="AT" codec="MP3"
+https://stream.tramp-cast.ch/8012/stream
+#EXTINF:0,Pirate Radio Austria country="Austria" countrycode="AT" language="german" codec="AAC"
+https://secureonair.krone.at/pirate.aac
+#EXTINF:0,Red Bull TV country="Austria" countrycode="AT" language="english" hls="1" codec="UNKNOWN"
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+#EXTINF:0,Soundportal country="Austria" countrycode="AT" codec="MP3"
+https://rs8.stream24.net/radio-soundportal.mp3?ref=soundportal.at
+#EXTINF:0,Antenne Vorarlberg Musica Italiana country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-italiana
+#EXTINF:0,Radio Vorarlberg country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/vbg-q1a
+#EXTINF:0,Sinnfunk country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radio.sinnfunk.live/listen/sinnfunk/radio.mp3
+#EXTINF:0,XXXLutz Radio country="Austria" countrycode="AT" codec="MP3"
+https://liferadio.streamabc.net/lfr_w97ylbvwcps_45m7-mp3-192-1637662?sABC=6n48o2p1%230%234s3p7qo16pq27op446q453s9s431o7q7%23jrofrvgr&1783149421175=&aw_0_1st.playerid=webseite&amsparams=playerid:webseite
+#EXTINF:0,Super80s country="Austria" countrycode="AT" language="german" codec="AAC"
+https://secureonair.krone.at/super80s.aac?aggregator=konsole-hp&1755065290412
+#EXTINF:0,Arabella Relax country="Austria" countrycode="AT" language="gernan" codec="AAC"
+https://frontend.streams.arabella.at/arabella-relax?aggregator=arabella-playlistfile
+#EXTINF:0,Radio Klassik Stephansdom country="Austria" countrycode="AT" codec="MP3"
+http://radioklassikstephansdom.ice.infomaniak.ch/radioklassikstephansdom.mp3
+#EXTINF:0,Radio Helsinki country="Austria" countrycode="AT" codec="MP3"
+https://live.helsinki.at:8088/live160.mp3
+#EXTINF:0,Antenne Vorarlberg Classic Rock country="Austria" countrycode="AT" codec="MP3"
+https://web.radio.antennevorarlberg.at/av-classicrock/stream/mp3
+#EXTINF:0,Antenne Vorarlberg country="Austria" countrycode="AT" language="german" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer
+#EXTINF:0,Life Radio Tirol - ITALO country="Austria" countrycode="AT" codec="MP3"
+https://stream.liferadio.tirol/italo/mp3-192/link
+#EXTINF:0,ORF - Radio Salzburg country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/sbg-q1a
+#EXTINF:0,Radio Burgenland HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+http://orf-live.ors-shoutcast.at/bgl-q2a
+#EXTINF:0,Radio Uno Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radiouno.stream24.net/live.mp3
+#EXTINF:0,Antenne Vorarlberg 2010er Hits country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-2010er
+#EXTINF:0,Radio Balkan EU country="Austria" countrycode="AT" codec="MP3"
+http://cast2.name.ba:8185/
+#EXTINF:0,Antenne Austro Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+https://live.antenne.at/auh
+#EXTINF:0,Arabella 70 r country="Austria" countrycode="AT" codec="AAC"
+https://frontend.streams.arabella.at/arabella-70er?aggregator=arabella-playlistfile
+#EXTINF:0,Superfly.fm country="Austria" countrycode="AT" language="german" codec="AAC"
+https://edge66.stream.superfly.fm/superfly-live
+#EXTINF:0,Antenne Salzburg country="Austria" countrycode="AT" language="german" codec="AAC"
+https://edge69.streamonkey.net/antsalzburg-live
+#EXTINF:0,Antenne Vorarlberg Lovesongs country="Austria" countrycode="AT" codec="MP3"
+https://web.radio.antennevorarlberg.at/av-lovesongs/stream/mp3
+#EXTINF:0,Radio VM1 country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radiovm1.fluidstream.eu/radiovm1.mp3
+#EXTINF:0,ORF Radio Wien (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-wie.mdn.ors.at/out/u/wie/q4a/manifest.m3u8
+#EXTINF:0,ORF Radio Wien (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-wie.mdn.ors.at/out/u/wie/q3a/manifest.m3u8
+#EXTINF:0,Energy NRJ Innsbruck country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream1.energy.at:8000/ibk
+#EXTINF:0,ORF Hitradio Ö3 (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-oe3.mdn.ors.at/out/u/oe3/q3a/manifest.m3u8
+#EXTINF:0,ENERGY ÖSTERREICH country="Austria" countrycode="AT" language="german" codec="MP3"
+https://streaming.nrjaudio.fm/ouvfydoarp52
+#EXTINF:0,CITY23 country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.radiomax.technology/city23
+#EXTINF:0,Radio Surprise The Live DJ Radio country="Austria" countrycode="AT" language="british english" codec="MP3"
+https://a12.asurahosting.com/listen/radio_surprise/radio.mp3
+#EXTINF:0,ERF Suedtirol 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/erfplus_192
+#EXTINF:0,Arabella Tiamo country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,NJoy Radio 88.2 Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.njoyradio.at/njoy
+#EXTINF:0,Radio Maria Austria country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.radiomaria.at:8000/rma
+#EXTINF:0,ERF Süd country="Austria" countrycode="AT" language="german" codec="MP3"
+https://erfradio.com/ERF_Sued
+#EXTINF:0,Technikum One country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.radiotechnikum.at/TECHONE
+#EXTINF:0,Radio Grün Weiß country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.gruen-weiss.at/rgw.mp3
+#EXTINF:0,Peters Plattenthek country="Austria" countrycode="AT" codec="MP3"
+http://server7524.streamplus.de/stream.mp3
+#EXTINF:0,Arabella Niederösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+http://frontend.streams.arabella.at/arabella-niederoesterreich/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,emap.fm country="Austria" countrycode="AT" language="english,german" codec="AAC+"
+https://s2.stationplaylist.com:9470/listen.aac
+#EXTINF:0,Radio Helsinki 92.6 FM country="Austria" countrycode="AT" language="deutch" codec="OGG"
+http://live.helsinki.at:8088/live160.ogg
+#EXTINF:0,Superfly webradio Easy country="Austria" countrycode="AT" language="german" codec="AAC"
+https://edge81.stream.superfly.fm/superfly-easy
+#EXTINF:0,Radio Studio Enns country="Austria" countrycode="AT" codec="MP3"
+https://server4.streamserver24.com:61414/
+#EXTINF:0,Lounge.FM Kanal 2 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+https://s35.derstream.net/ukwwien.mp3
+#EXTINF:0,88.6 New Rock country="Austria" countrycode="AT" language="german" codec="MP3"
+http://radio886.at/streams/88.6_New_Rock/mp3
+#EXTINF:0,Medex ExYu Balkan country="Austria" countrycode="AT" codec="MP3"
+https://a5.asurahosting.com:7350/radio.mp3
+#EXTINF:0,Antenne Vorarlberg Partymix country="Austria" countrycode="AT" language="english,german" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-partymix
+#EXTINF:0,Radio MORA country="Austria" countrycode="AT" codec="MP3"
+https://server4.streamserver24.com:26250/stream?1655820557881
+#EXTINF:0,Radio B138 country="Austria" countrycode="AT" language="german" codec="MP3"
+https://webstream.radiob138.at/
+#EXTINF:0,Yu Radio country="Austria" countrycode="AT" codec="MP3"
+https://stream.radiotechnikum.at:80/YURADIO
+#EXTINF:0,Radio VM1 - Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radiovm1.fluidstream.eu/radiovm1_a1.mp3
+#EXTINF:0,Radio Weanerisch gspielt country="Austria" countrycode="AT" codec="MP3"
+https://radiovm1.fluidstream.eu/weanarisch
+#EXTINF:0,I-love-Radio-104 country="Austria" countrycode="AT" codec="MP3"
+https://ilm.stream18.radiohost.de/ilm_ilovedeutschrapfirst_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzY4NDMzMDMzJmQ9ZTFjMThiMmUzZGRlY2YxMzc4ZTE
+#EXTINF:0,80er90er Megamix country="Austria" countrycode="AT" language="angol,nemet" codec="AAC"
+https://web.radio.antennevorarlberg.at/mm-80er90ermegamix
+#EXTINF:0,ERF Plus Oesterreich 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at/erfplus_192
+#EXTINF:0,SLE RADIO ONE country="Austria" countrycode="AT" codec="AAC"
+https://sleradiogroup.com/listen/sle_radio_1/sleone.mp3
+#EXTINF:0,ORF Ö1 Campus | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/campus-q2a
+#EXTINF:0,Energy NRJ Österreich country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream1.energy.at:8000/aut
+#EXTINF:0,Radio Maria Austria (56 kbps) country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.radiomaria.at:8000/rma2
+#EXTINF:0,Freies Radio Freistadt country="Austria" countrycode="AT" language="german" codec="AAC"
+http://212.89.182.114:8008/frf
+#EXTINF:0,Radio MORA - HQ country="Austria" countrycode="AT" language="german,kroatisch,roma,ungarisch" codec="MP3"
+http://server4.streamserver24.com:26253/stream
+#EXTINF:0,Schwendermarkt country="Austria" countrycode="AT" language="english,german,hungarian,polish,yugoslavian" codec="MP3"
+https://laut.fm/schwendermarkt
+#EXTINF:0,Now Radio 320k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/nowradio_320
+#EXTINF:0,Spirit Live Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+http://server7606.streamplus.de/;
+#EXTINF:0,Arabella hot country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-hot/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Radiofabrik country="Austria" countrycode="AT" codec="MP3"
+http://stream.radiofabrik.at/rf_low.mp3
+#EXTINF:0,Dark Synth Radio country="Austria" countrycode="AT" language="english,german" codec="MP3"
+http://darksynthradio.stream.laut.fm/darksynthradio?t302=2023-11-20_08-30-31&uuid=c4e07d87-378c-4318-bb0a-00c0fd1be5aa
+#EXTINF:0,Arabella Lovesongs country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-lovesongs/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Antenne Kärnten Partyhitmix country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.antenne.at/ost
+#EXTINF:0,Jö.Live country="Austria" countrycode="AT" codec="AAC"
+https://edge85.stream.maxfive.com/max5-joelive
+#EXTINF:0,Rockhuhn country="Austria" countrycode="AT" codec="MP3"
+http://stream.laut.fm/rockhuhn
+#EXTINF:0,Arabella holiday country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-holiday/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Technikum City country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.radiotechnikum.at/TECHCITY
+#EXTINF:0,Techno Music Radio country="Austria" countrycode="AT" codec="MP3"
+https://hearthis.at/technolivesets/live/stream.mp3?referer=https%3A%2F%2Fwww.techno-livesets.com%2F&s=Yjy&t=1783864478
+#EXTINF:0,Antenne Vorarlberg TOP40 country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-top40
+#EXTINF:0,Antenne Vorarlberg 80s Hits country="Austria" countrycode="AT" language="german" codec="AAC"
+http://web.radio.antennevorarlberg.at/av-80er?aggregator=surfmusik
+#EXTINF:0,Antenne Vorarlberg 2000er Hits country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-2000er
+#EXTINF:0,Life Radio 80er country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at/
+#EXTINF:0,Life Radio Greatest Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at/
+#EXTINF:0,Radio Harmonie country="Austria" countrycode="AT" language="german" codec="MP3"
+http://host6.cartwall.at:9630/
+#EXTINF:0,Antenne Kärnten Sunrise country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.antenne.at/sun
+#EXTINF:0,Radio Himmelberg country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.laut.fm/radio-himmelberg
+#EXTINF:0,Antenne Vorarlberg Chillout country="Austria" countrycode="AT" codec="MP3"
+https://web.radio.antennevorarlberg.at/av-chillout/stream/mp3
+#EXTINF:0,Bluffphonica country="Austria" countrycode="AT" language="english,german" codec="MP3"
+http://bluffphonica.stream.laut.fm/bluffphonica?pl=m3u&t302=2026-01-15_04-07-01&uuid=f4cd16a7-6754-46a4-a414-f815d67d4f76
+#EXTINF:0,Superfly Webradio Pure country="Austria" countrycode="AT" codec="AAC"
+https://edge81.stream.superfly.fm/superfly-pure
+#EXTINF:0,AustriaKult-Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.laut.fm/austria-kultradio
+#EXTINF:0,Kronehit TV country="Austria" countrycode="AT" language="german" hls="1" codec="UNKNOWN"
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:0,Radio Flamingo + Golden Hits country="Austria" countrycode="AT" codec="MP3"
+https://live.radioflamingo.at/rfplusgoldenhits
+#EXTINF:0,FREIRAD country="Austria" countrycode="AT" codec="OGG"
+https://stream.freirad.at/live.mp3
+#EXTINF:0,Radio Flamingo Hoamat country="Austria" countrycode="AT" codec="MP3"
+https://live.radioflamingo.at/rfhoamat
+#EXTINF:0,ClassicaL Relaxation Radio Art country="Austria" countrycode="AT" language="danish" codec="MP3"
+http://air.radioart.online/hClassical_relaxation.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
+#EXTINF:0,LCR Radio country="Austria" countrycode="AT" codec="MP3"
+https://streaming.radio.co/sba5c95896/listen
+#EXTINF:0,DrumandBass.FM country="Austria" countrycode="AT" codec="MP3"
+http://stream.laut.fm/drumandbass_fm
+#EXTINF:0,Antenne Vorarlberg 90s Hits country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-90er
+#EXTINF:0,60er70er MEGAMIX country="Austria" countrycode="AT" language="angol,nemet" codec="AAC"
+https://web.radio.antennevorarlberg.at/mm-60er70ermegamix
+#EXTINF:0,Radio Flamingo + Kultschlager country="Austria" countrycode="AT" codec="MP3"
+https://live.radioflamingo.at/rfpluskultschlager
+#EXTINF:0,Infora Austria country="Austria" countrycode="AT" codec="MP3"
+https://s35.derstream.net/inforadio.mp3
+#EXTINF:0,Life Radio Tirol- Alles Malle country="Austria" countrycode="AT" codec="MP3"
+https://stream.liferadio.tirol/malle/mp3-192/link
+#EXTINF:0,Antenne Vorarlberg Coffee Hits country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-coffee
+#EXTINF:0,RTV Unirea International country="Austria" countrycode="AT" language="romania" codec="MP3"
+https://s1.bcmsol.ro/8002/stream
+#EXTINF:0,ORF Ö1 Campus country="Austria" countrycode="AT" language="german" codec="MP3"
+https://orf-live.ors-shoutcast.at/campus-q1a
+#EXTINF:0,Now Radio 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at/nowradio_192
+#EXTINF:0,ORF Slovenski spored | HQ country="Austria" countrycode="AT" language="english,german,slovenian" codec="MP3"
+http://ors-sn03.ors-shoutcast.at/slo-q2a
+#EXTINF:0,Revisited country="Austria" countrycode="AT" language="german" codec="MP3"
+https://revisited.stream.laut.fm/revisited
+#EXTINF:0,Welle 1 - Salzburg - HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://live.welle1.at:18256/stream
+#EXTINF:0,ERF Plus Oesterreich 192k (A1) country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/erfplus_a1
+#EXTINF:0,radioYpsilon - Wir hör'n uns! country="Austria" countrycode="AT" language="german" codec="MP3"
+http://mp3.radioypsilon.at:8000/mp3-160
+#EXTINF:0,ERF Plus Oesterreich 320k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/erfplus_320
+#EXTINF:0,Technikum Rock country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.radiotechnikum.at/TECHROCK
+#EXTINF:0,WELLE 1 - Oberösterreich - HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+https://live.welle1.at:17256/stream
+#EXTINF:0,Radio Alpenstar country="Austria" countrycode="AT" codec="MP3"
+http://streamplus62.leonex.de:22674/;
+#EXTINF:0,Radio Osttirol country="Austria" countrycode="AT" language="german" codec="MP3"
+http://streamplus20.leonex.de:28768/;
+#EXTINF:0,Her.st Propaganda Broadcast country="Austria" countrycode="AT" language="english" codec="MP3"
+https://radio.her.st/listen/listen/128.mp3
+#EXTINF:0,Welle 1 - Salzburg country="Austria" countrycode="AT" language="german" codec="MP3"
+https://live.welle1.at:18128/stream
+#EXTINF:0,WELLE 1 - Oberöstereich country="Austria" countrycode="AT" language="german" codec="MP3"
+https://live.welle1.at:17128/stream
+#EXTINF:0,ORF Ö1 (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+https://orf-live-oe1.mdn.ors.at/out/u/oe1/q3a/manifest.m3u8
+#EXTINF:0,Technikum Gold country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.radiotechnikum.at/TECHGOLD
+#EXTINF:0,Modular Station country="Austria" countrycode="AT" codec="AAC"
+https://broadcast.modular-station.com/listen/modular_station/radio.aac
+#EXTINF:0,Mountain Reggae Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+https://mountainreggaeradio.stream.laut.fm/mountainreggaeradio
+#EXTINF:0,ARBÖ Verkehrsradio country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.datamatix.at:8022/
+#EXTINF:0,Replayscape (96) country="Austria" countrycode="AT" codec="MP3"
+http://radio.replayscape.com:8096/
+#EXTINF:0,ERF Plus Oesterreich 96k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/erfplus_96
+#EXTINF:0,Radio Max Bipa country="Austria" countrycode="AT" codec="MP3"
+http://listen.radiomax.technology/bipa
+#EXTINF:0,Radio Max Billa country="Austria" countrycode="AT" codec="MP3"
+http://listen.radiomax.technology/billa
+#EXTINF:0,ERF Plus Oesterreich 128k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at:8000/erfplus_128
+#EXTINF:0,Radio VM1 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radiovm1.fluidstream.eu/radiovm1_a2.mp3
+#EXTINF:0,Now Radio 96k country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream.erf.at/nowradio_96
+#EXTINF:0,UP THE IRONS country="Austria" countrycode="AT" codec="MP3"
+https://uptheirons.stream.laut.fm/up_the_irons?pl=m3u&t302=2026-01-15_07-23-30&uuid=eeb3ddd4-0adf-4a11-bf6f-eac3fb8206ff
+#EXTINF:0,RES.RADIO country="Austria" countrycode="AT" language="english,german" codec="MP3"
+https://edge.mixlr.com/channel/zwtuo
+#EXTINF:0,Radio Freequenns country="Austria" countrycode="AT" language="german" codec="AAC+"
+http://livestream.freequenns.at/live
+#EXTINF:0,Chromatique-Sky country="Austria" countrycode="AT" codec="MP3"
+http://stream.laut.fm/chromatique-sky
+#EXTINF:0,Now Radio 128k country="Austria" countrycode="AT" codec="MP3"
+http://stream.erf.at:8000/nowradio_128
+#EXTINF:0,Proton - das freie Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+https://radioproton.at:8443/proton
+#EXTINF:0,Life Radio Chill Out Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.at/chillout/mp3-192/stream.liferadio.at/
+#EXTINF:0,Austria-Kult-Radio country="Austria" countrycode="AT" language="gernan" codec="MP3"
+http://austria-kultradio.stream.laut.fm/austria-kultradio?pl=m3u&t302=2026-01-15_08-15-17&uuid=41be93fd-05d3-41f4-9ec9-d0e02fbcf9c6
+#EXTINF:0,antennevorarlberg coffee country="Austria" countrycode="AT" codec="MP3"
+http://web.radio.antennevorarlberg.at/av-coffee/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,AIR-Radio country="Austria" countrycode="AT" codec="MP3"
+https://streamsrv-airradio.kechit.eu/128
+#EXTINF:0,WEL 105，5 country="Austria" countrycode="AT" codec="MP3"
+http://wel105point5.stream.laut.fm/wel105point5
+#EXTINF:0,ÖsterreichRadio country="Austria" countrycode="AT" codec="MP3"
+https://oesterreichradio.stream.laut.fm/oesterreichradio?t302=2026-01-15_02-12-00&uuid=e1297043-bed7-49a0-9812-1be8a36b941e
+#EXTINF:0,Life Radio Sommersongs country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/
+#EXTINF:0,dbFM Radio country="Austria" countrycode="AT" codec="AAC+"
+https://stream.dbfmradio.org:8030/stream
+#EXTINF:0,Rock Antenne (Austria) country="Austria" countrycode="AT" codec="MP3"
+https://s6-webradio.webradio.de/rockantenne-oesterreich
+#EXTINF:0,RRTH Austria country="Austria" countrycode="AT" language="german" codec="MP3"
+https://rrth.stream.laut.fm/rrth?pl=pls&t302=2026-01-15_03-08-56&uuid=1a4d041d-a3ec-4872-908c-a7a55a58ee15
+#EXTINF:0,Arabella gold country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-gold/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Yeshua.at Radio country="Austria" countrycode="AT" language="german" codec="OGG"
+https://yeshua.at:8443/stream
+#EXTINF:0,Freies Radio Österreich country="Austria" countrycode="AT" language="German" codec="OGG"
+http://www.fro.at:8008/fro64.mp3
+#EXTINF:0,Antenne Vorarlberg 70er Hits country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-70er
+#EXTINF:0,Life Radio Tirol - Schlagerpuls country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.tirol/schlager/mp3-192/link
+#EXTINF:0,Purzelradio country="Austria" countrycode="AT" codec="MP3"
+https://s5.radio.co/sa760ba7af/listen
+#EXTINF:0,Radio-M1 country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.laut.fm/m1
+#EXTINF:0,Radio Flamingo Christkindl country="Austria" countrycode="AT" codec="MP3"
+https://live.radioflamingo.at/rfchristkindl
+#EXTINF:0,Radio Flamingo Partyschlager country="Austria" countrycode="AT" codec="MP3"
+https://live.radioflamingo.at/rfpartyschlager
+#EXTINF:0,Antenne Vorarlberg Schlagerkult country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-schlagerkult
+#EXTINF:0,Antenne Vorarlberg Dance Radio country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-dance
+#EXTINF:0,Arabella Rock country="Austria" countrycode="AT" codec="MP3"
+https://frontend.streams.arabella.at/arabella-rock/stream/mp3?aggregator=arabella-playlistfile
+#EXTINF:0,Oldie Party country="Austria" countrycode="AT" codec="MP3"
+http://streams.norawebstreams.de/oldieparty/mp3-192/vtuner/
+#EXTINF:0,jö.live - Mein Tag. Meine Musik. country="Austria" countrycode="AT" codec="AAC"
+https://edge80.stream.maxfive.com/max5-joelive?aggregator=maxfive-homepage
+#EXTINF:0,Antenne Vorarlberg Rock Radio country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-rock
+#EXTINF:0,Radio Helsinki 92，6 MHz (128 kbps) country="Austria" countrycode="AT" language="german" codec="MP3"
+http://live.helsinki.at:8088/live128.mp3
+#EXTINF:0,Vorarlberg 80s country="Austria" countrycode="AT" language="english,german" codec="AAC"
+https://edge63.radio.antennevorarlberg.at/av-live?listenerId=%5BIFA%5D&aw_0_req.userConsentV2=%5BPLAYER_TC_STRING%5D&aggregator=Webplayer
+#EXTINF:0,Life Radio 90er country="Austria" countrycode="AT" language="german" codec="MP3"
+http://stream3.liferadio.at/;
+#EXTINF:0,Life Radio ClassicRock country="Austria" countrycode="AT" language="german" codec="MP3"
+https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at/
+#EXTINF:0,Antenne Vorarlberg Christkindl Radio country="Austria" countrycode="AT" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-christkindl
+#EXTINF:0,Arabella 90 er country="Austria" countrycode="AT" codec="AAC"
+https://frontend.streams.arabella.at/arabella-90er?aggregator=arabella-playlistfile
+#EXTINF:0,Antenne vorarlberg Non Stop country="Austria" countrycode="AT" language="german" codec="AAC"
+https://web.radio.antennevorarlberg.at/av-nonstop
+#EXTINF:0,Cyber Metal Radio country="Austria" countrycode="AT" codec="MP3"
+http://ec2.yesstreaming.net:1320/stream
+#EXTINF:0,New Life Radio - Ğ Ğ°Ğ´Ñ–Ğ¾ Ğ�Ğ¾Ğ²Ğµ Ğ–Ğ¸Ñ‚Ñ‚Ñ� country="Austria" countrycode="AT" codec="AAC"
+http://nlradio.stream:8000/nlradio_ua-mid.aac
+#EXTINF:0,ONE Lone Radio Orlando country="Austria" countrycode="AT" codec="AAC"
+http://c4.radioboss.fm:8613/autodj
+#EXTINF:0,1LIFE Radio country="Austria" countrycode="AT" codec="MP3"
+http://stream.radiomedia.com.au:8015/autodj
+#EXTINF:0,Luna One Radio Station country="Austria" countrycode="AT" codec="MP3"
+http://nrf1.newradio.it:9548/listen.mp3
+#EXTINF:0,Radio Arabella 90er country="Austria" countrycode="AT" codec="MP3"
+http://live.stream.radioarabella.de/radioarabella-90er/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,Love of Life Radio country="Austria" countrycode="AT" codec="MP3"
+http://198.37.123.243:8012/stream
+#EXTINF:0,CITY23 - Der neue Soundtrack für Wien country="Austria" countrycode="AT" codec="AAC"
+http://live.stream.maxfive.com/max5-city23/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,Energy country="Austria" countrycode="AT" codec="MP3"
+http://stream1.energy.at:8000/vie
+#EXTINF:0,Blechradio 1 - böhmisch mährisch country="Austria" countrycode="AT" codec="MP3"
+http://stream1.blechradio.at:8000/radio.mp3
+#EXTINF:0,ENERGY Hits country="Austria" countrycode="AT" codec="MP3"
+http://frontend.streamonkey.net/energy-hits/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,ENERGY Pop country="Austria" countrycode="AT" codec="AAC"
+http://frontend.streamonkey.net/energy-pop/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Chill Baby! country="Austria" countrycode="AT" codec="MP3"
+http://live.stream.maxfive.com/max5-chill/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,ENERGY RnB country="Austria" countrycode="AT" codec="MP3"
+http://frontend.streamonkey.net/energy-rnb/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,ENERGY Dance country="Austria" countrycode="AT" codec="AAC"
+http://frontend.streamonkey.net/energy-dance/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,Radio Arabella 80er country="Austria" countrycode="AT" codec="MP3"
+http://live.stream.radioarabella.de/radioarabella-80er/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Beat Baby! country="Austria" countrycode="AT" codec="MP3"
+http://live.stream.maxfive.com/max5-beat/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,TAO POR EL MUNDO country="Austria" countrycode="AT"
+https://streamlive1.hearthis.at:8000/9277379.ogg
+#EXTINF:0,4 The Music country="Austria" countrycode="AT"
+https://streamlive2.hearthis.at:8000/9968224.ogg
+#EXTINF:0,Soundlarge country="Austria" countrycode="AT"
+https://www.soundlarge.at/wirliebenmusik/stream
+#EXTINF:0,AGORA country="Austria" countrycode="AT"
+https://stream.agora.at/stream/agora/agora/
+#EXTINF:0,ROCK ANTENNE Österreich Listen live country="Austria" countrycode="AT"
+https://s6-webradio.rockantenne.at/rockantenne-oesterreich
+#EXTINF:0,Radio Darkitalia country="Austria" countrycode="AT"
+https://streamlive1.hearthis.at:8000/9144352.ogg
+#EXTINF:0,Radio Arabella Golden Oldies country="Austria" countrycode="AT" codec="AAC"
+http://live.stream.radioarabella.de/radioarabella-goldenoldies/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,S-Live Centre France country="Austria" countrycode="AT"
+http://streamlive2.hearthis.at:8080/9909729.ogg
+#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Chill， Baby! Radio country="Austria" countrycode="AT"
+https://edge13.stream.maxfive.com/max5-chill
+#EXTINF:0,Antenne Vorarlberg Lounge country="Austria" countrycode="AT"
+https://edge64.radio.antennevorarlberg.at/av-nonstop
+#EXTINF:0,Raypower Abuja Listen live country="Austria" countrycode="AT"
+https://streamlive2.hearthis.at:8000/9065169.ogg
+#EXTINF:0,ENERGY Hits of the Year country="Austria" countrycode="AT" codec="MP3"
+http://frontend.streamonkey.net/energy-hitsoftheyear/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,Technikum One – Technikum Gold country="Austria" countrycode="AT"
+http://fc.macjingle.at:8204/
+#EXTINF:0,GreekDjsRadioPremium country="Austria" countrycode="AT"
+https://streamlive2.hearthis.at:8000/8998507.ogg
+#EXTINF:0,Radio Arabella 70er country="Austria" countrycode="AT" codec="AAC"
+http://live.stream.radioarabella.de/radioarabella-70er/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,SPLASH Lounge country="Austria" countrycode="AT"
+https://edge60.radio.antennevorarlberg.at/av-coffee?aggregator=radio.at
+#EXTINF:0,Arabella Schlager Radio country="Austria" countrycode="AT"
+https://edge66.streams.arabella.at/arabella-schlager
+#EXTINF:0,CITY23 - Der neue Soundtrack für Wien Radio country="Austria" countrycode="AT"
+https://edge85.stream.maxfive.com/max5-city23
+#EXTINF:0,60er70er MEGAMIX Radio country="Austria" countrycode="AT"
+https://edge82.radio.antennevorarlberg.at/mm-60er70ermegamix
+#EXTINF:0,Arabella Austropop country="Austria" countrycode="AT"
+https://edge05.streams.arabella.at/arabella-austropop
+#EXTINF:0,Arabella 70er Radio country="Austria" countrycode="AT"
+https://edge97.streams.arabella.at/arabella-70er
+#EXTINF:0,Antenne Vorarlberg Nonstop Radio country="Austria" countrycode="AT"
+https://edge17.radio.antennevorarlberg.at/av-nonstop
+#EXTINF:0,Radio Antenne Vorarlberg Nonstop country="Austria" countrycode="AT"
+https://edge06.radio.antennevorarlberg.at/av-nonstop?aggregator=onlineradiobox
+#EXTINF:0,Vienna Radio One country="Austria" countrycode="AT"
+https://s3.radio.co/sc19fd04dc/listen

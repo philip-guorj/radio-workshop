@@ -1,0 +1,172 @@
+#EXTM3U
+# PACK: 泰语电台包
+#EXTINF:0,COOL Fahrenheit 93 FM country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://coolism-web.cdn.byteark.com/;stream/1
+#EXTINF:0,ลูกทุ่ง รักไทย ๙๐ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio11.plathong.net:8896/;stream.mp3
+#EXTINF:0,Naxi 80e country="Serbia" countrycode="RS" language="english,others,serbian" codec="MP3"
+https://naxidigital-80s128ssl.streaming.rs:8042/;
+#EXTINF:0,AIR FM Rainbow Mumbai country="India" countrycode="IN" language="Marathi" hls="1" codec="AAC+"
+https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8
+#EXTINF:0,ไทยลานนาเรดิโอ FM 106.5 จังหวัดตาก country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://inter.lannaradio.com/radio/8000/radio.mp3
+#EXTINF:0,Express-FM Digital country="South Africa" countrycode="ZA" language="afrikaans,english,isindebele,isixhosa,isizulu,sepedi,sesotho,setswana,siswati,tshivenda,xitsonga" codec="MP3"
+http://198.7.59.28:34235/stream
+#EXTINF:0,M-1 [AAC] country="Lithuania" countrycode="LT" language="Lithuanian" codec="MP3"
+http://stream.m-1.fm/M-1aacp
+#EXTINF:0,Jozi FM country="South Africa" countrycode="ZA" language="english,isizulu,sepedi,sesotho,setswana,xitsonga" codec="AAC"
+https://edge.iono.fm/xice/51_medium.aac
+#EXTINF:0,RELAX FM Lietuva country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+https://stream1.relaxfm.lt/relaxfm128.mp3
+#EXTINF:0,CHKT 1430 "Fairchild Radio" Toronto， ON country="Canada" countrycode="CA" language="cantonese,mandarin,others" hls="1" codec="AAC"
+https://5b2959fe11444.streamlock.net/radio/am1430.stream/playlist.m3u8
+#EXTINF:0,AIR Kolhapur country="India" countrycode="IN" language="english,hindi,marathi" hls="1" codec="AAC"
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8
+#EXTINF:0,ZIP FM country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+https://stream1.zipfm.lt/zipfm128.mp3
+#EXTINF:0,ลูกทุ่งเน็ตเวิร์ค country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://media.login.in.th:8200/;stream.mp3
+#EXTINF:0,Radio R country="Lithuania" countrycode="LT" language="lithuanian,russian" codec="MP3"
+https://stream1.relaxfm.lt/rrb128.mp3
+#EXTINF:0,Isan FM 98 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio11.plathong.net:8900/stream.mp3
+#EXTINF:0,MANO FM country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://klausyk.manofm.lt:8000/Icecast2
+#EXTINF:0,Radio Red Phuket country="Thailand" countrycode="TH" language="english,thai" codec="MP3"
+https://stream.chiliradio.app/radiored
+#EXTINF:0,Easy FM country="Lithuania" countrycode="LT" language="english,lithuanian" codec="MP3"
+https://netradio.ziniur.lt/easyfm.mp3
+#EXTINF:0,Smooth 105.5 (RStream) country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:8000/fm1055
+#EXTINF:0,สังฆทานธรม country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8615
+#EXTINF:0,Flex 104.5 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8
+#EXTINF:0,สวพ.91 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://122.155.16.48:8955/;stream.mp3
+#EXTINF:0,FM 93.50 MHz บ้านใหม่ เรดิโอ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio10.plathong.net/7590/;stream.mp3
+#EXTINF:0,Best Radio FM. 89.0 MHz. country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;
+#EXTINF:0,Žinių radijas [64 kbps MP3] country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://netradio.ziniur.lt/ziniur_64.mp3
+#EXTINF:0,Jozi FM (HiFi aac) country="South Africa" countrycode="ZA" language="english,sepedi,sesotho,setswana,tshivenḓa,xitsonga" codec="AAC"
+https://edge.iono.fm/xice/51_high.aac
+#EXTINF:0,FM 92.5 radio Thailand country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.login.in.th/shoutcast/8425
+#EXTINF:0,JS100 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://103.246.19.203:8004/stream?type=http&nocache=145
+#EXTINF:0,Top News (Live1 - Low 240p) country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://live.topnews.co.th/hls/topnews_a_240.m3u8
+#EXTINF:0,วิทยุวัดนายโรง country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://103.7.56.219:4106/
+#EXTINF:0,RTV - Radio Novi Sad 3 country="Serbia" countrycode="RS" language="bulgarian,carpatho-rusyn,croatian,czech,german,macedonian,romani,romanian,slovak,ukrainian" hls="1" codec="MP3"
+http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
+#EXTINF:0,FM 96 MHz. Zaab news radio country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://sapircast.caster.fm:17039/aRsGW
+#EXTINF:0,-=PoWeR=- country="Lithuania" countrycode="LT" language="english,lithuanian,russian" codec="MP3"
+https://cast1.my-control-panel.com/proxy/eventas/stream
+#EXTINF:0,Lem FM country="Poland" countrycode="PL" language="carpatho-rusyn,polish" codec="MP3"
+https://n0c.radiojar.com/2fa0gbhr9bhvv?rj-ttl=5&rj-tok=AAABh7kj8tYAECMngkiX78DmuA
+#EXTINF:0,Rad Radio country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio1.serverradio.net:8592/;?type=http
+#EXTINF:0,97qfm country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8610
+#EXTINF:0,Laluna [AAC] country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC+"
+http://radio.m-1.fm/laluna/high
+#EXTINF:0,Start FM 94.2 MHz Vilnius [MP3] country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://eteris.startfm.lt/startfm.mp3
+#EXTINF:0,Voice of Navy FM 88.5 MHz. country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp.plathong.net:7346/
+#EXTINF:0,บ้านธัมมะ country="Thailand" countrycode="TH" language="thai,ภาษาไทย" codec="MP3"
+https://radio10.plathong.net/7238/;stream.mp3
+#EXTINF:0,88.5 MHz. Voice of Navy country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp.plathong.net:7346/;?type=http&nocache=283
+#EXTINF:0,Rainbow FM country="South Africa" countrycode="ZA" language="afrikaans,english,sotho" codec="AAC"
+https://edge.iono.fm/xice/237_low.aac
+#EXTINF:0,De Hollandse Piraten Gigant country="Netherlands" countrycode="NL" language="nethe" codec="MP3"
+https://dhpgstreaming.nl/proxy/dhpg/stream
+#EXTINF:0,FM 103 MHz คนลูกทุ่ง country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://fm94.tv5.co.th:8000/armystream
+#EXTINF:0,95.5 Metro life country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.login.in.th/shoutcast/8435
+#EXTINF:0,Power Gold country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC"
+https://stream.powerhitradio.lt/PHR_GOLD_AAC
+#EXTINF:0,NBT2HD country="Thailand" countrycode="TH" language="english,thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
+#EXTINF:0,Bluewave 97 (CR) country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://112.121.151.133:8109/live
+#EXTINF:0,Hits 1 Mallorca country="Spain" countrycode="ES" language="afrikaans,english,sotho,spanish" codec="MP3"
+https://radio7.pro-fhi.net/radio/9006/hits1ibiza
+#EXTINF:0,ช่อง 9 MCOT HD: digital TV channel 30 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:0,GMM25: digital TV channel 25 country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://fastly.live.brightcove.com/6392745120112/ap-southeast-1/6415628290001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicWN6dGF6LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjQxNTYyODI5MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1NjI4MjkwMDAxIl0sImp0aSI6IjYzOTI3NDUxMjAxMTIifQ.w9Q_oqsE_WFClGF5tLVDtHnz5zfHHgNpumxVYNx4yYw/playlist-hls.m3u8
+#EXTINF:0,Geras FM country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC"
+http://stream.goldfm.lt/gerasfm.aac
+#EXTINF:0,Supreme Master TV country="Taiwan, Province of China" countrycode="TW" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" codec="MP3"
+https://radio.suprememastertv.com/128K
+#EXTINF:0,สถานีวิทยุจังหวัดทหารบกลพบุรี AM 1197 KHz. Stereo country="Thailand" countrycode="TH" language="thai" codec="AAC"
+https://mdr13.ddns.net/radio/am1197
+#EXTINF:0,TP TV channel: digital TV channel 10 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://tv-live.tpchannel.org/live/tv.m3u8
+#EXTINF:0,NBT North: digital TV channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8?null
+#EXTINF:0,สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHz) country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8
+#EXTINF:0,Mcot Radio Buriram 92.0 FM country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:9050/
+#EXTINF:0,MCOT อุดรธานี country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:9044/;.mp3
+#EXTINF:0,NBT South: digital tv channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null
+#EXTINF:0,90.5 Delight country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8895
+#EXTINF:0,pinop country="Canada" countrycode="CA" language="english,thai" codec="MP3"
+http://193.70.34.27:20330/xenon
+#EXTINF:0,Thai PBS TV country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
+#EXTINF:0,Žinių Radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://netradio.ziniur.lt:8000/ziniur.mp3
+#EXTINF:0,KRB Radio 3 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://pakeefm.org/stream/300006/
+#EXTINF:0,XFM Radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://88.119.151.74:8001/xfm
+#EXTINF:0,VYBE 103.5 ลำปาง country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://radio9.plathong.net/7076
+#EXTINF:0,NBT North Ease: digital TV channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:98ff-027d-46aa-1a6a-8480.smil/playlist.m3u8?null
+#EXTINF:0,Radio 4 Public Health country="India" countrycode="IN" language="Marathi" codec="MP3"
+https://cast4.my-control-panel.com/proxy/demo4usv/live
+#EXTINF:0,MCOT Chumphon (Amphoe Lang Suan) FM 104.75 country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8
+#EXTINF:0,KRB Radio 1 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio1.ohmi-design.com/8086/;
+#EXTINF:0,Vaikų radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://88.119.151.74:8001/vaikuradijas
+#EXTINF:0,KRB Radio 2 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://nontawat3664.i234.me:8443/stream
+#EXTINF:0,วิทยุเสียงอิสลาม country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio12.plathong.net/7234/;stream.mp3
+#EXTINF:0,CBC Radio One - Yellowknife， NT (MP3) country="Canada" countrycode="CA" language="chipewyan,english,south slavey,tlicho" codec="MP3"
+https://27033.live.streamtheworld.com/CFYKFM_CBC_SC
+#EXTINF:0,วัดปากบ่อ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio1.siamlivehost.com:8001/;
+#EXTINF:0,MANO FM LT country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://stream.manofm.lt/listen?
+#EXTINF:0,CBC Radio One - Inuvik， NT (MP3 stream) country="Canada" countrycode="CA" language="english,gwich'in,inuvialuktun,north slavey" codec="MP3"
+https://26373.live.streamtheworld.com/CHAK_CBC_SC
+#EXTINF:0,531pi - AAC country="New Zealand" countrycode="NZ" language="english,fijian,maori,pacifica multi ethnic,samoan,tonga" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC
+#EXTINF:0,Mažeikių Aidas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://maidas.kli.lt:8000/admin.mp3
+#EXTINF:0,talay 90.25FM country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://stream.talay.asia/talay
+#EXTINF:0,Marijos radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://stream.marijosradijas.lt:8001/marijosradijas.mp3
+#EXTINF:0,88 nice peak country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp2.plathong.net:9924/
+#EXTINF:0,Tau country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+http://radijas.tau.lt:8000/stream
+#EXTINF:0,89.75 Radio Trip country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://media.login.in.th:1150/

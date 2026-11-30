@@ -1,0 +1,102 @@
+#EXTM3U
+# PACK: 中国香港电台包
+#EXTINF:0,RTHK Radio 2 country="Hong Kong" countrycode="HK" codec="MP3"
+http://stm2.rthk.hk/radio2
+#EXTINF:0,香港電台第二台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
+#EXTINF:0,Metro Plus 1044 AM country="Hong Kong" countrycode="HK" language="english,mandarin" codec="MP3"
+http://162.220.162.10:8011/stream
+#EXTINF:0,香港電台第一台 country="Hong Kong" countrycode="HK" language="cantonese,china" hls="1" codec="UNKNOWN"
+https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8
+#EXTINF:0,RTHK Radio 1 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8
+#EXTINF:0,香港新城电台财经台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8
+#EXTINF:0,香港电台第三台 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8
+#EXTINF:0,ZENO FM 良友同行频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://stream.zeno.fm/2uvcyzjw38ivv
+#EXTINF:0,RTHK Radio-3 country="Hong Kong" countrycode="HK" hls="1" codec="AAC"
+https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8
+#EXTINF:0,香港普通话台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="AAC"
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
+#EXTINF:0,香港新城电台知讯台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+https://1603884249.rsc.cdn77.org/1603884249/index.m3u8
+#EXTINF:0,RTHK Radio 6 央廣香港之聲 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
+#EXTINF:0,RTHK Radio 4 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
+#EXTINF:0,第四台 country="Hong Kong" countrycode="HK" language="1" hls="1" codec="AAC"
+https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
+#EXTINF:0,中山環保旅遊之聲 country="Hong Kong" countrycode="HK" language="cantonese,chinese" codec="MP3"
+https://ls.qingting.fm/live/1278/64k.m3u8
+#EXTINF:0,香港電台第五台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8
+#EXTINF:0,香港電台第四台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8
+#EXTINF:0,AXR Hong Kong country="Hong Kong" countrycode="HK" language="english" codec="AAC+"
+http://hongkongstream.axr.online/
+#EXTINF:0,香港新城电台采讯台 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+https://1946218710.rsc.cdn77.org/1946218710/index.m3u8
+#EXTINF:0,香港電台第七台 普通话台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
+#EXTINF:0,良友电台同行频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://c23.radioboss.fm/stream/194
+#EXTINF:0,深圳音樂廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+http://ls.qingting.fm/live/1271.m3u8
+#EXTINF:0,華語 HITS country="Hong Kong" countrycode="HK" codec="AAC+"
+https://das-edge14-live365-dal02.cdnstream.com/a57743_2
+#EXTINF:0,Universal Health Radio (粵語) country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://radio.universalhealthradio.org/uhr-yue.mp3
+#EXTINF:0,D-100 country="Hong Kong" countrycode="HK" language="cantonce" codec="MP3"
+http://59.152.232.107:8000/Channel1-128MP3
+#EXTINF:0,CNR-14 香港之声 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+http://ngcdn002.cnr.cn/live/xgzs/index.m3u8
+#EXTINF:0,香港電台第六台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
+#EXTINF:0,FM Belowground country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+https://listen.belowground.fm/radio/8000/radio.mp3
+#EXTINF:0,夜空傳情 country="Hong Kong" countrycode="HK" language="cantonese" codec="MP3"
+http://procyon.shoutca.st:8492/listen.mp3
+#EXTINF:0,大嶼山廣播電台 RADIO LANTAU country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+https://radio.dripfeed.net/listen/radiolantau/radio.mp3
+#EXTINF:0,华藏多元文化台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="AAC"
+https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
+#EXTINF:0,熱血時報 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+https://ptmirror3.passiontimes.hk/hls3/stream.m3u8
+#EXTINF:0,悟道法师讲经台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
+#EXTINF:0,深圳交通廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/1272/64k.mp3
+#EXTINF:0,珠海環保經濟廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/1275/64k.mp3
+#EXTINF:0,Fing Radio country="Hong Kong" countrycode="HK" codec="MP3"
+https://bluesfan.stream.laut.fm/bluesfan?t302=2020-11-06_13-46-59&uuid=28a2f040-51e1-44fe-899f-3519cbd5d4e9
+#EXTINF:0,RTHK Radio 8 央廣粵港澳大灣區之聲 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/master.m3u8
+#EXTINF:0,La French Radio Honk-Kong et Macao country="Hong Kong" countrycode="HK" codec="MP3"
+https://listen.radioking.com/radio/333865/stream/382282
+#EXTINF:0,网络念佛堂 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
+#EXTINF:0,大連都市之聲廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/1086/64k.mp3
+#EXTINF:0,良友电台友音乐频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://c25.radioboss.fm:8334/stream
+#EXTINF:0,珠海綜合廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/1274/64k.mp3
+#EXTINF:0,大連交通廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+http://live.ximalaya.com/radio-first-page-app/live/2817/64.m3u8
+#EXTINF:0,Originalradio country="Hong Kong" countrycode="HK" codec="MP3"
+https://stream.zeno.fm/rzwzgu0dd8zuv
+#EXTINF:0,Highfun Radios ( shows) country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+https://stream.zeno.fm/vzgtzzs0x68uv
+#EXTINF:0,三时系念 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8
+#EXTINF:0,双溪法会 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8
+#EXTINF:0,香港電台第八台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/index_64_a.m3u8
+#EXTINF:0,台山電台 country="Hong Kong" countrycode="HK" language="cantonese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3
+#EXTINF:0,深圳生活廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+http://ls.qingting.fm/live/1273.m3u8

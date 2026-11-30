@@ -1,0 +1,44 @@
+#EXTM3U
+# PACK: 冰岛电台包
+#EXTINF:0,Rúv rás1 country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://netradio.ruv.is/ras1.aac
+#EXTINF:0,Bylgjan country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbbylgjan.aac
+#EXTINF:0,Rás2 country="Iceland" countrycode="IS" codec="AAC+"
+http://netradio.ruv.is/ras2.aac
+#EXTINF:0,Gull Bylgjan 90.9 Reykjavik country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbGullBylgjan.aac
+#EXTINF:0,Restro 89，5 country="Iceland" countrycode="IS" language="icelandic" codec="MP3"
+http://ice-11.spilarinn.is/retromobile
+#EXTINF:0,Útvarp Saga country="Iceland" countrycode="IS" language="icelandic" codec="MP3"
+https://stream.utvarpsaga.is/Hljodver
+#EXTINF:0,K 100 country="Iceland" countrycode="IS" codec="MP3"
+https://ice-11.spilarinn.is/kaninnmobile
+#EXTINF:0,80's Bylgjan country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orb80s.aac
+#EXTINF:0,Trolli FM 103.7 Siglufjordu country="Iceland" countrycode="IS" language="icelandic" codec="MP3"
+http://live.trolli.is:8200/;
+#EXTINF:0,Country Bylgjan country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbFmExtra.aac
+#EXTINF:0,Apparatid country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbApparatid.aac
+#EXTINF:0,RÚV Rás 2 country="Iceland" countrycode="IS" codec="MP3"
+http://netradio.ruv.is/ras2.mp3
+#EXTINF:0,80´s Flash Back country="Iceland" countrycode="IS" codec="MP3"
+http://ice-11.spilarinn.is/80flashback
+#EXTINF:0,Suðurland FM country="Iceland" countrycode="IS" language="icelandic" codec="MP3"
+https://ice-11.spilarinn.is/xsudurlandfm
+#EXTINF:0,Radio Bodun 105.5 Reykjavik country="Iceland" countrycode="IS" language="icelandic" codec="MP3"
+http://radio.bodun.is:8000/stream
+#EXTINF:0,Rondó country="Iceland" countrycode="IS" hls="1" codec="AAC"
+https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
+#EXTINF:0,X977 country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbXid.aac
+#EXTINF:0,Visir "FM957" 95.7 Reykjavik country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbFm957.aac
+#EXTINF:0,Létt Bylgjan country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+http://icecast.365net.is:8000/orbLettBylgjan.aac
+#EXTINF:0,Apparatið country="Iceland" countrycode="IS"
+https://live.visir.is/hls-radio/apparatid/chunklist_DVR.m3u8
+#EXTINF:0,FM957 country="Iceland" countrycode="IS"
+https://live.visir.is/hls-radio/fm957/playlist.m3u8

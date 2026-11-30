@@ -1,0 +1,84 @@
+#EXTM3U
+# PACK: 哥斯达黎加电台包
+#EXTINF:0,95.5 Jazz country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://streaming.radio.co/s36bd2a451/listen
+#EXTINF:0,Radio Hit country="Costa Rica" countrycode="CR" codec="MP3"
+https://live.turadio.stream:7004/stream?type=http&nocache=596
+#EXTINF:0,Teletica Radio country="Costa Rica" countrycode="CR" language="spanish" hls="1" codec="UNKNOWN"
+https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8
+#EXTINF:0,Radio Casino 98.3FM country="Costa Rica" countrycode="CR" codec="MP3"
+https://host.rowrigo.com/listen/radiocasino/radiocasino
+#EXTINF:0,Radio Musical 97.5 country="Costa Rica" countrycode="CR" codec="MP3"
+https://live.turadio.stream:7005/stream?type=http&nocache=596
+#EXTINF:0,Classics Pop & Rock country="Costa Rica" countrycode="CR" language="english,spanish" codec="AAC"
+http://c9.radioboss.fm:8035/stream
+#EXTINF:0,Planet 107.5 country="Costa Rica" countrycode="CR" codec="MP3"
+https://stream20.usastreams.com/8094/stream
+#EXTINF:0,103 (FM 103.1) country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac
+#EXTINF:0,CLUB DANCE MUSIC country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://stream.zeno.fm/5x4sda9kxtzuv
+#EXTINF:0,Radio Dos (2) Costa Rica country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://s5.radio.co/sd515b7b34/listen
+#EXTINF:0,Faro del Caribe 97.1 FM y 1080 AM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://sp.unoredcdn.net/8032/stream
+#EXTINF:0,Urbano 106 - 105.9 FM - San José， Costa Rica country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+#EXTINF:0,Radio María Costa Rica - 100.7 FM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+http://dreamsiteradiocp2.com:8044/stream
+#EXTINF:0,Influencia Positiva Radio country="Costa Rica" countrycode="CR" codec="MP3"
+https://panel.gruponovaradial.com/listen/influencia_positiva_radio/radio.mp3
+#EXTINF:0,Tiquicia Rock country="Costa Rica" countrycode="CR" language="english,spanish" codec="MP3"
+https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
+#EXTINF:0,FRECUENCIA CCI country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://streaming.radio.co/s6729aeaac/listen
+#EXTINF:0,Radio Sinfonola country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://live.turadio.stream:7006/
+#EXTINF:0,Azul 99.9 FM country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
+#EXTINF:0,959 Conexion country="Costa Rica" countrycode="CR" language="Spanish" codec="AAC+"
+https://29308.live.streamtheworld.com/CRC_959AAC.aac?_=
+#EXTINF:0,Radio Frecuencia Tierra country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+http://68.235.35.243:9008/stream
+#EXTINF:0,Colosal FM 88.3 country="Costa Rica" countrycode="CR" language="spanish" hls="1" codec="AAC"
+https://5eac7b031d945.streamlock.net/canal3/canal3/playlist.m3u8
+#EXTINF:0,Super Radio 102.3 country="Costa Rica" countrycode="CR" language="english,spanish" codec="MP3"
+http://superradio.rtvhd.net:8010/stream/1/
+#EXTINF:0,IQ Radio country="Costa Rica" countrycode="CR" language="english,spanish" codec="AAC+"
+http://rtvhd.net:9942/;stream/1
+#EXTINF:0,Radio Revolución country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://stream.zeno.fm/ftcx2988uwzuv
+#EXTINF:0,Dabar country="Costa Rica" countrycode="CR" codec="MP3"
+https://a1.asurahosting.com:8720/radio.mp3
+#EXTINF:0,Tamarindo Radio country="Costa Rica" countrycode="CR" language="Spanish" codec="MP3"
+http://s1.voscast.com:11392/stream
+#EXTINF:0,Osa Radio Online country="Costa Rica" countrycode="CR" codec="AAC"
+https://radioscr.digitaltvcr.xyz/listen/osaonline/osaradio
+#EXTINF:0,Mundo Rock Radio country="Costa Rica" countrycode="CR" codec="MP3"
+https://as100.globalhost1.com/8046/stream
+#EXTINF:0,Columbia Estéreo 92.7 FM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://s5.radio.co/sca838cc60/listen
+#EXTINF:0,IQ Radio 105.5 FM country="Costa Rica" countrycode="CR" codec="AAC+"
+http://rtvhd.net:9942/;
+#EXTINF:0,Nueve Cuatro Siete - 94.7 FM country="Costa Rica" countrycode="CR" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140
+#EXTINF:0,1047hit country="Costa Rica" countrycode="CR" codec="MP3"
+https://live.turadio.stream:7004/stream;
+#EXTINF:0,CRC 89.1 RADIO country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
+#EXTINF:0,Dabar Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://a1.asurahosting.com:8720/radio.mp3/;
+#EXTINF:0,UNO RADIO country="Costa Rica" countrycode="CR" codec="MP3"
+http://ec6.yesstreaming.net:3460/stream
+#EXTINF:0,Avance Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://radios.solumedia.com:6512/;
+#EXTINF:0,RADIO 1075 country="Costa Rica" countrycode="CR" codec="AAC+"
+http://65.60.45.74:8400/;stream/1;
+#EXTINF:0,Conexiones del Ayer country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://stream.conexionpositivaradio.com/listen/conexiones_del_ayer/radio.mp3
+#EXTINF:0,Radio María Costa Rica - 100.7 FM - 32 kbit/s country="Costa Rica" countrycode="CR"
+http://dreamsiteradiocp2.com:8044/stream/1/
+#EXTINF:0,Conexión Positiva Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
+#EXTINF:0,MCC Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://stream-178.surfernetwork.com/ufd5gasyvn0tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZmQ1Z2FzeXZuMHR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhNX212S084UUZDc2JORmFPcDVGWlEiLCJpYXQiOjE3OTA4MTUwMjIsImV4cCI6MTc5MDgxNTA4Mn0.rg582h_96ChvVXpoKiBx69HTzV3_YZXWvGngTGNwwQw

@@ -126,6 +126,10 @@ def main():
 
     summary = []
     for p in pconf.get('packs', []):
+        if p.get('kind') == 'subtitle':
+            # 字幕包由 scripts/build-subpacks.py 单独生成，此处不碰其文件
+            print('  %-18s subtitle  → 跳过（由 build-subpacks.py 生成）' % p['id'])
+            continue
         sel = p.get('select') or {}
         picked = select_stations(master_for(p), sel, p.get('limit'))
         m3u_path = os.path.join(args.out, '%s.m3u8' % p['id'])
@@ -141,12 +145,35 @@ def main():
     # 写一个商店可读取的 catalog.json（含各包台数，供前端展示）
     catalog = {'shop': pconf.get('shop', {}), 'packs': []}
     for p in pconf.get('packs', []):
+        kind = p.get('kind') or 'stations'
+        if kind == 'subtitle':
+            sub_file = os.path.join(args.out, '%s.json' % p['id'])
+            n = 0
+            try:
+                with open(sub_file, encoding='utf-8') as f:
+                    n = len(json.load(f).get('cues') or [])
+            except (OSError, ValueError):
+                print('  warning: 字幕包文件缺失或非法: %s' % sub_file)
+            catalog['packs'].append({
+                'id': p['id'], 'title': p['title'],
+                'title_en': p.get('title_en', p['title']),
+                'type': p.get('type'), 'kind': 'subtitle',
+                'category': p.get('category'),
+                'category_en': p.get('category_en', p.get('category')),
+                'price_cny': p.get('price_cny', 0),
+                'desc': p.get('desc', ''),
+                'desc_en': p.get('desc_en', p.get('desc', '')),
+                'count': n,
+                'commercial_sensitivity': p.get('commercial_sensitivity', 'normal'),
+                'files': ['packages/%s.json' % p['id']],
+            })
+            continue
         sel = p.get('select') or {}
         picked = select_stations(master_for(p), sel, p.get('limit'))
         catalog['packs'].append({
             'id': p['id'], 'title': p['title'],
             'title_en': p.get('title_en', p['title']),
-            'type': p.get('type'),
+            'type': p.get('type'), 'kind': 'stations',
             'category': p.get('category'),
             'category_en': p.get('category_en', p.get('category')),
             'price_cny': p.get('price_cny', 0),

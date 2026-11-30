@@ -1,0 +1,170 @@
+#EXTM3U
+# PACK: 泰国电台包
+#EXTINF:0,COOL Fahrenheit 93 FM country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://coolism-web.cdn.byteark.com/;stream/1
+#EXTINF:0,ลูกทุ่ง รักไทย ๙๐ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio11.plathong.net:8896/;stream.mp3
+#EXTINF:0,ไทยลานนาเรดิโอ FM 106.5 จังหวัดตาก country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://inter.lannaradio.com/radio/8000/radio.mp3
+#EXTINF:0,Radio Samui Online country="Thailand" countrycode="TH" language="english" codec="AAC"
+https://stream.mixadance.fm/radiosamui
+#EXTINF:0,106 Family News Radio country="Thailand" countrycode="TH" codec="MP3"
+https://radio11.plathong.net/7138/;stream.mp3
+#EXTINF:0,fm99 country="Thailand" countrycode="TH" hls="1" codec="UNKNOWN"
+https://northernlive.mcot.net/fm99/voice.m3u8
+#EXTINF:0,fm 88 radio Thailand: English language service country="Thailand" countrycode="TH" language="english"
+https://cdn-th2.login.in.th/shoutcast/8420
+#EXTINF:0,ลูกทุ่งเน็ตเวิร์ค country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://media.login.in.th:8200/;stream.mp3
+#EXTINF:0,Keangun Radio เขียนกันเรดิโอ ฟังเพลงสบายสไตล์ร้านกาแฟ ร้านเหล้า ร้านนั่งชิล country="Thailand" countrycode="TH" codec="MP3"
+https://radio9.plathong.net/7054/;stream.mp3
+#EXTINF:0,Chili Radio Thailand country="Thailand" countrycode="TH" codec="MP3"
+https://stream.chiliradio.app/chiliclassics
+#EXTINF:0,Isan FM 98 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio11.plathong.net:8900/stream.mp3
+#EXTINF:0,City Radio Pattaya country="Thailand" countrycode="TH" codec="MP3"
+https://media.onair.one:8200/stream/1/?v=1769497160087
+#EXTINF:0,Radio Red Phuket country="Thailand" countrycode="TH" language="english,thai" codec="MP3"
+https://stream.chiliradio.app/radiored
+#EXTINF:0,Smooth 105.5 (RStream) country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:8000/fm1055
+#EXTINF:0,สังฆทานธรม country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8615
+#EXTINF:0,Flex 104.5 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8
+#EXTINF:0,101.5 Chula Radio country="Thailand" countrycode="TH" codec="MP3"
+http://radio11.plathong.net:7590/;stream.mp3
+#EXTINF:0,สวพ.91 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://122.155.16.48:8955/;stream.mp3
+#EXTINF:0,FM 93.50 MHz บ้านใหม่ เรดิโอ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio10.plathong.net/7590/;stream.mp3
+#EXTINF:0,Best Radio FM. 89.0 MHz. country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;
+#EXTINF:0,FM 92.5 radio Thailand country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.login.in.th/shoutcast/8425
+#EXTINF:0,JS100 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://103.246.19.203:8004/stream?type=http&nocache=145
+#EXTINF:0,Fabulous 103 country="Thailand" countrycode="TH" language="english" codec="MP3"
+https://fabulous.thailandstreaming.net/fabulous.mp3
+#EXTINF:0,91.5 FM Panzer Radio Station country="Thailand" countrycode="TH" codec="MP3"
+http://radio.servradio.com:9398/;stream.mp3
+#EXTINF:0,94 Bangkok Smile country="Thailand" countrycode="TH" codec="MP3"
+http://fm94.tv5.co.th:8000/fm94ch3
+#EXTINF:0,Top News (Live1 - Low 240p) country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://live.topnews.co.th/hls/topnews_a_240.m3u8
+#EXTINF:0,BKK.FM country="Thailand" countrycode="TH" codec="AAC"
+https://rsas.bkk.fm/radio
+#EXTINF:0,วิทยุวัดนายโรง country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://103.7.56.219:4106/
+#EXTINF:0,FM 96 MHz. Zaab news radio country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://sapircast.caster.fm:17039/aRsGW
+#EXTINF:0,สถานีวิทยุกระจายเสียงแห่งประเทศไทย (AM 891 KHz) country="Thailand" countrycode="TH" hls="1" codec="AAC"
+https://cdn-edge.iiptvcdn.com/radio_edge/51dd-90a9-c6ae-c7f7-49d4/playlist.m3u8
+#EXTINF:0,ThaiRadio 96.5 thinking country="Thailand" countrycode="TH" hls="1" codec="UNKNOWN"
+https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8
+#EXTINF:0,Rad Radio country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio1.serverradio.net:8592/;?type=http
+#EXTINF:0,97qfm country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8610
+#EXTINF:0,Voice of Navy FM 88.5 MHz. country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp.plathong.net:7346/
+#EXTINF:0,บ้านธัมมะ country="Thailand" countrycode="TH" language="thai,ภาษาไทย" codec="MP3"
+https://radio10.plathong.net/7238/;stream.mp3
+#EXTINF:0,88.5 MHz. Voice of Navy country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp.plathong.net:7346/;?type=http&nocache=283
+#EXTINF:0,Mommaemradio country="Thailand" countrycode="TH" codec="MP3"
+http://112.121.150.133:9386/autodj
+#EXTINF:0,FM 103 MHz คนลูกทุ่ง country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://fm94.tv5.co.th:8000/armystream
+#EXTINF:0,95.5 Metro life country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.login.in.th/shoutcast/8435
+#EXTINF:0,Chula Radio Plus country="Thailand" countrycode="TH" hls="1" codec="AAC"
+https://media.curadio.chula.ac.th/live/liveradio128/playlist.m3u8
+#EXTINF:0,NBT2HD country="Thailand" countrycode="TH" language="english,thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
+#EXTINF:0,Bluewave 97 (CR) country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://112.121.151.133:8109/live
+#EXTINF:0,ช่อง 9 MCOT HD: digital TV channel 30 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:0,NBT Central: digital TV channel 11 country="Thailand" countrycode="TH" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/playlist.m3u8?null
+#EXTINF:0,GMM25: digital TV channel 25 country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://fastly.live.brightcove.com/6392745120112/ap-southeast-1/6415628290001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicWN6dGF6LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjQxNTYyODI5MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1NjI4MjkwMDAxIl0sImp0aSI6IjYzOTI3NDUxMjAxMTIifQ.w9Q_oqsE_WFClGF5tLVDtHnz5zfHHgNpumxVYNx4yYw/playlist-hls.m3u8
+#EXTINF:0,One31: digital TV channel 31 country="Thailand" countrycode="TH" hls="1" codec="AAC,H.264"
+https://fastly.live.brightcove.com/6393158620112/ap-southeast-1/6415628290001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicWN6dGF6LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjQxNTYyODI5MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1NjI4MjkwMDAxIl0sImp0aSI6IjYzOTMxNTg2MjAxMTIifQ.Pv-kHDlJaV05HiJ2AQmS3PnV2ZQg7ovszKptAGg1EN0/playlist-hls.m3u8
+#EXTINF:0,สถานีวิทยุจังหวัดทหารบกลพบุรี AM 1197 KHz. Stereo country="Thailand" countrycode="TH" language="thai" codec="AAC"
+https://mdr13.ddns.net/radio/am1197
+#EXTINF:0,TP TV channel: digital TV channel 10 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://tv-live.tpchannel.org/live/tv.m3u8
+#EXTINF:0,NBT North: digital TV channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8?null
+#EXTINF:0,สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHz) country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8
+#EXTINF:0,Mcot Radio Buriram 92.0 FM country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:9050/
+#EXTINF:0,MCOT อุดรธานี country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:9044/;.mp3
+#EXTINF:0,วพท. am 792KHZ กรุงเทพฯ country="Thailand" countrycode="TH" language="ภาษาไทย" codec="MP3"
+https://radio9.plathong.net/7162/;
+#EXTINF:0,Phuket LIVE 89.5 country="Thailand" countrycode="TH" codec="MP3"
+https://4118.radio4.thzhost.com/
+#EXTINF:0,NBT South: digital tv channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null
+#EXTINF:0,90.5 Delight country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://cdn-th2.livestreaming.in.th/shoutcast/8895
+#EXTINF:0,Thai PBS TV country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
+#EXTINF:0,KRB Radio 3 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://pakeefm.org/stream/300006/
+#EXTINF:0,FM 91 country="Thailand" countrycode="TH" codec="MP3"
+https://www.fm91bkk.com:8900/;stream.mp3
+#EXTINF:0,VYBE 103.5 ลำปาง country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://radio9.plathong.net/7076
+#EXTINF:0,NBT North Ease: digital TV channel 11 country="Thailand" countrycode="TH" language="thai" hls="1" codec="UNKNOWN"
+https://cdn-edge.iiptvcdn.com/live_event/smil:98ff-027d-46aa-1a6a-8480.smil/playlist.m3u8?null
+#EXTINF:0,MCOT Chumphon (Amphoe Lang Suan) FM 104.75 country="Thailand" countrycode="TH" language="thai" hls="1" codec="AAC"
+https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8
+#EXTINF:0,KRB Radio 1 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio1.ohmi-design.com/8086/;
+#EXTINF:0,Surf Radio country="Thailand" countrycode="TH" codec="AAC+"
+https://stream.surf.radio/surf1025
+#EXTINF:0,KRB Radio 2 country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://nontawat3664.i234.me:8443/stream
+#EXTINF:0,วิทยุเสียงอิสลาม country="Thailand" countrycode="TH" language="thai" codec="MP3"
+https://radio12.plathong.net/7234/;stream.mp3
+#EXTINF:0,วัดปากบ่อ country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://radio1.siamlivehost.com:8001/;
+#EXTINF:0,GOLD Radio country="Thailand" countrycode="TH" codec="MP3"
+https://streaming.live365.com/a94344
+#EXTINF:0,talay 90.25FM country="Thailand" countrycode="TH" language="thai" codec="AAC+"
+https://stream.talay.asia/talay
+#EXTINF:0,PASSION FM 8170/MY inifosat country="Thailand" countrycode="TH" codec="MP3"
+http://media.thaismarthost.com:8170/infosat.mp3
+#EXTINF:0,SkateFM Resident - DJ Mayhem country="Thailand" countrycode="TH" codec="MP3"
+http://hoth.alonhosting.com:4490/stream
+#EXTINF:0,SkateFM Resident - DJ Chip Rock country="Thailand" countrycode="TH" codec="MP3"
+http://hoth.alonhosting.com:4230/stream
+#EXTINF:0,Radio timeDanceFM country="Thailand" countrycode="TH" codec="MP3"
+http://radio2.stream24.net:8120/stream
+#EXTINF:0,StarliteFM country="Thailand" countrycode="TH" codec="MP3"
+http://c15.radioboss.fm:8711/autodj
+#EXTINF:0,Bassemarchefm country="Thailand" countrycode="TH" codec="MP3"
+http://ecmanager6.pro-fhi.net:1940/stream
+#EXTINF:0,WaveFM Manele country="Thailand" countrycode="TH" codec="MP3"
+http://phoebe.streamerr.co:3630/stream
+#EXTINF:0,WEFM country="Thailand" countrycode="TH" codec="MP3"
+http://video1.getstreamhosting.com:8260/stream
+#EXTINF:0,106 Yes radio country="Thailand" countrycode="TH" codec="AAC+"
+https://4096.radio2.thzhost.com/;stream
+#EXTINF:0,88 nice peak country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rcp2.plathong.net:9924/
+#EXTINF:0,FreestyleFM country="Thailand" countrycode="TH" codec="MP3"
+http://quincy.torontocast.com:3100/stream
+#EXTINF:0,The Spot Thailand country="Thailand" countrycode="TH"
+https://rsas.bkk.fm/spot
+#EXTINF:0,PASSION FM 8170/am country="Thailand" countrycode="TH" codec="MP3"
+http://media.thaismarthost.com:8170/am
+#EXTINF:0,89.75 Radio Trip country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://media.login.in.th:1150/
+#EXTINF:0,DanceFM country="Thailand" countrycode="TH" codec="MP3"
+https://stream.laut.fm/dancefm

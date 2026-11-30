@@ -1,0 +1,66 @@
+#EXTM3U
+# PACK: Paraguay电台包
+#EXTINF:0,Radio Estación 40 91.1 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+http://rds3.desdeparaguay.net/transestacion40/transestacion40/playlist.m3u8
+#EXTINF:0,Radio Monumental 1080 AM country="Paraguay" countrycode="PY" language="asunción,spanish" codec="AAC"
+http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b
+#EXTINF:0,RADIO VALLENATOS CLÁSICOS country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+http://stream.zeno.fm/z07vyxbqz8quv
+#EXTINF:0,Tereré Mix Paraguay country="Paraguay" countrycode="PY" language="#spanish" codec="AAC"
+https://stream-286.surfernetwork.com/a0z8gjrlucluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHo4Z2pybHVjbHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkpiUHpwNF9jVHN5UWI3bGJDbGwtVkEiLCJpYXQiOjE3OTA4NjMxNzcsImV4cCI6MTc5MDg2MzIzN30.IhMdWKISQ4od6D_F0OfYSLxQkfNU8sYXOYZ4-9ukhDY
+#EXTINF:0,Radio Palma 106.5 FM country="Paraguay" countrycode="PY" language="español asunción" codec="AAC"
+http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf
+#EXTINF:0,Radio 1000 AM country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+https://1000noticias.live:8000/radio.mp3
+#EXTINF:0,Amabmay FM 100.5 country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+http://cp9.serverse.com:7221/amambayfm
+#EXTINF:0,Rock&Pop Paraguay country="Paraguay" countrycode="PY" codec="AAC+"
+https://cp9.serverse.com/proxy/rockandpop/stream
+#EXTINF:0,Monumental 1080 AM country="Paraguay" countrycode="PY" codec="AAC"
+https://mdstrm.com/audio/62d81ca6a459e4082203c95b/icecast.audio
+#EXTINF:0,Radio Capital 101.7 FM country="Paraguay" countrycode="PY" language="coronel oviedo" codec="MP3"
+http://ic2489.c1788.fastserv.com/stream
+#EXTINF:0,94.3 FM del Este country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+http://radio.cdehosting.net:8040/;
+#EXTINF:0,Radio Pop 93.3 FM country="Paraguay" countrycode="PY" language="encarnación" codec="MP3"
+http://rps1.radiopop.com.py:8000/stream
+#EXTINF:0,Educación FM 99.7 country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+https://proxy01.servidorenlinea.net/cdehosting/8050/;
+#EXTINF:0,RADIO MARIA PARAGUAY country="Paraguay" countrycode="PY" codec="MP3"
+http://dreamsiteradiocp.com:8090/stream
+#EXTINF:0,Radio Aranduka 87.9 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+http://rds3.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
+#EXTINF:0,Radio ABC FM 98.5 (Asunción) country="Paraguay" countrycode="PY" language="asunción,espsñol" codec="MP3"
+https://media.streambrothers.com:8350/stream
+#EXTINF:0,Radio Mix 90.1 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8
+#EXTINF:0,Radio OBEDIRA Online country="Paraguay" countrycode="PY" codec="MP3"
+https://s17.ssl-stream.com/proxy/obedira?mp=/live
+#EXTINF:0,Radio Digital 88.5 Fm Paraguay country="Paraguay" countrycode="PY" codec="AAC+"
+http://streaming.camaronhosting.com:8036/
+#EXTINF:0,Radio Aspen 102.7 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
+#EXTINF:0,Radio Universo 92.5 Fm country="Paraguay" countrycode="PY" codec="AAC+"
+http://radio.cdehosting.net:8042/stream
+#EXTINF:0,Radio Aspen Paraguay country="Paraguay" countrycode="PY" hls="1" codec="AAC"
+https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
+#EXTINF:0,RADIO EXITOS DE AYER country="Paraguay" countrycode="PY" language="english,spanish" codec="MP3"
+http://stream.zeno.fm/hvnh6d5uebruv
+#EXTINF:0,Aranduka 87.9 FM Paraguay country="Paraguay" countrycode="PY" language="spanish" hls="1" codec="AAC"
+http://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
+#EXTINF:0,Aspen FM 102.7 Paraguay country="Paraguay" countrycode="PY" language="español asunción" hls="1" codec="AAC"
+https://copaco.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
+#EXTINF:0,Radio Tapiracuai 88.7 FM country="Paraguay" countrycode="PY" language="spanish" hls="1" codec="AAC"
+https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8
+#EXTINF:0,Radio Top Milenium 91.5 FM country="Paraguay" countrycode="PY" language="español asunción" codec="AAC+"
+http://sonic.host-live.com:8398/stream
+#EXTINF:0,Radio Cerro Cora 91.5 FM country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+http://135.181.103.10:8018/stream
+#EXTINF:0,Radio Amambay 100.5 FM country="Paraguay" countrycode="PY" language="pedro juan caballero" codec="AAC+"
+http://cp9.serverse.com:7221/stream
+#EXTINF:0,Radio Ysapy 90.7 FM country="Paraguay" countrycode="PY" language="asunción,dutch" codec="AAC+"
+http://streamsoymedios.com:8014/stream
+#EXTINF:0,Radio ABC Cardinal 730 AM (Asunción) country="Paraguay" countrycode="PY" language="asunción,spanish" codec="MP3"
+https://media.streambrothers.com:8342/stream
+#EXTINF:0,Radio Sonica Paraguay radio country="Paraguay" countrycode="PY"
+https://streamsoymedios.com/8034/stream

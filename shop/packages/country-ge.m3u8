@@ -1,0 +1,44 @@
+#EXTM3U
+# PACK: 格鲁吉亚电台包
+#EXTINF:0,არდაიდარდო country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/tracks-a1/mono.m3u8
+#EXTINF:0,Tbilisi FM 93，5 country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+http://iis.ge:8000/radiotbilisi.mp3
+#EXTINF:0,რადიო ჩევნებური (Radio Chveneburi) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/tracks-a1/mono.m3u8
+#EXTINF:0,რადიო ობიექტივი (Radio Obieqtivi) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://nue01-edge01.itdc.ge/fm-obieqtivi-105.1/mono.m3u8
+#EXTINF:0,რადიო ჩვენებური country="Georgia" countrycode="GE" language="georgian" hls="1" codec="AAC"
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
+#EXTINF:0,უცნობი FM (Ucnobi FM) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+http://149.3.104.166:8000/stream.ogg
+#EXTINF:0,Marneuli FM country="Georgia" countrycode="GE" codec="MP3"
+http://stream.it-solutions.ge:8000/mp3-radiomarneulifm
+#EXTINF:0,Radio dardimandi country="Georgia" countrycode="GE" language="georgian" hls="1" codec="AAC"
+https://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8
+#EXTINF:0,Арадио Sputnik Аҧсны country="Georgia" countrycode="GE" codec="MP3"
+https://icecast-rian.cdnvideo.ru/voicesuh
+#EXTINF:0,რიონი FM country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+https://video.rionitv.com/s;stream
+#EXTINF:0,რადიო პალიტრა (Radio Palitra) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+https://radiostream.palitra.ge/stream.mp3
+#EXTINF:0,Radio 2 - Tbilisi FM 100，9 country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
+#EXTINF:0,რადიო კომერსანტი (Radio Commersant) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://radio.cdn.xsg.ge/fm-commersant-95.5/tracks-a1/mono.m3u8
+#EXTINF:0,ავტორადიო (Avtoradio) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://tv.cdn.xsg.ge/cld9-0386/avtoradio/tracks-a1/mono.m3u8
+#EXTINF:0,JUKEBOX 94.3 country="Georgia" countrycode="GE" codec="MP3"
+https://stream.radiojukebox.ge/stream.ogg
+#EXTINF:0,WVFJ 93.3 & 102.1 The JOY FM country="Georgia" countrycode="GE" codec="AAC+"
+https://rtn.cdnstream1.com/2576_96.aac?rand=81562
+#EXTINF:0,LF Radio country="Georgia" countrycode="GE" codec="AAC+"
+https://rtn.cdnstream1.com/2582_96.aac
+#EXTINF:0,Hereti FM country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+http://iis.ge:8000/hereti.mp3
+#EXTINF:0,რადიო სივრცე (Radio Sivrce) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+https://proxy.streamer.mediabox.ge/ice/8000/sivrce
+#EXTINF:0,რადიო ფორტუნა (Radio Fortuna) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://tv.cdn.xsg.ge/cld9-0386/fortuna/tracks-a1/mono.m3u8
+#EXTINF:0,რადიო პოზიტივი (Radio Positive) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+https://stream.radiojar.com/sr4vzamzfnruv

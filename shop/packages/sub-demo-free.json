@@ -1,0 +1,55 @@
+{
+  "format": "rw-subtitle-1",
+  "id": "sub-demo-free",
+  "name": "字幕体验包 · 示例",
+  "name_en": "Subtitle Demo Pack",
+  "source_lang": "en",
+  "target_lang": "zh",
+  "align": "elapsed",
+  "generated_at": "2026-11-30T14:22:33.215752+00:00",
+  "note": "按本次播放经过秒数对齐（演示/点播），仅在对应时段显示。",
+  "cues": [
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 1,
+      "end": 6,
+      "orig": "Welcome to Radio Workshop.",
+      "trans": "欢迎来到电台工坊。"
+    },
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 6,
+      "end": 12,
+      "orig": "This caption comes from a locally imported subtitle pack.",
+      "trans": "这条字幕来自本地导入的字幕包。"
+    },
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 12,
+      "end": 18,
+      "orig": "No account, no in-app purchase. Everything stays on your device.",
+      "trans": "无需账号，无需应用内购买。一切都留在你的设备上。"
+    },
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 18,
+      "end": 24,
+      "orig": "Buy data packs on our website, then import them here.",
+      "trans": "在我们的网站购买数据包，然后在这里导入。"
+    },
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 24,
+      "end": 30,
+      "orig": "Turn on CC on the player to see subtitles in sync.",
+      "trans": "在播放器上打开 CC 即可看到同步字幕。"
+    },
+    {
+      "station": "rw-96e9861b-1e",
+      "start": 30,
+      "end": 40,
+      "orig": "Thanks for listening.",
+      "trans": "感谢收听。"
+    }
+  ]
+}

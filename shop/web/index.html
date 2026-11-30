@@ -3,62 +3,84 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>电台工坊 · 类型包 / RadioWorkshop Type Packs</title>
-<meta name="description" content="电台工坊类型包：按 新闻/古典爵士/流行摇滚 等类型整理的电台清单，购买后下载 M3U/JSON，手动导入电台工坊 App。" />
+<meta name="theme-color" content="#0f1115" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234da3ff'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='26' font-weight='bold' text-anchor='middle' fill='white'%3ERW%3C/text%3E%3C/svg%3E" />
+<title>电台工坊 · 电台清单商店 / RadioWorkshop Station Packs</title>
+<meta name="description" content="按类型/语言/地区筛选电台清单包，加入购物车一次结算，下载 M3U/JSON 后导入电台工坊 App。" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 <header class="top">
   <div class="brand">
-    <div class="logo"></div>
-    <div><h1 data-i18n="brand">电台工坊</h1><p class="sub" data-i18n="brandSub">RadioWorkshop · 类型包商店</p></div>
+    <div class="logo" aria-hidden="true"></div>
+    <div class="brand-text">
+      <h1 data-i18n="brand">电台工坊</h1>
+      <p class="sub" data-i18n="brandSub">RadioWorkshop · 电台清单商店</p>
+    </div>
   </div>
   <div class="head-right">
     <div class="gw" id="gw" hidden><span data-i18n="gwLabel">当前通道</span>：<span id="gw-name">manual</span></div>
-    <div class="lang" id="lang-toggle">
-      <button data-lang="zh" class="active">中</button>
-      <button data-lang="en">EN</button>
+    <div class="lang" id="lang-toggle" role="group" aria-label="Language">
+      <button data-lang="zh" class="active" type="button">中</button>
+      <button data-lang="en" type="button">EN</button>
     </div>
+    <button id="cart-open" class="cart-btn" type="button" aria-label="购物车">
+      <span class="cart-icon" aria-hidden="true">🛒</span>
+      <span id="cart-badge" class="cart-badge" hidden>0</span>
+    </button>
   </div>
 </header>
 
 <main>
   <section class="intro">
     <h2 data-i18n="introTitle">按类型整理的电台清单</h2>
-    <p data-i18n="introDesc">电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据），下载后在 App「我的 → 导入电台清单」导入即可收听。字幕功能与寰宇听风同源，是实时英文字幕（原文 + 中文译文）：买激活码后在 App「我的 → 激活字幕」输入即可开启，仅英语台、需联网。台目来自电台自身公开端点，非托管。</p>
+    <p data-i18n="introDesc">电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据）。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。</p>
     <div class="steps">
-      <div><span>1</span><i data-i18n="step1">选类型包</i></div><div class="arrow">→</div>
-      <div><span>2</span><i data-i18n="step2">支付 / 免费下载</i></div><div class="arrow">→</div>
+      <div><span>1</span><i data-i18n="step1">筛选 / 加购</i></div><div class="arrow">→</div>
+      <div><span>2</span><i data-i18n="step2">统一结账</i></div><div class="arrow">→</div>
       <div><span>3</span><i data-i18n="step3">下载文件</i></div><div class="arrow">→</div>
       <div><span>4</span><i data-i18n="step4">App「导入清单」</i></div>
     </div>
     <p class="pricing-note" data-i18n="pricingNote">按电台数定价：全库 ¥99 · 5000 台 ¥10 · 2000 台 ¥5 · 200–500 台 ¥1 · 100–200 台 ¥0.5 · 不足 100 台 ¥0.1（免费包除外）。音乐类包 ≥¥1。每包标注普通 / 无损电台数量。</p>
   </section>
 
-  <div class="filters" id="filters">
-    <button data-cat="all" class="chip active" data-i18n="cat_all">全部</button>
-  </div>
-  <div class="filters" id="subfilters"></div>
-  <div class="searchbar">
-    <input type="search" id="search" placeholder="搜索包：国家 / 语言 / 场景 / 类型…" aria-label="搜索电台包" />
-    <span id="resultCount" class="result-count"></span>
-  </div>
+  <section class="finder" aria-label="筛选电台包">
+    <div class="searchbar">
+      <input type="search" id="search" autocomplete="off" placeholder="搜索包：国家 / 语言 / 场景 / 包号…" aria-label="搜索电台包" />
+      <button id="filter-reset" class="filter-reset" type="button" hidden>
+        <span aria-hidden="true">↩</span> <span data-i18n="filterReset">清除筛选，重新选</span>
+      </button>
+      <span id="resultCount" class="result-count"></span>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="一级分类"></div>
+    <div class="subfilter-row">
+      <label for="category-select" id="subfilter-label">细分</label>
+      <select id="category-select" aria-label="细分筛选"></select>
+      <div class="ac" id="category-ac" hidden>
+        <input id="category-ac-input" type="search" autocomplete="off" aria-label="搜索细分分类" />
+        <div id="category-ac-list" class="ac-list" role="listbox"></div>
+      </div>
+    </div>
+  </section>
 
   <section id="grid" class="grid" aria-live="polite"></section>
 
   <section id="download-box" class="download-box" hidden>
-    <h3 id="dl-title">✅ 已生成下载链接</h3>
+    <div class="dl-head">
+      <h3 id="dl-title">✅ 下载已解锁</h3>
+      <button id="back-to-shop" class="btn" type="button"><span aria-hidden="true">↩</span> <span data-i18n="backToShop">回商店改选</span></button>
+    </div>
     <p id="dl-text"></p>
     <div id="qr-box" class="qr-box" hidden>
       <div id="qr-img-wrap">
         <img id="qr-img" src="/wechat-pay-qr.png" alt="WeChat 收款码" onerror="document.getElementById('qr-missing').style.display='block'; this.style.display='none';" />
         <div id="qr-missing" class="qr-missing" style="display:none">
-          <p>⚠️ 收款码图片未放置</p>
-          <p>请把卖家微信收款码图片放到 <code>shop/web/wechat-pay-qr.png</code>，或等卖家通过订单号手动发放。</p>
+          <p>⚠️ <span data-i18n="qrMissing">收款码图片未放置</span></p>
+          <p data-i18n="qrMissingHint">请把卖家微信收款码放到 shop/web/wechat-pay-qr.png，或等卖家通过订单号手动发放。</p>
         </div>
       </div>
-      <p id="qr-pay-hint" class="hint">用微信「扫一扫」付款后，本页会轮询订单状态，卖家到账确认后自动解锁下载。</p>
-      <p id="qr-order" class="hint">订单号：<b id="qr-order-id"></b></p>
+      <p id="qr-pay-hint" class="hint" data-i18n="polling">等待卖家确认到账… 本页面每 5 秒轮询一次订单状态，到账后自动显示下载按钮。</p>
+      <p id="qr-order" class="hint"><span data-i18n="orderNo">订单号</span>：<b id="qr-order-id"></b></p>
       <div id="proof-box">
         <p class="hint" id="proof-hint" data-i18n="proofHint">或扫上方收款码付款后，把微信的「转账成功」截图上传，系统 AI 识别到账后自动解锁，无需等待卖家。</p>
         <input type="file" id="proof-file" accept="image/*" hidden />
@@ -66,17 +88,8 @@
         <span id="proof-status" class="hint" style="display:none"></span>
       </div>
     </div>
-    <div class="dl-btns">
-      <a id="dl-m3u" class="btn primary" download data-i18n="dlM3u">下载 .m3u8</a>
-      <a id="dl-json" class="btn" download data-i18n="dlJson">下载 .json</a>
-    </div>
-    <div id="license-box" class="license-box" hidden>
-      <span class="license-label" data-i18n="licenseLabel">你的字幕激活码</span>
-      <code id="license-code"></code>
-      <button id="license-copy" class="btn" type="button" data-i18n="licenseCopy">复制激活码</button>
-      <p class="hint" data-i18n="licenseHint">在电台工坊 App「我的 → 激活字幕」输入此码。首次激活后开始计时，仅限本设备。</p>
-    </div>
-    <p class="hint" id="dl-hint" data-i18n="dlHint">导入方法：把文件存入手机「文件」App → 打开电台工坊 → 顶部「导入清单」→ 选此文件。</p>
+    <div id="dl-list" class="dl-list"></div>
+    <p class="hint" id="dl-hint" data-i18n="dlHint">导入方法：把文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入清单」→ 选此文件。</p>
     <p id="dl-note" class="note"></p>
   </section>
 </main>
@@ -84,6 +97,38 @@
 <footer>
   <p data-i18n="footer">台目来自电台自身公开端点，非托管 · 权利人投诉 24h 内下架（takedown）· 电台工坊 是一个用户自建电台信息工具。</p>
 </footer>
+
+<!-- 购物车：手机为底部抽屉，桌面为右侧抽屉 -->
+<div id="cart-scrim" class="cart-scrim" hidden></div>
+<aside id="cart-panel" class="cart-panel" hidden aria-label="购物车">
+    <div class="cart-head">
+      <div class="cart-head-title">
+        <h2 data-i18n="cartTitle">购物车</h2>
+        <p class="hint" data-i18n="cartEdit">可移除或改选，结账前随时调整。</p>
+      </div>
+      <button id="cart-close" class="icon-btn" type="button" aria-label="关闭">✕</button>
+    </div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="order-lookup">
+    <label for="lookup-order" data-i18n="orderLookup">凭订单号取回下载</label>
+    <div class="lookup-row">
+      <input id="lookup-order" type="text" placeholder="RW..." autocomplete="off" />
+      <button id="lookup-btn" class="btn" type="button" data-i18n="lookup">查询</button>
+    </div>
+    <div id="recent-orders" class="recent-orders"></div>
+  </div>
+  <div class="cart-foot">
+    <div class="cart-total"><span data-i18n="subtotal">合计</span><b id="cart-total">¥0</b></div>
+    <p class="hint" data-i18n="checkoutHint">一次结算所有包；付款后逐个下载，免费包无需付款。</p>
+    <button id="checkout-btn" class="btn primary checkout-btn" type="button" data-i18n="checkout">统一结账</button>
+  </div>
+</aside>
+
+<div id="cart-bar" class="cart-bar" hidden>
+  <div class="cart-bar-info"><b id="cart-bar-count">0</b><span data-i18n="cartItems"> 个包</span> · <b id="cart-bar-total">¥0</b></div>
+  <button id="cart-bar-open" class="btn primary" type="button" data-i18n="viewCart">查看购物车</button>
+</div>
+
 <script src="shop.js"></script>
 </body>
 </html>

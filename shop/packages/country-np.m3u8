@@ -1,0 +1,44 @@
+#EXTM3U
+# PACK: 尼泊尔电台包
+#EXTINF:0,Radio Kantipur country="Nepal" countrycode="NP" codec="MP3"
+https://radio-broadcast.ekantipur.com/stream
+#EXTINF:0,Kalika FM 95.2 FM country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://streaming.softnep.net:10828/stream
+#EXTINF:0,Ujyaalo 90 Network country="Nepal" countrycode="NP" language="english,nepali" codec="MP3"
+http://stream.zenolive.com/wtuvp08xq1duv
+#EXTINF:0,Radio Nepal country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://stream1.radionepal.gov.np/live/
+#EXTINF:0,Tinau FM country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://streaming.softnep.net:10854/;stream.nsv;type=mp3&volume=70
+#EXTINF:0,BFBS Gurkha Radio country="Nepal" countrycode="NP" codec="AAC+"
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.aac
+#EXTINF:0,Hits FM 91.2 country="Nepal" countrycode="NP" language="english,hindi,nepali" codec="MP3"
+https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1
+#EXTINF:0,Capital FM 92.4 country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+http://streaming.softnep.net:8037/;
+#EXTINF:0,KOOL FM 90.3 country="Nepal" countrycode="NP" codec="MP3"
+https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70
+#EXTINF:0,Radio Himalaya country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://live.itech.host/himalayaradio?1588276425741
+#EXTINF:0,Kalika FM country="Nepal" countrycode="NP" codec="MP3"
+http://kalika-stream.softnep.com:7740/;
+#EXTINF:0,Universal Health Radio (नेपाली) country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://radio.universalhealthradio.org/uhr-ne.mp3
+#EXTINF:0,Ultimaě radio country="Nepal" countrycode="NP" codec="MP3"
+https://ultimae-bofaradio.radioca.st/
+#EXTINF:0,RadioSagar country="Nepal" countrycode="NP" codec="MP3"
+https://eu1.fastcast4u.com/proxy/radiosag?mp=/stream/1/
+#EXTINF:0,Naya Radio country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+http://live.itech.host:1110/;
+#EXTINF:0,Radio Audio country="Nepal" countrycode="NP" language="hindi,nepali" codec="MP3"
+https://stream.zeno.fm/fvrx47wpg0quv
+#EXTINF:0,Swadesh 93.2 FM country="Nepal" countrycode="NP" codec="MP3"
+http://216.55.141.189:8653/stream?type=http&nocache=66846
+#EXTINF:0,Napho Radio FM 88.25 country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://radio11.plathong.net/7136/;stream.mp3
+#EXTINF:0,Khozee Radio country="Nepal" countrycode="NP" codec="AAC+"
+http://216.55.141.189:8060/stream/1/
+#EXTINF:0,Radio Thaha Sanchar country="Nepal" countrycode="NP" language="nepali" codec="MP3"
+https://streaming.softnep.net:10988/;stream.nsv&type=mp3
+#EXTINF:0,Itahari Fm 92.5 MHz country="Nepal" countrycode="NP" codec="MP3"
+http://live.itech.host:2870/stream

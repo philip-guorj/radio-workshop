@@ -1,0 +1,154 @@
+#EXTM3U
+# PACK: 财经电台包
+#EXTINF:0,Citi FM country="Ghana" countrycode="GH" language="english" codec="MP3"
+https://citi973fm.radioca.st/index.html:80/;stream.mp3
+#EXTINF:0,Atlantic Radio Maroc country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="MP3"
+https://atlantic-sonic.nindohost.net:9300/stream
+#EXTINF:0,Бизнес FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+https://bfm.hostingradio.ru:9075/fm
+#EXTINF:0,MEDI 1 RADIO country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" hls="1" codec="AAC"
+https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8
+#EXTINF:0,Radio 24， Il Sole 24 Ore， AAC 48k country="Italy" countrycode="IT" codec="AAC+"
+http://shoutcast.radio24.it:8000/
+#EXTINF:0,Radio Asharq country="Saudi Arabia" countrycode="SA" language="Arabic" hls="1" codec="AAC"
+https://svs.itworkscdn.net/asharqradioalive/asharqradioa/playlist.m3u8
+#EXTINF:0,Al Jazeera - English country="Qatar" countrycode="QA" language="english" hls="1" codec="UNKNOWN"
+https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
+#EXTINF:0,第一财经 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/276/64k.m3u8
+#EXTINF:0,WBBR 1130 "Bloomberg Radio" New York， NY country="United States" countrycode="US" language="english" codec="AAC+"
+http://26433.live.streamtheworld.com/WBBRAMAAC_SC
+#EXTINF:0,每日经济新闻AI电视 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
+#EXTINF:0,Коммерсантъ FM 93.6 country="Russia" countrycode="RU" language="russian" codec="MP3"
+https://kommersant77.hostingradio.ru:8085/kommersant128.mp3
+#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+https://myradio24.org/bosscomaz
+#EXTINF:0,Radio Bitcoin country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+https://stream.radiobitcoin.org/radio
+#EXTINF:0,Bloomberg AM New York， NY country="United States" countrycode="US" language="english" codec="AAC+"
+http://20593.live.streamtheworld.com:3690/WBBRNYAAC_SC
+#EXTINF:0,Radio Intereconomía country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+https://intereconomia.emitironline.com/
+#EXTINF:0,Bloomberg HT Radyo country="Turkey" countrycode="TR" language="turkish" codec="AAC"
+https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
+#EXTINF:0,Aspen Waite Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+http://listen-awaite.sharp-stream.com/aspenwaiteprem.mp3
+#EXTINF:0,Nhyira 104.5 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1
+#EXTINF:0,Agoo 96.9 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+https://agoofm-atunwadigital.streamguys1.com/agoofm
+#EXTINF:0,Bloomberg 99.1/105.7 HD2 country="United States" countrycode="US" language="english" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRDCAAC.aac
+#EXTINF:0,ST Endüstri Radyo country="Turkey" countrycode="TR" language="turkish" codec="MP3"
+https://endustriradyo.radyotvonline.net/endustriradyo
+#EXTINF:0,淮安经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/4587/64k.mp3
+#EXTINF:0,Bloomberg 960 country="United States" countrycode="US" language="english" codec="AAC"
+https://stream.revma.ihrhls.com/zc301
+#EXTINF:0,天津经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/15318227/64k.mp3
+#EXTINF:0,UgOnlineMedia - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+http://stream.zeno.fm/8t4dtkxfgkuuv
+#EXTINF:0,ATL FM 100.5MHz country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+https://atlfm1005.radioca.st/stream?type=http&nocache=231
+#EXTINF:0,Бизнес ФМ Нижний Новгород 107.8 FM country="Russia" countrycode="RU" language="russian" codec="AAC+"
+http://online-2.gkvr.ru:8000/bfm_nno_64.aac
+#EXTINF:0,TW Radio 88.9 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+https://a00.w3gradle.com/a21.mp3
+#EXTINF:0,Inform Me Radio country="Nigeria" countrycode="NG" language="english" codec="MP3"
+http://stream.zeno.fm/ta1fke6sz1zuv
+#EXTINF:0,厦门经济交通广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/1738/64k.m3u8
+#EXTINF:0,WXLW 950 "Freedom 95" Indianapolis， IN country="United States" countrycode="US" language="english" codec="AAC"
+http://ice24.securenetsystems.net/WFDM
+#EXTINF:0,Imagen (San Luis Potosí) - 103.1 FM - XHEPO-FM - GlobalMedia - San Luis Potosí， SL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://imagen.b-cdn.net/stream
+#EXTINF:0,江苏财经广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+http://lzlive.vojs.cn/caijing/92/live.m3u8?
+#EXTINF:0,辽宁经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/20019/64k.mp3
+#EXTINF:0,PAS FM Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+https://i.klikhost.com/8266/stream
+#EXTINF:0,云南经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="AAC"
+https://gbw.ynradio.cn/radio/jjgb.stream/playlist.m3u8
+#EXTINF:0,Kyebi Radio country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+https://stream.zenolive.com/ep91zyvc9zquv
+#EXTINF:0,邵阳经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/20500058/64k.m3u8
+#EXTINF:0,苏州交通经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/2806/64k.m3u8
+#EXTINF:0,青岛经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+http://video10.qtv.com.cn/zhibojjgb/manifest.m3u8
+#EXTINF:0,南京经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+http://hls.njgb.com/live_hls/6/playlist.m3u8
+#EXTINF:0,陕西经济广播·唐诗电台 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/1603/64k.mp3
+#EXTINF:0,太原经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/4018/64k.mp3
+#EXTINF:0,青海经济生活广播 FM90.3 country="China" countrycode="CN" language="chinese" codec="MP3"
+http://lhttp.qtfm.cn/live/5008/64k.mp3
+#EXTINF:0,福建经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/1732/64k.mp3
+#EXTINF:0,郑州经济生活广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/1221/64k.mp3
+#EXTINF:0,黄石经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/3964/64k.m3u8
+#EXTINF:0,邯郸经济文艺广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/4601/64k.m3u8
+#EXTINF:0,贵州经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://satellitepull.cnr.cn/live/wx32gzjjgb/playlist.m3u8
+#EXTINF:0,安徽经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
+#EXTINF:0,江西财经广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+http://live.ximalaya.com/radio-first-page-app/live/614/64.m3u8
+#EXTINF:0,扬州经济音乐广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/2805/64k.m3u8
+#EXTINF:0,秦皇岛旅游经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/20859/64k.m3u8
+#EXTINF:0,山东经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://satellitepull.cnr.cn/live/wxsdjjgb/playlist.m3u8
+#EXTINF:0,邢台经济生活广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+https://jwcdnqx.hebyun.com.cn/live/wkx/1500k/tzwj_video.m3u8
+#EXTINF:0,四川经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/4927/64k.mp3
+#EXTINF:0,大同经济文艺广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/20211689/64k.m3u8
+#EXTINF:0,长春经济广播U FM88.0 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/4850/64k.m3u8
+#EXTINF:0,珠海交通875·环保经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/1275/64k.m3u8
+#EXTINF:0,Business News Network Audio Channel country="Canada" countrycode="CA" language="english" codec="AAC+"
+http://18183.live.streamtheworld.com/TV_BNNAAC_SC
+#EXTINF:0,芜湖交通经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/5027/64k.mp3
+#EXTINF:0,阳泉经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://ls.qingting.fm/live/20211652/64k.m3u8
+#EXTINF:0,锦州经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+https://srs.beijihainews.com.cn/video/jjgb/index.m3u8
+#EXTINF:0,泸州对农经济生活广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/5021565/64k.mp3
+#EXTINF:0,长春经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/4850/64k.mp3
+#EXTINF:0,济南经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/1668/64k.mp3
+#EXTINF:0,河南经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="AAC"
+https://stream.hndt.com/live/jingji/playlist.m3u8
+#EXTINF:0,聊城经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/5022262/64k.mp3
+#EXTINF:0,衡阳交通经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/15318385/64k.mp3
+#EXTINF:0,潍坊经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/20839/64k.mp3
+#EXTINF:0,临沂经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/3994/64k.mp3
+#EXTINF:0,常州经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/2794/64k.mp3
+#EXTINF:0,河北经济广播（故事广播） country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+https://radio.pull.hebtv.com/live/hebjj.m3u8
+#EXTINF:0,盐城经济生活广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+https://lhttp.qtfm.cn/live/20326/64k.mp3
+#EXTINF:0,岳阳经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/5022391/64k.mp3
+#EXTINF:0,新余经济交通广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/20093/64k.mp3

@@ -18,7 +18,7 @@
 | 账号 | 纯本地（IndexedDB + 本机文件），**不连 br-api 账号/目录服务** |
 | 隔离 | 独立 bundle id `com.radioworkshop.app`、独立 App、独立 git 仓库 |
 
-> 法律说明：定位从「平台聚合分发」转为「用户自建工具」，策展权归用户，从根本上降低 TuneIn 式著作权风险。付费层（电台信息数据服务）后续以 StoreKit IAP 接入，届时需走 App Store 订阅/买断合规。
+> 法律说明：定位从「平台聚合分发」转为「用户自建工具」，策展权归用户，从根本上降低 TuneIn 式著作权风险。App 内唯一付费点是实时英文字幕高级功能（StoreKit IAP）；电台数据仍在官网卖，用户自行导入，详见 `docs/BUSINESS-LEGAL.md`。
 
 ## 技术形态
 
@@ -58,8 +58,9 @@ scripts/
   sync-ios-shell.sh     从 radio-pwa 拷贝并裁剪 iOS 壳（一次性）
 ```
 
-## 商业模型（后续）
+## 商业模型
 
-- App 本身免费。
-- 付费：「电台信息数据服务」（台名/台标/国家/EPG/描述等元数据包），走 **StoreKit IAP**（iOS 端不可外部支付）。
-- 当前阶段：免费工具（手填/M3U/体检/播放）先跑通上架，付费层后补。
+- App 本身免费：手填 / M3U 导入 / 流体检 / 本地库 / 播放。
+- App 内唯一 IAP：「实时英文字幕」高级功能（¥12/月自动续订 + 1 小时免费体验 + 恢复购买）。
+- **首次提交审核的包不含 IAP**：`www/rw-config.js` 的 `subtitlePremium=false` 且原生 `IAPBridge.featureEnabled=false`，字幕卡片/CC/购买入口全部不出现；上架后再两处同改打开（步骤见 `docs/SUBTITLE-PACK.md` §零）。
+- 官网 `radiolist.ccbreeze.cloud` 卖电台数据包与字幕激活码；激活码仅用于网页版 / 安卓版，iOS 版字幕暂未开放（IAP 后续版本上线）。

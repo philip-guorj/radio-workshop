@@ -1,0 +1,314 @@
+#EXTM3U
+# PACK: 瑞典电台包
+#EXTINF:0,Sveriges Radio P2 flac country="Sweden" countrycode="SE" language="swedish" codec="OGG"
+https://edge1.sr.se/p2-flac
+#EXTINF:0,NRJ Sweden country="Sweden" countrycode="SE" language="Swedish" codec="MP3"
+http://tx-bauerse.sharp-stream.com/http_live.php?i=nrj_instreamtest_se_mp3
+#EXTINF:0,Sveriges Radio - P2 Klassiskt country="Sweden" countrycode="SE" codec="AAC"
+https://live1.sr.se/p2-aac-320
+#EXTINF:0,Sveriges Radio - P3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p3-mp3-96
+#EXTINF:0,Sveriges Radio P4 Stockholm country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://edge1.sr.se/p4sth-aac-320
+#EXTINF:0,ZERGAN RADYO  (47an) country="Sweden" countrycode="SE" language="kurdi,kurdish,turkçe" codec="AAC+"
+https://sslyayin.netyayin.net/radyozergan/;
+#EXTINF:0,Rock country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/rock/radio.mp3
+#EXTINF:0,Back to the 80s country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/back_to_the_80s/radio.mp3
+#EXTINF:0,24/7 Cotinuous Music country="Sweden" countrycode="SE" codec="AAC"
+https://securestream.cuelightsmedia.com.au/listen/247_continuous_music/radio.mp3
+#EXTINF:0,Country Rocks Radio country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+http://stream.dbmedia.se/crr96
+#EXTINF:0,Stockholm Närradio FM 101.1 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://live.narradio.se:8030/;stream.mp3
+#EXTINF:0,The ERICADE Radio Network country="Sweden" countrycode="SE" codec="MP3"
+https://radio.ericade.net/sc/stream/1/
+#EXTINF:0,Blues country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/blues/radio.mp3
+#EXTINF:0,House country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/house/radio.mp3
+#EXTINF:0,P4 Värmland country="Sweden" countrycode="SE" codec="AAC"
+https://live1.sr.se/p4vrml-aac-320
+#EXTINF:0,Stocholm Närradio FM 95.3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://live.narradio.se:8020/;stream.mp3
+#EXTINF:0,SR P4 Malmöhus country="Sweden" countrycode="SE" codec="MP3"
+https://live1.sr.se/p4malm-mp3-96
+#EXTINF:0,Borås Närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://lyssna.fnf.nu:8080/radioboras.mp3
+#EXTINF:0,Svensk Folkmusik - AkkA radio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://mediaserv38.live-streams.nl:8107/stream
+#EXTINF:0,SR P2 country="Sweden" countrycode="SE" codec="OGG"
+https://live1.sr.se/p2-flac
+#EXTINF:0,Polushon country="Sweden" countrycode="SE" codec="MP3"
+https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream
+#EXTINF:0,SDX synthetic experience - EBM， Synth and Industrial country="Sweden" countrycode="SE" codec="MP3"
+http://radio.dawnshadow.se:8000/stream
+#EXTINF:0,Oldies FM country="Sweden" countrycode="SE" codec="MP3"
+https://stream3.themediasite.co.uk:8030/
+#EXTINF:0,Guldkanalen (80-tal) country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+https://stream.dbmedia.se/gk80tal96
+#EXTINF:0,Radio Nostalgi country="Sweden" countrycode="SE" codec="AAC+"
+https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
+#EXTINF:0,Pirate Rock  Västkustens bästa rock country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://stream.piraterock.se:8101/webradio
+#EXTINF:0,Guldkanalen Malmö/Lund country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+http://stream.dbmedia.se/gk96
+#EXTINF:0,Radio Faceit FM country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://stream.zeno.fm/c6ufpty9w1ctv
+#EXTINF:0,Stockholm Närradio FM 88.0 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://live.narradio.se:8010/;stream.mp3
+#EXTINF:0,Northern Metal Radio Extreme country="Sweden" countrycode="SE" codec="MP3"
+https://s2.free-shoutcast.com/stream/18092
+#EXTINF:0,Best of ericade.radio country="Sweden" countrycode="SE" codec="MP3"
+https://radio.ericade.net/sc/stream/2/
+#EXTINF:0,Dansbandskanalen.se* country="Sweden" countrycode="SE" codec="MP3"
+https://stream.dbmedia.se/dbkMP3
+#EXTINF:0,Radio Treby country="Sweden" countrycode="SE" codec="MP3"
+http://streaming.943.se/treby878
+#EXTINF:0,Radio Rivendell country="Sweden" countrycode="SE" codec="OGG"
+https://play.radiorivendell.com/radio/8000/radio.ogg
+#EXTINF:0,Wolf FM country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://sstream.ueteknik.se/listen/wolffm/radio.mp3
+#EXTINF:0,Radio45 (Dalsland Sweden) country="Sweden" countrycode="SE" codec="AAC+"
+https://streaming.943.se/radio45
+#EXTINF:0,Radio Nostalgi SE country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
+#EXTINF:0,Tjenamors Radio! country="Sweden" countrycode="SE" language="english,swedish" codec="MP3"
+https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3
+#EXTINF:0,P4 Västernorrland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p4vnrl-mp3-96
+#EXTINF:0,Pop Radio Stockholm country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+http://master.shoutcast.com:8000/popradio-stockholm
+#EXTINF:0,Northern Metal Radio country="Sweden" countrycode="SE" codec="MP3"
+https://dc5.serverse.com/proxy/lvzgnvcj/stream
+#EXTINF:0,Radio Haninge country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://213.115.49.175:1157/;
+#EXTINF:0,Sveiges Radio - P4 Kristianstad country="Sweden" countrycode="SE" codec="MP3"
+https://live1.sr.se/p4krist-mp3-96
+#EXTINF:0,NRJ country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://live-bauerse-fm.sharp-stream.com/nrj_instreamtest_se_mp3
+#EXTINF:0,All Watching Eye - Focus country="Sweden" countrycode="SE" language="english" codec="MP3"
+http://icy.aweradio.app/listen/focus
+#EXTINF:0,Auralis Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://auralis-radio.com/radio.mp3
+#EXTINF:0,Banjalučki Sevdah Radio Šeherčani country="Sweden" countrycode="SE" language="bosnian" codec="MP3"
+https://stream-172.zeno.fm/wazhcyi9ak5vv?zs=tApDLixiTGuqRhXqTfctZQ&1709234440014
+#EXTINF:0,Sveriges Radio P4 Dalarna country="Sweden" countrycode="SE" codec="AAC"
+https://live1.sr.se/p4dala-aac-320
+#EXTINF:0,Höganäs Närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://deb.patrikmalmgrenrask.se:10443/
+#EXTINF:0,Sveriges Radion P4 Östergötland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p4ostg-mp3-96
+#EXTINF:0,Radio 94，3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://stream.radio943.se/stream
+#EXTINF:0,Guldkanalen Helsingborg country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+http://stream.dbmedia.se/gkhbg96
+#EXTINF:0,Rocket FM Rock Home of Stockholm country="Sweden" countrycode="SE" codec="MP3"
+http://stream.thsradio.se:8000/rocket_hi.mp3
+#EXTINF:0,SLAY Radio [aac] country="Sweden" countrycode="SE" language="english" codec="AAC+"
+http://relay1.slayradio.org:8300/
+#EXTINF:0,Sveriges Radio - P4 Blekinge country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p4blek-mp3-96
+#EXTINF:0,Kpop country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/kpop/radio.mp3
+#EXTINF:0,Classical country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/classical/radio.mp3
+#EXTINF:0,Metal Mayhem country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/metal_mayhem/radio.mp3
+#EXTINF:0,Radio Båstad country="Sweden" countrycode="SE" codec="MP3"
+https://audio-edge-hy4wy.blr.d.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
+#EXTINF:0,Radio Orinoco country="Sweden" countrycode="SE" language="spanish" codec="AAC"
+https://icecast.radio-orinoco.com/orinoco
+#EXTINF:0,VIBE Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://streamer.radio.co/s0c62f7351/listen
+#EXTINF:0,Vinylgodis country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://fwd.autopo.st/runedervall
+#EXTINF:0,Redback Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://redback.mywire.org/stream.mp3
+#EXTINF:0,Sveriges Radio P4 Malmöhus country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/p4malm-aac-32
+#EXTINF:0,Sveriges Radio P4 Uppland country="Sweden" countrycode="SE" codec="AAC"
+https://live1.sr.se/p4uppl-aac-320
+#EXTINF:0,Tyresöradion country="Sweden" countrycode="SE" codec="MP3"
+https://s5.radio.co/s8ace52d32/listen
+#EXTINF:0,Sveriges Radio - P4 Sjuhärad country="Sweden" countrycode="SE" language="sv,swedish" codec="MP3"
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
+#EXTINF:0,Sveriges Kristna Radio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://s2.radio.co/sfbf5f5b85/listen
+#EXTINF:0,Guldkanalen (90-tal) country="Sweden" countrycode="SE" codec="AAC+"
+https://stream.dbmedia.se/gk90tal96
+#EXTINF:0,Retro FM Sverige country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+https://stream.rcs.revma.com/25knctp5vepwv
+#EXTINF:0,Sveriges Radio - P3 Din gata country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/dingata-aac-320
+#EXTINF:0,Magic Radio country="Sweden" countrycode="SE" codec="MP3"
+http://stream.magicradio.se/magic
+#EXTINF:0,All Watching Eye — Chill country="Sweden" countrycode="SE" codec="MP3"
+http://icy.aweradio.app/listen/chill
+#EXTINF:0,Sauna Radio country="Sweden" countrycode="SE" language="english,swedish" codec="MP3"
+https://stream.saunaradio.com/live
+#EXTINF:0,Pop & Rock country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://62.101.46.15:8000/poporock
+#EXTINF:0,SlayRadio country="Sweden" countrycode="SE" codec="MP3"
+http://relay1.slayradio.org:8000/
+#EXTINF:0,Himlen TV7 country="Sweden" countrycode="SE" language="english,swedish" hls="1" codec="AAC"
+http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
+#EXTINF:0,Guldkanalen 60-tal country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+https://stream.dbmedia.se/gk60tal96
+#EXTINF:0,BANANRADION country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+https://lyssna.bananradion.se/listen/bananradion/128aac
+#EXTINF:0,Radio 163 country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/radio_163/radio.mp3
+#EXTINF:0,MRS 90.5 Stockholm country="Sweden" countrycode="SE" language="english" codec="MP3"
+http://radiostreamone.mine.nu/MRS9050one
+#EXTINF:0,Hello Africa country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/hello_africa/radio.mp3
+#EXTINF:0,Radio 789 country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/radio_789/radio.mp3
+#EXTINF:0,EDM country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml2.prostream.se/listen/edm_/radio.mp3
+#EXTINF:0,American Truckers country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/american_truckers/radio.mp3
+#EXTINF:0,Swedish Truckers country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/swedish_truckers/radio.mp3
+#EXTINF:0,PopBurst country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/popburst/radio.mp3
+#EXTINF:0,Latin country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/latin/radio.mp3
+#EXTINF:0,Ivory Echoes country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml1.prostream.se/listen/ivory_echoes/radio.mp3
+#EXTINF:0,Mad Mix Main country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/mad_mix_main/radio.mp3
+#EXTINF:0,Bollywood Bangers country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/bollywood_bangers/radio.mp3
+#EXTINF:0,Reggae country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/reggae/radio.mp3
+#EXTINF:0,Party 247 country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml2.prostream.se/listen/party_247/radio.mp3
+#EXTINF:0,Radio Skövde country="Sweden" countrycode="SE" language="swedish" hls="1" codec="AAC"
+http://video.webbplay.se:1935/liveradio/narradio/playlist.m3u8
+#EXTINF:0,Sveriges Radio P4 Halland country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/p4hall-aac-128
+#EXTINF:0,P4 Västmanland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p4vstm-mp3-96
+#EXTINF:0,The ModStation - Amiga ProTracker Modules country="Sweden" countrycode="SE" codec="MP3"
+https://broadcast.sonologic.net/modstation.mp3
+#EXTINF:0,SVT P1 192kps country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://live1.sr.se/p1-mp3-96
+#EXTINF:0,Radio Gold Sweden country="Sweden" countrycode="SE" codec="AAC+"
+https://streaming.943.se/radiogold
+#EXTINF:0,Hackerspace radio country="Sweden" countrycode="SE" codec="OGG"
+https://broadcast.sonologic.net/signal.ogg
+#EXTINF:0,Narradion Boden country="Sweden" countrycode="SE" language="swedish" codec="OGG"
+http://radio.bodensradio.se:8000/stream.ogg
+#EXTINF:0,Sveriges Radio - P2 Språk och musik country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/p2sm-aac-320
+#EXTINF:0,Retreat Radio country="Sweden" countrycode="SE" codec="MP3"
+http://retreatradio.out.airtime.pro:8000/retreatradio_b
+#EXTINF:0,Radio Sotenäs country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://sc3.radiosotenas.se:8500/
+#EXTINF:0,FUN RADIO 95，3 Sweden country="Sweden" countrycode="SE" codec="MP3"
+http://stream.funradio.se:81/live192
+#EXTINF:0,Puls FM Borås country="Sweden" countrycode="SE" codec="MP3"
+http://stream.pulsfm.se:8908/stream
+#EXTINF:0,Radio Gbg Sevdah country="Sweden" countrycode="SE" language="bosnian,macedonian" codec="MP3"
+https://stream.radiogbg.se:8050/relay4
+#EXTINF:0,Sveriges Radio - Ekot sänder direkt country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/ekotdirekt-aac-320
+#EXTINF:0,Radio Laholm country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://stream.zeno.fm/tf8vczzxrg0uv
+#EXTINF:0,Stockholm FM 101，1 Sweden country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://radiostreamtwo.mine.nu/18020
+#EXTINF:0,Lite FM 101.1 country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+http://live.litefm.se:8000/stream_mp3
+#EXTINF:0,Hitzfm 97，8 Sommenbygd country="Sweden" countrycode="SE" codec="MP3"
+https://s2.stationplaylist.com:7098/listen.mp3
+#EXTINF:0,Spinning Seal FM country="Sweden" countrycode="SE" codec="MP3"
+https://stream.zeno.fm/9q3ez3k3fchvv
+#EXTINF:0,Sveriges Radio - P6 country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+https://live1.sr.se/p6-aac-320
+#EXTINF:0,Punk Classics country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/punk_classics/radio.mp3
+#EXTINF:0,Melancholy country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/melancholy/radio.mp3
+#EXTINF:0,Relax & Meditation country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml1.prostream.se/listen/relax_meditation/radio.mp3
+#EXTINF:0,Mad Mix Beats country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/mad_mix_beats/radio.mp3
+#EXTINF:0,Workout country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/workout/radio.mp3
+#EXTINF:0,Aftab country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml1.prostream.se/listen/aftab/radio.mp3
+#EXTINF:0,Radio 567 country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/radio_567/radio.mp3
+#EXTINF:0,90s Rewind country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/90s_rewind/radio.mp3
+#EXTINF:0,Stars on 45 country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/stars_on_45/radio.mp3
+#EXTINF:0,Gen X country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/gen_x/radio.mp3
+#EXTINF:0,Mad Mix Curated country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/mad_mix_curated/radio.mp3
+#EXTINF:0,Epic Soundtracks Only country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/epic_soundtracks_only/radio.mp3
+#EXTINF:0,Country country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/country/radio.mp3
+#EXTINF:0,Urban Flow country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/urban_flow/radio.mp3
+#EXTINF:0,Faith Beats Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/faith_beats_radio/radio.mp3
+#EXTINF:0,Alt Edge Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/alt_edge_radio/radio.mp3
+#EXTINF:0,Harmony Frequencies country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml2.prostream.se/listen/harmony_frequencies_radio/radio.mp3
+#EXTINF:0,Groove Revival Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml2.prostream.se/listen/groove_revival_radio/radio.mp3
+#EXTINF:0,Midnight Silk Eros country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/midnight_silk_eros/radio.mp3
+#EXTINF:0,Decades country="Sweden" countrycode="SE" language="English" codec="MP3"
+https://mml1.prostream.se/listen/decades/radio.mp3
+#EXTINF:0,Helsinborgs närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://deb.patrikmalmgrenrask.se:8010/
+#EXTINF:0,Göteborgs Närradio 103.1 MHz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://lyssna.fnf.nu:8080/gnf103.mp3
+#EXTINF:0,Radio Nacka country="Sweden" countrycode="SE" codec="MP3"
+http://radiostreamone.mine.nu/9990MHz
+#EXTINF:0,Göteborgs Närradio 94.9 Mhz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://lyssna.fnf.nu:8080/gnf094.mp3
+#EXTINF:0,P4 Jämtland country="Sweden" countrycode="SE" codec="AAC"
+https://live1.sr.se/p4jmtl-aac-320
+#EXTINF:0,REPLAY NEWS - Svenska country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://replaynewsse.ice.infomaniak.ch/replaynewsse-128.mp3
+#EXTINF:0,Göteborgs Närradio 102.6 MHz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://lyssna.fnf.nu:8080/gnf102.mp3
+#EXTINF:0,Radio bubb.la country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+http://live.radio.bubb.la/stream.mp3
+#EXTINF:0,Sveriges Radio - P4 Väst country="Sweden" countrycode="SE" codec="MP3"
+https://live1.sr.se/p4vast-mp3-96
+#EXTINF:0,Roxette country="Sweden" countrycode="SE" language="english" codec="AAC"
+https://stream.pcradio.ru/Roxette-hi
+#EXTINF:0,Pain country="Sweden" countrycode="SE" language="english" codec="AAC"
+https://stream.pcradio.ru/Pain-hi
+#EXTINF:0,Linköpings närradio country="Sweden" countrycode="SE" codec="MP3"
+https://stream.linkopingsnarradio.se:8005/radioprogram
+#EXTINF:0,WLAF Radio country="Sweden" countrycode="SE" codec="MP3"
+https://azura.sparknewmedia.com/listen/wlaf/radio.aac
+#EXTINF:0,Radio Solidarité country="Sweden" countrycode="SE" codec="MP3"
+http://ecmanager6.pro-fhi.net:1380/stream
+#EXTINF:0,BozRadio country="Sweden" countrycode="SE" language="english" codec="MP3"
+http://streaming.live365.com/a80252
+#EXTINF:0,RadioGodis country="Sweden" countrycode="SE" codec="MP3"
+http://radiogodis.org:8004/
+#EXTINF:0,Radio Svea country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://mml2.prostream.se/listen/radio_svea/radio.mp3
+#EXTINF:0,Swarm Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://stream.zeno.fm/d6ozvqgvrvktv
+#EXTINF:0,P1 country="Sweden" countrycode="SE"
+https://edge2.sr.se/p1-mp3-96
+#EXTINF:0,Guldkanalen 70-tal country="Sweden" countrycode="SE"
+http://stream.dbmedia.se/gk70talMP3
+#EXTINF:0,Guldkanalen country="Sweden" countrycode="SE"
+https://stream.dbmedia.se/gkMP3
+#EXTINF:0,Pop och Rock - 128 kbit/s country="Sweden" countrycode="SE"
+http://stream.ueteknik.se:8000/stream/10/

@@ -1,0 +1,70 @@
+#EXTM3U
+# PACK: 北马其顿电台包
+#EXTINF:0,=KECO=70s ROCK country="North Macedonia" countrycode="MK" language="english" codec="MP3"
+http://jfm1.hostingradio.ru:14536/rock70.mp3
+#EXTINF:0,Jazz FM country="North Macedonia" countrycode="MK" codec="MP3"
+https://radio.jazzfm.mk/listen/jazzfm/live
+#EXTINF:0,Stil Radio Live Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="AAC+"
+https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/1
+#EXTINF:0,Sky Radio 102.5 FM Macedonia (MP3 128 kbps) country="North Macedonia" countrycode="MK" codec="AAC+"
+http://s1.skyradio.com.mk:8002/
+#EXTINF:0,Sky Radio Hits Skopje， Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://s1.skyradio.com.mk/hits.mp3
+#EXTINF:0,Kanal 103 country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+http://radiostream.neotel.mk/kanal103
+#EXTINF:0,Time FM Gevgelija country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://s2.free-shoutcast.com/stream/18058
+#EXTINF:0,Antenna 5 Macedonia country="North Macedonia" countrycode="MK" codec="MP3"
+http://antenna5stream.neotel.mk:8000/live128
+#EXTINF:0,Star Folk Radio - Skopje， Macedonia country="North Macedonia" countrycode="MK" language="Macedonian, Spanish" codec="MP3"
+http://161.97.114.58:8010/radio.mp3
+#EXTINF:0,Just Music Radio country="North Macedonia" countrycode="MK" language="english,macedonian" codec="MP3"
+https://radiostream.neotel.mk/justmusicradio
+#EXTINF:0,Sky Radio 102.5 Skopje， Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://s1.skyradio.com.mk/;*.mp3
+#EXTINF:0,Radio Bubamara 105.2 Skopje， Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="AAC+"
+https://stream.bubamara.com.mk/live
+#EXTINF:0,Radio Kanal 77 Skopje， Macedonia country="North Macedonia" countrycode="MK" codec="MP3"
+https://radiocnd.mms.mk/proxy/offnet/stream
+#EXTINF:0,RFM 91.3 - North Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+http://213.133.109.18:10004/stream
+#EXTINF:0,Radio Fortuna 96.8 Skopje， Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://radiofortuna.ipradio.mk/;*.mp3%22
+#EXTINF:0,Antenna 5 country="North Macedonia" countrycode="MK" codec="MP3"
+https://fms.off.net.mk:8000/antenna5.stream
+#EXTINF:0,Metropolis Radio Network country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://eu4.fastcast4u.com/proxy/metradio?mp=/1
+#EXTINF:0,Urban FM 90.8 Skopje country="North Macedonia" countrycode="MK" codec="MP3"
+https://securestreams4.autopo.st:1668/stream
+#EXTINF:0,Retro Sky Radio 102.5 FM Macedonia (MP3 128 kbps) country="North Macedonia" countrycode="MK" codec="MP3"
+https://s1.skyradio.com.mk/retro.mp3
+#EXTINF:0,Radio VMRO 1 country="North Macedonia" countrycode="MK" codec="MP3"
+https://radiovmro.radioca.st/;*.mp3
+#EXTINF:0,Radio Meff country="North Macedonia" countrycode="MK" codec="MP3"
+https://s32.myradiostream.com:16040/;?type=http&nocache=1688299470?0.591044522318551
+#EXTINF:0,Bum Kumanovo country="North Macedonia" countrycode="MK" codec="MP3"
+http://iandonov.radioca.st/;stream/1
+#EXTINF:0,Канал 77 Радио Мрежа country="North Macedonia" countrycode="MK" codec="MP3"
+https://radiocnd.mms.mk/proxy/player/stream
+#EXTINF:0,Super Radio - Skopje， Macedonia country="North Macedonia" countrycode="MK" language="Macedonian, Spanish" codec="MP3"
+http://161.97.114.58:8020/radio.mp3
+#EXTINF:0,Lider FM 107，4 country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://liderfm.ipradio.mk/
+#EXTINF:0,Life Radio 89.1 Macedonia country="North Macedonia" countrycode="MK" codec="MP3"
+http://liferadio.ddns.net:8000/;
+#EXTINF:0,Makedonsko Radio 1 - Radio Skopje country="North Macedonia" countrycode="MK" language="macedonian" hls="1" codec="AAC"
+https://vod-c57.interspace.com/channel_abr/47/playlist.m3u8
+#EXTINF:0,Radio Maria Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+http://dreamsiteradiocp.com:8118/stream
+#EXTINF:0,Radio Bravo Smooth Jazz Mix Radio country="North Macedonia" countrycode="MK" codec="MP3"
+http://server.webnetradio.net:5490/stream?
+#EXTINF:0,radio 22 country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+https://radio.server14.kariha.net:8008/
+#EXTINF:0,RadioBar country="North Macedonia" countrycode="MK" codec="MP3"
+https://visual.shoutca.st:8122/stream
+#EXTINF:0,Експрес Радио 101.1 Струмица， Македонија country="North Macedonia" countrycode="MK" codec="MP3"
+http://ekspresradio.dyndns.org:8000/
+#EXTINF:0,Radio Star Music country="North Macedonia" countrycode="MK" codec="AAC"
+http://quincy.torontocast.com:3400/stream
+#EXTINF:0,Radio Fortuna country="North Macedonia" countrycode="MK"
+https://radiofortuna.ipradio.mk/stream

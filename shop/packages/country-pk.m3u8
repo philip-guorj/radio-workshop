@@ -1,0 +1,86 @@
+#EXTM3U
+# PACK: 巴基斯坦电台包
+#EXTINF:0,City FM 89 Islamabad country="Pakistan" countrycode="PK" language="english,urdu" codec="AAC"
+https://radio.cityfm89.com/stream
+#EXTINF:0,Samaa FM 107.4 country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://samaakhi107-itelservices.radioca.st/stream
+#EXTINF:0,FM 100 Pakistan Jhelum country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+http://162.244.80.118:4900/stream.mp3
+#EXTINF:0,Radio Pakistan Multan country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
+#EXTINF:0,Radio Pak Filmi country="Pakistan" countrycode="PK" language="punjabi,urdu" codec="MP3"
+http://s17.ssl-stream.com:8214/stream
+#EXTINF:0,Hot FM 105 country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+http://172.93.237.106:8000/listen.mp3
+#EXTINF:0,FM 101 Khairpur country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8054/stream
+#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+http://stream.zeno.fm/bahhkuge5zhvv
+#EXTINF:0,Hum FM 106.2 country="Pakistan" countrycode="PK" language="english,urdu" codec="MP3"
+https://server.mediacast4u.stream/8002/stream
+#EXTINF:0,Radio Pakistan Islamabad country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:7003/stream
+#EXTINF:0,Hot fm Nawabshah country="Pakistan" countrycode="PK" codec="MP3"
+https://stream.zeno.fm/t961q1d0vp6vv/
+#EXTINF:0,Radio Pakistan World Service country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:7005/stream
+#EXTINF:0,fm country="Pakistan" countrycode="PK" codec="MP3"
+http://canada1.reliastream.com:8191/stream
+#EXTINF:0,FM 100 Pakistan country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+http://162.244.80.118:4900/;stream.mp3
+#EXTINF:0,Radio Pakistan Hyderabad MW 1008 KHz country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8042/stream
+#EXTINF:0,Radio Pakistan Peshawar MW country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8072/relay
+#EXTINF:0,FM 93 Lahore country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8088/stream
+#EXTINF:0,FM 100 Pakistan Karachi country="Pakistan" countrycode="PK" language="english,sindhi,urdu" codec="MP3"
+http://162.244.80.118:3024/stream.mp3?ver=349829
+#EXTINF:0,FM 93 Rawalpindi country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8036/relay
+#EXTINF:0,FM 101 Karachi country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8048/stream
+#EXTINF:0,FM 101 Larkana country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8050/stream
+#EXTINF:0,Love-Islam-Radio country="Pakistan" countrycode="PK" language="arabic,urdu" codec="MP3"
+https://stream-52.zeno.fm/f9h69cgbu68uv
+#EXTINF:0,FM 93 Faisalabad country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8022/relay
+#EXTINF:0,FM 93 Mianwali country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8028/relay
+#EXTINF:0,HOT FM Karachi country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+http://172.93.237.106:8000/
+#EXTINF:0,fm.92 country="Pakistan" countrycode="PK" codec="AAC+"
+http://s33.myradiostream.com:13872/listen.m4a
+#EXTINF:0,Universal Health Radio (اردو) country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://radio.universalhealthradio.org/uhr-ur.mp3
+#EXTINF:0,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+#EXTINF:0,live country="Pakistan" countrycode="PK" codec="MP3"
+http://live.mp3quran.net:9752/
+#EXTINF:0,FM 93 Karachi country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:7022/stream
+#EXTINF:0,FM 93 Multan country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8032/stream
+#EXTINF:0,FM 101 Mithi country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8052/stream
+#EXTINF:0,Papa John's Pizza Pakistan country="Pakistan" countrycode="PK" language="english,hindi,sindhi,spanish,tamil,urdu" codec="MP3"
+http://162.252.85.85:7086/
+#EXTINF:0,Radio Pakistan Quetta MW country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8060/relay
+#EXTINF:0,Mera FM 107.4 Lahore country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+https://samaalhr107-itelservices.radioca.st/stream
+#EXTINF:0,101peshawar country="Pakistan" countrycode="PK" language="pashto /urdu" codec="MP3"
+https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
+#EXTINF:0,Radio Mirpur country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
+#EXTINF:0,FM 93 Chitral country="Pakistan" countrycode="PK" codec="MP3"
+https://whmsonic.radio.gov.pk:8066/relay
+#EXTINF:0,Aladin Radio Network country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+https://cc.vmakerhost.com/proxy/magic?mp=/live
+#EXTINF:0,Shopen Anime Radio country="Pakistan" countrycode="PK" codec="AAC"
+https://s97.radiolize.com:8040/radio.mp3
+#EXTINF:0,Radio FM100 Pakistan country="Pakistan" countrycode="PK"
+http://162.244.80.118:4900/stream/1/
+#EXTINF:0,FM100 Islamabad country="Pakistan" countrycode="PK"
+http://162.244.80.118:4900/stream/

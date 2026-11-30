@@ -1,0 +1,146 @@
+#EXTM3U
+# PACK: 日本电台包
+#EXTINF:0,Shonan Beach FM 78.9 country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
+#EXTINF:0,NHKワールド・ラジオ日本 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC+"
+https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
+#EXTINF:0,Japan Hits - asia DREAM radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://quincy.torontocast.com:2020/stream.mp3
+#EXTINF:0,J-Pop Sakura (asia DREAM radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://quincy.torontocast.com:2070/stream.mp3
+#EXTINF:0,BOX : Japan City Pop - 日本のシティポップ country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+https://play.streamafrica.net/japancitypop
+#EXTINF:0,ALR Jazz Radio country="Japan" countrycode="JP" codec="AAC+"
+http://195.154.79.204:8638/stream
+#EXTINF:0,Jazz Sakura (asia dream radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:0,FM Kahoku 78.7 (FMかほく， JOZZ5AM-FM， 78.7 MHz， Kahoku City， Ishikawa) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://radio.kahoku.net:8000/;
+#EXTINF:0,AshiyaRadio〜アシヤ・ラヂヲ〜 country="Japan" countrycode="JP" language="japanese" codec="AAC"
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:0,Gensokyo Radio country="Japan" countrycode="JP" language="english" codec="MP3"
+https://stream.gensokyoradio.net/3
+#EXTINF:0,stereo anime country="Japan" countrycode="JP" language="english,japanese,spanish" codec="MP3"
+https://radio.stereoanime.com/listen/stereoanime/128
+#EXTINF:0,J-Club Club Bandstand country="Japan" countrycode="JP" language="english" codec="MP3"
+https://cast1.torontocast.com:2060/;.mp3
+#EXTINF:0,Chifuru! country="Japan" countrycode="JP" language="japanese" codec="OGG"
+https://157.254.194.202/stream/nanahira@256
+#EXTINF:0,Neko-Network Radio: Anime/Japanese country="Japan" countrycode="JP" codec="MP3"
+http://listen.nekonetwork.moe:8400/anime.mp3
+#EXTINF:0,J1 HITS country="Japan" countrycode="JP" codec="MP3"
+https://jenny.torontocast.com:2000/stream/J1HITS?_=184325
+#EXTINF:0,Vaporwave country="Japan" countrycode="JP" language="vaporwave" codec="OGG"
+http://radio.plaza.one/ogg
+#EXTINF:0,REPLAY NEWS - 日本語 5分ごとのニュースラジオ country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
+#EXTINF:0,Gotanno FM 89.2 country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://radio.gotanno.love/;
+#EXTINF:0,R/a/dio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://relay0.r-a-d.io/main.mp3
+#EXTINF:0,Kawaii Anime Radio country="Japan" countrycode="JP" codec="AAC+"
+http://158.69.227.214:8137/stream
+#EXTINF:0,J-Pop Powerplay country="Japan" countrycode="JP" codec="MP3"
+https://kathy.torontocast.com:3560/;
+#EXTINF:0,Retro PC GAME MUSIC Streaming Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://gyusyabu.ddo.jp:8000/
+#EXTINF:0,Miku Radio country="Japan" countrycode="JP" codec="AAC"
+https://miku.fm/listen/miku/mp3-128
+#EXTINF:0,AFN GO TOKYO country="Japan" countrycode="JP" language="english" codec="MP3"
+http://22963.live.streamtheworld.com/AFNP_TKO_SC
+#EXTINF:0,NHK WORLD RADIO 11 country="Japan" countrycode="JP" hls="1" codec="AAC"
+https://master.nhkworld.jp/nhkworld-radio/playlist/gs2/live.m3u8
+#EXTINF:0,大富ラジオ country="Japan" countrycode="JP" language="chinese" codec="MP3"
+https://stream.zeno.fm/oaxp6mswcqltv
+#EXTINF:0,Listen.moe J-Pop (MP3) country="Japan" countrycode="JP" codec="MP3"
+https://listen.moe/fallback
+#EXTINF:0,J-Rock Powerplay(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3340/;?shoutcast
+#EXTINF:0,Moon Mission Recordings， Tokyo Deep and Electronic country="Japan" countrycode="JP" codec="MP3"
+https://uk5.internet-radio.com/proxy/mmr?mp=/stream;
+#EXTINF:0,Ottava country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://ottava2.out.airtime.pro:8000/ottava2_a
+#EXTINF:0,NHK WORLD RADIO 12 country="Japan" countrycode="JP" hls="1" codec="AAC"
+https://master.nhkworld.jp/nhkworld-radio/playlist/kai/live.m3u8
+#EXTINF:0,A Radio for ACG & others country="Japan" countrycode="JP" codec="AAC"
+https://hkradio.myaddr.io/listen/new_radio/radio.mp3
+#EXTINF:0,J1 Gold (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://jenny.torontocast.com:8062/
+#EXTINF:0,NHK WORLD RADIO 5 country="Japan" countrycode="JP" codec="MP3"
+http://shoutcast.wrn.org:8025/nhk41right
+#EXTINF:0,Súper Tokio Radio country="Japan" countrycode="JP" codec="MP3"
+https://streamer.radio.co/s83eb8ff39/listen
+#EXTINF:0,JPHiP Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://radio.jphip.com:8800/
+#EXTINF:0,RadiCro country="Japan" countrycode="JP" codec="MP3"
+https://radicrojapan.out.airtime.pro/radicrojapan_b
+#EXTINF:0,yamanakako from Fuji Iyashinomori Woodland Study Center， The University of Tokyo Forests (Yamanakako， Yamanashi) country="Japan" countrycode="JP" codec="MP3"
+http://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3
+#EXTINF:0,MILCpod country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+https://radio.milradio.info:9000/milcpod.m3u8
+#EXTINF:0,Animenfo country="Japan" countrycode="JP" codec="MP3"
+https://stream.zenolive.com/xwa8ckz7mzzuv.aac
+#EXTINF:0,J-Pop Christmas country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://cast3.torontocast.com:1170/;
+#EXTINF:0,Retro PC Game Music Streaming Radio for Gyusyabu country="Japan" countrycode="JP" codec="MP3"
+http://gyusyabu.ddo.jp:8000/;stream.mp3
+#EXTINF:0,JPopsuki Radio country="Japan" countrycode="JP" codec="MP3"
+http://65.21.170.149:8000/stream
+#EXTINF:0,NHK WORLD RADIO 3 country="Japan" countrycode="JP" codec="MP3"
+http://shoutcast.wrn.org:8025/nhk41left
+#EXTINF:0,Chiafuru country="Japan" countrycode="JP" codec="OGG"
+https://chiafuru.fun/stream/nanahira-releases@128
+#EXTINF:0,VRC放送局 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+https://vrc.gate.vrtv.jp/live?p=g&u=d
+#EXTINF:0,Nightwave Plaza (HLS) country="Japan" countrycode="JP" hls="1" codec="AAC"
+http://radio.plaza.one/hls
+#EXTINF:0,Nightwave Plaza (Opus 64) country="Japan" countrycode="JP" codec="OGG"
+http://radio.plaza.one/ogg_low
+#EXTINF:0,Justplay country="Japan" countrycode="JP" codec="MP3"
+https://justplay.stream.laut.fm/justplay
+#EXTINF:0,J-Club Powerplay HipHop(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3350/;?shoutcast
+#EXTINF:0,Jazz Sakura country="Japan" countrycode="JP" codec="MP3"
+https://kathy.torontocast.com:3330/;
+#EXTINF:0,Moon Mission Recordings country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+http://uk5.internet-radio.com:8306/
+#EXTINF:0,J-Rock PowerPlay country="Japan" countrycode="JP" codec="MP3"
+https://kathy.torontocast.com:3340/stream
+#EXTINF:0,WREP country="Japan" countrycode="JP" language="english,japanese" codec="AAC"
+http://c13.radioboss.fm:8200/stream
+#EXTINF:0,NFRS Radio country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+https://securestreams.autopo.st:2592/stream?t=1769818665235
+#EXTINF:0,RadiCro (レディクロ) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://radicrojapan.out.airtime.pro/radicrojapan_a
+#EXTINF:0,Opening Radio country="Japan" countrycode="JP" codec="MP3"
+http://stream.zeno.fm/tza2ayy47qruv
+#EXTINF:0,NHK WORLD RADIO 6 country="Japan" countrycode="JP" codec="MP3"
+http://streaming.edmradio.online:8025/nhk41right
+#EXTINF:0,Radio Hayama country="Japan" countrycode="JP" codec="MP3"
+https://server10.reliastream.com/proxy/radiohayama
+#EXTINF:0,J1 Hits (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://jenny.torontocast.com:8056/
+#EXTINF:0,羊飼いラジオ(Hitsujikai Radio / Shepherd radio) country="Japan" countrycode="JP" codec="AAC"
+https://streaming.radio.co/se4a8e6a93/low
+#EXTINF:0,NHK WORLD RADIO 8 country="Japan" countrycode="JP" hls="1" codec="AAC"
+https://master.nhkworld.jp/nhkworld-radio/playlist/rs5/live.m3u8
+#EXTINF:0,tilderadio country="Japan" countrycode="JP" codec="OGG"
+https://tilderadio.org/listen
+#EXTINF:0,XWave Radio country="Japan" countrycode="JP" language="english" codec="MP3"
+http://vps-260b74e9.vps.ovh.net:8000/;stream.mp3
+#EXTINF:0,Nightwave Plaza OPUS 96 country="Japan" countrycode="JP" codec="OGG"
+http://radio.plaza.one/opus
+#EXTINF:0,Gensokyo Radio (OGG) country="Japan" countrycode="JP" codec="OGG"
+https://stream.gensokyoradio.net/2
+#EXTINF:0,OnlyHit Japan country="Japan" countrycode="JP"
+http://ais-sa3.cdnstream1.com/2629_64.aac
+#EXTINF:0,Moon Mission Recordings， Tokyo Deep and Electronic - 128 kbit/s country="Japan" countrycode="JP"
+http://uk5.internet-radio.com:8306/stream/1/
+#EXTINF:0,WVVV V96.9 country="Japan" countrycode="JP" language="english" codec="MP3"
+https://ice5.securenetsystems.net/WVVVFM
+#EXTINF:0,Rainwave All country="Japan" countrycode="JP" codec="MP3"
+https://relay.rainwave.cc/all.mp3?1:MF0d8GHw2d
+#EXTINF:0,Radio for Humans country="Japan" countrycode="JP"
+https://das-edge13-live365-dal02.cdnstream.com/a61089
+#EXTINF:0,J-Pop Powerplay Kawaii - 128 kbit/s country="Japan" countrycode="JP"
+https://kathy.torontocast.com:3060/stream/1/

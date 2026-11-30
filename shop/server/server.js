@@ -5,7 +5,8 @@
  * 静态：shop/web/*（商店前端） + shop/packages/*（包文件，仅经 /download 签发，不裸公开）
  * API：
  *   GET  /api/catalog    → catalog.json（包目录，含台数/价格/格式）
- *   POST /api/checkout  { packId, gateway?, payer? } → 下单，返回 { orderId, status, downloadUrl?/licenseCode?/note? }
+ *   POST /api/checkout  { packIds:[...], payer? } → 购物车批量下单（兼容单包 packId）
+ *                       返回 { orderId, status, downloads:[{packId,url}], licenseCodes:[{packId,code}] }
  *   POST /api/license/activate { code, deviceId } → 激活/查询字幕码（首次激活开始计时）
  *   GET  /api/license/status?code=&deviceId= → 只读字幕码状态
  *   GET  /download/<token>?fmt=json|m3u8 → 一次性下载对应包文件（按订单 dlToken 鉴权）
@@ -126,10 +127,15 @@ http.createServer(async (req, res) => {
 
   if (p === '/api/checkout' && req.method === 'POST') {
     const body = await readBody(req);
-    const pack = findPack(body.packId);
-    if (!pack) return sendJSON(res, 404, { error: 'unknown pack: ' + body.packId });
-    const result = gateway.order(pack, body.payer, GATEWAY);
-    return sendJSON(res, 200, { packId: pack.id, gateway: GATEWAY, ...result });
+    // 支持购物车批量结算：packIds[]；同时兼容单包 packId
+    const ids = Array.isArray(body.packIds) && body.packIds.length
+      ? body.packIds : (body.packId ? [body.packId] : []);
+    const packs = ids.map(id => findPack(id));
+    if (!packs.length || packs.some(x => !x)) {
+      return sendJSON(res, 404, { error: 'unknown pack(s): ' + JSON.stringify(ids) });
+    }
+    const result = gateway.orderBatch(packs, body.payer, GATEWAY);
+    return sendJSON(res, 200, { packIds: ids, packId: ids[0], gateway: GATEWAY, ...result });
   }
 
   // 买家轮询订单状态（pending → 卖家核到账后变 paid 并带 downloadUrl）
@@ -170,6 +176,8 @@ http.createServer(async (req, res) => {
       return sendJSON(res, 200, {
         ok: true, unlocked: true, auto: false,
         note: '订单已解锁',
+        downloads: rec.downloads || [],
+        licenseCodes: rec.licenses || [],
         downloadUrl: rec.dlToken ? '/download/' + rec.dlToken : null,
         licenseCode: rec.licenseCode || null,
       });
@@ -183,8 +191,9 @@ http.createServer(async (req, res) => {
       const statusTxt = String(proof.status || '');
       const payee = String(proof.payee || '');
       ocrNo = String(proof.transfer_no || '').trim();
+      // 批量订单按「总金额」核账：一张截图付的是购物车总额，不是单个包价
       const pack = findPack(rec.pack) || {};
-      const price = pack.price_cny != null ? pack.price_cny : rec.amount_cny;
+      const price = rec.amount_cny != null ? Number(rec.amount_cny) : Number(pack.price_cny || 0);
       // 硬条件：OCR 金额 ≈ 包价 且 状态含「成功」
       const amountOk = (amount != null && amount !== '') && Math.abs(Number(amount) - Number(price)) <= 0.01;
       const successOk = statusTxt.indexOf('成功') !== -1;
@@ -234,6 +243,8 @@ http.createServer(async (req, res) => {
       return sendJSON(res, 200, {
         ok: true, unlocked: true, auto: true,
         note: '已自动核账，解锁成功。' + (reviewNote ? '（提示：' + reviewNote + '）' : ''),
+        downloads: c.downloads || [],
+        licenseCodes: c.licenseCodes || [],
         downloadUrl: c.downloadUrl || null,
         licenseCode: c.licenseCode || null,
       });
@@ -258,17 +269,23 @@ http.createServer(async (req, res) => {
   // ── 一次性下载 /download/<token>?fmt= ──
   if (/^\/download\//.test(p)) {
     const dlToken = p.split('/')[2];
-    const rec = loadOrders().find(o => o.dlToken === dlToken);
+    // 老单：rec.dlToken；购物车多包单：rec.downloads[].url
+    let rec = null, packId = null;
+    for (const o of loadOrders()) {
+      if (o.dlToken === dlToken && o.pack) { rec = o; packId = o.pack; break; }
+      const hit = (o.downloads || []).find(d => d.url === '/download/' + dlToken);
+      if (hit) { rec = o; packId = hit.packId; break; }
+    }
     if (!rec) return sendJSON(res, 404, { error: 'invalid or expired download link' });
-    const pack = findPack(rec.pack);
+    const pack = findPack(packId);
     // 字幕包只有 JSON；即便传了 fmt=m3u8 也强制回 json
     const fmt = (pack && pack.kind === 'subtitle') ? 'json'
       : (u.searchParams.get('fmt') === 'm3u8' ? 'm3u8' : 'json');
-    const file = path.join(PACKAGES, rec.pack + '.' + fmt);
-    if (!fs.existsSync(file)) return sendJSON(res, 404, { error: 'pack file missing: ' + rec.pack + '.' + fmt });
+    const file = path.join(PACKAGES, packId + '.' + fmt);
+    if (!fs.existsSync(file)) return sendJSON(res, 404, { error: 'pack file missing: ' + packId + '.' + fmt });
     res.writeHead(200, {
       'Content-Type': MIME[fmt === 'm3u8' ? '.m3u8' : '.json'],
-      'Content-Disposition': 'attachment; filename="' + rec.pack + '.' + fmt + '"',
+      'Content-Disposition': 'attachment; filename="' + packId + '.' + fmt + '"',
       'Access-Control-Allow-Origin': '*',
     });
     return res.end(fs.readFileSync(file));

@@ -1,0 +1,58 @@
+#EXTM3U
+# PACK: 波斯语电台包
+#EXTINF:0,Iran International (HTTPS stream) country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://stream.radiojar.com/iintl_c
+#EXTINF:0,Radio Yar Plus2 country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://stream-163.zeno.fm/yxemzpoaocavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eGVtenBvYW9jYXZ2IiwiaG9zdCI6InN0cmVhbS0xNjMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InhKNHZlRTRtVFFPQTZ6RWJwMy1MOXciLCJpYXQiOjE3NTc2MzE3MDEsImV4cCI6MTc1NzYzMTc2MX0.KyIREwfc-nOvruWM_wiFaNS-xCgh1CfF2i8PE-xSm9E
+#EXTINF:0,go country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://stream.zeno.fm/v5kxmagseg0uv
+#EXTINF:0,RadioYar country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://shoutcast.glwiz.com/RadioYAR.mp3
+#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:0,Iran On Air country="Iran" countrycode="IR" language="persian" codec="AAC+"
+http://ice41.securenetsystems.net/KIRN
+#EXTINF:0,Radio Sarcheshme country="Iran" countrycode="IR" language="persian" codec="MP3"
+http://sarcheshmeh.icdndhcp.com:18452/stream
+#EXTINF:0,hamsafar country="Iran" countrycode="IR" language="persian" codec="MP3"
+http://n11.radiojar.com/pyea7q9h5ehvv
+#EXTINF:0,Radio Mojdeh - Iranian Farsi/Persian Christian music and talk country="Iran" countrycode="IR" language="faroese,iranian,persian" codec="MP3"
+https://ic2326.c1261.fastserv.com/rm128
+#EXTINF:0,RFE/RL Radio Farda country="Czechia" countrycode="CZ" language="persian" codec="MP3"
+http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
+#EXTINF:0,Radio ZZA (Zan Zendegi Azadi) country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://listen.radioking.com/radio/526993/stream/585379
+#EXTINF:0,Radio Mojahed - رادیو مجاهد country="Iran" countrycode="IR" language="persian" codec="MP3"
+https://s2.radio.co/s830691c74/listen
+#EXTINF:0,Radio Mojdeh country="Iran" countrycode="IR" language="persian" codec="MP3"
+http://ic2326.c1261.fast-serv.com/rm128
+#EXTINF:0,Kringvarp Føroya (KVF) country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+http://netvarp.kringvarp.fo:443/uvhm
+#EXTINF:0,امبدد country="Iran" countrycode="IR" language="persian" codec="MP3"
+http://auds1.intacs.com/adorationgospelfm
+#EXTINF:0,Sjey: Kristiligt Radio country="The Faroe Islands" countrycode="FO" language="faroese" codec="AAC+"
+https://lurta.sjey.fo/high_aac
+#EXTINF:0,FM98，7 country="The Faroe Islands" countrycode="FO" language="faroese" codec="AAC"
+http://lindinlow.stream.fo:8000/high
+#EXTINF:0,Radio Hamrah رادیو همراه country="United States" countrycode="US" language="persian" codec="MP3"
+https://stream.zenolive.com/gxdq0awu30duv.aac
+#EXTINF:0,Kastle FM country="Ghana" countrycode="GH" language="akan,english,fante" codec="MP3"
+https://stream.zeno.fm/evaq9ab4k0hvv
+#EXTINF:0,Radio Ava Turkiye country="Turkey" countrycode="TR" language="persian,turkish" codec="MP3"
+http://play.markaradyo.com:8002/stream
+#EXTINF:0,FM 1 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+http://stream.midlar.fo/fm1-128
+#EXTINF:0,Radio Yar LA country="United States" countrycode="US" language="persian" codec="MP3"
+https://stream-170.zeno.fm/oyb5oh6ne3tuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveWI1b2g2bmUzdHV2IiwiaG9zdCI6InN0cmVhbS0xNzAuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkF1XzRzR2NnU3AyeHFxT2lPTnFkWHciLCJpYXQiOjE3MjU4Mzg0ODAsImV4cCI6MTcyNTgzODU0MH0.iqMp83z8l5E3MVzpCuZufblxNRnuoxkJ2dPMpReLpIE
+#EXTINF:0,radio campus country="Belgium" countrycode="BE" language="french,persian" codec="MP3"
+http://streamer.radiocampus.be/stream.mp3
+#EXTINF:0,Norðlýsið country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+https://liveradio.stream.fo/listen/nordlysid/web
+#EXTINF:0,RFI Persian country="France" countrycode="FR" language="persian" codec="MP3"
+http://live02.rfi.fr/rfienpersan-64k.mp3
+#EXTINF:0,KVF2 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+http://netvarp.kringvarp.fo:4443/kvf2_2
+#EXTINF:0,Cape FM country="Ghana" countrycode="GH" language="akan,english,fante" codec="MP3"
+https://stream.zeno.fm/qpq7hygy77zuv
+#EXTINF:0,Rás 2 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+http://stream.midlar.fo/ras2

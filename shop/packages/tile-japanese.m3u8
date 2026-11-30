@@ -1,0 +1,312 @@
+#EXTM3U
+# PACK: 日语电台包
+#EXTINF:0,Free FM country="Spain" countrycode="ES" language="english,japanese,spanish" codec="MP3"
+https://rocafmadrid.radioca.st/
+#EXTINF:0,Shonan Beach FM 78.9 country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
+#EXTINF:0,NHKワールド・ラジオ日本 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC+"
+https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
+#EXTINF:0,Radio Campursari Yogyakarta country="Indonesia" countrycode="ID" language="javanese" codec="AAC"
+https://a8.siar.us/listen/campursari/stream
+#EXTINF:0,幻想乡电台Gensokyo Radio country="China" countrycode="CN" language="japanese" codec="MP3"
+https://stream.gensokyoradio.net/1
+#EXTINF:0,Japan Hits - asia DREAM radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://quincy.torontocast.com:2020/stream.mp3
+#EXTINF:0,J-Pop Sakura (asia DREAM radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://quincy.torontocast.com:2070/stream.mp3
+#EXTINF:0,BOX : Japan City Pop - 日本のシティポップ country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+https://play.streamafrica.net/japancitypop
+#EXTINF:0,FM 100 Pakistan Jhelum country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+http://162.244.80.118:4900/stream.mp3
+#EXTINF:0,102.1 Arabeskin Merkezi Fm country="Turkey" countrycode="TR" language="azerbaijani,turkish,turkmen" codec="MP3"
+http://canli.arabeskinmerkezi.com:9180/stream
+#EXTINF:0,Jazz Sakura (asia dream radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:0,J-Pop Powerplay Kawaii country="Canada" countrycode="CA" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3060/;
+#EXTINF:0,FM Kahoku 78.7 (FMかほく， JOZZ5AM-FM， 78.7 MHz， Kahoku City， Ishikawa) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://radio.kahoku.net:8000/;
+#EXTINF:0,Campursari FM Jakarta country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC"
+https://streaming.campursarifm.com/listen/campursari/campursari892
+#EXTINF:0,AshiyaRadio〜アシヤ・ラヂヲ〜 country="Japan" countrycode="JP" language="japanese" codec="AAC"
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:0,Vocaloid Radio (320kbps) country="United States" countrycode="US" language="japanese" codec="MP3"
+https://vocaloid.radioca.st/stream
+#EXTINF:0,stereo anime country="Japan" countrycode="JP" language="english,japanese,spanish" codec="MP3"
+https://radio.stereoanime.com/listen/stereoanime/128
+#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:0,Chifuru! country="Japan" countrycode="JP" language="japanese" codec="OGG"
+https://157.254.194.202/stream/nanahira@256
+#EXTINF:0,All India Radio AIR Punjabi country="India" countrycode="IN" language="punjabi" hls="1" codec="UNKNOWN"
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8
+#EXTINF:0,FM AIR Punjabi country="India" countrycode="IN" language="punjabi" hls="1" codec="MP3"
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
+#EXTINF:0,desi world radio (USA) country="United States" countrycode="US" language="Punjabi" codec="MP3"
+https://stream.zeno.fm/4mbfcn4mf24tv
+#EXTINF:0,Azerbaycan Radiosu 105.0 FM country="Azerbaijan" countrycode="AZ" language="Azerbaijani" hls="1" codec="AAC"
+http://str.yodacdn.net/radio_respublica/video.m3u8
+#EXTINF:0,Mettaswara Koplo country="Indonesia" countrycode="ID" language="javanese" codec="AAC"
+https://mettaswara.com:8700//koplo
+#EXTINF:0,Bol Punjabi Radio country="India" countrycode="IN" language="Punjabi" codec="MP3"
+https://bolpunjabi-ekamsoftware.radioca.st/stream
+#EXTINF:0,REPLAY NEWS - 日本語 5分ごとのニュースラジオ country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
+#EXTINF:0,Radio Mast Japanese country="United States" countrycode="US" language="Japanese" codec="AAC"
+https://streams.radiomast.io/a622d414-52a6-4426-b3b8-ed2a4dbb704b
+#EXTINF:0,Gotanno FM 89.2 country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://radio.gotanno.love/;
+#EXTINF:0,Radio Pak Filmi country="Pakistan" countrycode="PK" language="punjabi,urdu" codec="MP3"
+http://s17.ssl-stream.com:8214/stream
+#EXTINF:0,Radio Maharani country="India" countrycode="IN" language="haryanvi,hindi,punjabi" codec="AAC"
+https://streamasiacdn.atc-labs.com/radiomaharani.aac
+#EXTINF:0,R/a/dio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://relay0.r-a-d.io/main.mp3
+#EXTINF:0,Radio Central 24 country="United Kingdom" countrycode="GB" language="English, Punjabi, Urdu" codec="MP3"
+https://casper.radioca.st/;
+#EXTINF:0,Media Fm 105.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://icecast.livetv.az/mediafm
+#EXTINF:0,Sikhnet Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://radio2.sikhnet.com:8010/stream
+#EXTINF:0,Anison动漫音乐台 country="China" countrycode="CN" language="chinese,english,japanese,russian" codec="MP3"
+http://pool.anison.fm:9000/AniSonFM(320)?
+#EXTINF:0,Wave Anime Radio country="Russia" countrycode="RU" language="english,japanese,russian" codec="AAC"
+https://channel_3.waveani.fun/stream
+#EXTINF:0,Media fm jazz country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://icecast.livetv.az/mediajazz
+#EXTINF:0,Yurd FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://icecast.livetv.az/yurdfm
+#EXTINF:0,Retro PC GAME MUSIC Streaming Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://gyusyabu.ddo.jp:8000/
+#EXTINF:0,CKYR-FM 106.7 "Red FM" Calgary， AB country="Canada" countrycode="CA" language="17 addtional languages,hindi,punjabi,urdu" codec="AAC"
+https://ice10.securenetsystems.net/CKYR
+#EXTINF:0,Galau Jikan FM - Indonesia country="Indonesia" countrycode="ID" language="english,indonesian,japanese" codec="AAC"
+https://radio.gjfm.my.id/listen/gjfm/siaran
+#EXTINF:0,Akash Radio leeds country="India" countrycode="IN" language="Punjabi" codec="MP3"
+https://c2.radioboss.fm:8276/stream
+#EXTINF:0,J-Rock Powerplay(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3340/;?shoutcast
+#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+http://stream.zeno.fm/bahhkuge5zhvv
+#EXTINF:0,J-Club Powerplay HipHop country="Canada" countrycode="CA" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3350/
+#EXTINF:0,Singh naad country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1
+#EXTINF:0,Ottava country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://ottava2.out.airtime.pro:8000/ottava2_a
+#EXTINF:0,LISTEN.moe Jpop (Opus) language="Japanese" codec="OGG"
+https://listen.moe/opus
+#EXTINF:0,IA Music & News - Japanese country="France" countrycode="FR" language="japanese" codec="MP3"
+https://ianewsja.ice.infomaniak.ch/ianewsja-128.mp3
+#EXTINF:0,Yumi Co. Radio country="France" countrycode="FR" language="english,french,japanese" codec="MP3"
+https://yumicoradio.net/stream
+#EXTINF:0,Xezer FM country="Azerbaijan" countrycode="AZ" language="azerbaijani,russian" codec="MP3"
+https://s40.myradiostream.com/:22546/listen.mp3?
+#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+https://myradio24.org/bosscomaz
+#EXTINF:0,Nusa FM Yogyakarta country="Indonesia" countrycode="ID" language="javanese" codec="MP3"
+https://stream.zeno.fm/n5tergcf4v8uv
+#EXTINF:0,RED FM Toronto 88.9 FM country="India" countrycode="IN" language="Punjabi" codec="AAC+"
+https://ice9.securenetsystems.net/CIRVFM
+#EXTINF:0,RADIO CLUB DJ country="Poland" countrycode="PL" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" codec="MP3"
+http://4stream.pl:18272/stream
+#EXTINF:0,Neuro 21 Station country="United States" countrycode="US" language="chinese,english,japanese,spanish" codec="MP3"
+https://radio.twinskaraoke.com/listen/neuro_21/radio.mp3
+#EXTINF:0,SBS PopAsia country="Australia" countrycode="AU" language="cantonese,english,japanese,korean,mandarin" codec="AAC+"
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:0,Asan Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://94.20.74.206:4448/stream1
+#EXTINF:0,RadioNev (24x Hits Music Station) country="India" countrycode="IN" language="english,hindi,punjabi" codec="MP3"
+https://a7.asurahosting.com:8140/radio.mp3
+#EXTINF:0,Phate country="Taiwan, Province of China" countrycode="TW" language="japanese" codec="MP3"
+http://phate.io/listen
+#EXTINF:0,Otaku MusicRadio country="Spain" countrycode="ES" language="japanese" codec="MP3"
+http://kathy.torontocast.com:2880/;
+#EXTINF:0,J1 Gold (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://jenny.torontocast.com:8062/
+#EXTINF:0,Radio Anime Nexus country="Mexico" countrycode="MX" language="japanese,spanish" codec="MP3"
+https://cast.animenexusla.com/radio/8000/animenexus
+#EXTINF:0,Eden Radio country="United States" countrycode="US" language="english,japanese" codec="MP3"
+https://edenofthewest.com/listen/eden-radio/radio.mp3
+#EXTINF:0,Radio Panj country="United Kingdom" countrycode="GB" language="Punjabi" codec="MP3"
+http://s3.voscast.com:11264/stream
+#EXTINF:0,JPHiP Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://radio.jphip.com:8800/
+#EXTINF:0,AutoLife Radio Azerbaijan country="Azerbaijan" countrycode="AZ" language="azerbaijani,english,russian,turkish" codec="MP3"
+http://radio.autoliferadio.com:8090/radio
+#EXTINF:0,Only Hits Japan country="United States" countrycode="US" language="english,japanese" codec="MP3"
+https://cdn.onlyhitsradio.net/japan
+#EXTINF:0,Naxçıvan Radiosu country="Azerbaijan" countrycode="AZ" language="Azerbaijani" codec="AAC+"
+http://s33.myradiostream.com:12782/listen.mp3
+#EXTINF:0,Gurbani Kirtan country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://gurbanikirtan.radioca.st/start.mp3
+#EXTINF:0,ARA FM country="South Korea" countrycode="KR" language="chinese,english,japanese,korean" codec="MP3"
+http://141.164.38.238/listen/ara_fm/radio.mp3
+#EXTINF:0,Radio Risham Punjabi country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://stream.zeno.fm/4pd041xv1a0uv
+#EXTINF:0,neverland country="Argentina" countrycode="AR" language="#spanish,español argentina,japanese,japones" codec="MP3"
+https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY
+#EXTINF:0,trixfm country="Canada" countrycode="CA" language="english,japanese" codec="MP3"
+https://fm.trix.quest/desu
+#EXTINF:0,JPop Powerplay Kawaii country="United States" countrycode="US" language="japanese" codec="MP3"
+http://kathy.torontocast.com:3060/stream/1/?esPlayer&cb=221391.mp3
+#EXTINF:0,İctimai Radio – 90 FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" hls="1" codec="AAC"
+https://stream.itv.az/rtmp:/radio/playlist.m3u8
+#EXTINF:0,Glenwood Gurudwara Live Sydney Australia country="Australia" countrycode="AU" language="punjabi" codec="MP3"
+http://radio2.sikhnet.com:8047/live
+#EXTINF:0,DankFM country="United States" countrycode="US" language="English, Japanese" codec="MP3"
+http://internetradio.dankassassin368.com/DankFM.mp3
+#EXTINF:0,RADIO PANJABI country="New Zealand" countrycode="NZ" language="english,punjabi" codec="AAC+"
+https://s20.reliastream.com/stream/8134
+#EXTINF:0,Live Gurbani - Sri Darbar Sahib (SGPC) country="India" countrycode="IN" language="punjabi" codec="AAC+"
+https://live.sgpc.net:8443/;stream.mp3
+#EXTINF:0,Radio AnimKLATU country="Russia" countrycode="RU" language="japanese,russian" codec="MP3"
+https://animklatu.stream.laut.fm/animklatu?t302=2026-01-15_03-06-18&uuid=83763dab-adb7-4922-8071-74e8c595673b
+#EXTINF:0,MILCpod country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+https://radio.milradio.info:9000/milcpod.m3u8
+#EXTINF:0,Stylz FM country="Jamaica" countrycode="JM" language="english,jamaican" codec="MP3"
+https://stream.zeno.fm/0d1hpcmqqy5tv
+#EXTINF:0,J-Pop Christmas country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://cast3.torontocast.com:1170/;
+#EXTINF:0,AnimeNfo Radio country="United States" countrycode="US" language="english,japanese" codec="MP3"
+https://stream.zenolive.com/xwa8ckz7mzzuv
+#EXTINF:0,Mendhut FM country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa jawa" codec="AAC+"
+http://c4.siar.us:8790/;
+#EXTINF:0,AVTO FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/avtofm
+#EXTINF:0,Вокалоид радио (Vocaloid Radio on mikupa.ru) country="Russia" countrycode="RU" language="japanese" codec="MP3"
+http://aska.ru-hoster.com:8093/mikuparu
+#EXTINF:0,Desi World Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://stream.zenolive.com/4mbfcn4mf24tv
+#EXTINF:0,Araz Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/arazmarket
+#EXTINF:0,NAZ RADIO country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://s2.myradiostream.com/5286/listen.mp3
+#EXTINF:0,Radio Punjabi USA country="United States" countrycode="US" language="punjabi" codec="MP3"
+http://s2.voscast.com:7016/
+#EXTINF:0,VRC放送局 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+https://vrc.gate.vrtv.jp/live?p=g&u=d
+#EXTINF:0,Radio Caprice - J-Pop country="Russia" countrycode="RU" language="Japanese" codec="AAC+"
+http://79.111.119.111:8000/jpop
+#EXTINF:0,Nur FM Rembang country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa jawa,indonesian,java,javanese,jawa" codec="MP3"
+https://ssi.streamingmurah.com:8002/live
+#EXTINF:0,Akash Radio (London) country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+http://radio.canstream.co.uk:8161/stream
+#EXTINF:0,Amandit 93.9 FM country="Indonesia" countrycode="ID" language="banjar,indonesian" codec="OGG"
+https://b.alhastream.com:5035/radio
+#EXTINF:0,ADBT Radio country="Germany" countrycode="DE" language="chinese,english,german,japanese,korean" codec="MP3"
+http://217.79.181.61:8000/;
+#EXTINF:0,shadowfr69 Radio country="France" countrycode="FR" language="english,french,japanese" codec="MP3"
+https://radio.shadowfr69.eu/mp3
+#EXTINF:0,Gulshan Radio country="United Kingdom" countrycode="GB" language="english,hindi,punjabi,urdu" codec="MP3"
+http://s3.voscast.com:11510/;.mp3
+#EXTINF:0,Culture Failure country="United States" countrycode="US" language="chinese,english,french,german,japanese,korean" codec="MP3"
+http://culturefailure.com:8000/;
+#EXTINF:0,Koplo FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+https://stream.zeno.fm/uvlmugvqrnkvv
+#EXTINF:0,J-Club Powerplay HipHop(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3350/;?shoutcast
+#EXTINF:0,Sri Harmandir Sahib Live Kirtan country="India" countrycode="IN" language="punjabi" codec="AAC+"
+https://radio.sikhnet.com/proxy/channel9/live
+#EXTINF:0,Real FM 107 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
+#EXTINF:0,Radio Swara Semarang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+https://server.radioimeldafm.co.id/radio/8010/swarasemarang
+#EXTINF:0,Moon Mission Recordings country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+http://uk5.internet-radio.com:8306/
+#EXTINF:0,CHAH "My Radio 580" Edmonton， AB country="Canada" countrycode="CA" language="english,hindi,mandarin,punjabi,tagalog" codec="MP3"
+https://ais-sa1.streamon.fm/7681_64k.mp3
+#EXTINF:0,WREP country="Japan" countrycode="JP" language="english,japanese" codec="AAC"
+http://c13.radioboss.fm:8200/stream
+#EXTINF:0,NFRS Radio country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+https://securestreams.autopo.st:2592/stream?t=1769818665235
+#EXTINF:0,dreamzzpunjabiradio country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://c7.radioboss.fm/stream/52
+#EXTINF:0,Rahat Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/rahatmarket
+#EXTINF:0,Bravo Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/bravo
+#EXTINF:0,RadiCro (レディクロ) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+https://radicrojapan.out.airtime.pro/radicrojapan_a
+#EXTINF:0,Damu Lumajang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+https://stream.radiodakwahmustofa.com:8724/damu
+#EXTINF:0,Radio Chann Pardesi country="United States" countrycode="US" language="Punjabi" codec="MP3"
+http://mehramedia.com:8021/;
+#EXTINF:0,Animecol Radio country="Colombia" countrycode="CO" language="japanese,spanish" codec="MP3"
+https://stream.zeno.fm/6bfysacxc6quv
+#EXTINF:0,Panjab Radio UK country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://s1.voscast.com:7918/;
+#EXTINF:0,85.1 WAHH country="United States" countrycode="US" language="English, Japanese" codec="MP3"
+https://radio.coolbirds.cc/listen/85.1_wahh/radio.mp3
+#EXTINF:0,Panjab Radio London country="United Kingdom" countrycode="GB" language="english,punjabi" codec="MP3"
+http://s1.voscast.com:7918/stream
+#EXTINF:0,Raaj FM country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+http://live.canstream.co.uk:8000/raajfm.mp3
+#EXTINF:0,Free FM X-Mas country="Spain" countrycode="ES" language="english,french,italian,japanese,spanish" codec="AAC"
+http://stream.zeno.fm/h60er015v68uv
+#EXTINF:0,MDK Space Radio country="Mexico" countrycode="MX" language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" codec="MP3"
+https://radio.mdkband.com/stream.mp3
+#EXTINF:0,Trangkil FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+https://i.klikhost.com/8228/;radio
+#EXTINF:0,Radio Punjabi Virsa country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://node-15.zeno.fm/vpak30btzwzuv
+#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (AAC+) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
+#EXTINF:0,Jap Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://stream.zeno.fm/r3m0whh0kxquv
+#EXTINF:0,J1 Hits (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://jenny.torontocast.com:8056/
+#EXTINF:0,Kharisma FM Kediri country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC+"
+http://stream.kharismafm.com:9550/kharismafm
+#EXTINF:0,Rádio Nikey country="Brazil" countrycode="BR" language="brazilian portuguese,japanese" codec="AAC+"
+https://stm8.voxhd.com.br:7996/stream%22
+#EXTINF:0,Mera FM 107.4 Lahore country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+https://samaalhr107-itelservices.radioca.st/stream
+#EXTINF:0,Radio Enerji 101.1 FM country="Azerbaijan" countrycode="AZ" language="azer,azerbaijani,azr" codec="MP3"
+https://icecast.livetv.az/antennfm
+#EXTINF:0,Kaizen Live Radio country="Peru" countrycode="PE" language="brazilian portuguese,english,japanese,spanish" codec="MP3"
+https://radiostreaming.pro/8386/stream
+#EXTINF:0,Radio Linguas country="Spain" countrycode="ES" language="Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish" codec="MP3"
+https://radiolinguas.eu:8001/radiolinguas
+#EXTINF:0,Free FM Love country="Spain" countrycode="ES" language="english,japanese,spanish" codec="AAC"
+http://stream.zeno.fm/umsptm6rvy8uv
+#EXTINF:0,Khalsa FM country="Canada" countrycode="CA" language="punjabi" codec="MP3"
+http://198.178.123.8:7798/;stream.mp3
+#EXTINF:0,SHER E PUNJAB AM 600 country="Canada" countrycode="CA" language="english,punjab,punjabi" codec="AAC"
+https://ais-sa1.streamon.fm/7676_48k.aac
+#EXTINF:0,Sebayu FM Tegal country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+https://radio-streaming.tegalkota.go.id/stream.mp3
+#EXTINF:0,Radioroins country="Chile" countrycode="CL" language="espaňol,japanese" codec="AAC"
+https://stream.zeno.fm/dd3rxeuxznhvv
+#EXTINF:0,96.1 FM - Radio Bravo FM Kebumen country="Indonesia" countrycode="ID" language="indonesian,jawa" codec="MP3"
+https://stream.swadesifm.com/radio/8090/radio.mp3
+#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (MP3) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3
+#EXTINF:0,Radio Doki country="Mexico" countrycode="MX" language="japanese,spanish" codec="MP3"
+https://kuronegai.radioca.st/stream
+#EXTINF:0,J-Rock Powerplay country="Canada" countrycode="CA" language="japanese" codec="MP3"
+https://kathy.torontocast.com:3340/
+#EXTINF:0,Punjab Rocks Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://radio.punjabrocks.com:9988/;
+#EXTINF:0,DalğaFM 92.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://live.dinle.az/dalgafm
+#EXTINF:0,Parwaz Radio Punjabi country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://mehramedia.com:8081/;
+#EXTINF:0,Harman Radio Australia HQ country="Australia" countrycode="AU" language="punjabi" codec="MP3"
+http://harmanradio.net:8000/channel1_HQ.mp3
+#EXTINF:0,VocaloPlus! Vocaloid & More country="Chile" countrycode="CL" language="japanese" codec="OGG"
+http://play.isla.ovh/vocaloplus
+#EXTINF:0,PlanetFM 88.7 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://live.dinle.az/planetfm
+#EXTINF:0,Radio Punjabi Mehak country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://stream.zenolive.com/0xsvm1nr7a5tv
+#EXTINF:0,Radio Punjab Today country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://stream.zenolive.com/019324w4ez4tv
+#EXTINF:0,radiopunjabitoday country="India" countrycode="IN" language="punjabi" codec="MP3"
+http://stream.zeno.fm/019324w4ez4tv
+#EXTINF:0,Radio Spice (Auckland， New Zealand) country="New Zealand" countrycode="NZ" language="punjabi" codec="MP3"
+http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
+#EXTINF:0,CINZ NET Radio country="Canada" countrycode="CA" language="english,japanese,korean" codec="MP3"
+https://stream.cinz.net/
+#EXTINF:0,KRPI Ferndale 1550 AM country="India" countrycode="IN" language="punjabi" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/KRPIAM_SC

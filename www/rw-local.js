@@ -34,9 +34,12 @@
   // 放行：用户自己导入的电台流（任意其它域名）、本地资源。
   var _BR_HOSTS = /(^|\/\/)([a-z0-9.-]*breezeradio\.com\.cn|[a-z0-9.-]*globalbreezeradio\.com)(\/|$|:)/i;
   var _LOCAL_PROXY = /localhost:3000/i;
+  // 字幕实时转写是独立 Worker，不是 br-api：放行（用户买码解锁，不碰任何账号/VIP）
+  var _SUBTITLE_WORKER = /^https:\/\/subtitle\.breezeradio\.com\.cn\//i;
   var _nativeFetch = window.fetch.bind(window);
   window.fetch = function (input, init) {
     var url = typeof input === 'string' ? input : (input && input.url) || '';
+    if (_SUBTITLE_WORKER.test(url)) return _nativeFetch(input, init);
     if (_BR_HOSTS.test(url) || _LOCAL_PROXY.test(url)) {
       // 返回空成功桩，绝不真正外联
       return Promise.resolve({

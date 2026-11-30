@@ -1,0 +1,74 @@
+#EXTM3U
+# PACK: 塞浦路斯电台包
+#EXTINF:0,Radio Sfera 102.2 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+https://securestreams3.autopo.st:1417/sfera
+#EXTINF:0,Super Sport FM 104.0 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
+#EXTINF:0,Diesi Cyprus 101.1 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.cloudskep.com/radio/diesi/icecast.audio
+#EXTINF:0,Kanali6 (106.00 | 98.6 | 107.00 | 106.9) Lemesos Cyprus Alternative Stream country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://live3.istoikona.net:8372/stream/2/Title1=Kanali
+#EXTINF:0,Trito Live country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.cloudskep.com/cybcr/cybc3/icecast.audio
+#EXTINF:0,Rock FM Cyprus country="Cyprus" countrycode="CY" codec="MP3"
+http://live3.istoikona.net:8278/;
+#EXTINF:0,塞浦路斯中文广播 country="Cyprus" countrycode="CY" language="chinese" codec="MP3"
+https://cdn.istoikona.com/ccnradio/ccnradio/icecast.audio
+#EXTINF:0,MixFM Cyprus country="Cyprus" countrycode="CY" language="english,greek" codec="MP3"
+https://link.radiojar.com/c27wx6pdh8vtv
+#EXTINF:0,Ι.Μ. Λεμεσού country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://93.109.209.123:9080/stream.mp3
+#EXTINF:0,Proto Live country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+#EXTINF:0,Dance FM country="Cyprus" countrycode="CY" codec="MP3"
+https://live.enerjiplay.com/stream/dancefm
+#EXTINF:0,Radio Turbo21 country="Cyprus" countrycode="CY" codec="MP3"
+https://radioturbo21.com/radio/stream
+#EXTINF:0,Tetarto Live country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.cloudskep.com/cybcr/cybc4/icecast.audio
+#EXTINF:0,Active 107.4 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+https://securestreams3.autopo.st:1417/active
+#EXTINF:0,Klik FM - Paphos country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://eco.onestreaming.com:8310/;
+#EXTINF:0,KISS FM 89.0 - 88.5 country="Cyprus" countrycode="CY" codec="MP3"
+https://securestreams3.autopo.st:1417/89FM
+#EXTINF:0,FEELGOOD.FM country="Cyprus" countrycode="CY" language="english,german" codec="MP3"
+https://radio.feelgood.fm/mp3
+#EXTINF:0,PIK Sat TV country="Cyprus" countrycode="CY" language="greek" hls="1" codec="AAC,H.264"
+http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:0,SUPER FM 104.8 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://eco.onestreaming.com:8175/
+#EXTINF:0,Zenith country="Cyprus" countrycode="CY" codec="MP3"
+https://live3.istoikona.net:9836/stream
+#EXTINF:0,Kanali7 98.4 FM country="Cyprus" countrycode="CY" language="english,greek" codec="AAC+"
+http://live.kanali7.com:4010/;
+#EXTINF:0,塞浦路斯CCN欧洲中国平台 country="Cyprus" countrycode="CY" language="chinese" hls="1" codec="AAC,H.264"
+https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8
+#EXTINF:0,Ο Αληθινός Λόγος 93.3 Λευκωσία - Ιερά Αρχιεπισκοπή Κύπρου country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio
+#EXTINF:0,Cool Radio 91.6 country="Cyprus" countrycode="CY" codec="MP3"
+http://live3.istoikona.net/proxy/cooleradio/stream
+#EXTINF:0,Zucca Radio country="Cyprus" countrycode="CY" codec="MP3"
+http://95.217.120.122/
+#EXTINF:0,BitrRcord country="Cyprus" countrycode="CY" codec="MP3"
+https://c10.radioboss.fm:18095/stream
+#EXTINF:0,Σπορ FM 95.0 country="Cyprus" countrycode="CY" language="greek" hls="1" codec="UNKNOWN"
+http://eradio.networksolutions.com.cy:1935/SportFM/SportFM.stream/playlist.m3u8
+#EXTINF:0,Ναυάγιο country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+https://radio-navagio.com/stream
+#EXTINF:0,Kiss fm Cyprus 89.0 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://r1.phileradio.com:8193/89FM
+#EXTINF:0,Enerji country="Cyprus" countrycode="CY" codec="MP3"
+https://live.enerjiplay.com/stream/enerji
+#EXTINF:0,Politis 107.6 FM country="Cyprus" countrycode="CY" codec="MP3"
+https://cdn.istoikona.com/politis/live/icecast.audio
+#EXTINF:0,Sport FM Cyprus country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://sportfm-cyprus.live24.gr/sportfm-cyprus
+#EXTINF:0,NJOY Radio country="Cyprus" countrycode="CY" codec="MP3"
+https://stream.radiojar.com/mg7kftnzka3vv
+#EXTINF:0,VIVA FM 104.3 country="Cyprus" countrycode="CY" codec="MP3"
+https://stream1.themediasite.co.uk/8060/stream
+#EXTINF:0,Ράδιο Άγιος Δημήτριος Ακροπόλεως - Κύπρος 93.3 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+http://eco.onestreaming.com:8474/
+#EXTINF:0,Radio NJoY Dance country="Cyprus" countrycode="CY" codec="AAC+"
+http://nrf1.newradio.it:10322/stream

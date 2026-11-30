@@ -1,7 +1,7 @@
 # 电台工坊 · 官网商店部署（radiolist.ccbreeze.cloud）
 
 > Route A 另一半：官网卖「电台信息类型包」，用户在浏览器买 → 下载 m3u/json → **手动导入** App。
-> App 内零付费入口；支付与发货全在 App 外，与 App 代码解耦（见 `docs/BUSINESS-LEGAL.md`）。
+> App 内唯一付费入口是字幕高级功能 IAP；数据包支付与发货全在官网，与 App 代码解耦（见 `docs/BUSINESS-LEGAL.md`）。
 
 ## 0. 目录与产物
 
@@ -11,15 +11,15 @@ shop/
   catalog.json      build-packs 生成的商店目录（含各包台数，前端读它）
   master/*.json     master 池（寰宇听风离线导出文件，非连库；rw-200.json + 华语 rw-zh.json）
   packages/*.m3u8|json   build-packs 生成的可下载包文件
-  web/              商店前端（index.html / shop.js / styles.css + wechat-pay-qr.png 收款码占位）
+  web/              商店前端（移动端优先：index.html / shop.js / styles.css + wechat-pay-qr.png 收款码占位）
   server/
-    server.js       零依赖 Node 服务端（静态 + /api + /download + 订单轮询/核账）
-    gateway.js      可插拔支付网关（manual 默认 / wechat 收款码已实现 / stripe / alipay 占位）
+    server.js       零依赖 Node 服务端（静态 + /api + /download + 订单轮询/核账/批量下单）
+    gateway.js      可插拔支付网关（manual / wechat 收款码：一个订单含多包，一次付款逐包签发；stripe / alipay 占位）
   orders/           订单 + 一次性下载 token（.gitignore，不入库）
   DEPLOY.md         本文
 ```
 
-当前包目录（5 个）：free-experience（体验 ¥0）/ news-talk（¥18）/ classical-jazz（¥22）/ pop-rock（¥28）/ chinese-mandarin（华语 ¥26，500 台，出自 `master/rw-zh.json`）。
+历史起点为 5 个精选包（free-experience / news-talk / classical-jazz / pop-rock / chinese-mandarin）；当前目录为 181 个包（磁贴 67 + 国家 105 + 全库/精选 2 + 原有 7），详见 §1.0 与 `catalog.json`。
 
 环境变量（`server.js`）：`GATEWAY`（manual|wechat|stripe|alipay）、`RW_ADMIN_TOKEN`（wechat 人工核账口令）、`PORT`。
 
@@ -27,18 +27,79 @@ shop/
 
 ```bash
 cd /Users/mac/radio-workshop
-# ① 生成包文件 + catalog（master 池已就绪 shop/master/rw-200.json）
+# ① 生成电台包文件 + catalog（master 池已就绪 shop/master/rw-200.json）
 /usr/bin/python3 scripts/build-packs.py
 # ② 起商店（默认 GATEWAY=manual，零外部依赖即可 逛→下单→签发→下载→App 导入）
 GATEWAY=manual node shop/server/server.js 8090
 # 开 http://localhost:8090/
 ```
 
+### 1.0 全量包（179 个，2026-11-30 新增）
+
+按 App 探索页 67 个磁贴 + 104 个国家（≥20 台）+ 小国合集 + 原有精选/字幕包，共 **179 个包**。构建链：
+
+```bash
+# ① 离线导出全量 master 池（只读寰宇听风库，构建期一次性；不改寰宇听风代码）
+/usr/bin/python3 scripts/export-master.py            # → shop/master/rw-full.json (46992 台, 21.5 MB)
+# ② 固化服务端口径（_CAT_MAP/场景整词反排除/语言码/洲映射/磁贴清单 → tile-rules.json）
+#    此文件已生成，筛选规则变更时才需重做
+# ③ 切包：67 磁贴 + 105 国家 + 7 原有 = 179 包，每包 ≤500 台
+/usr/bin/python3 scripts/build-all-packs.py
+```
+
+**定价（2026-11-30 用户定稿，向上靠档）**：<100 台 ¥0.1（免费包除外）/ 100–200 ¥0.5 / 200–500 ¥1 / 500–2000 ¥5 / 2000–5000 ¥10 / 全库(46992 台) ¥99。边界：500 归 ¥1、2000 归 ¥5、5000 归 ¥10。全库包 `all-stations` + 精选包 `top-5000` 在 `featured` 组；字幕包独立定价不受此表约束。每包在 catalog 与包 JSON 中标注 `lossless_count` / `normal_count`（无损口径同寰宇听风：非视频流且 bitrate≥320 或 codec∈FLAC/ALAC/WAV），前端卡片显示「含无损 N 台」。
+
+**追加修正（同日）**：`build-all-packs.py` 末尾统一后处理——① `type=free` 的免费包（体验包 / 字幕体验包）保持 ¥0；② 其余算出的 ¥0 包一律改 ¥0.1（67 个）；③ 音乐类包（`group=catMusic` 的 8 个 + 精选 `classical-jazz`/`pop-rock`）价格下限 ¥1。最终价格分布：¥0×2 / ¥0.1×67 / ¥0.5×29 / ¥1×26 / ¥5×54 / ¥10×1 / ¥99×1 / 字幕¥12×1。
+
+**注意**：`build-all-packs.py` 会重写 `packs.json` 和 `catalog.json`；字幕激活码商品（`kind=license`）保留自身价格与时长，不用台数定价覆盖。7 个原有包由 `KEEP_GROUPS` 映射分组，国家包带 `country_code`，**181 个包全部有 group**，都能被筛选器定位。商店前端支持 9 个一级分组（全部/精选/场景/音乐/内容/语言/洲/国家/字幕）+ 二级细分下拉 + 关键词搜索（含中英标题/分类/包号/国家码）+ 顶部定价说明。
+
+2026-11-30 复建后：共 **181 包**（磁贴 67 + 国家 105 + 全库/精选 2 + 原有 7），包目录 112MB（全库包 JSON 30MB / m3u8 6.3MB，5000 台包 3.4MB）。分类包上限 2000 台，全库包不受上限。价格分布：¥99×1 / ¥10×1 / ¥5×54 / ¥1×24 / ¥0.5×29 / 免费×71 / 字幕¥12×1。
+
 手动验收（对齐 M3）：
-- `GET /api/catalog` → 4 个包
-- 免费包（free-experience）：点「免费下载」→ 拿到 `/download/<token>` → 下 m3u8/json
+- `GET /api/catalog` → 181 个包，全部带 `group`
+- 手机视口：筛选到任一包 → 点「加入购物车」→ 底部条「查看购物车」→「统一结账」→ 逐个下载按钮
+- 免费包（free-experience）：加购结账后直接签发 `/download/<token>` → 下 m3u8/json
 - 付费包：manual 网关下也能拿到链接（演示用）；真实收款见 §3
-- 下下的文件丢进电台工坊 App「导入清单」→ 进库可播 ✅
+- 下载的文件丢进电台工坊 App「我的 → 导入电台清单」→ 进库可播 ✅
+- 字幕码（sub-demo-free 免费 / sub-news-daily ¥12）：结账后显示 `RW-SUB-…` 激活码 → **网页版 / 安卓版**「我的 → 激活字幕」输入 → 英文台点 CC 上屏 ✅。iOS 走 App 内 IAP，不输码（见 §1.1）。
+- 凭订单号取回：购物车抽屉里保存最近 5 个订单号，刷新后输入即可重新显示下载/激活码（等待付款的订单也能回来取）。
+
+### 1.2 购物车批量结算（2026-11-30 上线）
+
+- 前端把选中的包号存入 `localStorage`（`rw-shop-cart-v1`），手机底部常驻购物车条；一单可含电台包 + 字幕码，合计 = 各包价格之和。
+- `POST /api/checkout` 请求 `{ "packIds": ["free-experience", "tile-chill", ...], "payer": {} }`（兼容老的单包 `packId`）。
+- 返回 `{ orderId, status, amount_cny, downloads:[{packId,title,url,kind}], licenseCodes:[{packId,title,code}], qrUrl?, note }`。
+- manual / 0 元：`status=paid`，立即逐包签发；wechat 付费：`status=pending` + 收款码，核账后 `status()` 与凭证接口返回同样的 `downloads[]/licenseCodes[]`。
+- `GET /api/order/status?orderId=...` 是买家轮询与「凭订单号取回」的统一入口；`GET /download/<token>?fmt=m3u8|json` 通过订单内逐包 token 鉴权（老单 `dlToken` 仍可用）。
+- **核账金额 = 购物车总额**，不是单个包价；`POST /api/order/proof` 的 OCR 校验也按 `rec.amount_cny` 比对，防止批量单被按单包价误放。
+- 关键步骤「反悔」：筛选栏「↩ 清除筛选，重新选」；购物车抽屉可移除/改选；结账结果区「↩ 回商店改选」回到编辑抽屉；订单生成后锁定购物车（未付款防止误触改单），解锁后仍可回商店继续加购新单；语言切换不丢筛选与购物车状态。
+- 长列表搜索：细分选项 > 5 项时（国家 105 / 语言 32 / 洲 6 等）自动出现「搜索」自动补全输入框（输入过滤 + 点选即生效 + Esc 清空 + 点别处收起），原生 `select` 视觉隐藏保留可访问性兜底；≤ 5 项（如精选 2、内容 1 等）只用原生下拉。
+- 测试覆盖：390×844 手机视口 181 卡无横向溢出；国家→德国筛出 1 包；包号直达；3 包一次结账（2 个电台包 4 个下载链接 + 1 个激活码）；刷新凭订单号取回；wechat pending → confirm → 自动解锁；以上反悔路径 Playwright 全 PASS，零 JS 错误。
+
+### 1.1 字幕高级功能：iOS IAP / Web 激活码（2026-11-30 二次修订）
+
+字幕不是数据包，而是**寰宇听风同源的实时英文字幕服务**。完整链路见 `docs/SUBTITLE-PACK.md`。
+
+**iOS（App Store 审核路径）**：字幕是高级功能，唯一付费入口是 StoreKit IAP。
+- `com.radioworkshop.app.subtitle.month`：自动续订订阅 ¥12/月。
+- `com.radioworkshop.app.subtitle.trial1h`：非消耗型 Price Tier 0，1 小时体验，限一次。
+- App 内提供「恢复购买」；权益由 `Transaction.currentEntitlements` 验证，无激活码、无官网引导。
+- App 内不展示官网 URL / 激活码输入框，规避审核指南 3.1.1。
+
+**官网（仅 Web / 安卓）**：两个 `kind: license` 商品，无文件、无下载链接：
+
+| id | 价格 | 时长 | license_type |
+|---|---|---|---|
+| `sub-demo-free` | 免费 | 1 小时 | trial |
+| `sub-news-daily` | ¥12 | 30 天 | monthly |
+
+运营步骤：
+- 买家下单 → 免费码直接签发；付费码 `pending` → 卖家核到账后 `POST /api/order/confirm`（§3.1）→ 返回 `licenseCode`。
+- 买家在**网页版 / 安卓版**「我的 → 激活字幕」输入码，首次激活才开始计时，一码绑一设备；iOS 用户请在 App 内订阅/体验。
+- 服务端真相源 `shop/orders/licenses.json`（**绝不提交 git**，线上在 `/var/www/radiolist/orders/`）；测试订单/码核账完记得清空。
+- 字幕本身必须联网（Worker 实时转写）；App 缓存到期时间，短期断网不影响解锁判定。
+- 改商品时长/价格：改 `packs.json` 的 `license_hours` / `price_cny` → 重跑 `/usr/bin/python3 scripts/build-all-packs.py`（会保留 license 商品的自定义价格，不再用台数定价覆盖）。
+- App 侧脚本：`rw-iap.js`（原生桥）、`rw-license.js`（双路径权益）、`subtitle-client.js`（寰宇听风移植）、`rw-subtitle.js`（双版本 UI），改后 `npx cap copy ios`。
 
 ## 2. 线上部署（radiolist.ccbreeze.cloud）
 
@@ -110,7 +171,11 @@ server {
 | TLS | Let's Encrypt 独立证书 `radiolist.ccbreeze.cloud` | `certbot certonly --nginx`（http-01，Cloudflare 放行 acme-challenge），443 已指向该证书 |
 | 域名 | Cloudflare → `<SERVER_IP>` | 上线前 radiolist 被源站某 vhost 落到 FastAPI:8100 返回 `{"detail":"Not Found"}`；新增专属 vhost 后接管 |
 
-**全链路已实测通过**：HTTPS 首页 200 / catalog 5 包 / wechat 付费下单 pending / 卖家 confirm→paid→下载华语 m3u8 / 错口令 confirm=401。
+**全链路已实测通过**：HTTPS 首页 200 / wechat 付费下单 pending / 卖家 confirm→paid→下载 / 错口令 confirm=401。
+
+**2026-11-30 22:45 已上线 179 包大目录**：本机 `/usr/bin/python3 scripts/build-all-packs.py` 切包 → 打包 `catalog.json + packages/* + web/{3} + server/{2}`（5.5MB tgz）→ SFTP 上传 → tar 覆盖（先 `sudo cp -a` 备份到 `/var/www/radiolist.bak.20261130-224447`）→ `sudo systemctl restart radiolist`。线上核对：catalog 179 包（国家 105/语言 31/场景 11/内容 11/音乐 8/洲 6/原有 7）、packages 356 文件；关键文件 md5 与本地全一致；免费包下载 30 台、tile-chill 499 台、country-us 500 台、字幕包强制 JSON（6 cues / 5 cues）；付费包 pending → 错口令 401 → 正确口令放行 → 下载正常。测试订单已清空（`orders/orders.json` 复位 `[]`）。本机 Chrome 出网超时（curl 200，属本机环境问题），前端渲染由本地 8091 冒烟 + 文件 md5 双重确认，非线上故障。
+
+**2026-12-01 00:00 移动端 + 购物车版上线**：只传 `web/{index.html,styles.css,shop.js}` + `server/{server.js,gateway.js}` + `catalog.json`（包文件未变），备份 `/var/www/radiolist.bak.<时间戳>` → `sudo systemctl restart radiolist`。线上核对：HTTPS 首页 200 / catalog 181 包且 181 个都有 group / 6 个文件 md5 与本地一致 / 免费包批量单一次签发 1 个下载 + 1 个激活码 / 下载正文正确 / 测试订单已清理。本地 Playwright 手机视口（390×844）全流程 PASS，零 JS 错误。
 
 #### 日常操作（两件）
 
@@ -132,6 +197,8 @@ server {
 # 本机：改了 packs.json / master 后，重新生成
 cd /Users/mac/radio-workshop && /usr/bin/python3 scripts/build-packs.py
 # SFTP 上传到源站 /var/www/radiolist/：packages/* + catalog.json（改了前端/服务再传 web/ 或 server/）
+# ⚠️ macOS 自带 tar 会写入 ._* AppleDouble 元数据，打包务必加 --exclude='._*'，否则线上多出几百个垃圾文件：
+#   tar czf /tmp/rw-deploy.tgz -C shop --exclude='._*' catalog.json packages web/ server/
 # 重启服务：
 sudo systemctl restart radiolist
 ```
@@ -143,9 +210,9 @@ sudo systemctl restart radiolist
 `GATEWAY=wechat` + 个人/小微商家微信收款码，**人工核账**模型：
 
 1. 把你的**微信收款码图片**放到 `shop/web/wechat-pay-qr.png`（前端展示；没放时买家看到「请放置收款码」提示）。
-2. 买家点「购买」→ 后端下单为 `pending`，前端展示收款码 + 订单号，并每 5s 轮询 `/api/order/status`。
-3. 你在微信里核到账后，调 `/api/order/confirm`（带 `RW_ADMIN_TOKEN` 口令）放行 → 买家页自动解锁下载。
-4. 免费包（¥0）走 wechat 网关直接签发，无需扫码。
+2. 买家把多个包加入购物车 → 点「统一结账」→ 后端建**一个** `pending` 订单（金额=购物车总额），前端展示收款码 + 订单号，每 5s 轮询 `/api/order/status`；也可上传付款截图走 OCR 自动核账。
+3. 你在微信里核到账后，调 `/api/order/confirm`（带 `RW_ADMIN_TOKEN` 口令）放行 → 买家页自动解锁**全部**下载/激活码。
+4. 免费包（¥0）或全单 0 元走 wechat 网关直接签发，无需扫码。
 
 ```bash
 GATEWAY=wechat RW_ADMIN_TOKEN=<你的口令> node shop/server/server.js 8090
@@ -157,12 +224,12 @@ curl -X POST http://localhost:8090/api/order/confirm \
 
 **安全边界**：
 - `confirm` 必须带 `RW_ADMIN_TOKEN`，否则 503；`/api/order/confirm` 无口令请求会被 401 拒，**买家无法自助解锁**。
-- 个人收款码无官方查单 API，到账靠人工核对，务必在微信里逐笔核对「金额 = 包价 + 订单对应」再 confirm，防漏收/错收。
-- 若以后升级「微信商户号 + 支付 API」（扫码下单 + 回调自动核账），只需把 `gateway.js` 的 `wechat.createOrder` 换成商户下单、把 `confirm` 换成 webhook 校验，**前端流程不变**。
+- 个人收款码无官方查单 API，到账靠人工核对，务必在微信里逐笔核对「金额 = **购物车总额** + 订单对应」再 confirm，防漏收/错收。
+- 若以后升级「微信商户号 + 支付 API」（扫码下单 + 回调自动核账），只需把 `gateway.js` 的 `orderBatch()` 里 wechat 分支换成商户下单 + webhook 验签后 `fulfill()`，**前端流程不变**。
 
 ### 3.2 其他网关占位
 
-`gateway.js` 另留 `stripe` / `alipay` 占位，配置后把对应 `createOrder` 写实 + `GATEWAY` 切过去：
+`gateway.js` 另留 `stripe` / `alipay` 占位，配置后在 `orderBatch()` 里写实对应分支 + `GATEWAY` 切过去：
 
 | 网关 | 需要的凭据（放 `.env`，别入库） | 实现要点 |
 |---|---|---|
@@ -174,7 +241,7 @@ curl -X POST http://localhost:8090/api/order/confirm \
 
 ## 4. 合规红线（部署后别破，源自 BUSINESS-LEGAL §2/§4）
 
-- App 内仍**零付费入口、零"购买/解锁/VIP"字样**——本商店是 App 外的官网，App 不引用它。
+- App 内**只有字幕 IAP 这一处支付入口**（月卡 + 1 小时体验 + 恢复购买），都走 StoreKit；「我的」页不显示激活码输入框、不放官网链接、不引导站外支付。数据类型包仍在官网卖，App 只做通用导入。
 - 不做跨地域 targeting（不"按用户在 X 国推 X 国外台"）。
 - takedown：权利人投诉 → 官网下架对应包（从 `packages/` + `catalog.json` 移除 + `build-packs` 里删该包）+ App 端标记移除，24h 响应。
 - 台目标注「来自电台自身公开端点，非托管」（已写进 m3u8 注释行 + 商店页脚）。

@@ -1,0 +1,1040 @@
+#EXTM3U
+# PACK: 波兰语电台包
+#EXTINF:0,RMF FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/RMFFM48
+#EXTINF:0,Zloteprzeboje country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba8904-1.mp3
+#EXTINF:0,Radio Nowy Świat country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://go-audio.toya.net.pl/63214
+#EXTINF:0,Radio Plus country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://waw.ic.smcdn.pl/4990-1.aac
+#EXTINF:0,Radio 357 country="Poland" countrycode="PL" language="polish" codec="AAC"
+https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:0,Polskie Radio 24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8080/;.mp3
+#EXTINF:0,Radio Dwójka (MP3) country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://mp3.polskieradio.pl:8902/
+#EXTINF:0,WIELKOPOLSKA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://217.182.76.63:8000/webstream
+#EXTINF:0,Radio Disco Party - Club country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl/shoutcast/7354/stream
+#EXTINF:0,Radio Disco Party - Disco Polo country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7432/stream
+#EXTINF:0,AH.FM: Electronic Dance Music | Trance country="Netherlands" countrycode="NL" language="english,polish" codec="MP3"
+https://eu.ah.fm/live
+#EXTINF:0,Polskie Radio Program 1 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://mp3.polskieradio.pl:8900/
+#EXTINF:0,PR TRÓJKA country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
+#EXTINF:0,Radio Fest 100.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://play.radiofest.pl:8443/fest
+#EXTINF:0,ESKA - Gorąca 20 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/6130-1.mp3
+#EXTINF:0,TOK FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba10-1.mp3#TOK_FM
+#EXTINF:0,ESKA GORĄCA 100 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6120-1.mp3
+#EXTINF:0,Radio Szczecin (128K MP3) country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:11986/prs
+#EXTINF:0,Polskie Radio 24 (NEW STREAM) country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
+#EXTINF:0,Radio Silesia FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7926/stream?sid=1
+#EXTINF:0,Radio Republika country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiotvrepublika.pl:12698/stream
+#EXTINF:0,Polskie Radio Jedynka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://mp3.polskieradio.pl:8900/;.mp3
+#EXTINF:0,Italo4you country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:8018/stream
+#EXTINF:0,Radio Italo4you 256kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s0.radiohost.pl:8018/stream
+#EXTINF:0,Radio Party - Kanał Główny country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s2.radioparty.pl:8015/stream?nocache=4171
+#EXTINF:0,Radioparty.pl Dj Mixes Party country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://djmixes.radioparty.pl:8035/
+#EXTINF:0,Radio RMF Hard and Heavy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY?listenerid=22faa5bd029362874d207dd68f5e4954&awparams=companionAds%3Atrue&aw_0_1st.version=1.1.4%3Ahtml5&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.skey=1649088434&aw_0_req.gdpr=false&aw_0_req.userConsentV2=CPW7rKhPW7rKhFKACAPLCHCgAAAAAEPAAB5YAAARTAJMNS8gC7EscGRaNKoUQIwrCQqgUAFFAMLREYAODgp2VgEuoAWACAVARgRAgxBRgwCAAQCAJCIgJACwQCIAiAAAAgARgIQAETAILACwMAgAFANCxACgAECQgyOCo5TAgIkWiglsrEEoK9hTCAMssAKBRGRUACJAgAWBkJCwcxwBICXCyQJMELxACMAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
+#EXTINF:0,Hitradio Polska country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://51.255.8.139:9090/stream
+#EXTINF:0,Radio Kolor country="Poland" countrycode="PL" language="polish" codec="AAC"
+https://stream.rcs.revma.com/zbq79057xd3vv
+#EXTINF:0,Katolickie Radio Rzeszow - VIA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://62.133.128.18:8040/
+#EXTINF:0,Radio RAM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:9220/ram
+#EXTINF:0,SUPER NOWA RZESZÓW country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/1240-1.mp3
+#EXTINF:0,PR PRZEBOJE PRL country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://mpantusa-danidi01.radioca.st/id1
+#EXTINF:0,Antyradio Classic Rock country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01
+#EXTINF:0,ESKA - Do Pracy country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/6140-1.mp3
+#EXTINF:0,WCPY 92.7 Chicago country="United States" countrycode="US" language="English, Polish" codec="MP3"
+https://usa8.fastcast4u.com/proxy/live?mp=/1
+#EXTINF:0,msRADIO 90s OK country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://audio.msradio.pl/listen/msradio/radio.mp3
+#EXTINF:0,ESKA - Summer City country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/6120-1.mp3
+#EXTINF:0,Radioparty.pl Energy2000 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://energy2000.radioparty.pl:8005/
+#EXTINF:0,Polskie Radio RDC - Radio Dla Ciebie country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream2.nadaje.com:11140/rdc
+#EXTINF:0,Radio Gdansk country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.task.gda.pl:8000/rg1
+#EXTINF:0,JEDYNKA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8900/;
+#EXTINF:0,Antyradio Hard country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://an05.cdn.eurozet.pl/ANTHAR.mp3
+#EXTINF:0,Radio Park FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://sluchaj.radiopark.com.pl:8048/
+#EXTINF:0,Radio Pogoda Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream30.radiostream.pl/tuba138-1.mp3
+#EXTINF:0,Radio ZW country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://stream2.nadaje.com:8022/;stream
+#EXTINF:0,Złote Przeboje Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radiostream.pl/tuba8926-1.mp3
+#EXTINF:0,Meloradio FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5
+#EXTINF:0,Polskie Radio Katowice country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:9212/radiokatowice
+#EXTINF:0,radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://c16.radioboss.fm:18014/stream
+#EXTINF:0,Radio Disco Party - Disco Impreza country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl/shoutcast/7046/stream
+#EXTINF:0,Radio JARD country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://online.jard.pl:8744/jard1
+#EXTINF:0,ESKA 2 KONIN country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/1530-1.mp3
+#EXTINF:0,Antyradio (Katowice) country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://an01.cdn.eurozet.pl/ant-kat.mp3
+#EXTINF:0,Rockserwis.fm country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream9.nadaje.com:8002/live
+#EXTINF:0,Polskie Radio Czwórka country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8
+#EXTINF:0,Radio Jasna Gora country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://online.radiojasnagora.pl:8000/rjg
+#EXTINF:0,Radioparty.pl House Party country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://house.radioparty.pl:8010/
+#EXTINF:0,Radio Silesia country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7926/
+#EXTINF:0,ESKA POZNAŃ country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://ic2.smcdn.pl/2140-1.aac
+#EXTINF:0,Radio Kampus country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://193.0.98.66:8005/
+#EXTINF:0,Radio RMF MAXX country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://rs202-krk.rmfstream.pl/RMFMAXXX48
+#EXTINF:0,Off Radio Krakow country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:13332/offradiokrakow
+#EXTINF:0,PR KIEROWCÓW country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
+#EXTINF:0,Red7.pl - Kanał Główny country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s.red7.pl/stream256
+#EXTINF:0,VOX FM DISCO PARTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6180-1.mp3
+#EXTINF:0,RMF Polskie przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/PPRZEBOJE
+#EXTINF:0,RMF Classic Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs201-krk.rmfstream.pl/rmf_classic_rock
+#EXTINF:0,Radio Alesia country="Belarus" countrycode="BY" language="belarusian,moldovian,polish,russian,ukrainian" hls="1" codec="UNKNOWN"
+https://hls.alesia.live/alesia/aac_hifi.m3u8
+#EXTINF:0,ESKA - Impreska country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/6030-1.mp3
+#EXTINF:0,Radio Glos country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://87.204.92.180:8000/
+#EXTINF:0,Polskie Radio - Czwórka (Program 4) (AAC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream3.polskieradio.pl:8956/;
+#EXTINF:0,CKWR 98.5  "Real Community Radio" Kitchener， ON country="Canada" countrycode="CA" language="chinese,croatian,english,polish" codec="AAC+"
+https://stream2.statsradio.com:8150/stream
+#EXTINF:0,RADIO CLUB DJ country="Poland" countrycode="PL" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" codec="MP3"
+http://4stream.pl:18272/stream
+#EXTINF:0,Radio Dwójka (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://mp3.polskieradio.pl:8952/
+#EXTINF:0,Radio Mbox - Disco Polo country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7222/stream
+#EXTINF:0,Meloradio Wrocław country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ml02.cdn.eurozet.pl/mel-wro.mp3
+#EXTINF:0,Bonton Chełm country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://streaming.inten.pl:8022/bonton.mp3
+#EXTINF:0,Radio Złote Przeboje Białystok country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba8900-1.mp3?cache=1647512038
+#EXTINF:0,Radio DOXA country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://shot.inten.pl:10000/
+#EXTINF:0,Melo Radio Śląsk (Katowice) country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ml01.cdn.eurozet.pl/mel-ktw.mp3
+#EXTINF:0,Disco Party - Lata 90. country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7170/stream
+#EXTINF:0,Radio Olsztyn country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rostr1.radioolsztyn.pl:8443/RO
+#EXTINF:0,RMF PRL country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/PRL
+#EXTINF:0,Nasz Hajmat country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7126/stream
+#EXTINF:0,RMF 80s Disco country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/80SDISCO
+#EXTINF:0,MC Radio country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream4.nadaje.com:8624/mcradio
+#EXTINF:0,Radio 5 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://streaming.radio5.com.pl:8888/radio5suwalki
+#EXTINF:0,Paranormalium {very low bitrate) country="Poland" countrycode="PL" language="polish" codec="OGG"
+https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8
+#EXTINF:0,24Dubstep.pl || DropZone Radio country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+https://stream.24dubstep.pl/radio/8000/mp3_normal
+#EXTINF:0,PLANETA FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://pl01.cdn.eurozet.pl/pla-net.mp3
+#EXTINF:0,Radio Warszawa 106.2 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://streaming01.technologicznie.net:8765/radio_warszawa.mp3
+#EXTINF:0,RMF 70s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/70S
+#EXTINF:0,VOX FM 128kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm
+#EXTINF:0,Polskie Radio - Chopin (Radio Chopin) (AAC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream3.polskieradio.pl:8960/;
+#EXTINF:0,SHMU FM country="United Kingdom" countrycode="GB" language="English, Polish" codec="MP3"
+http://stream.shmu.org.uk:8000/shmufm_high.mp3
+#EXTINF:0,Antyradio Made In Poland country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04
+#EXTINF:0,Radio Dzwiek country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://streamhls.radiodzwiek.slask.pl/dzwiek/hls.m3u8
+#EXTINF:0,Radioparty.pl Vocal Trance country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://s2.radioparty.pl:8025/vocaltrance
+#EXTINF:0,Radio Anime24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:7028/;
+#EXTINF:0,BEZPIECZNA PODRÓŻ country="Poland" countrycode="PL" language="Polish" codec="MP3"
+https://ssl-1.radiohost.pl:9162/stream
+#EXTINF:0,Radio Muzyka Dwoch Serc country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7272/stream
+#EXTINF:0,RMF Gamemusic country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+http://195.150.20.243:8000/rmf_gamemusic
+#EXTINF:0,RMF Hip Hop country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/HIPHOP
+#EXTINF:0,RMF Celtic country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.7/CELTIC
+#EXTINF:0,Radio Śpioch country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7138/
+#EXTINF:0,Radio Baobab country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.radiobaobab.pl:8000/radiobaobab.mp3
+#EXTINF:0,Chilli ZET Salon polski country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ch03.cdn.eurozet.pl/CHIPOL.mp3
+#EXTINF:0,RMF 4 DANCE & RNB country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs6-krk2.rmfstream.pl/rmf_4
+#EXTINF:0,4Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7102/stream
+#EXTINF:0,House of Funk country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://houseoffunk.eu:8443/live
+#EXTINF:0,Kicks Fm country="United Kingdom" countrycode="GB" language="Polish" codec="MP3"
+https://s6.citrus3.com:8452/stream
+#EXTINF:0,Public Health Radio Polish country="France" countrycode="FR" language="polish" codec="MP3"
+https://publichealthradiopl.ice.infomaniak.ch/publichealthradiopl-128.mp3
+#EXTINF:0,Radio Pogoda Gdańsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radiostream.pl/tuba145-1.mp3
+#EXTINF:0,Radio Złote Przeboje - Bieszczady country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba8946-1.mp3
+#EXTINF:0,Tail FM Poland country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://play.ogon.ovh:8810/tail-fm
+#EXTINF:0,Radio Chrystusa Króla country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radiochrystusakrola.pl:8080/;stream.mp3
+#EXTINF:0,Radio Borowiaczek country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7228/stream
+#EXTINF:0,Radio ZET 128 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
+#EXTINF:0,Eska - Rzeszów country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/2240-1.mp3
+#EXTINF:0,RMF Blues country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/BLUES
+#EXTINF:0,Rock Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba8-1.mp3?cache=1650763965
+#EXTINF:0,RMF 80s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/80S
+#EXTINF:0,RMF 90s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/90S
+#EXTINF:0,Radio Krakow country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:9116/radiokrakow
+#EXTINF:0,WKSU HD4 News & More country="United States" countrycode="US" language="english,hungarian,polish" codec="MP3"
+https://live.ideastream.org/wksu4.128.mp3
+#EXTINF:0,RMF Szanty country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://217.74.72.11/SZANTY
+#EXTINF:0,Lem FM country="Poland" countrycode="PL" language="carpatho-rusyn,polish" codec="MP3"
+https://n0c.radiojar.com/2fa0gbhr9bhvv?rj-ttl=5&rj-tok=AAABh7kj8tYAECMngkiX78DmuA
+#EXTINF:0,Żak - Studenckie Radio Politechniki Łódzkiej country="Poland" countrycode="PL" language="polish" codec="OGG"
+http://lodz.radio.pionier.net.pl:8000/radiozak.ogg
+#EXTINF:0,RMF24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://rmfstream1.interia.pl/rmf_24
+#EXTINF:0,Radio RMF24.pl country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
+#EXTINF:0,Proradio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radiointernetowe.net:7802/
+#EXTINF:0,Polskie Radio Dzieciom country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
+#EXTINF:0,ZET DANCE country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://pl01.cdn.eurozet.pl/ZETDAN.mp3
+#EXTINF:0,Cmp3 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s.radiocmp3.eu/edm256
+#EXTINF:0,CoSTa's Ambient Radio country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3
+#EXTINF:0,Radio DHT (kanał drugi) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://maggie.torontocast.com:8100/stream/3/
+#EXTINF:0,Polka Jammer Station country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://199.58.161.66/
+#EXTINF:0,Radioparty.pl country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s7.radioparty.pl:8000/
+#EXTINF:0,Trendy Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.trendyradio.pl:8000/h
+#EXTINF:0,RMF Gold country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/GOLD
+#EXTINF:0,RMF Ballady country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/NOSTALGIA
+#EXTINF:0,Polskie Radio Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:8578/poznan
+#EXTINF:0,ESKA GO country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6200-1.mp3
+#EXTINF:0,RMF Party country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/PARTY
+#EXTINF:0,Antyradio Unplugged country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://an05.cdn.eurozet.pl/ANTUNP.mp3
+#EXTINF:0,Radio Lipsko country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7298/;
+#EXTINF:0,RMF Polski Hip Hop country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://217.74.72.10/rmf_trend_sounds
+#EXTINF:0,Radio Bielsko country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.rcs.revma.com/062uq3z3kwzuv
+#EXTINF:0,Rmf Fm Polska country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48
+#EXTINF:0,EL-Stacja HQ country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radio.el-stacja.pl:8000/elstacja320mp3
+#EXTINF:0,Polmax Kolędy country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+https://stream.zeno.fm/vorzdeodup8uv
+#EXTINF:0,Radio Jedynka country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://mp3.polskieradio.pl:8950/
+#EXTINF:0,Radio Sto country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7278/stream
+#EXTINF:0,Radio Fara country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://62.133.128.22:8000/
+#EXTINF:0,Radio Rekord FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream2.nadaje.com:8108/
+#EXTINF:0,Radio Zet na Rower -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://zt06.cdn.eurozet.pl/ZETNAR.mp3?t=1709720397160?redirected=06
+#EXTINF:0,Radio Pielgrzym - pieśni po polsku country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://shoutcast.com.pl:9444/
+#EXTINF:0,Meloradio Kielce country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ml03.cdn.eurozet.pl/mel-klc.mp3
+#EXTINF:0,Radio Mbox country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://panel.radiombox.pl/radio/8000/RadioMbox128
+#EXTINF:0,Disco Radio country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+http://kiyi.radioca.st:8108/stream
+#EXTINF:0,Kiss FM Poland country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+https://streaming.g-news.pl:8090/kissfm
+#EXTINF:0,Radio Polska NL country="Netherlands" countrycode="NL" language="polish" codec="MP3"
+https://stream.radiopolskanl.nl/listen/radiopolskanl/radio.mp3
+#EXTINF:0,Radioparty.pl Trance Party country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://trance.radioparty.pl:8015/
+#EXTINF:0,Radioparty.pl ACC+ country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://s2.radioparty.pl:7000/stream64aac
+#EXTINF:0,Radio Q 100，7FM - Lokalne radio z Kutna country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://79.188.161.82:8020/;stream.mp3
+#EXTINF:0,Radio Palotti FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl:7074/stream
+#EXTINF:0,Polskie Radio 1030 Chicago WNVR country="United States" countrycode="US" language="english,polish" codec="MP3"
+https://s1.reliastream.com/proxy/polskieradio?mp=/stream
+#EXTINF:0,RMF 5 Lagodne Przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/RMF5
+#EXTINF:0,bounce country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://streaming.bounce.radio/streamhd
+#EXTINF:0,DJ Tekness country="Germany" countrycode="DE" language="Dutch, English, German, Polish" codec="MP3"
+http://stream.zeno.fm/xcmv558wquhvv
+#EXTINF:0,Program 3 (Trójka) language="polish" codec="MP3"
+http://mp3.polskieradio.pl:8904/;.mp3
+#EXTINF:0,Mazurske Radijo country="Poland" countrycode="PL" language="masurian,polish" codec="MP3"
+https://stream-172.zeno.fm/h6af85mhunhvv
+#EXTINF:0,Radio Emaus country="Poland" countrycode="PL" language="polish" codec="OGG"
+http://stream.radioemaus.pl:8000/oggstream
+#EXTINF:0,RMF DANCE FAKTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.7/rmf_dance_f
+#EXTINF:0,RMF Polski Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.9/rmf_polski_rock
+#EXTINF:0,Radio Mirage - Italo Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:9569/stream
+#EXTINF:0,I Love Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7150/stream
+#EXTINF:0,Norda FM country="Poland" countrycode="PL" language="cassubian,polish" hls="1" codec="AAC"
+http://ls.tkchopin.pl:1935/norda/nordafm_aac_128/playlist.m3u8
+#EXTINF:0,RMF Relaks country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/RELAKS
+#EXTINF:0,RMF Dla dzieci country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/BABY
+#EXTINF:0,RMF Sloneczne Przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/SPRZEBOJE
+#EXTINF:0,RMF Rock country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/ROCK
+#EXTINF:0,Radio Italo4you 64kbps country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s0.radiohost.pl:8018/Italo4you
+#EXTINF:0,RMF Top 30 dance country="Poland" countrycode="PL" language="Polish" codec="MP3"
+https://rs102-krk-cyfronet.rmfstream.pl/rmf_top_5_dance
+#EXTINF:0,Meloradio Opole country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ml02.cdn.eurozet.pl/mel-opl.mp3
+#EXTINF:0,RMF Cuba country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.8/CUBA
+#EXTINF:0,Radio Podlasie 2 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7438/stream/1/
+#EXTINF:0,Radio FAMA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream2.nadaje.com:8076/
+#EXTINF:0,Radio Start country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7644/stream
+#EXTINF:0,Radio Gra Wroclaw country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://rmfstream2.interia.pl:8000/radio_gra
+#EXTINF:0,Katolickie Radio Podlasie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7038/
+#EXTINF:0,Radio Warmii i Mazur country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rostr1.radioolsztyn.pl:8843/RWiM
+#EXTINF:0,Radio Chrzescijanin Muzyka instrumentalna country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7172/
+#EXTINF:0,RMF PRL + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/PRLF
+#EXTINF:0,RMF Niezapomniane melodie + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/NIEZAPOMNIANEMELODIEF
+#EXTINF:0,Radio RSC country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.rcs.revma.com/94fud6a6z72vv
+#EXTINF:0,Radio RMF Classic country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs103-krk-cyfronet.rmfstream.pl/rmf_classic
+#EXTINF:0,RMF FM 48 Kbps country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs101-krk.rmfstream.pl/RMFFM48
+#EXTINF:0,Radio Żuławy country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.radiojar.com/q87xmtvrrg8uv
+#EXTINF:0,Radio Odzew country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream12.hosterion.pl/stream/odzew
+#EXTINF:0,MELORADIO POZNAŃ country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ml03.cdn.eurozet.pl/mel-poz.mp3
+#EXTINF:0,Radio Wroclaw Kultura country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:9230/rwkultura
+#EXTINF:0,Radio Strefa Muzy country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiosm.pl:8000/radio.mp3
+#EXTINF:0,Radio Sfera country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://158.75.34.231:8000/sfera.mp3
+#EXTINF:0,Radio Mrągowo country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.radiomragowo.pl/listen/radio_mragowo/radio.mp3?t=1773333890924
+#EXTINF:0,Fiorda.fm country="Poland" countrycode="PL" language="polish,ukrainian" codec="MP3"
+http://cast1.torontocast.com:2280/;?type=http&nocache=42
+#EXTINF:0,Radio Max Hit Polska country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7370/stream
+#EXTINF:0,Radio Mbox - Gold Hits country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7276/stream
+#EXTINF:0,Red7 - Kanał EDM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s.red7.pl/edm256
+#EXTINF:0,coloRadio+Zett country="Germany" countrycode="DE" language="czech,german,polish" codec="MP3"
+http://studio.coloradio.org:8000/coloradio-a.mp3
+#EXTINF:0,Radio Magic Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7686/stream
+#EXTINF:0,Radio Łódź country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://217.113.224.171/RadioLodz-1-HQ.aac
+#EXTINF:0,Radio Afera country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radio.afera.com.pl/afera128.mp3
+#EXTINF:0,Radio DHT (kanał główny) country="Poland" countrycode="PL" language="english,polish" codec="AAC+"
+https://radiodht.com/stream_main/
+#EXTINF:0,Radio Mirage - Euro Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s0.radiohost.pl:9569/;
+#EXTINF:0,Spinacz country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://cinemamovies.pl:8563/
+#EXTINF:0,Schwendermarkt country="Austria" countrycode="AT" language="english,german,hungarian,polish,yugoslavian" codec="MP3"
+https://laut.fm/schwendermarkt
+#EXTINF:0,DzikieRadio country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:11250/stream
+#EXTINF:0,NOTE.radio country="United Kingdom" countrycode="GB" language="English, Polish" codec="MP3"
+http://s5.citrus3.com:8028/stream
+#EXTINF:0,Radio Pasja Warszawa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+http://91.232.4.33:8049/stream2
+#EXTINF:0,RADIO ZAWIERCIE country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:9078/live
+#EXTINF:0,Tyflo radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radio.tyflopodcast.net/
+#EXTINF:0,Radio Chrześcijanin (Jakość dźwięku (MP3)) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7002/mountpoint
+#EXTINF:0,Radio Super FM 97，5 FM - Szczecin country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.super.fm:8443/superfm.mp3?1703660705890
+#EXTINF:0,Radio Chrzescijanin - 2 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7002/;
+#EXTINF:0,Radio ZET 128 Kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt02.cdn.eurozet.pl/zet-old.mp3
+#EXTINF:0,Radio Kaszëbë country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://x.radiokaszebe.pl:9000/
+#EXTINF:0,Radio Tango Uno country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://radiotangouno-online.pl/radio/8000/radio.mp3
+#EXTINF:0,RMF 90s Dance country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/90SDANCE
+#EXTINF:0,Radio Kolobrzeg country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://graj.radiokolobrzeg.pl:8000/
+#EXTINF:0,Radio Misiek country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://stream.zeno.fm/5hfdntgf8yzuv
+#EXTINF:0,Polmax FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://stream.zeno.fm/1gg3kbnzbceuv
+#EXTINF:0,MELORADIO FAST SONGS country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ml02.cdn.eurozet.pl/MELFST.mp3
+#EXTINF:0,Katolickie Radio Diecezji Plockiej country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7760/
+#EXTINF:0,Radio Mirage Prywatka country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+http://91.232.4.33:7214/
+#EXTINF:0,U-RADIO TRANCE country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.zeno.fm/n8yr1d9g9whvv
+#EXTINF:0,Konin FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream2.technologicznie.net/konin.fm
+#EXTINF:0,Radio Pasja - Relaks country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8102/
+#EXTINF:0,Supernova Party country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ic2.smcdn.pl/6160-1.mp3#Supernova_Party
+#EXTINF:0,Muzyczna Oaza country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7100/stream
+#EXTINF:0,Radio Szczecin Extra country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:8200/szczecinfm
+#EXTINF:0,Antyradio Covers country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://an.cdn.eurozet.pl/ANTCOV.mp3
+#EXTINF:0,ZET Pop Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt.cdn.eurozet.pl/ZETPRK.mp3
+#EXTINF:0,Radio Bunt country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://cast6.asurahosting.com/proxy/radiobun/status-json.xsl
+#EXTINF:0,Radio Gra Torun country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://31.192.216.7:8000/radio_gra
+#EXTINF:0,RMF FITNESS FAKTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.7/rmf_fitness_f
+#EXTINF:0,Radio Chrzescijanin Dzieci country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7410/;
+#EXTINF:0,Radio Płońsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.radioplonsk.pl:9360/
+#EXTINF:0,Radio Malbork country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:9022/
+#EXTINF:0,Polskie Radio Program 2 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream3.polskieradio.pl:8952/;.mp3
+#EXTINF:0,RMF Ballady + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/NOSTALGIAF
+#EXTINF:0,Wasze Radio FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://sluchaj.link:5443/wasze
+#EXTINF:0,Wesoła 43 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7650/stream
+#EXTINF:0,RMF Reggae country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/REGGAE
+#EXTINF:0,Radio pejpal country="Poland" countrycode="PL" language="English, Polish" codec="MP3"
+https://radio.pejpal.cloud/stream
+#EXTINF:0,Radio Radom country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream6.nadaje.com:15292/radioradompl
+#EXTINF:0,Chillizet Ladies -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01
+#EXTINF:0,Radio Rodzina country="Poland" countrycode="PL" language="Polish" codec="MP3"
+http://sluchaj.radiorodzina.pl/RadioRodzinaWroclawLIVE.mp3
+#EXTINF:0,RMF Smooth Jazz country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/SJAZZ
+#EXTINF:0,RMF3 Pop Rock country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/RMF3
+#EXTINF:0,RMF Sloneczne Przeboje + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/SPRZEBOJEF
+#EXTINF:0,RMF Bravo + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/BRAVOF
+#EXTINF:0,RMF Polska Alternatywa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/POLSKAALTERNATYWA
+#EXTINF:0,RMF MAXXX Hop bec country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/HOPBEC
+#EXTINF:0,Leliwa country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://streaming.g-news.pl/radio/8050/leliwa
+#EXTINF:0,RMF Chillout + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/CHILLOUTF
+#EXTINF:0,RMF Chillout country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/CHILLOUT
+#EXTINF:0,RMF PIOSENKA FILMOWA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://217.74.72.10/rmf_piosenka_filmowa
+#EXTINF:0,MDK Space Radio country="Mexico" countrycode="MX" language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" codec="MP3"
+https://radio.mdkband.com/stream.mp3
+#EXTINF:0,Supernova Super 13 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ic2.smcdn.pl/6230-1.mp3#Supernova_Party
+#EXTINF:0,Radio Ocean Dusz country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7022/
+#EXTINF:0,Zet 90s country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt02.cdn.eurozet.pl/ZET090.mp3
+#EXTINF:0,Slonskie Radio Hitmix country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7294/
+#EXTINF:0,RMF LADY PANK country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.9/LADYPANK
+#EXTINF:0,RMF Michael Jackson country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.9/MICHALEJACKSON
+#EXTINF:0,RMF Beatlemania country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.8/BEATLEMANIA
+#EXTINF:0,Radio Centrum Rzeszow country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://62.93.41.27:8000/;stream/1
+#EXTINF:0,Radio Asymetria country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://evcast.mediacp.eu:1290/
+#EXTINF:0,RMF MAXX Hop bęc" country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.244/rmf_hop_bec
+#EXTINF:0,RMF POPLISTA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.242:8000/rmf_poplista
+#EXTINF:0,RMF HOT NEW country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.245/rmf_hot_new
+#EXTINF:0,Radio Fiorda country="Poland" countrycode="PL" language="polish,ukrainian" codec="MP3"
+https://radiofiorda.pl/stream/
+#EXTINF:0,Damismania Dj Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7512/
+#EXTINF:0,WPNA 103，1 FM country="United States" countrycode="US" language="English, Polish" codec="MP3"
+https://mercury.reliastream.com/proxy/wpnafmad?mp=/stream
+#EXTINF:0,RaveFM country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+http://ravefm.org:9850/ravefm
+#EXTINF:0,RMF 80s + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/80SF
+#EXTINF:0,Radio Puzzle country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7572/
+#EXTINF:0,Radio Eska Starachowice country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ic1.smcdn.pl/2400-1.mp3
+#EXTINF:0,Radio Guardian country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7508/stream
+#EXTINF:0,Radio Disco-Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiodd.cloud/radio/8000/radio.mp3
+#EXTINF:0,RMF Grunge + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/GRUNGEF
+#EXTINF:0,Radio Orbit country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7390/stream
+#EXTINF:0,Radio Kujawy country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radio.kujawy.info:9940/
+#EXTINF:0,rockserwis.fm (ACC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream9.nadaje.com:8002/live.aac
+#EXTINF:0,Radio ZET Kids country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
+#EXTINF:0,Radio Starogard country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.rcs.revma.com/5wegfyrra2zuv
+#EXTINF:0,Radio Moni Raj country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7646/stream
+#EXTINF:0,Radio Gorzów country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream02.radiogorzow.pl:10115/
+#EXTINF:0,Radio Paweł country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl/shoutcast/7024/stream
+#EXTINF:0,RMF w pracy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/WPRACY
+#EXTINF:0,RadioBEST.pl country="Poland" countrycode="PL" language="polish" codec="AAC"
+https://stream.rcs.revma.com/k7z0hu129s3vv
+#EXTINF:0,Radio RMF MAXXX OLESNICA country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs103-krk-cyfronet.rmfstream.pl/MAXXXOLE
+#EXTINF:0,Radio Chopin country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8910/
+#EXTINF:0,Radio SAR - Studencka Agencja Radiowa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://stream.radiosar.pl/hdmain.mp3
+#EXTINF:0,ModFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radio.modules.pl:8500/;
+#EXTINF:0,AWANGARDA.FM country="Poland" countrycode="PL" language="english,french,german,polish" codec="MP3"
+https://stream.zeno.fm/mf9ewmbuaq8uv
+#EXTINF:0,Red7 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s.red7.pl:8005/stream256
+#EXTINF:0,Radio Szczecin (64K AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream4.nadaje.com:11986/prs.aac
+#EXTINF:0,KChT country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://listen.radioking.com/radio/274180/stream/320404
+#EXTINF:0,Nasze Nowe Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7388/stream
+#EXTINF:0,Radio Centrum Lublin country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream12.hosterion.pl/stream/akademickieradiocentrum
+#EXTINF:0,RADIO WARTA country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7446/;
+#EXTINF:0,radio 7 mlawa country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://137.74.5.240:443/;
+#EXTINF:0,Radio Wroclaw country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:9240/prw
+#EXTINF:0,Radio Warszawa 106.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream2.technologicznie.net/radio_warszawa.mp3
+#EXTINF:0,Radio Ostrowiec 95.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7050/stream/1/;?type=http
+#EXTINF:0,Radio Stargard 90，3 FM - Twoje pierwsze radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://51.77.59.65:8100/stream.mp3
+#EXTINF:0,Jazzkultura country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.radio.co/s1136b59f3/listen
+#EXTINF:0,RADIO BEZPIECZNA PODRÓŻ country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:9344/live
+#EXTINF:0,Radio Zet Love -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://zt06.cdn.eurozet.pl/ZETLOV.mp3?t=1709719922445?redirected=06
+#EXTINF:0,Radio Gdańsk REGIONY DAB2 country="Poland" countrycode="PL" language="kashubian,polish" codec="MP3"
+https://stream.task.gda.pl:8443/rg4
+#EXTINF:0,Radio Fraszka country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7132/;
+#EXTINF:0,Radio Mbox - Polska Muzyka country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7072/stream
+#EXTINF:0,MojePolskieRadio - Radio Dzieciom country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8916/
+#EXTINF:0,MojePolskieRadio - PolskieRadio24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8080/
+#EXTINF:0,Antyradio Makak country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://an05.cdn.eurozet.pl/ANTMAK.mp3?redirected=05
+#EXTINF:0,Radio Fama Slupsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:9024/;
+#EXTINF:0,Radio I country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ice2.radioi.pl:8443/stream
+#EXTINF:0,Radio FAMA Tomaszów country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream2.nadaje.com:8078/;
+#EXTINF:0,Katolickie Radio Via country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.dar.fm/31199
+#EXTINF:0,MojePolskieRadio - РАДИО ПОЛЬША country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8914/
+#EXTINF:0,Radio Mbox - Club country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7204/stream
+#EXTINF:0,Radio Sierpc country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:10700/stream
+#EXTINF:0,Radio SOK Sulecin country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://s3.slotex.pl:7230/stream/1/?sid=1
+#EXTINF:0,Radio Pasja - Dance 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:9466/stream2
+#EXTINF:0,Radio Spin country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s01.radiospin.pl:8080/stream
+#EXTINF:0,RADIO SUPER EXPRESS country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6260-1.mp3
+#EXTINF:0,Głos Nadziei country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:9548/index
+#EXTINF:0,Radio Pasja - Pop 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8084/stream2
+#EXTINF:0,Polskie Radio Dla Zagranicy country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8908/
+#EXTINF:0,Radio UAP country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://radiouap.radiocult.fm/stream
+#EXTINF:0,RMC - RADIO MUZYKA CZLOWIEK country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7030/stream/
+#EXTINF:0,RADIO TON PL country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7310/;
+#EXTINF:0,Radio RM80 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:9011/stream
+#EXTINF:0,Radio Pielgrzym Kazania country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://radiointernetowe.net:9450/
+#EXTINF:0,Radio Melody Express country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7588/stream
+#EXTINF:0,RMF Party + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/PARTYF
+#EXTINF:0,RMF Alternatywa + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/ALTERNATYWAF
+#EXTINF:0,RMF Blues + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/BLUESF
+#EXTINF:0,Radio Nowej Generacji country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7488/stream
+#EXTINF:0,RMF 90s + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/90SF
+#EXTINF:0,Radio FTM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl:7792/stream
+#EXTINF:0,Niepokalana.FM country="Poland" countrycode="PL" language="Polish" codec="MP3"
+http://stream2.technologicznie.net/niepokalana_fm.mp3
+#EXTINF:0,Radio Victoria country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.v4.radiovictoria.pl:8176/;
+#EXTINF:0,Radio Danielka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7088/
+#EXTINF:0,MaxPlay FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/8880/stream
+#EXTINF:0,Margaretka FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7260/stream
+#EXTINF:0,Radio Pasja - Chillout country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8108/
+#EXTINF:0,Radio PiK country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.radiopik.pl:9004/
+#EXTINF:0,Radio Pasja - Pop country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8084/
+#EXTINF:0,Radio Elbląg country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rostr1.radioolsztyn.pl:8543/ELBLAG
+#EXTINF:0,Radio Muzyczny Zakątek country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7336/stream
+#EXTINF:0,SoundFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7494/
+#EXTINF:0,RMF Depeche Mode + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.7/DEPECHEMODEF
+#EXTINF:0,Radio Znin FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:8052/
+#EXTINF:0,RMF Depeche Mode country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.7/DEPECHEMODE
+#EXTINF:0,Radio Pasja - Relaks 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8102/stream2
+#EXTINF:0,Radio Pasja - Klubowa 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:9460/stream2
+#EXTINF:0,VOX FM HIT 22 country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6020-1.mp3
+#EXTINF:0,Radio Pasja - Chillout 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8108/stream2
+#EXTINF:0,Bohema Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7262/stream
+#EXTINF:0,ESKA NEWS WROCŁAW country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://ic1.smcdn.pl/6250-1.mp3
+#EXTINF:0,Muzyczny Beat FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7034/stream
+#EXTINF:0,Radio Karolinka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8358/stream
+#EXTINF:0,RMF Francais + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/FRANCAISF
+#EXTINF:0,Radio MagMa country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7180/stream
+#EXTINF:0,RMF MAXXX KROSNO country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
+#EXTINF:0,Radio Pielgrzym English country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://shoutcast.com.pl:9448/
+#EXTINF:0,Polmax 2 country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://stream.zeno.fm/szxcunxzbceuv
+#EXTINF:0,Eska zamość 128 country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ic2.smcdn.pl/2230-1.mp3
+#EXTINF:0,Radio Chrzescijanin Biblia country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s1.slotex.pl:7116/;
+#EXTINF:0,RMF Club country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/CLUB
+#EXTINF:0,RMF 2 Pop country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/RMF2
+#EXTINF:0,RMF Rock Progresywny + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/ROCKPROGRESYWNYF
+#EXTINF:0,RMF 80s Disco + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/80SDISCOF
+#EXTINF:0,RMF Rock + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/ROCKF
+#EXTINF:0,RMF Styl + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/STYLF
+#EXTINF:0,Radio Light Motiv country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7226/stream
+#EXTINF:0,Radio LagoonFm country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7828/
+#EXTINF:0,Radio Slask country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl:7022/stream
+#EXTINF:0,UJOT FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream.ujot.fm/
+#EXTINF:0,RMF TOP 30 PL country="Poland" countrycode="PL" language="Polish" codec="MP3"
+http://195.150.20.244/rmf_top_5_pl
+#EXTINF:0,RMF Reggae + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/REGGAEF
+#EXTINF:0,Radio RAM (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream2.nadaje.com:9228/ram.aac
+#EXTINF:0,RMF Queen + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.8/QUEENF
+#EXTINF:0,MojePolskieRadio - Jedynka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8900/
+#EXTINF:0,Radio Mirage - Space country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ssl-1.radiohost.pl:9563/stream?ver=987766
+#EXTINF:0,Radio Gold Live country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7062/;
+#EXTINF:0,Radio SUD country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream2.nadaje.com:8012/
+#EXTINF:0,Radio Krupski Młyn country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s3.slotex.pl:7346/stream
+#EXTINF:0,nadzieja.FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+https://s5.radio.co/s34fca8455/listen
+#EXTINF:0,Radio Pasja - Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:9466/
+#EXTINF:0,Twoje Radio Szczecin country="Poland" countrycode="PL" language="polish" codec="OGG"
+http://51.77.59.65:8000/stream.ogg
+#EXTINF:0,Radio Vaticana Polska country="The Holy See" countrycode="VA" language="latin,polish" codec="MP3"
+https://radio.vaticannews.va/stream-pl
+#EXTINF:0,Radio Styl FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7196/stream
+#EXTINF:0,Radio Pasja - Klubowa country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:9460/
+#EXTINF:0,MojePolskieRadio - Czworka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.polskieradio.pl:8906/
+#EXTINF:0,RadioCmp3.eu - Kanał EDM - Electronic Dance Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.cmp3.eu/edm
+#EXTINF:0,Lagoon FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7828/stream
+#EXTINF:0,RMF 2 Pop + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/RMF2F
+#EXTINF:0,RMF Gold + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/GOLDF
+#EXTINF:0,RMF 90s Dance + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/90SDANCEF
+#EXTINF:0,RMF 5 Lagodne Przeboje + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/RMF5F
+#EXTINF:0,RMF Fitness country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/FITNESS
+#EXTINF:0,Radio Horyzont country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7328/
+#EXTINF:0,Radio Cyganeczka country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://s1.slotex.pl/shoutcast/7474/stream
+#EXTINF:0,RMF Swieta country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/SWIETA
+#EXTINF:0,Radio Kącik Rodzinny country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7374/stream
+#EXTINF:0,RMF Koledy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/KOLEDY
+#EXTINF:0,RMF MAXXX Hop bec + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/HOPBECF
+#EXTINF:0,RMF Smooth Jazz + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/SJAZZF
+#EXTINF:0,RMF Bravo country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/BRAVO
+#EXTINF:0,RMF Relaks + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/RELAKSF
+#EXTINF:0,Gra Wrocław country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://rmfstream2.interia.pl:8000/radio_gra_wroc
+#EXTINF:0,Radio Gniezno country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:8012/;
+#EXTINF:0,RMF Swieta + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/SWIETAF
+#EXTINF:0,RMF Dla dzieci + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/BABYF
+#EXTINF:0,RMF Koledy + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/KOLEDYF
+#EXTINF:0,Fitness Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7414/stream
+#EXTINF:0,Toksyna FM Chillout & More country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8050/
+#EXTINF:0,Radio UWM FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://213.184.18.156:8000/
+#EXTINF:0,Radio Fama Zyrardow country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:13770/
+#EXTINF:0,R357 country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8
+#EXTINF:0,RMF Trend sounds + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/TRENDSOUNDSF
+#EXTINF:0,RMF Maxx Włocławek country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs102-krk-cyfronet.rmfstream.pl/rmf_maxxx_wlc
+#EXTINF:0,RMF 60s country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.150.20.242:8000/rmf_60s
+#EXTINF:0,Radio Parada 96.00 fm country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:15274/live
+#EXTINF:0,RMF LADY PANK + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.9/LADYPANKF
+#EXTINF:0,Radio Racja country="Poland" countrycode="PL" language="belarusian,polish" codec="AAC+"
+http://air.racyja.com:8000/aacp128
+#EXTINF:0,RMF Grunge country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/GRUNGE
+#EXTINF:0,RMF Cuba + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.8/CUBAF
+#EXTINF:0,RMF Beatlemania + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.8/BEATLEMANIAF
+#EXTINF:0,RMF Michael Jackson + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.9/MICHALEJACKSONF
+#EXTINF:0,Radio Osjaków country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://stream20.hosterion.pl:7095/stream
+#EXTINF:0,Złote Przeboje Bydgoszcz country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://radiostream.pl/tuba8902-1.mp3
+#EXTINF:0,Toksyna FM DJ Channel country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8040/
+#EXTINF:0,Paranormalium country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://shoutcast.paranormalium.pl:8000/5
+#EXTINF:0,Radio TCZEW country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://195.191.180.5:8000/live
+#EXTINF:0,Radio ESKA Braniewo country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://waw.ic.smcdn.pl/2520-2.aac
+#EXTINF:0,Radio Na Tak country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://c30.radioboss.fm:8615/stream
+#EXTINF:0,Woods Hit Radio AC country="Trinidad and Tobago" countrycode="TT" language="arabic,english,french,german,italian,polish,portuguese,russian,spanish,swiss" codec="MP3"
+https://cast4.asurahosting.com/proxy/nigel/stream
+#EXTINF:0,RMF MAXXX Szczecin country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://217.74.72.10/rmf_maxxx_szc
+#EXTINF:0,RMF Hip Hop + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/HIPHOPF
+#EXTINF:0,Music Family country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7216/stream
+#EXTINF:0,Gdynia Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://51.255.8.139:8064/stream
+#EXTINF:0,Radio Eska 2 Kultowe Polskie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://waw.ic.smcdn.pl/6040-1.aac
+#EXTINF:0,Radio Kraków - Sport country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream3.nadaje.com:9128/radiokrakow
+#EXTINF:0,Chillout Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://panel.nadaje.com:9004/
+#EXTINF:0,RMF Queen country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.8/QUEEN
+#EXTINF:0,RMF MAXX SUNRISE country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://195.150.20.7/MAXXSUNF
+#EXTINF:0,Radio Wiatraczek country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7082/stream
+#EXTINF:0,Toksyna FM New Romantic country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8020/
+#EXTINF:0,Radio Opatów country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream2.nadaje.com:11144/;stream
+#EXTINF:0,Toksyna FM Elektronica country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8010/
+#EXTINF:0,Rock FM Bydgoszcz country="Poland" countrycode="PL" language="Polish" codec="MP3"
+http://217.182.76.63:8000/rfmweb
+#EXTINF:0,Radio Zachód (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream02.zachod.pl:10113/
+#EXTINF:0,RMF Rock Progresywny country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.8/ROCKPROGRESYWNY
+#EXTINF:0,Radio Akord country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7122/
+#EXTINF:0,RMF Alternatywa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/ALTERNATYWA
+#EXTINF:0,Radio Pasja country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://91.232.4.33:8049/
+#EXTINF:0,RMF TOP 30 POP country="Poland" countrycode="PL" language="Polish" codec="MP3"
+http://195.150.20.245/rmf_top_5_pop
+#EXTINF:0,RMF Trend sounds country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.7/TRENDSOUNDS
+#EXTINF:0,RMF Piosenka literacka + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/PIOSENKALITERACKAF
+#EXTINF:0,RMF Przeboj roku + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/PRZEBOJROKUF
+#EXTINF:0,RMF 20 lat + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/20LATF
+#EXTINF:0,RMF Niezapomniane melodie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/NIEZAPOMNIANEMELODIE
+#EXTINF:0,RMF Przeboj roku country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/PRZEBOJROKU
+#EXTINF:0,RMF w pracy + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.10/WPRACYF
+#EXTINF:0,RMF 2000 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/2000
+#EXTINF:0,RMF 20 lat country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/20LAT
+#EXTINF:0,Radio Jutrzenka country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://sluchaj.radiojutrzenka.waw.pl:12854/test
+#EXTINF:0,ZET Po Polsku country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt.cdn.eurozet.pl/ZETPL1.mp3
+#EXTINF:0,ZET Latino country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://ch.cdn.eurozet.pl/ZETLTN.mp3
+#EXTINF:0,ZET Impreza country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt.cdn.eurozet.pl/ZETPAR.mp3
+#EXTINF:0,Radiospin country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8100/
+#EXTINF:0,Radio Savana country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7434/stream
+#EXTINF:0,RMF 2000 + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/2000F
+#EXTINF:0,mittendrin.pl country="Poland" countrycode="PL" language="german,polish" codec="MP3"
+https://s1.slotex.pl:7592/;type=mp3
+#EXTINF:0,Radio Plus Gdansk country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://pl05.cdn.eurozet.pl/plu-gdn.mp3
+#EXTINF:0,REPLAY NEWS - Polski country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://replaynewspl.ice.infomaniak.ch/replaynewspl-128.mp3
+#EXTINF:0,RMF Celtic + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+http://31.192.216.7/CELTICF
+#EXTINF:0,RMF FM 128 Kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs101-krk.rmfstream.pl/rmf_fm
+#EXTINF:0,Radio TPI country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7632/stream
+#EXTINF:0,Radio Polfan country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl:7194/
+#EXTINF:0,Happy Station country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s3.slotex.pl/shoutcast/7496/stream
+#EXTINF:0,RMF MAXX Podlasie country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs101-krk.rmfstream.pl/rmf_maxxx_lom
+#EXTINF:0,RMF Hot new + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://195.150.20.9/HOTNEWF
+#EXTINF:0,Radio Forever country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7134/
+#EXTINF:0,TobiFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7822/stream
+#EXTINF:0,ZET Na Swieta country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://zt.cdn.eurozet.pl/ZETSWI.mp3
+#EXTINF:0,RMF Club + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.7/CLUBF
+#EXTINF:0,Radio Plus 106.1 Kraków country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/4070-1.mp3
+#EXTINF:0,Toksyna FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://s01.toksyna.fm:8000/
+#EXTINF:0,Radio Sekret country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7556/stream
+#EXTINF:0,DanisMania DJ Radio country="Poland" countrycode="PL" language="german,greek,polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7512/stream
+#EXTINF:0,Radio Bahary country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7838/stream
+#EXTINF:0,RMF Muzyka_Filmowa country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://rs203-krk-cyfronet.rmfstream.pl/rmf_muzyka_filmowa
+#EXTINF:0,Radio Nestolatki country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7306/stream
+#EXTINF:0,Radio Eska Przemyśl country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://waw.ic.smcdn.pl/2320-1.mp3
+#EXTINF:0,RMF Maxx Bydgoszcz country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://rmfstream1.interia.pl/rmf_maxxx_byd
+#EXTINF:0,Kujawy TV country="Poland" countrycode="PL" language="polish" hls="1" codec="UNKNOWN"
+http://stream.kujawy.info:8080/live/broadcast.m3u8
+#EXTINF:0,PLUS country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://plus-gdansk-01.eurozet.pl:8500/
+#EXTINF:0,RMF MAXXX KRAKÓW country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs102-krk.rmfstream.pl/MAXXXKRA
+#EXTINF:0,Radio RMF MAXX Warszawa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://rs202-krk.rmfstream.pl/MAXXXWAW
+#EXTINF:0,RMF MAXX POZNAŃ country="Poland" countrycode="PL" language="polish" codec="AAC+"
+https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
+#EXTINF:0,Super FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.super.fm:8000/superfm.mp3
+#EXTINF:0,Radio Forte country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7856/
+#EXTINF:0,Weekend FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+http://stream.rcs.revma.com/vw8w2zwpsy3vv

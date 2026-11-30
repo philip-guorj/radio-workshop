@@ -1,0 +1,126 @@
+#EXTM3U
+# PACK: 韩语电台包
+#EXTINF:0,CBS Std FM country="South Korea" countrycode="KR" language="Korean" hls="1" codec="AAC"
+https://radio.bsod.kr/stream/?stn=cbs&ch=sfm
+#EXTINF:0,올드팝카페 country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://cast.oldpopcafe.net:7080/
+#EXTINF:0,Listen.moe Kpop country="South Korea" countrycode="KR" language="korean" codec="OGG"
+https://listen.moe/kpop/stream
+#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:0,Big B Radio - Kpop country="South Korea" countrycode="KR" language="korean" codec="AAC+"
+https://antares.dribbcast.com/proxy/kpop?mp=/s
+#EXTINF:0,YTN 라디오 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
+#EXTINF:0,WOWCCM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://wowccm.iptime.org:8000/stream/1/
+#EXTINF:0,Listen.moe Kpop (MP3) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+https://listen.moe/kpop/fallback
+#EXTINF:0,REPLAY NEWS - 한국어   5분마다 뉴스 라디오 country="South Korea" countrycode="KR" language="korean" codec="MP3"
+https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
+#EXTINF:0,Pyongyang FM Radio country="North Korea" countrycode="KP" language="korea" codec="MP3"
+http://myradio24.org/69366
+#EXTINF:0,SBS PopAsia country="Australia" countrycode="AU" language="cantonese,english,japanese,korean,mandarin" codec="AAC+"
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:0,Voice of Chongro country="North Korea" countrycode="KP" language="korean" codec="MP3"
+https://stream.zeno.fm/oldwnjuma3duv
+#EXTINF:0,EBS TV-2 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:0,경인방송 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://stream.ifm.kr/live/aod1/playlist.m3u8
+#EXTINF:0,하늘호수24 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8
+#EXTINF:0,Classic Odyssey country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://live07.inlive.co.kr:21110/
+#EXTINF:0,안동MBC AM country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
+#EXTINF:0,Radio AmchiKONKANI country="India" countrycode="IN" language="konkani" codec="MP3"
+http://178.32.107.151:3711/stream
+#EXTINF:0,CBS 파워라디오 [Music FM] country="South Korea" countrycode="KR" language="korean" codec="MP3"
+https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
+#EXTINF:0,ARA FM country="South Korea" countrycode="KR" language="chinese,english,japanese,korean" codec="MP3"
+http://141.164.38.238/listen/ara_fm/radio.mp3
+#EXTINF:0,EBS TV-Kids country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:0,TBS FM 95.1 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
+#EXTINF:0,EBS TV-i country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:0,EBS TV-1 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+#EXTINF:0,EBS TV-Plus 2 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonairios.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:0,延边朝鲜语新闻综合广播 뉴스종합방송 country="China" countrycode="CN" language="korean" hls="1" codec="UNKNOWN"
+https://srs.iybtv.cn/audio/AM1206/index.m3u8
+#EXTINF:0,라디오한국 Radio Hankook KSUH 1450 AM KWYZ 1230 AM country="United States" countrycode="US" language="korean" codec="MP3"
+http://50.222.186.230:8080/stream
+#EXTINF:0,MBC충북 표준FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
+#EXTINF:0,CNR-8 民族之声 조선어방송   country="China" countrycode="CN" language="korean,mongolian" hls="1" codec="UNKNOWN"
+https://satellitepull.cnr.cn/live/wxmzzs/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174761703245334&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
+#EXTINF:0,ADBT Radio country="Germany" countrycode="DE" language="chinese,english,german,japanese,korean" codec="MP3"
+http://217.79.181.61:8000/;
+#EXTINF:0,Радио Свободынх Народов country="Lithuania" countrycode="LT" language="komi,sakha,tatar,tyvan" codec="MP3"
+https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250
+#EXTINF:0,WHRW Binghamton 90.5 FM country="United States" countrycode="US" language="chinese,english,korean,spanish" codec="MP3"
+http://stream.whrwfm.org/new
+#EXTINF:0,Culture Failure country="United States" countrycode="US" language="chinese,english,french,german,japanese,korean" codec="MP3"
+http://culturefailure.com:8000/;
+#EXTINF:0,BBN Korean country="United States" countrycode="US" language="korean" codec="AAC"
+https://streams.radiomast.io/678de728-1691-4eb7-bf37-057bcc9b12f5
+#EXTINF:0,CBS JOY4U country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
+#EXTINF:0,EBS TV-e country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:0,OBS 라디오 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
+#EXTINF:0,Buddhist True Network TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC,H.264"
+http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
+#EXTINF:0,Supreme Master TV country="Taiwan, Province of China" countrycode="TW" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" codec="MP3"
+https://radio.suprememastertv.com/128K
+#EXTINF:0,HIT FM K-Pop Hits country="Moldova" countrycode="MD" language="korean" codec="AAC"
+https://radio3.dixi.md/listen/kpop_hits/kpop_hits.aac
+#EXTINF:0,FEBC Seoul 106.9 FM (서울극동방송) country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
+#EXTINF:0,Buddhist Broadcasting System TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:0,국방FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8
+#EXTINF:0,JeonjuFM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://radiostream.communityradio.kr/jcfm1
+#EXTINF:0,마포FM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://115.85.182.39/mapofm?type=.mp3
+#EXTINF:0,아리랑모바일방송 country="China" countrycode="CN" language="korean" codec="MP3"
+https://ls.qingting.fm/live/5022144/64k.m3u8
+#EXTINF:0,ebs tune in country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
+#EXTINF:0,Europa Plus K-Pop country="Russia" countrycode="RU" language="english,korean,russian" hls="1" codec="AAC"
+https://hls-01-europaplus-kpop.emgsound.ru/europaplus-kpop/112/playlist.m3u8
+#EXTINF:0,韩国音乐台 country="China" countrycode="CN" language="korean" codec="MP3"
+https://stream.zeno.fm/r0tbse9jnbptv
+#EXTINF:0,TBN 울산교통방송 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
+#EXTINF:0,SCN - Seongseo Community FM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://115.85.182.39/scnfm
+#EXTINF:0,Only Hits K-Pop country="United States" countrycode="US" language="english,korean" codec="MP3"
+https://cdn.onlyhitsradio.net/kpop
+#EXTINF:0,MBC충북 FM4U country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
+#EXTINF:0,K-RADIO country="South Korea" countrycode="KR" language="korean" codec="MP3"
+https://s5.radio.co/s0a9796fe3/listen
+#EXTINF:0,黑龙江朝语广播 country="China" countrycode="CN" language="korean" hls="1" codec="UNKNOWN"
+https://satellitepull.cnr.cn/live/wx32hljcygb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174778330216034&wsIPSercert=2683acdad9e689f89519c7ec3f7e218b
+#EXTINF:0,延边朝鲜语新闻综合广播 country="China" countrycode="CN" language="korean" codec="MP3"
+https://srs.iybtv.cn/audio/AM1206/index.m3u8
+#EXTINF:0,SoneFM (SuwonFM) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://115.85.182.39/sonefm
+#EXTINF:0,Gukak TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:0,Floyd Server (Rock Ballad...From 09/25/05) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+http://1.uicl.co.kr:8000/;
+#EXTINF:0,JTV 매직FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8
+#EXTINF:0,延边朝鲜语文艺生活广播 문예생활방송 country="China" countrycode="CN" language="korean" hls="1" codec="UNKNOWN"
+https://srs.iybtv.cn/audio/FM1023/index.m3u8
+#EXTINF:0,CINZ NET Radio country="Canada" countrycode="CA" language="english,japanese,korean" codec="MP3"
+https://stream.cinz.net/

@@ -1,0 +1,48 @@
+#EXTM3U
+# PACK: 白噪静心电台包
+#EXTINF:0,intra Nature Radio - Meditation， Nature Sounds， Relaxation， Spa and Sleep Music country="United States" countrycode="US" codec="MP3"
+http://nap.casthost.net:8793/stream
+#EXTINF:0,NATURE RADIO SLEEP country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
+#EXTINF:0,MyNoise Rainy Day country="Belgium" countrycode="BE" language="english" codec="MP3"
+http://rainyday.radio.mynoise.net/
+#EXTINF:0,Radio Nature country="Spain" countrycode="ES" codec="MP3"
+https://stream.zeno.fm/3ac97ysh6f0uv.aac
+#EXTINF:0,Ambi Nature Radio country="Switzerland" countrycode="CH" codec="MP3"
+https://nature-rex.radioca.st/stream
+#EXTINF:0,MyNoise Zen Garden country="Belgium" countrycode="BE" language="english" codec="MP3"
+http://zengarden.radio.mynoise.net/
+#EXTINF:0,MyNoise Ocean Waves country="Belgium" countrycode="BE" language="english" codec="MP3"
+http://oceanwaves.radio.mynoise.net/
+#EXTINF:0,Klassik Radio country="Germany" countrycode="DE" codec="MP3"
+http://stream.klassikradio.de/nature/mp3-128
+#EXTINF:0,Nature Radio Rain country="Canada" countrycode="CA" language="english" codec="MP3"
+https://maggie.torontocast.com:2020/stream/natureradiorain
+#EXTINF:0,Phaune radio country="France" countrycode="FR" language="english,french" codec="MP3"
+http://stream.phauneradio.com/phaune_128
+#EXTINF:0,MyNoise Pure Nature country="Belgium" countrycode="BE" language="english" codec="MP3"
+https://purenature-mynoise.radioca.st/stream
+#EXTINF:0,LiSTNR - Light Rain [Soundscapes] (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+http://sa46.scastream.com.au/live/lightrain_128.stream/playlist.m3u8
+#EXTINF:0,24/7 Country Walks Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://ec6.yesstreaming.net:1585/stream
+#EXTINF:0,24/7 Seawaves Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://ec6.yesstreaming.net:1505/stream
+#EXTINF:0,Sleepscapes |Rain country="United States" countrycode="US" codec="MP3"
+https://stream.willstare.com:8850/;
+#EXTINF:0,Radio Relax - Nature country="Moldova" countrycode="MD" codec="AAC"
+https://radio8.dixi.md/listen/relax_ice_arena/relaxicearena128.aac
+#EXTINF:0,24/7 Nature Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://ec3.yesstreaming.net:3545/stream
+#EXTINF:0,SeaSalt country="Germany" countrycode="DE" language="German" codec="MP3"
+http://stream.laut.fm/seasaltradio
+#EXTINF:0,Klassik Radio - Nature country="Germany" countrycode="DE" codec="MP3"
+http://stream.klassikradio.de/nature/mp3-128/www.klassikradio.de/
+#EXTINF:0,Naturmacher Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+https://workloom.de/radio/live.mp3
+#EXTINF:0,MANARADIO country="France" countrycode="FR" language="french" codec="MP3"
+https://radio.mana.bzh/listen/mana/radio.mp3
+#EXTINF:0,Radio Dreamland country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://dreamsiteradiocp3.com/proxy/dreamland?mp=/stream
+#EXTINF:0,Arty country="Greece" countrycode="GR" language="greek" codec="MP3"
+https://radio.streamings.gr/proxy/artyradio?mp=/stream

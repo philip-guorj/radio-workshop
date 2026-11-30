@@ -1,0 +1,610 @@
+#EXTM3U
+# PACK: 匈牙利电台包
+#EXTINF:0,Rádió 1 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5201/live.mp3
+#EXTINF:0,Retro Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5001/live.mp3
+#EXTINF:0,MegaMixer country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://gamershouse.hu:8000/livemega.mp3
+#EXTINF:0,Best FM - Debrecen country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.webthings.hu:8000/fm95-x-128.mp3
+#EXTINF:0,Kossuth Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://mr-stream.mediaconnect.hu/4734/mr1.aac
+#EXTINF:0,Petőfi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/4738/mr2.mp3
+#EXTINF:0,MegaDance Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://megadanceradio.hopto.org:8000/livemega.mp3
+#EXTINF:0,Klubrádió 95，3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://a7.asurahosting.com:8160/radio.mp3
+#EXTINF:0,Oxygen The 80s Hits country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenthe80shits
+#EXTINF:0,103.9 rock country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/5301/live.mp3
+#EXTINF:0,Roxy Radio country="Hungary" countrycode="HU" codec="MP3"
+https://s2.audiostream.hu/roxy_192k
+#EXTINF:0,Danubius country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.danubiusradio.hu/danubius_128k
+#EXTINF:0,Radio1 country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/5202/live.mp3
+#EXTINF:0,BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC) country="Hungary" countrycode="HU" language="english,hungarian" codec="OGG"
+http://s2.audiostream.hu:8091/bdpstrock_FLAC
+#EXTINF:0,Folkrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.folkradio.hu/folkradio.mp3
+#EXTINF:0,Sláger FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://92.61.114.159:7812/slagerfm256.mp3
+#EXTINF:0,Oxygen The 90s Hits country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenthe90shits
+#EXTINF:0,Trend FM country="Hungary" countrycode="HU" codec="MP3"
+https://radio.trendfm.hu/trendfm_192k
+#EXTINF:0,Oxygen Music country="Hungary" countrycode="HU" codec="AAC"
+https://oxygenmusic.hu:8443/oxygenmusic_192
+#EXTINF:0,Dankó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://mr-stream.mediaconnect.hu/4747/mr7.aac
+#EXTINF:0,Laza Rádió - Mulatós country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.lazaradio.com/mulatos.mp3
+#EXTINF:0,Inforádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.infostart.hu/lejatszo/index.html?sid=1
+#EXTINF:0,Periszkóp Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mumia.periszkopradio.hu:8443/;stream.mp3
+#EXTINF:0,Rádió 1 - Sopron country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/5015/live.mp3
+#EXTINF:0,Bartók Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
+#EXTINF:0,Rádió Comedy country="Hungary" countrycode="HU" codec="AAC"
+https://a7.asurahosting.com:8430/radio.mp3
+#EXTINF:0,Tilos Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.tilos.hu/tilos
+#EXTINF:0,Oxygen Magyar Zene country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenmagyarzene
+#EXTINF:0,Red Rose Radio country="Hungary" countrycode="HU" codec="MP3"
+http://stream3.themediasite.co.uk:8372/stream
+#EXTINF:0,Best FM - Székesfehérvár country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/5113/live.mp3
+#EXTINF:0,MixradioRetro country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+https://stream.phost.hu:8004/retro
+#EXTINF:0,Magic Disco Radio country="Hungary" countrycode="HU" codec="MP3"
+http://188.165.11.30:4420/live.mp3
+#EXTINF:0,Best FM - Budapest country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5101/live.mp3/;
+#EXTINF:0,Poptarisznya Oldies country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://adas.poptarisznya.hu:8200/oldies.mp3
+#EXTINF:0,Klubrádió - Zebrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.zebradio.hu:8443/zebradio
+#EXTINF:0,Laza Rádió (OGG 320 Kbps) country="Hungary" countrycode="HU" language="hungarian" codec="OGG"
+http://stream.lazaradio.com:8100/live.ogg
+#EXTINF:0,StreamX Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://streamxradio.live/listen/streamx_radio/radio.mp3
+#EXTINF:0,Poptarisznya country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://adas.poptarisznya.hu:8200/live.mp3
+#EXTINF:0,MR1 - Kossuth Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4736/mr1.mp3
+#EXTINF:0,Deja Vu Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://carina.streamerr.co:8178/dejavuradio?type=http&nocache=297
+#EXTINF:0,Klubrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://hu-stream03.klubradio.hu:8443/bpstream
+#EXTINF:0,Forrás radio country="Hungary" countrycode="HU" codec="MP3"
+http://91.82.85.44:1630/forrasradio.mp3
+#EXTINF:0,Juventus country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu:8080/juventus_192k
+#EXTINF:0,Nóta FM - 48k AAC+ country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://live.notafm.hu:8000/notafm
+#EXTINF:0,Hír FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw
+#EXTINF:0,Tilos Rádió 32 kbit/sec country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.tilos.hu/tilos_32.mp3
+#EXTINF:0,Oxygen Oldies country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenoldies
+#EXTINF:0,Oxygen Classic Rock country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenclassicrock
+#EXTINF:0,Argentine Tango Radio country="Hungary" countrycode="HU" codec="MP3"
+https://ais-edge94-nyc04.cdnstream.com/2202_128.mp3
+#EXTINF:0,Aktív Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://aktivradio.hu:8000/aktiv.mp3
+#EXTINF:0,Csukás Meserádió country="Hungary" countrycode="HU" codec="MP3"
+https://mr-stream.connectmedia.hu/4611/mr10.mp3
+#EXTINF:0,OXYGEN LOVE SONGS country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenlovesongs
+#EXTINF:0,Nóta FM - 128k MP3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://live.notafm.hu:8000/notafm.mp3
+#EXTINF:0,Best FM - Pécs country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5128/live.mp3
+#EXTINF:0,Röhej rádió country="Hungary" countrycode="HU" codec="MP3"
+https://listen.radioking.com/radio/641950/stream/704998
+#EXTINF:0,All-Star Radio 70's country="Hungary" countrycode="HU" codec="MP3"
+https://a2.asurahosting.com:7620/radio.mp3
+#EXTINF:0,Sunshine FM country="Hungary" countrycode="HU" codec="AAC+"
+http://195.56.193.129:8100/;stream/1?icy=http
+#EXTINF:0,ONLY1 - Electro country="Hungary" countrycode="HU" codec="MP3"
+https://stream.only1.hu/electro
+#EXTINF:0,Youventus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu/juventus_192k
+#EXTINF:0,Luxfunk Radio country="Hungary" countrycode="HU" codec="MP3"
+https://luxfunkbroadcast.com/proxy/luxfunkradio/stream
+#EXTINF:0,SuperDj Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.diazol.hu:35150/autodj
+#EXTINF:0,disco diamond 2 country="Hungary" countrycode="HU" codec="MP3"
+http://discodiamond.radioca.st/stream
+#EXTINF:0,RadiOzora country="Hungary" countrycode="HU" language="english" codec="MP3"
+http://trance.out.airtime.pro:8000/trance_a
+#EXTINF:0,Magyar Evangéliumi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.radio.co/s3fd8d173f/listen
+#EXTINF:0,Civil Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://civilradio.hu:8000/;stream
+#EXTINF:0,Nemzeti Sport Radio country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+https://icast.connectmedia.hu/4656/mr11.aac
+#EXTINF:0,Club Dance Online - Retro country="Hungary" countrycode="HU" codec="MP3"
+http://stream.clubdance.online:8000/retro
+#EXTINF:0,oxigen country="Hungary" countrycode="HU" codec="AAC"
+https://oxygenmusic.hu:8443/oxygenmusic
+#EXTINF:0,Callisto country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://188.165.11.30:4500/live.mp3
+#EXTINF:0,Bithang Yoo Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.diazol.hu:35160/live.mp3
+#EXTINF:0,Balatonica country="Hungary" countrycode="HU" codec="MP3"
+http://balatonica.hu:8000/stream_low
+#EXTINF:0,Mixradio Retró country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+http://45.67.156.157:18004/retro
+#EXTINF:0,Bridge Fm Hungary country="Hungary" countrycode="HU" language="angol,hungarian" codec="MP3"
+http://eu4.fastcast4u.com:1546/mp3
+#EXTINF:0,Korona Fm100 country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+http://82.141.165.6:8000/
+#EXTINF:0,Rádió 1 Debrecen country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://91.82.85.44:8080/debrecenradiofm95
+#EXTINF:0,CEU Medieval Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+http://137.74.85.85:7020/;stream
+#EXTINF:0,Rádió 1 Szeged country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/5232/live.mp3
+#EXTINF:0,Balaton Rádió country="Hungary" countrycode="HU" codec="MP3"
+http://91.82.85.41:8200/;
+#EXTINF:0,Gong Rádió country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+http://stream.gongradio.hu:8000/gong-fm.mp3
+#EXTINF:0,RADIO INSIDE country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://radioinside.eu/live.mp3
+#EXTINF:0,H�r FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.rcs.revma.com/ar1n48k8b2uvv
+#EXTINF:0,OSDM Radio country="Hungary" countrycode="HU" codec="MP3"
+https://www.tuneintoradio1.com:8060/radio.mp3
+#EXTINF:0,Base FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5401/live.mp3
+#EXTINF:0,Tilos Rádió FM 90.3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.tilos.hu:8000/tilos
+#EXTINF:0,BALATONICA RADIO country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://balatonica.hu:8000/stream_high
+#EXTINF:0,Radio Sunrise country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+https://s03.diazol.hu:7172/stream
+#EXTINF:0,BDPST ROCK -  320 kbit/s country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu/bdpstrock_320k
+#EXTINF:0,Rádió 88 Szeged country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+https://stream.radio88.hu/onair.mp3
+#EXTINF:0,99，4 SunshineFM country="Hungary" countrycode="HU" codec="AAC+"
+http://195.56.193.129:8100/sunshine
+#EXTINF:0,Szent Korona Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://szkrcast.ddns.net/radio/8000/radio.mp3
+#EXTINF:0,Rádió Dikh country="Hungary" countrycode="HU" language="hungarian,romani" codec="MP3"
+http://icast.connectmedia.hu/6121/live.mp3
+#EXTINF:0,Ozonefm country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/ozonefm_320
+#EXTINF:0,MR7 - Dankó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4748/mr7.mp3
+#EXTINF:0,Zalan Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://stream.zeno.fm/kvqrsxeeafctv
+#EXTINF:0,SuperDJ Rádió - Magyar country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://s03.diazol.hu:35152/stream3
+#EXTINF:0,Lahmacun Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://streaming.lahmacun.hu/radio/8000/radio.mp3
+#EXTINF:0,Nemzetiségi adások country="Hungary" countrycode="HU" codec="AAC+"
+http://mr-stream.mediaconnect.hu/4743/mr4.aac
+#EXTINF:0,Oxygen Kids country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenkids
+#EXTINF:0,Oxygen Indie country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenindie
+#EXTINF:0,All-Star Radio 80's country="Hungary" countrycode="HU" codec="MP3"
+https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
+#EXTINF:0,Oxygen Classics country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/Classic_128
+#EXTINF:0,FM90 Campus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.fm90.hu:8000/;
+#EXTINF:0,Bias Radio country="Hungary" countrycode="HU" codec="MP3"
+https://admin.biasradio.com/listen/bias_radio/live
+#EXTINF:0,Manna FM 98.6 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/4780/live.mp3
+#EXTINF:0,AdventNet rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://radio.adventnet.hu:8443/stream
+#EXTINF:0,TOP FM max country="Hungary" countrycode="HU" codec="MP3"
+http://live.topfm.hu:8000/max.mp3
+#EXTINF:0,Rábaköz Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://radio.molnarkft.hu/rabakozradio
+#EXTINF:0,FM 103.9 A Rock country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.rockradio.hu/
+#EXTINF:0,Droid Radio country="Hungary" countrycode="HU" codec="AAC"
+https://s41.radiolize.com/radio/8140/radio.mp3
+#EXTINF:0,Momó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.diazol.hu:7092/zene.mp3
+#EXTINF:0,Momó Rádió Mese country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.diazol.hu:7092/mese.mp3
+#EXTINF:0,Nemzeti Sportrádió country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/4657/mr11.mp3
+#EXTINF:0,Rádió Bézs 2 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://195.210.29.82:8002/bezs2
+#EXTINF:0,radiocafé - 98 country="Hungary" countrycode="HU" codec="MP3"
+https://radio.radiocafe98.hu/radiocafe98_192k
+#EXTINF:0,Ez az a nap! rádió country="Hungary" countrycode="HU" codec="MP3"
+https://listen.radioking.com/radio/320174/stream/367817
+#EXTINF:0,Sunshine FM POP country="Hungary" countrycode="HU" codec="AAC+"
+https://sunshine2.stream.composeit.hu/sunshine
+#EXTINF:0,Rádió Dabas country="Hungary" countrycode="HU" codec="MP3"
+http://stream3.virtualisan.net:7040/;
+#EXTINF:0,BDPST ROCK -  96 kbit/s; country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu/bdpstrock_96k
+#EXTINF:0,Szabadkai Magyar Radio country="Hungary" countrycode="HU" codec="MP3"
+http://stream2.nmih.hu:4110/live.mp3
+#EXTINF:0,BDPST ROCK country="Hungary" countrycode="HU" language="hungarian" codec="OGG"
+http://s2.audiostream.hu/bdpstrock_FLAC
+#EXTINF:0,DomBRádiÓ-Online-Dombrád country="Hungary" countrycode="HU" codec="MP3"
+http://dombradio.dyndns.tv:8000/live.mp3
+#EXTINF:0,Oxygen Music Győr country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd
+#EXTINF:0,Magyar Katolikus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://katolikusradio.hu:9000/live_hi.mp3
+#EXTINF:0,Luxfunk Dance country="Hungary" countrycode="HU" codec="MP3"
+https://luxfunkbroadcast.com/proxy/luxfunkdance/stream
+#EXTINF:0,Diveky-radio-klasszikusok country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/klasszikusok
+#EXTINF:0,Kpop Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://s5.radio.co/s078df1838/listen
+#EXTINF:0,Mixradio fresh country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://adas.adasszerver.hu/live
+#EXTINF:0,Rádió ICE country="Hungary" countrycode="HU" codec="MP3"
+https://streaming4u.synology.me:8444/ice
+#EXTINF:0,Youventus Rádió FLAC country="Hungary" countrycode="HU" codec="OGG"
+http://s2.audiostream.hu:8090/juventus_FLAC
+#EXTINF:0,radiocafé 98.0 country="Hungary" countrycode="HU" codec="MP3"
+https://radio.radiocafe98.hu/radiocafe98_192k.mp3
+#EXTINF:0,Hír FM - Eger / Gyöngyös country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
+#EXTINF:0,MNEWS Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://a5.asurahosting.com:6680/radio.mp3
+#EXTINF:0,Rádió 88 Club country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://stream2.radio88.hu:8400/;stream
+#EXTINF:0,Sunshine Dance country="Hungary" countrycode="HU" codec="MP3"
+http://195.56.193.129:8120/;stream/1?icy=http
+#EXTINF:0,Oxygen Italo Hits country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenitalohits
+#EXTINF:0,Enying FM Hungary country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://radioe.net:8080/efm_hd
+#EXTINF:0,Oxygen Spencer-Hill country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenspencerhillzenek
+#EXTINF:0,Rádió 88 Retro country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://stream1.radio88.hu:8300/;stream
+#EXTINF:0,Szent István Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://online.szentistvanradio.hu:7000/adas
+#EXTINF:0,BDPST ROCK -  192 kbit/s country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu/bdpstrock_192k
+#EXTINF:0,Cegléd Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.cegledradio.hu:4387/mp3
+#EXTINF:0,MR8 - Duna World Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4761/dwr.mp3
+#EXTINF:0,MR3 - Bartók Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4741/mr3.mp3
+#EXTINF:0,Chiqui Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+https://stream.zeno.fm/gvz27wezgghtv
+#EXTINF:0,SunshineFM DANCE country="Hungary" countrycode="HU" codec="MP3"
+https://sunshine3.stream.composeit.hu/sunshine
+#EXTINF:0,Mustár Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://193.138.125.14:8500/;
+#EXTINF:0,Buddha FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://libretime.buddhafm.hu:4000/buddhafm
+#EXTINF:0,ONLY1 - Xtra country="Hungary" countrycode="HU" codec="MP3"
+https://stream.only1.hu/xtra
+#EXTINF:0,Super DJ Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+http://s03.diazol.hu:35150/live
+#EXTINF:0,magic disco country="Hungary" countrycode="HU" codec="MP3"
+http://stream1.virtualisan.net:4420/live.mp3
+#EXTINF:0,Oxygen Lounge country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenlounge
+#EXTINF:0,FluxWave Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+https://www.live.fluxwaveradio.com/main-mp3
+#EXTINF:0,DFM Rádió country="Hungary" countrycode="HU" codec="MP3"
+https://s03.diazol.hu:7042/stream
+#EXTINF:0,Spirit FM country="Hungary" countrycode="HU" codec="MP3"
+http://s01.diazol.hu:10050/spweb1.mp3
+#EXTINF:0,Power FM - Rock FM country="Hungary" countrycode="HU" codec="MP3"
+http://s39.myradiostream.com:11590/listen/;.mp3
+#EXTINF:0,Rádió Antritt country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.radioantritt.hu:8000/Antritt
+#EXTINF:0,MR5 - Parlamenti Adások country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4746/mr5.mp3
+#EXTINF:0,Next FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039
+#EXTINF:0,Szent Korona Rádió - Forrás country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://szkrcast.ddns.net/radio/8010/radio.mp3
+#EXTINF:0,RADIO MARIA HUNGARY country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://dreamsiteradiocp.com:8032/stream
+#EXTINF:0,Rádió 88 country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://stream.radio88.hu:8000/;
+#EXTINF:0,Diveky-radio-táncdalok country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/tancdalok
+#EXTINF:0,Táska Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://live.taskaradio.com:7070/;stream.nsv#.mp3
+#EXTINF:0,Oxygen Happy country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://oxygenmusic.hu:8443/oxygenhappy_128
+#EXTINF:0,Rádió 1 - Gyöngyös country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/5039/live.mp3
+#EXTINF:0,club dance 2 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.zeno.fm/pssclobh1rhuv
+#EXTINF:0,Diveky-radio-swing country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/swing
+#EXTINF:0,Pécs Aktuál Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.pecsaktual.hu/paradio.mp3
+#EXTINF:0,SunshineFM Debrecen country="Hungary" countrycode="HU" codec="MP3"
+https://sundeb.stream.composeit.hu/SunshineDebrecen
+#EXTINF:0,Callisto Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+http://adas.poptarisznya.hu:4500/live.mp3
+#EXTINF:0,Park FM country="Hungary" countrycode="HU" codec="MP3"
+https://s03.diazol.hu:7142/stream.mp3
+#EXTINF:0,Diveky-radio-madeinhungary country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/madeinhungary
+#EXTINF:0,Disco Diamond Radio country="Hungary" countrycode="HU" codec="MP3"
+https://ddr2020.radioca.st/stream
+#EXTINF:0,Diveky-radio-könnyűzene country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/konnyuzene
+#EXTINF:0,DANCEable Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+http://s9.myradiostream.com:35944/;
+#EXTINF:0,Sárvár Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.42netmedia.com:8443/sarvar
+#EXTINF:0,SunshineFM Nyíregyháza country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+https://sunshine1.stream.composeit.hu/sunshine
+#EXTINF:0,Shine FM Radio country="Hungary" countrycode="HU" codec="MP3"
+https://s01.diazol.hu:10042/stream/;
+#EXTINF:0,Rádió Most country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.radiomost.hu:8200/live.mp3
+#EXTINF:0,Radiopod Fediverse country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://radiopod.top/radio.mp3
+#EXTINF:0,Duna World Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://mr-stream.mediaconnect.hu/4760/dwr.aac
+#EXTINF:0,Oxygen Black Music country="Hungary" countrycode="HU" codec="MP3"
+https://oxygenmusic.hu:8443/blackmusic_128
+#EXTINF:0,Diveky-radio-gramofon country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/gramofon
+#EXTINF:0,Euphonic Moments country="Hungary" countrycode="HU" codec="MP3"
+http://5.189.174.137:8000/Euphonicmoments_radio256kbps.mp3
+#EXTINF:0,Radiobrand country="Hungary" countrycode="HU" codec="MP3"
+http://radiobrand.es:8084/
+#EXTINF:0,Best FM - Zalaegerszeg country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/5111/live.mp3/;
+#EXTINF:0,Európa Rádió Miskolc country="Hungary" countrycode="HU" codec="AAC+"
+https://europaradio.hu/miskolc
+#EXTINF:0,Rádió Bézs country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://195.210.29.82:8001/bezs
+#EXTINF:0,Rádió 1 - Békéscsaba country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5233/live.mp3
+#EXTINF:0,Luxfunk Blackmix country="Hungary" countrycode="HU" codec="MP3"
+https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
+#EXTINF:0,Friss FM 93.4 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.frissfm.hu:10050/;
+#EXTINF:0,MR4 - Nemzetiségi Adások country="Hungary" countrycode="HU" language="croatian,german,hungarian,romani" codec="MP3"
+https://mr-stream.connectmedia.hu/4744/mr4.mp3
+#EXTINF:0,Youventus Rádió (96 Kbps) country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://s2.audiostream.hu/juventus_96k
+#EXTINF:0,MR2 - Petőfi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4738/mr2.mp3
+#EXTINF:0,Zugrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://zuglofm.netregator.hu:7812/zuglofm128.mp3
+#EXTINF:0,Rádió 88 Top country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://stream3.radio88.hu:8500/;stream
+#EXTINF:0,Best FM - Nyíregyháza country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://icast.connectmedia.hu/5115/live.mp3
+#EXTINF:0,Lépés Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.lepesradio.hu:4000/live.mp3
+#EXTINF:0,Megadance country="Hungary" countrycode="HU" codec="MP3"
+https://gamershouse.hu:8080/livemega.mp3
+#EXTINF:0,Parlamenti adások country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://mr-stream.mediaconnect.hu/4745/mr5.aac
+#EXTINF:0,Hobby Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://www.hobbyradio.hu:8000/hobbyradio.mp3
+#EXTINF:0,Best FM - Szolnok country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://icast.connectmedia.hu/5112/live.mp3/;
+#EXTINF:0,Rádió 1 Miskolc country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/5211/live.mp3
+#EXTINF:0,RADIO SMILE country="Hungary" countrycode="HU" codec="MP3"
+https://smile.str.42net.hu/stream/;
+#EXTINF:0,KORONAfm100 country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+http://82.141.165.6:8000/;stream
+#EXTINF:0,Rádió 7 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://netradio.radio7.hu:8300/stream.mp3
+#EXTINF:0,Lakihegy Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+http://lakihegyradio.hu/player/stream.php
+#EXTINF:0,Mária Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://honlap.mariaradio.hu:8000/mr
+#EXTINF:0,Rádió 47 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://s01.diazol.hu:9102/live.mp3
+#EXTINF:0,Szakcsi rádió country="Hungary" countrycode="HU" codec="MP3"
+https://mr-stream.connectmedia.hu/4691/mr9.mp3
+#EXTINF:0,insane country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://radio.newinsane.info/
+#EXTINF:0,Tamási Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://stream.42netmedia.com:8443/sc_tamas
+#EXTINF:0,RADIO METROPOLIS country="Hungary" countrycode="HU" codec="MP3"
+https://s2.digitalstream.it/listen/radio_metropolis/hq
+#EXTINF:0,Reference Music Store Radio country="Hungary" countrycode="HU" codec="MP3"
+http://ec6.yesstreaming.net:3840/stream
+#EXTINF:0,Tempomax Rádió country="Hungary" countrycode="HU" codec="MP3"
+http://94.23.169.250:2060/live.mp3
+#EXTINF:0,Convergente Radio country="Hungary" countrycode="HU" codec="AAC"
+http://usa10.fastcast4u.com:1410/stream
+#EXTINF:0,Zappa Stream Radio country="Hungary" countrycode="HU" codec="AAC"
+http://streams.norbert.de:8000/zappa.aac
+#EXTINF:0,Central FM Radio Saarschleifenland country="Hungary" countrycode="HU" codec="APPLICATION/MP3"
+http://stream.radiorsl.de:8000/radiorsl192
+#EXTINF:0,RMP - RADIO MEDLEY PROD country="Hungary" countrycode="HU" codec="MP3"
+http://hosting.radiomedia.fr:2640/stream
+#EXTINF:0,Radio MusicStar. Region Rhein-Ruhr (DAB+) country="Hungary" countrycode="HU" codec="MP3"
+http://s13.streamingcloud.online:34138/digitalradio.mp3
+#EXTINF:0,Dance Premiere Radio country="Hungary" countrycode="HU" codec="MP3"
+http://puma.streemlion.com:3550/stream
+#EXTINF:0,Get Loose Radio country="Hungary" countrycode="HU" codec="MP3"
+http://radio.streemlion.com:2300/stream
+#EXTINF:0,Reference Radio country="Hungary" countrycode="HU" codec="MP3"
+http://listen3.streamaudio.co:9414/stream
+#EXTINF:0,CM Radio country="Hungary" countrycode="HU" codec="MP3"
+http://cast.accessweb.be:4430/stream
+#EXTINF:0,: Radio MARCA MA : country="Hungary" countrycode="HU" codec="MP3"
+http://cdn-peer032.streaming-pro.com:8130/malagafmmobile
+#EXTINF:0,Caribbean Praise Radio country="Hungary" countrycode="HU" codec="MP3"
+http://c30.radioboss.fm:8795/autodj
+#EXTINF:0,Radio Manila - www.radiomanila.it - sms in diretta: 3385038908 country="Hungary" countrycode="HU" codec="MP3"
+http://icecast.top-ix.org:80/radiomanila
+#EXTINF:0,RGG Online Radio2 country="Hungary" countrycode="HU" codec="MP3"
+http://ec1.yesstreaming.net:1590/stream
+#EXTINF:0,Hilldene Radio country="Hungary" countrycode="HU" codec="MP3"
+http://ec2.yesstreaming.net:1630/stream
+#EXTINF:0,Radio Mama Hilda country="Hungary" countrycode="HU" codec="MP3"
+http://radio.produccionescasaverde.com:8607/autodj
+#EXTINF:0,Radio Margherita Giovane country="Hungary" countrycode="HU" codec="MP3"
+http://streaming.radiomargherita.com:8002/stream
+#EXTINF:0,Radio Matrix country="Hungary" countrycode="HU" codec="MP3"
+http://nr12.newradio.it:8850/stream
+#EXTINF:0,Radio Estudio 80 country="Hungary" countrycode="HU" codec="AAC"
+http://everest.servercast.com.br:1520/stream
+#EXTINF:0,OAM Radio country="Hungary" countrycode="HU" codec="MP3"
+http://ecmanager.pro-fhi.net:1590/stream
+#EXTINF:0,ALLIANCE RADIO country="Hungary" countrycode="HU" codec="MP3"
+http://manager11.streamradio.fr:1370/stream
+#EXTINF:0,ARCADE RADIO (MP3) country="Hungary" countrycode="HU" codec="MP3"
+http://server10.reliastream.com:9000/stream2_autodj
+#EXTINF:0,Gospel Music Motifs Online Radio country="Hungary" countrycode="HU" codec="MP3"
+http://usa19.fastcast4u.com:4620/stream
+#EXTINF:0,La Grosse Radio Metal - Hard Heavy - From Paris - www.LaGrosseRadio.com country="Hungary" countrycode="HU" codec="MP3"
+http://hd.lagrosseradio.info:8000/lagrosseradio-metal-192.mp3
+#EXTINF:0,LoveRadio EN country="Hungary" countrycode="HU" codec="MP3"
+http://radio.singcity3d.com:1120/stream
+#EXTINF:0,Online Radio voor jou muziek die JIJ wilt horen country="Hungary" countrycode="HU" codec="MP3"
+http://radio.streampanel.nl:1095/stream
+#EXTINF:0,DFM RADIO VIBER: +36-70-274-46-46 country="Hungary" countrycode="HU" codec="MP3"
+http://s03.diazol.hu:7040/stream
+#EXTINF:0,Only Doom Radio country="Hungary" countrycode="HU" codec="MP3"
+http://onlydoomradio.com:8000/Music
+#EXTINF:0,Online Radio de vrije vogel frl country="Hungary" countrycode="HU" codec="MP3"
+http://everestcastprohostingbudget.nl:4080/stream
+#EXTINF:0,RADIO MASTER country="Hungary" countrycode="HU" codec="MP3"
+http://ec7.yesstreaming.net:3000/stream
+#EXTINF:0,Passage radio country="Hungary" countrycode="HU" codec="AAC"
+http://s10.citrus3.com:8478/stream
+#EXTINF:0,Radio MUZIKA KLASIKA - Revija koja se cuje country="Hungary" countrycode="HU" codec="MP3"
+http://s3.voscast.com:11454/stream
+#EXTINF:0,Radio Miraya country="Hungary" countrycode="HU" codec="MP3"
+http://s3.myradiostream.com:15918/stream
+#EXTINF:0,Can and More Radio country="Hungary" countrycode="HU" codec="MP3"
+http://server36032.streamplus.de:11818/stream
+#EXTINF:0,Insane Realm Radio country="Hungary" countrycode="HU" codec="MP3"
+http://radio.streemlion.com:3670/stream
+#EXTINF:0,Shalom Radio - Te Bendice country="Hungary" countrycode="HU" codec="MP3"
+http://tecnoservix.stream:8007/stream
+#EXTINF:0,Triple Threat FM Radio country="Hungary" countrycode="HU" codec="MP3"
+http://s1.citrus3.com:18114/stream
+#EXTINF:0,Pravilnoe radio/ĞŸÑ€Ğ°Ğ²Ğ¸Ğ»ÑŒĞ½Ğ¾Ğµ Ñ€Ğ°Ğ´Ğ¸Ğ¾ country="Hungary" countrycode="HU" codec="MP3"
+http://pravilnoeradio.ru:8000/pr_mpeg
+#EXTINF:0,Radio E country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://radioe.net:8080/efm_high
+#EXTINF:0,Online Radio1 country="Hungary" countrycode="HU" codec="MP3"
+http://everestcastprohostingbudget.nl:5610/stream
+#EXTINF:0,Radio Espoir country="Hungary" countrycode="HU" codec="MP3"
+http://dc1.serverse.com:7000/stream
+#EXTINF:0,1234.gr Radio Mobile country="Hungary" countrycode="HU" codec="MP3"
+http://proxima.shoutca.st:8456/mobile_autodj
+#EXTINF:0,MIX FM RADIO - Somos LA RADIO de la COMARCA. country="Hungary" countrycode="HU" codec="MP3"
+http://server10.emitironline.com:8064/stream
+#EXTINF:0,Vision 100 IM Radio， New Zealand country="Hungary" countrycode="HU" codec="MP3"
+http://us.everestcast.com:1190/stream
+#EXTINF:0,Radio Movida country="Hungary" countrycode="HU" codec="MP3"
+http://ice09.fluidstream.net:80/movida.mp3
+#EXTINF:0,AIR RADIO mobil country="Hungary" countrycode="HU" codec="MP3"
+http://streamsrv-airradio.kechit.eu:80/mobil
+#EXTINF:0,radio mania country="Hungary" countrycode="HU" codec="MP3"
+http://ice09.fluidstream.net:80/fluid0913.mp3
+#EXTINF:0,radio Mancomunidad de Municipios REGIÃ“N YUNGAS country="Hungary" countrycode="HU" codec="MP3"
+http://emiteradio.com:8251/autodj
+#EXTINF:0,HolyFire Radio country="Hungary" countrycode="HU" codec="MP3"
+http://audio.livecastnet.com:2890/stream
+#EXTINF:0,Passion Radió Hungary country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3
+#EXTINF:0,MrBenidorm Radio country="Hungary" countrycode="HU" codec="MP3"
+http://ec3.yesstreaming.net:1600/stream
+#EXTINF:0,Online Radio country="Hungary" countrycode="HU" codec="MP3"
+http://live.ionradios.com:8809/stream
+#EXTINF:0,RADIO GROOVE country="Hungary" countrycode="HU" codec="AAC"
+https://s03.diazol.hu:35112/mobil.aac
+#EXTINF:0,Sous Vide Radio country="Hungary" countrycode="HU" codec="MP3"
+http://i6.streams.ovh:16082/autodj
+#EXTINF:0,Radio MJ country="Hungary" countrycode="HU" codec="MP3"
+http://ecmanager2.pro-fhi.net:1040/stream
+#EXTINF:0,Radio Emscher Lippe country="Hungary" countrycode="HU" codec="MP3"
+http://frontend.streamonkey.net/wf-radiorel/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,LowBPM Radio country="Hungary" countrycode="HU" codec="MP3"
+http://vectra.psybrazil.com.br:9000/lowbpm
+#EXTINF:0,DANCE & TRANCE Radio country="Hungary" countrycode="HU" codec="MP3"
+http://topradio.us:8030/autodj
+#EXTINF:0,CGM UK DemoScene Radio - 8 & 16bit retro chip & module music country="Hungary" countrycode="HU" codec="MP3"
+http://lmp.d2g.com:8050/stream
+#EXTINF:0,Radio Musica Television country="Hungary" countrycode="HU" codec="AAC+"
+http://nrf1.newradio.it:10354/stream
+#EXTINF:0,Radio Monaco Night Mood country="Hungary" countrycode="HU" codec="AAC"
+http://streaming502.radionomy.com:80/radio-monaco-nightmood-aac
+#EXTINF:0,Csillagpont Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+http://streamer1.borsodweb.hu:48000/csillagpont
+#EXTINF:0,Obchodne radio - DEMO country="Hungary" countrycode="HU" codec="MP3"
+http://radioserver.online:8809/instore_autodj
+#EXTINF:0,Whapade Radio country="Hungary" countrycode="HU" codec="MP3"
+http://vectra.psybrazil.com.br:9000/whapade
+#EXTINF:0,Radio Messina Quartiere inBlu (MB RECASTER) country="Hungary" countrycode="HU" codec="MP3"
+http://s1.voscast.com:9192/;stream.mp3
+#EXTINF:0,Jamm FM Radio Costa del Sol country="Hungary" countrycode="HU" codec="OGG"
+http://stream.jammfmradio.com:8000/stream.ogg
+#EXTINF:0,REDE SÃƒO JOSÃ‰ DE RADIO country="Hungary" countrycode="HU" codec="AAC+"
+http://paineldj6.com.br:8680/live
+#EXTINF:0,Radio Monaco Dj country="Hungary" countrycode="HU" codec="AAC"
+http://streaming502.radionomy.com:80/radio-monaco-mixdj-aac
+#EXTINF:0,Radio Mision Carisma country="Hungary" countrycode="HU" codec="AAC"
+http://panel.lifestreammedia.net:8164/stream
+#EXTINF:0,Rock Paradicsom country="Hungary" countrycode="HU" codec="MP3"
+http://stream1.virtualisan.net:6590/live.mp3
+#EXTINF:0,Kossuth Radio - 64 kbit/s country="Hungary" countrycode="HU" codec="MP3"
+http://mr-stream.mediaconnect.hu/4736/mr1.mp3
+#EXTINF:0,Paks fm country="Hungary" countrycode="HU" codec="MP3"
+http://str2.42net.hu:8000/paks_fm
+#EXTINF:0,Radio MeerHits.nl country="Hungary" countrycode="HU" codec="MP3"
+http://ams-pioneer02.dedicateware.com:2670/stream
+#EXTINF:0,Magyar Rádió Zrt. - Dankó Rádió country="Hungary" countrycode="HU" codec="MP3"
+http://mr-stream.mediaconnect.hu/4748/mr7.mp3
+#EXTINF:0,Sirius country="Hungary" countrycode="HU" codec="MP3"
+https://icast.connectmedia.hu/5034/live.mp3
+#EXTINF:0,PsyBrazil Progressive Radio Station country="Hungary" countrycode="HU" codec="MP3"
+http://vectra.psybrazil.com.br:9000/progressive
+#EXTINF:0,Cruise Radio Stream country="Hungary" countrycode="HU" codec="MP3"
+http://138.201.57.124:8000/cruiseradio/live
+#EXTINF:0,G-Radio MP3 - 32kbps country="Hungary" countrycode="HU" codec="MP3"
+http://88.212.34.18:8050/mp3lowband
+#EXTINF:0,Radio1 - Paks country="Hungary" countrycode="HU" codec="MP3"
+http://icast.connectmedia.hu/5222/live.mp3
+#EXTINF:0,Schlager und Oldie Radio Olbersdorf country="Hungary" countrycode="HU" codec="MP3"
+http://162.244.80.106:8004/stream
+#EXTINF:0,RADIO MIX BG-96 country="Hungary" countrycode="HU" codec="RADIO MIX BG-96"
+http://g5.turbohost.eu:8008/autodj
+#EXTINF:0,Club 88 country="Hungary" countrycode="HU"
+http://stream2.radio88.hu:8400/
+#EXTINF:0,Radio 88 - Club 88 country="Hungary" countrycode="HU"
+http://stream2.radio88.hu:8400/;
+#EXTINF:0,Radio Mülheim country="Hungary" countrycode="HU" codec="AAC"
+http://frontend.streamonkey.net/wf-radiomuelheim/stream/aacp?aggregator=icecastdirectory
+#EXTINF:0,Trippin N Rhythm Radio country="Hungary" countrycode="HU" codec="MP3"
+https://s25.ssl-stream.com:8030/TrippinNRhythm.mp3
+#EXTINF:0,Radio 88 - Retro 88 country="Hungary" countrycode="HU"
+http://stream1.radio88.hu:8300/;
+#EXTINF:0,Periszkóp country="Hungary" countrycode="HU"
+http://sztrim.periszkopradio.hu:8088/;
+#EXTINF:0,ZX Spectrum Chiptune Radio country="Hungary" countrycode="HU" codec="MP3"
+http://wirelesspt.net:8000/zxspectrum
+#EXTINF:0,Opera Radio Budapest country="Hungary" countrycode="HU"
+https://oxygenmusic.hu:8443/oxygenclassicrock_128
+#EXTINF:0,Shake And Wake Radio Network country="Hungary" countrycode="HU" codec="MP3"
+http://s9.voscast.com:9302/stream

@@ -1,0 +1,306 @@
+#EXTM3U
+# PACK: 南非电台包
+#EXTINF:0,Jacaranda FM country="South Africa" countrycode="ZA" codec="MP3"
+https://live.jacarandafm.com/jacarandahigh.mp3
+#EXTINF:0,Bosveld Stereo country="South Africa" countrycode="ZA" language="afrikaans" codec="AAC"
+http://capeant.antfarm.co.za:8000/Bosveld
+#EXTINF:0,KFM 94.5 country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/KFM.mp3
+#EXTINF:0,Lesedi country="South Africa" countrycode="ZA" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/LESEDIAAC_SC
+#EXTINF:0,OFM 94 & 97 FM Bloemfontein country="South Africa" countrycode="ZA" language="english" codec="AAC"
+http://edge.iono.fm/xice/ofm_live_medium.aac
+#EXTINF:0,Ukhozi FM S.A country="South Africa" countrycode="ZA" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/UKHOZIFMAAC_SC?dist=triton-widget&pname=tdwidgets
+#EXTINF:0,Hot 102.7 FM country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/57_high.aac
+#EXTINF:0,Express-FM Digital country="South Africa" countrycode="ZA" language="afrikaans,english,isindebele,isixhosa,isizulu,sepedi,sesotho,setswana,siswati,tshivenda,xitsonga" codec="MP3"
+http://198.7.59.28:34235/stream
+#EXTINF:0,Amapiano FM country="South Africa" countrycode="ZA" language="english,isizulu,xhosa" codec="MP3"
+https://stream-37.zeno.fm/xs6zeac1ts8uv?zs=Tf36JxfyQTKE-KteyZLrww
+#EXTINF:0,Bok Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://bokradio.highquality.radiostream.co.za/
+#EXTINF:0,ThobelaFM country="South Africa" countrycode="ZA" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac
+#EXTINF:0,Jozi FM country="South Africa" countrycode="ZA" language="english,isizulu,sepedi,sesotho,setswana,xitsonga" codec="AAC"
+https://edge.iono.fm/xice/51_medium.aac
+#EXTINF:0,Loca FM country="South Africa" countrycode="ZA" codec="MP3"
+https://s3.we4stream.com:2020/stream/locafm
+#EXTINF:0,Algoa FM country="South Africa" countrycode="ZA" codec="MP3"
+http://edge.iono.fm/xice/54_high.mp3
+#EXTINF:0,UbuntuFM Radio Africa country="South Africa" countrycode="ZA" codec="MP3"
+https://streaming.coollective.nl:8443/UbuntuFMafrica
+#EXTINF:0,Capricorn FM country="South Africa" countrycode="ZA" language="english,sepedi,tshivenda,xitsonga" codec="AAC"
+http://edge.iono.fm/xice/67_medium.aac
+#EXTINF:0,GrootFM country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/330_medium.aac
+#EXTINF:0,Power 98.7 country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/65_medium.aac
+#EXTINF:0,Talk Radio 702 country="South Africa" countrycode="ZA" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_192AAC.aac
+#EXTINF:0,Good Hope FM country="South Africa" countrycode="ZA" codec="FLV"
+https://25453.live.streamtheworld.com/GOODHOPEFMAAC
+#EXTINF:0,Voice of the Cape country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg
+#EXTINF:0,Radio 786 country="South Africa" countrycode="ZA" codec="MP3"
+http://stream.krypton.co.za:8040/stream/
+#EXTINF:0,702 Johannesburg country="South Africa" countrycode="ZA" language="english" codec="MP3"
+http://23543.live.streamtheworld.com:3690/FM702_SC
+#EXTINF:0,947 country="South Africa" countrycode="ZA" language="english" codec="MP3"
+http://25553.live.streamtheworld.com:3690/FM947_SC
+#EXTINF:0,Fine Music Radio country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+http://edge.iono.fm/xhls/fmr_live_medium.m3u8
+#EXTINF:0,Kaya FM country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/82_medium.aac
+#EXTINF:0,Lekker FM country="South Africa" countrycode="ZA" language="afrikaans" codec="MP3"
+https://zas3.ndx.co.za:8002/stream
+#EXTINF:0,East Coast Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://live.ecr.co.za/ecrhigh.mp3?aw_0_pinpoll=1,2,9&listenerid=94d1ac3bf877b65e4e17cd7e9bfec132&awparams=companionAds%3Atrue&aw_0_1st.ri=iono
+#EXTINF:0,Gagasi FM country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/gagasi/echocast/audio/low/index.m3u8
+#EXTINF:0,Pretoria FM country="South Africa" countrycode="ZA" language="afrikaans" codec="AAC"
+https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F
+#EXTINF:0,Link FM (RSA-EC) country="South Africa" countrycode="ZA" language="english,xhosa" codec="MP3"
+https://de2.streamingpulse.com/ssl/LinkFM
+#EXTINF:0,94.7 Highveld Stereo country="South Africa" countrycode="ZA" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM947_SC
+#EXTINF:0,94.7 country="South Africa" countrycode="ZA" language="english" codec="AAC+"
+http://27953.live.streamtheworld.com/FM947AAC_SC
+#EXTINF:0,Megazone South country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/megazone_south/radio.mp3
+#EXTINF:0,IFM 102.2 country="South Africa" countrycode="ZA" codec="MP3"
+http://s7.voscast.com:9538/;stream1700094931336/1
+#EXTINF:0,Luister FM country="South Africa" countrycode="ZA" codec="MP3"
+http://stream2.luisterfm.co.za:8000/LuisterFM
+#EXTINF:0,Munghana Lonene country="South Africa" countrycode="ZA" codec="AAC+"
+https://27743.live.streamtheworld.com/MUNGANALONENEAAC_SC
+#EXTINF:0,Perron FM country="South Africa" countrycode="ZA" codec="AAC+"
+https://zas7.ndx.co.za:8044/stream?1694973588521
+#EXTINF:0,YFM country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+http://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8
+#EXTINF:0,East Coast Gold country="South Africa" countrycode="ZA" codec="MP3"
+https://live.ecr.co.za/ecrgoldhigh.mp3
+#EXTINF:0,Southside Stereo country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://radio.southsidestereo.co.za/listen/southsidestereo/radio.mp3
+#EXTINF:0,Stefan Botha country="South Africa" countrycode="ZA" codec="MP3"
+https://c42.radioboss.fm:8073/stream
+#EXTINF:0,Harties FM country="South Africa" countrycode="ZA" language="afrikaans,english" codec="MP3"
+https://s5.radio.co/s68c6f4028/listen
+#EXTINF:0,Smile 90.4 FM country="South Africa" countrycode="ZA" language="afrikaans,english" codec="AAC"
+https://edge.iono.fm/xice/212_medium.aac
+#EXTINF:0,Jozi FM (HiFi aac) country="South Africa" countrycode="ZA" language="english,sepedi,sesotho,setswana,tshivenḓa,xitsonga" codec="AAC"
+https://edge.iono.fm/xice/51_high.aac
+#EXTINF:0,Hot 102.7 FM Club country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/306_high.aac
+#EXTINF:0,Classic FM 1027 country="South Africa" countrycode="ZA" language="english" codec="AAC"
+http://edge.iono.fm/xice/49_medium.aac?p=embed
+#EXTINF:0,CCFM 107.5 country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/69_medium.aac
+#EXTINF:0,Cape Talk country="South Africa" countrycode="ZA" language="english" codec="MP3"
+http://22733.live.streamtheworld.com/CAPE_TALK_SC
+#EXTINF:0,Heart FM country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/heartfm/echocast/audio/low/index.m3u8
+#EXTINF:0,Magic 828 country="South Africa" countrycode="ZA" language="english" codec="AAC"
+http://cast.fabrik.fm:8106/
+#EXTINF:0,Radio Rosestad 100.6 FM country="South Africa" countrycode="ZA" language="afrikaans" codec="AAC"
+https://edge.iono.fm/xice/122_medium.aac
+#EXTINF:0,UbuntuFM country="South Africa" countrycode="ZA" codec="MP3"
+https://streaming.coollective.nl:8443/UbuntuFM
+#EXTINF:0,BOX Dreamscapes country="South Africa" countrycode="ZA" codec="MP3"
+https://boxradio-edge-00.streamafrica.net/dreamscapes
+#EXTINF:0,919 country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/112_low.aac
+#EXTINF:0,KASIE FM country="South Africa" countrycode="ZA" codec="MP3"
+https://s44.myradiostream.com/9128/listen.mp3
+#EXTINF:0,SFM Streek Radio country="South Africa" countrycode="ZA" language="afrikaans" codec="AAC"
+http://capeant.antfarm.co.za:8000/SFM
+#EXTINF:0,UbuntuFM Radio International country="South Africa" countrycode="ZA" codec="MP3"
+https://streaming.coollective.nl:8443/RadioXYZ
+#EXTINF:0,Cape Talk 567 country="South Africa" countrycode="ZA" language="english" codec="AAC+"
+https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk
+#EXTINF:0,Zone Radio country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+https://edge.iono.fm/xhls/279_medium.m3u8?ref=https%3A%2F%2Fradio-browser.info&adToken=&pofToken=
+#EXTINF:0,The Grind Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
+#EXTINF:0,Radio Teemaneng country="South Africa" countrycode="ZA" codec="AAC"
+http://zas2.ndx.co.za:8006/stream?1743646346531
+#EXTINF:0,Rainbow FM country="South Africa" countrycode="ZA" language="afrikaans,english,sotho" codec="AAC"
+https://edge.iono.fm/xice/237_low.aac
+#EXTINF:0,5FM country="South Africa" countrycode="ZA" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac
+#EXTINF:0,AUDIO LOUNGE 247 country="South Africa" countrycode="ZA" codec="MP3"
+https://a13.asurahosting.com/listen/audio_lounge_247/radio.mp3
+#EXTINF:0,Radio Bloem country="South Africa" countrycode="ZA" codec="MP3"
+https://stream.zeno.fm/9fg1eqywrf9uv
+#EXTINF:0,Cape Town Classic country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+https://edge.iono.fm/xhls/fmr_live_high.m3u8
+#EXTINF:0,Kakarela FM country="South Africa" countrycode="ZA" codec="MP3"
+https://stream.zeno.fm/845opvifkhytv
+#EXTINF:0,Radio Pulpit country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/189_medium.aac?ref=https%3A%2F%2Fwww.radiopulpit.co.za%2F&adToken=
+#EXTINF:0,Rockbox! Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://radio.9300.co.za/listen/rockbox-radio/radio.mp3
+#EXTINF:0,Lekoa fm country="South Africa" countrycode="ZA" codec="MP3"
+https://zas1-2-3-6.ndx.co.za/stream/lekoafm?1743647827740
+#EXTINF:0,Springbok Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://springbokradio.xyz:8443/main
+#EXTINF:0,Radio Veritas country="South Africa" countrycode="ZA" codec="AAC"
+https://zas5.ndx.co.za:9618/stream?1722433923032
+#EXTINF:0,jacaranda_high country="South Africa" countrycode="ZA" language="hh" codec="AAC+"
+https://edge.iono.fm/xice/jacarandafm_live_high.aac
+#EXTINF:0,Vault Radio 404 country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://radio.baronvonvault.com/listen/vault_radio_404/radio.mp3
+#EXTINF:0,Lifted Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://stream.zeno.fm/dfetfazcwxjtv
+#EXTINF:0,GaySA Radio country="South Africa" countrycode="ZA" codec="AAC"
+https://zas1.ndx.co.za:8018/stream
+#EXTINF:0,Helderberg FM country="South Africa" countrycode="ZA" language="afrikaans,english" codec="MP3"
+https://helderberg.highquality.radiostream.co.za/
+#EXTINF:0,BurgStudio country="South Africa" countrycode="ZA" codec="MP3"
+https://radio.burgstudio.co.za:8000/radio.mp3
+#EXTINF:0,Megazone Bollywood country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://vm65162.streamerr.co/listen/megazone_bollywood_/radio.mp3
+#EXTINF:0,Simply Making Success Radio country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://stream.zeno.fm/ylvoyhv6tbntv
+#EXTINF:0,World Gospel Radio country="South Africa" countrycode="ZA" language="afrikaans,english" codec="MP3"
+https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3
+#EXTINF:0,African Praise Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://usa3.fastcast4u.com/proxy/africanpraiserad?mp=/1
+#EXTINF:0,Mirchi FM country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/mirchi/radio.mp3
+#EXTINF:0,Hot 102.7 FM Rock country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/303_high.aac
+#EXTINF:0,MFM country="South Africa" countrycode="ZA" language="afrikaans,english" codec="AAC"
+https://edge.iono.fm/xice/46_medium.aac
+#EXTINF:0,Ballito 88 FM - Radio Life & Style country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+https://edge.iono.fm/xhls/165_high.m3u8
+#EXTINF:0,RISE FM country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/73_medium.aac?ref=https%3A%2F%2Frisefm.co.za%2F&adToken=
+#EXTINF:0,Kudu FM country="South Africa" countrycode="ZA" language="afrikaans" hls="1" codec="UNKNOWN"
+https://kudu.fm/hls/radio.m3u8
+#EXTINF:0,Rainbow Gospel Radio country="South Africa" countrycode="ZA" codec="AAC+"
+http://102.130.114.184:8000/Stream/1
+#EXTINF:0,Diamond Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/diamond_fm/radio.mp3
+#EXTINF:0,Pep Feel good fm country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/feelgood_live_high.aac
+#EXTINF:0,TUKS FM 107.2 country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/tuksfm_live_medium.aac?ref=https%3A%2F%2Fwww.tuksfm.co.za%2Fon-air%2Flisten-live%2F&adToken=&pofToken=
+#EXTINF:0,osmarks internet radio country="South Africa" countrycode="ZA" codec="OGG"
+https://radio-ic.osmarks.net/128k.ogg
+#EXTINF:0,Ramkat Radio Kaapstad country="South Africa" countrycode="ZA" language="afrikaans" codec="MP3"
+https://uslradio.net:8008/stream
+#EXTINF:0,Radio Atlantis 107.9FM country="South Africa" countrycode="ZA" codec="AAC"
+https://edge.iono.fm/xice/127_medium.aac?ref=https%3A%2F%2Fwww.radioatlantis.org.za%2F&adToken=
+#EXTINF:0,Channel Islam International country="South Africa" countrycode="ZA" codec="AAC"
+http://edge.iono.fm/xice/109_medium.aac
+#EXTINF:0,Cassette Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/cassette_radio/radio.mp3
+#EXTINF:0,Bush Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://zas4.ndx.co.za:9100/stream
+#EXTINF:0,Afrobeat N1 FM country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://streamer.radio.co/s919e54210/listen
+#EXTINF:0,Radio Laeveld country="South Africa" countrycode="ZA" codec="MP3"
+https://zas2.ndx.co.za:8046/stream
+#EXTINF:0,BOX Chillwave country="South Africa" countrycode="ZA" codec="MP3"
+https://boxradio-edge-00.streamafrica.net/chillwave
+#EXTINF:0,RADIO NAMAKWALAND country="South Africa" countrycode="ZA" codec="AAC"
+https://zas3.ndx.co.za:8034/stream
+#EXTINF:0,RadioCross country="South Africa" countrycode="ZA" codec="MP3"
+https://gospelblues365.com/listen/radiocross/radiocross.mp3
+#EXTINF:0,SAFFA OnAir World Radio country="South Africa" countrycode="ZA" codec="MP3"
+http://stream.zeno.fm/k8cqvwu2za0uv
+#EXTINF:0,VCR - 90.6 FM Stereo country="South Africa" countrycode="ZA" codec="MP3"
+https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3
+#EXTINF:0,Mdantsane FM 89.5  S'guqul'ubom country="South Africa" countrycode="ZA" codec="MP3"
+http://148.251.43.149:8134/stream
+#EXTINF:0,Faithofgodseedchurch country="South Africa" countrycode="ZA" language="afrikaans" codec="MP3"
+http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&t302=2026-01-15_04-50-23&uuid=5d8bc606-4ca2-4bf6-9041-04d0b3795527
+#EXTINF:0,Marley Music Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://marleymusic.online/listen/marleymusic/radio.mp3
+#EXTINF:0,Pitch Radio country="South Africa" countrycode="ZA" codec="MP3"
+http://stream.zeno.fm/etw8vx9knm0uv
+#EXTINF:0,NCDOH Radio The Healthy Sound from Northern Cape Department of Health country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://stream-154.zeno.fm/grjnbwcxbneuv
+#EXTINF:0,Radio Turf country="South Africa" countrycode="ZA" codec="MP3"
+https://iceant.eclipse-streaming.co.za/radio-turf.mp3
+#EXTINF:0,afrobeat radio country="South Africa" countrycode="ZA" codec="MP3"
+https://broadcast.icast.world/listen/afrobeatradio/radio.mp3
+#EXTINF:0,Atiawa Toa FM country="South Africa" countrycode="ZA" codec="AAC"
+https://icast1.streamcom.net/Atiawa
+#EXTINF:0,Radio Fynbos - Stilbaai country="South Africa" countrycode="ZA" codec="MP3"
+https://stream-152.zeno.fm/w0cyqt4cyy8uv?zs=KrkViuxOTr6gZl4perU1jA
+#EXTINF:0,Radio Namaste country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/radio_namaste/radio.mp3
+#EXTINF:0,AFROBEATS FM country="South Africa" countrycode="ZA" codec="MP3"
+https://audio.afrobeatsfm.com:8443/;
+#EXTINF:0,Plaas Radio - Rad's Vibes country="South Africa" countrycode="ZA" codec="MP3"
+https://radio.eclipse-streaming.co.za/listen/plaas_radio/radio.mp3
+#EXTINF:0,Maluti FM country="South Africa" countrycode="ZA" codec="MP3"
+https://cast3.my-control-panel.com/proxy/malutifm/stream
+#EXTINF:0,011 Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://sv2.famcast.co.za/stream/011_radio?1769529224555
+#EXTINF:0,Izwi LoMzansi country="South Africa" countrycode="ZA" language="english,isizulu" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8
+#EXTINF:0,Impala Radio country="South Africa" countrycode="ZA" codec="AAC"
+https://maggie.torontocast.com:8014/stream
+#EXTINF:0,Radio Yaadien country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/radioyaadein/radio.mp3
+#EXTINF:0,Radio Hallelujah country="South Africa" countrycode="ZA" language="english" codec="MP3"
+https://vm65162.streamerr.co/listen/radio_hallelujah_/radio.mp3
+#EXTINF:0,zoibi FM country="South Africa" countrycode="ZA" codec="MP3"
+https://radio.eclipse-streaming.co.za/listen/zoibi_fm/mainout
+#EXTINF:0,Radio Vilakku country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/radio_vilakku/radio.mp3
+#EXTINF:0,TAMBO FM country="South Africa" countrycode="ZA" codec="MP3"
+https://listen.radioking.com/radio/326599/stream/374668?fbclid=IwAR3lWR7ZdVVmZBSBedW_Cv1xF_Q7KzGmUQ0stgVCc_A7kx8Cf3Ncek1ntxk
+#EXTINF:0,Al Husnaa Quran Radio country="South Africa" countrycode="ZA" codec="MP3"
+https://stream.zeno.fm/pyc8kax6f2zuv
+#EXTINF:0,Mix 93.8 FM country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/113_medium.aac
+#EXTINF:0,theradio.fm country="South Africa" countrycode="ZA" codec="MP3"
+https://servidor36-2.brlogic.com:7064/live
+#EXTINF:0,More Bounce to the Ounce country="South Africa" countrycode="ZA" codec="MP3"
+https://streaming.coollective.nl:8443/MoBounce
+#EXTINF:0,ultracol FM country="South Africa" countrycode="ZA" codec="MP3"
+https://vm65162.streamerr.co/listen/ultracol_/radio.mp3
+#EXTINF:0,salaammedia country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://iceant.antfarm.co.za/Salaam
+#EXTINF:0,Radio Orania country="South Africa" countrycode="ZA" codec="AAC"
+https://stream.radio.co/s7adaa782c/listen
+#EXTINF:0,GospelBluesRadio country="South Africa" countrycode="ZA" codec="MP3"
+https://gospelblues365.com/listen/gospelbluesradio/radio
+#EXTINF:0,uMgungundlovu FM 107.6 country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8
+#EXTINF:0,HOT 91.9 country="South Africa" countrycode="ZA" language="english" codec="MP3"
+http://edge.iono.fm/xice/57_medium.mp3
+#EXTINF:0,Salaam Media country="South Africa" countrycode="ZA" language="english" hls="1" codec="UNKNOWN"
+http://capeant.antfarm.co.za:1935/salaam/salaam.stream/chunklist_w1196116988.m3u8
+#EXTINF:0,SekhukhuneFM country="South Africa" countrycode="ZA" language="sepedi" codec="AAC"
+https://edge.iono.fm/xice/301_low.aac
+#EXTINF:0,Inanda FM country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8?session_id=F7QhCzr5lwhLx6D&device_id=gCWDK0co
+#EXTINF:0,AGANANG FM country="South Africa" countrycode="ZA" hls="1" codec="UNKNOWN"
+https://streaming.fabrik.fm/aganangfm/echocast/audio/low/index.m3u8?session_id=1pbxzwxy1RWaVFv&device_id=Q7fauplH
+#EXTINF:0,Eden FM country="South Africa" countrycode="ZA" codec="MP3"
+https://iceant.antfarm.co.za/EdenFM
+#EXTINF:0,Urban Fusion Radio country="South Africa" countrycode="ZA" codec="MP3"
+http://stream.zeno.fm/wcy3kh4pqv8uv?ver=896973
+#EXTINF:0,StarFM country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/112_medium.aac
+#EXTINF:0,zoibicube country="South Africa" countrycode="ZA" codec="MP3"
+https://radio3.eclipse-streaming.co.za/listen/zoibi/eggstra
+#EXTINF:0,Markaz Sahaba Online country="South Africa" countrycode="ZA" codec="MP3"
+http://zas4.ndx.co.za:9088/stream
+#EXTINF:0,Inakekelo FM country="South Africa" countrycode="ZA"
+http://sv2.famcast.co.za:8352/stream
+#EXTINF:0,Sirius FM country="South Africa" countrycode="ZA" codec="MP3"
+http://c22.radioboss.fm:8267/live
+#EXTINF:0,Cliff Central country="South Africa" countrycode="ZA" language="english" codec="AAC"
+https://edge.iono.fm/xice/cliffcentral_live_medium.aac
+#EXTINF:0,107.3 The Wave country="South Africa" countrycode="ZA" codec="MP3"
+https://s25.ssl-stream.com:8160/radio.mp3
+#EXTINF:0,Ilizwi FM country="South Africa" countrycode="ZA"
+https://sv2.famcast.co.za/stream/ilizwi_fm
+#EXTINF:0,Heart 104.9 FM country="South Africa" countrycode="ZA"
+https://albert.antfarm.co.za/heartfm/heartfm.stream/playlist.m3u8

@@ -1,16 +1,23 @@
 /**
- * 电台工坊 · 官网商店前端（中英双语）
- * 拉 /api/catalog 渲染包卡片；筛选；下单（/api/checkout）→ 签发一次性下载链接 → 下载 m3u/json。
- * 默认按 navigator.language 选 中/英，可手动切换；包数据中英字段都来自 catalog.json。
- * 合规边界：本页是「App 外的官网」，可用 购买/下载。App 内零付费入口。
+ * 电台工坊 · 官网商店前端（移动端优先 / 中英双语）
+ * 目录 → 一级分组 + 二级细分 + 关键词 → 加购 → 一次结算 → 逐包下载 / 字幕激活码。
+ * 支持「凭订单号取回下载」：订单保存在本机 localStorage，付款等待中也能稍后回来取。
+ * 合规边界：支付发生在官网（App 外）；App 内零付费入口，只接受用户手动导入文件。
  */
 (function () {
   'use strict';
   var API = ''; // 同源；跨域时改成 https://radiolist.ccbreeze.cloud
+  var CART_KEY = 'rw-shop-cart-v1';
+  var ORDERS_KEY = 'rw-shop-orders-v1';
   var catalog = { packs: [] };
+  var byId = {};
+  var lang = (navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'zh';
   var activeGroup = 'all';
+  var subCat = '';
   var keyword = '';
-  // 一级分组（按 catalog 的 group 字段；老包归入「精选」）
+  var cart = [];
+  var recentOrders = [];
+
   var GROUPS = [
     { key: 'all', zh: '全部', en: 'All' },
     { key: 'featured', zh: '精选', en: 'Featured' },
@@ -19,195 +26,266 @@
     { key: 'catContent', zh: '内容', en: 'Content' },
     { key: 'catLanguage', zh: '语言', en: 'Languages' },
     { key: 'catRegion', zh: '洲', en: 'Continents' },
-    { key: 'catCountry', zh: '国家', en: 'Countries' },
-    { key: 'subtitle', zh: '字幕包', en: 'Subtitles' },
+    { key: 'catCountry', zh: '国家/地区', en: 'Countries' },
+    { key: 'subtitle', zh: '字幕码', en: 'Subtitles' },
   ];
-  var GROUP_ORDER = GROUPS.map(g => g.key);
-  function packGroup(p) { return p.kind === 'subtitle' ? 'subtitle' : (p.group || 'featured'); }
-  function groupName(key) {
-    var g = GROUPS.filter(function (x) { return x.key === key; })[0];
-    return g ? (lang === 'en' ? g.en : g.zh) : key;
-  }
+  var GROUP_ORDER = GROUPS.map(function (g) { return g.key; });
 
-  // ── i18n 字典（UI 固定文案）──
   var I18N = {
     brand: { zh: '电台工坊', en: 'RadioWorkshop' },
-    brandSub: { zh: 'RadioWorkshop · 类型包商店', en: 'RadioWorkshop · Type Pack Store' },
+    brandSub: { zh: 'RadioWorkshop · 电台清单商店', en: 'RadioWorkshop · Station Pack Store' },
     gwLabel: { zh: '当前通道', en: 'Gateway' },
     introTitle: { zh: '按类型整理的电台清单', en: 'Radio lists, curated by type' },
     introDesc: {
-      zh: '电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据），下载后在 App「我的 → 导入电台清单」导入即可收听。字幕功能与寰宇听风同源，是实时英文字幕（原文 + 中文译文）：买激活码后在 App「我的 → 激活字幕」输入即可开启，仅英语台、需联网。台目来自电台自身公开端点，非托管。',
-      en: 'Station packs are M3U / JSON lists (name, country, language, tags, bitrate...): download and import under Me → Import Stations. Subtitles use the same real-time English caption service as Breeze Radio (original + Chinese translation): buy a code, enter it in Me → Activate Subtitles. English stations, internet required. Stations come from broadcasters\u2019 own public endpoints, not hosted.'
+      zh: '电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据）。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。',
+      en: 'Station packs are M3U / JSON lists (name, country, language, tags, bitrate...). Add packs to the cart, check out once, download each file and import under Me → Import Stations. Stations come from broadcasters’ own public endpoints, not hosted.'
     },
     pricingNote: {
       zh: '按电台数定价：全库 ¥99 · 5000 台 ¥10 · 2000 台 ¥5 · 200–500 台 ¥1 · 100–200 台 ¥0.5 · 不足 100 台 ¥0.1（免费包除外）。音乐类包 ≥¥1。每包标注普通 / 无损电台数量。',
-      en: 'Priced by station count: full library ¥99 · 5,000 ¥10 · 2,000 ¥5 · 200–500 ¥1 · 100–200 ¥0.5 · under 100 ¥0.1 (except free packs). Music packs ≥¥1. Each pack shows normal / lossless station counts.'
+      en: 'Priced by station count: full library ¥99 · 5,000 ¥10 · 2,000 ¥5 · 200–500 ¥1 · 100–200 ¥0.5 · under 100 ¥0.1 (except free packs). Music packs ≥¥1. Each pack shows normal / lossless counts.'
     },
-    step1: { zh: '选类型包', en: 'Pick a pack' },
-    step2: { zh: '支付 / 免费下载', en: 'Pay / download free' },
-    step3: { zh: '下载文件', en: 'Download file' },
-    step4: { zh: 'App「导入清单」', en: 'App \u201cImport\u201d' },
-    cat_all: { zh: '全部', en: 'All' },
-    cat_体验: { zh: '体验', en: 'Experience' },
-    cat_新闻: { zh: '新闻', en: 'News' },
-    cat_古典爵士: { zh: '古典爵士', en: 'Classical & Jazz' },
-    cat_流行摇滚: { zh: '流行摇滚', en: 'Pop & Rock' },
-    cat_华语: { zh: '华语', en: 'Chinese' },
-    cat_字幕: { zh: '字幕包', en: 'Subtitle Packs' },
-    cat_none: { zh: '暂无该类型包。', en: 'No packs in this category.' },
-    cat_load_fail: {
-      zh: '商店目录加载失败，请确认已运行 build-packs.py 生成 catalog.json。',
-      en: 'Could not load the catalog. Make sure build-packs.py has generated catalog.json.'
-    },
+    step1: { zh: '筛选 / 加购', en: 'Filter & add' },
+    step2: { zh: '统一结账', en: 'Check out once' },
+    step3: { zh: '下载文件', en: 'Download files' },
+    step4: { zh: 'App「导入清单」', en: 'App “Import”' },
+    subfilterLabel: { zh: '细分', en: 'Refine' },
+    subfilterAll: { zh: '全部分类', en: 'All categories' },
+    searchPlaceholder: { zh: '搜索包：国家 / 语言 / 场景 / 包号…', en: 'Search: country / language / mood / pack ID…' },
+    subfilterSearch: { zh: '搜索', en: 'Search' },
+    subfilterNone: { zh: '没有匹配的分类', en: 'No matching category' },
     count: { zh: '台', en: 'stations' },
     countSub: { zh: '条字幕', en: 'cues' },
     countLicense: { zh: '小时', en: 'hours' },
     countLicenseDays: { zh: '天', en: 'days' },
-    licenseLabel: { zh: '你的字幕激活码', en: 'Your subtitle activation code' },
-    licenseCopy: { zh: '复制激活码', en: 'Copy code' },
-    licenseHint: { zh: '在电台工坊 App「我的 → 激活字幕」输入此码。首次激活后开始计时，仅限本设备。', en: 'Enter this code in RadioWorkshop App → Me → Activate Subtitles. The clock starts at first activation, one device only.' },
-    copied: { zh: '已复制', en: 'Copied' },
     lossless: { zh: '含无损 {n} 台', en: '{n} lossless' },
-    tagSub: { zh: '实时字幕 · 激活码', en: 'Live subtitles · activation code' },
+    tagSub: { zh: '实时字幕 · 激活码', en: 'Live subtitles · code' },
     tagHigh: { zh: '商业敏感度较高', en: 'Higher commercial sensitivity' },
-    btnFree: { zh: '免费下载', en: 'Download free' },
-    btnBuy: { zh: '购买', en: 'Buy' },
+    btnAdd: { zh: '加入购物车', en: 'Add to cart' },
+    btnFree: { zh: '免费加购', en: 'Add free' },
+    added: { zh: '已加入 ✓', en: 'Added ✓' },
     free: { zh: '免费', en: 'Free' },
+    cat_none: { zh: '没有符合条件的包，换个筛选或关键词试试。', en: 'No packs match. Try another filter or keyword.' },
+    cat_load_fail: { zh: '商店目录加载失败，请确认已生成 catalog.json。', en: 'Could not load the catalog. Make sure catalog.json exists.' },
+    packs: { zh: ' 个包', en: ' packs' },
+    cartTitle: { zh: '购物车', en: 'Cart' },
+    cartItems: { zh: ' 个包', en: ' items' },
+    cartEmpty: { zh: '购物车还是空的，挑几个包吧。', en: 'Your cart is empty. Pick a few packs.' },
+    remove: { zh: '移除', en: 'Remove' },
+    subtotal: { zh: '合计', en: 'Total' },
+    checkout: { zh: '统一结账', en: 'Check out' },
+    checkingOut: { zh: '正在下单…', en: 'Placing order…' },
+    checkoutHint: { zh: '一次结算所有包；付款后逐个下载，免费包无需付款。', en: 'One payment for all packs; download each after unlocking. Free packs need no payment.' },
+    viewCart: { zh: '查看购物车', en: 'View cart' },
+    orderLookup: { zh: '凭订单号取回下载', en: 'Recover downloads by order no.' },
+    lookup: { zh: '查询', en: 'Look up' },
+    lookupPlaceholder: { zh: '输入 RW... 订单号', en: 'Enter RW... order no.' },
+    lookupNone: { zh: '没有查到这个订单。', en: 'Order not found.' },
+    filterReset: { zh: '清除筛选，重新选', en: 'Clear filters' },
+    backToShop: { zh: '回商店改选', en: 'Back to shop' },
+    cartEdit: { zh: '可移除或改选，结账前随时调整。', en: 'Remove or swap items any time before checkout.' },
     order: { zh: '订单', en: 'Order' },
+    orderNo: { zh: '订单号', en: 'Order no.' },
     manualNote: { zh: '手动发货通道', en: 'manual fulfillment' },
     dlM3u: { zh: '下载 .m3u8', en: 'Download .m3u8' },
     dlJson: { zh: '下载 .json', en: 'Download .json' },
     dlHint: {
-      zh: '电台清单导入：文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入电台清单」→ 选此文件。字幕码在「我的 → 激活字幕」输入，英文台播放器点 CC 即可。',
-      en: 'Station lists: save the file to your phone\u2019s Files app \u2192 open RadioWorkshop \u2192 Me \u2192 Import Station List. Subtitles: enter the code under Me \u2192 Activate Subtitles, then tap CC on an English station.'
+      zh: '导入方法：把文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入清单」→ 选此文件。字幕码在「我的 → 激活字幕」输入。',
+      en: 'Save the file to your phone’s Files app → open RadioWorkshop → Me → Import Stations. Enter subtitle codes under Me → Activate Subtitles.'
     },
-    paidNote: {
-      zh: '生产环境请配置 GATEWAY=stripe|wechat|alipay 与商户凭据后，本页即可真实收款并签发下载。',
-      en: 'In production, set GATEWAY=stripe|wechat|alipay with merchant credentials to enable real payment and download issuance.'
-    },
-    payScan: {
-      zh: '请用微信「扫一扫」付款 ¥{amt}。付款后卖家到账确认，本页自动解锁下载。',
-      en: 'Scan with WeChat to pay ¥{amt}. After the seller confirms receipt, this page unlocks the download automatically.'
-    },
-    polling: {
-      zh: '等待卖家确认到账… 本页面每 5 秒轮询一次订单状态，到账后自动显示下载按钮。',
-      en: 'Waiting for the seller to confirm payment… this page polls every 5s and shows the download buttons automatically once paid.'
-    },
+    dlGenerated: { zh: '✅ 下载已解锁', en: '✅ Downloads unlocked' },
+    gatewayNotConfig: { zh: '⏳ 支付通道未配置', en: '⏳ Payment gateway not configured' },
+    gatewayPending: { zh: '⏳ 待付款', en: '⏳ Awaiting payment' },
+    payScan: { zh: '请用微信「扫一扫」付款 ¥{amt}。付款后卖家到账确认，本页自动解锁全部下载。', en: 'Scan with WeChat to pay ¥{amt}. All downloads unlock after the seller confirms receipt.' },
+    polling: { zh: '等待确认到账… 本页每 5 秒轮询一次，到账后自动显示下载按钮；也可上传付款凭证立即核账。', en: 'Waiting for payment confirmation… this page polls every 5s; you can also upload a payment screenshot to verify instantly.' },
     proofUpload: { zh: '上传付款凭证（微信转账成功截图）', en: 'Upload payment proof (WeChat transfer screenshot)' },
-    proofHint: {
-      zh: '或扫上方收款码付款后，把微信的「转账成功」截图上传，系统 AI 识别到账后自动解锁，无需等待卖家。',
-      en: 'Or after paying, upload your WeChat “transfer succeeded” screenshot — the system AI verifies it and unlocks automatically, no wait for the seller.'
-    },
-    proofSubmitting: { zh: '正在 AI 识别凭证…', en: 'Verifying proof with AI…' },
+    proofHint: { zh: '或扫上方收款码付款后，把微信的「转账成功」截图上传，系统 AI 识别到账后自动解锁，无需等待卖家。', en: 'Or after paying, upload your WeChat “transfer succeeded” screenshot — AI verification unlocks instantly.' },
+    proofSubmitting: { zh: '正在识别凭证…', en: 'Verifying proof…' },
     proofAuto: { zh: '✅ 已自动核账，解锁成功。', en: '✅ Payment verified, unlocked.' },
-    proofManual: { zh: '凭证已提交，卖家核对后自动解锁。', en: 'Proof submitted; the seller will verify and it will unlock automatically.' },
+    proofManual: { zh: '凭证已提交，卖家核对后自动解锁。', en: 'Proof submitted; the seller will verify and unlock.' },
     proofFail: { zh: '提交失败，请重试或联系卖家。', en: 'Submit failed; retry or contact the seller.' },
-    orderNo: { zh: '订单号', en: 'Order no.' },
+    qrMissing: { zh: '收款码图片未放置', en: 'QR code image missing' },
+    qrMissingHint: { zh: '请把卖家微信收款码放到 shop/web/wechat-pay-qr.png，或等卖家通过订单号发放。', en: 'Place the seller’s WeChat QR at shop/web/wechat-pay-qr.png, or wait for manual fulfillment.' },
     checkoutFail: { zh: '下单失败：', en: 'Checkout failed: ' },
-    gatewayNotConfig: { zh: '⏳ 支付通道未配置', en: '\u23f3 Payment gateway not configured' },
-    gatewayPending: { zh: '⏳ 待付款', en: '\u23f3 Awaiting payment' },
-    dlGenerated: { zh: '✅ 下载链接已生成', en: '\u2705 Download link ready' },
+    licenseCode: { zh: '激活码', en: 'Activation code' },
+    copy: { zh: '复制', en: 'Copy' },
+    copied: { zh: '已复制', en: 'Copied' },
     footer: {
       zh: '台目来自电台自身公开端点，非托管 · 权利人投诉 24h 内下架（takedown）· 电台工坊 是一个用户自建电台信息工具。',
-      en: 'Stations come from broadcasters\u2019 own public endpoints, not hosted \u00b7 takedown within 24h of a rights holder\u2019s request \u00b7 RadioWorkshop is a user-built radio toolkit.'
+      en: 'Stations come from broadcasters’ own public endpoints, not hosted · takedown within 24h of a rights holder’s request · RadioWorkshop is a user-built radio toolkit.'
     }
   };
 
-  // 包类别中文名 → 字典 key 的映射（用于 chips 与卡片类别）
-  var CAT_KEY = { '体验': 'cat_体验', '新闻': 'cat_新闻', '古典爵士': 'cat_古典爵士', '流行摇滚': 'cat_流行摇滚', '华语': 'cat_华语', '字幕': 'cat_字幕' };
-
-  var lang = (navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'zh';
-
-  function t(key) { return (I18N[key] && I18N[key][lang]) || I18N[key].zh || key; }
+  function t(key) { return (I18N[key] && I18N[key][lang]) || (I18N[key] && I18N[key].zh) || key; }
   function $(id) { return document.getElementById(id); }
+  function packGroup(p) { return (p.kind === 'subtitle' || p.kind === 'license') ? 'subtitle' : (p.group || 'featured'); }
+  function groupName(key) {
+    var g = GROUPS.filter(function (x) { return x.key === key; })[0];
+    return g ? (lang === 'en' ? g.en : g.zh) : key;
+  }
   function packTitle(p) { return lang === 'en' ? (p.title_en || p.title) : p.title; }
-  function packDesc(p) { return lang === 'en' ? (p.desc_en || p.desc) : (p.desc || ''); }
-  function packCat(p) { return lang === 'en' ? (p.category_en || p.category) : (p.category || p.type); }
-  function price(p) { return p.type === 'free' ? t('free') : '\u00a5' + p.price_cny; }
+  function packDesc(p) { return lang === 'en' ? (p.desc_en || p.desc || '') : (p.desc || ''); }
+  function packCat(p) { return lang === 'en' ? (p.category_en || p.category || '') : (p.category || ''); }
+  function price(p) { return (p.type === 'free' || !p.price_cny) ? t('free') : '¥' + p.price_cny; }
+  function amountText(n) { return '¥' + (Number(n || 0)).toFixed(2).replace(/\.00$/, ''); }
+  function esc(s) { return String(s == null ? '' : s); }
 
-  // 应用 UI 固定文案（data-i18n）
   function applyStatic() {
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
       var key = el.getAttribute('data-i18n');
       if (I18N[key]) el.textContent = t(key);
     });
+    $('search').placeholder = t('searchPlaceholder');
+    $('lookup-order').placeholder = t('lookupPlaceholder');
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
   }
 
+  // ── 目录加载 + 筛选 ──
   function load() {
     fetch(API + '/api/catalog').then(function (r) { return r.json(); }).then(function (data) {
       catalog = data.catalog || { packs: [] };
+      byId = {};
+      catalog.packs.forEach(function (p) { byId[p.id] = p; });
       var gw = data.gateway;
-      if (gw && gw !== 'manual') { var g = $('gw'); g.hidden = false; $('gw-name').textContent = gw; }
-      buildChips();
-      render();
+      if (gw && gw !== 'manual') { $('gw').hidden = false; $('gw-name').textContent = gw; }
+      cart = cart.filter(function (id) { return !!byId[id]; });
+      saveCart(false);
+      buildChips(); buildSubSelect(); render(); renderCart(); renderRecentOrders();
     }).catch(function () {
       $('grid').innerHTML = '<p class="empty">' + t('cat_load_fail') + '</p>';
     });
   }
 
+  function resetFilters() {
+    activeGroup = 'all'; subCat = ''; keyword = '';
+    $('search').value = '';
+    $('filter-reset').hidden = true;
+    buildChips(); buildSubSelect(); render();
+  }
+  function syncFilterReset() {
+    $('filter-reset').hidden = activeGroup === 'all' && !subCat && !keyword;
+  }
+  function selectSubCat(c) {
+    subCat = c;
+    $('category-select').value = c;
+    var ac = $('category-ac');
+    if (!ac.hidden) {
+      $('category-ac-input').value = '';
+      $('category-ac-list').innerHTML = '';
+    }
+    render(); syncFilterReset();
+  }
   function buildChips() {
     var box = $('filters');
     box.innerHTML = '';
     GROUPS.forEach(function (g) {
+      var n = catalog.packs.filter(function (p) { return g.key === 'all' || packGroup(p) === g.key; }).length;
       var b = document.createElement('button');
+      b.type = 'button';
       b.className = 'chip' + (g.key === activeGroup ? ' active' : '');
-      b.textContent = lang === 'en' ? g.en : g.zh;
-      b.setAttribute('data-cat', g.key);
+      b.textContent = (lang === 'en' ? g.en : g.zh) + ' ' + n;
       b.onclick = function () {
-        activeGroup = g.key;
-        Array.prototype.forEach.call(box.querySelectorAll('.chip'), function (x) { x.classList.remove('active'); });
-        b.classList.add('active');
-        render();
+        activeGroup = g.key; subCat = ''; buildChips(); buildSubSelect(); render(); syncFilterReset();
       };
       box.appendChild(b);
     });
-    // 二级 chips：当前组下的 category，点击后作为关键词过滤
-    var sub = $('subfilters');
-    sub.innerHTML = '';
+  }
+
+  function subLabel(cat) {
+    var hasCat = lang === 'en';
+    var p = catalog.packs.filter(function (x) {
+      return (hasCat ? x.category_en : x.category) === cat;
+    })[0];
+    return hasCat ? p.category_en : p.category;
+  }
+
+  function subCats() {
     var cats = [];
+    var hasCat = lang === 'en';
     catalog.packs.forEach(function (p) {
       if (activeGroup !== 'all' && packGroup(p) !== activeGroup) return;
-      var c = lang === 'en' ? (p.category_en || p.category) : (p.category || '');
-      if (c && cats.indexOf(c) === -1) cats.push(c);
+      var c = hasCat ? p.category_en : p.category;
+      if (c && cats.indexOf(c) < 0) cats.push(c);
     });
-    if (cats.length <= 1) return;
-    cats.sort();
+    cats.sort(function (a, b) { return a.localeCompare(b, hasCat ? 'en' : 'zh'); });
+    return cats;
+  }
+
+  function buildSubSelect() {
+    var sel = $('category-select');
+    var cats = subCats();
+    sel.innerHTML = '';
+    var all = document.createElement('option');
+    all.value = '';
+    all.textContent = t('subfilterAll') + ' (' + cats.length + ')';
+    sel.appendChild(all);
     cats.forEach(function (c) {
-      var b = document.createElement('button');
-      b.className = 'chip';
-      b.textContent = c;
-      b.setAttribute('data-cat2', c);
-      b.onclick = function () {
-        var input = $('search');
-        input.value = (input.value && input.value.indexOf(c) >= 0) ? '' : c;
-        keyword = input.value;
-        Array.prototype.forEach.call(sub.querySelectorAll('.chip'), function (x) { x.classList.remove('active'); });
-        if (input.value) b.classList.add('active');
-        render();
-      };
-      sub.appendChild(b);
+      var o = document.createElement('option');
+      o.value = c; o.textContent = subLabel(c);
+      sel.appendChild(o);
     });
+    sel.value = cats.indexOf(subCat) >= 0 ? subCat : '';
+    subCat = sel.value;
+    // 长列表（>5 项）给「搜索」自动补全入口，原生 select 隐藏兜底
+    var ac = $('category-ac');
+    ac.hidden = cats.length <= 5;
+    if (!ac.hidden) {
+      $('category-ac-input').value = '';
+      renderSubAc('');
+    }
+  }
+
+  function renderSubAc(q) {
+    var list = $('category-ac-list');
+    var cats = subCats();
+    q = q.trim().toLowerCase();
+    var hits = q ? cats.filter(function (c) {
+      return subLabel(c).toLowerCase().indexOf(q) >= 0 || c.toLowerCase().indexOf(q) >= 0;
+    }) : cats;
+    list.innerHTML = '';
+    if (!hits.length) {
+      var none = document.createElement('div');
+      none.className = 'ac-none'; none.textContent = t('subfilterNone');
+      list.appendChild(none);
+    }
+    hits.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'ac-item'; b.textContent = subLabel(c);
+      b.setAttribute('role', 'option');
+      b.onmousedown = function (e) { e.preventDefault(); }; // 防止抢走输入框焦点导致 blur 提前收起
+      b.onclick = function () { selectSubCat(c); };
+      list.appendChild(b);
+    });
+  }
+
+  function filteredPacks() {
+    var terms = keyword.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var packs = catalog.packs.filter(function (p) {
+      if (activeGroup !== 'all' && packGroup(p) !== activeGroup) return false;
+      if (subCat && p.category !== subCat) return false;
+      if (!terms.length) return true;
+      var hay = [p.id, p.title, p.title_en, p.category, p.category_en, p.country_code,
+        p.desc, p.desc_en, p.group].join(' ').toLowerCase();
+      return terms.every(function (term) { return hay.indexOf(term) >= 0; });
+    });
+    packs.sort(function (a, b) {
+      var ga = GROUP_ORDER.indexOf(packGroup(a)), gb = GROUP_ORDER.indexOf(packGroup(b));
+      if (ga !== gb) return ga - gb;
+      // 国家/语言包按名字排，方便逐个找；其它按台数降序
+      if (packGroup(a) === 'catCountry' || packGroup(a) === 'catLanguage') {
+        return packCat(a).localeCompare(packCat(b), lang === 'en' ? 'en' : 'zh');
+      }
+      return (b.count || 0) - (a.count || 0);
+    });
+    return packs;
   }
 
   function render() {
     var grid = $('grid');
-    var kw = keyword.trim().toLowerCase();
-    var packs = catalog.packs.filter(function (p) {
-      if (activeGroup !== 'all' && packGroup(p) !== activeGroup) return false;
-      if (!kw) return true;
-      var hay = [p.id, p.title, p.title_en, p.category, p.category_en, p.desc, p.desc_en].join(' ').toLowerCase();
-      return hay.indexOf(kw) >= 0;
-    });
-    // 按 group 排序、组内按台数降序
-    packs.sort(function (a, b) {
-      var ga = GROUP_ORDER.indexOf(packGroup(a)), gb = GROUP_ORDER.indexOf(packGroup(b));
-      if (ga !== gb) return ga - gb;
-      return (b.count || 0) - (a.count || 0);
-    });
+    var packs = filteredPacks();
+    $('resultCount').textContent = packs.length + t('packs');
     grid.innerHTML = '';
-    $('resultCount').textContent = packs.length + (lang === 'en' ? ' packs' : ' 个包');
     if (!packs.length) { grid.innerHTML = '<p class="empty">' + t('cat_none') + '</p>'; return; }
+    var frag = document.createDocumentFragment();
     var lastGroup = '';
     packs.forEach(function (p) {
       var g = packGroup(p);
@@ -216,10 +294,9 @@
         var h = document.createElement('div');
         h.className = 'group-title';
         h.textContent = groupName(g) + ' · ' + packs.filter(function (x) { return packGroup(x) === g; }).length;
-        grid.appendChild(h);
+        frag.appendChild(h);
       }
-      var isSub = p.kind === 'subtitle';
-      var isLic = p.kind === 'license';
+      var isSub = p.kind === 'subtitle', isLic = p.kind === 'license';
       var el = document.createElement('article');
       el.className = 'card' + (p.type === 'free' ? ' free' : '');
       el.innerHTML =
@@ -228,225 +305,342 @@
           ((isSub || isLic) ? '<span class="tag sub">' + t('tagSub') + '</span>' : '') +
           (p.commercial_sensitivity === 'high' ? '<span class="tag warn">' + t('tagHigh') + '</span>' : '') +
           '<span class="count"></span>' +
-        '</div>' +
-        '<h3></h3>' +
-        '<p class="desc"></p>' +
-        '<div class="card-bottom">' +
-          '<span class="price ' + (p.type === 'free' ? 'free' : '') + '"></span>' +
-          '<button class="btn ' + (p.type === 'free' ? 'primary' : '') + '"></button>' +
-        '</div>';
+        '</div><h3></h3><p class="desc"></p>' +
+        '<div class="card-bottom"><span class="price"></span><button class="btn" type="button"></button></div>';
       el.querySelector('.cat').textContent = packCat(p);
-      var h = p.license_hours || 0;
-      var licUnit = h >= 24 && h % 24 === 0 ? (h / 24) + ' ' + t('countLicenseDays') : h + ' ' + t('countLicense');
-      var cnt = isLic ? licUnit
-                      : (p.count || 0) + ' ' + t(isSub ? 'countSub' : 'count');
-      if (!isSub && !isLic && typeof p.lossless_count === 'number') {
-        cnt += ' · ' + t('lossless').replace('{n}', p.lossless_count);
-      }
+      var hrs = p.license_hours || 0;
+      var licUnit = hrs >= 24 && hrs % 24 === 0 ? (hrs / 24) + ' ' + t('countLicenseDays') : hrs + ' ' + t('countLicense');
+      var cnt = isLic ? licUnit : (p.count || 0) + ' ' + t(isSub ? 'countSub' : 'count');
+      if (!isSub && !isLic && typeof p.lossless_count === 'number') cnt += ' · ' + t('lossless').replace('{n}', p.lossless_count);
       el.querySelector('.count').textContent = cnt;
       el.querySelector('h3').textContent = packTitle(p);
       el.querySelector('.desc').textContent = packDesc(p);
-      el.querySelector('.price').textContent = price(p);
+      var pr = el.querySelector('.price');
+      pr.textContent = price(p);
+      if (p.type === 'free') pr.className = 'price free';
       var btn = el.querySelector('button');
-      btn.textContent = p.type === 'free' ? t('btnFree') : t('btnBuy');
-      btn.onclick = function () { checkout(p); };
-      grid.appendChild(el);
+      btn.setAttribute('aria-label', packTitle(p));
+      btn.onclick = function () { toggleCart(p.id); };
+      syncAddButton(btn, p);
+      frag.appendChild(el);
+    });
+    grid.appendChild(frag);
+  }
+
+  function syncAddButton(btn, p) {
+    var has = cart.indexOf(p.id) >= 0;
+    btn.textContent = has ? t('added') : (p.type === 'free' ? t('btnFree') : t('btnAdd'));
+    btn.className = 'btn' + (has ? ' in-cart' : '') + (!has && p.type === 'free' ? ' primary' : '');
+  }
+
+  // ── 购物车 ──
+  function loadCart() {
+    try {
+      var v = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+      return Array.isArray(v) ? v : [];
+    } catch (e) { return []; }
+  }
+  function saveCart(update) {
+    try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {}
+    if (update !== false) renderCart();
+  }
+  function toggleCart(id) {
+    var i = cart.indexOf(id);
+    if (i >= 0) cart.splice(i, 1); else cart.push(id);
+    saveCart();
+    var p = byId[id];
+    Array.prototype.forEach.call($('grid').querySelectorAll('.card'), function (card) {
+      var btn = card.querySelector('button');
+      if (btn && btn.getAttribute('aria-label') === (p && packTitle(p))) syncAddButton(btn, p);
+    });
+  }
+  function cartTotal() {
+    return cart.reduce(function (a, id) { var p = byId[id]; return a + (p ? Number(p.price_cny || 0) : 0); }, 0);
+  }
+  function renderCart() {
+    var badge = $('cart-badge');
+    badge.textContent = cart.length;
+    badge.hidden = !cart.length;
+    $('cart-bar').hidden = !cart.length;
+    $('cart-bar-count').textContent = cart.length;
+    $('cart-bar-total').textContent = amountText(cartTotal());
+    $('cart-total').textContent = amountText(cartTotal());
+    $('checkout-btn').disabled = !cart.length;
+    var box = $('cart-items');
+    box.innerHTML = '';
+    if (!cart.length) {
+      var empty = document.createElement('p');
+      empty.className = 'cart-empty'; empty.textContent = t('cartEmpty');
+      box.appendChild(empty); return;
+    }
+    cart.forEach(function (id) {
+      var p = byId[id]; if (!p) return;
+      var row = document.createElement('div'); row.className = 'cart-item';
+      var main = document.createElement('div'); main.className = 'cart-item-main';
+      var title = document.createElement('div'); title.className = 'cart-item-title'; title.textContent = packTitle(p);
+      var sub = document.createElement('div'); sub.className = 'cart-item-sub';
+      sub.textContent = packCat(p) + ' · ' + price(p);
+      main.appendChild(title); main.appendChild(sub);
+      var rm = document.createElement('button');
+      rm.type = 'button'; rm.className = 'btn cart-item-remove'; rm.textContent = t('remove');
+      rm.onclick = function () { toggleCart(id); };
+      row.appendChild(main); row.appendChild(rm);
+      box.appendChild(row);
+    });
+  }
+  function openCart() { $('cart-panel').hidden = false; $('cart-scrim').hidden = false; }
+  function closeCart() { $('cart-panel').hidden = true; $('cart-scrim').hidden = true; }
+
+  // ── 下单 / 解锁 / 下载 ──
+  function rememberOrder(id) {
+    if (!id) return;
+    recentOrders = recentOrders.filter(function (x) { return x !== id; });
+    recentOrders.unshift(id);
+    recentOrders = recentOrders.slice(0, 5);
+    try { localStorage.setItem(ORDERS_KEY, JSON.stringify(recentOrders)); } catch (e) {}
+    renderRecentOrders();
+  }
+  function loadRecentOrders() {
+    try {
+      var v = JSON.parse(localStorage.getItem(ORDERS_KEY) || '[]');
+      recentOrders = Array.isArray(v) ? v.slice(0, 5) : [];
+    } catch (e) { recentOrders = []; }
+  }
+  function renderRecentOrders() {
+    var box = $('recent-orders'); box.innerHTML = '';
+    recentOrders.forEach(function (id) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = id;
+      b.onclick = function () { $('lookup-order').value = id; lookupOrder(); };
+      box.appendChild(b);
     });
   }
 
-  function checkout(p) {
-    pollOrder._stopped = false;
-    var body = { packId: p.id, gateway: null, payer: {} };
+  function checkout() {
+    if (!cart.length) return;
+    var btn = $('checkout-btn');
+    btn.disabled = true; btn.textContent = t('checkingOut');
     fetch(API + '/api/checkout', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
+      body: JSON.stringify({ packIds: cart.slice(), payer: { locale: navigator.language || '' } }),
     }).then(function (r) { return r.json(); }).then(function (res) {
-      if (res.status === 'pending') showPending(p, res);
-      else if (res.licenseCode) showDownload(p, res);
-      else if (res.downloadUrl) showDownload(p, res);
-      else showNotConfigured(p, res);
-    }).catch(function (e) { alert(t('checkoutFail') + e); });
+      btn.disabled = false; btn.textContent = t('checkout');
+      if (res.status === 'not_configured' || !res.orderId) { showNotConfigured(res); return; }
+      rememberOrder(res.orderId);
+      cart = []; saveCart(); closeCart();
+      if (res.status === 'pending') showPending(res); else showDownloads(res);
+    }).catch(function (e) {
+      btn.disabled = false; btn.textContent = t('checkout');
+      alert(t('checkoutFail') + e);
+    });
   }
 
-  // wechat 收款码：展示收款码 + 订单号，轮询 /api/order/status 直到卖家核到账解锁
-  var _pendingOrder = null; // 当前 pending 订单号（上传凭证用）
-  var _pendingPack = null;  // 当前 pending 包（解锁时直接 showDownload）
-  function showPending(p, res) {
-    var box = $('download-box');
-    box.hidden = false;
+  function stopPolling() { if (pollOrder._timer) { clearTimeout(pollOrder._timer); pollOrder._timer = null; } pollOrder._stopped = true; }
+  var _pendingOrder = null;
+  function showPending(res) {
+    stopPolling();
+    pollOrder._stopped = false; // 新订单重新启动轮询
     _pendingOrder = res.orderId || null;
-    _pendingPack = p;
-    $('dl-title').textContent = t('gatewayPending') + ' \u201c' + packTitle(p) + '\u201d';
-    $('dl-text').textContent = t('payScan').replace('{amt}', res.amount_cny != null ? res.amount_cny : p.price_cny);
-    // 收款码区
-    var qr = $('qr-box');
-    qr.hidden = false;
-    var img = $('qr-img');
-    // 强制重新加载收款码（缓存）
-    img.style.display = '';
+    $('cart-bar').style.pointerEvents = 'none'; // 订单生成后锁定购物车，防误触改单
+    var box = $('download-box'); box.hidden = false;
+    $('dl-title').textContent = t('gatewayPending');
+    $('dl-text').textContent = t('payScan').replace('{amt}', res.amount_cny != null ? res.amount_cny : '—');
+    var qr = $('qr-box'); qr.hidden = false;
+    var img = $('qr-img'); img.style.display = '';
     img.src = API + (res.qrUrl || '/wechat-pay-qr.png') + '?t=' + Date.now();
     $('qr-order-id').textContent = res.orderId || '';
-    // 重置凭证上传区（每次进入 pending 都清空，避免沿用上一单的文件/状态）
     resetProofBox();
-    // 隐藏下载按钮直到解锁
-    $('dl-m3u').style.display = 'none';
-    $('dl-json').style.display = 'none';
+    $('dl-list').innerHTML = '';
+    $('dl-hint').hidden = true;
     $('dl-note').textContent = t('polling');
-    box.scrollIntoView({ behavior: 'smooth' });
-    pollOrder(res.orderId, p);
+    box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    pollOrder(res.orderId);
   }
-
-  // 上传付款凭证（原始图片二进制 → /api/order/proof，服务端转发同机「寰宇听风」OCR 自动核账）
-  function resetProofBox() {
-    var file = $('proof-file');
-    if (file) file.value = '';
-    var st = $('proof-status');
-    if (st) { st.style.display = 'none'; st.textContent = ''; }
-    var btn = $('proof-btn');
-    if (btn) { btn.disabled = false; btn.textContent = t('proofUpload'); }
-  }
-  function uploadProof() {
-    if (!_pendingOrder) return;
-    var file = $('proof-file');
-    var f = file && file.files && file.files[0];
-    var st = $('proof-status');
-    var btn = $('proof-btn');
-    if (!f) { if (st) { st.style.display = ''; st.textContent = t('proofUpload') + ' ?'; } return; }
-    var reader = new FileReader();
-    reader.onload = function () {
-      if (btn) { btn.disabled = true; btn.textContent = t('proofSubmitting'); }
-      if (st) { st.style.display = ''; st.textContent = ''; }
-      fetch(API + '/api/order/proof?orderId=' + encodeURIComponent(_pendingOrder), {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/octet-stream' },
-        body: reader.result, // ArrayBuffer
-      }).then(function (r) { return r.json(); }).then(function (res) {
-        if (res && res.ok && res.unlocked) {
-          // 自动核账命中：立即出下载，不必等 5s 轮询（showDownload 内部会停掉仍在跑的 pollOrder）
-          showDownload(_pendingPack, {
-            orderId: _pendingOrder,
-            downloadUrl: res.downloadUrl,
-            licenseCode: res.licenseCode,
-            gateway: 'wechat',
-            note: t('proofAuto')
-          });
-          if (st) st.textContent = t('proofAuto');
-        } else {
-          if (st) { st.style.display = ''; st.textContent = (res && res.note) ? res.note : t('proofManual'); }
-        }
-        if (btn) btn.textContent = t('proofUpload');
-      }).catch(function () {
-        if (st) { st.style.display = ''; st.textContent = t('proofFail'); }
-        if (btn) { btn.disabled = false; btn.textContent = t('proofUpload'); }
-      });
-    };
-    reader.readAsArrayBuffer(f);
-  }
-
-  function pollOrder(orderId, p) {
+  function pollOrder(orderId) {
     if (!orderId || pollOrder._stopped) return;
     pollOrder._timer = setTimeout(function () {
       fetch(API + '/api/order/status?orderId=' + encodeURIComponent(orderId))
         .then(function (r) { return r.json(); })
         .then(function (s) {
-          if (s.found && s.status === 'paid' && (s.downloadUrl || s.licenseCode)) {
-            clearInterval(pollOrder._timer);
-            showDownload(p, { downloadUrl: s.downloadUrl, licenseCode: s.licenseCode, orderId: s.orderId || orderId, gateway: s.gateway });
-          } else if (s.found && s.status === 'pending') {
-            pollOrder(orderId, p); // 仍在等待，继续轮询
-          }
-          // not_found 等情况停止（避免死循环）
+          if (!s.found) return;
+          if (s.status === 'paid') showDownloads(s);
+          else if (s.status === 'pending') pollOrder(orderId);
         })
-        .catch(function () { pollOrder(orderId, p); }); // 网络抖动重试
+        .catch(function () { pollOrder(orderId); });
     }, 5000);
   }
 
-  // 字幕包/激活码不显示下载按钮；激活码显示在独立区域
-  function applyDlButtons(p, url, code) {
-    var isLic = p.kind === 'license' || !!code;
-    var isSub = p.kind === 'subtitle';
-    var m3u = $('dl-m3u');
-    var js = $('dl-json');
-    m3u.style.display = (url && !isSub && !isLic) ? '' : 'none';
-    js.style.display = (url && !isLic) ? '' : 'none';
-    if (url) {
-      if (!isSub && !isLic) m3u.href = API + url + '?fmt=m3u8';
-      if (!isLic) js.href = API + url + '?fmt=json';
+  function resetProofBox() {
+    var f = $('proof-file'); if (f) f.value = '';
+    var st = $('proof-status'); if (st) { st.style.display = 'none'; st.textContent = ''; }
+    var b = $('proof-btn'); if (b) { b.disabled = false; b.textContent = t('proofUpload'); }
+  }
+  function uploadProof() {
+    if (!_pendingOrder) return;
+    var f = $('proof-file').files && $('proof-file').files[0];
+    var st = $('proof-status'), btn = $('proof-btn');
+    if (!f) { st.style.display = ''; st.textContent = t('proofUpload'); return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      btn.disabled = true; btn.textContent = t('proofSubmitting');
+      st.style.display = ''; st.textContent = '';
+      fetch(API + '/api/order/proof?orderId=' + encodeURIComponent(_pendingOrder), {
+        method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: reader.result,
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (res && res.unlocked) {
+          showDownloads(res);
+          if (res.auto) st.textContent = t('proofAuto');
+        } else {
+          st.style.display = '';
+          st.textContent = (res && res.note) ? res.note : t('proofManual');
+          btn.disabled = false;
+        }
+        btn.textContent = t('proofUpload');
+      }).catch(function () {
+        st.style.display = ''; st.textContent = t('proofFail');
+        btn.disabled = false; btn.textContent = t('proofUpload');
+      });
+    };
+    reader.readAsArrayBuffer(f);
+  }
+
+  function showDownloads(res) {
+    stopPolling();
+    var box = $('download-box'); box.hidden = false;
+    $('qr-box').hidden = true;
+    $('dl-title').textContent = t('dlGenerated');
+    $('dl-text').textContent = t('order') + ' ' + (res.orderId || _pendingOrder || '—') +
+      (res.amount_cny != null ? ' · ' + amountText(res.amount_cny) : '') +
+      (res.gateway === 'manual' ? ' · ' + t('manualNote') : '');
+    var downloads = (res.downloads || []).slice();
+    var codes = (res.licenseCodes || []).slice();
+    // 兼容旧服务端单数字段
+    if (!downloads.length && res.downloadUrl) {
+      var pid = (res.packIds && res.packIds[0]) || res.packId;
+      downloads = [{ packId: pid, title: (byId[pid] && packTitle(byId[pid])) || pid, url: res.downloadUrl, kind: byId[pid] && byId[pid].kind }];
     }
-    $('license-box').hidden = !isLic;
-    if (isLic) {
-      $('license-code').textContent = code || '—';
-      var hint = $('dl-hint');
-      if (hint) hint.hidden = true;
+    if (!codes.length && res.licenseCode) {
+      var lid = (res.packIds && res.packIds[0]) || res.packId;
+      codes = [{ packId: lid, title: (byId[lid] && packTitle(byId[lid])) || lid, code: res.licenseCode }];
     }
-  }
-
-  function showNotConfigured(p, res) {
-    var box = $('download-box');
-    box.hidden = false;
-    $('dl-title').textContent = p.type === 'free' ? t('dlGenerated') : t('gatewayNotConfig');
-    $('dl-text').textContent = res.note || (t('order') + ': ' + res.status);
-    applyDlButtons(p, res.downloadUrl, res.licenseCode);
-    $('dl-note').textContent = p.type === 'paid' ? t('paidNote') : '';
-    box.scrollIntoView({ behavior: 'smooth' });
-  }
-
-  function showDownload(p, res) {
-    // 停止仍在进行的轮询
-    if (pollOrder._timer) { clearTimeout(pollOrder._timer); pollOrder._timer = null; }
-    pollOrder._stopped = true;
-    var box = $('download-box');
-    box.hidden = false;
-    $('dl-title').textContent = t('dlGenerated') + ' \u201c' + packTitle(p) + '\u201d';
-    $('dl-text').textContent = t('order') + ' ' + res.orderId + ' \u00b7 ' + price(p) +
-      (res.gateway === 'manual' ? ' \u00b7 ' + t('manualNote') : '');
-    applyDlButtons(p, res.downloadUrl, res.licenseCode);
-    $('dl-note').textContent = res.note || '';
-    // 隐藏收款码区（已解锁）
-    var qr = $('qr-box'); if (qr) qr.hidden = true;
-    box.scrollIntoView({ behavior: 'smooth' });
-  }
-
-  // 复制激活码
-  $('license-copy').onclick = function () {
-    var code = $('license-code').textContent || '';
-    if (navigator.clipboard) navigator.clipboard.writeText(code).then(function () {
-      $('license-copy').textContent = t('copied');
-      setTimeout(function () { $('license-copy').textContent = t('licenseCopy'); }, 1800);
+    var list = $('dl-list'); list.innerHTML = '';
+    downloads.forEach(function (d) {
+      var row = document.createElement('div'); row.className = 'dl-row';
+      var title = document.createElement('div'); title.className = 'dl-row-title'; title.textContent = d.title || d.packId;
+      var links = document.createElement('div'); links.className = 'dl-links';
+      if (d.kind !== 'subtitle') links.appendChild(dlLink(d.url + '?fmt=m3u8', t('dlM3u'), true));
+      links.appendChild(dlLink(d.url + '?fmt=json', t('dlJson'), false));
+      row.appendChild(title); row.appendChild(links); list.appendChild(row);
     });
-  };
+    codes.forEach(function (c) {
+      var row = document.createElement('div'); row.className = 'dl-row';
+      var title = document.createElement('div'); title.className = 'dl-row-title'; title.textContent = c.title || c.packId;
+      var code = document.createElement('code'); code.className = 'dl-code'; code.textContent = c.code;
+      var copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn'; copy.textContent = t('copy');
+      copy.onclick = function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(c.code).then(function () {
+          copy.textContent = t('copied'); setTimeout(function () { copy.textContent = t('copy'); }, 1600);
+        });
+      };
+      row.appendChild(title); row.appendChild(code); row.appendChild(copy); list.appendChild(row);
+    });
+    $('dl-hint').hidden = !downloads.length;
+    $('dl-note').textContent = res.note || '';
+    box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function dlLink(url, label, primary) {
+    var a = document.createElement('a');
+    a.className = 'btn' + (primary ? ' primary' : '');
+    a.href = API + url; a.download = ''; a.textContent = label;
+    return a;
+  }
+  function showNotConfigured(res) {
+    stopPolling();
+    var box = $('download-box'); box.hidden = false;
+    $('qr-box').hidden = true;
+    $('dl-title').textContent = t('gatewayNotConfig');
+    $('dl-text').textContent = res.note || '';
+    $('dl-list').innerHTML = ''; $('dl-hint').hidden = true; $('dl-note').textContent = '';
+    box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function lookupOrder() {
+    var id = $('lookup-order').value.trim();
+    if (!id) return;
+    fetch(API + '/api/order/status?orderId=' + encodeURIComponent(id))
+      .then(function (r) { return r.json(); }).then(function (s) {
+        if (!s.found) { $('dl-note').textContent = t('lookupNone'); $('download-box').hidden = false; return; }
+        rememberOrder(id);
+        closeCart();
+        if (s.status === 'paid') showDownloads(s); else showPending(s);
+      }).catch(function () { $('dl-note').textContent = t('lookupNone'); });
+  }
 
-  // 上传付款凭证：点按钮 → 选图 → 自动提交（AI 识别到账则自动解锁）
-  if ($('proof-btn')) $('proof-btn').onclick = function () { $('proof-file').click(); };
-  if ($('proof-file')) $('proof-file').onchange = function () {
-    if (this.files && this.files[0]) uploadProof();
-  };
-
-  // 搜索（分组 chips 在 buildChips() 里动态生成）
-  $('search').addEventListener('input', function (e) {
-    keyword = e.target.value || '';
-    Array.prototype.forEach.call(document.querySelectorAll('#subfilters .chip'), function (x) { x.classList.remove('active'); });
-    render();
+  // ── 事件 ──
+  $('search').addEventListener('input', function (e) { keyword = e.target.value || ''; render(); syncFilterReset(); });
+  $('category-select').addEventListener('change', function (e) {
+    subCat = e.target.value;
+    var ac = $('category-ac');
+    if (!ac.hidden) { $('category-ac-input').value = ''; $('category-ac-list').innerHTML = ''; }
+    render(); syncFilterReset();
   });
-
-  // 语言切换
+  // 全局兜底：焦点离开补全输入框后 → 收起列表（防遮挡点击）
+  var _subAcWatch = setInterval(function () {
+    var ae = document.activeElement;
+    if (ae !== $('category-ac-input')) {
+      var l = $('category-ac-list');
+      if (l && l.children.length) l.innerHTML = '';
+    }
+  }, 250);
+  $('filter-reset').onclick = resetFilters;
+  $('category-ac-input').addEventListener('input', function () { renderSubAc(this.value); });
+  $('category-ac-input').addEventListener('focus', function () { renderSubAc(this.value); });
+  // 点选后 / 点别处：收起补全列表（blur 收起；延迟 150ms 清理，先让这次点击完成）
+  function hideSubAc() {
+    setTimeout(function () {
+      if (document.activeElement !== $('category-ac-input')) $('category-ac-list').innerHTML = '';
+    }, 150);
+  }
+  $('category-ac-input').addEventListener('blur', hideSubAc);
+  // Esc：清空输入 + 收起列表
+  $('category-ac-input').addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      this.value = '';
+      renderSubAc('');
+      $('category-ac-list').innerHTML = '';
+      e.stopPropagation();
+    }
+  });
+  $('cart-open').onclick = openCart;
+  $('cart-bar-open').onclick = openCart;
+  $('cart-close').onclick = closeCart;
+  $('cart-scrim').onclick = closeCart;
+  $('checkout-btn').onclick = checkout;
+    $('back-to-shop').onclick = function () {
+    stopPolling();
+    $('download-box').hidden = true;
+    $('cart-bar').style.pointerEvents = '';
+    $('cart-panel').hidden = false; $('cart-scrim').hidden = false; // 结账前可再改选
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    renderCart();
+  };
+  $('lookup-btn').onclick = lookupOrder;
+  $('lookup-order').addEventListener('keydown', function (e) { if (e.key === 'Enter') lookupOrder(); });
+  $('proof-btn').onclick = function () { $('proof-file').click(); };
+  $('proof-file').onchange = function () { if (this.files && this.files[0]) uploadProof(); };
   Array.prototype.forEach.call(document.querySelectorAll('#lang-toggle button'), function (b) {
     b.onclick = function () {
       lang = b.getAttribute('data-lang');
       Array.prototype.forEach.call(document.querySelectorAll('#lang-toggle button'), function (x) { x.classList.remove('active'); });
       b.classList.add('active');
-      applyStatic();
-      buildChips();
-      render();
+      applyStatic(); buildChips(); buildSubSelect(); render(); renderCart();
     };
   });
 
-  applyStatic();
-  // 语言切换按钮初始高亮
+  loadCart(); loadRecentOrders(); applyStatic();
   var initial = document.querySelector('#lang-toggle button[data-lang="' + lang + '"]');
   if (initial) {
     Array.prototype.forEach.call(document.querySelectorAll('#lang-toggle button'), function (x) { x.classList.remove('active'); });
     initial.classList.add('active');
   }
-  load();
+  renderCart(); renderRecentOrders(); load();
 })();

@@ -1,0 +1,214 @@
+#EXTM3U
+# PACK: 挪威电台包
+#EXTINF:0,P4 Norge (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://p4.p4groupaudio.com/P04_AH
+#EXTINF:0,NRK P3 country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h
+#EXTINF:0,Radio Norge country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/radionorge_no_mp3
+#EXTINF:0,Nrk P1 Stor-Oslo country="Norway" countrycode="NO" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_mp3_h
+#EXTINF:0,Radio Rock (NO) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/radiorock_no_mp3
+#EXTINF:0,P4 Norge (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p4.p4groupaudio.com/P04_MM
+#EXTINF:0,1-NRK Jazz country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+http://cdn0-47115-liveicecast0.dna.contentdelivery.net/jazz_mp3_h
+#EXTINF:0,NRJ Norge country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/kiss_no_mp3
+#EXTINF:0,NRK P2 aac_h country="Norway" countrycode="NO" codec="AAC+"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h
+#EXTINF:0,NRK MP3 country="Norway" countrycode="NO" language="norsk" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/mp3_mp3_h
+#EXTINF:0,P5 Nonstop Hits (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://p5n.p4groupaudio.com/P05AAH
+#EXTINF:0,P9 Retro (MP3 128k) country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://p9.p4groupaudio.com/P09_MH
+#EXTINF:0,P10 Country (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://p10.p4groupaudio.com/P10_AH
+#EXTINF:0,P7 Klem (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://p7.p4groupaudio.com/P07_AH
+#EXTINF:0,P5 Hits (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p5.p4groupaudio.com/P05_MM
+#EXTINF:0,NRK P1 Nordland country="Norway" countrycode="NO" language="norsk" codec="AAC+"
+https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk4
+#EXTINF:0,NRK P1+ country="Norway" countrycode="NO" language="norwegian" hls="1" codec="AAC"
+https://nrk-live-radio-world.akamaized.net/p1pluss/muxed.m3u8?adap=audio&aco=aac
+#EXTINF:0,NRK P1 Buskerud (AAC High) country="Norway" countrycode="NO" codec="AAC+"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk13_aac_h
+#EXTINF:0,NRK Trøndelag country="Norway" countrycode="NO" codec="MP3"
+https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk5
+#EXTINF:0,NRK Klassisk Radio country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/klassisk_mp3_h
+#EXTINF:0,1FM Jazz country="Norway" countrycode="NO" codec="MP3"
+https://lyd.1fm.no/1fmjazz_mq?rp_source=1
+#EXTINF:0,P11 Dance (MP3 192k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p11.p4groupaudio.com/P11_MH
+#EXTINF:0,NRK P1 Vestfold country="Norway" countrycode="NO" codec="AAC+"
+https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12
+#EXTINF:0,NRK Nyheter country="Norway" countrycode="NO" language="norwegian,sami" codec="AAC+"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h
+#EXTINF:0,Norsk Pop country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/norskpop_no_mp3
+#EXTINF:0,P6 Rock (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p6.p4groupaudio.com/P06_MM
+#EXTINF:0,Radio Vinyl Oslo country="Norway" countrycode="NO" language="norsk" codec="MP3"
+http://live-bauerno.sharp-stream.com/vinyl_no_mp3
+#EXTINF:0,NRK P1 Rogaland country="Norway" countrycode="NO" codec="AAC+"
+https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk9
+#EXTINF:0,P8 Pop (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p8.p4groupaudio.com/P08_MM
+#EXTINF:0,NRK P1 Troms (Høy kvalitet AAC) country="Norway" countrycode="NO" codec="AAC+"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk3_aac_h
+#EXTINF:0,historyradio.org country="Norway" countrycode="NO" language="english" codec="MP3"
+http://stream.radiojar.com/6bmecgg3wd5tv
+#EXTINF:0,NRK Sport country="Norway" countrycode="NO" language="norwegian,sami" codec="AAC+"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h
+#EXTINF:0,NRK P3 Musikk country="Norway" countrycode="NO" language="norsk" codec="MP3"
+https://lyd.nrk.no/icecast/mp3/high/bkaen3z6bl/p3musikk?1768728185
+#EXTINF:0,CLIAMP Lofi Hip Hop Radio country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/lofi/stream
+#EXTINF:0,CLIAMP Synthwave Nights country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/synthwave/stream
+#EXTINF:0,CLIAMP NCS Chill country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-chill/stream
+#EXTINF:0,CLIAMP NCS Drum & Bass country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-dnb/stream
+#EXTINF:0,CLIAMP NCS Dubstep country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-dubstep/stream
+#EXTINF:0,CLIAMP NCS Trap country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-trap/stream
+#EXTINF:0,CLIAMP NCS Pop country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-pop/stream
+#EXTINF:0,Radio Bardufoss country="Norway" countrycode="NO" codec="MP3"
+https://stream.bardufoss.no/radiobardufoss192
+#EXTINF:0,CLIAMP NCS Radio country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs/stream
+#EXTINF:0,CLIAMP NCS House country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-house/stream
+#EXTINF:0,CLIAMP NCS Phonk country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/ncs-phonk/stream
+#EXTINF:0,Radio 3 Bodø country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://stream.radio3.no/Radio3Bodo48?rp_source=1&=&&___cb=322377588283394
+#EXTINF:0,P11 Dance (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://p11.p4groupaudio.com/P11_MM
+#EXTINF:0,NRK P1+ (mp3) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://lyd.nrk.no/nrk_radio_p1pluss_mp3_h?_hdr=0
+#EXTINF:0,P24-7 Mix country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/p247mix_no_mp3
+#EXTINF:0,Radio Haugaland country="Norway" countrycode="NO" codec="OGG"
+http://radioip.no:443/flac
+#EXTINF:0,CLIAMP EDM Pulse country="Norway" countrycode="NO" codec="MP3"
+http://radio.cliamp.stream/edm/stream
+#EXTINF:0,P12 Hitmix (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://nrj.p4groupaudio.com/NRJ_AH
+#EXTINF:0,Harrys Radio country="Norway" countrycode="NO" codec="AAC+"
+https://mpc1.mediacp.eu:8208/stream
+#EXTINF:0,Klem FM country="Norway" countrycode="NO" codec="MP3"
+https://p7.p4groupaudio.com/P07_MM
+#EXTINF:0,Guovdageainnu Lagasradio country="Norway" countrycode="NO" codec="MP3"
+https://streaming.radio.co/s5b773f8d3/listen
+#EXTINF:0,Radiø Bø country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://nettradio.radiobo.com/radiobo-high
+#EXTINF:0,North & Beyond country="Norway" countrycode="NO" language="english,norwegian,sami" codec="MP3"
+http://stream.laut.fm/north-beyond
+#EXTINF:0,Hamar Radioen country="Norway" countrycode="NO" codec="MP3"
+https://lyd.radioene.no/hamar.mp3
+#EXTINF:0,Ordentlig Radio country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://stream.oradio.no/oradio_hq
+#EXTINF:0,NRK P1 Møre og Romsdal country="Norway" countrycode="NO" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk6_mp3_l
+#EXTINF:0,Nea Radio country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+http://nettradio.nearadio.no:8000/stream
+#EXTINF:0,NRK Nyhter (MP3 - HI) country="Norway" countrycode="NO" codec="MP3"
+https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/nyheter
+#EXTINF:0,Trysilradioen country="Norway" countrycode="NO" codec="MP3"
+https://lyd.radioene.no/trysil.mp3
+#EXTINF:0,Sørlandsradioen country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://nettradio.sorlandsradioen.no/sorlandsradioen_hq
+#EXTINF:0,Radio Tropoli country="Norway" countrycode="NO" codec="MP3"
+https://radio.roganett.com/listen/radio_tropoli/radio.mp3
+#EXTINF:0,Radio Rock Norway AAC country="Norway" countrycode="NO" language="norwegian" codec="AAC+"
+https://live-bauerno.sharp-stream.com/radiorock_no_aac
+#EXTINF:0,NRK Folkemusikk country="Norway" countrycode="NO" language="norsk,norwegian" codec="AAC+"
+https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/folkemusikk
+#EXTINF:0,Radio 3，16 - hele Norges kristne radiokanal country="Norway" countrycode="NO" codec="AAC"
+https://streaming.radio.co:80/se326fb378/listen
+#EXTINF:0,P24-7 JuleRadioen country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-bauerno.sharp-stream.com/station17_no_mp3
+#EXTINF:0,NF Radio country="Norway" countrycode="NO" language="french" codec="MP3"
+https://player.nfradio.fr/listen/nf_radio/radio.mp3
+#EXTINF:0,RADIO Trøndelag country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://nettradio.radiotrondelag.no:8443/radio_trondelag
+#EXTINF:0,NRK P1 Innlandet country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk14_mp3_h
+#EXTINF:0,no name country="Norway" countrycode="NO" language="english,norwegian" codec="MP3"
+http://5866.cloudrad.io:8018/northernstar.mp3
+#EXTINF:0,Radio Ålesund country="Norway" countrycode="NO" codec="AAC"
+https://audio.radioaalesund.no/aalesund_mq
+#EXTINF:0,NRK Sápmi country="Norway" countrycode="NO" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sapmi_mp3_h
+#EXTINF:0,NRK P1 Sogn og Fjordane (Høy kvalitet AAC) country="Norway" countrycode="NO" language="norsk,norwegian" codec="AAC+"
+https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7
+#EXTINF:0,NRK P1 Finnmark country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk2_mp3_h
+#EXTINF:0,Topp 40 country="Norway" countrycode="NO" codec="MP3"
+http://live-bauerno.sharp-stream.com/top40_no_mp3
+#EXTINF:0,Radio Tønsberg country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://audio.jaerradiogruppen.no/tonsberg_hq
+#EXTINF:0,P11 Dance (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+https://p11.p4groupaudio.com/P11_AH
+#EXTINF:0,radiOrakel country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://stream.radiorakel.no/radiorakel_hq
+#EXTINF:0,Nærkanalen country="Norway" countrycode="NO" codec="MP3"
+https://stream.radiomeloy.no:8003/radiomeloy
+#EXTINF:0,P12 Hitmix (MP3 128k) country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://nrj.p4groupaudio.com/NRJ_MM
+#EXTINF:0,Radio Randsfjord country="Norway" countrycode="NO" codec="MP3"
+http://stream.radiorandsfjord.no/randsfjord128.mp3
+#EXTINF:0,Radio Lyngdal country="Norway" countrycode="NO" language="english,norsk" codec="AAC+"
+http://live.radiolyngdal.com/rly_mq
+#EXTINF:0,NRK P1 Sogn og Fjordane (Høy kvalitet MP3) country="Norway" countrycode="NO" language="norsk,norwegian" codec="MP3"
+https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7
+#EXTINF:0,Radio Haugaland 96 country="Norway" countrycode="NO" codec="MP3"
+https://stream.theradiohub.com/?server=radioip.no&port=443&type=mp3&mount=rh.mp3
+#EXTINF:0,Radio Med Oslo country="Norway" countrycode="NO" language="british english" codec="MP3"
+http://108.59.11.81:10107/stream
+#EXTINF:0,Radio Nordkapp country="Norway" countrycode="NO" language="norwegian" codec="OGG"
+http://audio.visto.no/radionordkapp.ogg
+#EXTINF:0,Radio-Topp 40 country="Norway" countrycode="NO" codec="AAC+"
+http://live-bauerno.sharp-stream.com/top40_no_aac
+#EXTINF:0,Radio Rox country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://live-nors.sharp-stream.com/nors13.mp3
+#EXTINF:0,1FM Molde country="Norway" countrycode="NO" codec="AAC"
+https://s2.radio.co/s914ffa700/listen?rp_source=1&=&&___cb=962597539110953
+#EXTINF:0,P24-7 Kos country="Norway" countrycode="NO" codec="AAC+"
+https://live-bauerno.sharp-stream.com/p247kos_no_hq?direct=true
+#EXTINF:0,The Beat country="Norway" countrycode="NO" codec="MP3"
+https://live-nors.sharp-stream.com/nors17.mp3
+#EXTINF:0,Radio Sotra country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+https://streaming.radiosotra.no:8443/radiosotra
+#EXTINF:0,P7 Kristen Pop country="Norway" countrycode="NO" language="english,norwegian" codec="MP3"
+https://radio.p7.no/listen/p7_kristen_pop/kristen_pop
+#EXTINF:0,P7 country="Norway" countrycode="NO" codec="MP3"
+https://radio.p7.no/listen/p7_kristen_riksradio/kristen_riksradio
+#EXTINF:0,1FM.am country="Norway" countrycode="NO" codec="MP3"
+http://s6.voscast.com:11536/1fm
+#EXTINF:0,Radio Øst country="Norway" countrycode="NO"
+http://stream.radio-ost.no/radioost_hq
+#EXTINF:0,Clásico country="Norway" countrycode="NO"
+https://audio.clasico.no/clasico_hq
+#EXTINF:0,The Beat - CJRO Radio country="Norway" countrycode="NO" codec="MP3"
+http://c5.radioboss.fm:8049/live
+#EXTINF:0,94.1FM country="Norway" countrycode="NO" codec="MP3"
+http://acp2.lorini.net:27080/stream
+#EXTINF:0,Radio Lyngdal LQ country="Norway" countrycode="NO" codec="AAC+"
+http://live.radiolyngdal.com:80/rly_lq
+#EXTINF:0,radiOrakel FM 99.3 country="Norway" countrycode="NO" codec="MP3"
+https://stream.radiorakel.no/fm993.mp3
+#EXTINF:0,Arctic Outpost AM1270 country="Norway" countrycode="NO" codec="MP3"
+http://radio.streemlion.com:3470/stream
+#EXTINF:0,NRJ Norge Listen live country="Norway" countrycode="NO"
+https://nrj.p4groupaudio.com/NRJ_MM?args=other_01&ampdistributor=radionet
+#EXTINF:0,NRJ Norway country="Norway" countrycode="NO"
+https://nrj.p4groupaudio.com:443/NRJ_MM?args=web_01&referrer=13&station=13&codec=mp3&quality=medium&distributor=p4&player=radioplayer&playeros=windows

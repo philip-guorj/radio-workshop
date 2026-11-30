@@ -1,19 +1,23 @@
 /**
  * 电台工坊 · 官网商店 — 可插拔支付网关抽象层
  *
- * 设计：一个接口 `createOrder / fulfill`，后端用 `GATEWAY` 环境变量切换。
- *   - manual（默认，零外部依赖）：下单即「已支付」，生成一次性下载链接，订单写本地 orders.json。
- *     用于跑通 可逛→可买→可下载→App 可导入 全链路，不依赖任何第三方支付。
- *   - stripe / wechat / alipay：占位实现，需配置商户凭据后接入。
+ * 一个订单可含多个包（购物车批量结算）：订单金额求和，一次付款，
+ * 解锁后按包分别签发一次性下载链接 / 字幕激活码（status() 返回 downloads[] / licenseCodes[]）。
+ * 老单（单 pack / dlToken / licenseCode 字段）继续兼容。
  *
- * 合规边界（见 docs/BUSINESS-LEGAL.md）：
- *   支付发生在「官网（App 外）」，App 内零付费入口。网关只负责收钱 + 签发文件下载，
- *   与 App 代码完全解耦——App 不需要知道「包」的存在，只接受用户手动导入的文件。
+ * 网关：
+ *   - manual：下单即「已支付」，签发下载链接（演示/兜底通道）。
+ *   - wechat：个人收款码 → pending，收款码 + 订单号；卖家核账或凭证 OCR 后 confirm() 解锁。
+ *   - stripe / alipay：占位，需商户凭据 + webhook 验签后才能签发。
+ *
+ * 合规边界（见 docs/BUSINESS-LEGAL.md）：支付在官网（App 外）；App 内零付费入口，
+ * 只接受用户手动导入的文件，不知道「包」和订单的存在。
  */
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
+const license = require('./license');
 
 const SHOP = path.join(__dirname, '..');
 const ORDERS = path.join(SHOP, 'orders', 'orders.json');
@@ -25,143 +29,147 @@ function saveOrders(list) {
   fs.mkdirSync(path.dirname(ORDERS), { recursive: true });
   fs.writeFileSync(ORDERS, JSON.stringify(list, null, 2));
 }
+function token() { return require('crypto').randomBytes(8).toString('hex'); }
+function orderIdNow() { return 'RW' + Date.now().toString(36).toUpperCase() + '-' + token().slice(0, 4).toUpperCase(); }
 
-/** 生成一个短随机 token（下载链接用） */
-function token() {
-  const bytes = require('crypto').randomBytes(8);
-  return bytes.toString('hex');
-}
-
-/** 生成一个可读订单号（短，方便卖家在微信里肉眼对账） */
-function orderIdNow() {
-  return 'RW' + Date.now().toString(36).toUpperCase() + '-' + token().slice(0, 4).toUpperCase();
-}
-
-/** 收款码图片相对路径（前端展示；卖家把真实微信收款码放到 shop/web/wechat-pay-qr.png） */
+/** 收款码图片相对路径（卖家把真实微信收款码放到 shop/web/wechat-pay-qr.png） */
 const WECHAT_QR_URL = '/wechat-pay-qr.png';
 
-/**
- * 通用下单：返回 { orderId, status, downloadUrl?, qrUrl?, amount_cny?, note? }
- *  - 免费包（price 0）：任何网关都直接签发一次性下载链接，无需支付。
- *  - 付费 + manual：下单即「已支付」，生成一次性下载链接（演示/兜底通道）。
- *  - 付费 + wechat（个人收款码）：下单为「pending」，返回收款码给买家扫；
- *      卖家核到账后调 confirm() 才签发 downloadUrl；买家侧轮询 status() 自动解锁。
- */
-function order(pack, payerInfo, gateway) {
-  const gatewayImpl = gateways[gateway] || gateways.manual;
-  const ctx = { token, orderIdNow, loadOrders, saveOrders, WECHAT_QR_URL };
-  return gatewayImpl.createOrder(pack, payerInfo, ctx);
-}
+function isLicensePack(pack) { return !!(pack && (pack.kind === 'license' || pack.kind === 'subtitle' && pack.license_type)); }
 
-/** 查询订单状态（买家轮询用）：返回 { found, status, downloadUrl? } */
-function status(orderId, gateway) {
-  const rec = loadOrders().find(o => o.orderId === orderId);
-  if (!rec) return { found: false, status: 'not_found' };
+/** 把 catalog 包压成订单里的商品快照（不依赖下单后 catalog 变化） */
+function itemOf(p) {
   return {
-    found: true,
-    status: rec.status,
-    downloadUrl: rec.status === 'paid' && rec.dlToken ? '/download/' + rec.dlToken : null,
-    gateway: rec.gateway,
-    amount_cny: rec.amount_cny,
+    id: p.id,
+    title: p.title,
+    kind: p.kind || 'stations',
+    price_cny: Number(p.price_cny || 0),
+    license_type: p.license_type || null,
+    license_hours: p.license_hours || (p.license_days || 30) * 24,
   };
 }
 
-/** 卖家核账：确认「这笔订单收到钱」后签发下载链接（个人收款码无 webhook，靠人工核到账） */
-function confirm(orderId, gateway) {
-  const list = loadOrders();
-  const rec = list.find(o => o.orderId === orderId);
-  if (!rec) return { found: false };
-  if (rec.status === 'paid') return { found: true, already: true, downloadUrl: rec.dlToken ? '/download/' + rec.dlToken : null };
-  rec.status = 'paid';
-  rec.dlToken = token();
-  rec.confirmed_at = new Date().toISOString();
+/** 给已支付订单逐包签发链接/激活码（只调用一次；重复 confirm 走 paid 幂等分支） */
+function fulfill(rec) {
+  rec.downloads = [];
+  rec.licenses = [];
+  (rec.items || []).forEach(function (item) {
+    var pack = { id: item.id, kind: item.kind, license_type: item.license_type, license_hours: item.license_hours };
+    if (isLicensePack(pack)) {
+      var code = license.issue(pack, rec.orderId);
+      rec.licenses.push({ packId: item.id, title: item.title, code: code });
+    } else {
+      var t = token();
+      rec.downloads.push({ packId: item.id, title: item.title, url: '/download/' + t, kind: item.kind || 'stations' });
+    }
+  });
+  // 兼容老前端 / 老查单逻辑：单商品订单保留 legacy 字段
+  if (rec.downloads.length === 1) rec.dlToken = rec.downloads[0].url.split('/').pop();
+  if (rec.licenses.length === 1) rec.licenseCode = rec.licenses[0].code;
+}
+
+/** 统一订单响应：新字段 downloads[]/licenseCodes[] + legacy 单数字段 */
+function responseFor(rec, already) {
+  var downloads = rec.downloads || [];
+  var licenseCodes = rec.licenses || [];
+  if (!rec.items && rec.status === 'paid') {
+    // 历史订单：只有 pack / dlToken / licenseCode
+    if (rec.dlToken) downloads = [{ packId: rec.pack, title: rec.title, url: '/download/' + rec.dlToken, kind: rec.kind || 'stations' }];
+    if (rec.licenseCode) licenseCodes = [{ packId: rec.pack, title: rec.title, code: rec.licenseCode }];
+  }
+  return {
+    found: true, already: !!already, orderId: rec.orderId, status: rec.status,
+    gateway: rec.gateway, amount_cny: rec.amount_cny,
+    kind: rec.kind || (downloads.length + licenseCodes.length > 1 ? 'bundle' : 'stations'),
+    downloads: downloads, licenseCodes: licenseCodes,
+    downloadUrl: downloads.length ? downloads[0].url : null,
+    licenseCode: licenseCodes.length ? licenseCodes[0].code : null,
+  };
+}
+
+/**
+ * 批量下单：一个订单含 N 个包，金额 = 各包价格之和。
+ * manual / 0 元直接签发；wechat 付费返回 pending + 收款码，等核账。
+ */
+function orderBatch(packs, payerInfo, gatewayName) {
+  if (!Array.isArray(packs) || !packs.length) return { orderId: null, status: 'error', note: '购物车为空' };
+  var gw = gatewayName || 'manual';
+  if (gw !== 'manual' && gw !== 'wechat') {
+    return {
+      orderId: null, status: 'not_configured',
+      note: (gateways[gw] && gateways[gw].note) || '支付通道未配置',
+    };
+  }
+  var items = packs.map(itemOf);
+  var amount = items.reduce(function (a, i) { return a + i.price_cny; }, 0);
+  var list = loadOrders();
+  var orderId = orderIdNow();
+  var rec = {
+    orderId: orderId,
+    pack: items.length === 1 ? items[0].id : undefined, // legacy 字段，多包单不写
+    packs: items.map(function (i) { return i.id; }),
+    items: items,
+    title: items.length === 1 ? items[0].title : items.length + ' 个电台包',
+    gateway: gw,
+    amount_cny: amount,
+    status: 'pending',
+    kind: items.length === 1 ? items[0].kind : 'bundle',
+    payer: payerInfo || {},
+    created_at: new Date().toISOString(),
+  };
+  if (gw === 'manual' || amount === 0) {
+    rec.status = 'paid';
+    rec.confirmed_at = new Date().toISOString();
+    fulfill(rec);
+  }
+  list.push(rec);
   saveOrders(list);
-  return { found: true, orderId, downloadUrl: '/download/' + rec.dlToken };
+  var res = responseFor(rec, false);
+  res.qrUrl = (gw === 'wechat' && amount > 0) ? WECHAT_QR_URL : null;
+  if (gw === 'wechat' && amount > 0) {
+    var hasLic = items.some(function (i) { return isLicensePack(i); });
+    res.note = hasLic
+      ? '请用微信扫收款码付款 ¥' + amount + '，到账确认后自动解锁下载链接与激活码。'
+      : '请用微信扫收款码付款 ¥' + amount + '，到账确认后自动解锁下载链接。';
+  } else if (gw === 'manual') {
+    res.note = amount === 0 ? '免费包，已直接签发。' : '手动发货通道：已直接签发。';
+  } else {
+    res.note = '免费包，已直接签发下载链接。';
+  }
+  return res;
+}
+
+/** 单包下单（保留旧接口） */
+function order(pack, payerInfo, gatewayName) { return orderBatch([pack], payerInfo, gatewayName); }
+
+/** 查单：买家轮询 / 凭订单号取回下载 */
+function status(orderId, gatewayName) {
+  var rec = loadOrders().find(function (o) { return o.orderId === orderId; });
+  if (!rec) return { found: false, status: 'not_found' };
+  return responseFor(rec, false);
+}
+
+/** 卖家/凭证核账：确认收款后签发所有包的链接和码 */
+function confirm(orderId, gatewayName) {
+  var list = loadOrders();
+  var rec = list.find(function (o) { return o.orderId === orderId; });
+  if (!rec) return { found: false };
+  if (rec.status === 'paid') return responseFor(rec, true);
+  rec.status = 'paid';
+  rec.confirmed_at = new Date().toISOString();
+  fulfill(rec);
+  saveOrders(list);
+  return responseFor(rec, false);
 }
 
 const gateways = {
-  /** 手动发货：零依赖，下单即签发下载链接（演示/兜底通道） */
-  manual: {
-    createOrder(pack, payer, ctx) {
-      const list = ctx.loadOrders();
-      const orderId = ctx.orderIdNow();
-      const dlToken = ctx.token();
-      const rec = {
-        orderId, pack: pack.id, title: pack.title, gateway: 'manual',
-        amount_cny: pack.price_cny, status: 'paid',
-        payer: payer || {}, dlToken,
-        created_at: new Date().toISOString(),
-      };
-      list.push(rec);
-      ctx.saveOrders(list);
-      return {
-        orderId, status: 'paid',
-        downloadUrl: '/download/' + dlToken,
-        note: '手动发货通道：已生成一次性下载链接。生产接入 Stripe/微信/支付宝前，此为跑通全流程的兜底通道。',
-      };
-    },
-  },
-
-  /** Stripe（国际卡）：占位——需 STRIPE_KEY + 产品/价格 id，接入后实现 Payment Link / Checkout */
-  stripe: {
-    createOrder(pack, payer, ctx) {
-      return {
-        orderId: null, status: 'not_configured',
-        note: 'Stripe 网关未配置：需设置 STRIPE_SECRET_KEY 与包对应 price_id，并实现 Payment Link/Checkout + webhook 校验后签发 downloadUrl。',
-      };
-    },
-  },
-
-  /**
-   * 微信收款码（国内，个人/小微商家收款码）：
-   * 免费包直接放行；付费包生成 pending 订单 + 展示卖家收款码，卖家核到账后 confirm() 解锁。
-   * 个人收款码无官方查单 API，故用「人工核账」模型；若要全自动核账，改走「微信商户号 + 支付 API」
-   * （扫码下单 + 回调/查单），把 confirm 换成 webhook 校验即可，前端流程不变。
-   */
-  wechat: {
-    createOrder(pack, payer, ctx) {
-      const list = ctx.loadOrders();
-      const orderId = ctx.orderIdNow();
-      const price = pack.price_cny || 0;
-      // 免费包 / 0 元：直接签发，无需扫码
-      if (price === 0) {
-        const dlToken = ctx.token();
-        const rec = {
-          orderId, pack: pack.id, title: pack.title, gateway: 'wechat',
-          amount_cny: 0, status: 'paid', payer: payer || {}, dlToken,
-          created_at: new Date().toISOString(),
-        };
-        list.push(rec);
-        ctx.saveOrders(list);
-        return { orderId, status: 'paid', amount_cny: 0, downloadUrl: '/download/' + dlToken, note: '免费包，已直接签发下载链接。' };
-      }
-      // 付费：pending，展示收款码，等卖家核到账
-      const rec = {
-        orderId, pack: pack.id, title: pack.title, gateway: 'wechat',
-        amount_cny: price, status: 'pending', payer: payer || {},
-        created_at: new Date().toISOString(),
-      };
-      list.push(rec);
-      ctx.saveOrders(list);
-      return {
-        orderId, status: 'pending', amount_cny: price,
-        qrUrl: ctx.WECHAT_QR_URL,
-        note: '请用微信扫上方收款码付款 ¥' + price + '。卖家到账确认后本页自动解锁下载链接；也可稍后凭订单号回来取。',
-      };
-    },
-  },
-  alipay: {
-    createOrder(pack, payer, ctx) {
-      return {
-        orderId: null, status: 'not_configured',
-        note: '支付宝未配置：需支付宝应用公钥/私钥 + 签名，实现当面付/手机网站支付 + 回调验签后签发 downloadUrl。',
-      };
-    },
-  },
+  manual: { note: '手动发货：下单即签发下载链接', createOrder: function (packs, payer) { return orderBatch(packs, payer, 'manual'); } },
+  wechat: { note: '微信收款码：核账后签发', createOrder: function (packs, payer) { return orderBatch(packs, payer, 'wechat'); } },
+  stripe: { note: 'Stripe 未配置：需 STRIPE_SECRET_KEY + webhook 验签后才可签发下载链接。' },
+  alipay: { note: '支付宝未配置：需应用公钥/私钥 + 回调验签后才可签发下载链接。' },
 };
 
 module.exports = {
-  order, status, confirm, gateways,
-  GATEWAYS: Object.keys(gateways),
-  WECHAT_QR_URL,
+  order, orderBatch, status, confirm, gateways,
+  GATEWAYS: Object.keys(gateways), WECHAT_QR_URL,
 };

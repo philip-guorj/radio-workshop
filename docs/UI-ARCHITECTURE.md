@@ -1,10 +1,10 @@
 # 电台工坊 · UI 架构（照抄寰宇听风 + 本地化适配）
 
 ## 一句话
-UI 原样照抄寰宇听风（`radio-pwa/www/`），但**零 br-api、零付费、零登录**：数据走本机 SQLite 同构库，由用户导入。
+UI 原样照抄寰宇听风（`radio-pwa/www/`），但**零 br-api、零登录**：数据走本机 SQLite 同构库，由用户导入；唯一的 App 内付费点是字幕高级功能（StoreKit IAP）。
 
 ## 三条红线（改动时务必守住）
-1. **App 内零付费入口**：IAP/订阅/VIP/账号模块全部不加载；`Entitlement` 由 `rw-local.js` 桩成恒 VIP、`showVipPrompt` 空操作。
+1. **App 内唯一付费入口是字幕 IAP**：月卡 + 1 小时体验 + 恢复购买，全部走 StoreKit；无激活码、无官网链接；`Entitlement` 仍由 `rw-local.js` 桩成恒 VIP、`showVipPrompt` 空操作，字幕权益独立由 `RWLicense` 管。
 2. **App 不连 br-api**：`rw-local.js` 的全局 `fetch` 网关硬拦 `breezeradio.com.cn` / `globalbreezeradio.com` 与 `localhost:3000`，返回空桩；`apiFetch/getApiUrl` 全部指向本地。
 3. **数据来自用户导入**：`window.LocalDB` 由 `rw-local-db.js` 适配到底层 `StationStore`（原生 SQLite 同构表 / 浏览器 IndexedDB），导入经 `rwImportStations()` 解析落库。
 
@@ -13,6 +13,7 @@ UI 原样照抄寰宇听风（`radio-pwa/www/`），但**零 br-api、零付费�
 | 文件 | 作用 |
 |---|---|
 | `www/rw-local.js` | 本地适配核心：API 桩、Entitlement 恒 VIP、auth 桩、全局 fetch 网关、导入入口 `rwImportStations`、导入 UI 逻辑 |
+| `www/rw-iap.js` / `www/rw-license.js` | iOS 字幕 IAP 原生桥与统一权益闸门（Web 仍走官网码） |
 | `www/rw-local-db.js` | `window.LocalDB` → `StationStore` 适配（getAll/getByUuid/search/count/clear/bulkImport/getMeta/setMeta） |
 | `www/engine/station-store.js` | 双驱动本地库：原生走 capacitor-sqlite 同构表，浏览器回退 IndexedDB；接口 `all/get/save/addMany/remove/clear` |
 | `www/engine/sqlite-schema.js` | 与 `radiobreeze.stations` 同构的 DDL（核心列 + FTS5），字段 `station_uuid/url_resolved/countrycode/...` |

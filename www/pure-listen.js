@@ -866,8 +866,8 @@
                                 '<span class="pl-dial-ampm" id="plDialAmpm" aria-hidden="true"></span>' +
                             '</div>' +
                             '<div class="pl-name" id="plName"></div>' +
-                            // 字幕（VIP 会员权益）：台名下方一行 CC 开关 + 字幕正文；
-                            // 只对英语台显示，非会员点击引导开通 VIP。
+                            // 字幕（电台工坊：本地导入的字幕包）：台名下方一行 CC 开关 + 字幕正文；
+                            // 有字幕包才显示 CC；无包时不出现入口（App 内零付费入口）。
                             '<div class="pl-subbox" id="plSubbox" hidden>' +
                                 '<button type="button" class="pl-cc" id="plCcBtn" aria-pressed="false" aria-label="' + t('subtitle', '字幕') + '">CC</button>' +
                                 '<div class="pl-subtext" id="plSubtext" aria-live="polite">' +

@@ -1,0 +1,56 @@
+#EXTM3U
+# PACK: 哈萨克斯坦电台包
+#EXTINF:0,Radio 90s Eurodance country="Kazakhstan" countrycode="KZ" codec="MP3"
+https://listen1.myradio24.com/5967
+#EXTINF:0,Tengri FM country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+http://91.201.214.229:8000/tengrifm
+#EXTINF:0,Radio TMK country="Kazakhstan" countrycode="KZ" language="tatar" codec="MP3"
+https://a4.radioheart.ru:9036/RH13170
+#EXTINF:0,Astana Fm country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="AAC+"
+https://icecast.vgtrk.cdnvideo.ru/vestifm_aac_64kbps
+#EXTINF:0,Aspan FM country="Kazakhstan" countrycode="KZ" language="kazakh" codec="MP3"
+http://77.240.38.228:8000/aspanfm
+#EXTINF:0,Народное Радио country="Kazakhstan" countrycode="KZ" language="russian" codec="MP3"
+http://178.88.167.62:8080/DALA_192
+#EXTINF:0,Zhulduz Radio country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+http://91.201.214.229:8000/zhulduz
+#EXTINF:0,Qazaq radiosy country="Kazakhstan" countrycode="KZ" language="kazakh" codec="MP3"
+https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
+#EXTINF:0,ВАШЕ РАДИО country="Kazakhstan" countrycode="KZ" language="english,kazakh,russian" codec="MP3"
+https://live.zhanafm.kz:8443/vasheradio
+#EXTINF:0,KTK TV country="Kazakhstan" countrycode="KZ" language="kazakh" hls="1" codec="AAC"
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:0,Shalqar country="Kazakhstan" countrycode="KZ" language="kazakh" codec="MP3"
+https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
+#EXTINF:0,((beu)) country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+https://stream.beufm.kz/beufm
+#EXTINF:0,Радио SANA country="Kazakhstan" countrycode="KZ" language="russian" codec="MP3"
+https://listen4.myradio24.com/radiosana
+#EXTINF:0,SVETILO.ONLINE - духовно - осознанное country="Kazakhstan" countrycode="KZ" codec="MP3"
+https://streams.svetilo.online/listen/svetilo.online/radio.mp3
+#EXTINF:0,Radio Bulbul country="Kazakhstan" countrycode="KZ" language="kazakh" codec="MP3"
+https://radiobulbul.stream.laut.fm/radiobulbul
+#EXTINF:0,ЖАНА FM country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+https://live.zhanafm.kz:8443/zhanafm_onair
+#EXTINF:0,Love Radio Kazakhstan country="Kazakhstan" countrycode="KZ" codec="MP3"
+https://stream.gakku.tv:8443/love128.mp3
+#EXTINF:0,Жаңа Lounge country="Kazakhstan" countrycode="KZ" language="english,kazakh,russian" codec="MP3"
+https://live.zhanafm.kz:8443/zhanalounge
+#EXTINF:0,Жаңа MIX country="Kazakhstan" countrycode="KZ" language="english,kazakh,russian" codec="MP3"
+https://live.zhanafm.kz:8443/zhanamix
+#EXTINF:0,Радио Classic country="Kazakhstan" countrycode="KZ" language="kazakh" codec="MP3"
+https://radio-streams.kaztrk.kz/classic/classic/icecast.audio
+#EXTINF:0,Radio Azamat country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+https://listen4.myradio24.com/8162
+#EXTINF:0,Palmera Blanca radio - Daystream country="Kazakhstan" countrycode="KZ" language="english,russian" codec="MP3"
+https://daystream.palmerablanca.com/daystream-128.mp3
+#EXTINF:0,Жаңа Rock country="Kazakhstan" countrycode="KZ" language="english,kazakh,russian" codec="MP3"
+https://live.zhanafm.kz:8443/zhanarock
+#EXTINF:0,Радио Рауан country="Kazakhstan" countrycode="KZ" language="english" codec="MP3"
+https://listen4.myradio24.com/rauan
+#EXTINF:0,NS-Rock country="Kazakhstan" countrycode="KZ" language="kazakh,russian" codec="MP3"
+https://icecast.ns.kz/radions
+#EXTINF:0,Радио NS Павлодар country="Kazakhstan" countrycode="KZ" codec="MP3"
+https://service.ns.kz/bc/live
+#EXTINF:0,.113FM Classic One country="Kazakhstan" countrycode="KZ" codec="MP3"
+http://113fm.cdnstream1.com:80/1864_128?fromyp=true

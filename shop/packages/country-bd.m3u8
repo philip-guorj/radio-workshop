@@ -1,0 +1,44 @@
+#EXTM3U
+# PACK: 孟加拉国电台包
+#EXTINF:0,Jago FM 94.4 country="Bangladesh" countrycode="BD" codec="MP3"
+http://139.59.86.99:12496/stream
+#EXTINF:0,Peoples Radio 91.6 FM country="Bangladesh" countrycode="BD" codec="MP3"
+https://s3.myradiostream.com:14498/listen.mp3
+#EXTINF:0,Spice FM country="Bangladesh" countrycode="BD" hls="1" codec="UNKNOWN"
+https://stream.spicefmbd.com/stream.m3u8
+#EXTINF:0,Radio Bhumi country="Bangladesh" countrycode="BD" language="bangla" codec="MP3"
+https://stream-156.zeno.fm/be5bqmk1k18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZTVicW1rMWsxOHV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjB1c0x1ZURGVEhTR0EwSDE1N2VBVmciLCJpYXQiOjE3MzU0NTM5MjQsImV4cCI6MTczNTQ1Mzk4NH0.vjlgqsHzQRt-_2T0LIHscJkAVHXd8hYV8Z6NDvvEWYk
+#EXTINF:0,AL-QURAN BANGLA country="Bangladesh" countrycode="BD" language="bengali" codec="MP3"
+http://66.45.232.131:9994/
+#EXTINF:0,Rajshahi FM country="Bangladesh" countrycode="BD" codec="MP3"
+https://stream.zeno.fm/nxfshdayjrdvv
+#EXTINF:0,Uttorbango Betar country="Bangladesh" countrycode="BD" language="bangla" codec="AAC"
+http://stream.zeno.fm/spqbxkqxdf9uv
+#EXTINF:0,বাংলাদেশ বেতার ঢাকা ক country="Bangladesh" countrycode="BD" language="bangla" codec="MP3"
+http://as1.digitalsynapsebd.com:8582/;
+#EXTINF:0,বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম country="Bangladesh" countrycode="BD" language="bangla" codec="MP3"
+http://as1.digitalsynapsebd.com:8741/;
+#EXTINF:0,Mellow Bangla country="Bangladesh" countrycode="BD" language="bengali,english,hindi" codec="MP3"
+https://radio.mellowbangla.com/stream
+#EXTINF:0,A2Z RADIO country="Bangladesh" countrycode="BD" language="bengali" codec="MP3"
+https://listen.radioking.com/radio/1743/stream/125
+#EXTINF:0,Radio Ullash country="Bangladesh" countrycode="BD" codec="MP3"
+http://stream.zeno.fm/gpgkgp9mp18uv.mp3
+#EXTINF:0,Dhaka FM 90.4 country="Bangladesh" countrycode="BD" language="bangla" codec="MP3"
+http://118.179.219.244:8000/;?n=d70ecddb2aebf420177c
+#EXTINF:0,Radio Vivid Voice country="Bangladesh" countrycode="BD" language="bengali,english,hindi,urdu" codec="MP3"
+https://stream.zeno.fm/xuin6ocdc2juv
+#EXTINF:0,Radio Shadhin country="Bangladesh" countrycode="BD" language="bangla" codec="MP3"
+https://stream-157.zeno.fm/eabgu655puquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlYWJndTY1NXB1cXV2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ijh6NzR2TE5jUmJLV1pzMExqQWpYcmciLCJpYXQiOjE3Mjc1NDQwMjYsImV4cCI6MTcyNzU0NDA4Nn0.nm5A8Sbpg2aM811icSh5Au4Wigql4rOzRb0eKDW8Hz4
+#EXTINF:0,S-Radio country="Bangladesh" countrycode="BD" codec="MP3"
+https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream
+#EXTINF:0,Radio GoonGoon country="Bangladesh" countrycode="BD" language="bangla,bengali" codec="MP3"
+https://audio.streamcast.xyz/listen/radiogoongoon/radio.mp3
+#EXTINF:0,Radio Foorti country="Bangladesh" countrycode="BD" language="bengali" codec="MP3"
+https://radiofoorti.fm/api/stream
+#EXTINF:0,Universal Health Radio (বাংলা) country="Bangladesh" countrycode="BD" language="bengali" codec="MP3"
+https://radio.universalhealthradio.org/uhr-bn.mp3
+#EXTINF:0,Dhaka FM country="Bangladesh" countrycode="BD" language="bengali" codec="MP3"
+https://play.dhakafm904.com/;
+#EXTINF:0,Radio JKKNIU country="Bangladesh" countrycode="BD" codec="MP3"
+https://stream.zeno.fm/risgdzpf1cxtv

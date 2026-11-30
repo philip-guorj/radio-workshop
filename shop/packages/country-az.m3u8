@@ -1,0 +1,50 @@
+#EXTM3U
+# PACK: 阿塞拜疆电台包
+#EXTINF:0,Azerbaycan Radiosu 105.0 FM country="Azerbaijan" countrycode="AZ" language="Azerbaijani" hls="1" codec="AAC"
+http://str.yodacdn.net/radio_respublica/video.m3u8
+#EXTINF:0,Media Fm 105.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://icecast.livetv.az/mediafm
+#EXTINF:0,Media fm jazz country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://icecast.livetv.az/mediajazz
+#EXTINF:0,Yurd FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://icecast.livetv.az/yurdfm
+#EXTINF:0,Xezer FM country="Azerbaijan" countrycode="AZ" language="azerbaijani,russian" codec="MP3"
+https://s40.myradiostream.com/:22546/listen.mp3?
+#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+https://myradio24.org/bosscomaz
+#EXTINF:0,Asan Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://94.20.74.206:4448/stream1
+#EXTINF:0,AutoLife Radio Azerbaijan country="Azerbaijan" countrycode="AZ" language="azerbaijani,english,russian,turkish" codec="MP3"
+http://radio.autoliferadio.com:8090/radio
+#EXTINF:0,Naxçıvan Radiosu country="Azerbaijan" countrycode="AZ" language="Azerbaijani" codec="AAC+"
+http://s33.myradiostream.com:12782/listen.mp3
+#EXTINF:0,İctimai Radio – 90 FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" hls="1" codec="AAC"
+https://stream.itv.az/rtmp:/radio/playlist.m3u8
+#EXTINF:0,AVTO FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/avtofm
+#EXTINF:0,Araz Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/arazmarket
+#EXTINF:0,NAZ RADIO country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://s2.myradiostream.com/5286/listen.mp3
+#EXTINF:0,TMB 100.5 country="Azerbaijan" countrycode="AZ" codec="MP3"
+http://s39.myradiostream.com:5458/
+#EXTINF:0,Real FM 107 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
+#EXTINF:0,Rahat Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/rahatmarket
+#EXTINF:0,Bravo Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://5.191.241.101:8000/bravo
+#EXTINF:0,Radio Enerji 101.1 FM country="Azerbaijan" countrycode="AZ" language="azer,azerbaijani,azr" codec="MP3"
+https://icecast.livetv.az/antennfm
+#EXTINF:0,DalğaFM 92.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://live.dinle.az/dalgafm
+#EXTINF:0,AutoLife Azerbaijan country="Azerbaijan" countrycode="AZ" codec="MP3"
+https://radio.autoliferadio.com:8005/radio
+#EXTINF:0,Sağlam Radio country="Azerbaijan" countrycode="AZ" codec="MP3"
+https://s24.myradiostream.com/:17446/listen.mp3?nocache=1717082000
+#EXTINF:0,PlanetFM 88.7 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+https://live.dinle.az/planetfm
+#EXTINF:0,Azərbaycan Beynəlxalq Radiosu country="Azerbaijan" countrycode="AZ" hls="1" codec="UNKNOWN"
+https://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8
+#EXTINF:0,pegasus 106 fm country="Azerbaijan" countrycode="AZ" codec="AAC+"
+http://168.119.74.185:9412/stream

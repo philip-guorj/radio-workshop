@@ -1,0 +1,2828 @@
+#EXTM3U
+# PACK: 爵士电台包
+#EXTINF:0,Classic Vinyl HD country="United States" countrycode="US" language="english" codec="MP3"
+https://icecast.walmradio.com:8443/classic
+#EXTINF:0,101 SMOOTH JAZZ country="United States" countrycode="US" language="english" codec="MP3"
+http://jking.cdnstream1.com/b22139_128mp3
+#EXTINF:0,RADIO NOVA country="France" countrycode="FR" language="french" codec="MP3"
+https://novazz.ice.infomaniak.ch/novazz-128.mp3
+#EXTINF:0,KEXP 90.3 FM Seattle， WA country="United States" countrycode="US" language="english" codec="MP3"
+http://live-mp3-128.kexp.org/kexp128.mp3
+#EXTINF:0,Shonan Beach FM 78.9 country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
+#EXTINF:0,Anon.FM country="Russia" countrycode="RU" language="english,russian,ukrainian" codec="MP3"
+https://icecast.anon.fm/radio
+#EXTINF:0,Jazz Radio Blues country="France" countrycode="FR" language="french" codec="MP3"
+http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
+#EXTINF:0,VRT - Klara country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+http://icecast.vrtcdn.be/klara-high.mp3
+#EXTINF:0,Jazz Radio country="France" countrycode="FR" language="french" codec="MP3"
+http://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3
+#EXTINF:0,Radio BluesFlac country="Canada" countrycode="CA" codec="OGG"
+http://streams.radiomast.io/radioblues-flac
+#EXTINF:0,Le Bon Mix Radio 97.9 country="France" countrycode="FR" language="english,french" codec="AAC+"
+https://stream10.xdevel.com/audio13s976748-2017/stream/icecast.audio
+#EXTINF:0,Radio Swiss Jazz country="Switzerland" countrycode="CH" codec="AAC"
+http://stream.srg-ssr.ch/m/rsj/aacp_96
+#EXTINF:0,AIRPORT LOUNGE RADIO country="Canada" countrycode="CA" language="english" codec="MP3"
+https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3
+#EXTINF:0,maresolwebradio country="Brazil" countrycode="BR" language="brazilian portuguese,english" codec="MP3"
+https://stream.zeno.fm/pxbrdor4opmvv
+#EXTINF:0,SmoothJazz.com.pl 320k MP3 country="Poland" countrycode="PL" language="english" codec="MP3"
+https://bcast.vigormultimedia.com:48888/sjcompl320mp3
+#EXTINF:0,Naim Radio country="United Kingdom" countrycode="GB" language="English" codec="OGG"
+http://mscp3.live-streams.nl:8360/flac.flac
+#EXTINF:0,95.5 Jazz country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+https://streaming.radio.co/s36bd2a451/listen
+#EXTINF:0,Jazz Radio Classic Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr01.ice.infomaniak.ch/jazz-wr01-128.mp3
+#EXTINF:0,Nigthwave plaza country="Brazil" countrycode="BR" codec="MP3"
+http://radio.plaza.one/mp3
+#EXTINF:0,ALR Jazz Radio country="Japan" countrycode="JP" codec="AAC+"
+http://195.154.79.204:8638/stream
+#EXTINF:0,SmoothJazz.com 320k mp3 country="United States" countrycode="US" language="english" codec="MP3"
+https://smoothjazz.cdnstream1.com/2585_320.mp3
+#EXTINF:0,SMOOTH JAZZ: Sax， piano， guitarra y voz: cool jazz country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR22_s01AAC.aac
+#EXTINF:0,# 100 GREATEST JAZZ LOUNGE BAR country="Canada" countrycode="CA" language="english" codec="MP3"
+https://cast1.torontocast.com:4640/stream
+#EXTINF:0,FIP Jazz country="France" countrycode="FR" language="french" codec="AAC"
+http://icecast.radiofrance.fr/fipjazz-hifi.aac
+#EXTINF:0,RMC Jazz country="Italy" countrycode="IT" codec="AAC"
+http://edge.radiomontecarlo.net/rmcweb019
+#EXTINF:0,Sveriges Radio P2 flac country="Sweden" countrycode="SE" language="swedish" codec="OGG"
+https://edge1.sr.se/p2-flac
+#EXTINF:0,BBC Radio 3 country="United Kingdom" countrycode="GB" language="english" hls="1" codec="UNKNOWN"
+http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=320000.norewind.m3u8
+#EXTINF:0,Alternative Radio country="France" countrycode="FR" codec="MP3"
+https://www.radioking.com/play/alternative-radio-1
+#EXTINF:0,Music Radio country="France" countrycode="FR" codec="MP3"
+https://radio.musicradio.ai/listen/musicradio.ai/radio.mp3
+#EXTINF:0,ČRo Jazz country="Czechia" countrycode="CZ" language="czech" codec="OGG"
+http://amp.cesnet.cz:8000/cro-jazz.flac
+#EXTINF:0,WKCR 89.9 Columbia University New York， NY country="United States" countrycode="US" language="English" codec="MP3"
+https://wkcr.streamguys1.com/live
+#EXTINF:0,1940s Radio HS - Pumpkin FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://cast2.asurahosting.com/proxy/1940sradio/stream
+#EXTINF:0,Djam Radio - Flac 1411 Kbps country="France" countrycode="FR" language="French" codec="OGG"
+https://stream10.xdevel.com/audio15s976748-2280/stream/icecast.audio
+#EXTINF:0,KEXP country="United States" countrycode="US" language="english" codec="AAC"
+https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue
+#EXTINF:0,jazz Ethiopia world country="Ethiopia" countrycode="ET" language="amharic,engilsh" codec="MP3"
+http://mediaserv38.live-streams.nl:8006/live
+#EXTINF:0,Jazz Sakura (asia dream radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:0,Jazz country="France" countrycode="FR" language="English" codec="MP3"
+https://jazz-wr18.ice.infomaniak.ch/jazz-wr18-128.mp3
+#EXTINF:0,Classical Jazz Radio country="Ukraine" countrycode="UA" codec="MP3"
+http://ec1.yesstreaming.net:2900/stream
+#EXTINF:0,SomaFM Secret Agent (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+https://ice6.somafm.com/secretagent-128-mp3
+#EXTINF:0,Radio Méga country="France" countrycode="FR" language="french" codec="MP3"
+https://stream.ferarock.org:8020/radio-mega
+#EXTINF:0,Fórmula Melódica (Guadalajara) - 97.9 FM - XETIA-FM - Grupo Unidifusión - Guadalajara， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://s2.yesstreaming.net:9085/stream
+#EXTINF:0,Exclusively Michael Jackson country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/michaeljackson/icecast.audio
+#EXTINF:0,RADIO METRÓPOLI 1150 (GDL) - 1150 AM - XEAD-AM - Grupo Unidifusión - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://s2.yesstreaming.net:9088/stream
+#EXTINF:0,AshiyaRadio〜アシヤ・ラヂヲ〜 country="Japan" countrycode="JP" language="japanese" codec="AAC"
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:0,Fallout '26 radio country="Canada" countrycode="CA" codec="MP3"
+https://radio.greenwoodlabs.ca/listen/fallout26/radio.mp3
+#EXTINF:0,Best 94.7 country="Greece" countrycode="GR" codec="MP3"
+https://i2.streams.ovh:9470/stream
+#EXTINF:0,RNE Radio 3 country="Spain" countrycode="ES" language="spanish" hls="1" codec="UNKNOWN"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
+#EXTINF:0,GENERATION SOUL DISCO FUNK RADIO country="France" countrycode="FR" language="english,french" codec="MP3"
+https://gestream.fr/g-radio-hd.mp3
+#EXTINF:0,J-Club Club Bandstand country="Japan" countrycode="JP" language="english" codec="MP3"
+https://cast1.torontocast.com:2060/;.mp3
+#EXTINF:0,Радио Jazz Legends country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://jfm1.hostingradio.ru:14536/jlstream.mp3
+#EXTINF:0,A MISSISSIPPI BLUES country="Canada" countrycode="CA" language="english" codec="MP3"
+https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
+#EXTINF:0,Soul Radio country="France" countrycode="FR" language="english" codec="AAC+"
+https://listen.soulradio.eu/eu
+#EXTINF:0,Foundation FM country="United States" countrycode="US" language="English" codec="MP3"
+https://streamer.radio.co/s0628bdd53/listen
+#EXTINF:0,CAMP Radio country="France" countrycode="FR" language="english,french" codec="OGG"
+https://listen.camp/campradio.ogg
+#EXTINF:0,Nostalgie New York country="United States" countrycode="US" codec="MP3"
+http://c32.radioboss.fm:8139/stream
+#EXTINF:0,SMOOTH JAZZ 24/7 country="United States" countrycode="US" language="english" codec="MP3"
+http://jking.cdnstream1.com/b75154_128mp3
+#EXTINF:0,Radio Samui Online country="Thailand" countrycode="TH" language="english" codec="AAC"
+https://stream.mixadance.fm/radiosamui
+#EXTINF:0,Jazzradio.fr Jazz Manouche country="France" countrycode="FR" language="french" codec="MP3"
+https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3
+#EXTINF:0,Klassikradio - [AAC 64 kbit/s] country="Germany" countrycode="DE" language="german" codec="AAC"
+https://stream.klassikradio.de/klassikradio/aac-64/stream.klassikradio.de?aggregator=hoererdirekt
+#EXTINF:0,Radio Caprice ACID / CLUB / GROOVE JAZZ country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.14.76:8000/acidjazz
+#EXTINF:0,Jazz FM country="North Macedonia" countrycode="MK" codec="MP3"
+https://radio.jazzfm.mk/listen/jazzfm/live
+#EXTINF:0,Jazz London Radio country="United Kingdom" countrycode="GB" codec="MP3"
+http://radio.canstream.co.uk:8075/live.mp3
+#EXTINF:0,RADIO DIMENSIONE RELAX country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3
+#EXTINF:0,SmoothJazz.com 256k mp3 country="United States" countrycode="US" codec="MP3"
+https://smoothjazz.cdnstream1.com/2585_256.mp3
+#EXTINF:0,Radio Costa country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+https://radio.archipielago.uno/radiocosta
+#EXTINF:0,JazzRadio 106.8 Berlin country="Germany" countrycode="DE" language="german" codec="MP3"
+https://streaming.radio.co/s774887f7b/listen
+#EXTINF:0,EROTICA LOUNGE country="United States" countrycode="US" language="english" codec="MP3"
+https://stream.zeno.fm/89asra0sfa0uv
+#EXTINF:0,Swissgroove country="Switzerland" countrycode="CH" language="italian" codec="MP3"
+https://relay1.swissgroove.ch/
+#EXTINF:0,Jazzgroove.org Mix 1 country="United States" countrycode="US" codec="MP3"
+http://east-mp3-128.streamthejazzgroove.com/stream
+#EXTINF:0,UnderGRAND Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+http://stream.zeno.fm/rp1swb5pgzzuv
+#EXTINF:0,100% ACID JAZZ country="Canada" countrycode="CA" language="english" codec="MP3"
+https://mpc1.mediacp.eu:8356/stream
+#EXTINF:0,Pure Lounge Radio FLAC country="Netherlands" countrycode="NL" codec="OGG"
+https://mscp4.live-streams.nl:8142/lounge.ogg
+#EXTINF:0,Smooth FM (AAC) country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+https://stream-icy.bauermedia.pt/smooth.aac
+#EXTINF:0,Malvern Radio JRS - Pumpkin FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://cast2.asurahosting.com/proxy/malvernradiojrs/stream
+#EXTINF:0,Jazz Cafe country="Greece" countrycode="GR" codec="MP3"
+https://stream-59.zeno.fm/hx6t4t15e8zuv?zs=NBUVDmgqQSWS38xPcU2OmA&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
+#EXTINF:0,Linn Jazz country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://radio.linn.co.uk:8000/autodj
+#EXTINF:0,Afrofusion Gospel Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+https://a10.asurahosting.com:7120/radio.mp3
+#EXTINF:0,Radio Jazz 89.1 - JAZZ Vocals country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://jfm1.hostingradio.ru:14536/jvstream.mp3
+#EXTINF:0,0R - PIANO JAZZ LOUNGE || Jazz， Piano， Lounge， Smooth， Chill， Relax， Soft， Acoustic， Instrumental， Evening， Romantic， Background， Coffee， Mellow， Elegant country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://0nlineradio.radioho.st/lounge-piano-jazz-bar?ref=radio-browser26
+#EXTINF:0,101 SMOOTH JAZZ MELLOW MIX country="United States" countrycode="US" language="english" codec="MP3"
+http://streaming.live365.com/b48071_128mp3
+#EXTINF:0,DR P8 Jazz country="Denmark" countrycode="DK" codec="MP3"
+http://live-icy.gss.dr.dk/A/A22H.mp3
+#EXTINF:0,Radio RAM country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream4.nadaje.com:9220/ram
+#EXTINF:0,Jazz | Radio Swiss country="Switzerland" countrycode="CH" language="english,french,german,italian,schweizerdeutsch,swiss german" codec="MP3"
+https://stream.srg-ssr.ch/m/rsj/mp3_128
+#EXTINF:0,BSJ country="United Kingdom" countrycode="GB" codec="MP3"
+http://64.95.243.43:8002/stream
+#EXTINF:0,MusicArtclub country="Greece" countrycode="GR" language="Greek" codec="MP3"
+https://eu9.fastcast4u.com/proxy/musicart?mp=/1
+#EXTINF:0,bigFM LoFi Focus country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.bigfm.de/lofifocus/mp3-128/radiobrowser
+#EXTINF:0,Jazz Lounge country="Malaysia" countrycode="MY" language="english" codec="MP3"
+http://eu8.fastcast4u.com:5068/;
+#EXTINF:0,Europa Radio Jazz HD country="France" countrycode="FR" codec="MP3"
+https://streams.radiomast.io/818607ce-8815-42fb-8dfc-344234a0ff83
+#EXTINF:0,4TunesFM country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+https://c30.radioboss.fm:18274/stream
+#EXTINF:0,Radio Art Vocal Jazz country="United States" countrycode="US" codec="MP3"
+https://live.radioart.com/fVocal_jazz.mp3
+#EXTINF:0,The UK 1940s Radio Station country="United Kingdom" countrycode="GB" language="american english,british english,english,english uk" codec="MP3"
+http://solid2.streamupsolutions.com:24929/stream
+#EXTINF:0,Le Poste Parisien - AAC192LC country="France" countrycode="FR" language="French" codec="AAC+"
+https://stream10.xdevel.com/audio12s976748-1798/stream/icecast.audio
+#EXTINF:0,SENSUAL LOUNGE RADIO country="Canada" countrycode="CA" language="english" codec="MP3"
+https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
+#EXTINF:0,Soft Radio country="France" countrycode="FR" language="english,french" codec="AAC+"
+https://stream10.xdevel.com/audio14s976748-2279/stream/icecast.audio
+#EXTINF:0,Worldwide FM country="United Kingdom" countrycode="GB" codec="MP3"
+https://worldwide-fm.radiocult.fm/stream
+#EXTINF:0,TRT3 country="Turkey" countrycode="TR" language="turkish" hls="1" codec="AAC"
+http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+#EXTINF:0,Smooth Jazz Lounge country="Brazil" countrycode="BR" language="american english,english" codec="MP3"
+https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge
+#EXTINF:0,Jazz Radio Electro Swing country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
+#EXTINF:0,Ice Radio The Alternative country="Netherlands" countrycode="NL" language="Dutch" codec="MP3"
+https://stream.iceradio.nl/iceradio
+#EXTINF:0,Funky Jazzradio country="Netherlands" countrycode="NL" codec="MP3"
+http://funky-jazzmusic.kaspermusic.nl:8000/live
+#EXTINF:0,1-NRK Jazz country="Norway" countrycode="NO" language="norwegian" codec="MP3"
+http://cdn0-47115-liveicecast0.dna.contentdelivery.net/jazz_mp3_h
+#EXTINF:0,Radio Canada Ici Musique - Montréal， QC country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006979/M-7QMTL0_MTL/master.m3u8
+#EXTINF:0,Zweites Radio Markkleeberg country="Germany" countrycode="DE" language="German" codec="MP3"
+http://streamer.secondradio.de:7070/dab-sr?ref=emil.marche@radio-zett.org
+#EXTINF:0,Le Bon Mix HiFi Flac 1411 Kbps country="France" countrycode="FR" language="english,french,spanish" codec="OGG"
+https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio
+#EXTINF:0,Point Blank Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+http://pointblankradio.co.uk:9002/stream
+#EXTINF:0,Media fm jazz country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+http://icecast.livetv.az/mediajazz
+#EXTINF:0,SmoothJazz.com 64k aac+ country="United States" countrycode="US" codec="AAC+"
+https://smoothjazz.cdnstream1.com/2585_64.aac
+#EXTINF:0,Radio Nula country="Slovenia" countrycode="SI" codec="MP3"
+https://strm.radionula.com/classics
+#EXTINF:0,Easy Network Jazz & Soul country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://sphera.fluidstream.eu/easy_jazz.mp3
+#EXTINF:0,NORA Webstream country="Germany" countrycode="DE" language="German" codec="MP3"
+http://streams.norawebstreams.de/nora-live/mp3-128/homepage/
+#EXTINF:0,MajorFM country="Nigeria" countrycode="NG" language="africa,english,ghana,usa" codec="MP3"
+http://stream.zeno.fm/pkza99xshkhvv
+#EXTINF:0,Mondello Radio (MRG.fm) country="Italy" countrycode="IT" language="english" codec="MP3"
+http://listen.mrg.fm:8000/stream
+#EXTINF:0,Радио Эрмитаж country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://hermitage.hostingradio.ru/hermitage128.mp3
+#EXTINF:0,Gachi Station #1 country="Antarctica" countrycode="AQ" language="chinese,english,russian,ukrainian" codec="MP3"
+https://stream.zeno.fm/y513614qvzzuv
+#EXTINF:0,Softlife Afrofusion Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+https://a10.asurahosting.com:7540/radio.mp3
+#EXTINF:0,London Soul Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://londonsoulradio.out.airtime.pro:8000/londonsoulradio_a
+#EXTINF:0,Big Blue Swing country="United States" countrycode="US" language="english" codec="MP3"
+http://radio.bigblueswing.com:8002/;64bit.mp3
+#EXTINF:0,Radio Caprice - Jazz Fusion country="Russia" countrycode="RU" language="russian" codec="AAC+"
+http://79.111.119.111:9009/;
+#EXTINF:0,4Drive Jazz country="Portugal" countrycode="PT" codec="MP3"
+http://radio.streemlion.com:1150/stream
+#EXTINF:0,SMOOTH JAZZ DELUXE country="Canada" countrycode="CA" codec="MP3"
+https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
+#EXTINF:0,Jazz Radio Latin Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3
+#EXTINF:0,Beton7 Art country="Greece" countrycode="GR" language="Greek" codec="MP3"
+https://uk1.streamingpulse.com/ssl/b7artradio
+#EXTINF:0,FIP Jazz (Hi-Fi) country="France" countrycode="FR" language="french" hls="1" codec="UNKNOWN"
+https://stream.radiofrance.fr/fipjazz/fipjazz_hifi.m3u8?id=radiofrance
+#EXTINF:0,Sooriyan Fm Sri Lanka country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+https://radio.lotustechnologieslk.net:8006/
+#EXTINF:0,EME Radio fm country="Spain" countrycode="ES" language="Spanish, Galician" codec="MP3"
+https://streaming.enacast.com/emeradiofmHD.mp3
+#EXTINF:0,Obong University Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+https://a10.asurahosting.com:7150/radio.mp3
+#EXTINF:0,Radio Vital (Guadalajara) - 1310 AM - XETIA-AM - Grupo Unidifusión - Tonalá / Guadalajara， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://s2.yesstreaming.net:9097/stream
+#EXTINF:0,CINEMUSIC Radio country="France" countrycode="FR" language="english,french" codec="MP3"
+https://listen.radioking.com/radio/422/stream/62785
+#EXTINF:0,GDS.FM country="Switzerland" countrycode="CH" codec="MP3"
+http://gdsfm.out.airtime.pro:8000/gdsfm_a
+#EXTINF:0,France Musique La Jazz country="France" countrycode="FR" language="french" codec="AAC"
+http://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac
+#EXTINF:0,Alpha Boys School Radio country="Jamaica" countrycode="JM" language="english" codec="MP3"
+http://alphaboys-live.streamguys1.com/alphaboys.mp3
+#EXTINF:0,Jazz Radio Black Music country="France" countrycode="FR" language="french" codec="MP3"
+http://jazzblackmusic.ice.infomaniak.ch/jazzblackmusic-high.mp3
+#EXTINF:0,0R - DINNER LOUNGE || Lounge， Chill， Jazz， Soft Music， Acoustic， Easy Listening， Background， Romantic， Dinner， Smooth， Instrumental， Evening， Relax， Calm， Cafe country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://0nlineradio.radioho.st/lounge-dinner-lounge?ref=radio-browser26
+#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+http://stream.zeno.fm/bahhkuge5zhvv
+#EXTINF:0,Radio Caprice - Jazz Rock country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.119.111:8002/jazzrock
+#EXTINF:0,.977 Smooth Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://14543.live.streamtheworld.com/977_SMOOJAZZ_SC
+#EXTINF:0,Cream country="Netherlands" countrycode="NL" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CREAM.mp3
+#EXTINF:0,JAZZ MANOUCHE / GYPSY JAZZ / GYPSY SWING - Radio Caprice country="Russia" countrycode="RU" language="english" codec="AAC+"
+http://79.120.77.11:8004/manouche
+#EXTINF:0,The Jazz Groove (West) country="United States" countrycode="US" language="english" codec="AAC"
+http://west-aac-64.streamthejazzgroove.com/stream
+#EXTINF:0,Deep Radio country="Netherlands" countrycode="NL" language="dutch,english" codec="MP3"
+http://stream.deep.radio/hd
+#EXTINF:0,Expansions | NTS country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://stream-mixtape-geo.ntslive.net/mixtape3
+#EXTINF:0,Radio Rara country="Chile" countrycode="CL" language="spanish" codec="MP3"
+https://sonicpanel.chileservidores.cl/8004/stream
+#EXTINF:0,Swing Street Radio country="United States" countrycode="US" language="english" codec="MP3"
+http://s6.voscast.com:11312/
+#EXTINF:0,Jazz Radio Saxo Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jzr-saxo.ice.infomaniak.ch/jzr-saxo.mp3
+#EXTINF:0,ZonaSalsa country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://cast6.asurahosting.com/proxy/salsafou/stream
+#EXTINF:0,KSDS "Jazz 88.3" San Diego， CA country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.jazz88.org/ksds.mp3
+#EXTINF:0,Smooth Jazz CD 101.9 country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.live365.com/a43749
+#EXTINF:0,ABC Jazz HLS country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8
+#EXTINF:0,N10.AS country="Canada" countrycode="CA" language="english" codec="MP3"
+https://n10as.radiocult.fm/stream
+#EXTINF:0,RDWA Luc country="France" countrycode="FR" language="french" codec="MP3"
+https://live.aurafm.org/R-Dwa-LUC
+#EXTINF:0,CLASSY NetRadio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+https://streaming.classynetradio.com:8000/classySD
+#EXTINF:0,Jeddah country="Saudi Arabia" countrycode="SA" codec="MP3"
+https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/cee738f00_WithoutLoveWhatsLife_.mp3
+#EXTINF:0,radioeins-rbb-56 kbit/s country="Germany" countrycode="DE" language="german" codec="MP3"
+http://f141.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=38H99Z5k56FLWfMqFCb0tjzAqjX&token=xcdY82T170KQ0MdKDbFrpHrtHsOJZ_SfMhQmRAgV4Fs&tvf=zZg2H3DbihhmMTQxLnJuZGZuay5jb20
+#EXTINF:0,Javeriana Estéreo 91.9 (Bogotá) country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+https://radio06.cehis.net/proxy/javerian?mp=%2Fstream
+#EXTINF:0,Costa del Mar - Smooth Sax codec="MP3"
+http://stream.cdm-smoothsax.com:8024/stream-mp3-Smooth
+#EXTINF:0,NEU RADIO country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
+#EXTINF:0,Jazz Radio Jazz & Cinema country="France" countrycode="FR" language="french" codec="MP3"
+http://jzr-wr20.ice.infomaniak.ch/jzr-wr20.mp3
+#EXTINF:0,the wave - relaxing radio country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.thewaveradio.de/wave-live/mp3-128/radio-browser.info/
+#EXTINF:0,Ella Radio - Guitar Jazz country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-fusion-lounge/mp3-192/?ref=radio-browser
+#EXTINF:0,100 % COVERS LOUNGE country="Canada" countrycode="CA" language="english" codec="MP3"
+https://az1.mediacp.eu/listen/100coverslounge/radio.mp3
+#EXTINF:0,WUWF HD2 - Classic City Jazz country="United States" countrycode="US" language="english" codec="MP3"
+https://wuwf.streamguys1.com/WUWFHD2.mp3
+#EXTINF:0,Radio Kaya country="Kenya" countrycode="KE" language="english,swahili" codec="MP3"
+http://usa9-vn.mixstream.net:8084/;
+#EXTINF:0,Eastside 89.1 FM - Waverley - 89.1 FM (MP3) country="Australia" countrycode="AU" language="english" codec="AAC"
+http://streamer.eastsidefm.org/stream
+#EXTINF:0,WCPN 90.3 "Ideastream" Cleveland， OH country="United States" countrycode="US" language="english" codec="MP3"
+http://audio1.ideastream.org/wcpn128.mp3
+#EXTINF:0,Радио Jazz Smooth country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://jfm1.hostingradio.ru:14536/sjstream.mp3
+#EXTINF:0,Easy FM country="Lithuania" countrycode="LT" language="english,lithuanian" codec="MP3"
+https://netradio.ziniur.lt/easyfm.mp3
+#EXTINF:0,24/7 Bossa Nova Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://ec6.yesstreaming.net:1605/stream
+#EXTINF:0,Jazz Radio Piano Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jzr-piano.ice.infomaniak.ch/jzr-piano.mp3
+#EXTINF:0,RCV 99 fm country="France" countrycode="FR" language="french" codec="MP3"
+https://listen.radioking.com/radio/3086/stream/9476
+#EXTINF:0,Epic Lounge - COFFEE BAR LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://stream.epic-lounge.com/coffee-bar-lounge?ref=radiobrowser
+#EXTINF:0,WKNC 88.1 HD1 country="United States" countrycode="US" language="american english,english" codec="MP3"
+https://streaming.live365.com/a45877
+#EXTINF:0,Radio Campus Bruxelles 92.1 country="Belgium" countrycode="BE" language="french" codec="AAC"
+http://164.15.252.129:8000/stream.aacplus
+#EXTINF:0,Relax FM Smooth Jazz country="Russia" countrycode="RU" language="russian" codec="MP3"
+https://pub0201.101.ru/stream/trust/mp3/128/31?
+#EXTINF:0,Radio Del Mar - Italia country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://stream3.xdevel.com/audio0s975522-197/stream/icecast.audio
+#EXTINF:0,Smooth 105.5 (RStream) country="Thailand" countrycode="TH" language="thai" codec="MP3"
+http://rstream.mcot.net:8000/fm1055
+#EXTINF:0,RadiAura country="United States" countrycode="US" language="english" codec="MP3"
+https://stream.radiaura.net/station-12a6e82e-a8f1-4cc6-8c37-80d73b0582e2
+#EXTINF:0,Controradio country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://s4.yesstreaming.net:17199/stream
+#EXTINF:0,JFSR - Jazz Funk Soul Radio country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+https://s2.radio.co/s22ae5a8a6/listen
+#EXTINF:0,Radio Boom Boom country="France" countrycode="FR" language="english" codec="MP3"
+https://listen.radioboomboom.com/listen/rbb/radio.mp3
+#EXTINF:0,WDR 3 HQ country="Germany" countrycode="DE" language="german" codec="MP3"
+http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
+#EXTINF:0,Podjazz Radio country="France" countrycode="FR" language="french" codec="MP3"
+https://radio.podjazz.net/listen/podjazz_radio/radio.mp3
+#EXTINF:0,24/7 Cafe Radio country="Romania" countrycode="RO" codec="MP3"
+http://ec6.yesstreaming.net:1550/stream
+#EXTINF:0,Radio1920 country="Germany" countrycode="DE" language="German" codec="MP3"
+http://stream.laut.fm/radio1920
+#EXTINF:0,Jazz Radio Only Women country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
+#EXTINF:0,Bartók Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
+#EXTINF:0,MAS QUE RADIO 90.1 (Aguascalientes) - 90.1 FM - XHPEFD-FM - Comunicación Integral para la Familia， A.C. - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://streaming.servicioswebmx.com:8014/stream
+#EXTINF:0,LUXURIAMUSIC country="United States" countrycode="US" language="english" codec="MP3"
+http://ice10.securenetsystems.net/LUXOMP3
+#EXTINF:0,- 1 A - Jazz von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+https://1a-jazz.radionetz.de/1a-jazz.mp3
+#EXTINF:0,WWOZ 90.7 New Orleans， LA country="United States" countrycode="US" language="english" codec="MP3"
+http://wwoz-sc.streamguys.com/wwoz-hi.mp3
+#EXTINF:0,Allzic Radio Jazz Lounge country="France" countrycode="FR" codec="MP3"
+https://allzic03.ice.infomaniak.ch/allzic03.mp3
+#EXTINF:0,Antena 1 Rio de Janeiro， RJ (ZYD 463， 103，7 MHz FM) country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+http://a1rj.streams.com.br:7801/sm
+#EXTINF:0,Soulmet Radio country="France" countrycode="FR" language="french" codec="MP3"
+http://91.121.59.45:10184/stream
+#EXTINF:0,Blue Lake Public Radio country="United Kingdom" countrycode="GB" codec="AAC"
+http://wblv.streamguys1.com:80/live
+#EXTINF:0,181.FM - Classical Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.181fm.com/181-classicaljazz_128k.mp3
+#EXTINF:0,WDCB 90.9 "Jazz & Blues" Chicago， IL country="United States" countrycode="US" codec="MP3"
+http://wdcb-ice.streamguys.org/wdcb128
+#EXTINF:0,EPIC CLASSICAL - Modern Classical country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-classical.com/modern-classical
+#EXTINF:0,Kancheeravam Radio country="India" countrycode="IN" language="malayalam" codec="MP3"
+https://radiosavre.com:8020/radio.mp3
+#EXTINF:0,SmoothLounge.com 64k aac+ country="United States" countrycode="US" codec="AAC+"
+https://smoothjazz.cdnstream1.com/2586_64.aac
+#EXTINF:0,1.FM - Bay Smooth Jazz Radio country="Switzerland" countrycode="CH" language="english" codec="MP3"
+http://strm112.1.fm/smoothjazz_mobile_mp3
+#EXTINF:0,RMC Marine country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://edge.radiomontecarlo.net/rmcweb010
+#EXTINF:0,WVBC-LP 96.9 The Voice of Bessemer City Schools country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.live365.com/a03195
+#EXTINF:0,Radio Mediterranea country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://stream.radiomediterranea.com:8160/lounge.mp3
+#EXTINF:0,5MBS 99.9FM country="Australia" countrycode="AU" language="english" codec="MP3"
+https://stream.sigile.net/5mbs-128-mp3
+#EXTINF:0,#1 Splash Jazz country="France" countrycode="FR" language="english,french" codec="MP3"
+https://ais-sa2.cdnstream1.com/2346_128.mp3
+#EXTINF:0,Crooner Radio Legends country="France" countrycode="FR" codec="MP3"
+http://croonerradio_legends.ice.infomaniak.ch/croonerradio-legends-midfi.mp3
+#EXTINF:0,Cool Jazz Florida country="United States" countrycode="US" language="english" codec="MP3"
+http://162.244.80.20:6948/
+#EXTINF:0,1FM Jazz country="Norway" countrycode="NO" codec="MP3"
+https://lyd.1fm.no/1fmjazz_mq?rp_source=1
+#EXTINF:0,Smart Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.glueckserver.de:8000/smartradio.mp3
+#EXTINF:0,KJAZZ 88.1 country="United States" countrycode="US" codec="MP3"
+https://streaming.live365.com/a49833
+#EXTINF:0,SWR 2  [MP3 256k] country="Germany" countrycode="DE" language="german" codec="MP3"
+https://liveradio.swr.de/sw282p3/swr2/
+#EXTINF:0,- 1 A - Entspannt von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+https://1a-entspannt.radionetz.de/1a-entspannt.mp3
+#EXTINF:0,Radio Campus BXL 92.1 [Ogg HQ] country="Belgium" countrycode="BE" codec="OGG"
+https://www.radiocampus.be/stream/stream_hi.ogg
+#EXTINF:0,SR P2 country="Sweden" countrycode="SE" codec="OGG"
+https://live1.sr.se/p2-flac
+#EXTINF:0,Ella Radio - Jazz Ballads country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-jazz-ballads/mp3-192/?ref=radio-browser
+#EXTINF:0,Radio Record Lo-Fi country="Russia" countrycode="RU" language="russian" codec="AAC"
+https://radiorecord.hostingradio.ru/lofi96.aacp
+#EXTINF:0,DWDM Eagle FM 95.5 country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+https://stream.radiojar.com/yus0r2bghd3vv
+#EXTINF:0,Radio Furgoncino country="Italy" countrycode="IT" language="english,italian,spanish" codec="MP3"
+https://stream.radiojar.com/sf65dpxy9vzuv
+#EXTINF:0,Rondiamusic country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+https://mars.streamerr.co:7094/stream
+#EXTINF:0,KCEA - 89.1FM Atherton， CA country="United States" countrycode="US" language="English" codec="MP3"
+http://streaming.rubinbroadcasting.com/kcea
+#EXTINF:0,Soul Rhythms Radio UK country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+https://a7.asurahosting.com:8230/radio.mp3
+#EXTINF:0,KTSU 90.9 "The Choice" Houston， TX country="United States" countrycode="US" language="English" codec="AAC+"
+http://ice6.securenetsystems.net/KTSUFM
+#EXTINF:0,Polushon country="Sweden" countrycode="SE" codec="MP3"
+https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream
+#EXTINF:0,Radio Caprice - Dark Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:9137/
+#EXTINF:0,GoA World country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://a11.asurahosting.com:8350/radio.mp3
+#EXTINF:0,Jazz Radio Ladies & Crooners country="France" countrycode="FR" language="french" codec="MP3"
+http://jazzladiescrooners.ice.infomaniak.ch/jazzladiescrooners-high.mp3
+#EXTINF:0,Jazz Crusader country="Spain" countrycode="ES" language="german" codec="MP3"
+https://jazzcrusader.stream.laut.fm/jazzcrusader
+#EXTINF:0,JAMM FM country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+http://stream.jammfm.nl:8221/
+#EXTINF:0,Cool Radio country="France" countrycode="FR" language="french" codec="MP3"
+https://listen.radioking.com/radio/530131/stream/588580
+#EXTINF:0,ZetaxWorld Radio country="Bolivia" countrycode="BO" language="espaňol" codec="MP3"
+https://radio.zetaxworld.xyz/stream.mp3
+#EXTINF:0,Media Radio Castellana country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://mrc.00gate.com/
+#EXTINF:0,ArtSound FM country="Australia" countrycode="AU" language="english" codec="MP3"
+https://stream.artsound.fm/mp3
+#EXTINF:0,ROMANTIC PIANO by Epic Piano country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-piano.com/romantic-piano?ref=radiobrowser
+#EXTINF:0,Radio Liban 96.2FM country="Lebanon" countrycode="LB" language="French" codec="MP3"
+https://media2.streambrothers.com:8202/stream
+#EXTINF:0,Jazz Radio Groove country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr08.ice.infomaniak.ch/jazz-wr08-128.mp3
+#EXTINF:0,RMC Nights Story country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://edge.radiomontecarlo.net/rmcweb012
+#EXTINF:0,Exclusively Amy Winehouse (Only Hits) country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/amywinehousehits/icecast.audio
+#EXTINF:0,Chordix Radio country="Greece" countrycode="GR" codec="MP3"
+https://icy.cloudrad.io/8c3be37b
+#EXTINF:0,DrGnu - Prog Rock Classics country="Germany" countrycode="DE" language="english" codec="MP3"
+http://streams.radiobob.de/progrock/mp3-192/mediaplayer/
+#EXTINF:0,Jazzradio.fr Jazz & Classique country="France" countrycode="FR" language="french" codec="MP3"
+https://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3
+#EXTINF:0,Nostalgie Jazz country="France" countrycode="FR" language="francaise" codec="AAC"
+https://stream.rcs.revma.com/5t0ewz43ehuvv
+#EXTINF:0,Радио Jazz country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://nashe1.hostingradio.ru/jazz-128.mp3
+#EXTINF:0,RADIO BOB - Blues [mp3 | 192 kbps] country="Germany" countrycode="DE" language="german" codec="MP3"
+https://streams.radiobob.de/blues/mp3-192/streams.radiobob.de/
+#EXTINF:0,RTBF-Musiq3 Jazz country="Belgium" countrycode="BE" language="french" codec="MP3"
+https://radios.rtbf.be/wr-m3-jazz-128.mp3
+#EXTINF:0,KLCBS New Age country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+https://streaming.klcbsofficial.com/listen/newage/klcbs-newage
+#EXTINF:0,ABC Jazz 20220701 country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8
+#EXTINF:0,VisiOnAir country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://live.s1.radiovisionair.net:8443/?ver=710800
+#EXTINF:0,Groovetime country="Luxembourg" countrycode="LU" codec="MP3"
+http://kotdt.com:8000/groovetime
+#EXTINF:0,open broadcast radio country="Switzerland" countrycode="CH" codec="MP3"
+http://stream.openbroadcast.ch/320.mp3
+#EXTINF:0,MixStream Radio - Boogie Woogie country="Netherlands" countrycode="NL" codec="MP3"
+https://radio.mixstream.nl/boogie.mp3
+#EXTINF:0,SOULPOWER-RADIO.COM country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+https://s2.radio.co/sb0964023c/listen
+#EXTINF:0,96.9 The Oasis country="United States" countrycode="US" language="american english" codec="MP3"
+http://192.211.51.158:5014/stream
+#EXTINF:0,Exclusively Frank Sinatra country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://2.mystreaming.net/er/franksinatra/icecast.audio
+#EXTINF:0,Smooth Jazz Florida country="United States" countrycode="US" codec="MP3"
+https://streaming.live365.com/a57422
+#EXTINF:0,Laut.fm - Easylounge country="Germany" countrycode="DE" codec="MP3"
+https://stream.laut.fm/easylounge
+#EXTINF:0,Breaking Bass Air country="Russia" countrycode="RU" language="russian" codec="MP3"
+https://aircast.breaking-bass.ru:8443/air
+#EXTINF:0,ICI Musique Calgary - 89.7 FM， Edmonton - 101.1 FM (CBCX-FM) country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006999/M-7AEDM0_EDM/master.m3u8
+#EXTINF:0,KJazz 88.1 HD2 The Bebop Channel country="United States" countrycode="US" language="english" codec="AAC+"
+https://streaming.live365.com/a45189_2
+#EXTINF:0,SecondRadio ZWEI country="Germany" countrycode="DE" language="German" codec="MP3"
+http://mirror.secondradio.de:7070/test?aggregator=FreieRadiosSachsen
+#EXTINF:0,Art Of Music country="Italy" countrycode="IT" language="english" codec="MP3"
+http://sr6.inmystream.info:8024/stream
+#EXTINF:0,Exclusively Duke Ellington country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://2.mystreaming.net/er/dukeellington/icecast.audio
+#EXTINF:0,Russian Lounge country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+https://muzdolet.com/radio.mp3
+#EXTINF:0,Radio Campus Clermont-Ferrand country="France" countrycode="FR" language="French" codec="MP3"
+https://live.radio-campus.org:8002/clermont-ferrand
+#EXTINF:0,City Jazz country="Austria" countrycode="AT" codec="MP3"
+https://stream.radiotechnikum.at/CITYJAZZ
+#EXTINF:0,Radio Club country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://streaming.cst98.com:8000/club.mp3
+#EXTINF:0,1.FM - Sax4Love country="Switzerland" countrycode="CH" language="english" codec="MP3"
+http://strm112.1.fm/sax4ever_mobile_mp3
+#EXTINF:0,Jazz Radio Stax and Motown country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
+#EXTINF:0,Just Jazz The Best Of Jazz country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/starboxjazz/icecast.audio
+#EXTINF:0,Jazz Afro country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-radio-afro.ice.infomaniak.ch/jazz-radio-afro.mp3
+#EXTINF:0,De Geluidsfabriek country="Belgium" countrycode="BE" codec="MP3"
+https://s5.radio.co/s4674a3b1c/listen
+#EXTINF:0,Smooth Jazz WNUA Chicago country="United States" countrycode="US" language="English" codec="MP3"
+https://vip2.fastcast4u.com/proxy/wnua?mp=/1
+#EXTINF:0,Equinoxe， La Radio Découverte country="Belgium" countrycode="BE" language="french" codec="MP3"
+https://stream.equinoxenamur.be/Equinoxe.mp3
+#EXTINF:0,Jazz Radio Soul Food by DJ Philgood country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr12.ice.infomaniak.ch/jazz-wr12-128.mp3
+#EXTINF:0,FSJ Radio - XRN Australia country="Australia" countrycode="AU" language="english" codec="AAC+"
+https://us01.xrn.com.au/listen/fsj/FsjSd
+#EXTINF:0,Radio Dismuke country="United States" countrycode="US" language="english" codec="MP3"
+http://74.208.71.58:8078/
+#EXTINF:0,PBS 106.7FM country="Australia" countrycode="AU" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/3PBS_FMAACHIGH.aac
+#EXTINF:0,UbuntuFM country="South Africa" countrycode="ZA" codec="MP3"
+https://streaming.coollective.nl:8443/UbuntuFM
+#EXTINF:0,Pūkas 2 country="Lithuania" countrycode="LT" language="lietuvių" codec="MP3"
+http://212.95.39.164:8074/stream
+#EXTINF:0,Radio Meano country="Italy" countrycode="IT" codec="MP3"
+https://stream.laut.fm/meteomeano
+#EXTINF:0,Costa Del Mar Smooth Jazz country="Spain" countrycode="ES" language="espanish,spanish" codec="MP3"
+https://radio4.cdm-radio.com:18024/stream-mp3-Smooth
+#EXTINF:0,Le Grigri country="France" countrycode="FR" language="french" codec="MP3"
+https://www.radioking.com/play/legrigri/273715
+#EXTINF:0,Querfunk Freies Radio Karlsruhe country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.querfunk.de/qfhi
+#EXTINF:0,hr2-kultur 128kb mp3 country="Germany" countrycode="DE" codec="MP3"
+https://dispatcher.rndfnk.com/hr/hr2/live/medium
+#EXTINF:0,Studio Uno Abruzzo country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://play.studiounoabruzzo.it/
+#EXTINF:0,103.7 The Oasis country="United States" countrycode="US" codec="MP3"
+https://ice42.securenetsystems.net/KOAZAM?playSessionID=EE67F132-DB59-0E2B-D5F260EC5335C908
+#EXTINF:0,One Jazz country="United Kingdom" countrycode="GB" codec="AAC+"
+https://streaming.broadcast.radio/onejazz
+#EXTINF:0,bringthenoise country="France" countrycode="FR" language="english,french" codec="AAC"
+https://radio.bringthenoi.se/listen/dj_nocide/default
+#EXTINF:0,SUN Jazz country="France" countrycode="FR" language="french" codec="MP3"
+https://diffusion.lafrap.fr/sun-jazz.mp3
+#EXTINF:0,Radio UdeC - Universidad de Concepción country="Chile" countrycode="CL" language="spanish" codec="MP3"
+https://audio.divalstream.com:7019/stream
+#EXTINF:0,1940sRadio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://uk3.internet-radio.com:8082/live
+#EXTINF:0,Avant-Garde Jazz/Free Improvisation - Radio Caprice codec="AAC+"
+http://79.111.119.111:8004/avantgardejazz
+#EXTINF:0,Exclusively Glenn Miller country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://2.mystreaming.net/er/glennmiller/icecast.audio
+#EXTINF:0,MuzicaDeVest country="Romania" countrycode="RO" language="română" codec="MP3"
+https://stream.zeno.fm/s4mhpucr5tzuv
+#EXTINF:0,RADIO STREAMING SEHATI country="Indonesia" countrycode="ID" language="bahasa indonesia" codec="AAC"
+https://c4.siar.us:8092/autodj
+#EXTINF:0,Radio Art - Bossa Nova country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air-tunein.radioart.com/fBosa_nova.mp3
+#EXTINF:0,WBGO Jazz 88.3 FM country="United States" countrycode="US" language="english" codec="MP3"
+https://ais-sa8.cdnstream1.com/3629_128.mp3
+#EXTINF:0,Qfm country="Spain" countrycode="ES" codec="MP3"
+http://51.255.235.165:5092/;
+#EXTINF:0,181.FM - Fusion Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.181fm.com/181-fusionjazz_128k.mp3
+#EXTINF:0,WaveMaster Radio country="Ivory Coast" countrycode="CI" language="english,french" codec="MP3"
+https://wavemaster.diskstation.me/listen/wavemaster_radio/radio.mp3
+#EXTINF:0,Vienna FM country="Belgium" countrycode="BE" language="english,french" codec="MP3"
+https://radio.ministry.fr/listen/vienna/radio.mp3
+#EXTINF:0,88.3 KCCK country="United States" countrycode="US" language="english" codec="MP3"
+http://stream.kcck.org/jazz883kcck
+#EXTINF:0,Radio Caprice - Cool Jazz country="Russia" countrycode="RU" language="russian" codec="AAC+"
+http://79.120.39.202:9085/;
+#EXTINF:0,Radio Swiss Jazz (AAC 192) country="Switzerland" countrycode="CH" codec="AAC"
+https://stream.srg-ssr.ch/srgssr/rsj/aac/192
+#EXTINF:0,Trove Radio Station country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+https://stream.zeno.fm/c4ghegiwnkcvv
+#EXTINF:0,Radio Six International country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://www.radiosix.com/radiosix.mp3
+#EXTINF:0,EBS Radio Jazz -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+https://azura.ebsmedia.ro/listen/jazz/jazz128.mp3?refresh=1779028391978
+#EXTINF:0,The Lounge Hour country="France" countrycode="FR" language="english,french" codec="AAC"
+https://listen2.streamaudio.co/stream/8056
+#EXTINF:0,Crooner Radio Dean Martin country="France" countrycode="FR" language="english" codec="MP3"
+http://croonerradio_deanmartin.ice.infomaniak.ch/croonerradio-deanmartin-midfi.mp3
+#EXTINF:0,Radio Radio Network Jazz country="Spain" countrycode="ES" codec="MP3"
+https://premium.streams.gr/sc/rrnjazz/stream
+#EXTINF:0,neverland country="Argentina" countrycode="AR" language="#spanish,español argentina,japanese,japones" codec="MP3"
+https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY
+#EXTINF:0,Amazing Radio UK country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://stream.amazingradio.com:8000/stream.mp3?ngsw-bypass
+#EXTINF:0,Radio Caprice - Dixieland country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/dixieland
+#EXTINF:0,EPIC CLASSICAL - Classical Romance country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-classical.com/classical-romance
+#EXTINF:0,Radio Art - Smooth Vocal country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fSmooth_vocal.mp3
+#EXTINF:0,KJazz 88.1 HD2 country="United States" countrycode="US" language="english" hls="1" codec="MP3"
+https://streaming.live365.com/a45189/playlist.m3u8
+#EXTINF:0,SWISS GROOVE country="Switzerland" countrycode="CH" codec="MP3"
+https://relay2.swissgroove.ch/;
+#EXTINF:0,Smooth Jazz 247 (new) country="United States" countrycode="US" codec="MP3"
+http://streaming.live365.com/b75154_128mp3
+#EXTINF:0,WGMC "Jazz 90.1" Rochester， NY country="United States" countrycode="US" codec="MP3"
+http://greece-media.monroe.edu/wgmc.mp3
+#EXTINF:0,Radio Melodija country="Latvia" countrycode="LV" language="russian" codec="AAC"
+https://live.relaxfm.lv/08
+#EXTINF:0,KLCC 89.7 Eugene， OR country="United States" countrycode="US" language="English" codec="MP3"
+http://tektite.streamguys1.com:5020/klcc.mp3
+#EXTINF:0,Klassik Radio - Friends@Home country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.klassikradio.de/friendshome/mp3-128/
+#EXTINF:0,Ella Radio - Smooth Jazz 24/7 country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-smooth-jazz-247/mp3-192/?ref=radio-browser
+#EXTINF:0,Jazz Swing Manouche Radio country="France" countrycode="FR" codec="MP3"
+http://stream.radiojar.com/6rxpyrnzsv5tv
+#EXTINF:0,Ella Radio - Smooth Lounge country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-smooth-lounge/mp3-192/?ref=radio-browser
+#EXTINF:0,Radio Caprice - Bossa Nova country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.14.76:8002/bossanova
+#EXTINF:0,egofm jazz country="Germany" countrycode="DE" language="German" codec="MP3"
+https://cast.egofm.de/egofmjazz.mp3?aw_0_1st.playerid=radioplayer.de&aw_0_1st.skey=1768450462&aw_0_req.gdpr=true
+#EXTINF:0,Top Tunes Radio 2 (MP3) country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+http://stream.zeno.fm/yxo8lp7kqoeuv
+#EXTINF:0,KUAF-HD3 Jazz Stream - Fayetteville， AR country="United States" countrycode="US" language="english" codec="MP3"
+https://war.streamguys1.com:7031/kuaf3
+#EXTINF:0,WLML-FM - Legends Radio 100.3 FM Lake Park， FL country="United States" countrycode="US" codec="AAC+"
+http://ice3.securenetsystems.net/WLML
+#EXTINF:0,WSNR.US country="The United States Minor Outlying Islands" countrycode="UM" codec="AAC+"
+https://www.stepnorthdigitalradio.com:6008/stream
+#EXTINF:0,1001 TRUMPET SONG country="Germany" countrycode="DE" language="English" codec="MP3"
+https://stream.laut.fm/1001-trumpet-song
+#EXTINF:0,Jazz 88 Minneapolis KBEM country="United States" countrycode="US" language="english" codec="AAC"
+https://kbem-live.streamguys1.com/kbem_aac
+#EXTINF:0,Pi ano FLAC+meta country="France" countrycode="FR" codec="OGG"
+http://stream.p-node.org/piano
+#EXTINF:0,WOUB-FM Jazz Stream country="United States" countrycode="US" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/ALLTHISJAZZ.mp3
+#EXTINF:0,Radio Deluxe Easy country="Germany" countrycode="DE" codec="MP3"
+https://audiostreams.deluxemusic.tv/easy/mp3-128/audiostreams.deluxemusic.tv/
+#EXTINF:0,thejazzgroove.org WEST country="United States" countrycode="US" language="English" codec="MP3"
+http://west-mp3-128.streamthejazzgroove.com/;stream.mp3
+#EXTINF:0,Tilos Rádió 32 kbit/sec country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+http://stream.tilos.hu/tilos_32.mp3
+#EXTINF:0,FUSIÓN 90.1 (Veracruz) - 90.1 FM - XHLL-FM - Grupo Pazos - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+https://sgaudio.centrocibernetico.com/fusion
+#EXTINF:0,RADCAP: DARK / DOOM / NOIR / FUNERAL / AMBIENT JAZZ country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8000/darkjazz
+#EXTINF:0,Ambiance FM country="Tunisia" countrycode="TN" language="arabic." codec="MP3"
+https://stream.zeno.fm/0rehsamc9xxtv
+#EXTINF:0,SomaFM Sonic Universe (256k MP3) country="United States" countrycode="US" codec="MP3"
+https://ice5.somafm.com/sonicuniverse-256-mp3
+#EXTINF:0,DS4U Radio country="United States" countrycode="US" language="english" codec="MP3"
+http://radio.ds4u.com:8000/ds4u
+#EXTINF:0,TuneIn Frank Sinatra Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/franksinatra/icecast.audio
+#EXTINF:0,Soul Connexion Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://stream.soulconnexionradio.com/1045
+#EXTINF:0,RADIO SOFA country="France" countrycode="FR" language="English, French" codec="MP3"
+https://radio.radio-sofa.com/listen/radio_sofa/radio.mp3
+#EXTINF:0,Радіо Накипіло / Radio Nakypilo country="Ukraine" countrycode="UA" codec="MP3"
+https://radiostream.nakypilo.ua/full
+#EXTINF:0,Funk the Planet country="United States" countrycode="US" codec="MP3"
+https://streaming.live365.com/a01484
+#EXTINF:0,Radio SRF 2 Kultur (AAC 192) country="Switzerland" countrycode="CH" language="german" codec="AAC"
+https://stream.srg-ssr.ch/srgssr/srf2/aac/192
+#EXTINF:0,myHolidaysEtc.com country="United States" countrycode="US" codec="MP3"
+https://ec4.yesstreaming.net/myHolidaysEtc1
+#EXTINF:0,Black Soul Rhythms Radio language="english" codec="MP3"
+http://s2.reliastream.com:8055/stream
+#EXTINF:0,Alternatif radio jakarta country="Indonesia" countrycode="ID" language="bahasa indonesia" codec="MP3"
+https://void.idserverhost.com/8016/stream
+#EXTINF:0,SomaFM Sonic Universe (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice2.somafm.com/sonicuniverse-128-aac
+#EXTINF:0,KBCU-FM 88.1 Bethel College - North Newton， KS country="United States" countrycode="US" language="English" codec="MP3"
+http://kbcu-live.bethelks.edu:8000/kbcu
+#EXTINF:0,Radio X country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://eu2.fastcast4u.com/proxy/radiox?mp=/1
+#EXTINF:0,ESDES Radio country="Madagascar" countrycode="MG" language="french" codec="MP3"
+https://esdesradio.netpro.tv/listen/esdes_radio/radio.mp3
+#EXTINF:0,Radyo Gökçeada country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+https://radyo.yayin.com.tr:6179/;
+#EXTINF:0,Great Southern FM - Albany - 100.9 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/6CRA.mp3
+#EXTINF:0,Special-Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://special-radio.stream.laut.fm/special-radio?t302=2026-03-24_22-09-25&uuid=bbf6c4db-2005-4024-9674-9ccb3a4d3d90
+#EXTINF:0,Haarlem105 country="Netherlands" countrycode="NL" language="dutch,english" codec="MP3"
+http://studio.haarlem105.nl:8000/haarlem105high.mp3
+#EXTINF:0,Hotmix Jazz country="France" countrycode="FR" codec="MP3"
+https://streaming.hotmixradio.com/hotmix-jazz-en-mp3?provider=radiobrowser
+#EXTINF:0,181.FM - Trance Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.181fm.com/181-trancejazz_128k.mp3
+#EXTINF:0,Crooner Radio Italiano country="France" countrycode="FR" language="english,italian" codec="MP3"
+http://croonerradio_italiano.ice.infomaniak.ch/croonerradio-italiano-midfi.mp3
+#EXTINF:0,New Morning Radio country="France" countrycode="FR" language="french" codec="MP3"
+http://listen.radioking.com/radio/605/stream/2195
+#EXTINF:0,Hotmix Piano Bar country="France" countrycode="FR" codec="MP3"
+https://streaming.hotmixradio.com/hotmix-piano-bar-en-mp3?provider=radiobrowser
+#EXTINF:0,181.FM - Christmas Smooth Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.181fm.com/181-xsmooth_128k.mp3
+#EXTINF:0,Naim Jazz country="United Kingdom" countrycode="GB" language="english" codec="OGG"
+http://mscp3.live-streams.nl:8340/jazz-flac.flac
+#EXTINF:0,laut.fm - Soft Lounge Cinema country="Germany" countrycode="DE" codec="MP3"
+https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?t302=2026-06-27_02-30-14&uuid=f7e06c62-b025-4b81-aabe-d618bd867484
+#EXTINF:0,SmoothJazz.com 128k mp3 country="United States" countrycode="US" language="english" codec="MP3"
+https://smoothjazz.cdnstream1.com/2585_128.mp3
+#EXTINF:0,MEGATON CAFE RADIO country="United States" countrycode="US" language="english" codec="MP3"
+http://us2.internet-radio.com:8443/stream
+#EXTINF:0,Epic Lounge - JAZZHOP country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://stream.epic-lounge.com/jazzhop-lounge?ref=radiobrowser
+#EXTINF:0,XRaydio 2 – Your Vintage Jukebox country="Bulgaria" countrycode="BG" codec="AAC"
+https://xraydio.ddns.net/jukebox
+#EXTINF:0,asmaaxx/ʙʏ _MX2 country="Saudi Arabia" countrycode="SA" language="arabic" codec="MP3"
+https://stream.zeno.fm/nkukhjz4vgtuv
+#EXTINF:0,Easy Kenny G country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://nl4.mystreaming.net/uber/easykennyg/icecast.audio
+#EXTINF:0,KXSF country="United States" countrycode="US" language="English" codec="MP3"
+http://stream.kxsf.fm:8000/kxsf
+#EXTINF:0,Skyline Jazz country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://rblive.it:8030/radio.mp3
+#EXTINF:0,PerfectMoods – 24/7 Quality Lounge country="Netherlands" countrycode="NL" language="english" codec="MP3"
+https://www.radioking.com/play/perfectmoods/104227
+#EXTINF:0,CBC Music Mountain (Calgary， CBR-FM， 102.1 FM， formerly CBC Radio 2) country="Canada" countrycode="CA" language="english" hls="1" codec="AAC"
+https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8
+#EXTINF:0,Peaceful Christmas from Family Life country="United States" countrycode="US" language="english" codec="AAC+"
+https://streaming.live365.com/a51517_2
+#EXTINF:0,Radio Recital country="United States" countrycode="US" language="English, Spanish" codec="AAC+"
+https://stream20.usastreams.com/8116/stream
+#EXTINF:0,Raincoast Jazz country="Mexico" countrycode="MX" codec="MP3"
+https://a13.asurahosting.com/listen/raincoast_jazz/radio.mp3
+#EXTINF:0,Lounge King country="Mexico" countrycode="MX" codec="MP3"
+https://cento02.mipanelradio.com/proxy/loungeki?mp=/stream
+#EXTINF:0,Radio Studio 104 country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://onair7.xdevel.com/proxy/xautocloud_v8ss_1328?mp=/;1/
+#EXTINF:0,Jazz Loft Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+http://jazzloft.stream.laut.fm/jazzloft?pl=m3u&t302=2026-01-15_01-34-40&uuid=38484587-8cd4-41c1-9aa5-001aa60b2da5
+#EXTINF:0,Crooner Radio Love (Romantique) country="France" countrycode="FR" language="english" codec="MP3"
+http://croonerradio_love.ice.infomaniak.ch/croonerradio-love-midfi.mp3
+#EXTINF:0,Bugle Call country="Germany" countrycode="DE" codec="MP3"
+https://buglecallradio.stream.laut.fm/buglecallradio
+#EXTINF:0,France Musique | La Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://direct.francemusique.fr/live/francemusiquelajazz-hifi.mp3
+#EXTINF:0,Radio Free Americana [64kbps AAC+] country="United States" countrycode="US" language="english" codec="MP3"
+http://janus.cdnstream.com:5140/live
+#EXTINF:0,Radio Neptune country="France" countrycode="FR" language="french" codec="MP3"
+http://icecast.infini.fr:8000/neptune
+#EXTINF:0,Smooth Jazz Classics by Cloud Jazz country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://stream.zeno.fm/w3phtkukfg8uv
+#EXTINF:0,EPIC CLASSICAL - Classical Restaurant Music country="Germany" countrycode="DE" language="british english,deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-classical.com/classical-restaurant-music
+#EXTINF:0,The Source FM country="United Kingdom" countrycode="GB" language="Cornish, English" codec="MP3"
+http://live.canstream.co.uk:8000/sourcefm.mp3
+#EXTINF:0,Just Jazz Benny Goodman country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrbennygoodman/icecast.audio
+#EXTINF:0,Radio La tremenda country="Peru" countrycode="PE" language="spanish" codec="AAC"
+https://radio.latremenda.pe/X7K9F2M4P8Q1W3R5T6Y
+#EXTINF:0,Classical Jazz Radio country="United States" countrycode="US" codec="MP3"
+https://ec1.yesstreaming.net:2905/stream
+#EXTINF:0,1 4 1 Jazz country="Germany" countrycode="DE" language="English, German" codec="MP3"
+http://1-4-1.stream.laut.fm/1-4-1?t302=2026-01-15_04-45-03&uuid=ae0b10c7-c350-4a75-b773-dd1578dcdc7a
+#EXTINF:0,Rana Sundi country="Ireland" countrycode="IE" codec="MP3"
+https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/1189115bf_AmordeAltavoz1.mp3
+#EXTINF:0,The Great American Songbook country="Netherlands" countrycode="NL" codec="MP3"
+http://tgas.dyndns.org:8001/;
+#EXTINF:0,Balearic FM country="United States" countrycode="US" language="english" codec="MP3"
+https://radio.balearic-fm.com:8000/radio.mp3
+#EXTINF:0,Jazz Radio Zen Attitude country="France" countrycode="FR" language="french" codec="MP3"
+http://zen-attitude.ice.infomaniak.ch/zen-attitude.mp3
+#EXTINF:0,swingsalon country="Germany" countrycode="DE" language="german" codec="MP3"
+http://swingsalon.stream.laut.fm/swingsalon?pl=m3u&t302=2026-01-15_07-13-27&uuid=4756eec4-5345-4c26-b95e-d8acd31691f9
+#EXTINF:0,Jazz Radio New Orleans country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr03.ice.infomaniak.ch/jazz-wr03-128.mp3
+#EXTINF:0,Kıyı Caz country="Turkey" countrycode="TR" codec="MP3"
+https://caz.radioca.st/stream
+#EXTINF:0,SomaFM Secret Agent (32k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice6.somafm.com/secretagent-32-aac
+#EXTINF:0,Ella Radio - Blues Rock country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-blues-rock/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Saxophon Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-saxophon-jazz/mp3-192/%20?ref=radio-browser
+#EXTINF:0,Ella Radio - Cocktail Jazz country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-cocktail-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,MAGICBLUE Radio 1 country="Germany" countrycode="DE" language="english,german" codec="MP3"
+http://stream.laut.fm/magicblue
+#EXTINF:0,Bintan Radio (96.5 FM) country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+http://202.43.230.4:8000/live
+#EXTINF:0,Ella Radio - Afro Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-afro-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Lübeck FM country="Germany" countrycode="DE" language="German" codec="MP3"
+http://radio.oksh.de:8000/luebeckfm.mp3
+#EXTINF:0,Joy FM Istanbul country="Turkey" countrycode="TR" codec="AAC+"
+http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
+#EXTINF:0,WKAR Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://mozart.wkar.msu.edu/wkar-jazz
+#EXTINF:0,ByteFM | HH-UKW country="Germany" countrycode="DE" language="german" codec="MP3"
+http://bytefm-hamburg.cast.addradio.de/bytefm/hamburg/mp3/mid
+#EXTINF:0,Радио JAZZ 89.1 256kbps country="Russia" countrycode="RU" language="russian" codec="MP3"
+https://nashe1.hostingradio.ru/jazz-256
+#EXTINF:0,Radio Mælkebøtten country="Denmark" countrycode="DK" codec="MP3"
+http://live2.rcast.net:8722/;stream
+#EXTINF:0,Couleurs JAZZ country="France" countrycode="FR" codec="MP3"
+https://www.radioking.com/play/couleurs-jazz/216016
+#EXTINF:0,Klassik Radio - Dinner Jazz (AAC) country="Germany" countrycode="DE" language="German" codec="AAC"
+http://stream.klassikradio.de/dinnerjazz/aac-64
+#EXTINF:0,Slack Radio country="United States" countrycode="US" codec="AAC"
+https://s4.radio.co/s62c60f538/listen
+#EXTINF:0,90.5 WICN Public Radio - Jazz+ for New England country="United States" countrycode="US" language="english" codec="MP3"
+https://wicn-ice.streamguys1.com/live-mp3
+#EXTINF:0,FirstRadio country="Germany" countrycode="DE" language="German" codec="MP3"
+http://mirror.secondradio.de:7070/dab-sr?ref=emil.marche@rundfunkkombinat.de
+#EXTINF:0,chocolate-radio.com country="United Kingdom" countrycode="GB" language="English" codec="AAC"
+https://stream.radio.co/sa7336b687/listen
+#EXTINF:0,KRVS country="United States" countrycode="US" language="English, French" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/KRVSFMAAC.aac
+#EXTINF:0,RetroStrange Radio2 country="United States" countrycode="US" language="english" codec="MP3"
+https://icecast.retrostrange.com:8443/retrostrange-radio2-mp3
+#EXTINF:0,Laut.FM Chillharmonie country="Germany" countrycode="DE" language="german" codec="MP3"
+https://chillharmonie.stream.laut.fm/chillharmonie
+#EXTINF:0,Big Blue Swing 32k country="United States" countrycode="US" language="english" codec="MP3"
+http://radio.bigblueswing.com:8004/;32bit.mp3
+#EXTINF:0,RADIO BOB - Blues [aac | 64 kbps] country="Germany" countrycode="DE" language="German" codec="AAC"
+https://streams.radiobob.de/blues/aac-64/streams.radiobob.de/
+#EXTINF:0,Radio Narcan country="Germany" countrycode="DE" language="deutch,english,italian" codec="MP3"
+https://stream.laut.fm/radionarcan
+#EXTINF:0,laut.fm DJR country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.laut.fm/djr
+#EXTINF:0,GeminiDX country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://s4.radio.co/s5907ff6bd/listen
+#EXTINF:0,The Wave 105.9 FM country="United States" countrycode="US" codec="AAC+"
+https://pacificmedia.cdnstream1.com/2781_64.aac
+#EXTINF:0,Ella Radio - Bossa country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-bossa/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Love Smooth Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-love-smooth-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Smooth Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-smooth-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Radio Rosak country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+https://radiorosak.radioca.st/stream
+#EXTINF:0,Newgrounds Radio country="United States" countrycode="US" codec="MP3"
+https://stream.newgroundsradio.com/radio.mp3
+#EXTINF:0,Radio Monte Carlo - Bossa Nova country="Russia" countrycode="RU" codec="AAC+"
+https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=1645969315
+#EXTINF:0,MC2 country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://stream.rcs.revma.com/fxp289cp81uvv.xspf
+#EXTINF:0,Street Sounds Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+https://streaming.broadcastradio.com:10525/streetsd
+#EXTINF:0,Radio.Sydney (MP3 320k) country="Australia" countrycode="AU" language="english" codec="MP3"
+http://cast3.asurahosting.com/proxy/radiosyd/stream
+#EXTINF:0,IMAGO.FM country="Moldova" countrycode="MD" codec="MP3"
+https://radio.imago.fm:8007/_a
+#EXTINF:0,RADIOSATELLITE country="France" countrycode="FR" codec="MP3"
+http://manager10.streamradio.fr:1770/stream
+#EXTINF:0,Auralis Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+https://auralis-radio.com/radio.mp3
+#EXTINF:0,CBC Music Atlantic (Halifax) MP3 Stream country="Canada" countrycode="CA" language="english" codec="MP3"
+https://26283.live.streamtheworld.com/CBH_CBC_SC
+#EXTINF:0,BE 99.7 country="Dominican Republic" countrycode="DO" language="english,spanish" codec="MP3"
+https://stream1.rcast.net/61186
+#EXTINF:0,LoungeRadio (MRG.fm) country="United States" countrycode="US" language="English" codec="MP3"
+http://listen.mrg.fm:8060/stream
+#EXTINF:0,Radio ERRE18 country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://player.erre18.com:8010/radioerre18.mp3
+#EXTINF:0,Monkey Radio Archive country="United States" countrycode="US" codec="MP3"
+https://streaming.live365.com/a52904
+#EXTINF:0,KMHD Adaptive AAC country="United States" countrycode="US" language="english" hls="1" codec="AAC"
+https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8
+#EXTINF:0,Radio Seagull country="Netherlands" countrycode="NL" language="english" codec="MP3"
+http://stream.radioseagull.net:8000/seagull
+#EXTINF:0,SomaFM Sonic Universe (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+https://ice5.somafm.com/sonicuniverse-128-mp3
+#EXTINF:0,Exclusively John Coltrane country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+http://streaming.exclusive.radio/er/johncoltrane/icecast.audio
+#EXTINF:0,RTS Espace 2 country="Switzerland" countrycode="CH" language="french" codec="MP3"
+http://stream.srg-ssr.ch/srgssr/espace-2/mp3/128
+#EXTINF:0,KUPS 90.1 FM TACOMA WA country="United States" countrycode="US" language="english" codec="MP3"
+http://nap.casthost.net:8244/stream
+#EXTINF:0,CBC Music Pacific (Vancouver) MP3 Stream country="Canada" countrycode="CA" language="english" codec="MP3"
+https://26283.live.streamtheworld.com/CBUFM_CBC_SC
+#EXTINF:0,Exclusively Herbie Hancock country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://2.mystreaming.net/er/herbiehancock/icecast.audio
+#EXTINF:0,Exclusively Louis Armstrong country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://nl4.mystreaming.net/er/louisarmstrong/icecast.audio
+#EXTINF:0,Salsa Latina country="Colombia" countrycode="CO" codec="AAC"
+https://play10.tikast.com/proxy/zsalsalatina?mp=/stream
+#EXTINF:0,Radios 100FM - 100% Jazz country="Israel" countrycode="IL" codec="AAC+"
+https://gb25.streamgates.net/radios-audio/100Jazz/icecast.audio
+#EXTINF:0,Ona 92 FM country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+https://ona92fm.es/radio
+#EXTINF:0,Rockin' Rhythm & Blues Radio country="United States" countrycode="US" language="english" codec="MP3"
+http://s6.voscast.com:11632/live
+#EXTINF:0,Radio Ala country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://cast.radioala.it:8443/stream?type=.mp3
+#EXTINF:0,Discothèque Fantastique Radio country="France" countrycode="FR" language="english" codec="MP3"
+https://radio.discothequefantastique.org/listen/discotheque_fantastique_radio/radio.mp3
+#EXTINF:0,Jam Town country="United States" countrycode="US" language="English" codec="MP3"
+https://65.109.88.81:8160/radio.mp3
+#EXTINF:0,KCSM 91.1  "Jazz 91" San Mateo， CA (AAC+) country="United States" countrycode="US" language="English" codec="AAC+"
+http://ice5.securenetsystems.net/KCSM
+#EXTINF:0,The Indie Beat Radio - Bonkwave Channel country="United States" countrycode="US" language="english,french,german,spani" codec="MP3"
+https://azura.theindiebeat.fm/listen/not_what_i_call_radio_bonk_wave/radio.mp3
+#EXTINF:0,FIP autour du groove country="France" countrycode="FR" language="french" codec="MP3"
+http://direct.fipradio.fr/live/fip-webradio3.mp3
+#EXTINF:0,Höganäs Närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+https://deb.patrikmalmgrenrask.se:10443/
+#EXTINF:0,Music For Everyone country="United States" countrycode="US" language="english" codec="MP3"
+https://listen.radioking.com/radio/595921/stream/656902
+#EXTINF:0,Radio Studio B country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+http://radio.studiob.rs:8004/
+#EXTINF:0,laut.fm Freakout country="Germany" countrycode="DE" language="German" codec="MP3"
+http://freakout.stream.laut.fm/freakout?pl=m3u&t302=2026-01-15_05-29-08&uuid=5484ab91-3cf0-4c83-a17f-c76425aa369d
+#EXTINF:0,Laut.FM Befreite-Musik country="Germany" countrycode="DE" language="german" codec="MP3"
+http://befreite-musik.stream.laut.fm/befreite-musik?t302=2026-08-31_18-34-55&uuid=7f9be8e7-985f-4083-a8e8-aa908f9f4ea9
+#EXTINF:0,KJazz 88.1 KKJZ country="United States" countrycode="US" language="english" hls="1" codec="MP3"
+https://streaming.live365.com/a49833/playlist.m3u8
+#EXTINF:0,KUVO Denver， CO (AAC， 128) country="United States" countrycode="US" language="english" codec="AAC+"
+http://kuvo-ice.streamguys.org/kuvo-aac-128
+#EXTINF:0,Radio Canada Ici Musique (Saguenay-Lac-Saint-Jean) Saguenay， QC country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006988/M-7QSAG0_SAG/master.m3u8
+#EXTINF:0,WHRW Binghamton 90.5 FM country="United States" countrycode="US" language="chinese,english,korean,spanish" codec="MP3"
+http://stream.whrwfm.org/new
+#EXTINF:0,Radio ZetZet country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+http://173.249.25.121:8000/
+#EXTINF:0,Music Corner country="Greece" countrycode="GR" language="greek" codec="MP3"
+https://stream1.468.gr/8010/stream
+#EXTINF:0,Radio Canada Ici Musique (Manitoba) Winnipeg， MB country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006998/M-7MWIN0_WIN/master.m3u8
+#EXTINF:0,Just Music Radio country="North Macedonia" countrycode="MK" language="english,macedonian" codec="MP3"
+https://radiostream.neotel.mk/justmusicradio
+#EXTINF:0,Radio Caprice - Erotic country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8000/erotic
+#EXTINF:0,iLive Radio.com - Toronto， ON country="Canada" countrycode="CA" language="english" codec="MP3"
+http://streaming.radio.co/s735df8c1c/listen
+#EXTINF:0,Radio Caprice - Hammond Organ country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:9079/
+#EXTINF:0,KCME-HD2 country="United States" countrycode="US" language="english" codec="MP3"
+http://ice9.securenetsystems.net/JAZZ9352
+#EXTINF:0,Exclusively Lana Del Rey country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/lanadelrey/icecast.audio
+#EXTINF:0,Smooth Jazz Mix New York language="english" codec="MP3"
+http://hestia2.cdnstream.com/1078_128?cb=696226.mp3%20streamtype=%22mp3%22
+#EXTINF:0,Crooner Radio Gentlemen Drivers country="France" countrycode="FR" language="english" codec="MP3"
+http://croonerradio_gentlemendrivers.ice.infomaniak.ch/croonerradio-gentlemendrivers-midfi.mp3
+#EXTINF:0,Crooner Radio Barbra Streisand country="France" countrycode="FR" language="English" codec="MP3"
+http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
+#EXTINF:0,Exclusively Amy Winehouse country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/amywinehouse/icecast.audio
+#EXTINF:0,181.FM - Acid Jazz country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.181fm.com/181-acidjazz_128k.mp3
+#EXTINF:0,DABClassic Radio country="Spain" countrycode="ES" hls="1" codec="AAC"
+https://studio.dabclassic.com/hls/dabclassic/live.m3u8
+#EXTINF:0,Starpoint Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+https://stream2.hippynet.co.uk:8084/stream.mp3
+#EXTINF:0,Hostal Azul Radio country="Cuba" countrycode="CU" language="english,francés,italian,spanish" codec="MP3"
+https://stream.zeno.fm/b4m2tic2ibbtv
+#EXTINF:0,Just Jazz Al Jarreau country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjraljarreau/icecast.audio
+#EXTINF:0,Cambridge Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://stream.cambridge105.co.uk:443/105-128s-mp3
+#EXTINF:0,Babe Radio country="United States" countrycode="US" language="Tagalog, English" codec="MP3"
+http://usa14.fastcast4u.com:5252/;
+#EXTINF:0,Radio Bar Sardine country="France" countrycode="FR" language="french" codec="MP3"
+https://listen.radioking.com/radio/552908/stream/612230
+#EXTINF:0,Alicia radio country="Mexico" countrycode="MX" language="español - latinoamerica,español internacional,español mexico" codec="MP3"
+http://giss.tv:8001/alicia_radio.mp3
+#EXTINF:0,Radio Canada Ici Musique  - Québec City， QC country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006650/M-7QQUE0_QUE/master.m3u8
+#EXTINF:0,A Radio Banja Luka country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC"
+https://aradiostream.atvbl.com/live
+#EXTINF:0,Conecta FM - Marília country="Brazil" countrycode="BR" language="brazilian portuguese" codec="AAC+"
+https://paineldj.com.br:20184/stream
+#EXTINF:0,2unes Wave Jazz country="United States" countrycode="US" codec="MP3"
+http://login.webinternetradio.com:1320/stream
+#EXTINF:0,Radio Zones 93，8 FM country="France" countrycode="FR" language="French" codec="MP3"
+http://radiozones.dyndns.org:8000/radiozones
+#EXTINF:0,Jazz Radio Reprises country="France" countrycode="FR" language="french" codec="MP3"
+http://reprises.ice.infomaniak.ch/reprises-high.mp3
+#EXTINF:0,RTFM.fm country="Russia" countrycode="RU" language="english,german,russian" codec="AAC"
+https://stream.rtfm.fm/aac256
+#EXTINF:0,Radio Caprice - Piano Jazz / Stride / Ragtime country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.119.111:8002/pianojazz
+#EXTINF:0,Radio Caprice - Free Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.14.76:8002/freejazz
+#EXTINF:0,Abaco Libros y Café Radio country="Colombia" countrycode="CO" language="english,spanish" codec="AAC+"
+http://radio30.virtualtronics.com:8638/;
+#EXTINF:0,Hawaii Public Radio HPR-1 (KHPR) country="United States" countrycode="US" language="english" codec="MP3"
+http://khpr-ice.streamguys1.com/khpr2
+#EXTINF:0,BGMVibes country="United States" countrycode="US" language="English" codec="MP3"
+https://radio.sutekihost.com/listen/bgmvibes/radio.mp3
+#EXTINF:0,Radio Nova Instrumental country="Brazil" countrycode="BR" language="portguese" codec="MP3"
+https://streaming.radioempresabrasil.com.br/proxy/novainstrumental/stream
+#EXTINF:0,Jazz FM Spain country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://ns1.estaciondigital.es/listen/jazzfmspain/live
+#EXTINF:0,Amazing Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://amazingradio.stream.laut.fm/amazingradio?t302=2023-11-01_18-04-38&uuid=9dc21e5d-5102-400a-b0a3-acf860947777
+#EXTINF:0,International Rare Groove country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+https://s131.radiolize.com/radio/8110/radio.mp3
+#EXTINF:0,大嶼山廣播電台 RADIO LANTAU country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+https://radio.dripfeed.net/listen/radiolantau/radio.mp3
+#EXTINF:0,das Landradio country="Germany" countrycode="DE" codec="MP3"
+http://streamingv2.shoutcast.com/DasLandradio
+#EXTINF:0,Mountain Town FM country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.live365.com/a74617
+#EXTINF:0,KNKX country="United States" countrycode="US" language="english" codec="MP3"
+https://knkx-live-a.edge.audiocdn.com/6284_128k
+#EXTINF:0,Radio Art - Mellow Smooth Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fMellow_smooth_jazz.mp3
+#EXTINF:0,Gentle Praise from Family Life country="United States" countrycode="US" language="english" codec="AAC+"
+https://streaming.live365.com/a59845_2
+#EXTINF:0,CBC Radio 1 Calgary (CBR - 1010 AM， 99.1 FM) country="Canada" countrycode="CA" language="english" hls="1" codec="AAC"
+https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8
+#EXTINF:0,Distorsion FM FLAC country="Chile" countrycode="CL" language="english" codec="OGG"
+https://radioemisoras.cl/distorsion.flac
+#EXTINF:0,Program 3 (Trójka) language="polish" codec="MP3"
+http://mp3.polskieradio.pl:8904/;.mp3
+#EXTINF:0,0nlineradio country="Germany" countrycode="DE" language="English, German" codec="MP3"
+https://stream.0nlineradio.com/jazz?ref=radiobrowser
+#EXTINF:0,Radio Art - Sinatra Style country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fSinatra_style.mp3
+#EXTINF:0,WVIA 89.9 Scranton， PA country="United States" countrycode="US" language="English" codec="MP3"
+http://15723.live.streamtheworld.com/WVIAFM_SC
+#EXTINF:0,Javier & Amis – Radio country="Netherlands" countrycode="NL" language="english,spanish" codec="MP3"
+https://a1.my-control-panel.com/listen/javier__amis_radio/radio.mp3
+#EXTINF:0,98.7 DZFE The Master's Touch country="Philippines" countrycode="PH" language="english" codec="MP3"
+http://sg-icecast.eradioportal.com:8000/febc_dzfe
+#EXTINF:0,goLOUNGE country="Romania" countrycode="RO" codec="MP3"
+http://fr1.streamhosting.ch/lounge128.mp3
+#EXTINF:0,Laut.FM The Jazz of Wiesbaden country="Germany" countrycode="DE" language="German" codec="MP3"
+http://stream.laut.fm/thejazzofwiesbaden
+#EXTINF:0,Jazz Radio Christmas Jazz language="french" codec="MP3"
+http://jzr-events-01.ice.infomaniak.ch/jzr-events-01.mp3
+#EXTINF:0,SalsaViva country="United States" countrycode="US" codec="MP3"
+https://streaming.live365.com/a37497?_=1778197802894
+#EXTINF:0,WREK 91.1 Atlanta， GA country="United States" countrycode="US" language="english" codec="MP3"
+http://streaming.wrek.org:8000/main/128kb.mp3
+#EXTINF:0,Jagakarsa Smooth Jazz country="Indonesia" countrycode="ID" codec="MP3"
+https://stream-285.surfernetwork.com/5g0h3pgds8quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZzBoM3BnZHM4cXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJVa0s0X0dyRlFybUpzNnRKX3BOV3dBIiwiaWF0IjoxNzg0MjE0OTUzLCJleHAiOjE3ODQyMTUwMTN9.m1W_9nSS2-nJAaY5lYy7ADtQA6jIn6lXPMN6YWrBi04
+#EXTINF:0,Radio campus bordeaux country="France" countrycode="FR" language="french" codec="MP3"
+https://live.radio-campus.org:8002/campus-bordeaux
+#EXTINF:0,Ibiza - Smooth Jazz country="Spain" countrycode="ES" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18033/stream-128kmp3-IbizaSmooth
+#EXTINF:0,Portobello Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://uk1.internet-radio.com/proxy/portobelloradio?mp=/stream
+#EXTINF:0,Radio Nightingale - Dieselpunk country="United States" countrycode="US" language="english" codec="MP3"
+http://streams.radioriel.org:8040/stream
+#EXTINF:0,__SOLOPIANO__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://solopiano-high.rautemusik.fm/?ref=radiobrowser
+#EXTINF:0,Radio Art - Cool Jazz codec="MP3"
+http://live.radioart.com/fCool_jazz.mp3
+#EXTINF:0,AAAudio country="Luxembourg" countrycode="LU" language="english" codec="MP3"
+https://rocket.streamradio.fr:8008/
+#EXTINF:0,Fun Radio  Chill country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+https://stream.funradio.sk:8000/chill128.mp3
+#EXTINF:0,Garmonia Mira country="Ukraine" countrycode="UA" codec="MP3"
+https://garmonia-stream.fakel.com.ua/1
+#EXTINF:0,Above The Clouds Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://radio.abovethecloudsradio.com/listen/above_the_clouds_radio/radio.mp3
+#EXTINF:0,Best Net Radio - Coffee House country="United States" countrycode="US" language="english" codec="MP3"
+http://bigrradio.cdnstream1.com/5156_128?listenerid=43889c39c8ecf4f87725056b0d737597&cb=178685.mp3
+#EXTINF:0,Ella Radio - Paris Café country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-paris-cafe/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Soul country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-soul/mp3-192?ref=radio-browser
+#EXTINF:0,WKHR country="United States" countrycode="US" language="English" codec="AAC+"
+http://ice64.securenetsystems.net/WKHR
+#EXTINF:0,Radio Art - Latin Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fLatin_jazz.mp3
+#EXTINF:0,Радио Культура / Radio Kultura country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
+#EXTINF:0,Radio Art - Current Jazz codec="MP3"
+http://live.radioart.com/fCurrent_jazz.mp3
+#EXTINF:0,Suite Jazz Radio country="Canada" countrycode="CA" language="english" codec="MP3"
+https://jenny.torontocast.com:2000/stream/suitejazzradio
+#EXTINF:0,Smooth Jazz CD 101.9 [128kbps MP3](Non-restricted) country="United States" countrycode="US" language="english" codec="MP3"
+http://vip2.fastcast4u.com/proxy/sjcd109?mp=/1
+#EXTINF:0,Concertzender Jazznotjazz country="Netherlands" countrycode="NL" language="dutch,english" codec="MP3"
+http://streams.greenhost.nl:8080/jazznotjazz
+#EXTINF:0,SmoothJazz.com (32k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+https://smoothjazz.cdnstream1.com/2585_32.mp3
+#EXTINF:0,WEAA 88.9 Morgan State University - Baltimore， MD country="United States" countrycode="US" language="english" codec="MP3"
+http://amber.streamguys.com:4020/live
+#EXTINF:0,KMHD 192k mp3 country="United States" countrycode="US" language="english" codec="MP3"
+https://api.spreaker.com/v2/episodes/57033473/play.mp3
+#EXTINF:0,Radio Caprice - Chamber Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/chamberjazz
+#EXTINF:0,Radio Caprice - Smooth Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/smoothjazz
+#EXTINF:0,Radio Caprice - Guitar Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.77.11:8002/guitarjazz
+#EXTINF:0,Capital Public Radio Music (KXPR， KXSR， KXJS) country="United States" countrycode="US" language="English" codec="MP3"
+http://18433.live.streamtheworld.com:3690/KXPR_SC
+#EXTINF:0,Smooth Groove Radio - The Vibe country="United States" countrycode="US" language="english" codec="MP3"
+https://usa17.fastcast4u.com/proxy/smoothgr?mp=/1
+#EXTINF:0,Late Night Jazz country="United Kingdom" countrycode="GB" language="british english" codec="MP3"
+https://radio.hearme.fm:8710/stream
+#EXTINF:0,thegreatiamb Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://stream.zeno.fm/0ntnamyl4q7uv
+#EXTINF:0,Food and Lounge country="Netherlands" countrycode="NL" language="english" codec="MP3"
+https://stream.laut.fm/food-and-lounge
+#EXTINF:0,Sonic Stream country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://2319.cloudrad.io/;audio.mp3
+#EXTINF:0,WGMC "Swing & Blues" Stream - Rochester， NY country="United States" countrycode="US" language="english" codec="MP3"
+http://greece-media.monroe.edu/wgmc3.mp3
+#EXTINF:0,Rádio MEC AM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8
+#EXTINF:0,Radio 4910 country="Belgium" countrycode="BE" language="french" codec="MP3"
+https://radio7.pro-fhi.net:19073/stream.mp3
+#EXTINF:0,Klassik Radio - Till Brönner country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.klassikradio.de/tillbroenner/mp3-128/
+#EXTINF:0,Indy Dancers country="United States" countrycode="US" codec="MP3"
+https://play.radioking.io/indy-dancers-dancecast/345331
+#EXTINF:0,GBH 89.7 country="United States" countrycode="US" language="english" codec="AAC"
+https://wgbh-live.streamguys1.com/wgbh-noads
+#EXTINF:0,Lounge.FM Kanal 2 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+https://s35.derstream.net/ukwwien.mp3
+#EXTINF:0,Solar Radio 256 country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://listen-msmn.sharp-stream.com/solarhigh.mp3
+#EXTINF:0,JazzWorks 90.5 WESA-HD2 country="United States" countrycode="US" language="English" codec="MP3"
+https://ais-sa3.cdnstream1.com/2558_128.mp3
+#EXTINF:0,Rise Radio 365 country="United States" countrycode="US" language="american english" codec="MP3"
+https://streaming.live365.com/a87815
+#EXTINF:0,Smooth Gulf Coast Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://serv2657.doscast.com/listen/smooth_gulfcoast_radio/radio.mp3
+#EXTINF:0,Klassikradio  Easy Relax country="Germany" countrycode="DE" codec="MP3"
+https://stream.klassikradio.de/relax/mp3-192/surfmusik
+#EXTINF:0,RTBF Jam. country="Belgium" countrycode="BE" language="french" codec="MP3"
+https://radios.rtbf.be/jam-128.mp3
+#EXTINF:0,Lofty Community Media country="Australia" countrycode="AU" codec="AAC"
+https://stream01.sigile.net/lofty-48-aac
+#EXTINF:0,SWR 2  [AAC 96k] country="Germany" countrycode="DE" language="german" codec="AAC"
+https://liveradio.swr.de/sw331ch/swr2/
+#EXTINF:0,[laut.fm] Freakquency country="Germany" countrycode="DE" language="german" codec="MP3"
+https://freakquency.stream.laut.fm/freakquency?pl=pls&t302=2026-01-15_07-18-13&uuid=5162a938-aa72-4ea6-9bca-c737541068ff
+#EXTINF:0,Ella Radio - Berlin Jazz country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-berlin-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Swing & Big Band country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-swing-and-bigband/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Piano Trios country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-piano-trios/mp3-192/?ref=radio-browser
+#EXTINF:0,98.6 the mix server 3: the magnatune and Independant  artist channel country="United States" countrycode="US" language="English" codec="MP3"
+http://listen.jaredrimer.net:8060/
+#EXTINF:0,Ella Radio - Late Night Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-late-night-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Euro Smooth Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.laut.fm/eurosmoothjazz
+#EXTINF:0,Ella Radio - Mellow Smooth Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-mellow-smooth-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Smooth Vocals country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-smooth-vocals/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Smooth Bossa Nova country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-smooth-bossa-nova/mp3-192/?ref=radio-browser
+#EXTINF:0,SmoothLounge.com 32k mp3 country="United States" countrycode="US" language="English" codec="MP3"
+https://smoothjazz.cdnstream1.com/2586_32.mp3
+#EXTINF:0,IAradio Jazz country="France" countrycode="FR" language="french" codec="MP3"
+https://iaradiojazz.ice.infomaniak.ch/iaradiojazz-128.mp3
+#EXTINF:0,boogaloostereo country="United States" countrycode="US" codec="MP3"
+http://149.56.157.81:8399/
+#EXTINF:0,Smooth Jazz JJZ country="United States" countrycode="US" language="english" codec="AAC"
+https://stream.revma.ihrhls.com/zc7390
+#EXTINF:0,Klassik Radio - Friends @ Home [AAC 64 kbit/s] country="Germany" countrycode="DE" language="german" codec="AAC"
+https://stream.klassikradio.de/friendshome/aac-64/stream.klassikradio.de?aggregator=hoererdirekt
+#EXTINF:0,WUSF NPR country="United States" countrycode="US" language="English" codec="AAC+"
+https://streaming.wusf.fm/wusf
+#EXTINF:0,Jazzradio GrooveFM country="Germany" countrycode="DE" language="german" codec="MP3"
+http://streaming.groovefm.de/
+#EXTINF:0,WNUR country="United States" countrycode="US" codec="MP3"
+https://www.wnur.org/api/stream
+#EXTINF:0,Abusia Radio country="United States" countrycode="US" codec="AAC+"
+https://ice66.securenetsystems.net/ABUSIA
+#EXTINF:0,Good For The Soul country="United States" countrycode="US" language="english" codec="MP3"
+https://goodosoulchannel.out.airtime.pro/goodosoulchannel_a
+#EXTINF:0,Radio Caprice - Avant-Garde Jazz / Free Improvisation [2] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+http://79.111.119.111:8000/avantgardejazz
+#EXTINF:0,Western Swing Music - Caprice Radio country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.12.130:8000/westernswing
+#EXTINF:0,KLCBS Tropical country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical
+#EXTINF:0,omaneo Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+https://radio.omaneo.de/listen/omaneo_radio/radio.mp3
+#EXTINF:0,as.if.records | radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://stream.as-if-records.com/listen/as.if.records/radio.mp3
+#EXTINF:0,Radio Late Night Dream country="France" countrycode="FR" language="French" codec="MP3"
+http://91.121.59.45:8412/stream
+#EXTINF:0,Stumble In The Dark Radio country="United States" countrycode="US" codec="MP3"
+https://a2.asurahosting.com:6920/radio.mp3
+#EXTINF:0,Radio Caprice - Big Bands codec="AAC+"
+http://79.120.39.202:8000/bigband
+#EXTINF:0,Lazy Hour Radio country="Romania" countrycode="RO" language="română" codec="MP3"
+https://stream.zeno.fm/8fmv9p3z2tzuv
+#EXTINF:0,Radio Titine country="France" countrycode="FR" language="French" codec="MP3"
+https://listen.radioking.com/radio/435545/stream/489533
+#EXTINF:0,SmoothJazz.com.pl 192k aac+ country="Poland" countrycode="PL" language="american english,english" codec="AAC"
+https://bcast.vigormultimedia.com:48888/sjcompl192aac
+#EXTINF:0,KSPX Sparkx Radio Network country="United States" countrycode="US" language="english" codec="MP3"
+http://s1.free-shoutcast.com:18180/;
+#EXTINF:0,Antena 2 Jazzin (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:0,FMV FIT Radio Urban country="Romania" countrycode="RO" language="english" codec="MP3"
+https://radio.webicdp.com/listen/fmvfitradiourban/radio.mp3
+#EXTINF:0,Radio Univers country="France" countrycode="FR" language="French" codec="MP3"
+https://stream4.vestaradio.com/RadioUnivers
+#EXTINF:0,Bissakou Web Radio country="France" countrycode="FR" language="francaise" codec="MP3"
+https://bissakouwebradio.com/listen/bissakou_web_radio/radio.mp3
+#EXTINF:0,Radio Art - Jazz Piano country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fJazz_piano.mp3
+#EXTINF:0,deHills Radio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+https://live.dehills.id/listen/dehills/stream
+#EXTINF:0,RadCap - Jazz Fusion Metal country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+http://213.141.131.10:8004/jazzmetal
+#EXTINF:0,AZPM Jazz 89.1 HD2 AAC 256 country="United States" countrycode="US" language="english" codec="AAC"
+https://streaming.azpm.org/jazz256
+#EXTINF:0,Radio 17bis country="France" countrycode="FR" language="french" codec="MP3"
+http://listen.radioking.com/radio/444/stream/1754
+#EXTINF:0,Sofaradios - MIA Jazzanova country="France" countrycode="FR" codec="MP3"
+http://91.121.51.19:8042/
+#EXTINF:0,Exclusively Eva Cassidy country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://2.mystreaming.net/er/evacassidy/icecast.audio
+#EXTINF:0,ControL Radio country="Romania" countrycode="RO" language="românä" codec="MP3"
+https://stream.zeno.fm/h9b6u7f4gc9uv
+#EXTINF:0,Pinata country="France" countrycode="FR" language="French" codec="MP3"
+https://listen.radioking.com/radio/96031/stream/134656
+#EXTINF:0,Radio 098 country="Uruguay" countrycode="UY" language="english,spanish" codec="MP3"
+https://stream.zeno.fm/aam2ts855p8uv
+#EXTINF:0,SmoothLounge.com 128k mp3 country="United States" countrycode="US" codec="MP3"
+https://smoothjazz.cdnstream1.com/2586_128.mp3
+#EXTINF:0,Europa Radio Jazz SD country="France" countrycode="FR" codec="MP3"
+https://streams.radiomast.io/e947f0b4-cf71-4ed7-934d-2f4661acb0a3
+#EXTINF:0,Jazz FM 106.9 Yerevan Radio country="Armenia" countrycode="AM" language="armenian" codec="MP3"
+https://de.auroramedia.am/jazz.mp3
+#EXTINF:0,Radio Art - Jazz Trios country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fJazz_trios.mp3
+#EXTINF:0,Espwa Radyo 97 country="France" countrycode="FR" language="french" codec="MP3"
+https://stream10.vestaradio.com/espwaradyo97
+#EXTINF:0,WNCU 90.7 Jazz country="United States" countrycode="US" language="English" codec="MP3"
+http://wncu.streamguys1.com/live
+#EXTINF:0,The Indie Beat Radio - Jazz Channel country="United States" countrycode="US" language="English, French, German, Spanish" codec="MP3"
+https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_jazz/radio.mp3
+#EXTINF:0,Australian Digital Radio Network - Trip Hop and Acid Jazz (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+http://abm22.com.au:8000/CONTAINER67
+#EXTINF:0,Melodies Web Radio country="Greece" countrycode="GR" codec="MP3"
+https://i.streams.ovh/sc/melodies/stream
+#EXTINF:0,Radio Canada Ici Musique (Mauricie-Centre-du-Québec) Trois-Rivieres， QC country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006992/M-7QTRV0_TRV/master.m3u8
+#EXTINF:0,Crackers Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://crackersfresh.radioca.st/;
+#EXTINF:0,Roger Radio country="Germany" countrycode="DE" language="english" codec="MP3"
+http://rogerradio.theholyroger.com/live
+#EXTINF:0,Rádio Marginal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://centova.radio.com.pt:8499/;
+#EXTINF:0,Exclusively Nat King Cole country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/natkingcole/icecast.audio
+#EXTINF:0,Jazz Radio Contemporary Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr05.ice.infomaniak.ch/jazz-wr05-128.mp3
+#EXTINF:0,Sezen Radyo country="Turkey" countrycode="TR" language="turkish" codec="MP3"
+http://radyo1.radyo-dinle.tc:8038/
+#EXTINF:0,KMNO Mana'o Radio 91.7 FM MAUI country="United States" countrycode="US" language="English" codec="MP3"
+https://kmno.streamguys1.com/live
+#EXTINF:0,Rádio Jazz country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+http://stream.sepia.sk:8000/jazz128.mp3
+#EXTINF:0,Pakito FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://nodo102.liveradio.com.es/8016/stream
+#EXTINF:0,Traxx FM - Jazz country="Switzerland" countrycode="CH" codec="MP3"
+http://traxx014.ice.infomaniak.ch/traxx014-low.mp3
+#EXTINF:0,Jazzthing country="Germany" countrycode="DE" language="English" codec="MP3"
+http://stream.laut.fm/jazzthing
+#EXTINF:0,HeadWax Radio country="Ireland" countrycode="IE" codec="MP3"
+https://headwaxradio.radioca.st/stream
+#EXTINF:0,Linn Radio country="United Kingdom" countrycode="GB" codec="MP3"
+http://radio.linn.co.uk:8003/autodj
+#EXTINF:0,TSCHAIKOWSKI by Epic Piano country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german,low german" codec="MP3"
+https://stream.epic-piano.com/tschaikowski?ref=radiobrowser
+#EXTINF:0,WDR 3 (adaptive bitrate) country="Germany" countrycode="DE" language="German" hls="1" codec="AAC"
+https://wdrhf.akamaized.net/hls/live/2027994/wdr3/master.m3u8
+#EXTINF:0,SomaFM Sonic Universe (64K AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice6.somafm.com/sonicuniverse-64-aac
+#EXTINF:0,Rete Uno | 32k AAC+ country="Switzerland" countrycode="CH" language="italian" codec="AAC"
+https://stream.srg-ssr.ch/m/reteuno/aacp_32
+#EXTINF:0,Smooth Jazz Portugal country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
+#EXTINF:0,wuga country="United States" countrycode="US" language="english" codec="MP3"
+http://wuga-ice.streamguys1.com/live-mp3
+#EXTINF:0,Swissgroove country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://relay1.swissgroove.ch/stream
+#EXTINF:0,lumiRadio - 24/7 Unofficial Homestuck Radio country="Canada" countrycode="CA" codec="MP3"
+https://audio-edge-hy4wy.blr.d.radiomast.io/abe5f558-c883-47de-91ea-e04a06ed1fd4
+#EXTINF:0,Soul Good Radio country="Canada" countrycode="CA" codec="MP3"
+http://c3.radioboss.fm:8090/autodj
+#EXTINF:0,Music Galaxy Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://eu10.fastcast4u.com/themusi2
+#EXTINF:0,Jazz Radio Gospel country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3
+#EXTINF:0,JAZZ & CHILL country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+http://salalondon.ddns.net:8002/;.m3u
+#EXTINF:0,Radio Caprice Western Swing country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.12.130:8002/westernswing
+#EXTINF:0,Radio Caprice - Soul Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.14.76:8002/souljazz
+#EXTINF:0,Radio Caprice - Hard Bop country="Russia" countrycode="RU" language="english" codec="AAC+"
+http://79.111.14.76:8002/hardbop
+#EXTINF:0,Deep Link Radio - Jazzier Link Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://deeperlink.com:8012/stream
+#EXTINF:0,Prairie Public Radio FM 2 Roots， Rock and Jazz (KCND) country="United States" countrycode="US" language="English" codec="MP3"
+http://18153.live.streamtheworld.com/KCNDFM_SC
+#EXTINF:0,Play Radio Cafe country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+http://live.playradio.org:9090/CafeHD
+#EXTINF:0,Radio Art - Jazz Ballads country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fJazz_ballads.mp3
+#EXTINF:0,Jazz Radio Nouveautés Jazz country="France" countrycode="FR" language="french" codec="MP3"
+http://jzr-wr99.ice.infomaniak.ch/jzr-wr99.mp3
+#EXTINF:0,Crooner Radio Swing country="France" countrycode="FR" codec="MP3"
+http://croonerradio_swing.ice.infomaniak.ch/croonerradio-swing-midfi.mp3
+#EXTINF:0,The Indie Beat Radio - Everything Channel country="United States" countrycode="US" language="english,french,german,spanish" codec="MP3"
+https://azura.theindiebeat.fm/listen/the_indie_beat_radio_fm/radio.mp3
+#EXTINF:0,OpenLab Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+https://ice04.fluidstream.net/openlab.mp3
+#EXTINF:0,WZBT 91.1 Gettysburg College， PA country="United States" countrycode="US" language="english" codec="MP3"
+http://war.str3am.com:8310/live
+#EXTINF:0,Crooner Radio Michael Buble country="France" countrycode="FR" language="english" codec="MP3"
+http://croonerradio_michaelbuble.ice.infomaniak.ch/croonerradio-michaelbuble-midfi.mp3
+#EXTINF:0,KJGR Jazz Grooves country="United States" countrycode="US" language="English" codec="MP3"
+http://stream.zeno.fm/wrwfdegzvk8uv
+#EXTINF:0,Jukebox country="Italy" countrycode="IT" language="italian" codec="MP3"
+https://radio.celodex.com/stream/jukebox.mp3
+#EXTINF:0,goJAZZ country="Romania" countrycode="RO" codec="MP3"
+https://live.gofm.ro:2020/stream/goJAZZ
+#EXTINF:0,WJON Weatherscan 24/7 country="United States" countrycode="US" codec="MP3"
+https://radio.wjonip.org/WJON-WSCN
+#EXTINF:0,Australian Digital Radio Network - Jazzy House (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+http://abm22.com.au:8000/CONTAINER61
+#EXTINF:0,Radio Jazz y Mas country="Chile" countrycode="CL" language="spanish" codec="MP3"
+https://sonic-us.arkeo.cl/8208/stream
+#EXTINF:0,Experimentalgems country="Germany" countrycode="DE" language="german" codec="MP3"
+http://stream.laut.fm/experimentalgems
+#EXTINF:0,Radio San Pancho country="Mexico" countrycode="MX" language="english,spanish" codec="MP3"
+https://listen.radioking.com/radio/680182/stream/744577
+#EXTINF:0,Радио Культура country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://icecast.vgtrk.cdnvideo.ru/kulturafm
+#EXTINF:0,Radio Caprice - Avant-Garde Jazz / Free Improvisation [1] country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+http://79.111.119.111:8002/avantgardejazz
+#EXTINF:0,Smooth Lounge Global Radio country="United States" countrycode="US" codec="MP3"
+https://smoothjazz.cdnstream1.com/2586_256.mp3
+#EXTINF:0,AZPM Jazz 89.1 HD2 country="United States" countrycode="US" language="english" codec="AAC"
+https://tektite.streamguys1.com:5145/wwnojazz?uuid=e64c7c3ks
+#EXTINF:0,JazzRadio (MRG.fm) country="United States" countrycode="US" language="english" codec="MP3"
+http://listen.mrg.fm:8040/stream
+#EXTINF:0,LISZT by Epic Piano country="Germany" countrycode="DE" language="English, German" codec="MP3"
+https://stream.epic-piano.com/liszt?ref=radiobrowser
+#EXTINF:0,CDE Affiliated Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://s2.netradiostation.com/proxy/cderadio?mp=/
+#EXTINF:0,KANU 91.5 "Kansas Public Radio" Lawrence， KS country="United States" countrycode="US" language="english" codec="MP3"
+http://streaming.kansaspublicradio.org:8000/kpr1
+#EXTINF:0,Radio Art - Mellow Piano Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fMellow_piano_jazz.mp3
+#EXTINF:0,Radio Art - Smooth Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fSmooth_jazz.mp3
+#EXTINF:0,Señal 90 - 90.7 FM - XHOY-FM - Grupo Unidifusión - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://s2.yesstreaming.net:17042/stream
+#EXTINF:0,Exclusively Kenny G country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://nl4.mystreaming.net/er/kennyg/icecast.audio
+#EXTINF:0,Coctel online country="Argentina" countrycode="AR" language="spanish" codec="AAC+"
+https://streaming01.shockmedia.com.ar:8452/stream
+#EXTINF:0,Jazz Radio Happy Hour country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr14.ice.infomaniak.ch/jazz-wr14-128.mp3
+#EXTINF:0,Enradio country="Turkey" countrycode="TR" codec="MP3"
+https://radyo1.radyo-dinle.tc/8098/stream
+#EXTINF:0,Global Community Radio 3 (GCR-3) country="United States" countrycode="US" language="English" codec="MP3"
+http://142.4.219.8:8327/
+#EXTINF:0,Athens Jazz country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://music.wixstatic.com/mp3/6aa018_e43fa27d27c7437fb9306ff8dbb193c9.mp3
+#EXTINF:0,club.radio country="Germany" countrycode="DE" language="german" codec="MP3"
+https://icecast.multhielemedia.de/radio/8010/clubradio.mp3
+#EXTINF:0,FluxFM - XJAZZ country="Germany" countrycode="DE" language="German" codec="MP3"
+http://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663?sABC=69686882%230%23r30o443r1929r059s085628511796n57%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1768450178
+#EXTINF:0,Capital Community Radio 101.7FM country="Australia" countrycode="AU" language="english" codec="MP3"
+http://ic2489.c1788.fast-serv.com/stream
+#EXTINF:0,SomaFM Sonic Universe (32k AAC) country="United States" countrycode="US" language="English" codec="AAC"
+https://ice2.somafm.com/sonicuniverse-32-aac
+#EXTINF:0,Napoli Lounge country="Italy" countrycode="IT" language="italian" codec="AAC"
+http://stream.zeno.fm/cyau14bgqd0uv
+#EXTINF:0,AryStation - Beyond Reality country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://a11.asurahosting.com:8740/radio.mp3
+#EXTINF:0,Radio Dacia Calm -Cluj Napoca country="Romania" countrycode="RO" language="română" codec="MP3"
+https://radiodacia04.live.nt.ro/
+#EXTINF:0,EPIC CLASSICAL - Classical Oldies country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-classical.com/classical-oldies
+#EXTINF:0,WCLK 91.9 Atlanta， GA country="United States" countrycode="US" language="English" codec="MP3"
+http://17993.live.streamtheworld.com:3690/WCLKFM_SC
+#EXTINF:0,Nicecream.fm RED country="Romania" countrycode="RO" language="english" codec="AAC"
+https://play.nicecream.fm/red.aac
+#EXTINF:0,Radio Relax - Jazz & Blues country="Moldova" countrycode="MD" codec="AAC"
+https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+#EXTINF:0,Magic FM Jazz country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+https://dc.digi.live.kissfm.ro/magic-jazz
+#EXTINF:0,Ella Radio - Hard Bop country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-hard-bop/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Cool Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-cool-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Radio Radom country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream6.nadaje.com:15292/radioradompl
+#EXTINF:0,Ella Radio - Classic Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-classic-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Hotmix Cocktail Jazz country="France" countrycode="FR" codec="MP3"
+https://streaming.hotmixradio.com/hotmix-cocktail-jazz-en-mp3?provider=radiobrowser
+#EXTINF:0,Radio Echo des Choucas (REC) country="France" countrycode="FR" language="francaise,french" codec="MP3"
+https://hosting.radiomedia.fr:2005/stream
+#EXTINF:0,Ella Radio - Mellow Piano Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-mellow-piano-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Latin Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-latin-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,RadCap - Trumpet Jazz country="Russia" countrycode="RU" language="russian" codec="AAC+"
+http://213.141.131.10:8002/trumpetjazz
+#EXTINF:0,Radio Caprice - Swing / Neo-swing country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/swing
+#EXTINF:0,Chillizet Ladies -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01
+#EXTINF:0,Smooth Wave country="United States" countrycode="US" language="english" codec="MP3"
+https://vip2.fastcast4u.com/proxy/smoothwavehd?mp=%2F1
+#EXTINF:0,RMF Smooth Jazz country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/SJAZZ
+#EXTINF:0,Radio Line country="Turkey" countrycode="TR" language="english" codec="AAC+"
+https://online.radioline.fm:8443/stream
+#EXTINF:0,FunkURadio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://furfmcou.radioca.st/stream
+#EXTINF:0,Radio Jazz Gold FM country="Ukraine" countrycode="UA" language="english,ukrainian" codec="MP3"
+https://online.radiojazz.ua/RadioJazz_Gold
+#EXTINF:0,laut.fm jradio country="Germany" countrycode="DE" codec="MP3"
+http://stream.laut.fm/jradio
+#EXTINF:0,Star People country="Spain" countrycode="ES" language="spanish" codec="MP3"
+http://2.139.144.101:8020/2?1508151505
+#EXTINF:0,Radio Nula Classics country="Slovenia" countrycode="SI" codec="MP3"
+http://streaming.radionula.com:8800/classics
+#EXTINF:0,Super45.fm country="Chile" countrycode="CL" language="english" codec="MP3"
+https://s4.radio.co/s421105570/listen
+#EXTINF:0,Радио Джаз 89，1FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://jazz.streamr.ru/jazz-128.mp3
+#EXTINF:0,Ella Radio - Gypsy Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-gypsy-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Calimbre Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://control.streaming-pro.com:6048/stream
+#EXTINF:0,Radio Caprice - Cool / West Coast Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/cooljazz
+#EXTINF:0,Radio Caprice - Contemporary Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://79.111.119.111:8002/contemporaryjazz
+#EXTINF:0,Radio Art - Smooth Bossa Nova country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fSmooth_bossa_nova.mp3
+#EXTINF:0,KJZZ 91.5 Phoenix， AZ country="United States" countrycode="US" language="english" codec="MP3"
+http://stream.kjzz.org/kjzz_mp3_128
+#EXTINF:0,KNCE 93.5 True Taos Radio country="United States" countrycode="US" language="english" codec="MP3"
+https://shoutcast.brownrice.com:8002/stream
+#EXTINF:0,Computer Forensic Radio country="Guatemala" countrycode="GT" language="español internacional,inglés/portugués/español,spanish" codec="AAC"
+https://radio.forensedigital.gt:8020/stream
+#EXTINF:0,CIWV-FM "Wave 98.3" Vancouver， BC country="Canada" countrycode="CA" language="english" codec="MP3"
+https://stream2.statsradio.com:8152/stream
+#EXTINF:0,90.7 FM KWMU-2 country="United States" countrycode="US" language="English" codec="MP3"
+https://kwmu.streamguys1.com/jazz-128
+#EXTINF:0,Streamee Salt country="Greece" countrycode="GR" codec="AAC+"
+https://politismedia-sec.live24.gr/streameesalt
+#EXTINF:0,Radio Nelly country="France" countrycode="FR" language="francaise,français - lëtzebuergesch,french" codec="AAC"
+https://stream.radionelly.com:8443/nelly.aac
+#EXTINF:0,RhythmRadio.USA country="United States" countrycode="US" language="english" codec="MP3"
+http://stream.zenolive.com/w7qyh1bctxquv
+#EXTINF:0,ALR Jazz Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+https://radio30.virtualtronics.com/proxy/abaco?mp=/stream/
+#EXTINF:0,Signal City — ElderGut Dawn Hour country="United States" countrycode="US" language="english" codec="MP3"
+https://signalcity.tv/eldergut.mp3
+#EXTINF:0,WRFG 89.3FM Atlanta， GA country="United States" countrycode="US" language="english" codec="MP3"
+https://s2.radio.co/s2133c4bad/listen
+#EXTINF:0,coma.fm country="Ukraine" countrycode="UA" codec="MP3"
+https://stream.radio.co/s4360dbc20/listen
+#EXTINF:0,Ella Radio - Current Jazz country="Germany" countrycode="DE" language="German" codec="MP3"
+https://stream.ella-radio.de/ella-current-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Black Sparrow Radio KBSR country="United States" countrycode="US" language="english" codec="MP3"
+https://streams.radio.co/sb821fbb0a/listen
+#EXTINF:0,Stay.FM country="Malaysia" countrycode="MY" codec="MP3"
+https://stayfm.com:8443/archive
+#EXTINF:0,Radio Suita country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+https://radioserver.online/proxy/radiosuita/radiosuita.mp3
+#EXTINF:0,Digital Jazz country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+http://stm01.virtualcast.com.br:8190/live
+#EXTINF:0,WHOV 88.1 - Hampton's Jazz country="United States" countrycode="US" codec="AAC"
+http://stream.revma.ihrhls.com/zc5599
+#EXTINF:0,Radio 2 - Tbilisi FM 100，9 country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
+#EXTINF:0,Radio Jazz 89.1 FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+http://main.hostingradio.ru/jazz-128.mp3
+#EXTINF:0,Hopsain Radio country="United States" countrycode="US" codec="MP3"
+https://stream.radio.co/sb4fa1aec1/listen
+#EXTINF:0,KlaRa Nostalgia country="Estonia" countrycode="EE" codec="MP3"
+https://icecast.err.ee/klaranostalgia.mp3
+#EXTINF:0,Epic Lounge - FRENCH CAFÉ LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://0nlineradio.stream42.radiohost.de/lounge-french-cafe-lounge?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzY4NDQ1MTE3JmQ9ODA5N2Q3ZjM4NTY5ZGM3NzdlNTM
+#EXTINF:0,Radio Art - Love Smooth Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fLove_smooth_jazz.mp3
+#EXTINF:0,The Penthouse country="United States" countrycode="US" language="english" codec="MP3"
+http://sc1.mystreamserver.com:8052/;?1400276246062.mp3
+#EXTINF:0,COMALA Radio country="France" countrycode="FR" language="french" codec="MP3"
+http://www.radioking.com/play/supag
+#EXTINF:0,Club De Los Libros Libros Intocables - Radio Online country="Argentina" countrycode="AR" language="Spanish" codec="MP3"
+http://stream.zeno.fm/fdnbtq898a0uv
+#EXTINF:0,Smooth Jazz iHeart country="United States" countrycode="US" language="english" hls="1" codec="AAC"
+https://stream.revma.ihrhls.com/zc4242/hls.m3u8
+#EXTINF:0,Mustbe5 Radio country="United States" countrycode="US" language="english" codec="AAC"
+https://stream.radio.co/sf2ed5928f/listen
+#EXTINF:0,Radio Prado Sur country="Uruguay" countrycode="UY" codec="MP3"
+https://usa2.fastcast4u.com/proxy/wqzjjais?mp=/;
+#EXTINF:0,STYLE FM country="Ukraine" countrycode="UA" language="english,russian,ukrainian" codec="MP3"
+https://myradio24.org/station
+#EXTINF:0,Радио Монте Карло - Время джаза country="Russia" countrycode="RU" language="russian" codec="AAC+"
+https://mc-mcjazz.hostingradio.ru/mcjazz96.aacp
+#EXTINF:0,WHPK country="United States" countrycode="US" codec="MP3"
+https://whpk-stream.uchicago.edu/stream
+#EXTINF:0,Colourful Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://listen-colourful.sharp-stream.com/colourfulmid.mp3
+#EXTINF:0,90.5 wes country="United States" countrycode="US" language="american english,english" codec="MP3"
+https://ais-sa3.cdnstream1.com/2556_128.mp3
+#EXTINF:0,Ella Radio - Trumpet Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-trumpet-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Mellow Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-mellow-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,WSIE 88.7 FM Edwardsville，IL country="United States" countrycode="US" language="English" codec="MP3"
+http://streaming.siue.edu:8000/wsie
+#EXTINF:0,Ella Radio - Blues country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-blues/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Vocal Legends country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-vocal-legends/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Modern Vocal Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-modern-vocal-jazz/mp3-192/?ref=radio-browser
+#EXTINF:0,Ella Radio - Piano Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-piano-jazz/mp3-192?ref=radio-browser
+#EXTINF:0,Ella Radio - Christmas Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-christmas-jazz/mp3-192?ref=radio-browser
+#EXTINF:0,88.7 WICR - The Diamond country="United States" countrycode="US" language="English" codec="MP3"
+https://live.amperwave.net/direct/univofindy-wicrhd1mp3-ibc4
+#EXTINF:0,Ella Radio - Till Brönner country="Germany" countrycode="DE" language="german" codec="MP3"
+https://stream.ella-radio.de/ella-till-bronner/mp3-192?ref=radio-browser
+#EXTINF:0,Jazz de Ville - Easy country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+https://stream.jazzradiobymaestro.com/easy
+#EXTINF:0,Radio Skala country="Germany" countrycode="DE" codec="MP3"
+https://stream.laut.fm/radio-skala
+#EXTINF:0,Allzic Radio Jazz country="France" countrycode="FR" codec="AAC+"
+https://allzic40.ice.infomaniak.ch/allzic40.aac
+#EXTINF:0,Jazz Breeze country="Greece" countrycode="GR" language="greek" codec="MP3"
+https://n03.radiojar.com/8tqwqkrhk48uv?rj-ttl=5&rj-tok=AAABhWUzD2oAZxpriF75OruLjw
+#EXTINF:0,Smooth Jazz 101.1 country="United States" countrycode="US" language="english" codec="MP3"
+https://crystalout.surfernetwork.com:8001/WJZA-AM_MP3
+#EXTINF:0,Radio Bolivariana FM (HJA94， 92.4 MHz FM， Medellín) Universidad Pontificia Bolivariana country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://streaming.radiobolivarianavirtual.com:7630/
+#EXTINF:0,apollo radio))) [aac] country="Germany" countrycode="DE" language="German" codec="AAC"
+https://streams.bcs-systems.de/apollo/live/dresden/aac/web
+#EXTINF:0,KLCBS Fusion country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion
+#EXTINF:0,Radio Caprice Jazz Modern Creative country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.77.11:8000/mcreative
+#EXTINF:0,TrustFM country="Australia" countrycode="AU" codec="MP3"
+https://trust-canberra-b3c69c68.radiocult.fm/stream
+#EXTINF:0,Your City Radio country="Latvia" countrycode="LV" codec="MP3"
+https://c34.radioboss.fm:8234/stream
+#EXTINF:0,Radio SAR - Studencka Agencja Radiowa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+https://stream.radiosar.pl/hdmain.mp3
+#EXTINF:0,Exclusively Steely Dan country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/steelydan/icecast.audio
+#EXTINF:0,Exclusively Tony Bennett country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/tonybennett/icecast.audio
+#EXTINF:0,Concertzender Jazz country="Netherlands" countrycode="NL" language="dutch,english" codec="MP3"
+http://streams.greenhost.nl:8080/jazz
+#EXTINF:0,Jazz FM (Ciudad de México) - Online - Independiente - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://stream.zeno.fm/v6u73sbtsnhvv
+#EXTINF:0,Jazz Radio Sunset country="France" countrycode="FR" language="french" codec="MP3"
+http://jzr-sunset.ice.infomaniak.ch/jzr-sunset.mp3
+#EXTINF:0,Exclusively Tom Waits country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://nl4.mystreaming.net/er/tomwaits/icecast.audio
+#EXTINF:0,Exclusively Radio - Charlie Parker country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/charlieparker/icecast.audio
+#EXTINF:0,Radio 2 Turda country="Romania" countrycode="RO" language="română" codec="MP3"
+https://stream.zeno.fm/m4mtgf5t5s8uv
+#EXTINF:0,JFK Radio Ibiza country="Spain" countrycode="ES" codec="MP3"
+https://stream.aiir.com/7dsjltmny8cvv
+#EXTINF:0,Sun Radio - Cafe country="France" countrycode="FR" language="french" codec="MP3"
+http://radio2.vip-radios.fm:8068/private-192kmp3-CafeSoulside_autodj
+#EXTINF:0,Jazzkultura country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://stream.radio.co/s1136b59f3/listen
+#EXTINF:0,Australian Digital Radio Network - Aussie Jazz Radio country="Australia" countrycode="AU" language="english" codec="MP3"
+http://www.abmbackup.com.au:8000/AJR
+#EXTINF:0,Radio Hostafrancs country="Spain" countrycode="ES" language="catalan,spanish" codec="MP3"
+https://relay.stream.enacast-cloud.com:30276/radiohostafrancsHD.mp3
+#EXTINF:0,2MBS Fine Music Sydney AAC 256 country="Australia" countrycode="AU" language="english" codec="AAC"
+https://radio12.shoutcast.net.au:2020/stream/2MBS-ICE
+#EXTINF:0,Audiofumes Radio country="Canada" countrycode="CA" codec="MP3"
+http://audiofumes.ca:8000/AudiofumesRadio
+#EXTINF:0,Radio Canada Ici Musique (Estrie) Sherbrooke， QC country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006989/M-7QSHE0_SHE/master.m3u8
+#EXTINF:0,Radio Canada Ici Musique (Nouveau-Brunswick) Moncton， NB country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2006980/M-7EMCT0_MCT/master.m3u8
+#EXTINF:0,Cool Blue Taupo country="New Zealand" countrycode="NZ" codec="MP3"
+http://falcon.shoutca.st:8166/stream
+#EXTINF:0,JAZZ RADIO INTERNATIONAL country="United Kingdom" countrycode="GB" codec="MP3"
+https://ec3.yesstreaming.net:1815/stream
+#EXTINF:0,Clasic Radio_Jazz -București country="Romania" countrycode="RO" language="română" codec="MP3"
+https://live.radioclasic.com/listen/radio_clasic_jazz/live.mp3
+#EXTINF:0,Crooner Radio Celine Dion country="France" countrycode="FR" language="english" codec="MP3"
+http://croonerradio_celinedion.ice.infomaniak.ch/croonerradio-celinedion-midfi.mp3
+#EXTINF:0,Rodon 95 country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://live3.istoikona.net:8324/stream
+#EXTINF:0,Power Ace Radio country="United Kingdom" countrycode="GB" language="english,french" codec="MP3"
+https://music-station.live/radio/8030/radio.mp3
+#EXTINF:0,Easy Jazz country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://streaming.exclusive.radio/uber/easyjazz/icecast.audio
+#EXTINF:0,Exclusively Diana Krall country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://nl4.mystreaming.net/er/dianakrall/icecast.audio
+#EXTINF:0,Exclusively Santana country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.exclusive.radio/er/santana/icecast.audio
+#EXTINF:0,Super Radio 102.3 country="Costa Rica" countrycode="CR" language="english,spanish" codec="MP3"
+http://superradio.rtvhd.net:8010/stream/1/
+#EXTINF:0,Radio Moldova Muzical country="Moldova" countrycode="MD" language="english,romanian" codec="MP3"
+http://radiolive.trm.md:8000/RM-muzical-256
+#EXTINF:0,Traxx FM - Cool Jam country="Switzerland" countrycode="CH" codec="MP3"
+http://traxx005.ice.infomaniak.ch/traxx005-low.mp3
+#EXTINF:0,Εθνικό Θέατρο country="Greece" countrycode="GR" language="greek" codec="MP3"
+https://webradio-server.n-t.gr/listen/webradio.n-t.gr/radio.mp3
+#EXTINF:0,Radio UTN FRC FM 94.3 country="Argentina" countrycode="AR" language="spanish" codec="AAC"
+https://01.solumedia.com.ar:8200/stream
+#EXTINF:0,MBS Light - Brisbane country="Australia" countrycode="AU" language="english" codec="AAC+"
+https://stream.4mbs.com.au/mbslight
+#EXTINF:0,Lifestyle Radio UK country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+https://a4.asurahosting.com:6560/radio.mp3
+#EXTINF:0,Radio Art - Guitar Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fGuitar_jazz.mp3
+#EXTINF:0,Radio Art - Contemporary Vocal country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fContemporary_vocal.mp3
+#EXTINF:0,Rete Due | 32k AAC+ country="Switzerland" countrycode="CH" language="italian" codec="AAC"
+https://stream.srg-ssr.ch/m/retedue/aacp_32
+#EXTINF:0,Stan Gett country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrstangetz/icecast.audio
+#EXTINF:0,Radio Minor country="Russia" countrycode="RU" language="Russian" codec="MP3"
+http://radiominor.ru:8000/radiominor_ru_jazz.mp3
+#EXTINF:0,Just Jazz Art Tatum country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrarttatum/icecast.audio
+#EXTINF:0,Just Jazz charles Mingus country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrcharlesmingus/icecast.audio
+#EXTINF:0,Radio Hogar de la Brisa country="Spain" countrycode="ES" language="english,spanish" codec="MP3"
+http://stream.zeno.fm/ra4a8ebe0rhvv
+#EXTINF:0,Just Jazz Billie Holiday country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrbillieholiday/icecast.audio
+#EXTINF:0,Just Jazz Bessie Smith country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrbessiesmith/icecast.audio
+#EXTINF:0,Just Jazz Ray Charles country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrraycharles/icecast.audio
+#EXTINF:0,Spazio Radio country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://s3.mediastreaming.it:7190/;stream.mp3
+#EXTINF:0,Just Jazz Buddy Rich country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrbuddyrich/icecast.audio
+#EXTINF:0,Just Jazz Bill Evans country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrbillevans/icecast.audio
+#EXTINF:0,sasagordaradio country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+http://stream.zeno.fm/s4s85axxaseuv
+#EXTINF:0,SD Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://mystation.micast.media/radio/8020/radio.mp3
+#EXTINF:0,SomaFM Secret Agent (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+https://ice2.somafm.com/secretagent-64-aac
+#EXTINF:0,MR5 - Parlamenti Adások country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://mr-stream.connectmedia.hu/4746/mr5.mp3
+#EXTINF:0,Radio Art - Saxophone Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fSaxophone_jazz.mp3
+#EXTINF:0,The Lamp Radio 300 country="Australia" countrycode="AU" language="english" codec="MP3"
+https://fire.doscast.com:8222/stream
+#EXTINF:0,Radio Art - Timeless Classics country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fTimeless_classics.mp3
+#EXTINF:0,RadioSkyMusic Jazz country="Canada" countrycode="CA" codec="MP3"
+http://listen.radioskymusic.com:7006/live
+#EXTINF:0,Jazz Radio Groov'Up country="France" countrycode="FR" language="french" codec="MP3"
+http://jazz-wr13.ice.infomaniak.ch/jazz-wr13-128.mp3
+#EXTINF:0,Radio Arya country="Italy" countrycode="IT" codec="MP3"
+https://radioarya.it/listen/radio_arya/radio.mp3
+#EXTINF:0,Rádio Clube de Grândola country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+http://link.radios.pt/rcg
+#EXTINF:0,Ràdio 90 (128k) country="Spain" countrycode="ES" codec="MP3"
+https://giss.tv:666/r90-128.mp3
+#EXTINF:0,河南网络广播·爵士FM country="China" countrycode="CN" language="chinese" hls="1" codec="MP3"
+http://stream3.hndt.com/now/p16uWRAi/playlist.m3u8
+#EXTINF:0,Candil Radio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://candilradio.com/liveradio/candil/live.mp3
+#EXTINF:0,Radio Maya Online country="Malaysia" countrycode="MY" codec="MP3"
+http://s1.cmesolution.my:5266/
+#EXTINF:0,Radio Caprice - VIbraphone in Jazz country="Russia" countrycode="RU" codec="AAC+"
+http://213.141.131.10:8002/vibraphone
+#EXTINF:0,Epic Lounge - LOUNGE COVERS country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://stream.epic-lounge.com/lounge-covers?ref=radiobrowser
+#EXTINF:0,Clasic Radio_BlueJazz -București country="Romania" countrycode="RO" language="română" codec="MP3"
+https://live.radioclasic.com/listen/radio_clasic_bluejazz/live.mp3
+#EXTINF:0,Epic Lounge - HOTEL LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+https://stream.epic-lounge.com/hotel-lounge?ref=radiobrowser
+#EXTINF:0,Radio Callao Madrid country="Spain" countrycode="ES" codec="MP3"
+https://server8.emitironline.com:18176/stream
+#EXTINF:0,Radio De Wasrol country="Netherlands" countrycode="NL" language="English" codec="MP3"
+https://streams.radioerfgoed.nl/radiodewasrol
+#EXTINF:0,Radio Art - Vocal Legends country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fVocal_legends.mp3
+#EXTINF:0,Radio Art - Norteña country="Greece" countrycode="GR" language="english" codec="MP3"
+https://live.radioart.com/fNortena.mp3
+#EXTINF:0,Radio Art - Gypsy Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fGypsy_jazz.mp3
+#EXTINF:0,Radio Art - Smooth Lounge country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fSmooth_lounge.mp3
+#EXTINF:0,Radio Nova22 country="Romania" countrycode="RO" language="Romanian" codec="AAC+"
+http://s2.myradiostream.com:4520/listen.m4a
+#EXTINF:0,Radio Art - Jazz for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fJazz_for_sleep.mp3
+#EXTINF:0,Radio Art - Fusion country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://live.radioart.com/fFusion.mp3
+#EXTINF:0,Just Jazz Amy Winehouse country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjramywinehouse/icecast.audio
+#EXTINF:0,SINAI WORKSHOP country="Guatemala" countrycode="GT" language="español internacional,spanish" codec="AAC"
+https://radio.forensedigital.gt:8070/stream
+#EXTINF:0,BROKEN BEATS country="United States" countrycode="US" codec="MP3"
+https://stream.zeno.fm/27tv6ay24d0uv
+#EXTINF:0,Jazz Medley Webradio country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+http://server01.ouvir.radio.br:8006/stream
+#EXTINF:0,Wandering Sheep Radio - Christian Smooth Jazz country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://radio.wanderingsheep.tv:8021/christianjazz
+#EXTINF:0,Just Jazz Charlie Parker country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://drive.uber.radio/uber/jjrcharlieparker/icecast.audio
+#EXTINF:0,Diveky-radio-swing country="Hungary" countrycode="HU" codec="MP3"
+http://178.238.223.39:8000/swing
+#EXTINF:0,Just Jazz Chet Baker country="United Arab Emirates" countrycode="AE" codec="MP3"
+https://drive.uber.radio/uber/jjrchetbaker/icecast.audio
+#EXTINF:0,MPBdoVinilAoDigital country="Brazil" countrycode="BR" codec="MP3"
+http://192.99.14.210:8339/stream
+#EXTINF:0,Progressive Rock AZUSA country="United States" countrycode="US" language="english" codec="MP3"
+https://streaming.live365.com/a38225
+#EXTINF:0,Kolozsvári Rádió country="Romania" countrycode="RO" language="hungarian" codec="MP3"
+http://89.238.227.6:8386/
+#EXTINF:0,The Groovy Smooth Jazz Station country="United Arab Emirates" countrycode="AE" language="english" codec="AAC"
+https://jazz.streeemer.com/listen/jazz/radio.aac
+#EXTINF:0,EPIC CLASSICAL - Classical Hotel Lounge country="Germany" countrycode="DE" language="deutsch fränkisch,english,german" codec="MP3"
+https://stream.epic-classical.com/classical-hotel-lounge
+#EXTINF:0,Radio Valentin Letelier country="Chile" countrycode="CL" language="spanish" codec="AAC+"
+http://streaming.prositel.cl:8068/stream
+#EXTINF:0,Sunrise Lounge country="Chile" countrycode="CL" codec="AAC+"
+https://sonic-cl.arkeo.cl/8098/stream
+#EXTINF:0,Radio RAM (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://stream2.nadaje.com:9228/ram.aac
+#EXTINF:0,Radio Caprice - Jazz Funk country="Russia" countrycode="RU" codec="AAC+"
+http://79.120.39.202:8002/jazzfunk
+#EXTINF:0,Nova 106 country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://novafm106.media.friktoria.net:8000/novafm106.mp3
+#EXTINF:0,West FM Swing Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://westfm.freeddns.org:8000/westfm
+#EXTINF:0,CFBW "BWR 91.3" Hanover， ON country="Canada" countrycode="CA" language="english" codec="MP3"
+http://s41.myradiostream.com:29922/listen.mp3
+#EXTINF:0,Totally Wired Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://totallywired.out.airtime.pro/totallywired_a
+#EXTINF:0,WAI FM Bidayuh country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
+#EXTINF:0,North Sea Groove country="Netherlands" countrycode="NL" codec="AAC"
+https://server-26.stream-server.nl:8604/stream
+#EXTINF:0,Radio Art - Big Bands country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air-tunein.radioart.com/fBig_bands.mp3
+#EXTINF:0,Radiobird country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://n0c.radiojar.com/6uqfysrasm0uv?rj-ttl=5&rj-tok=AAABeMen5vMApu1v2srASlBaiw
+#EXTINF:0,Radio Horyzont country="Poland" countrycode="PL" language="polish" codec="MP3"
+http://s1.slotex.pl:7328/
+#EXTINF:0,RMF Smooth Jazz + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+http://31.192.216.8/SJAZZF
+#EXTINF:0,5MBS 99.9FM (AAC 64) country="Australia" countrycode="AU" language="english" codec="AAC"
+https://stream.sigile.net/5mbs-64-aac
+#EXTINF:0,RadioSky Music Jazz country="Canada" countrycode="CA" codec="MP3"
+http://jazz.radioskymusic.com:7006/live
+#EXTINF:0,City International country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://radio.lancom.gr:8012/stream5
+#EXTINF:0,delicious.beach - formentera lounge radio country="Spain" countrycode="ES" language="english,german,spanish" codec="MP3"
+https://server31435.streamplus.de/;stream.mp3
+#EXTINF:0,Great Southern FM - Albany - 100.9 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/6CRAAAC.aac
+#EXTINF:0,Radiopod Fediverse country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+https://radiopod.top/radio.mp3
+#EXTINF:0,Sitia 95.5 country="Greece" countrycode="GR" language="greek" codec="MP3"
+http://sitiafm.no-ip.info:8000/;
+#EXTINF:0,Zero Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://uk7.internet-radio.com/proxy/0radio?mp=%2Flive&1731415265701
+#EXTINF:0,Australian Digital Radio Network - Jazz (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+http://abm21.com.au:8000/CONTAINER121
+#EXTINF:0,TTNS country="United Kingdom" countrycode="GB" codec="MP3"
+https://listen.thethursdaynightshow.com/live
+#EXTINF:0,rock.irk.ru :: main-mix country="Russia" countrycode="RU" language="english,russian" hls="1" codec="AAC"
+https://live.rock.irk.ru/hls/main-mix/live.m3u8
+#EXTINF:0,RFM JAZZY country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac
+#EXTINF:0,SmoothJazz.com.pl 64k aac+ country="Poland" countrycode="PL" language="american english,english" codec="AAC"
+https://bcast.vigormultimedia.com:48888/sjcompl64aac
+#EXTINF:0,VRTW Radio (Vinyl Rum Tapas and Wine) country="Romania" countrycode="RO" language="romania" codec="MP3"
+https://streamer.radio.co/s17198c529/listen
+#EXTINF:0,Бурлеск FM country="Russia" countrycode="RU" language="Russian" codec="MP3"
+http://burlesquefm.ru:8000/radio
+#EXTINF:0,CBC Music Central (Winnipeg) - AAC Stream country="Canada" countrycode="CA" language="english" hls="1" codec="UNKNOWN"
+https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/adaptive_192/chunklist_ao.m3u8
+#EXTINF:0,Aliança Fm country="Brazil" countrycode="BR" language="portugues do brasil" codec="MP3"
+https://server01.srvsh.com.br:13788/stream
+#EXTINF:0,Black Rhino Radio country="Romania" countrycode="RO" language="romanian" codec="AAC"
+https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a
+#EXTINF:0,Itapema 102.3 FM country="Brazil" countrycode="BR" language="brazilian portuguese" hls="1" codec="UNKNOWN"
+https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8
+#EXTINF:0,Radio TPI country="Poland" countrycode="PL" language="polish" codec="MP3"
+https://s1.slotex.pl/shoutcast/7632/stream
+#EXTINF:0,Sweet'n'Sour Radio country="Italy" countrycode="IT" language="italian" codec="MP3"
+http://stream.laut.fm/sweetnsour
+#EXTINF:0,UC Radio Beethoven country="Chile" countrycode="CL" language="spanish" codec="AAC+"
+https://unlimited5-us.dps.live/beethovenfm/aac/icecast.audio
+#EXTINF:0,Нестандарт (aac • 64) country="Russia" countrycode="RU" codec="AAC"
+https://listen.radionestandart.ru:8200/64.aac
+#EXTINF:0,RadioNOS country="Brazil" countrycode="BR" codec="AAC+"
+https://nos.radio.br/stream/13/;
+#EXTINF:0,Raadio Tallinn (128 kbps Ogg Opus) | Eesti Rahvusringhääling | raadiotallinn.err.ee country="Estonia" countrycode="EE" language="english,estonian,french" codec="OGG"
+http://icecast.err.ee/raadiotallinn.opus
+#EXTINF:0,Sweet Radio SVG country="Saint Vincent and the Grenadines" countrycode="VC" language="english" codec="MP3"
+https://streaming.radio.co/sdf4651481/listen
+#EXTINF:0,Rádio Mundi 99，3 FM country="Brazil" countrycode="BR" language="português  brasil" codec="AAC"
+https://ice.fabricahost.com.br/mundifm
+#EXTINF:0,Radio Campus BXL 92.1 [AAC+] country="Belgium" countrycode="BE" codec="AAC"
+https://www.radiocampus.be/stream/stream.aacplus
+#EXTINF:0,Fórmula Acústica (Ciudad de México) - 104.1 HD4 - XEDF-FM - Grupo Fórmula - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://n02.radiojar.com/3zcudxmb4k0uv
+#EXTINF:0,RRR 89.5 FM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+https://live.zuperdns.net/8950/stream/;stream.mp3?nochache=0.7584312150692858
+#EXTINF:0,Rádio Arauto 95.7 FM country="Brazil" countrycode="BR" language="brazilian portuguese" codec="AAC+"
+https://icecast.loopert.com/113
+#EXTINF:0,BNR - Hristo Botev country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+#EXTINF:0,Radio Autómata country="Mexico" countrycode="MX" language="español mexico,spanish" codec="OGG"
+http://giss.tv:8001/radio_automata.ogg
+#EXTINF:0,Medway Sound countrycode="XX" codec="MP3"
+http://hello.citrus3.com:8506/MedwaySound
+#EXTINF:0,MOI Web Radio country="Czechia" countrycode="CZ" codec="MP3"
+http://everestcast.streams.ovh:1560/stream
+#EXTINF:0,Smooth Jazz Seattle countrycode="XX" codec="AAC"
+https://serv2657.doscast.com/listen/smooth_jazz_seattle/radio.mp3
+#EXTINF:0,Positively Vibrant -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+https://streaming.positivity.radio/pr/vibrant/icecast.audio
+#EXTINF:0,Smooth Jazz CD101.9 New York countrycode="XX" codec="MP3"
+http://das-edge27-sa23-lax02.cdnstream.com:80/1277_192?fromyp=true
+#EXTINF:0,Coni-OnAir Web Radio country="Czechia" countrycode="CZ" codec="MP3"
+http://streams.radiomast.io/01fc3a97-3029-4f16-aa3e-ef242b042ff5
+#EXTINF:0,Smooth Jazz Island countrycode="XX" codec="MP3"
+https://serv2657.doscast.com/listen/smooth_jazz_boulevard/radio.mp3
+#EXTINF:0,Radio Esperantia country="Spain" countrycode="ES" language="spanish" codec="MP3"
+https://radios.solumedia.com/6526/stream
+#EXTINF:0,Sax4Love Radio country="Russia" countrycode="RU" codec="MP3"
+http://radio2.vip-radios.fm:8054/relay-shoutcast-Sax4Love_autodj
+#EXTINF:0,WJTI FM 102.5 Milwaukee Smooth Jazz country="Brazil" countrycode="BR" codec="MP3"
+http://streaming504.radionomy.com:80/smooth-jazz-wjti-milwaukee-1025
+#EXTINF:0,WZQR.FM Big Band country="Spain" countrycode="ES" codec="MP3"
+http://c3.radioboss.fm:8065/autodj
+#EXTINF:0,Love & Inspiration countrycode="XX" codec="MP3"
+http://quincy.torontocast.com:1820/stream
+#EXTINF:0,I Love Smooth Jaszz countrycode="XX" codec="MP3"
+http://streaming504.radionomy.com:80/i-love-smooth-jazz
+#EXTINF:0,Smooth Jazz Worldwide Radio country="United Kingdom" countrycode="GB" codec="MP3"
+http://streaming502.radionomy.com:80/smooth-jazz-worldwide
+#EXTINF:0,studio1085 countrycode="XX" codec="MP3"
+http://i7.streams.ovh:17024/autodj
+#EXTINF:0,EASY JAZZ FM country="Romania" countrycode="RO" codec="MP3"
+http://c5.radioboss.fm:8312/autodj
+#EXTINF:0,Smooth Jazz Planet countrycode="XX" codec="MP3"
+http://das-edge24-sa23-chi03.cdnstream.com:80/1258_192?fromyp=true
+#EXTINF:0,Bosazz Streaming countrycode="XX" codec="MP3"
+http://ec1.yesstreaming.net:3910/stream
+#EXTINF:0,Love Jazz Florida countrycode="XX" codec="MP3"
+http://das-edge24-sa23-chi03.cdnstream.com:80/1260_192?fromyp=true
+#EXTINF:0,Océan Indien Radio countrycode="XX" codec="MP3"
+http://mnlvmradio1.pro-fhi.net:3010/stream
+#EXTINF:0,Jazz & Cinéma countrycode="XX" codec="MP3"
+http://mnlvmradio1.pro-fhi.net:3510/stream
+#EXTINF:0,Majestic Jukebox Radio #HIGH SOUND QUALITY / majesticjukeboxradio.netlify.app/ country="Greece" countrycode="GR" codec="AAC+"
+http://uk3.internet-radio.com:8405/live
+#EXTINF:0,Smooth Jazz  Music Radio country="United Kingdom" countrycode="GB" codec="MP3"
+https://serv2657.doscast.com/listen/smooth_jazz__music_radio/radio.mp3
+#EXTINF:0,Universal Soul countrycode="XX" codec="MP3"
+http://fra-pioneer08.dedicateware.com:1860/stream
+#EXTINF:0,Breeze countrycode="XX" codec="AAC"
+http://streams.radiomast.io/a2dd31a2-a524-48ce-baea-8271e1a37ab2
+#EXTINF:0,FM/HD1 countrycode="XX" codec="AAC"
+http://streams.radiomast.io/5567306a-66f6-4d8f-a399-520e2936e3a0
+#EXTINF:0,Radio Canada Ici Musique (Saskatchewan) Regina， SK country="Canada" countrycode="CA" language="french" hls="1" codec="AAC"
+https://rcavliveaudio.akamaized.net/hls/live/2022748/M-7SREG0_REG/master.m3u8
+#EXTINF:0,Antenna 1 La Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+http://icecast.top-ix.org:80/antennauno
+#EXTINF:0,24/7 Sevenoaks Radio countrycode="XX" codec="MP3"
+http://ec6.yesstreaming.net:2140/stream
+#EXTINF:0,Love Smooth Jazz countrycode="XX" codec="MP3"
+http://streaming504.radionomy.com:80/lovejazz
+#EXTINF:0,Contemporary Jazz Florida countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/smooth-jazz-florida-wsjf
+#EXTINF:0,Smooth Jazz.NYC countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/SmoothJazzNewYorkCity
+#EXTINF:0,JAZZRADIOdc.com countrycode="XX" codec="AAC+"
+http://s2.stationplaylist.com:7016/listen.aac
+#EXTINF:0,Smooth Jazz Network countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/smooth-jazz-network
+#EXTINF:0,Smooth Jazz Wave Sarasota countrycode="XX" codec="MP3"
+http://streaming504.radionomy.com:80/smooth-jazz-wave-sarasota
+#EXTINF:0,POWERHITZ.COM - SMOOV countrycode="XX" codec="MP3"
+http://live.powerhitz.com:80/smoothjazz?fromyp=true
+#EXTINF:0,.113FM Jazzy! country="Romania" countrycode="RO" codec="MP3"
+http://113fm.cdnstream1.com:80/1815_128?fromyp=true
+#EXTINF:0,SUNSET JAZZ RADIO country="France" countrycode="FR" language="english" codec="MP3"
+https://radio2.vip-radios.fm:18077/stream-mp3-SunsetJazz
+#EXTINF:0,Smooth Jazz Box countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/SmoothJazzBox
+#EXTINF:0,AStream countrycode="XX" codec="MP3"
+http://astream.enia.net:9000/astream
+#EXTINF:0,WAVE.FM country="Canada" countrycode="CA" language="english" codec="MP3"
+http://18533.live.streamtheworld.com:3690/CIWVFM_SC
+#EXTINF:0,FUNK and CO Radio country="Canada" countrycode="CA" codec="MP3"
+https://cast1.torontocast.com:1440/stream
+#EXTINF:0,Radio Zeitz - normal ist anders... countrycode="XX" codec="MP3"
+http://media.radio-zeitz.de:80/ice_stream.mp3
+#EXTINF:0,.113FM The Wave country="United States" countrycode="US" codec="MP3"
+http://113fm.cdnstream1.com:80/1725_128?fromyp=true
+#EXTINF:0,Snakeice's House of Beats (160kbps-IceCast) countrycode="XX" codec="MP3"
+http://dhoytt.com:8030/160kbps
+#EXTINF:0,4U Smooth Jazz - France - Paris country="France" countrycode="FR" codec="MP3"
+https://str4uice.streamakaci.com/4usmoothjazz.mp3
+#EXTINF:0,The Groove Emporium Radio codec="MP3"
+https://a12.asurahosting.com/listen/groove_emporium/radio.mp3
+#EXTINF:0,saravadio countrycode="XX" codec="MP3"
+http://manager8.streamradio.fr:3350/stream
+#EXTINF:0,Smooth Jazz V98.7 countrycode="XX" codec="MP3"
+https://s25.ssl-stream.com:8190/radio.mp3
+#EXTINF:0,Smooth Jazz IO countrycode="XX" codec="MP3"
+https://s25.ssl-stream.com:8210/radio.mp3
+#EXTINF:0,Smooth Jazz Boulevard country="Netherlands" countrycode="NL" codec="MP3"
+https://s25.ssl-stream.com:8020/radio.mp3
+#EXTINF:0,Champagne Smooth Jazz countrycode="XX" codec="MP3"
+https://s25.ssl-stream.com:8230/radio.mp3
+#EXTINF:0,Smooth Jazz Smooth Wave countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/SmoothJazzSmoothWave
+#EXTINF:0,Smooth Jazz South Florida countrycode="XX" codec="MP3"
+http://streaming502.radionomy.com:80/SouthFloridaSmoothJazz
+#EXTINF:0,rivieramax.fr countrycode="XX" codec="MP3"
+http://ecmanager.pro-fhi.net:1100/stream
+#EXTINF:0,Radio soma fm sonic universe
+https://ice3.somafm.com/sonicuniverse-128-mp3
+#EXTINF:0,Soma FM Secret Agent
+http://ice3.somafm.com/secretagent-128-mp3
+#EXTINF:0,202.FM – Beyond BeBop codec="MP3"
+http://listen.livestreamingservice.com/181-bebop_128k.mp3
+#EXTINF:0,Grander Media codec="MP3"
+http://s2.stationplaylist.com:7066/listen.mp3
+#EXTINF:0,Salalondon Radio codec="MP3"
+http://salalondon.ddns.net:8007/stream.mp3
+#EXTINF:0,Costa Del Mar - Smooth Sax countrycode="XX" codec="AAC"
+http://radio4.cdm-radio.com:8024/stream64k-AAC-Smooth_autodj
+#EXTINF:0,Vagalume.FM - Jazz
+https://stream.vagalume.fm/hls/14635148092037245616/aac.m3u8
+#EXTINF:0,95.5 Smooth Jazz
+https://login.webinternetradio.com/955smoothjazzradio
+#EXTINF:0,VIBES-LIVE JAZZ AND BLUES
+https://sonicpanel.vmakerhost.com/8062/stream
+#EXTINF:0,Smooth Jazz DeLuxe Radio country="Serbia" countrycode="RS" codec="MP3"
+https://serv2657.doscast.com/listen/smooth_jazz_lux_radio/radio.mp3
+#EXTINF:0,WCLK - The Jazz of The City 91.9 FM country="The United States Of America" countrycode="US" codec="MP3"
+https://18323.live.streamtheworld.com/WCLKFM.mp3
+#EXTINF:0,Evidence Online codec="MP3"
+https://radio3.pro-fhi.net/radio/9023/stream.mp3
+#EXTINF:0,WDR 3 radio codec="MP3"
+http://f141.rndfnk.com/ard/wdr/wdr3/live/mp3/128/stream.mp3?aggregator=onlineradiobox-com&cid=01FBS0C9GMJJE2D5WXZHFQY7HG&sid=3HgRU5ThONjHkJIY8IA1gdU1XeA&token=61sn2RyhRC4KogmjSPeCv87wnJjwT4msP6UVCUGF4vA&tvf=1JAwyuA-yhhmMTQxLnJuZGZuay5jb20
+#EXTINF:0,Konecta Radio country="Spain" countrycode="ES" codec="MP3"
+https://konectaradio.es:8000/radio.mp3
+#EXTINF:0,Texas Tech Public Radio  KTTZFM country="The United States Of America" countrycode="US" codec="MP3"
+https://18443.live.streamtheworld.com/KTTZHD1.mp3
+#EXTINF:0,Smooth Jazz 105.9 countrycode="XX" codec="MP3"
+https://s25.ssl-stream.com:8180/radio.mp3
+#EXTINF:0,PAUL IN RIO RADIO - I LOVE RIO RADIO
+https://eu10.fastcast4u.com/iloverio/
+#EXTINF:0,45 rpm country="Germany" countrycode="DE"
+http://45-rpm.stream.laut.fm/45-rpm
+#EXTINF:0,Smooth 88.1 WHOV country="The United States Of America" countrycode="US"
+https://ample.revma.ihrhls.com/zc5599/11_ydd9ciq78hdp02/playlist.m3u8
+#EXTINF:0,Gospel Jazz Radio
+https://kathy.torontocast.com:3375/stream
+#EXTINF:0,Jazz Tune Dimos Radio
+https://c30.radioboss.fm:18119/stream
+#EXTINF:0,J-Club Bandstand - Jazz Sakura
+https://kathy.torontocast.com:3330/,
+#EXTINF:0,mtgschulradio country="Germany" countrycode="DE"
+http://mtgschulradio.stream.laut.fm/mtgschulradio
+#EXTINF:0,Saxonburgradio.com country="The United States Of America" countrycode="US"
+http://das-edge12-live365-dal02.cdnstream.com/a89224
+#EXTINF:0,KHIH-DB Colorado Smooth Jazz - 128 kbit/s country="United States" countrycode="US"
+http://144.217.158.59:5036/stream/1/
+#EXTINF:0,WVPE - Blues3 country="United States" countrycode="US"
+https://wvpe-live.streamguys1.com/live
+#EXTINF:0,Radio Ennepe Ruhr - Lounge country="Germany" countrycode="DE"
+http://rnrw.stream16.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0b2&sid=0159&kombi=Westfunk&upd-meta&upd-scheme=http&ref=f0b2&amsparams=f0b2&_art=dD0xNzg2Mjg3OTg0JmQ9MzBjZTk1Nzg1MWFkZjlkYjQ5N2Y
+#EXTINF:0,107.3 The Wave Radio
+https://login.webinternetradio.com/thewaveradio1073
+#EXTINF:0,Love Radio 93.9
+http://server.webnetradio.net:5078/stream
+#EXTINF:0,BE BOP Sampler
+http://streams.calmradio.com:7828/stream
+#EXTINF:0,genreswitch country="Germany" countrycode="DE"
+http://genreswitch.stream.laut.fm/genreswitch
+#EXTINF:0,BEST SMOOTH JAZZ  - UK (LONDON) HOST ROD LUCAS - 128 kbit/s country="United Kingdom" countrycode="GB"
+http://64.95.243.43:8002/stream/1/
+#EXTINF:0,TOP MUSIC RADIO
+https://sonic.cloudstreaming.eu/8076/stream
+#EXTINF:0,musik-butik laut.fm country="Germany" countrycode="DE"
+http://musik-butik.stream.laut.fm/musik-butik?ref=vtuner
+#EXTINF:0,La Voz De Tierra Caliente Radio
+http://server2.sit-mexico.com:8128/stream/
+#EXTINF:0,WRBC Radio country="United States" countrycode="US"
+https://wrbc-stream.creek.org/stream
+#EXTINF:0,A Taste of Jazz - 128 kbit/s
+http://listen.57fm.com/stream/10/
+#EXTINF:0,Melodies Web Radio Athens country="Greece" countrycode="GR"
+http://i.streams.ovh:9504/live
+#EXTINF:0,Винтаж Электро Свинг
+https://stream04.pcradio.app/Vintage-hi
+#EXTINF:0,Radio Jazz
+http://c4.auracast.net:8060/stream
+#EXTINF:0,Smooth Jazz 95.3 - WNOZ-LP country="The United States Of America" countrycode="US"
+http://ice3.securenetsystems.net/WNOZ
+#EXTINF:0,SONGCAST RADIO - Jazz - 128 kbit/s
+http://songcastradio.com:9020/stream/1/
+#EXTINF:0,91.5 Where Jazz Lives HD3 - 128 kbit/s
+http://kunv.oit.unlv.edu:8000/stream/3/
+#EXTINF:0,Jazz Lounge radio
+http://eu8.fastcast4u.com:5068/
+#EXTINF:0,1jazz.ru Smooth Jazz country="The United States Of America" countrycode="US"
+http://edge4.peta.live365.net/b22139_128mp3
+#EXTINF:0,1640 Am America Old Time Radio
+http://hemnos.cdnstream.com/1666_32
+#EXTINF:0,Radio Suite Network - Suite Jazz Radio
+http://jenny.torontocast.com:8004/stream
+#EXTINF:0,Smooth Jazz L A
+http://server.webnetradio.net:5346/stream
+#EXTINF:0,WZQR Gold country="United States" countrycode="US"
+http://c3.radioboss.fm:8065/stream
+#EXTINF:0,24/7 International Radio
+http://ec3.yesstreaming.net:3660/stream
+#EXTINF:0,Smooth Jazz Worldwide HD
+https://streamingv2.shoutcast.com/smooth-jazz-worldwide-hd
+#EXTINF:0,Blue Bossa Nova Radio
+http://usa10.fastcast4u.com/bluebossanova
+#EXTINF:0,WMOT "MTSU Jazz Network" Murfreesboro， TN country="The United States Of America" countrycode="US"
+http://ice64.securenetsystems.net/WMOT
+#EXTINF:0,Джаз Филармоник Радио country="Russia" countrycode="RU" codec="MP3"
+http://broad.jazz-hall.ru:8000/jphradio64.mp3
+#EXTINF:0,KUVO country="The United States Of America" countrycode="US" codec="MP3"
+https://26373.live.streamtheworld.com/KVPR_CLASSICAL.mp3?dist=keepone.net
+#EXTINF:0,Radio Fairground codec="MP3"
+http://rs18.stream24.net:80/radio-fairground.mp3
+#EXTINF:0,Bayou Blue Radio codec="MP3"
+https://bayoublueplayer.com:8000/radio.mp3
+#EXTINF:0,Radio Jazz 89.1 FM - 64 kbit/s country="Russia" countrycode="RU" codec="MP3"
+http://nashe1.hostingradio.ru/jazz-64.mp3
+#EXTINF:0,Frank Sinatra Radio
+http://94.23.159.187:9998/
+#EXTINF:0,shalimar - 128 kbit/s country="Germany" countrycode="DE"
+http://shalimar.stream.laut.fm/shalimar?t302=2025-10-29_11-35-01&uuid=8048ba5a-bc72-455e-8175-9f68089ff45f
+#EXTINF:0,24/7 London Radio country="United Kingdom" countrycode="GB"
+http://ec3.yesstreaming.net:3640/stream
+#EXTINF:0,Sonar Lounge Music Radio
+https://c36.radioboss.fm:8125/stream
+#EXTINF:0,RPR1. Traumfabrik country="Germany" countrycode="DE"
+http://audiotainment-sw.streamabc.net/atsw-2000erpop-mp3-128-5224126?sABC=6n78n042%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1786290242
+#EXTINF:0,domino country="Germany" countrycode="DE"
+http://domino.stream.laut.fm/domino
+#EXTINF:0,1.FM - Bay Smooth Jazz
+http://server.webnetradio.net:5350/stream
+#EXTINF:0,Smooth Jazz PHX #1 For Smooth Jazz
+http://ec4.yesstreaming.net:1790/?type=http&ampnocache=1672632193
+#EXTINF:0,BayShore Radio Network - 128 kbit/s
+http://149.56.157.81:8830/stream/1/
+#EXTINF:0,Jazz Vespers Radio
+https://ec1.yesstreaming.net:1365/stream?x=1763311929966
+#EXTINF:0,RKI711
+http://titan.shoutca.st:9286/
+#EXTINF:0,KJLU 88.9 FM country="The United States Of America" countrycode="US"
+http://ice8.securenetsystems.net:80/KJLU
+#EXTINF:0,Bretagneblog - 128 kbit/s country="Germany" countrycode="DE"
+http://bretagneblog.stream.laut.fm/bretagneblog?t302=2025-10-29_11-35-08&uuid=3b33ae2a-dc86-40f6-afe0-f72d0b1091ba
+#EXTINF:0,swingsalon Listen live country="Germany" countrycode="DE"
+https://swingsalon.stream.laut.fm/swingsalon?ref=radiode&t302=2026-08-09_15-51-23&uuid=89931b49-d2bc-4ee9-892e-45e0d0a05feb
+#EXTINF:0,Afroman Radio country="France" countrycode="FR"
+https://listen.radioking.com/radio/51436/stream/88420
+#EXTINF:0,MaseJazz Radio country="The United States Of America" countrycode="US"
+http://das-edge63-live365-dal03.cdnstream.com/a30192
+#EXTINF:0,Radio Caprice - Swing
+http://79.120.39.202:8000/swing
+#EXTINF:0,Ganymed country="Germany" countrycode="DE"
+http://ganymed.stream.laut.fm/ganymed?t302=2026-08-09_15-42-52&uuid=e35b5458-d603-4e4b-a945-81b1b4d578fe
+#EXTINF:0,radio ros brera
+https://ec6.yesstreaming.net:1345/stream
+#EXTINF:0,Electro Swing Radio Caprice
+http://213.141.131.10:8002/electroswing#PLAYLIST:Online radio: ACID Music (www.radio.pervii.com)
+#EXTINF:0,Jazz Sakura - asia DREAM radio - 128 kbit/s
+https://kathy.torontocast.com:3330/stream/1/
+#EXTINF:0,Radio Caprice - Nu Jazz
+http://79.111.14.76:8000/nujazz
+#EXTINF:0,Smooth Jazz Tampa Plus - 128 kbit/s
+http://144.217.158.59:5064/stream/1/
+#EXTINF:0,Ábaco Libros y Café
+http://radio30.virtualtronics.com:8638/,
+#EXTINF:0,Dark Edge Radio - 128 kbit/s
+http://5.35.214.196:8000/stream/1/
+#EXTINF:0,New Jazz iRadio
+http://stream.radio.co/sfa2a015de/listen
+#EXTINF:0,skate country="Germany" countrycode="DE"
+http://skate.stream.laut.fm/skate
+#EXTINF:0,Country Road Radio
+http://hyades.shoutca.st:8960/http:/stream/1
+#EXTINF:0,Radio Centro Emilia radio
+https://c38.radioboss.fm:8078/stream
+#EXTINF:0,TheBocX
+http://radio.streemlion.com:1430/stream
+#EXTINF:0,late night boys country="Germany" countrycode="DE"
+http://latenight-boys.stream.laut.fm/late_night-boys?t302=2026-08-09_17-51-47&uuid=de5c9686-820c-6dea-4a61-96523af713a4
+#EXTINF:0,Smooth Jazz Florida Plus (+) HD country="United States" countrycode="US"
+http://144.217.158.59:5120/stream
+#EXTINF:0,1000 Webradios – Euro Smooth Jazz country="Germany" countrycode="DE"
+http://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-08-09_15-01-29&uuid=62df4a0b-6559-42b5-b2f7-e0ec43a64285
+#EXTINF:0,JAZZGROOVE.org - Mix #2 (128k) countrycode="XX" codec="MP3"
+http://streams.radiomast.io/8a384ff3-6fd1-4e5d-b47d-0cbefeffe8d7
+#EXTINF:0,Innervison Records Radio countrycode="XX" codec="MP3"
+https://s25.ssl-stream.com:8270/radio.mp3
+#EXTINF:0,KRVW countrycode="XX" codec="MP3"
+http://streamvortex.com:11080/live
+#EXTINF:0,ROCK ANTENNE Hamburg Listen live country="Germany" countrycode="DE"
+https://s1-webradio.rockantenne.hamburg/rockantenne-hamburg
+#EXTINF:0,Ghost Sky Jazz
+https://live.radioskymusic.com/live
+#EXTINF:0,WHOV 88.1 - Hamptons Jazz country="The United States Of America" countrycode="US"
+http://stream.revma.ihrhls.com/zc5599?n=81638ab8ac09729b0ba4
+#EXTINF:0,Radio Magiztral country="Chile" countrycode="CL"
+https://sonicstream-puntual.grupozgh.cl/8200/;
+#EXTINF:0,KRDP Jazz STL (128k) country="Poland" countrycode="PL" codec="MP3"
+http://broadcast.shoutcheap.com:8766/krdpjazz_stl_128k
+#EXTINF:0,Jazz Radio Spain HQ country="Spain" countrycode="ES"
+https://stream.tunerplay.com/radio/8020/jazz%20radio%20spain%20hq
+#EXTINF:0,Radio Studio Souto - Smooth Jazz - 128 kbit/s
+https://centova5.transmissaodigital.com:20037/stream/1/
+#EXTINF:0,Ici Musique Abitibi-Témiscamingue
+https://rcavliveaudio.akamaized.net/hls/live/2006986/M-7OOTT0_OTT/playlist.m3u8
+#EXTINF:0,1920 country="Germany" countrycode="DE"
+https://radio1920.stream.laut.fm/radio1920?t302=2020-04-23_07-56-28&uuid=535ad1cf-e557-4f14-a0e8-bc51751112cb
+#EXTINF:0,Freakshow country="Germany" countrycode="DE"
+https://freakshow.stream.laut.fm/freakshow
+#EXTINF:0,hairrockradio Listen live country="Germany" countrycode="DE"
+https://hairrockradio.stream.laut.fm/hairrockradio?ref=radiode&t302=2026-08-09_15-51-19&uuid=25dad43c-2cee-4279-b017-483f1151f499
+#EXTINF:0,wa radio country="Germany" countrycode="DE"
+http://wa-radio.stream.laut.fm/wa-radio
+#EXTINF:0,Starlight Lounge Radio - Las Vegas country="The United States Of America" countrycode="US"
+https://das-edge11-live365-dal03.cdnstream.com/a51615
+#EXTINF:0,Smooth Jazz 105.9 Washington DC - 128 kbit/s
+http://144.217.158.59:5168/stream/1/
+#EXTINF:0,TJS 音楽チャンネル
+http://198.245.60.88:8076/stream
+#EXTINF:0,jazzclub country="Germany" countrycode="DE"
+http://jazzclub.stream.laut.fm/jazzclub
+#EXTINF:0,Ici Musique Sudbury
+https://rcavliveaudio.akamaized.net/hls/live/2006990/M-7OSUB0_SUB/playlist.m3u8
+#EXTINF:0,CALM RADIO - Jazz Vocals
+https://streams.calmradio.com:8028/stream/1/
+#EXTINF:0,balticdance country="Germany" countrycode="DE"
+http://balticdance.stream.laut.fm/balticdance
+#EXTINF:0,Smooth Jazz Groove country="The United States Of America" countrycode="US"
+https://das-edge15-live365-dal02.cdnstream.com/a84811
+#EXTINF:0,monstermusik - 128 kbit/s country="Germany" countrycode="DE"
+http://monstermusik.stream.laut.fm/monstermusik?t302=2025-10-29_11-35-03&uuid=868c9b53-45a1-49c9-976a-dce1ee931e27
+#EXTINF:0,indiesoko Listen live country="Germany" countrycode="DE"
+https://indiesoko.stream.laut.fm/indiesoko?ref=radiode&t302=2026-08-09_15-51-39&uuid=1df51eca-fe18-4536-ae81-76a2970667d6
+#EXTINF:0,Jukejoint Radio country="Germany" countrycode="DE"
+https://jukejoint.stream.laut.fm/jukejoint?t302=2026-08-09_15-51-17&uuid=2b3b65e3-3eef-42d9-95b6-ad03cfffcbbc
+#EXTINF:0,Rockin Radio country="Germany" countrycode="DE"
+https://rockin.stream.laut.fm/rockin?t302=2026-08-09_15-02-43&uuid=367d38bb-64a6-4e1b-b2fe-84c919314289
+#EXTINF:0,B 1212 Smooth jazz country="The United States Of America" countrycode="US"
+https://das-edge13-live365-dal02.cdnstream.com/a67744
+#EXTINF:0,Radio Radio Network - Marbella v2 - 128 kbit/s country="Spain" countrycode="ES"
+http://www.radioradio.es:8000/stream/1/
+#EXTINF:0,WSRN-DB jazzoasismaine country="The United States Of America" countrycode="US"
+https://das-edge14-live365-dal02.cdnstream.com/a36470
+#EXTINF:0,Yellowstone Public Radio
+https://ypr.streamguys1.com/live
+#EXTINF:0,tanz radio country="Germany" countrycode="DE"
+http://tanz-radio.stream.laut.fm/tanz-radio
+#EXTINF:0,Classicempire Radio country="Germany" countrycode="DE"
+https://classicempire-radio.stream.laut.fm/classicempire-radio
+#EXTINF:0,Island Hits Radio country="The United States Of America" countrycode="US"
+https://das-edge13-live365-dal02.cdnstream.com/a86176
+#EXTINF:0,First Choice Non-Medical Emergency Transportation Radio country="The United States Of America" countrycode="US"
+https://das-edge14-live365-dal02.cdnstream.com/a22006
+#EXTINF:0,Smooth Jazz Florida Plus HD - 128 kbit/s country="United States" countrycode="US"
+http://144.217.158.59:5350/stream/1/
+#EXTINF:0,The Other Side， alternate name: OtherSide.live country="The United States Of America" countrycode="US"
+https://das-edge12-live365-dal02.cdnstream.com/a27458
+#EXTINF:0,FunHouse Radio USA country="The United States Of America" countrycode="US"
+https://das-edge11-live365-dal03.cdnstream.com/a02627
+#EXTINF:0,91.5 Jazz &amp; More | KUNV Las Vegas - 192 kbit/s country="United States" countrycode="US"
+http://kunv.oit.unlv.edu:8000/stream/1/
+#EXTINF:0,Love Radio 93.9 Miami Beach country="The United States Of America" countrycode="US"
+https://das-edge14-live365-dal02.cdnstream.com/a19628
+#EXTINF:0,The Jazz Century country="The United States Of America" countrycode="US"
+https://das-edge62-live365-dal03.cdnstream.com/a16998
+#EXTINF:0,InBetween country="Germany" countrycode="DE"
+https://inbetween.stream.laut.fm/inbetween
+#EXTINF:0,JAZZGROOVE.org - Mix #1 (128k) countrycode="XX" codec="MP3"
+http://streams.radiomast.io/f0ac4bf3-bbe5-4edb-b828-193e0fdc4f2f
+#EXTINF:0,Alway's Smooth and Jazz Channel codec="MP3"
+http://ais-sa2.wdc01.cdnstream.com/2459_128.mp3
+#EXTINF:0,SmoothJazz.com Global - 128 kbit/s codec="MP3"
+http://66.85.89.6:80/2585_128.mp3
+#EXTINF:0,107.3 The Wave country="South Africa" countrycode="ZA" codec="MP3"
+https://s25.ssl-stream.com:8160/radio.mp3
+#EXTINF:0,&quot;The Dot&quot;-KSKY.WCAW-St. Louis Radio country="The United States Of America" countrycode="US" codec="MP3"
+https://13683.live.streamtheworld.com/SP_R4906824.mp3
+#EXTINF:0,HRT - HR3 country="The United States Of America" countrycode="US" codec="MP3"
+https://25683.live.streamtheworld.com/PROGRAM3.mp3?dist=onlineradiobox
+#EXTINF:0,SmoothJazz.com Global codec="MP3"
+http://66.85.89.30:80/2585_128.mp3
+#EXTINF:0,181.FM BeBop Jazz codec="MP3"
+https://listen.181fm.com/181-bebop_128k.mp3
+#EXTINF:0,christmasjazz country="Germany" countrycode="DE"
+http://christmasjazz.stream.laut.fm/christmasjazz
+#EXTINF:0,Smooth Jazz Florida Worldwide - 128 kbit/s country="United States" countrycode="US"
+http://144.217.158.59:5120/stream/1/
+#EXTINF:0,Smooth Jazz - Tampa Bay WJTB-DB - 128 kbit/s country="United States" countrycode="US"
+http://144.217.158.59:5294/stream/1/
+#EXTINF:0,MRG.fm – Jazz Radio
+http://62.149.196.16:8040/stream/
+#EXTINF:0,Qfm 94.3
+http://51.255.235.165:5092/stream
+#EXTINF:0,moonradio country="Germany" countrycode="DE"
+http://moonradio.stream.laut.fm/moonradio
+#EXTINF:0,noise country="Germany" countrycode="DE"
+http://noise.stream.laut.fm/noise
+#EXTINF:0,WOBO (Batavia) country="Germany" countrycode="DE"
+https://aphilia.stream.laut.fm/aphilia?t302=2020-04-23_12-18-13&uuid=b334afdb-b647-42c9-8222-7ff281115fef
+#EXTINF:0,Geoff FM
+http://82.65.128.140:9000/
+#EXTINF:0,Jazz Radio Ireland country="Ireland" countrycode="IE"
+http://carina.streamerr.co:8116/stream
+#EXTINF:0,Smooth Jazz Wave Sarasota HD - 128 kbit/s
+http://144.217.158.59:5012/stream/1/
+#EXTINF:0,Vintage Broadcast
+http://s9.myradiostream.com:8724/stream/1/
+#EXTINF:0,Smooth Wave Worldwide
+http://server.webnetradio.net:5074/stream
+#EXTINF:0,Qfm Jazz - 128 kbit/s
+http://51.255.235.165:5092/stream/1/
+#EXTINF:0,Smooth Jazz Mix NYC
+http://server.webnetradio.net:5024/stream
+#EXTINF:0,Radio OneFive
+https://c32.radioboss.fm:18498/stream
+#EXTINF:0,vipergroup country="Germany" countrycode="DE"
+http://vipergroup.stream.laut.fm/vipergroup
+#EXTINF:0,RadioTamTam country="France" countrycode="FR"
+http://listen.radioking.com/radio/10736/stream/21710
+#EXTINF:0,JazzRadio (MRG.fm) - 128 kbit/s
+http://62.149.196.16:8040/stream/1/
+#EXTINF:0,MerryChristmas radio country="France" countrycode="FR"
+http://manager.conceptradio.fr:2440/stream
+#EXTINF:0,SpiritPlants Radio
+https://s6.yesstreaming.net:17101/stream
+#EXTINF:0,Smooth Jazz Klassik Radio country="Germany" countrycode="DE"
+https://klassikr.streamabc.net/klr-smooth-mp3-128-7968529
+#EXTINF:0,Love Jazz Florida - 128 kbit/s country="United States" countrycode="US"
+http://hestia2.cdnstream.com:80/1260_64
+#EXTINF:0,Smooth Jazz Mix NYC - 128 kbit/s
+http://144.217.158.59:5024/stream/1/
+#EXTINF:0,MandisPro Radio Station
+http://i9.streams.ovh:19045/stream
+#EXTINF:0,jettech fm country="Germany" countrycode="DE"
+http://jettech-fm.stream.laut.fm/jettech-fm
+#EXTINF:0,JFM Radio
+https://c19.radioboss.fm:8123/stream
+#EXTINF:0,Toksyna FM  Chillout &amp; More - 128 kbit/s
+http://s01.toksyna.fm:8050/stream/1/
+#EXTINF:0,Smooth Jazz Oasis
+http://144.217.158.59:5330/stream
+#EXTINF:0,Smooth Jazz Florida HD with Waves of Smooth M country="United States" countrycode="US"
+http://server.webnetradio.net:5105/stream
+#EXTINF:0,Relax Українською
+https://tavr.tvstitch.com/RadioRelax_Ukr
+#EXTINF:0,Smooth Jazz Tampa Plus
+http://server.webnetradio.net:5064/stream
+#EXTINF:0,musikzirkus country="Germany" countrycode="DE"
+http://musikzirkus.stream.laut.fm/musikzirkus
+#EXTINF:0,Smooth Jazz Tampa Mobile 64K
+http://144.217.158.59:5191/stream
+#EXTINF:0,Brokenbeats.net - Atmospheric Drum&#039;n&#039;Base DNB s0urce - 128 kbit/s
+http://brokenbeats.net:8000/radiosource
+#EXTINF:0,Radio du bord de l'eau country="France" countrycode="FR"
+https://listen.radioking.com/radio/181657/stream/223426
+#EXTINF:0,KTTZ-HD2 – KTTZ-HD2 country="The United States Of America" countrycode="US"
+http://18443.live.streamtheworld.com/KTTZHD2
+#EXTINF:0,Blues Italia country="Germany" countrycode="DE"
+https://bluesitalia.stream.laut.fm/bluesitalia?t302=2026-08-09_15-02-02&uuid=56ea3df2-bf93-48d5-b70e-ca80265f1149
+#EXTINF:0,WRSarthe country="France" countrycode="FR"
+https://listen.radioking.com/radio/13565/stream/25907
+#EXTINF:0,nofate country="Germany" countrycode="DE"
+https://nofate.stream.laut.fm/nofate?ref=radiode&t302=2026-08-09_15-51-32&uuid=c9a22062-26e9-468a-bc1f-883dc5a45d9e
+#EXTINF:0,Ruhrtal FM laut.fm country="Germany" countrycode="DE"
+http://ruhrtal-fm.stream.laut.fm/ruhrtal-fm?ref=vtuner
+#EXTINF:0,Ruhrtal FM country="Germany" countrycode="DE"
+https://ruhrtal-fm.stream.laut.fm/ruhrtal-fm?t302=2026-08-09_15-02-43&uuid=1027568a-0ec9-47f2-a984-2e6e8bb2943e
+#EXTINF:0,A1 Smooth Jazz Oasis
+http://server.webnetradio.net:5394/stream
+#EXTINF:0,MaxeinsDreissig country="Germany" countrycode="DE"
+https://maxeinsdreissig.stream.laut.fm/maxeinsdreissig?t302=2026-08-09_15-00-53&uuid=64013914-38c0-42fe-af46-e8717ddc33bd
+#EXTINF:0,WDNA 88.9 country="United States" countrycode="US"
+http://us9.streamingpulse.com:7033/stream
+#EXTINF:0,mlg-radio Listen live country="Germany" countrycode="DE"
+https://mlg-radio.stream.laut.fm/mlg-radio?ref=radiode&t302=2026-08-09_15-01-56&uuid=f41fc363-c155-41fa-9712-174a1c19768a
+#EXTINF:0,smoothjazzgold country="Germany" countrycode="DE"
+http://smoothjazzgold.stream.laut.fm/smoothjazzgold
+#EXTINF:0,Radio Manouche
+http://stream.radiomanouche.com:8118/listen
+#EXTINF:0,jazz world country="Germany" countrycode="DE"
+http://jazzworld.stream.laut.fm/jazz_world?t302=2026-08-09_17-51-47&uuid=38578a5c-364d-5456-63da-22d6c4bce4e3
+#EXTINF:0,radionasty country="Germany" countrycode="DE"
+http://radionasty.stream.laut.fm/radionasty
+#EXTINF:0,allthemusic country="Germany" countrycode="DE"
+http://allthemusic.stream.laut.fm/allthemusic
+#EXTINF:0,weihnachtszauber country="Germany" countrycode="DE"
+https://weihnachtszauber.stream.laut.fm/weihnachtszauber?ref=radiode&t302=2026-08-09_15-51-34&uuid=bffec534-fe80-441f-a9ed-0462e4f758c9
+#EXTINF:0,Sacramento Smooth Jazz country="The United States Of America" countrycode="US"
+https://das-edge14-live365-dal02.cdnstream.com/a47379_2
+#EXTINF:0,R&B Hall of Fame Radio country="The United States Of America" countrycode="US"
+https://das-edge16-live365-dal02.cdnstream.com/a71005
+#EXTINF:0,Mio Radio
+http://s2.myradiostream.com:13662/
+#EXTINF:0,Sacramento Smooth Jazz Radio country="The United States Of America" countrycode="US"
+https://das-edge11-live365-dal03.cdnstream.com/a47379_2
+#EXTINF:0,New Morning country="France" countrycode="FR"
+https://listen.radioking.com/radio/605/stream/62902
+#EXTINF:0,Radio Comunal Santo Domingo FM 97.5 country="Argentina" countrycode="AR"
+http://server1.veemesoft.com.ar:10087/stream/
+#EXTINF:0,24-7 Smooth Jazz Radio
+https://jking.cdnstream1.com/b22139_128mp3?listenerId=esTrackblock0467295&ampaw_0_1st.playerid=esPlayer&ampaw_0_1st.skey=1694990486
+#EXTINF:0,WCDI - Home Of Compound， Concentrate&#x27;s and Coffee Radio country="The United States Of America" countrycode="US"
+https://das-edge63-live365-dal03.cdnstream.com/a67895
+#EXTINF:0,Smooth Groove Radio &quot;The Vibe&quot; - 320 kbit/s
+http://192.95.18.39:5224/stream/1/
+#EXTINF:0,WWVL 93.1 Smooth Jazz country="The United States Of America" countrycode="US"
+https://das-edge12-live365-dal02.cdnstream.com/a76245
+#EXTINF:0,Swingtime country="Germany" countrycode="DE"
+https://swingtime.stream.laut.fm/swingtime?t302=2026-08-09_15-51-48&uuid=6fde219b-d5e8-4708-a123-542364eaf857
+#EXTINF:0,bisquit country="Germany" countrycode="DE"
+http://bisquit.stream.laut.fm/bisquit
+#EXTINF:0,WUCF-HD2_Fallback - 128 kbit/s country="United States" countrycode="US"
+https://peridot.streamguys1.com:7835/WUCF-HD2-fallback
+#EXTINF:0,weekendradio country="Germany" countrycode="DE"
+http://weekendradio.stream.laut.fm/weekendradio
+#EXTINF:0,Radio Ganymed country="Germany" countrycode="DE"
+http://ganymed.stream.laut.fm/ganymed?pl=m3u&#038t302=2021-01-17_15-35-34&#038uuid=cbf9de6e-8040-47ae-a542-8be77733a519
+#EXTINF:0,Ministry of Soul - Jazz country="Germany" countrycode="DE"
+https://jazz.stream.laut.fm/jazz?t302=2026-08-09_15-51-33&uuid=dc2a86d2-a688-4c18-a767-a64a64ebeeab
+#EXTINF:0,Hit Skyrock Listen live
+https://icecast.skyrock.net/s/hit_skyrock_aac_128k?tvr_name=radiofr&tvr_section1=64aac
+#EXTINF:0,Animika Radio
+http://sirius.shoutca.st:8241/
+#EXTINF:0,soundboxe country="Germany" countrycode="DE"
+https://soundboxe.stream.laut.fm/soundboxe?ref=radiode&t302=2026-08-09_15-51-26&uuid=0c93d8b8-5c4f-4553-9ada-d20d86baa176
+#EXTINF:0,Landau HD Stereo
+http://s2.radio.co/s7d4d00d9c/listen
+#EXTINF:0,KEEP country="The United States Of America" countrycode="US"
+https://das-edge14-live365-dal02.cdnstream.com/a85804
+#EXTINF:0,1000 Smooth Hits Radio country="Germany" countrycode="DE"
+https://1000smoothhits.stream.laut.fm/1000smoothhits?t302=2026-08-09_15-01-11&uuid=6dac3a58-5237-4cbc-9775-47b2c3bb43f9
+#EXTINF:0,WLCB 101.5FM - WLCB-LP country="The United States Of America" countrycode="US"
+https://seahorse.juststreamwith.us:8006/stream
+#EXTINF:0,burningheart country="Germany" countrycode="DE"
+http://burningheart.stream.laut.fm/burningheart
+#EXTINF:0,Radio mArt - Powered by Bombelman.com
+https://beta.surilive.com:8380/stream
+#EXTINF:0,limbimusic country="Germany" countrycode="DE"
+http://limbimusic.stream.laut.fm/limbimusic
+#EXTINF:0,Ruhrstream country="Germany" countrycode="DE"
+https://ruhrstream.stream.laut.fm/ruhrstream
+#EXTINF:0,swing country="Germany" countrycode="DE"
+http://swing.stream.laut.fm/swing
+#EXTINF:0,Radio 24-7 Smooth Jazz
+https://jking.cdnstream1.com/b22139_128mp3?listenerId=esTrackblock0467295u0026aw_0_1st.playerid=esPlayeru0026aw_0_1st.skey=1694990486
+#EXTINF:0,All About Us Radio country="The United States Of America" countrycode="US"
+https://das-edge16-live365-dal02.cdnstream.com/a04815
+#EXTINF:0,K 50 P country="Germany" countrycode="DE"
+https://k50p.stream.laut.fm/k50p?ref=radiode&t302=2026-08-09_15-51-51&uuid=3fa520ba-7df2-4f9b-bef1-1cf759ae795e
+#EXTINF:0,WJAM The New Beat Radio 104.3 country="United States" countrycode="US"
+http://nap.casthost.net:8991
+#EXTINF:0,FAME 95 FM Radio
+https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:0,Radio Art - Smooth Up Tempo country="Greece" countrycode="GR" language="english" codec="MP3"
+http://air.radioart.com/fSmooth_up_tempo.mp3
+#EXTINF:0,United Music Cool Jazz country="Italy" countrycode="IT" codec="MP3"
+http://icy.unitedradio.it/um039.mp3
+#EXTINF:0,Trippin N Rhythm Radio country="Hungary" countrycode="HU" codec="MP3"
+https://s25.ssl-stream.com:8030/TrippinNRhythm.mp3
+#EXTINF:0,JAZZGROOVE.org - Mix #1 (64k) countrycode="XX" codec="AAC"
+http://streams.radiomast.io/700d62fe-dcc8-4171-a430-0f0393320b3d
+#EXTINF:0,011.FM - Holiday Smooth Jazz - 192 kbit/s
+http://listen.011fm.com:80/stream40
+#EXTINF:0,011.FM - Smooth Jazz - 192 kbit/s
+http://listen.011fm.com:80/stream23
+#EXTINF:0,Calm Radio - Smooth Jazz
+http://streams.calmradio.com:7928/stream
+#EXTINF:0,plaste und elaste country="Germany" countrycode="DE"
+http://plasteundelaste.stream.laut.fm/plaste_und_elaste?uuid=65286ce2-7b5a-5c3c-5f9a-13ab18caddbc&t302=2026-08-09_17-51-44
+#EXTINF:0,Josy Music Live Swing
+http://dj91.hostingnuclear.com:8146/stream
+#EXTINF:0,011.FM - Jazz Collection - 192 kbit/s
+http://listen.011fm.com:80/stream11
+#EXTINF:0,011.FM - Holiday Swing - 192 kbit/s
+http://listen.011fm.com:80/stream44
+#EXTINF:0,113FM Radio – Elevator
+http://113fm-edge1.cdnstream.com/1813_128
+#EXTINF:0,Hotmixradio Cocktail Groove
+https://streaming.hotmixradio.com/hotmix-cocktail-groove-en-mp3?
+#EXTINF:0,AceRadio-The Vocal Jazz Channel - 128 kbit/s
+http://bigrradio.cdnstream1.com/5127_128
+#EXTINF:0,sugarshock country="Germany" countrycode="DE"
+http://sugarshock.stream.laut.fm/sugarshock
+#EXTINF:0,96.9 The Oasis - 192 kbit/s
+http://192.211.51.158:5014/stream/1/
+#EXTINF:0,101.5 The Cat
+https://audio-edge-cmc51.fra.h.radiomast.io/81503ecf-3702-4de7-a3d6-92fc7f44ba02
+#EXTINF:0,Posusje
+http://91.98.38.207:9994/;
+#EXTINF:0,Beyond Words
+http://hemnos.cdnstream.com/1469_128
+#EXTINF:0,bigFM LoFi Focus Radio country="Germany" countrycode="DE"
+https://audiotainment-sw.streamabc.net/atsw-lofifocus-mp3-128-3757575?sABC=6n78n01p%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786290204
+#EXTINF:0,AceRadio-The Smooth Jazz Channel - 128 kbit/s
+http://bigrradio.cdnstream1.com/5123_128
+#EXTINF:0,Arctic Outpost AM1270 country="Norway" countrycode="NO" codec="MP3"
+http://radio.streemlion.com:3470/stream
+#EXTINF:0,Superfly Jazz countrycode="XX" codec="MP3"
+http://web.stream.superfly.fm/superfly-jazz/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,[Xena Radio] country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+http://pstnet7.shoutcastnet.com:10080/stream
+#EXTINF:0,Aires de Colombia fm country="Colombia" countrycode="CO" codec="MP3"
+https://radio.milivingradio.com/listen/aires_colombia/radio.mp3
+#EXTINF:0,Teleradio Cambio Digital
+https://sp3.servidorrprivado.com/8238/stream
+#EXTINF:0,Ilizwi FM country="South Africa" countrycode="ZA"
+https://sv2.famcast.co.za/stream/ilizwi_fm
+#EXTINF:0,Smooth Jazz Classics country="The United States Of America" countrycode="US"
+https://das-edge12-live365-dal02.cdnstream.com/a06842
+#EXTINF:0,jazzloft - 128 kbit/s country="Germany" countrycode="DE"
+http://jazzloft.stream.laut.fm/jazzloft?t302=2025-10-29_11-34-59&uuid=8c546285-9be6-45d7-8551-e875897bacec
+#EXTINF:0,youngpirateradio country="Germany" countrycode="DE"
+http://youngpirateradio.stream.laut.fm/youngpirateradio
+#EXTINF:0,Aminosound Listen live country="Germany" countrycode="DE"
+https://aminosound.stream.laut.fm/aminosound?t302=2026-08-09_15-51-53&uuid=d89fc682-ada9-49fb-b869-a41b8ae17783
+#EXTINF:0,WDHR Radio - WNUA country="United States" countrycode="US"
+http://usa6.fastcast4u.com:5886/stream
+#EXTINF:0,Smooth Jazz - Tampa Bay
+http://144.217.158.59:5290/
+#EXTINF:0,Radio Fischer country="Germany" countrycode="DE"
+https://radiofischer.stream.laut.fm/radiofischer
+#EXTINF:0,OndaJazz country="Italy" countrycode="IT"
+http://s3.mediastreaming.it:7190/
+#EXTINF:0,Smooth Jazz - Tampa Bay HD - 128 kbit/s
+http://144.217.158.59:5270/stream/1/
+#EXTINF:0,ms2 country="Germany" countrycode="DE"
+http://ms2.stream.laut.fm/ms2
+#EXTINF:0,Absoluta Web Radio
+https://stm1.stmsrv.com:8408/stream
+#EXTINF:0,WWNO-HD3 Jazz 89.9 FM country="United States" countrycode="US"
+https://tektite.streamguys1.com:5145/wwnojazz
+#EXTINF:0,Concertzender - World of Jazz country="Netherlands" countrycode="NL"
+https://streams.greenhost.nl:8006/jazz
+#EXTINF:0,radio-mic Listen live country="Germany" countrycode="DE"
+https://radio-mic.stream.laut.fm/radio-mic?ref=radiode&t302=2026-08-09_15-01-53&uuid=7e091499-91f6-4589-b05b-3e4973cf2b98
+#EXTINF:0,radioreisefm country="Germany" countrycode="DE"
+http://radioreisefm.stream.laut.fm/radioreisefm
+#EXTINF:0,1 4 1 country="Germany" countrycode="DE"
+http://1-4-1.stream.laut.fm/1-4-1
+#EXTINF:0,radioboat country="Germany" countrycode="DE"
+https://radioboat.stream.laut.fm/radioboat?ref=radiode&t302=2026-08-09_15-02-45&uuid=e65e490a-368f-4b33-bc86-ebeda97d95ea
+#EXTINF:0,Radio Isluga country="Chile" countrycode="CL"
+http://server2.mundonline.cl:9316/stream
+#EXTINF:0,Cherie Jazzy
+https://streaming.nrjaudio.fm/ou5efoirv93h?
+#EXTINF:0,WFAH 102.1 FM country="The United States Of America" countrycode="US"
+https://das-edge13-live365-dal02.cdnstream.com/a82829
+#EXTINF:0,URBAN INFLUENCER RADIO country="The United States Of America" countrycode="US"
+https://das-edge13-live365-dal02.cdnstream.com/a95320
+#EXTINF:0,NORA Webstream Live country="Germany" countrycode="DE"
+https://regiocast.streamabc.net/regc-norawebstream-mp3-128-4596562?sABC=651r5o0p%230%235580o6p35q4694849425014209409q6p%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradioboxskey:1696488204
+#EXTINF:0,Sublime Smooth country="The United States Of America" countrycode="US"
+https://22713.live.streamtheworld.com/WEB23_MP3_SC
+#EXTINF:0,Smooth Jazz Mix New York radio country="The United States Of America" countrycode="US"
+https://das-edge12-live365-dal02.cdnstream.com/a49349
+#EXTINF:0,nebenwelten laut.fm country="Germany" countrycode="DE"
+http://nebenwelten.stream.laut.fm/nebenwelten?ref=vtuner
+#EXTINF:0,Cool Jazz Florida - 128 kbit/s country="United States" countrycode="US"
+http://162.244.80.20:6948/stream/1/
+#EXTINF:0,2bClub country="Germany" countrycode="DE"
+https://2bclub.stream.laut.fm/2bclub
+#EXTINF:0,Meggpool country="Germany" countrycode="DE"
+https://meggpool.stream.laut.fm/meggpool?t302=2026-08-09_15-02-06&uuid=b0552fcf-b487-43ea-b300-1233a707c805
+#EXTINF:0,EPIC CLASSICAL - Classical Study country="Germany" countrycode="DE"
+https://0nlineradio.stream13.radiohost.de/classical-classical-study?upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg4MDAzJmQ9ODJmOGI4NjRjMWM3MjczYjU5OTI
+#EXTINF:0,brankos radio station country="Germany" countrycode="DE"
+http://brankos-radio-station.stream.laut.fm/brankos-radio-station
+#EXTINF:0,Sublime FM - Smooth Jazz country="The United States Of America" countrycode="US"
+https://20133.live.streamtheworld.com/SUBLIME_SC
+#EXTINF:0,The Wave Tampa Bay country="The United States Of America" countrycode="US"
+https://das-edge12-live365-dal02.cdnstream.com/a03391
+#EXTINF:0,Radio Bistro
+https://listen.mixfeever.com/feevermix12
+#EXTINF:0,SunriseFm London country="United Kingdom" countrycode="GB"
+https://broadcast.shoutstream.co.uk:8006/stream
+#EXTINF:0,Dayton Public Schools
+http://backbonenetworks.streamguys.com/dayton
+#EXTINF:0,95.5 Smooth Jazz Radio - 128 kbit/s
+http://144.217.158.59:5176/stream/1/
+#EXTINF:0,SongCast Radio - Jazz
+http://www.songcastradio.com:9020/
+#EXTINF:0,rockandrollradio country="Germany" countrycode="DE"
+http://rockandrollradio.stream.laut.fm/rockandrollradio
+#EXTINF:0,MA:-Yabiladi Maroc Rap country="Morocco" countrycode="MA"
+http://media.yabiladi.com:9100/
+#EXTINF:0,burlesque country="Germany" countrycode="DE"
+http://burlesque.stream.laut.fm/burlesque
+#EXTINF:0,Jazz So Smooth - GotRadio
+https://pureplay.cdnstream1.com/6049_64.aac
+#EXTINF:0,Smooth Jazz - Tampa Bay - 128 kbit/s
+http://144.217.158.59:5250/stream/1/
+#EXTINF:0,Show Time country="Germany" countrycode="DE"
+https://showtime.stream.laut.fm/showtime
+#EXTINF:0,Jazz Christmas country="Germany" countrycode="DE"
+https://jazzchristmas.stream.laut.fm/jazzchristmas?t302=2022-10-07_13-14-42&ampuuid=d979b0a3-182d-45cc-8c5f-a4d47a74b871
+#EXTINF:0,Klassik Radio Smooth - 128 kbit/s country="Germany" countrycode="DE"
+http://klassikr.streamabc.net/klr-smooth-mp3-128-7968529?sABC=6901sq12%230%232734r319n1331sp86602p728p4o3qq8p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1761738002
+#EXTINF:0,Just Jazz country="Germany" countrycode="DE"
+https://justjazz.stream.laut.fm/justjazz
+#EXTINF:0,spielbuehne country="Germany" countrycode="DE"
+http://spielbuehne.stream.laut.fm/spielbuehne
+#EXTINF:0,LoveSmoothJazz.com
+https://streamingv2.shoutcast.com/lovesmoothjazzcom
+#EXTINF:0,Radio Aphilia country="Germany" countrycode="DE"
+https://aphilia.stream.laut.fm/aphilia?t302=2026-08-09_15-50-52&uuid=852c0fa4-682d-4c75-9d17-137aac7adcca
+#EXTINF:0,iFusion Radio country="France" countrycode="FR"
+https://listen.radioking.com/radio/523747/stream/582004
+#EXTINF:0,Power Smooth Jazz country="Turkey" countrycode="TR"
+https://listen.powerapp.com.tr/powersmoothjazz/abr/powersmoothjazz/256/chunks.m3u8
+#EXTINF:0,jukejoint country="Germany" countrycode="DE"
+http://jukejoint.stream.laut.fm/jukejoint
+#EXTINF:0,MAGIC Jazz country="Germany" countrycode="DE"
+https://jazz.stream.laut.fm/jazz?t302=2026-08-09_15-02-43&uuid=64b8ca09-6466-4fad-8e75-6343ba1d571f
+#EXTINF:0,Thejazzofwiesbaden country="Germany" countrycode="DE"
+http://thejazzofwiesbaden.stream.laut.fm/thejazzofwiesbaden?t302=2026-08-09_13-47-40&uuid=fcd5ff99-6709-48c4-88c2-82562fed4ac6
+#EXTINF:0,hanseswing country="Germany" countrycode="DE"
+https://hanseswing.stream.laut.fm/hanseswing?ref=radiode&t302=2026-08-09_15-51-00&uuid=a721a9b6-a0e9-4eb9-83f6-54f9680963b1
+#EXTINF:0,Smooth Jazz Wave country="The United States Of America" countrycode="US"
+https://das-edge62-live365-dal03.cdnstream.com/a64254
+#EXTINF:0,Swing Street
+https://s1.voscast.com:10413/stream
+#EXTINF:0,BayShore Radio Network
+http://149.56.157.81:8830/stream
+#EXTINF:0,KUAW country="United States" countrycode="US"
+https://c15.radioboss.fm:18219/stream
+#EXTINF:0,JAZZGROOVE.org - Dream (64k) country="United Kingdom" countrycode="GB" codec="AAC"
+http://streams.radiomast.io/023112c3-d0cc-4741-a54c-17db2098c54c
+#EXTINF:0,95.5 Charivari - Lounge Listen live country="Germany" countrycode="DE"
+https://edge13.stream.charivari.de/955charivari-lounge/stream/mp3?aggregator=RDs24_rs24_stream24
+#EXTINF:0,WLOQ Radio country="The United States Of America" countrycode="US"
+https://stream.revma.ihrhls.com/zc5157
+#EXTINF:0,The Soul of London Radio country="United Kingdom" countrycode="GB"
+https://londonsoulradio.out.airtime.pro/londonsoulradio_a
+#EXTINF:0,WVGT Smooth 97.1 FM country="United States" countrycode="US"
+https://jlespera.radioca.st
+#EXTINF:0,ICN Radio
+https://icnradiostream.out.airtime.pro/icnradiostream_a
+#EXTINF:0,apollo radio country="Germany" countrycode="DE" codec="MP3"
+http://web.radio.apolloradio.de/apollo-radio/stream/mp3?aggregator=icecastdirectory
+#EXTINF:0,laut.fm / electro-swing country="Germany" countrycode="DE"
+https://electro-swing.stream.laut.fm/electro-swing?t302=2020-04-23_06-08-10&uuid=c9dd14b5-af64-4f94-af31-1e914ba2c32f
+#EXTINF:0,RMF ON – RMF Smooth jazz
+http://195.150.20.242:8000/rmf_smooth_jazz
+#EXTINF:0,Smooth Jazz WNUA 95.5 Chicago country="The United States Of America" countrycode="US"
+https://das-edge11-live365-dal03.cdnstream.com/a63182
+#EXTINF:0,Big R Radio - Latin Jazz
+https://bigrradio.cdnstream1.com/5224_128
+#EXTINF:0,Notélé Live country="Belgium" countrycode="BE"
+http://streaming01.divercom.be:1935/notele_live/_definst_/direct.stream/playlist.m3u8
+#EXTINF:0,Louisiana Gumbeaux Radio
+http://server2.fleetradionetwork.com:7010/;
+#EXTINF:0,Virginia Fleet Radio
+http://server2.fleetradionetwork.com:7400/;
+#EXTINF:0,Big R Radio - Christmas Rock
+https://bigrradio.cdnstream1.com/5192_128
+#EXTINF:0,ilTergi Radio country="France" countrycode="FR"
+https://listen.radioking.com/radio/90379/stream/128782
+#EXTINF:0,Magic Radio FM
+http://cloudstream2030.conectarhosting.com:8324/stream/
+#EXTINF:0,95.5 Smooth Jazz Radio
+http://server.webnetradio.net:5176/stream
+#EXTINF:0,NRG. NEXT RADIO GENERATON - SMOOTH - 128 kbit/s country="Greece" countrycode="GR"
+http://s5.onweb.gr:8488
+#EXTINF:0,Chérie FM Jazzy Radio
+https://streaming.nrjaudio.fm/ouhmq3apu6pb?
+#EXTINF:0,1.FM - Adore Jazz - Pop Hits from Switzerland country="Switzerland" countrycode="CH"
+https://strm112.1.fm/ajazz_mobile_mp3?stream
+#EXTINF:0,GoldenRB
+http://www.streamcontrol.net:14000/live
+#EXTINF:0,aphilia country="Germany" countrycode="DE"
+https://aphilia.stream.laut.fm/aphilia?ref=radiode&t302=2026-08-09_15-51-20&uuid=2f741fdb-c0d9-4069-8b9a-bc068119dc08
+#EXTINF:0,TC Radio Network - 128 kbit/s
+http://www.streamcontrol.net:13060/stream/1/
+#EXTINF:0,BigR - Christmas Rock
+https://bigrradio.cdnstream1.com/5192_48
+#EXTINF:0,The Source Smooth Jazz Radio - KJAC.DB - 128 kbit/s country="United States" countrycode="US"
+http://s4.nexuscast.com:8020/stream/1/
+#EXTINF:0,Milano Lounge Radio country="Germany" countrycode="DE"
+https://electrolounge.stream.laut.fm/electrolounge
+#EXTINF:0,jazzpusher country="Germany" countrycode="DE"
+https://jazzpusher.stream.laut.fm/jazzpusher?ref=radiode&t302=2026-08-09_15-02-42&uuid=10a596bb-40b2-473f-ab31-51084f8a943d
+#EXTINF:0,Radio Dreams country="France" countrycode="FR"
+https://listen.radioking.com/radio/292/stream/1409?
+#EXTINF:0,The Source: Smooth Jazz Radio
+http://s4.nexuscast.com:8020/;
+#EXTINF:0,1-4-1 Groove Station country="Germany" countrycode="DE"
+https://1-4-1.stream.laut.fm/1-4-1?t302=2026-08-09_15-42-51&uuid=103db3c6-97ca-468e-bc42-1bd9a1d354c0
+#EXTINF:0,Yimago Jazz (The World's Jazz Station) radio
+https://cast1.torontocast.com:1855/stream
+#EXTINF:0,High Plains Public Radio country="The United States Of America" countrycode="US" codec="MP3"
+https://14843.live.streamtheworld.com/KANZFM_HPPR.mp3?dist=onlineradiobox
+#EXTINF:0,Jazzy 99.1 country="The United States Of America" countrycode="US" codec="MP3"
+https://15113.live.streamtheworld.com/SAM08AAC039.mp3
+#EXTINF:0,Radio Invisible
+https://radios.solumedia.com/6412/stream
+#EXTINF:0,Radio Dada country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+https://live.laris.ro:8004/radiodada128.mp3
+#EXTINF:0,CapRadio - Music country="The United States Of America" countrycode="US" codec="MP3"
+https://18433.live.streamtheworld.com/KXPR.mp3?dist=onlineradiobox
+#EXTINF:0,BMB Soul Radio 365 country="The United States Of America" countrycode="US"
+https://das-edge11-live365-dal03.cdnstream.com/a65425
+#EXTINF:0,Radio Hayama radio
+http://208.115.220.38:8073/
+#EXTINF:0,Coast Jazz Radio country="The United States Of America" countrycode="US"
+https://das-edge13-live365-dal02.cdnstream.com/a75876
+#EXTINF:0,The Mellow Guitar Place Radio
+https://login.webinternetradio.com/mellowguitarplace
+#EXTINF:0,TSOG Radio
+https://tsogradio.out.airtime.pro/tsogradio_a
+#EXTINF:0,El Rocanrosaurio
+https://rocanrosaurio-mayeutica.radioca.st/stream
+#EXTINF:0,RauteMusik - Deutschrap Classic Listen live country="Germany" countrycode="DE"
+https://rautemusik.stream17.radiohost.de/rm-deutschrap-classic_mp3-192?ref=rm5beta&upd-meta&upd-scheme=https&_art=dD0xNzg2MjkwOTU5JmQ9OTY2MjdjMGUyMzAwOGUxM2NlZTY
+#EXTINF:0,WSCR Soul City Radio country="United States" countrycode="US"
+https://www.streamvortex.com:8444/s/10690/
+#EXTINF:0,Buglecall Radio country="Germany" countrycode="DE"
+https://buglecallradio.stream.laut.fm/buglecallradio?ref=radiode&t302=2026-08-09_15-51-04&uuid=11e71a5f-a017-4a78-9320-7e3bd69bc9af
+#EXTINF:0,Radio 1920 Listen live country="Germany" countrycode="DE"
+https://radio1920.stream.laut.fm/radio1920?ref=radiode&t302=2026-08-09_15-51-46&uuid=2333531b-0092-4166-b193-424cbb9d32c7
+#EXTINF:0,KCRW News country="United States" countrycode="US"
+https://streams.kcrw.com/news24_mp3
+#EXTINF:0,JazzKeyn
+http://radio.jazz.moscow:8000
+#EXTINF:0,RIB Web Radio
+https://s30.myradiostream.com/:31608/
+#EXTINF:0,WBAA country="United States" countrycode="US"
+http://purdue.streamguys1.com:80/wbaa-news
+#EXTINF:0,Rádio Feliz FM - Teresina Listen live
+https://cloud1.cdnseguro.com:19374/
+#EXTINF:0,legacyAlli Radio
+https://ec1.yesstreaming.net:1700/
+#EXTINF:0,Radio Regent
+https://streamer.radio.co/se3e1e3815/listen
+#EXTINF:0,Bayern 2 Süd country="Germany" countrycode="DE"
+https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F444y2sh&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg4MDUwJmQ9ZmNmZjRjN2ZhNmI3MzlhMGMxYTM
+#EXTINF:0,The Penthouse Radio
+https://ssl.nexuscast.com:9046/
+#EXTINF:0,0nlineradio JAZZ country="Germany" countrycode="DE"
+https://0nlineradio.stream13.radiohost.de/0r-jazz?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg4MDEwJmQ9ZjIwOGJkMzk4OTA0ZjgwNzI4OTg
+#EXTINF:0,Tonic Radio Jazz Clubbing country="Switzerland" countrycode="CH" codec="MP3"
+https://tonicradio100ladies.ice.infomaniak.ch/tonicradio100ladies-128.mp3
+#EXTINF:0,Jazz Club Bandstand codec="MP3"
+https://cast1.torontocast.com:2060/.mp3
+#EXTINF:0,Sky Radio Smooth Hits - 128 kbit/s country="The United States Of America" countrycode="US" codec="MP3"
+https://29043.live.streamtheworld.com/SRGSTR15.mp3
+#EXTINF:0,WEKU 88.9 – WEKP country="The United States Of America" countrycode="US"
+http://26193.live.streamtheworld.com/WEKUFM
+#EXTINF:0,SMOOTH953 - 128 kbit/s country="The United States Of America" countrycode="US"
+https://23093.live.streamtheworld.com/SMOOTH953_AAC48.aac
+#EXTINF:0,[RMF SMOOTH JAZZ ] - 128 kbit/s country="Poland" countrycode="PL"
+http://rs8-krk2-cyfronet.rmfstream.pl/SJAZZ
+#EXTINF:0,Yimago Jazz country="The United States Of America" countrycode="US"
+https://strw3.openstream.co/872?aw_0_1st.collectionid%3D3666%26stationId%3D3666%26publisherId%3D896%26k%3D1786283264
+#EXTINF:0,Alterground Radio
+https://servidor21.brlogic.com:7178/live
+#EXTINF:0,EPIC CLASSICAL - Classical Background Music country="Germany" countrycode="DE"
+https://0nlineradio.stream13.radiohost.de/classical-classical-background-music?upd-meta&upd-scheme=https&_art=dD0xNzg2MjkwNDU0JmQ9MWI0YzQ3OWNiZDRhNTM2ZDg5NDI
+#EXTINF:0,RauteMusik - Volksmusik Listen live country="Germany" countrycode="DE"
+https://rautemusik.stream48.radiohost.de/volksmusik?upd-meta&upd-scheme=https&_art=dD0xNzg2MjkwOTkxJmQ9YjA4NjE1YWFjYzNiMGYyN2FiNjk
+#EXTINF:0,Rádio Web Piramusic country="Brazil" countrycode="BR"
+https://s22.maxcast.com.br:8048/live?id=1340137844631
+#EXTINF:0,WRJR Real Jamz Radio country="United States" countrycode="US"
+https://s3.radio.co/s851f21496/low
+#EXTINF:0,MC2 New Age country="The United States Of America" countrycode="US"
+https://stream.rcs.revma.com/6rzxwqfp81uvv
+#EXTINF:0,SOULFOOD country="Germany" countrycode="DE"
+https://soulfood.stream.laut.fm/soulfood?ref=radiode&t302=2026-08-09_15-01-57&uuid=be3033bc-cfe0-4472-bc39-a2a6f8b2aa26
+#EXTINF:0,KGOU FM country="The United States Of America" countrycode="US"
+https://18123.live.streamtheworld.com/KGOUFMAAC.aac
+#EXTINF:0,Herencia Rumbera radio
+https://sonic.streamseguro.com/8020/stream
+#EXTINF:0,Jazz Clef Radio
+https://s5.radio.co/scfbf24c5e/listen
+#EXTINF:0,WZONRadio
+https://streamer.radio.co/sd0e08970f/listen
+#EXTINF:0,GPB Radio Atlanta – WUWG country="United States" countrycode="US"
+http://gpb.iad.streamguys1.com:80/gpb-atlanta-aac
+#EXTINF:0,Rádio Feliz FM - São Paulo Listen live country="Brazil" countrycode="BR"
+https://cloud1.cdnseguro.com:5520/
+#EXTINF:0,WKYL Classic 102.1 FM country="The United States Of America" countrycode="US"
+https://26443.live.streamtheworld.com/WEKUHD2_SC
+#EXTINF:0,Bellissima Jazz country="The United States Of America" countrycode="US"
+https://strw3.openstream.co/2174?aw_0_1st.collectionid%3D6091%26stationId%3D6091%26publisherId%3D2198%26k%3D1786290704
+#EXTINF:0,KEWU 89.5 country="United States" countrycode="US"
+https://streamer.radio.co/s3ba633066/listen
+#EXTINF:0,WRJR Real Jazz Radio country="United States" countrycode="US"
+https://s3.radio.co/s851f21496/listen
+#EXTINF:0,WUCF - 128 kbit/s country="United States" countrycode="US"
+https://peridot.streamguys1.com:7835/WUCF
+#EXTINF:0,126 The Genesis
+https://s5.radio.co/s1089dc418/listen
+#EXTINF:0,Rádio Studio Souto - Smooth Jazz
+https://centova5.transmissaodigital.com:20037/
+#EXTINF:0,Jazz Radio Swing FM country="Switzerland" countrycode="CH"
+https://swingfm.ice.infomaniak.ch:80/swingfm-128#PLAYLIST:Online radio: SWING Music (www.radio.pervii.com)
+#EXTINF:0,pinguin11 country="Germany" countrycode="DE"
+http://pinguin11.stream.laut.fm/pinguin11
+#EXTINF:0,Star America Radio
+https://s3.radio.co/sde562ed52/listen
+#EXTINF:0,GHP Radio
+https://s2.radio.co/s73944d886/listen
+#EXTINF:0,GotRadio Jazz So Smooth codec="MP3"
+https://pureplay.cdnstream1.com/6049_128.mp3
+#EXTINF:0,Electro Swing by Jazz Radio {Powered by Infomaniak.Net} - 128 kbit/s country="Switzerland" countrycode="CH" codec="MP3"
+https://jazzradio.ice.infomaniak.ch/jazz-wr04-128.mp3
+#EXTINF:0,JazzRadio (MRG.fm) radio country="The United States Of America" countrycode="US"
+https://str3.openstream.co/1837
+#EXTINF:0,Smooth Jazz Florida 64K - 64 kbit/s country="United States" countrycode="US"
+http://144.217.158.59:5148
+#EXTINF:0,Zicline Radio
+https://ecmanager.pro-fhi.net:2360/
+#EXTINF:0,Yimago Jazz (The World's Jazz Station) country="The United States Of America" countrycode="US"
+https://strw3.openstream.co/872?aw_0_1st.collectionid%3D3666%26stationId%3D3666%26publisherId%3D896%26k%3D1786290182
+#EXTINF:0,Static X Radio Reloaded country="The United States Of America" countrycode="US"
+https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1786290696
+#EXTINF:0,Radio Bluesfan country="Germany" countrycode="DE"
+https://bluesfan.stream.laut.fm/bluesfan?t302=2026-08-09_15-02-47&uuid=11963faf-5e87-45b2-9932-4c81379849cd
+#EXTINF:0,ARAdio
+https://listen6.myradio24.com/103703
+#EXTINF:0,Acid Jazz country="Germany" countrycode="DE"
+https://acidjazz.stream.laut.fm/acidjazz?t302=2026-08-09_15-43-55&uuid=59742479-d57b-4c68-98b5-96be0e29a19b
+#EXTINF:0,KWPX Cowpoke Country Radio country="United States" countrycode="US"
+https://pavo.prostreaming.net:8034/stream?hash=1631464002154.mp3
+#EXTINF:0,Powerhitz - Smoov
+https://live.powerhitz.com/smoothjazz
+#EXTINF:0,Relax FM Radio country="Russia" countrycode="RU"
+https://gpm.hostingradio.ru/gpm-relaxfm495.aacp
+#EXTINF:0,JAM98 country="France" countrycode="FR"
+https://listen.radioking.com/radio/513154/stream/571069
+#EXTINF:0,Texas Tech Public Radio - KTTZ-HD2 country="The United States Of America" countrycode="US" codec="MP3"
+https://18443.live.streamtheworld.com/KTTZHD2.mp3?dist=onlineradiobox
+#EXTINF:0,Smoothjazz.Melbourne country="Australia" countrycode="AU"
+https://stream.radio.co/s22b123b09/listen
+#EXTINF:0,Jazz Radio Afro Jazz country="Switzerland" countrycode="CH"
+https://jazz-radio-afro.ice.infomaniak.ch/jazz-radio-afro.aac
+#EXTINF:0,Prairie Public 91.9 Fargo country="The United States Of America" countrycode="US"
+http://18853.live.streamtheworld.com/KCNDHD3_SC
+#EXTINF:0,Radio Monte Carlo 2
+https://stream10.xdevel.com/audio0s977638-2148/stream/icecast.audio
+#EXTINF:0,Metropost Channel Radio country="The United States Of America" countrycode="US"
+https://29083.live.streamtheworld.com/METROFM_SC
+#EXTINF:0,1.FM - Bay Smooth Jazz Radio - 192 kbit/s
+https://strm112.1.fm/smoothjazz_128
+#EXTINF:0,Radio Cóndor
+https://radiolatina.info/8162/stream
+#EXTINF:0,WMKV 89.3 FM country="The United States Of America" countrycode="US"
+https://ice7.securenetsystems.net/WMKVM?
+#EXTINF:0,Radio Band FM country="Brazil" countrycode="BR"
+https://8048.brasilstream.com.br/stream
+#EXTINF:0,WNOZ 95.3 country="The United States Of America" countrycode="US"
+https://ice2.securenetsystems.net/WNOZ
+#EXTINF:0,Rádio Caruá FM 90，1
+https://servidor34.brlogic.com:8112/live
+#EXTINF:0,MC2 Smooth Jazz country="The United States Of America" countrycode="US"
+https://n16.rcs.revma.com/94g6a0cky7uvv?rj-ttl=5&rj-tok=AAABl4fNgIYA-TIkFdVP03z5KA
+#EXTINF:0,KCYI The City Smooth Jazz country="The United States Of America" countrycode="US"
+https://ice23.securenetsystems.net/KCYI
+#EXTINF:0,Smooth Motion FM
+https://vm.motionfm.com/motiontwo_aacp
+#EXTINF:0,X Jazz country="Germany" countrycode="DE"
+http://fluxfm.streamabc.net/flx-xjazz-aacplus-64-9057824?sABC=6n789690%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786287760

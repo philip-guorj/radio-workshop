@@ -1,0 +1,312 @@
+#EXTM3U
+# PACK: 新西兰电台包
+#EXTINF:0,Magic FM country="New Zealand" countrycode="NZ" language="british english,english" codec="AAC"
+https://mediaworks.streamguys1.com/magic_net_icy
+#EXTINF:0,RNZ National MP3 country="New Zealand" countrycode="NZ" language="aboriginal languages,english,maori" codec="MP3"
+http://radionz-ice.streamguys.com/national.mp3
+#EXTINF:0,sleep radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://65.109.81.84:9851/stream
+#EXTINF:0,The Breeze 93.4 country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://mediaworks.streamguys1.com/breeze-akl-high_icy
+#EXTINF:0,新西兰中文广播电台 FM90.6 Radio Chinese country="New Zealand" countrycode="NZ" language="cantonese,chinese,hakka,hokkien" codec="MP3"
+https://s26.myradiostream.com:20274/listen.mp3
+#EXTINF:0,The Sound country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://digitalstreams.mediaworks.nz/sound_net/playlist.m3u8
+#EXTINF:0,Coast FM country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_07AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6193&terminalId=162&territory=NZ
+#EXTINF:0,The Rock - NZ's #1 rock radio station country="New Zealand" countrycode="NZ" codec="AAC"
+https://digitalstreams.mediaworks.nz/rock_net_icy
+#EXTINF:0,The Edge country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://digitalstreams.mediaworks.nz/edge_net/playlist.m3u8
+#EXTINF:0,George FM country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://digitalstreams.mediaworks.nz/george_net/playlist.m3u8
+#EXTINF:0,Channel X country="New Zealand" countrycode="NZ" language="british english,english" codec="AAC"
+https://mediaworks.streamguys1.com/chx_net_icy
+#EXTINF:0,95bFM - FLAC country="New Zealand" countrycode="NZ" language="english" codec="OGG"
+https://streams.95bfm.com/stream112
+#EXTINF:0,The Hits country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6204&terminalId=162&territory=NZ
+#EXTINF:0,Newstalk ZB country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_01AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9631949606&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9631949606&stationid=6187&terminalId=162&territory=NZ
+#EXTINF:0,ZM Wellington (new) country="New Zealand" countrycode="NZ" hls="1" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_33AAC.m3u8
+#EXTINF:0,Brian FM 91.2 Whanganui NZ country="New Zealand" countrycode="NZ" codec="AAC"
+https://ais-sa1.streamon.fm/7100_128k.aac
+#EXTINF:0,RNZ National AAC (128kbps) country="New Zealand" countrycode="NZ" language="english,maori" codec="AAC"
+http://radionz-ice.streamguys.com/National_aac128
+#EXTINF:0,Mai FM country="New Zealand" countrycode="NZ" language="english,kiwi,te reo" codec="AAC"
+https://mediaworks.streamguys1.com/mai_net_icy
+#EXTINF:0,The Rock country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://digitalstreams.mediaworks.nz/rock_net/playlist.m3u8
+#EXTINF:0,MIX FM Wellington country="New Zealand" countrycode="NZ" codec="MP3"
+https://stream.mixfm.nz/
+#EXTINF:0,More FM - Nelson country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://mediaworks.streamguys1.com/more-nsn-high_icy
+#EXTINF:0,Radio Bolly Bop country="New Zealand" countrycode="NZ" language="hindi" codec="MP3"
+http://s3.radio.co/s2f19d44d0/listen
+#EXTINF:0,Easy 80s country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://procyon.shoutca.st:8032/;
+#EXTINF:0,Radio One 91FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://play.r1.co.nz/live
+#EXTINF:0,BeachFM 106.3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://s8.myradiostream.com:58408/
+#EXTINF:0,FreshFM country="New Zealand" countrycode="NZ" language="english" hls="1" codec="UNKNOWN"
+https://live.accessmedia.nz/Fresh.stream_aac/chunklist_w1462567576.m3u8
+#EXTINF:0,Beagle 88.1 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://stream.beagleradio.co.nz/stream
+#EXTINF:0,RNZ Concert MP3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://radionz-ice.streamguys.com/concert.mp3
+#EXTINF:0,Brian FM 105.6 Nelson NZ country="New Zealand" countrycode="NZ" hls="1" codec="AAC"
+https://ais-sa1.streamon.fm/7358_128k.aac/playlist.m3u8
+#EXTINF:0,Magic country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://digitalstreams.mediaworks.nz/mmusic_net/playlist.m3u8
+#EXTINF:0,RNZ Concert AAC (128kbps) country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+http://radionz-ice.streamguys.com/Concert_aac128
+#EXTINF:0,Arrow FM 92.7 country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://live.accessmedia.nz/ArrowFM.stream_aac/playlist.m3u8
+#EXTINF:0,Positively Morrinsville 87.7FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://c16.radioboss.fm:8262/stream?1652324863134
+#EXTINF:0,RDU 98.5FM country="New Zealand" countrycode="NZ" codec="MP3"
+http://rdu985fm-gecko.radioca.st:8247/stream
+#EXTINF:0,Radio Hauraki country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=12121006026&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=12121006026&stationid=6191&terminalId=162&territory=NZ
+#EXTINF:0,RADIO PANJABI country="New Zealand" countrycode="NZ" language="english,punjabi" codec="AAC+"
+https://s20.reliastream.com/stream/8134
+#EXTINF:0,Brian FM 91.4 Wanaka country="New Zealand" countrycode="NZ" codec="AAC"
+https://ais-sa1.streamon.fm/7657_128k.aac?playerid=esPlayer&cb=481952.m4ahttps://brianfm.com
+#EXTINF:0,More FM Canterbury country="New Zealand" countrycode="NZ" codec="AAC"
+https://mediaworks.streamguys1.com/more-chc-high_icy
+#EXTINF:0,Country Radio Invercargilll country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://countryradio2.no-ip.org:8000/;
+#EXTINF:0,More FM Waikato country="New Zealand" countrycode="NZ" codec="AAC"
+https://mediaworks.streamguys1.com/more-ham-high_icy
+#EXTINF:0,95bFM - 256Kbps MP3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://streams.95bfm.com/stream95
+#EXTINF:0,The Cheese FLAC country="New Zealand" countrycode="NZ" codec="OGG"
+https://station.thecheese.co.nz/listen/the_cheese/flac
+#EXTINF:0,Radiowave NZ country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://listen.radioking.com/radio/106324/stream/145267
+#EXTINF:0,West Coast Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://stream2.nrgkits.co.nz:5000/wcrfm
+#EXTINF:0,George FM - DnB country="New Zealand" countrycode="NZ" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGE_DNB_S01.aac
+#EXTINF:0,Newstalk ZB Wellington country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_31AAC.m3u8
+#EXTINF:0,True Light FM country="New Zealand" countrycode="NZ" codec="OGG"
+http://stream.truelightfm.co.nz:8000/stream
+#EXTINF:0,The Cheese country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://station.thecheese.co.nz/listen/the_cheese/128.mp3
+#EXTINF:0,Vinyl Radio NZ country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+https://s40.myradiostream.com:17794/listen.aac?
+#EXTINF:0,XS80s country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://s1.myradiostream.com:12508/listen.mp3
+#EXTINF:0,2XS FM Palmerston North country="New Zealand" countrycode="NZ" codec="MP3"
+http://125.236.204.178:8001/listen.mp3
+#EXTINF:0,Brian FM 105.2 Taranaki country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+http://ais-sa1.streamon.fm/7759_128k.aac
+#EXTINF:0,91.2 Oamaru FM country="New Zealand" countrycode="NZ" codec="MP3"
+https://usa1-vn.mixstream.net/8096/listen.mp3
+#EXTINF:0,Gold Sport AM country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_06AAC.m3u8
+#EXTINF:0,Dave FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://davefmradio.no-ip.org:8000/stream
+#EXTINF:0,Plains FM 96.9 country="New Zealand" countrycode="NZ" hls="1" codec="AAC"
+http://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+#EXTINF:0,Sub FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://fmsub.radioca.st/stream?type=http&nocache=140
+#EXTINF:0,Mushroom Escape country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://cast3.my-control-panel.com/proxy/jonatha1/escape?1664781783632
+#EXTINF:0,Cruize.fm country="New Zealand" countrycode="NZ" codec="MP3"
+http://cruizefm.out.airtime.pro:8000/cruizefm_b
+#EXTINF:0,Tiri 2 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://servidor34-4.brlogic.com:7138/live?source=website
+#EXTINF:0,Classic1027 country="New Zealand" countrycode="NZ" codec="AAC"
+http://edge.iono.fm/xice/49_high.aac
+#EXTINF:0,Gaia FM New Zealand country="New Zealand" countrycode="NZ" codec="AAC+"
+http://s2.stationplaylist.com:9000/gaiafm.aac
+#EXTINF:0,Niu FM - AAC country="New Zealand" countrycode="NZ" language="english,pacific" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC
+#EXTINF:0,Humm Radio country="New Zealand" countrycode="NZ" language="english,indian" codec="AAC"
+https://mediaworks.streamguys1.com/humm_net_icy
+#EXTINF:0,Radio Control 99.4FM country="New Zealand" countrycode="NZ" language="english,te reo maori" codec="AAC"
+https://michae14-gecko.radioca.st/stream
+#EXTINF:0,RNZ Pacific MP3 country="New Zealand" countrycode="NZ" language="english,maori,te reo maori" codec="MP3"
+http://radionz-ice.streamguys.com/international.mp3
+#EXTINF:0,Newstalk ZB Christchurch country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.m3u8
+#EXTINF:0,OAR 105.4FM Dunedin country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/Otago.stream/playlist.m3u8
+#EXTINF:0,KIX FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://stream.kixfm.co.nz:8178/stream
+#EXTINF:0,Sanctuary - AAC country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://rhema-radio.streamguys1.com/rhema-sanctuary.aac
+#EXTINF:0,Compass FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://stream.compassfm.org.nz:8000/Compass_FM_104.9
+#EXTINF:0,Life FM - MP3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://rhema-radio.streamguys1.com/rhema-lifefm.mp3
+#EXTINF:0,Wellington Access Radio country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/Wellington.stream/playlist.m3u8
+#EXTINF:0,100，3FM South Canterbury country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://uk4-vn.mixstream.net:8066/stream/1/
+#EXTINF:0,Radio BurgerFuel country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://s3.radio.co/s9909bd65f/listen
+#EXTINF:0,The Wireless (Today's Best Country) country="New Zealand" countrycode="NZ" codec="MP3"
+https://stream.zeno.fm/lamr6x1fxrruv
+#EXTINF:0,George FM - Chillsville country="New Zealand" countrycode="NZ" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHILLSVILLE_S01.aac
+#EXTINF:0,George FM - Latest Bangers country="New Zealand" countrycode="NZ" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGEFRESHHITS_S01.aac
+#EXTINF:0,Tautoko FM country="New Zealand" countrycode="NZ" codec="AAC"
+https://icast1.streamcom.net/J_Tautoko.aac
+#EXTINF:0,Mushroom FM country="New Zealand" countrycode="NZ" codec="MP3"
+http://65.108.124.70:8676/live
+#EXTINF:0,Maunganui FM country="New Zealand" countrycode="NZ" codec="MP3"
+https://radio.mmc.school.nz/listen/mmc_radio/radio.mp3
+#EXTINF:0,Flava country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_08AAC.aac
+#EXTINF:0,RNZ Pacific AAC (64kbps) country="New Zealand" countrycode="NZ" language="english,maori" codec="AAC"
+http://radionz-ice.streamguys.com/international_aac64
+#EXTINF:0,Smooth 105.6FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://servidor26.brlogic.com:7110/live
+#EXTINF:0,531pi - MP3 country="New Zealand" countrycode="NZ" language="english,fijian,maori,samoan,te reo maori,tonga" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/531PI_SC
+#EXTINF:0,jakemusic country="New Zealand" countrycode="NZ" codec="MP3"
+https://camera.jakebriggs.com/jakemusic
+#EXTINF:0,Planet FM 104.6 - MP3 country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
+#EXTINF:0,Planet FM 104.6 - AAC country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
+#EXTINF:0,Access Radio Taranaki 104.4FM country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://live.accessmedia.nz/Taranaki.stream_aac/playlist.m3u8
+#EXTINF:0,Heads FM Mangawhai 106.4 country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+https://headsfm.radioca.st/stream
+#EXTINF:0,Coast Access Radio MP3 country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/Coast.stream/playlist.m3u8
+#EXTINF:0,Switch FM Gisborne country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+http://s8.myradiostream.com:56886/listen.m4a
+#EXTINF:0,Life FM - AAC country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://rhema-radio.streamguys1.com/rhema-lifefm.aac
+#EXTINF:0,Mouthfull Radio country="New Zealand" countrycode="NZ" codec="MP3"
+https://mouthfull-radio.radiocult.fm/stream
+#EXTINF:0,Cool Blue Taupo country="New Zealand" countrycode="NZ" codec="MP3"
+http://falcon.shoutca.st:8166/stream
+#EXTINF:0,Paekakariki country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://icecast.groundtruth.co.nz:8000/paekakfm.mp3
+#EXTINF:0,One Christian Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://radio.wanderingsheep.net:33001/onechristianradio
+#EXTINF:0,RAG-FM 107.7FM country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+https://cast6.asurahosting.com/proxy/ragfmcom/stream
+#EXTINF:0,RadiJohan country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://69.30.214.54:13740/;?type=http&nocache=1708209708?0.5747864581171453
+#EXTINF:0,The Generator country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://s1.myradiostream.com/:14268/;?type=http&nocache=1608640718?0.7458407789862892
+#EXTINF:0,Mountainside FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://stream.nrgkits.co.nz:5000/mountainside
+#EXTINF:0,Wandering Sheep Radio - Hope Alive country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://radio.wanderingsheep.tv:8012/hopealive
+#EXTINF:0,Arrow FM country="New Zealand" countrycode="NZ" hls="1" codec="MP3"
+https://live.accessmedia.nz/ArrowFM.stream/playlist.m3u8
+#EXTINF:0,Sanctuary - MP3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://rhema-radio.streamguys1.com/rhema-sanctuary.mp3
+#EXTINF:0,MAD FM Auckland 106.7 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://madfm-gecko.radioca.st/stream
+#EXTINF:0,The Rhythm 89FM country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+http://stream.zeno.fm/7v9aaqeqhs8uv
+#EXTINF:0,SayHiFM country="New Zealand" countrycode="NZ" language="english,filipino,tagalog" codec="MP3"
+https://play.radioking.io/sayhifm
+#EXTINF:0,Rhema - MP3 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://rhema-radio.streamguys1.com/rhema.mp3
+#EXTINF:0,Wandering Sheep Radio - Christian Smooth Jazz country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://radio.wanderingsheep.tv:8021/christianjazz
+#EXTINF:0,New Zealand Net Radio country="New Zealand" countrycode="NZ" codec="AAC+"
+https://radio.nznetradio.net.nz/stream3
+#EXTINF:0,RDU country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://rdu985fm-gecko.radioca.st/stream
+#EXTINF:0,Chill-Radio country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://media-sov.musicradio.com/Chill
+#EXTINF:0,Radio Chinese FM90.6 country="New Zealand" countrycode="NZ" codec="MP3"
+https://s26.myradiostream.com/:20274/listen.mp3?nocache=1628504081
+#EXTINF:0,Tahu FM country="New Zealand" countrycode="NZ" language="english,māori" codec="AAC"
+https://icast1.streamcom.net/TahuFM
+#EXTINF:0,The Most Fm country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://gordon.mostfm.com:8000/high
+#EXTINF:0,Drop FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://s2.radio.co/s7649837db/listen
+#EXTINF:0,West FM Swing Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://westfm.freeddns.org:8000/westfm
+#EXTINF:0,CFM Coromandel country="New Zealand" countrycode="NZ" language="english" codec="AAC+"
+https://stream.cfm.co.nz/low
+#EXTINF:0,metalradio.co.nz country="New Zealand" countrycode="NZ" codec="MP3"
+http://curiosity.shoutca.st:9073/stream
+#EXTINF:0,ZFM Global country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://nebula.shoutca.st:8545/stream/1/
+#EXTINF:0,Radio Kidnappers country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8
+#EXTINF:0,Auckland 80's country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://servidor34.brlogic.com:7138/live
+#EXTINF:0,Kiwi Folk Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://streamer.radio.co/sde527a41e/listen
+#EXTINF:0,Gone Country country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://usa10.fastcast4u.com:6010/;?type=http&nocache=1676417570
+#EXTINF:0,Radio Samoa 1593am country="New Zealand" countrycode="NZ" language="english,gagana samoa" codec="MP3"
+http://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k
+#EXTINF:0,Radio Hydra country="New Zealand" countrycode="NZ" language="English" codec="AAC"
+https://streaming.radio.co/sed9109681/listen
+#EXTINF:0,https://www.newstalkzb.co.nz/ country="New Zealand" countrycode="NZ" hls="1" codec="AAC+"
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_11AAC.m3u8
+#EXTINF:0,Oamaru Heritage Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://202.9.116.204:8000/ohrweb
+#EXTINF:0,531pi - AAC country="New Zealand" countrycode="NZ" language="english,fijian,maori,pacifica multi ethnic,samoan,tonga" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC
+#EXTINF:0,More FM - Bay of Plenty country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://mediaworks.streamguys1.com/more-tga-high_icy
+#EXTINF:0,Niu FM - MP3 country="New Zealand" countrycode="NZ" language="english,pacific" codec="MP3"
+https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC
+#EXTINF:0,Sport Nation - AAC country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://sen.streamguys1.com/SENZ-AAC/playlist.m3u8
+#EXTINF:0,Ski FM country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://s2.radio.co/s6436891bc/listen
+#EXTINF:0,Free FM 89 Hamilton country="New Zealand" countrycode="NZ" language="english" hls="1" codec="UNKNOWN"
+https://live.accessmedia.nz/FreeFM.stream_aac/chunklist_w1448621681.m3u8
+#EXTINF:0,Anthemz country="New Zealand" countrycode="NZ" language="british english,english" codec="AAC"
+https://mediaworks.streamguys1.com/anthemz-chc-high_icy
+#EXTINF:0,Te Hiku Radio country="New Zealand" countrycode="NZ" codec="OGG"
+http://libreice.tehiku.radio:8000/tehikufm_ogg
+#EXTINF:0,Akaroa World Radio country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://n07.radiojar.com/k0t12bsns1duv?rj-ttl=5&rj-tok=AAABf7nGP10A7NK4A0_6v63i4w
+#EXTINF:0,Radio Universo FM country="New Zealand" countrycode="NZ" codec="AAC+"
+https://stationplaylist.com:7140/listen.aac
+#EXTINF:0,ROVA CHILL HOP country="New Zealand" countrycode="NZ" codec="AAC+"
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROVA_CHILLHOP_S01AAC.aac?dist=?n=de33099414fdd83859df
+#EXTINF:0,Radio Spice (Auckland， New Zealand) country="New Zealand" countrycode="NZ" language="punjabi" codec="MP3"
+http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
+#EXTINF:0,Coast Access Radio country="New Zealand" countrycode="NZ" language="english" hls="1" codec="AAC"
+https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8
+#EXTINF:0,MPR Manawatu People's Radio country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/MPR.stream/playlist.m3u8
+#EXTINF:0,Radio Hawkes Bay country="New Zealand" countrycode="NZ" language="english" hls="1" codec="MP3"
+https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
+#EXTINF:0,UP FM 107.5 country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://stream.upfm.live/radio/8000/radio.mp3
+#EXTINF:0,Paekakariki 88.2FM country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+https://icecast.groundtruth.co.nz/paekakfm.aac
+#EXTINF:0,Radio A country="New Zealand" countrycode="NZ" codec="MP3"
+https://play.radioking.io/radio-a-music
+#EXTINF:0,The Generator FM country="New Zealand" countrycode="NZ" codec="MP3"
+https://s1.myradiostream.com/14268/stream/1/
+#EXTINF:0,Bandwagon Radio country="New Zealand" countrycode="NZ" codec="MP3"
+https://streaming.radio.co/scfae3b30e/listen
+#EXTINF:0,OAR FM - Otago Access Radio country="New Zealand" countrycode="NZ" hls="1" codec="UNKNOWN"
+https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8
+#EXTINF:0,Power Hit FM 87.8 - Christchurch， NZ country="New Zealand" countrycode="NZ" codec="MP3"
+http://listen.powerhitfm.co.nz:16100/stream
+#EXTINF:0,TLC Radio Northland country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+http://203.118.136.79:88/broadwave.mp3
+#EXTINF:0,Otago Access Radio country="New Zealand" countrycode="NZ"
+https://live.accessmedia.nz/Otago.stream_aac/playlist.m3u8
+#EXTINF:0,Wellington Access Radio - 783 AM country="New Zealand" countrycode="NZ"
+https://live.accessmedia.nz/Wellington.stream_aac/playlist.m3u8
+#EXTINF:0,Raglan Communtiy Radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
+#EXTINF:0,Radio Ferrymead 1413 AM country="New Zealand" countrycode="NZ" codec="AAC+"
+https://s2.stationplaylist.com:9440/listen.aac?1780841789005
