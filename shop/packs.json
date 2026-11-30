@@ -64,6 +64,20 @@
       "select": { "any_tag": ["pop", "rock", "electronic", "metal", "alternative", "country"] },
       "limit": 60,
       "commercial_sensitivity": "high"
+    },
+    {
+      "id": "chinese-mandarin",
+      "title": "华语电台包 · 中文精选",
+      "title_en": "Chinese / Mandarin Pack",
+      "type": "paid",
+      "category": "华语",
+      "category_en": "Chinese",
+      "price_cny": 26,
+      "desc": "华语（普通话/中文）电台精选，含大陆、港澳台及海外中文台，出声优先、高质量排序。",
+      "desc_en": "A curated Chinese-language (Mandarin) pack covering mainland, HK/MO/TW and overseas Chinese stations, audio-verified and quality-sorted.",
+      "master": "shop/master/rw-zh.json",
+      "select": {},
+      "limit": 500
     }
   ]
 }

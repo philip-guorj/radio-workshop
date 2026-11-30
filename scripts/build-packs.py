@@ -106,13 +106,22 @@ def main():
 
     with open(args.packs, encoding='utf-8') as f:
         pconf = json.load(f)
+    # 支持每包指定独立 master（如华语包用 rw-zh.json），按路径缓存
+    _master_cache = {}
+
+    def master_for(p):
+        m = p.get('master') or args.master
+        if m not in _master_cache:
+            _master_cache[m] = load_master(m)
+        return _master_cache[m]
+
     master = load_master(args.master)
     os.makedirs(args.out, exist_ok=True)
 
     summary = []
     for p in pconf.get('packs', []):
         sel = p.get('select') or {}
-        picked = select_stations(master, sel, p.get('limit'))
+        picked = select_stations(master_for(p), sel, p.get('limit'))
         m3u_path = os.path.join(args.out, '%s.m3u8' % p['id'])
         js_path = os.path.join(args.out, '%s.json' % p['id'])
         with open(m3u_path, 'w', encoding='utf-8') as f:
@@ -127,7 +136,7 @@ def main():
     catalog = {'shop': pconf.get('shop', {}), 'packs': []}
     for p in pconf.get('packs', []):
         sel = p.get('select') or {}
-        picked = select_stations(master, sel, p.get('limit'))
+        picked = select_stations(master_for(p), sel, p.get('limit'))
         catalog['packs'].append({
             'id': p['id'], 'title': p['title'],
             'title_en': p.get('title_en', p['title']),
