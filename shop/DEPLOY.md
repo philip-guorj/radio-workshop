@@ -96,6 +96,46 @@ server {
 
 商店前端 `shop/web/shop.js` 顶部 `var API = ''`（同源）。线上部署后一般同源无需改；若前后端分离，把它设为 `https://radiolist.ccbreeze.cloud`。
 
+### 2.4 线上实况（2026-11-30 已上线，与 §2 模板的偏差）
+
+> 以下为**当前生产实际状态**（源站 `<SERVER_IP>`，与 breezeradio 同机）。§2.1/2.2 是通用模板；这里记录偏差，改服务时以此为准。
+
+| 项 | 实际值 | 说明 |
+|---|---|---|
+| 部署目录 | `/var/www/radiolist` | 仅放**运行态**：`server/{server,gateway}.js`、`web/`、`packages/*`、`catalog.json`；构建态（`packs.json`/`master`/`build-packs.py`）不上线，改包在本机 build 后只传 `packages/` + `catalog.json` |
+| 服务端口 | `127.0.0.1:8102` | **不是模板的 8090**——源站 8090 已被 python 占用，故改 8102 |
+| 网关 | `GATEWAY=wechat` | 个人收款码 + 人工核账（§3.1） |
+| 进程守护 | systemd `radiolist.service` | `User=ubuntu`、`Restart=on-failure`、开机自启；**不用** nohup |
+| nginx | vhost `radiolist.ccbreeze.cloud`：80→301 443，443 代理 8102 | `/etc/nginx/sites-available/radiolist.ccbreeze.cloud`（软链到 sites-enabled） |
+| TLS | Let's Encrypt 独立证书 `radiolist.ccbreeze.cloud` | `certbot certonly --nginx`（http-01，Cloudflare 放行 acme-challenge），443 已指向该证书 |
+| 域名 | Cloudflare → `<SERVER_IP>` | 上线前 radiolist 被源站某 vhost 落到 FastAPI:8100 返回 `{"detail":"Not Found"}`；新增专属 vhost 后接管 |
+
+**全链路已实测通过**：HTTPS 首页 200 / catalog 5 包 / wechat 付费下单 pending / 卖家 confirm→paid→下载华语 m3u8 / 错口令 confirm=401。
+
+#### 日常操作（两件）
+
+1. **放收款码（买家才能付款）**：把真实微信收款码图片传到
+   `/var/www/radiolist/web/wechat-pay-qr.png`（本机对应 `shop/web/wechat-pay-qr.png`，SFTP 上传即可；不入库）。没放时买家看到「请放置收款码」提示。
+
+2. **卖家核账放行**：买家扫码付后，在微信里逐笔核对「金额=包价」，再调确认接口解锁下载：
+   ```bash
+   curl -X POST https://radiolist.ccbreeze.cloud/api/order/confirm \
+     -H 'Content-Type: application/json' \
+     -d '{"orderId":"<买家订单号>","token":"<核账口令>"}'
+   ```
+   - **核账口令不在本文档**（是密钥）：它写在 `/etc/systemd/system/radiolist.service` 的 `Environment=RW_ADMIN_TOKEN=` 行。改口令：编辑该 unit → `sudo systemctl daemon-reload && sudo systemctl restart radiolist`。
+   - 错/缺口令会被 401/503 拦，买家无法自助解锁。
+
+#### 改包 / 改代码后上线
+
+```bash
+# 本机：改了 packs.json / master 后，重新生成
+cd /Users/mac/radio-workshop && /usr/bin/python3 scripts/build-packs.py
+# SFTP 上传到源站 /var/www/radiolist/：packages/* + catalog.json（改了前端/服务再传 web/ 或 server/）
+# 重启服务：
+sudo systemctl restart radiolist
+```
+
 ## 3. 接入真实支付
 
 ### 3.1 微信个人收款码（当前已实现，国内首发）
