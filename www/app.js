@@ -52,11 +52,19 @@
         name.className = 'name';
         name.innerHTML = '<div class="t"></div><div class="u"></div>';
         name.querySelector('.t').textContent = s.name || '未命名';
-        name.querySelector('.u').textContent = s.url || '';
+        // 副行：流地址 + （有则）国家/语言
+        var sub = s.url || '';
+        var meta = [];
+        if (s.countrycode) meta.push(s.countrycode);
+        if (s.language) meta.push(s.language);
+        name.querySelector('.u').textContent = meta.length ? sub + ' · ' + meta.join(' / ') : sub;
 
         var badge = document.createElement('span');
         badge.className = 'badge ' + (s.source || 'manual');
-        badge.textContent = s.source === 'sample' ? '示例' : (s.source === 'm3u' ? 'M3U' : '手填');
+        badge.textContent = s.source === 'sample' ? '示例'
+          : s.source === 'import' ? '清单'
+          : s.source === 'm3u' ? 'M3U'
+          : '手填';
 
         var play = document.createElement('button');
         play.className = 'mini play';
@@ -115,18 +123,24 @@
     });
   }
 
-  // ── M3U 导入 ──
+  // ── 清单导入（M3U / M3U8 / PLS / JSON / CSV，自动识别，保留元数据）──
   function importFile(file) {
     var reader = new FileReader();
     reader.onload = function () {
       var text = reader.result;
       var entries = global.M3U.parse(text, 'auto');
       if (!entries.length) { alert(tr('importNone')); return; }
+      // 保留解析出的全部元数据字段；stream_type 缺失时按 URL 推断
       var list = entries.map(function (e) {
-        return {
-          name: e.name, url: e.url, source: 'm3u',
-          stream_type: global.StreamRouter.detectType(e.url),
+        var s = {
+          name: e.name, url: e.url, source: 'import',
+          stream_type: e.stream_type || global.StreamRouter.detectType(e.url),
         };
+        // 透传元数据（country/language/tags/favoritecode/...），存在才写
+        ['country', 'countrycode', 'language', 'tags', 'favoritecode', 'codec', 'bitrate', 'hls', 'favicon', 'homepage'].forEach(function (k) {
+          if (e[k] !== undefined && e[k] !== null && String(e[k]).trim() !== '') s[k] = e[k];
+        });
+        return s;
       });
       global.StationStore.addMany(list).then(function (r) {
         alert(tr('imported', { added: r.added, skipped: r.skipped }));

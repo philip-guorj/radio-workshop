@@ -80,5 +80,38 @@ ok('带端口 ICEcast 行', b[2] && b[2].name === 'Radio' && b[2].url === 'https
 console.log('\n[6] 体检 API 存在');
 ok('diagnose 可调用', typeof StreamDiagnose.diagnose === 'function');
 
+console.log('\n[7] 多格式清单解析（JSON / CSV）');
+// JSON 数组（对齐寰宇听风 stations 导出字段）
+const rwJson = JSON.stringify([
+  { name: 'BBC World Service', url: 'http://stream.live.vc.bbcmedia.co.uk/bbc_world_service', country: 'United Kingdom', countrycode: 'GB', language: 'English', tags: 'news,talk', stream_type: 'generic', favoritecode: 'bbcws' },
+  { title: 'Radio France', stream: 'https://r5.radiofrance.fr/r5-midfi.mp3', codec: 'MP3' },
+]);
+let j = M3U.parseJSON(rwJson);
+ok('JSON 解析 2 台', j.length === 2, 'got ' + j.length);
+ok('JSON 保留 country/language/tags', j[0] && j[0].country === 'United Kingdom' && j[0].language === 'English' && j[0].tags === 'news,talk');
+ok('JSON 保留 favoritecode/stream_type', j[0] && j[0].favoritecode === 'bbcws' && j[0].stream_type === 'generic');
+ok('JSON 字段名容错(title/stream)', j[1] && j[1].name === 'Radio France' && j[1].url === 'https://r5.radiofrance.fr/r5-midfi.mp3');
+
+// auto 识别 JSON
+ok('auto 识别 JSON', M3U.parse(rwJson, 'auto').length === 2);
+
+// CSV（表头含元数据列）
+const rwCsv = 'name,url,country,language,tags,stream_type\n' +
+  'My News,https://news.example.com/live,US,English,news,music\n' +
+  '"Radio, Talk",https://talk.example.com/live,DE,German,talk,icecast';
+let c = M3U.parseCSV(rwCsv);
+ok('CSV 解析 2 台（含带逗号名称）', c.length === 2, 'got ' + c.length);
+ok('CSV 名称含逗号正确', c[1] && c[1].name === 'Radio, Talk');
+ok('CSV 保留元数据', c[0] && c[0].country === 'US' && c[0].language === 'English' && c[0].stream_type === 'music');
+ok('CSV stream_type 映射正确(icecast)', c[1] && c[1].stream_type === 'icecast');
+
+// auto 识别 CSV
+ok('auto 识别 CSV', M3U.parse(rwCsv, 'auto').length === 2);
+
+// 坏 JSON 返回 []
+ok('坏 JSON 返回 []', M3U.parseJSON('{not json').length === 0);
+// CSV 无 url 列返回 []
+ok('CSV 无 url 列返回 []', M3U.parseCSV('a,b\n1,2').length === 0);
+
 console.log('\n' + (fail === 0 ? '✅ 全部通过' : '❌ ' + fail + ' 项失败') + '  （' + pass + ' passed, ' + fail + ' failed）\n');
 process.exit(fail === 0 ? 0 : 1);

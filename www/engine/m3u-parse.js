@@ -1,35 +1,71 @@
 /**
- * RadioWorkshop · M3U / M3U8 / PL 清单解析器
- * 对齐 docs/station-import.md 的口径：#EXTINF 解析 + 去重（url+name）。
- * 纯前端，无后端。
+ * RadioWorkshop · 清单解析器（M3U / M3U8 / PL / JSON / CSV）
+ *
+ * 定位：把各种来源的电台清单统一解析成 [{name, url, ...元数据}]，
+ * 交给 station-store 去重入库。纯前端，无后端。
+ *
+ * 兼容格式：
+ *   - M3U/M3U8（#EXTINF）
+ *   - PLS（INI 风格 FileURL= / Title=）
+ *   - JSON（数组 / {stations:[..]} / 单对象；字段名容错）
+ *   - CSV（首行表头，至少含 url/stream/name 列；其余列原样保留）
+ *
+ * 元数据保留字段（对齐寰宇听风 stations 导出，便于其数据库筛出文件直接导入）：
+ *   country / countrycode / language / tags / favoritecode /
+ *   stream_type / codec / bitrate / hls / favicon / homepage
+ * URL/名称字段名容错：url|url_resolved|stream|address|location|streamurl；name|title|stationname|station。
  */
 (function (global) {
   'use strict';
+
+  var URL_KEYS = ['url', 'url_resolved', 'stream', 'address', 'location', 'streamurl'];
+  var NAME_KEYS = ['name', 'title', 'stationname', 'station'];
+  var META_KEYS = ['country', 'countrycode', 'language', 'tags', 'favoritecode',
+                   'stream_type', 'codec', 'bitrate', 'hls', 'favicon', 'homepage'];
+
+  // 单条对象 → {name, url, ...非空元数据}；缺有效 URL 返回 null
+  function normalizeEntry(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    var lower = {};
+    Object.keys(raw).forEach(function (k) { lower[String(k).toLowerCase()] = raw[k]; });
+    var url = '';
+    for (var i = 0; i < URL_KEYS.length; i++) {
+      var v = lower[URL_KEYS[i]];
+      if (v && String(v).trim()) { url = String(v).trim(); break; }
+    }
+    if (!/^https?:\/\//i.test(url)) return null;
+    var name = '';
+    for (var j = 0; j < NAME_KEYS.length; j++) {
+      var nv = lower[NAME_KEYS[j]];
+      if (nv && String(nv).trim()) { name = String(nv).trim(); break; }
+    }
+    var out = { name: name || url.split('/').pop() || '未命名', url: url };
+    for (var k = 0; k < META_KEYS.length; k++) {
+      var mk = META_KEYS[k];
+      if (lower[mk] !== undefined && lower[mk] !== null && String(lower[mk]).trim() !== '') {
+        out[mk] = lower[mk];
+      }
+    }
+    return out;
+  }
 
   // 解析 M3U/M3U8 文本 → [{name, url}]
   function parseM3U(text) {
     var lines = String(text || '').split(/\r?\n/);
     var out = [];
     var pendingName = null;
-    var i = 0;
-    for (; i < lines.length; i++) {
+    for (var i = 0; i < lines.length; i++) {
       var line = lines[i].trim();
       if (!line) continue;
       if (line.charAt(0) === '#') {
         if (/^#EXTM3U/i.test(line)) { pendingName = null; continue; }
         if (/^#EXTINF:/i.test(line)) {
-          // #EXTINF:[duration],[attrs,]name —— M3U 标准：第一个逗号后是 description(可含逗号)
-          // duration 可省略或为负(-1)。取第一个逗号后的整段作为 name。
           var m = line.match(/^#EXTINF:\s*(-?\d+(?:\.\d+)?)?\s*,(.*)$/i);
-          if (m) {
-            pendingName = (m[2] || '').trim();
-          }
+          if (m) pendingName = (m[2] || '').trim();
           continue;
         }
-        // 其它 # 标签忽略
-        continue;
+        continue; // 其它 # 标签忽略
       }
-      // 非注释行 = URL（M3U8 允许带注释的 URL）
       var url = line.replace(/^#\s*/, '').trim();
       if (/^https?:\/\//i.test(url)) {
         out.push({ name: pendingName || url.split('/').pop() || '未命名', url: url });
@@ -58,16 +94,86 @@
     return out;
   }
 
-  function parse(text, type) {
-    type = type || 'auto';
-    var src = String(text || '');
-    if (type === 'pls') return parsePLS(src);
-    if (type === 'm3u') return parseM3U(src);
-    // auto：有 M3U 特征 → m3u；否则有 PLS 特征(FileURL=) → pls；兜底 m3u
-    if (/#EXTM3U/i.test(src) || /#EXTINF:/i.test(src)) return parseM3U(src);
-    if (/FileURL\d+\s*=/i.test(src)) return parsePLS(src);
-    return parseM3U(src);
+  // 解析 JSON → [{name, url, ...元数据}]；坏 JSON 返回 []
+  function parseJSON(text) {
+    var data;
+    try { data = JSON.parse(String(text || '')); } catch (e) { return []; }
+    var arr;
+    if (Array.isArray(data)) arr = data;
+    else if (data && Array.isArray(data.stations)) arr = data.stations;
+    else if (data && typeof data === 'object') arr = [data];
+    else return [];
+    var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      var e = normalizeEntry(arr[i]);
+      if (e) out.push(e);
+    }
+    return out;
   }
 
-  global.M3U = { parse: parse, parseM3U: parseM3U, parsePLS: parsePLS };
+  // 解析单行 CSV（处理引号内逗号 + 双引号转义）
+  function parseCSVLine(line) {
+    var out = [], cur = '', inQ = false;
+    for (var i = 0; i < line.length; i++) {
+      var c = line.charAt(i);
+      if (inQ) {
+        if (c === '"') {
+          if (line.charAt(i + 1) === '"') { cur += '"'; i++; } else inQ = false;
+        } else cur += c;
+      } else {
+        if (c === '"') inQ = true;
+        else if (c === ',') { out.push(cur); cur = ''; }
+        else cur += c;
+      }
+    }
+    out.push(cur);
+    return out.map(function (s) { return s.trim(); });
+  }
+
+  // 解析 CSV（首行表头）→ [{name, url, ...元数据}]
+  function parseCSV(text) {
+    var lines = String(text || '').split(/\r?\n/).filter(function (l) { return l.trim(); });
+    if (lines.length < 2) return [];
+    var header = parseCSVLine(lines[0]).map(function (h) { return h.toLowerCase(); });
+    var urlIdx = -1;
+    for (var i = 0; i < URL_KEYS.length; i++) {
+      urlIdx = header.indexOf(URL_KEYS[i]);
+      if (urlIdx >= 0) break;
+    }
+    if (urlIdx < 0) return []; // 没有 url/stream 列 → 不可识别为电台 CSV
+    var out = [];
+    for (var r = 1; r < lines.length; r++) {
+      var cols = parseCSVLine(lines[r]);
+      var obj = {};
+      for (var c = 0; c < header.length; c++) obj[header[c]] = cols[c] !== undefined ? cols[c] : '';
+      var e = normalizeEntry(obj);
+      if (e) out.push(e);
+    }
+    return out;
+  }
+
+  function parse(text, type) {
+    var src = String(text || '').trim();
+    var head = src.charAt(0);
+    if (type === 'json') return parseJSON(src);
+    if (type === 'csv') return parseCSV(src);
+    if (type === 'pls') return parsePLS(src);
+    if (type === 'm3u') return parseM3U(src);
+    // auto
+    if (head === '[' || head === '{') return parseJSON(src); // 视为 JSON；坏 JSON 返回 []
+    if (/#EXTM3U/i.test(src) || /#EXTINF:/i.test(src)) return parseM3U(src);
+    if (/FileURL\d+\s*=/i.test(src)) return parsePLS(src);
+    // CSV：首行含逗号且表头出现 url/name/stream 字样
+    var firstLine = (src.split(/\r?\n/)[0] || '').toLowerCase();
+    if (firstLine.indexOf(',') >= 0 &&
+        (firstLine.indexOf('url') >= 0 || firstLine.indexOf('name') >= 0 || firstLine.indexOf('stream') >= 0)) {
+      return parseCSV(src);
+    }
+    return parseM3U(src); // 兜底
+  }
+
+  global.M3U = {
+    parse: parse, parseM3U: parseM3U, parsePLS: parsePLS,
+    parseJSON: parseJSON, parseCSV: parseCSV, normalizeEntry: normalizeEntry,
+  };
 })(window);
