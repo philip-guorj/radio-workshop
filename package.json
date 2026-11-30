@@ -19,8 +19,9 @@
   "author": "lao fei",
   "license": "MIT",
   "dependencies": {
-    "@capacitor/core": "6.2.1",
+    "@capacitor-community/sqlite": "^6.0.2",
     "@capacitor/cli": "6.2.1",
+    "@capacitor/core": "6.2.1",
     "@capacitor/ios": "6.2.1"
   },
   "engines": {
