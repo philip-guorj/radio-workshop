@@ -19,6 +19,9 @@ ios/App/App.xcodeproj/xcuserdata/
 .env
 *.p8
 
+# 商店订单（含一次性下载 token + 付款人信息，不入库）
+shop/orders/
+
 # 编辑器/系统
 .DS_Store
 *.xcuserstate

@@ -1,0 +1,83 @@
+{
+  "shop": {
+    "name": "电台工坊 · 类型包",
+    "name_en": "RadioWorkshop · Type Packs",
+    "domain": "radiolist.ccbreeze.cloud",
+    "currency_note": "免费包 0 元；付费包人民币定价，外币按官网实时汇率折算。",
+    "currency_note_en": "Free packs are $0; paid packs priced in CNY, converted to your currency at live rate.",
+    "fulfillment_note": "付费包：完成支付后由官网签发一次性下载链接（m3u / json），用户手动导入 App。",
+    "fulfillment_note_en": "Paid packs: after payment the site issues a one-time download link (m3u / json); import into the app manually.",
+    "license_note": "台目来自电台自身公开端点，非托管；权利人投诉 24h 内下架（takedown）。",
+    "license_note_en": "Stations come from broadcasters' own public endpoints, not hosted; takedowns within 24h of a rights holder's request."
+  },
+  "packs": [
+    {
+      "id": "free-experience",
+      "title": "体验包 · 公共台精选",
+      "title_en": "Experience Pack · Public Stations",
+      "type": "free",
+      "category": "体验",
+      "category_en": "Experience",
+      "price_cny": 0,
+      "desc": "公共广播 / 非商业 / 互联网台精选，零风险上手，感受电台工坊的导入与播放。",
+      "desc_en": "A hand-picked mix of public-broadcast, non-commercial and internet stations. Zero-risk way to try import and playback in RadioWorkshop.",
+      "count": 30,
+      "commercial_sensitivity": "normal",
+      "files": [
+        "packages/free-experience.m3u8",
+        "packages/free-experience.json"
+      ]
+    },
+    {
+      "id": "news-talk",
+      "title": "新闻 · 谈话包",
+      "title_en": "News & Talk Pack",
+      "type": "paid",
+      "category": "新闻",
+      "category_en": "News",
+      "price_cny": 18,
+      "desc": "全球新闻与谈话台（低商业敏感度，版权风险相对最低）。",
+      "desc_en": "World news & talk stations (low commercial sensitivity, lowest copyright exposure).",
+      "count": 18,
+      "commercial_sensitivity": "normal",
+      "files": [
+        "packages/news-talk.m3u8",
+        "packages/news-talk.json"
+      ]
+    },
+    {
+      "id": "classical-jazz",
+      "title": "古典 · 爵士包",
+      "title_en": "Classical & Jazz Pack",
+      "type": "paid",
+      "category": "古典爵士",
+      "category_en": "Classical & Jazz",
+      "price_cny": 22,
+      "desc": "古典、爵士、氛围音乐台精选。",
+      "desc_en": "A curated mix of classical, jazz and ambient stations.",
+      "count": 35,
+      "commercial_sensitivity": "normal",
+      "files": [
+        "packages/classical-jazz.m3u8",
+        "packages/classical-jazz.json"
+      ]
+    },
+    {
+      "id": "pop-rock",
+      "title": "流行 · 摇滚包",
+      "title_en": "Pop & Rock Pack",
+      "type": "paid",
+      "category": "流行摇滚",
+      "category_en": "Pop & Rock",
+      "price_cny": 28,
+      "desc": "流行、摇滚、电子、金属台。商业敏感度较高，仅作试听，按权利人要求即时下架。",
+      "desc_en": "Pop, rock, electronic and metal stations. Higher commercial sensitivity — for trial listening; takedown on request.",
+      "count": 60,
+      "commercial_sensitivity": "high",
+      "files": [
+        "packages/pop-rock.m3u8",
+        "packages/pop-rock.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>电台工坊 · 类型包 / RadioWorkshop Type Packs</title>
+<meta name="description" content="电台工坊类型包：按 新闻/古典爵士/流行摇滚 等类型整理的电台清单，购买后下载 M3U/JSON，手动导入电台工坊 App。" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo"></div>
+    <div><h1 data-i18n="brand">电台工坊</h1><p class="sub" data-i18n="brandSub">RadioWorkshop · 类型包商店</p></div>
+  </div>
+  <div class="head-right">
+    <div class="gw" id="gw" hidden><span data-i18n="gwLabel">当前通道</span>：<span id="gw-name">manual</span></div>
+    <div class="lang" id="lang-toggle">
+      <button data-lang="zh" class="active">中</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2 data-i18n="introTitle">按类型整理的电台清单</h2>
+    <p data-i18n="introDesc">每个类型包是一份整理好的电台清单文件（M3U / JSON，含台名/国家/语言/标签/码率等元数据）。购买后下载文件，手动导入电台工坊 App 即可收听。台目来自电台自身公开端点，非托管。</p>
+    <div class="steps">
+      <div><span>1</span><i data-i18n="step1">选类型包</i></div><div class="arrow">→</div>
+      <div><span>2</span><i data-i18n="step2">支付 / 免费下载</i></div><div class="arrow">→</div>
+      <div><span>3</span><i data-i18n="step3">下载文件</i></div><div class="arrow">→</div>
+      <div><span>4</span><i data-i18n="step4">App「导入清单」</i></div>
+    </div>
+  </section>
+
+  <div class="filters" id="filters">
+    <button data-cat="all" data-i18n="cat_all" class="chip active">全部</button>
+    <button data-cat="体验" data-i18n="cat_体验" class="chip">体验</button>
+    <button data-cat="新闻" data-i18n="cat_新闻" class="chip">新闻</button>
+    <button data-cat="古典爵士" data-i18n="cat_古典爵士" class="chip">古典爵士</button>
+    <button data-cat="流行摇滚" data-i18n="cat_流行摇滚" class="chip">流行摇滚</button>
+  </div>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+
+  <section id="download-box" class="download-box" hidden>
+    <h3 id="dl-title">✅ 已生成下载链接</h3>
+    <p id="dl-text"></p>
+    <div class="dl-btns">
+      <a id="dl-m3u" class="btn primary" download data-i18n="dlM3u">下载 .m3u8</a>
+      <a id="dl-json" class="btn" download data-i18n="dlJson">下载 .json</a>
+    </div>
+    <p class="hint" data-i18n="dlHint">导入方法：把文件存入手机「文件」App → 打开电台工坊 → 顶部「导入清单」→ 选此文件。</p>
+    <p id="dl-note" class="note"></p>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer">台目来自电台自身公开端点，非托管 · 权利人投诉 24h 内下架（takedown）· 电台工坊 是一个用户自建电台信息工具。</p>
+</footer>
+<script src="shop.js"></script>
+</body>
+</html>

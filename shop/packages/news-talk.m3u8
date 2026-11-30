@@ -1,0 +1,39 @@
+#EXTM3U
+# 新闻 · 谈话包
+# 电台工坊类型包 · 台目来自电台自身公开端点（非托管）
+#EXTINF:0, ABC Triple J Queensland 20220701 | AU/english
+https://mediaserviceslive.akamaized.net/hls/live/2038347/triplejqld/masterhq.m3u8
+#EXTINF:0, ABC Classic SA HLS | AU/english
+https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8
+#EXTINF:0, Radio Jackie | GB/english
+http://media.radiojackie.com:5873/
+#EXTINF:0, Radio Libertaire | FR/French
+http://media.radio-libertaire.org:8080/radiolib.mp3
+#EXTINF:0, 臺北電台AM | TW/chinese
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
+#EXTINF:0, FIP Jazz | FR/french
+http://icecast.radiofrance.fr/fipjazz-hifi.aac
+#EXTINF:0, Highway 61 Internet Radio - Hobart (MP3) | AU/english
+http://stream.zeno.fm/qvikbhhla39uv
+#EXTINF:0, France Musique La Contemporaine | FR/french
+http://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac
+#EXTINF:0, Charlie Tourist (Sydvest) | DK/danish,english,german
+https://ec6.yesstreaming.net:4385/stream
+#EXTINF:0, FIP Reggae | FR/french
+http://icecast.radiofrance.fr/fipreggae-hifi.aac
+#EXTINF:0, NMRadio | DK/arabic,danish
+http://5.56.158.246:8000/stream
+#EXTINF:0, Radio Orion FM -Câmpulung Muscel 96,6 FM | RO/românä
+https://cast.orionfm.ro/listen/orion/public.mp3
+#EXTINF:0, Lepanto Ναύπακτος | GR/greek
+https://s30.myradiostream.com/:31754/listen.mp3
+#EXTINF:0, Canal Sur Radio Andalucía | ES
+https://rtva-live-radio.flumotion.com/rtva/csr.mp3
+#EXTINF:0, Radio Si | SI
+http://mp3.rtvslo.si/rsi
+#EXTINF:0, Radio Romania Targu Mures | RO/romanian
+http://streaming.radiomures.ro:8302/listen.pls;/stream
+#EXTINF:0, Radio.Sydney (MP3 320k) | AU/english
+http://cast3.asurahosting.com/proxy/radiosyd/stream
+#EXTINF:0, Radio Koper | SI/slovenian
+http://mp3.rtvslo.si/rakp

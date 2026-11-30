@@ -1,0 +1,120 @@
+# 电台工坊 · 官网商店部署（radiolist.ccbreeze.cloud）
+
+> Route A 另一半：官网卖「电台信息类型包」，用户在浏览器买 → 下载 m3u/json → **手动导入** App。
+> App 内零付费入口；支付与发货全在 App 外，与 App 代码解耦（见 `docs/BUSINESS-LEGAL.md`）。
+
+## 0. 目录与产物
+
+```
+shop/
+  packs.json        包目录 + 选台规则（select.any_tag / lang / limit / price）
+  catalog.json      build-packs 生成的商店目录（含各包台数，前端读它）
+  master/*.json     master 池（寰宇听风离线导出文件，非连库）
+  packages/*.m3u8|json   build-packs 生成的可下载包文件
+  web/              商店前端（index.html / shop.js / styles.css）
+  server/
+    server.js       零依赖 Node 服务端（静态 + /api + /download）
+    gateway.js      可插拔支付网关（manual 默认 / stripe / wechat / alipay 占位）
+  orders/           订单 + 一次性下载 token（.gitignore，不入库）
+  DEPLOY.md         本文
+```
+
+## 1. 本机全流程（零依赖，可立即验证）
+
+```bash
+cd /Users/mac/radio-workshop
+# ① 生成包文件 + catalog（master 池已就绪 shop/master/rw-200.json）
+/usr/bin/python3 scripts/build-packs.py
+# ② 起商店（默认 GATEWAY=manual，零外部依赖即可 逛→下单→签发→下载→App 导入）
+GATEWAY=manual node shop/server/server.js 8090
+# 开 http://localhost:8090/
+```
+
+手动验收（对齐 M3）：
+- `GET /api/catalog` → 4 个包
+- 免费包（free-experience）：点「免费下载」→ 拿到 `/download/<token>` → 下 m3u8/json
+- 付费包：manual 网关下也能拿到链接（演示用）；真实收款见 §3
+- 下下的文件丢进电台工坊 App「导入清单」→ 进库可播 ✅
+
+## 2. 线上部署（radiolist.ccbreeze.cloud）
+
+### 2.1 服务器侧（与 breezeradio 同机或新机，跑 Node）
+
+```bash
+# 部署代码到服务器某目录，例如 /var/www/radiolist
+sudo git clone <repo> /var/www/radiolist
+cd /var/www/radiolist
+/usr/bin/python3 scripts/build-packs.py          # 生成 packages/ + catalog.json
+# 用 pm2 / systemd / node 常驻：
+GATEWAY=manual nohup node shop/server/server.js 8090 >/var/log/radiolist.log 2>&1 &
+# 生产建议包一层 pm2 或写 systemd unit（见下）
+```
+
+systemd 示例 `/etc/systemd/system/radiolist.service`：
+```ini
+[Unit]
+Description=RadioWorkshop Pack Shop
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/radiolist
+Environment=GATEWAY=manual
+ExecStart=/usr/bin/node shop/server/server.js 8090
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+```bash
+sudo systemctl enable --now radiolist
+```
+
+### 2.2 nginx 反代 + HTTPS
+
+域名 `radiolist.ccbreeze.cloud` 的 A/CNAME 指向服务器后，配 nginx：
+```nginx
+server {
+    listen 443 ssl http2;
+    server_name radiolist.ccbreeze.cloud;
+    ssl_certificate     /path/to/fullchain.pem;
+    ssl_certificate_key /path/to/privkey.pem;
+
+    location / {
+        proxy_pass http://127.0.0.1:8090;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+    }
+}
+```
+> 若 `ccbreeze.cloud` 主站已有证书可用泛域名证书；没有就单独给 `radiolist.` 申请（Let's Encrypt：`certbot -d radiolist.ccbreeze.cloud`）。
+
+### 2.3 前端跨域（若商店与 App 非同源）
+
+商店前端 `shop/web/shop.js` 顶部 `var API = ''`（同源）。线上部署后一般同源无需改；若前后端分离，把它设为 `https://radiolist.ccbreeze.cloud`。
+
+## 3. 接入真实支付（替换 manual 网关）
+
+`gateway.js` 已留三个占位实现，配置后把对应 `createOrder` 写实 + `GATEWAY` 切过去：
+
+| 网关 | 需要的凭据（放 `.env`，别入库） | 实现要点 |
+|---|---|---|
+| `stripe`（国际卡） | `STRIPE_SECRET_KEY` + 每包一个 `price_id` | 建 Payment Link/Checkout，webhook 校验支付成功 → 才签发 `downloadUrl`；防未付款白下 |
+| `wechat`（微信支付） | 商户号 + API 证书 | JSAPI/扫码下单 + 支付回调验签通过 → 签发下载 |
+| `alipay`（支付宝） | 应用公钥/私钥 | 当面付/手机网站支付 + 回调验签 → 签发下载 |
+
+**关键点**：manual 是「下单即发」，生产接 Stripe/微信/支付宝时必须**先验款、后签发 `downloadUrl`**（webhook/回调里校验订单金额与状态），否则等于免费白送包。
+
+## 4. 合规红线（部署后别破，源自 BUSINESS-LEGAL §2/§4）
+
+- App 内仍**零付费入口、零"购买/解锁/VIP"字样**——本商店是 App 外的官网，App 不引用它。
+- 不做跨地域 targeting（不"按用户在 X 国推 X 国外台"）。
+- takedown：权利人投诉 → 官网下架对应包（从 `packages/` + `catalog.json` 移除 + `build-packs` 里删该包）+ App 端标记移除，24h 响应。
+- 台目标注「来自电台自身公开端点，非托管」（已写进 m3u8 注释行 + 商店页脚）。
+
+## 5. 常用命令
+
+```bash
+/usr/bin/python3 scripts/build-packs.py            # 重新生成包 + catalog（改了 packs.json / master 后）
+GATEWAY=manual node shop/server/server.js 8090     # 本地跑商店
+node shop/server/server.js 8090                    # 默认也是 manual
+```
