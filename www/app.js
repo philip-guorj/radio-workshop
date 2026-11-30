@@ -81,10 +81,26 @@
     });
   }
 
-  // ── 添加电台（手填，支持一次多行批量）──
+  // ── 添加电台（手填，单行：一次录一条台）──
   function addStation() {
-    var defaultName = $('in-name').value.trim();
-    var list = global.BatchParse.parseLines($('in-url').value, defaultName).map(function (e) {
+    var url = $('in-url').value.trim();
+    if (!/^https?:\/\//i.test(url)) { alert(tr('streamUrl')); return; }
+    var name = $('in-name').value.trim() || url.split('/').pop() || '未命名';
+    global.StationStore.save({
+      name: name, url: url, source: 'manual',
+      stream_type: global.StreamRouter.detectType(url),
+    }).then(function () {
+      $('add-panel').classList.remove('open');
+      $('in-name').value = ''; $('in-url').value = '';
+      $('diag-inline').textContent = '';
+      renderLibrary();
+    });
+  }
+
+  // ── 批量导入（多行：粘贴 `名称,URL` 或 仅URL，每行一条，去重入库）──
+  function addBatchStation() {
+    var defaultName = $('in-batch-name').value.trim();
+    var list = global.BatchParse.parseLines($('in-batch-lines').value, defaultName).map(function (e) {
       return {
         name: e.name, url: e.url, source: 'manual',
         stream_type: global.StreamRouter.detectType(e.url),
@@ -92,9 +108,8 @@
     });
     if (!list.length) { alert(tr('importNone')); return; }
     global.StationStore.addMany(list).then(function (r) {
-      $('add-panel').classList.remove('open');
-      $('in-name').value = ''; $('in-url').value = '';
-      $('diag-inline').textContent = '';
+      $('batch-panel').classList.remove('open');
+      $('in-batch-name').value = ''; $('in-batch-lines').value = '';
       if (r.added + r.skipped > 0) alert(tr('imported', { added: r.added, skipped: r.skipped }));
       renderLibrary();
     });
@@ -207,13 +222,9 @@
     }
   };
 
-  // ── 体检（添加面板内，多行时只体检第一行）──
+  // ── 体检（手填面板，单行）──
   function diagnoseCurrent() {
-    var lines = $('in-url').value.split(/\r?\n/).map(function (l) { return l.trim(); });
-    var line = lines.find(function (l) { return l && l.charAt(0) !== '#'; }) || '';
-    // `名称,URL` 取逗号后 URL
-    var comma = line.indexOf(',');
-    var url = (comma > 0 ? line.substring(comma + 1) : line).trim();
+    var url = $('in-url').value.trim();
     if (!/^https?:\/\//i.test(url)) return;
     var el = $('diag-inline');
     el.textContent = tr('diagChecking');
@@ -235,6 +246,7 @@
 
     $('btn-add').onclick = function () {
       $('add-panel').classList.toggle('open');
+      $('batch-panel').classList.remove('open');
       $('diag-inline').textContent = '';
     };
     $('btn-cancel').onclick = function () {
@@ -243,6 +255,18 @@
     };
     $('btn-save').onclick = addStation;
     $('btn-diagnose').onclick = diagnoseCurrent;
+
+    // 批量导入面板（多行）
+    $('btn-batch').onclick = function () {
+      $('batch-panel').classList.toggle('open');
+      $('add-panel').classList.remove('open');
+    };
+    $('btn-batch-save').onclick = addBatchStation;
+    $('btn-batch-cancel').onclick = function () {
+      $('batch-panel').classList.remove('open');
+      $('in-batch-name').value = ''; $('in-batch-lines').value = '';
+    };
+
     $('btn-import').onclick = function () { $('file-import').click(); };
     $('file-import').onchange = function (e) {
       if (e.target.files && e.target.files[0]) importFile(e.target.files[0]);

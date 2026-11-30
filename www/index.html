@@ -20,6 +20,7 @@
 
     <div class="toolbar">
       <button id="btn-add" class="btn primary" data-i18n="addStation">添加电台</button>
+      <button id="btn-batch" class="btn" data-i18n="batchImport">批量导入</button>
       <button id="btn-import" class="btn" data-i18n="importM3u">导入 M3U</button>
       <button id="btn-sample" class="btn" data-i18n="loadSample">加载示例清单</button>
       <input type="file" id="file-import" accept=".m3u,.m3u8,.pls,.txt,.m3u8" class="hidden" />
@@ -30,22 +31,38 @@
       <button id="btn-sample-music" class="btn ghost" data-i18n="sampleMusic">示例：音乐台</button>
     </div>
 
-    <!-- 添加电台面板 -->
+    <!-- 添加电台面板（单行：一次录一条台） -->
     <section id="add-panel" class="add-panel">
       <div class="field">
-        <label data-i18n="stationName">名称（可选 · 批量时作默认名）</label>
+        <label data-i18n="stationName">电台名称（可选）</label>
         <input id="in-name" type="text" placeholder="My Station" />
       </div>
       <div class="field">
-        <label data-i18n="streamUrl">流地址（每行一个台）</label>
-        <textarea id="in-url" rows="4" placeholder="My News,https://.../live.m3u8&#10;https://.../live.mp3"></textarea>
+        <label data-i18n="streamUrl">流地址</label>
+        <input id="in-url" type="text" placeholder="https://.../live.m3u8" />
       </div>
-      <div id="in-url-hint" class="hint" data-i18n="inUrlHint">格式：名称,URL 或 仅URL；每行一个台，批量去重入库。</div>
       <div id="diag-inline" class="diag-inline"></div>
       <div class="row">
         <button id="btn-diagnose" class="btn" data-i18n="diagnose">体检</button>
         <button id="btn-save" class="btn primary" data-i18n="addToLibrary">加入电台库</button>
         <button id="btn-cancel" class="btn ghost" data-i18n="cancel">取消</button>
+      </div>
+    </section>
+
+    <!-- 批量导入面板（多行：粘贴 `名称,URL` 或 仅URL，每行一条） -->
+    <section id="batch-panel" class="add-panel">
+      <div class="field">
+        <label data-i18n="batchDefaultName">默认名称（可选 · 仅URL行用它）</label>
+        <input id="in-batch-name" type="text" placeholder="My Station" />
+      </div>
+      <div class="field">
+        <label data-i18n="batchLines">电台清单（每行一个台）</label>
+        <textarea id="in-batch-lines" rows="5" placeholder="My News,https://.../live.m3u8&#10;https://.../live.mp3&#10;# 注释行可写"></textarea>
+      </div>
+      <div class="hint" data-i18n="inUrlHint">格式：名称,URL 或 仅URL；每行一个台，批量去重入库。</div>
+      <div class="row">
+        <button id="btn-batch-save" class="btn primary" data-i18n="addToLibrary">加入电台库</button>
+        <button id="btn-batch-cancel" class="btn ghost" data-i18n="cancel">取消</button>
       </div>
     </section>
 
