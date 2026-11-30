@@ -1,0 +1,11 @@
+{
+  "appId": "com.radioworkshop.app",
+  "appName": "电台工坊",
+  "webDir": "www",
+  "ios": {
+    "scheme": "radioworkshop"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

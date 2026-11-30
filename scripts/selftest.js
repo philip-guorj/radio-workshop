@@ -1,0 +1,68 @@
+#!/usr/bin/env node
+/**
+ * RadioWorkshop · 引擎自测（纯函数部分）
+ * 验证 M3U 解析 / 流路由 / 本地库去重哈希。IndexedDB 部分需浏览器，不在此测。
+ * 用法：node scripts/selftest.js
+ */
+// ── 提供最小 window / location / indexedDB 桩，使 engine IIFE 可执行 ──
+global.window = global;
+global.location = { href: 'https://radioworkshop.local/', origin: 'https://radioworkshop.local' };
+
+// 顺序加载（与 index.html 一致）
+// 注入代理引擎 base（技术转发用），使路由的 fallbackProxy 生效
+global.RW_PROXY_BASE = 'https://breezeradio.com.cn/proxy/audio?url=';
+require('../www/engine/stream-router.js');
+require('../www/engine/m3u-parse.js');
+require('../www/engine/station-store.js');
+require('../www/engine/stream-diagnose.js');
+
+let pass = 0, fail = 0;
+function ok(name, cond, extra) {
+  if (cond) { pass++; console.log('  ✓ ' + name); }
+  else { fail++; console.log('  ✗ ' + name + (extra ? '  [' + extra + ']' : '')); }
+}
+
+console.log('\n[1] M3U 解析');
+const m3uText = [
+  '#EXTM3U',
+  '#EXTINF:-1,BBC World Service',
+  'http://stream.live.vc.bbcmedia.co.uk/bbc_world_service',
+  '#EXTINF:-1,Radio France',
+  'https://r5.radiofrance.fr/r5-midfi.mp3',
+].join('\n');
+let parsed = M3U.parse(m3uText, 'auto');
+ok('解析出 2 台', parsed.length === 2, 'got ' + parsed.length);
+ok('名称正确', parsed[0].name === 'BBC World Service' && parsed[1].name === 'Radio France');
+ok('URL 正确', parsed[0].url.indexOf('bbc') > 0 && parsed[1].url.indexOf('r5.radiofrance') > 0);
+
+// .pls
+const plsText = 'playlist\nFileNumber1\nTitle1=My Music\nFileURL1=http://live.kexp.org/kexp128.mp3;\nFileNumber2\n';
+let p2 = M3U.parse(plsText, 'pls');
+ok('.pls 解析 1 台', p2.length === 1, 'got ' + p2.length);
+ok('.pls 名称', p2[0] && p2[0].name === 'My Music');
+
+// auto 判别
+ok('auto 识别 pls', M3U.parse(plsText, 'auto').length === 1);
+
+console.log('\n[2] 流类型探测');
+ok('hls', StreamRouter.detectType('https://x.live.m3u8') === 'hls');
+ok('mp3', StreamRouter.detectType('http://x/128.mp3') === 'mp3_direct');
+ok('icecast', StreamRouter.detectType('http://x:8000/live') === 'icecast');
+ok('aac', StreamRouter.detectType('https://x/out.aac') === 'aac_direct');
+
+console.log('\n[3] 路由（http→https 升级 + 代理兜底）');
+let r = StreamRouter.resolve({ url: 'http://live.kexp.org/kexp128.mp3', stream_type: 'mp3_direct' });
+ok('http 升级为 https', r.url.indexOf('https://live.kexp.org') === 0, r.url);
+ok('标记 upgradedFromHttp', r.upgradedFromHttp === true);
+ok('有代理兜底', typeof r.fallbackProxy === 'string');
+
+console.log('\n[4] 本地库去重哈希（uuidOf / normUrl）');
+ok('同源同哈希', StationStore.uuidOf('http://A.com/live', 'X') === StationStore.uuidOf('https://a.com/live', 'X'));
+ok('normUrl 归一化', StationStore.normUrl('  HTTP://X.COM/live ') === StationStore.normUrl('https://x.com/live'));
+ok('不同台不同哈希', StationStore.uuidOf('http://a.com', 'a') !== StationStore.uuidOf('http://b.com', 'b'));
+
+console.log('\n[5] 体检 API 存在');
+ok('diagnose 可调用', typeof StreamDiagnose.diagnose === 'function');
+
+console.log('\n' + (fail === 0 ? '✅ 全部通过' : '❌ ' + fail + ' 项失败') + '  （' + pass + ' passed, ' + fail + ' failed）\n');
+process.exit(fail === 0 ? 0 : 1);

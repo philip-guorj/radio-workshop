@@ -1,0 +1,29 @@
+{
+  "name": "radio-workshop",
+  "version": "0.1.0",
+  "description": "电台工坊 RadioWorkshop - 你自己的电台信息处理工具（独立于寰宇听风）",
+  "main": "index.html",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node scripts/dev-server.js 8080",
+    "test": "npx vitest run",
+    "sync": "npx cap sync ios"
+  },
+  "keywords": [
+    "radio",
+    "radio-tool",
+    "m3u-import",
+    "stream-diagnose",
+    "personal-library"
+  ],
+  "author": "lao fei",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "6.2.1",
+    "@capacitor/cli": "6.2.1",
+    "@capacitor/ios": "6.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e0f11" />
+  <title>电台工坊 · RadioWorkshop</title>
+  <meta name="description" content="电台工坊：你自己的电台信息处理工具。手填、导入 M3U 清单、流体检、建个人电台库。" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 data-i18n="appTitle">电台工坊</h1>
+      <span class="tag" data-i18n="tagline">你自己的电台信息处理工具</span>
+    </header>
+
+    <div class="toolbar">
+      <button id="btn-add" class="btn primary" data-i18n="addStation">添加电台</button>
+      <button id="btn-import" class="btn" data-i18n="importM3u">导入 M3U</button>
+      <button id="btn-sample" class="btn" data-i18n="loadSample">加载示例清单</button>
+      <input type="file" id="file-import" accept=".m3u,.m3u8,.pls,.txt,.m3u8" class="hidden" />
+    </div>
+
+    <div id="samples" class="samples">
+      <button id="btn-sample-news" class="btn ghost" data-i18n="sampleNews">示例：新闻台</button>
+      <button id="btn-sample-music" class="btn ghost" data-i18n="sampleMusic">示例：音乐台</button>
+    </div>
+
+    <!-- 添加电台面板 -->
+    <section id="add-panel" class="add-panel">
+      <div class="field">
+        <label data-i18n="stationName">电台名称</label>
+        <input id="in-name" type="text" placeholder="My Station" />
+      </div>
+      <div class="field">
+        <label data-i18n="streamUrl">流地址</label>
+        <input id="in-url" type="text" placeholder="https://.../live.m3u8" />
+      </div>
+      <div id="diag-inline" class="diag-inline"></div>
+      <div class="row">
+        <button id="btn-diagnose" class="btn" data-i18n="diagnose">体检</button>
+        <button id="btn-save" class="btn primary" data-i18n="addToLibrary">加入电台库</button>
+        <button id="btn-cancel" class="btn ghost" data-i18n="cancel">取消</button>
+      </div>
+    </section>
+
+    <p id="count" class="count"></p>
+
+    <!-- 空态 -->
+    <div id="empty" class="empty">
+      <h3 data-i18n="emptyLibrary">电台库还是空的</h3>
+      <p data-i18n="emptyLibraryHint">手填一个台，或导入 M3U 清单，开始建库。</p>
+    </div>
+
+    <!-- 电台列表 -->
+    <div id="list" class="list"></div>
+
+    <!-- 播放器 -->
+    <div id="player" class="player">
+      <button id="btn-toggle" class="btn primary mini">▶</button>
+      <div>
+        <div class="label" data-i18n="nowPlaying">正在播放</div>
+        <div id="player-title" class="title"></div>
+      </div>
+      <div id="player-err" class="err"></div>
+    </div>
+  </div>
+
+  <audio id="audio" crossorigin="anonymous" preload="none"></audio>
+
+  <script src="engine/hls.js"></script>
+  <script src="engine/stream-router.js"></script>
+  <script src="engine/station-store.js"></script>
+  <script src="engine/m3u-parse.js"></script>
+  <script src="engine/stream-diagnose.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

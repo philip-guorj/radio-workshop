@@ -1,0 +1,24 @@
+# 依赖与产物
+node_modules/
+dist/
+*.log
+
+# 构建产物（APK/IPA 不入库）
+releases/
+*.apk
+*.aab
+*.ipa
+
+# Capacitor 生成的原生壳（ios/App/app/public 是 www 的镜像，不入库）
+ios/App/app/public/
+ios/App/Pods/
+ios/App/build/
+ios/App/App.xcodeproj/xcuserdata/
+
+# 凭据（ASC 上传等，不入库）
+.env
+*.p8
+
+# 编辑器/系统
+.DS_Store
+*.xcuserstate
