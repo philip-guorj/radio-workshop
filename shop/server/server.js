@@ -5,7 +5,9 @@
  * 静态：shop/web/*（商店前端） + shop/packages/*（包文件，仅经 /download 签发，不裸公开）
  * API：
  *   GET  /api/catalog    → catalog.json（包目录，含台数/价格/格式）
- *   POST /api/checkout  { packId, gateway?, payer? } → 下单，返回 { orderId, status, downloadUrl?/note? }
+ *   POST /api/checkout  { packId, gateway?, payer? } → 下单，返回 { orderId, status, downloadUrl?/licenseCode?/note? }
+ *   POST /api/license/activate { code, deviceId } → 激活/查询字幕码（首次激活开始计时）
+ *   GET  /api/license/status?code=&deviceId= → 只读字幕码状态
  *   GET  /download/<token>?fmt=json|m3u8 → 一次性下载对应包文件（按订单 dlToken 鉴权）
  *
  * 启动：node shop/server/server.js [port]   （默认 8090）
@@ -13,9 +15,11 @@
  */
 'use strict';
 const http = require('http');
+const https = require('https');
 const fs = require('fs');
 const path = require('path');
 const gateway = require('./gateway');
+const license = require('./license');
 
 const SHOP = path.join(__dirname, '..');
 const WEB = path.join(SHOP, 'web');
@@ -26,6 +30,13 @@ const PORT = parseInt(process.argv[2] || process.env.PORT || '8090', 10);
 const GATEWAY = process.env.GATEWAY || 'manual';
 // 卖家核账口令（wechat 个人收款码场景）：confirm 端点必须携带，防买家自助解锁
 const ADMIN_TOKEN = process.env.RW_ADMIN_TOKEN || '';
+// 付款凭证 OCR 自动核账（复用同机「寰宇听风」的视觉模型）：
+//   RW_OCR_ENDPOINT   目标 FastAPI 的 /api/v1/ocr/payment-proof 完整地址（默认 127.0.0.1:8100 内网）
+//   RW_OCR_KEY        转发时带 X-OCR-Key（对应寰宇听风 BR_OCR_SHARED_KEY，未配则不带头）
+//   RW_WX_PAYEE       收款人姓名，OCR 出的 payee 做软匹配（默认「老非」）
+const OCR_ENDPOINT = process.env.RW_OCR_ENDPOINT || 'http://127.0.0.1:8100/api/v1/ocr/payment-proof';
+const OCR_KEY = process.env.RW_OCR_KEY || '';
+const WX_PAYEE = process.env.RW_WX_PAYEE || '老非';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
@@ -40,6 +51,55 @@ function loadCatalog() {
 function findPack(id) { return loadCatalog().packs.find(p => p.id === id); }
 function loadOrders() {
   try { return JSON.parse(fs.readFileSync(ORDERS, 'utf-8')); } catch (e) { return []; }
+}
+function saveOrders(list) {
+  fs.mkdirSync(path.dirname(ORDERS), { recursive: true });
+  fs.writeFileSync(ORDERS, JSON.stringify(list, null, 2));
+}
+// 读原始 body（不解析 JSON，用于接收买家上传的截图）
+function readRawBody(req, limit) {
+  limit = limit || 10 * 1024 * 1024;
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let len = 0;
+    req.on('data', c => {
+      len += c.length;
+      if (len > limit) { reject(new Error('body too large')); req.destroy(); return; }
+      chunks.push(c);
+    });
+    req.on('end', () => resolve(Buffer.concat(chunks)));
+    req.on('error', reject);
+  });
+}
+// 转发给同机「寰宇听风」的纯 OCR 端点（127.0.0.1:8100，零公网暴露），识别支付截图
+function callOcr(imageBuf, ct) {
+  const u = new URL(OCR_ENDPOINT);
+  const isHttps = u.protocol === 'https:';
+  const lib = isHttps ? https : http;
+  const headers = { 'Content-Type': ct || 'application/octet-stream', 'Content-Length': imageBuf.length };
+  if (OCR_KEY) headers['X-OCR-Key'] = OCR_KEY;
+  return new Promise((resolve, reject) => {
+    const req = lib.request({
+      host: u.hostname, port: u.port || (isHttps ? 443 : 80),
+      path: u.pathname, method: 'POST', headers, timeout: 60000,
+    }, res => {
+      const chunks = [];
+      res.on('data', c => chunks.push(c));
+      res.on('end', () => {
+        let body = '';
+        try { body = Buffer.concat(chunks).toString('utf8'); } catch (e) {}
+        if (res.statusCode >= 200 && res.statusCode < 300) {
+          try { resolve(JSON.parse(body)); } catch (e) { reject(new Error('OCR 返回非 JSON')); }
+        } else {
+          reject(new Error('OCR 端点返回 ' + res.statusCode + '：' + body.slice(0, 200)));
+        }
+      });
+    });
+    req.on('timeout', () => { req.destroy(new Error('OCR 调用超时(60s)')); });
+    req.on('error', reject);
+    req.write(imageBuf);
+    req.end();
+  });
 }
 
 function sendJSON(res, code, obj) {
@@ -94,12 +154,116 @@ http.createServer(async (req, res) => {
     return sendJSON(res, 200, c);
   }
 
+  // 买家上传付款凭证 → 复用同机「寰宇听风」OCR 识别 → 自动核账放权（或转人工）
+  // POST /api/order/proof?orderId=RW…   body: 原始图片二进制
+  if (p === '/api/order/proof' && req.method === 'POST') {
+    const orderId = u.searchParams.get('orderId') || '';
+    const img = await readRawBody(req);
+    const ct = String(req.headers['content-type'] || 'application/octet-stream');
+    if (!img.length) return sendJSON(res, 400, { ok: false, note: '未收到图片' });
+
+    const list = loadOrders();
+    const rec = list.find(o => o.orderId === orderId);
+    if (!rec) return sendJSON(res, 404, { ok: false, note: '订单不存在：' + orderId });
+    if (rec.status === 'paid') {
+      // 已解锁：幂等返回，买家刷新即可下载
+      return sendJSON(res, 200, {
+        ok: true, unlocked: true, auto: false,
+        note: '订单已解锁',
+        downloadUrl: rec.dlToken ? '/download/' + rec.dlToken : null,
+        licenseCode: rec.licenseCode || null,
+      });
+    }
+
+    let auto = false, reviewNote = '', proof = null, ocrNo = '';
+    try {
+      const r = await callOcr(img, ct);
+      proof = r && r.proof ? r.proof : {};
+      const amount = proof.amount;
+      const statusTxt = String(proof.status || '');
+      const payee = String(proof.payee || '');
+      ocrNo = String(proof.transfer_no || '').trim();
+      const pack = findPack(rec.pack) || {};
+      const price = pack.price_cny != null ? pack.price_cny : rec.amount_cny;
+      // 硬条件：OCR 金额 ≈ 包价 且 状态含「成功」
+      const amountOk = (amount != null && amount !== '') && Math.abs(Number(amount) - Number(price)) <= 0.01;
+      const successOk = statusTxt.indexOf('成功') !== -1;
+      // 软线索：收款人（不匹配不拦截自动放权，只记录给卖家对账）
+      const payeeOk = !!(payee && (WX_PAYEE.indexOf(payee) !== -1 || payee.indexOf(WX_PAYEE) !== -1));
+      // transfer_no 去重防重放：这张凭证的单号若已被「其它订单」用过，拒绝（同一张截图只能解锁一单）
+      if (ocrNo && list.some(o => o.orderId !== orderId && o.proof_transfer_no === ocrNo)) {
+        rec.proof_ocr = proof;
+        rec.proof_at = new Date().toISOString();
+        rec.proof_review = 'rejected';
+        rec.proof_note = 'transfer_no_replay';
+        saveOrders(list);
+        return sendJSON(res, 409, { ok: false, note: '该转账凭证已用于其它订单，请联系卖家' });
+      }
+      if (amountOk && successOk) {
+        auto = true; // 命中 → 自动放权
+        if (!payeeOk) reviewNote = 'payee_mismatch:' + payee;
+      } else {
+        reviewNote = 'amount:' + amount + ' status:' + statusTxt + (payee ? ' payee:' + payee : '');
+      }
+    } catch (e) {
+      reviewNote = 'ocr_failed:' + e.message;
+      auto = false;
+    }
+
+    // 记账：把识别结果与单号写回订单（去重 + 后台对账线索）
+    rec.proof_ocr = proof || null;
+    if (ocrNo) rec.proof_transfer_no = ocrNo;
+    rec.proof_at = new Date().toISOString();
+    rec.proof_review = auto ? 'auto' : 'pending';
+    rec.proof_note = reviewNote || null;
+
+    if (auto) {
+      const c = gateway.confirm(orderId, GATEWAY); // 自动放权（confirm 内部 load/save，status→paid 落盘）
+      // confirm 内部重新 load 了一份订单并写入 paid，其 list 不含本端点新加的 proof 字段；
+      // 必须 reload 最新记录补记后再落盘，否则用旧 list（status 仍 pending）会覆盖掉 confirm 的 paid。
+      const fresh = loadOrders();
+      const frescrec = fresh.find(o => o.orderId === orderId);
+      if (frescrec) {
+        frescrec.proof_ocr = proof || null;
+        if (ocrNo) frescrec.proof_transfer_no = ocrNo;
+        frescrec.proof_at = new Date().toISOString();
+        frescrec.proof_review = 'auto';
+        frescrec.proof_note = reviewNote || null;
+        saveOrders(fresh);
+      }
+      return sendJSON(res, 200, {
+        ok: true, unlocked: true, auto: true,
+        note: '已自动核账，解锁成功。' + (reviewNote ? '（提示：' + reviewNote + '）' : ''),
+        downloadUrl: c.downloadUrl || null,
+        licenseCode: c.licenseCode || null,
+      });
+    }
+
+    saveOrders(list); // 非自动：原 list 的 rec（status 仍 pending）补识别字段后落盘
+    return sendJSON(res, 200, {
+      ok: true, unlocked: false, auto: false,
+      note: '凭证已提交，卖家核对后自动解锁。' + (reviewNote ? '（' + reviewNote + '）' : ''),
+    });
+  }
+
+  // ── 字幕激活码（App 侧「我的 → 激活字幕」调用）──
+  if (p === '/api/license/activate' && req.method === 'POST') {
+    const body = await readBody(req);
+    return sendJSON(res, 200, license.activate(body.code, body.deviceId));
+  }
+  if (p === '/api/license/status' && req.method === 'GET') {
+    return sendJSON(res, 200, license.status(u.searchParams.get('code'), u.searchParams.get('deviceId')));
+  }
+
   // ── 一次性下载 /download/<token>?fmt= ──
   if (/^\/download\//.test(p)) {
     const dlToken = p.split('/')[2];
     const rec = loadOrders().find(o => o.dlToken === dlToken);
     if (!rec) return sendJSON(res, 404, { error: 'invalid or expired download link' });
-    const fmt = u.searchParams.get('fmt') === 'm3u8' ? 'm3u8' : 'json';
+    const pack = findPack(rec.pack);
+    // 字幕包只有 JSON；即便传了 fmt=m3u8 也强制回 json
+    const fmt = (pack && pack.kind === 'subtitle') ? 'json'
+      : (u.searchParams.get('fmt') === 'm3u8' ? 'm3u8' : 'json');
     const file = path.join(PACKAGES, rec.pack + '.' + fmt);
     if (!fs.existsSync(file)) return sendJSON(res, 404, { error: 'pack file missing: ' + rec.pack + '.' + fmt });
     res.writeHead(200, {

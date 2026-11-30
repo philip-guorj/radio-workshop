@@ -25,22 +25,23 @@
 <main>
   <section class="intro">
     <h2 data-i18n="introTitle">按类型整理的电台清单</h2>
-    <p data-i18n="introDesc">每个类型包是一份整理好的电台清单文件（M3U / JSON，含台名/国家/语言/标签/码率等元数据）。购买后下载文件，手动导入电台工坊 App 即可收听。台目来自电台自身公开端点，非托管。</p>
+    <p data-i18n="introDesc">电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据），下载后在 App「我的 → 导入电台清单」导入即可收听。字幕功能与寰宇听风同源，是实时英文字幕（原文 + 中文译文）：买激活码后在 App「我的 → 激活字幕」输入即可开启，仅英语台、需联网。台目来自电台自身公开端点，非托管。</p>
     <div class="steps">
       <div><span>1</span><i data-i18n="step1">选类型包</i></div><div class="arrow">→</div>
       <div><span>2</span><i data-i18n="step2">支付 / 免费下载</i></div><div class="arrow">→</div>
       <div><span>3</span><i data-i18n="step3">下载文件</i></div><div class="arrow">→</div>
       <div><span>4</span><i data-i18n="step4">App「导入清单」</i></div>
     </div>
+    <p class="pricing-note" data-i18n="pricingNote">按电台数定价：全库 ¥99 · 5000 台 ¥10 · 2000 台 ¥5 · 200–500 台 ¥1 · 100–200 台 ¥0.5 · 不足 100 台 ¥0.1（免费包除外）。音乐类包 ≥¥1。每包标注普通 / 无损电台数量。</p>
   </section>
 
   <div class="filters" id="filters">
-    <button data-cat="all" data-i18n="cat_all" class="chip active">全部</button>
-    <button data-cat="体验" data-i18n="cat_体验" class="chip">体验</button>
-    <button data-cat="新闻" data-i18n="cat_新闻" class="chip">新闻</button>
-    <button data-cat="古典爵士" data-i18n="cat_古典爵士" class="chip">古典爵士</button>
-    <button data-cat="流行摇滚" data-i18n="cat_流行摇滚" class="chip">流行摇滚</button>
-    <button data-cat="华语" data-i18n="cat_华语" class="chip">华语</button>
+    <button data-cat="all" class="chip active" data-i18n="cat_all">全部</button>
+  </div>
+  <div class="filters" id="subfilters"></div>
+  <div class="searchbar">
+    <input type="search" id="search" placeholder="搜索包：国家 / 语言 / 场景 / 类型…" aria-label="搜索电台包" />
+    <span id="resultCount" class="result-count"></span>
   </div>
 
   <section id="grid" class="grid" aria-live="polite"></section>
@@ -58,12 +59,24 @@
       </div>
       <p id="qr-pay-hint" class="hint">用微信「扫一扫」付款后，本页会轮询订单状态，卖家到账确认后自动解锁下载。</p>
       <p id="qr-order" class="hint">订单号：<b id="qr-order-id"></b></p>
+      <div id="proof-box">
+        <p class="hint" id="proof-hint" data-i18n="proofHint">或扫上方收款码付款后，把微信的「转账成功」截图上传，系统 AI 识别到账后自动解锁，无需等待卖家。</p>
+        <input type="file" id="proof-file" accept="image/*" hidden />
+        <button type="button" class="btn" id="proof-btn" data-i18n="proofUpload">上传付款凭证（微信转账成功截图）</button>
+        <span id="proof-status" class="hint" style="display:none"></span>
+      </div>
     </div>
     <div class="dl-btns">
       <a id="dl-m3u" class="btn primary" download data-i18n="dlM3u">下载 .m3u8</a>
       <a id="dl-json" class="btn" download data-i18n="dlJson">下载 .json</a>
     </div>
-    <p class="hint" data-i18n="dlHint">导入方法：把文件存入手机「文件」App → 打开电台工坊 → 顶部「导入清单」→ 选此文件。</p>
+    <div id="license-box" class="license-box" hidden>
+      <span class="license-label" data-i18n="licenseLabel">你的字幕激活码</span>
+      <code id="license-code"></code>
+      <button id="license-copy" class="btn" type="button" data-i18n="licenseCopy">复制激活码</button>
+      <p class="hint" data-i18n="licenseHint">在电台工坊 App「我的 → 激活字幕」输入此码。首次激活后开始计时，仅限本设备。</p>
+    </div>
+    <p class="hint" id="dl-hint" data-i18n="dlHint">导入方法：把文件存入手机「文件」App → 打开电台工坊 → 顶部「导入清单」→ 选此文件。</p>
     <p id="dl-note" class="note"></p>
   </section>
 </main>
