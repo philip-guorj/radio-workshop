@@ -46,11 +46,12 @@
       return new Promise(function (resolve, reject) {
         var t = db.transaction(STORE, mode);
         var st = t.objectStore(STORE);
-        var done = {};
-        var out = fn(st);
-        t.oncomplete = function () { resolve(out === undefined ? (done.ok || null) : out); };
+        var out = fn(st); // 调用方返回 IDBRequest（或 null）
+        t.oncomplete = function () {
+          // 读操作 resolve 出 request.result（数据）；写操作 result 是 key/undefined，按需即可。
+          resolve(out ? out.result : null);
+        };
         t.onerror = function () { reject(t.error); };
-        if (out && out.onsuccess !== undefined) out.onsuccess = function () { done.ok = out.result; };
       });
     });
   }
@@ -60,30 +61,19 @@
     normUrl: normUrl,
 
     all: function () {
-      return tx('readonly', function (st) {
-        var r = st.getAll();
-        r.onsuccess = function () { return r.result || []; };
-        return r;
-      });
+      return tx('readonly', function (st) { return st.getAll(); })
+        .then(function (r) { return r || []; });
     },
 
     get: function (uuid) {
-      return tx('readonly', function (st) {
-        var r = st.get(uuid);
-        r.onsuccess = function () { return r.result; };
-        return r;
-      });
+      return tx('readonly', function (st) { return st.get(uuid); });
     },
 
-    // upsert：按 uuid（url+name 去重）写入；已存在则合并
+    // upsert：按 uuid（url+name 去重）写入；已存在则合并。resolve 出写入的 key(uuid)。
     save: function (station) {
       station.uuid = station.uuid || uuidOf(station.url, station.name);
       station.updatedAt = Date.now();
-      return tx('readwrite', function (st) {
-        var r = st.put(station);
-        r.onsuccess = function () { return station; };
-        return r;
-      });
+      return tx('readwrite', function (st) { return st.put(station); });
     },
 
     // 批量导入：返回 {added, skipped}
