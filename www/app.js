@@ -130,15 +130,15 @@
       var text = reader.result;
       var entries = global.M3U.parse(text, 'auto');
       if (!entries.length) { alert(tr('importNone')); return; }
-      // 保留解析出的全部元数据字段；stream_type 缺失时按 URL 推断
+      // 保留解析出的全部字段（同构列：country/language/tags/codec/bitrate/hls/favicon…）；stream_type 缺失时按 URL 推断
       var list = entries.map(function (e) {
         var s = {
           name: e.name, url: e.url, source: 'import',
           stream_type: e.stream_type || global.StreamRouter.detectType(e.url),
         };
-        // 透传元数据（country/language/tags/favoritecode/...），存在才写
-        ['country', 'countrycode', 'language', 'tags', 'favoritecode', 'codec', 'bitrate', 'hls', 'favicon', 'homepage'].forEach(function (k) {
-          if (e[k] !== undefined && e[k] !== null && String(e[k]).trim() !== '') s[k] = e[k];
+        // 透传解析出的全部元数据（M3U 扩展属性 / JSON / CSV 列，存在才写）
+        Object.keys(e).forEach(function (k) {
+          if (k !== 'name' && k !== 'url' && e[k] !== undefined && e[k] !== null && String(e[k]).trim() !== '') s[k] = e[k];
         });
         return s;
       });

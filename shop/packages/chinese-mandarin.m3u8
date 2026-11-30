@@ -1,1003 +1,1003 @@
 #EXTM3U
 # 华语电台包 · 中文精选
 # 电台工坊类型包 · 台目来自电台自身公开端点（非托管）
-#EXTINF:0, 益世廣播電台 | TW/chinese
+#EXTINF:0, 益世廣播電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="catholicism" codec="AAC" stream_type="hls" bitrate="1214" hls="1" favicon="https://myradio.com.tw/_next/image?url=https://image.myradio.com.tw/A8001.jpg&w=256&q=75" homepage="https://yesam1404.wixsite.com/mysite-2"
 http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
-#EXTINF:0, Jujube Radio Chinese Classics | CY/chinese
+#EXTINF:0, Jujube Radio Chinese Classics countrycode="CY" country="Cyprus" language="chinese" tags="cantopop,chinese pop,mandopop" codec="MP3" bitrate="192" hls="0" favicon="https://jujuberadio.com/favicon.ico" homepage="https://jujuberadio.com/"
 https://jujuberadio.com/chinese
-#EXTINF:0, 天水综合广播 | CN/chinese
+#EXTINF:0, 天水综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-tss.xgsyun.com/tss/site1/resource/tv/tss/202311/13/49f51582-a2bc-4271-bfad-d35c6fc76e86.png" homepage="https://nginx-tss.xgsyun.com/tss/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tdHNzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjMsInR2U3R5bGUiOjIsImNvbElkIjoxMTk1MSwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3hlYjE0MmJhMmExMGFhNzNjIn0="
 http://play.kankanlive.com/live/1735268289979102.m3u8
-#EXTINF:0, 臺北電台AM | TW/chinese
+#EXTINF:0, 臺北電台AM countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="public radio" codec="AAC" stream_type="hls" bitrate="322" hls="1" favicon="http://www.radio.gov.taipei/images/favicon.ico" homepage="http://www.radio.gov.taipei/"
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
-#EXTINF:0, RADIO CLUB DJ | PL/chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish
+#EXTINF:0, RADIO CLUB DJ countrycode="PL" country="Poland" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" tags="club,dance,dj remix" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://radioclubdj.prv.pl/rcd.png" homepage="https://radioclubdj.prv.pl/"
 http://4stream.pl:18272/stream
-#EXTINF:0, Bridge Radio - 华语 HITS | CN/cantonese,chinese
+#EXTINF:0, Bridge Radio - 华语 HITS countrycode="CN" country="China" language="cantonese,chinese" tags="music,oldies" codec="AAC+" stream_type="generic" bitrate="320" hls="0" favicon="https://new.brg-radio.com/wp-content/uploads/2022/10/cropped-65-1.png" homepage="https://new.brg-radio.com/"
 https://das-edge11-live365-dal03.cdnstream.com/a57743_2
-#EXTINF:0, HardBestFM | CN/chinese,english
+#EXTINF:0, HardBestFM countrycode="CN" country="China" language="chinese,english" tags="hardcore,hardstyle" codec="MP3" bitrate="192" hls="0" favicon="https://fm.hardbest.cn/static/uploads/browser_icon/original.1790605035.png" homepage="https://www.hardbest.cn/"
 https://fm.hardbest.cn/listen/hardstyle/radio.mp3
-#EXTINF:0, 世新廣播電台-2 | TW/chinese
+#EXTINF:0, 世新廣播電台-2 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="student" codec="MP3" stream_type="hls" bitrate="191" hls="1" favicon="https://myradio.com.tw/_next/image?url=https://image.myradio.com.tw/A4802.jpg&w=256&q=75" homepage="https://shrs.shu.edu.tw/"
 https://stream.ginnet.cloud/live0115lo-89xv/_definst_/am729/playlist.m3u8
-#EXTINF:0, 庄浪综合广播 | CN/chinese
+#EXTINF:0, 庄浪综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://kzln.newgscloud.com/upload/app/image/a0f7ebe127d4407a935ade163284af59.png" homepage="https://nwwwn.newgscloud.com/html/download.html?siteId=cdf6a0bf386f43dda06b2ea95b0d51ab"
 https://play.kankanlive.com/live/1687654064712990.m3u8
-#EXTINF:0, Radi.fm 中文古典音乐 | JP/chinese
+#EXTINF:0, Radi.fm 中文古典音乐 countrycode="JP" country="Japan" language="chinese" tags="classical" codec="AAC" bitrate="128" hls="0" favicon="https://www.xpand.website/assets/images/Radifm_0600.png" homepage="https://radi.fm/ZhongwenGudianYinyue/"
 https://live.radi.fm/stream/zh.aac
-#EXTINF:0, 陇西综合广播 | CN/chinese
+#EXTINF:0, 陇西综合广播 countrycode="CN" country="China" language="chinese" tags="5g智慧电台" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-lxx.xgsyun.com/lxx/site1/resource/tv/lxx/202401/20/8714030b-e602-4201-9b8a-25857b06e935.jpg" homepage="https://nginx-lxx.xgsyun.com/lxx/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tbHh4Lnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjIsInR2U3R5bGUiOjIsImNvbElkIjoyNDEsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4YmI5ODg1ZDcwOGU1N2QxZCJ9"
 https://play.kankanlive.com/live/1733905755908367.m3u8
-#EXTINF:0, Alian96.3 原住民族廣播電台 | TW/chinese
+#EXTINF:0, Alian96.3 原住民族廣播電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="culture,full service" codec="AAC" bitrate="322" hls="1" favicon="https://cdn.radoxo.com/images/taiwan/alian-963.webp?v=1791194402" homepage="https://www.ipcf.org.tw/zh-tv/Vod/HomeRadio"
 https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8
-#EXTINF:0, ARA FM | KR/chinese,english,japanese,korean
+#EXTINF:0, ARA FM countrycode="KR" country="South Korea" language="chinese,english,japanese,korean" tags="ambient,dance pop,indie pop,k-pop,lofi,pop" codec="MP3" bitrate="192" hls="0" homepage="http://141.164.38.238/public/ara_fm"
 http://141.164.38.238/listen/ara_fm/radio.mp3
-#EXTINF:0, TBS eFM 101.3 | KR/chinese
+#EXTINF:0, TBS eFM 101.3 countrycode="KR" country="South Korea" language="chinese" tags="full service" codec="AAC" stream_type="hls" bitrate="414" hls="1" favicon="https://zuiai.tv/zb_users/upload/2026/3/2026030564925917_mini.jpg" homepage="https://tbs.seoul.kr/eFm/index.do"
 https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
-#EXTINF:0, Neuro 21 Station | US/chinese,english,japanese,spanish
+#EXTINF:0, Neuro 21 Station countrycode="US" country="United States" language="chinese,english,japanese,spanish" tags="alternative rock,anime,electronic,jpop,pop,pop rock,rock,vocaloid" codec="MP3" bitrate="320" hls="0" favicon="https://radio.twinskaraoke.com/static/uploads/browser_icon/192.1771687137.png" homepage="https://radio.twinskaraoke.com/public/neuro_21"
 https://radio.twinskaraoke.com/listen/neuro_21/radio.mp3
-#EXTINF:0, Radio Italia Cina TV 意大利中国电台电视频道 | IT/chinese
+#EXTINF:0, Radio Italia Cina TV 意大利中国电台电视频道 countrycode="IT" country="Italy" language="chinese" tags="music,oldies" codec="AAC,H.264" bitrate="1547" hls="1" favicon="https://www.radioitaliacina.com/wp-content/uploads/radio-italia-cina-logo.jpg" homepage="https://www.radioitaliacina.com/"
 https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8
-#EXTINF:0, 正聲廣播公司 | TW/chinese
+#EXTINF:0, 正聲廣播公司 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="104.1,104.1 fm,public radio" codec="AAC" stream_type="hls" bitrate="66" hls="1" favicon="https://www.csbc.com.tw/wp-content/uploads/2019/12/cropped-6044e1b77e91b4fe89b435-2-180x180.png" homepage="https://www.csbc.com.tw/"
 https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
-#EXTINF:0, 李大爷9527 | CN/chinese
+#EXTINF:0, 李大爷9527 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/_/https://images.zeno.fm/F1b2yGAkmV_POF8SN41-5oUtEbZP5Q7tJPziieS-39s/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMzcwMDEyODYtMTUyYS00MTBjLTkxM2ItYmQ0MTk5OTkwYWM5L2ltYWdlLz91PTE3MTQ4MTEzOTIwMDA.webp" homepage="https://zeno.fm/radio/lidaye9527/"
 https://stream.zeno.fm/ijdx5orz8wqvv
-#EXTINF:0, 白猿道广播电台 | US/chinese,english
+#EXTINF:0, 白猿道广播电台 countrycode="US" country="United States" language="chinese,english" tags="religion,taoism" codec="MP3" bitrate="128" hls="0" favicon="https://baiyuandao.com/favicon.ico" homepage="https://baiyuandao.com/"
 https://stream.zeno.fm/5uyxq85zm7zuv
-#EXTINF:0, 敦煌之声 | CN/chinese
+#EXTINF:0, 敦煌之声 countrycode="CN" country="China" language="chinese" tags="arts,culture,information,music,news" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-dhs.xgsyun.com/dhs/site1/resource/tv/dhs/202310/27/3892bc2d-afe0-4c1a-b4e2-3a14103a6425.jpg" homepage="https://nginx-dhs.xgsyun.com/dhs/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tZGhzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjcsInR2U3R5bGUiOjIsImNvbElkIjo3MjIsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4ODI5ODgzODA4YzU0YmY0NiJ9"
 https://play.kankanlive.com/live/1698383289889932.m3u8
-#EXTINF:0, 平凉交通广播 | CN/chinese
+#EXTINF:0, 平凉交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-pls.xgsyun.com/pls/site1/resource/tv/pls/202309/15/63beda49-285c-4c5e-8b46-27e58b8e055d.jpg" homepage="https://nginx-pls.xgsyun.com/pls/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tcGxzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjYsInR2U3R5bGUiOjIsImNvbElkIjoyMCwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3gxOTc3YWUyNTlkOGQ0M2IxIn0="
 https://play.kankanlive.com/live/1694762955080949.m3u8
-#EXTINF:0, 平凉综合广播 | CN/chinese
+#EXTINF:0, 平凉综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-pls.xgsyun.com/pls/site1/resource/tv/pls/202309/15/2e0c1b37-12ed-438d-9ce0-b0fe287c5a32.jpg" homepage="https://nginx-pls.xgsyun.com/pls/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tcGxzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjcsInR2U3R5bGUiOjIsImNvbElkIjoyMCwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3gxOTc3YWUyNTlkOGQ0M2IxIn0="
 https://play.kankanlive.com/live/1750649719216047.m3u8
-#EXTINF:0, 云南国际广播 Yunnan International Radio | CN/chinese,vietnamese
+#EXTINF:0, 云南国际广播 Yunnan International Radio countrycode="CN" country="China" language="chinese,vietnamese" tags="international" codec="AAC" stream_type="hls" bitrate="128" hls="1" favicon="https://ww4.sinaimg.cn/mw2000/005INdtBgw1elbs5fnf8gj30x30ne76v.jpg" homepage="https://www.ynradio.cn/"
 https://gbw.ynradio.cn/radio/gjgb.stream/playlist.m3u8
-#EXTINF:0, 酒泉综合广播 FM101.5 | CN/chinese
+#EXTINF:0, 酒泉综合广播 FM101.5 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-jqs.xgsyun.com/jqs/site1/resource/tv/jqs/202601/04/428daf8a-9ef1-4f03-bd28-940940ad8452.jpg" homepage="https://nginx-jqs.xgsyun.com/jqs/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tanFzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjMsInR2U3R5bGUiOjIsImNvbElkIjo5NjEsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4MmVmMmExNmQxZmJiYzE5OSJ9"
 https://play.kankanlive.com/live/1743389402991299.m3u8
-#EXTINF:0, 夏河电视台汉藏双语综合频道 | CN/chinese,tibetan
+#EXTINF:0, 夏河电视台汉藏双语综合频道 countrycode="CN" country="China" language="chinese,tibetan" tags="full service" codec="UNKNOWN" stream_type="hls" bitrate="2560" hls="1" favicon="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxoI2jrUiz5iqp_FxRiEdG9uhdw606hdJeNU4pka9IoXK.HO24_Cy5lakHz6fPwA8LxEzzzCJV15XOCLAfKtu2QE-&format=webp&h=210" homepage="http://gnrtv.cn/m/"
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:0, 民谣·蓝调 | CN/chinese
+#EXTINF:0, 民谣·蓝调 countrycode="CN" country="China" language="chinese" tags="blues,folk,music" codec="MP3" stream_type="hls" bitrate="320" hls="1" favicon="http://cmsres.dianzhenkeji.com/anonymous/2021/12/9/4b072cf36c1f334220c6926eff4fbe51.png" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
-#EXTINF:0, 世新廣播電台-1 | TW/chinese
+#EXTINF:0, 世新廣播電台-1 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="education,educational" codec="MP3" stream_type="hls" bitrate="191" hls="1" favicon="https://myradio.com.tw/_next/image?url=https://image.myradio.com.tw/A4801.jpg&w=256&q=75" homepage="https://shrs.shu.edu.tw/"
 https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
-#EXTINF:0, 君弘廣播電台｜君弘保健室 | TW/chinese
+#EXTINF:0, 君弘廣播電台｜君弘保健室 countrycode="TW" country="Taiwan, Province of China" language="chinese" codec="MP3" bitrate="192" hls="0" favicon="https://cdn.radoxo.com/images/taiwan/jun-hong-bao-jian-shi-junhong-radio.webp?v=1791194402" homepage="https://junhongradio.com/public/junhong"
 https://junhongradio.com/listen/junhong/radio.mp3
-#EXTINF:0, 华藏净宗弘化网多元文化台 | CN/chinese
+#EXTINF:0, 华藏净宗弘化网多元文化台 countrycode="CN" country="China" language="chinese" codec="AAC" bitrate="1546" hls="1" favicon="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" homepage="https://www.hwadzan.tv/"
 https://js1.amtb.cn/liveedge/_definst_/education/playlist.m3u8
-#EXTINF:0, 輔大之聲 Voice of FJU FM88.5 | TW/chinese
+#EXTINF:0, 輔大之聲 Voice of FJU FM88.5 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="culture,student,student radio" codec="MP3" bitrate="192" hls="0" favicon="https://cdn.radoxo.com/images/taiwan/fm885-voice-of-fju.webp?v=1791194402" homepage="https://www.fjucomm.com/fjuvoice885/"
 http://fjuvoice885.fju.edu.tw:8000/fjuvoice885.mp3
-#EXTINF:0, HardBestFM-Hardcore | CN/chinese,english
+#EXTINF:0, HardBestFM-Hardcore countrycode="CN" country="China" language="chinese,english" tags="hardcore,hardstyle" codec="MP3" bitrate="192" hls="0" favicon="https://fm.hardbest.cn/static/uploads/browser_icon/original.1790605035.png" homepage="https://www.hardbest.cn/"
 https://fm.hardbest.cn/listen/hardcore/radio.mp3
-#EXTINF:0, Spectrum Radio International 558 AM | GB/arabic,chinese,english,italian,spanish
+#EXTINF:0, Spectrum Radio International 558 AM countrycode="GB" country="United Kingdom" language="arabic,chinese,english,italian,spanish" tags="international" codec="MP3" stream_type="mp3_direct" bitrate="128" hls="0" favicon="https://www.radioandtelly.co.uk/images/spectrumradiologo.gif" homepage="https://www.558.net/lander"
 http://direct.sharp-stream.com/spectrum5.mp3
-#EXTINF:0, Gospel Living Water | CN/chinese
+#EXTINF:0, Gospel Living Water countrycode="CN" country="China" language="chinese" tags="religion,religious" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/2qMjJy9aDSHUwMUHaDikgo89CRdc2B53qNpi5nH8Xj4/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRFFsTUswM2dvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFExTUw5elFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY1NzcyNDMwNzAwMA.webp" homepage="https://zeno.fm/radio/gwlivingwater/"
 https://stream.zeno.fm/8cs8d1tp3a0uv
-#EXTINF:0, ADBT Radio | DE/chinese,english,german,japanese,korean
+#EXTINF:0, ADBT Radio countrycode="DE" country="Germany" language="chinese,english,german,japanese,korean" tags="classical,jpop,kpop,pop,rock,techno" codec="MP3" bitrate="128" hls="0" favicon="https://adbt.it.cx/favicon.ico" homepage="https://adbt.it.cx/"
 http://217.79.181.61:8000/;
-#EXTINF:0, 中文课程朗读 | CN/chinese
+#EXTINF:0, 中文课程朗读 countrycode="CN" country="China" language="chinese" tags="educational" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/VSU1C6cOIlb_UMMNWbT_USscNMis4KRsXDyhg0_5gjM/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZjg5NWExY2UtYjBiYy00MWJiLTg5Y2ItYThmZTdmZjU5YzQ5L2ltYWdlLz91PTE3MzU5NzMwOTIwMDA.webp" homepage="https://zeno.fm/radio/zhong-wen-ke-cheng-lang-du/"
 https://stream.zeno.fm/rnxvrexlnajvv
-#EXTINF:0, CETV早期教育广播 | CN/chinese
+#EXTINF:0, CETV早期教育广播 countrycode="CN" country="China" language="chinese" tags="children" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://so1.360tres.com/t11938a0349e3f4507b4776be50.png" homepage="http://www.centv.cn/zqjy"
 https://stream.zeno.fm/qefuzz74kfhvv
-#EXTINF:0, Radio Linguas | ES/Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish
+#EXTINF:0, Radio Linguas countrycode="ES" country="Spain" language="Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish" tags="community radio,educational,languages" codec="MP3" bitrate="128" hls="0" favicon="https://radiolinguas.eu/wp-content/uploads/2024/03/radiolinguas.jpg" homepage="https://radiolinguas.eu/"
 https://radiolinguas.eu:8001/radiolinguas
-#EXTINF:0, Russian Chinese Music Radio 俄中音乐台 | CN/chinese,russian
+#EXTINF:0, Russian Chinese Music Radio 俄中音乐台 countrycode="CN" country="China" language="chinese,russian" tags="chinese,chinese pop,russian,russian pop" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/s_144x144/https://images.zeno.fm/mbJSwjdvufKSZwd5muvETvRtJzrpGbRPcDzloeSzJMc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNjVhMTJkM2EtYWM4NC00Njg4LTlmYjktN2RmZjZmMTgzMWNhL2ltYWdlLz91PTE3Mzg4NTk2NzIwMDA.webp" homepage="https://zeno.fm/radio/ruschmusradio/"
 https://stream.zeno.fm/txtltqtgns3vv
-#EXTINF:0, Classical 古典音樂台 FM 97.7 | TW/chinese,mandarin
+#EXTINF:0, Classical 古典音樂台 FM 97.7 countrycode="TW" country="Taiwan, Province of China" language="chinese,mandarin" tags="classical music" codec="MP3" stream_type="mp3_direct" bitrate="192" hls="0" homepage="http://www.family977.com.tw/index.php"
 http://59.120.88.155:8000/live.mp3
-#EXTINF:0, CAPITAL 958 | SG/chinese
+#EXTINF:0, CAPITAL 958 countrycode="SG" country="Singapore" language="chinese" tags="melisten" codec="AAC+" stream_type="aac_direct" bitrate="64" hls="0" favicon="https://www16.mediacorp.sg/melisten/radiostation-logos/capital-958.png" homepage="https://www.melisten.sg/radio/capital-958"
 https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac
-#EXTINF:0, 通渭综合广播 | CN/chinese
+#EXTINF:0, 通渭综合广播 countrycode="CN" country="China" language="chinese" tags="5g智慧电台,full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-twx.xgsyun.com/twx/site1/resource/tv/twx/202401/11/bf4f3a11-535e-4730-a963-1efa21ddbd36.jpg" homepage="https://nginx-twx.xgsyun.com/twx/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tdHd4Lnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjIsInR2U3R5bGUiOjIsImNvbElkIjoxMTAsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4YTM5ODBjY2QyZWUzNTNlYyJ9"
 http://play.kankanlive.com/live/1725005604372021.m3u8
-#EXTINF:0, 新西兰中文广播电台 FM90.6 Radio Chinese | NZ/cantonese,chinese,hakka,hokkien
+#EXTINF:0, 新西兰中文广播电台 FM90.6 Radio Chinese countrycode="NZ" country="New Zealand" language="cantonese,chinese,hakka,hokkien" tags="chinese,culture,information,lifestyle,music,new zealand" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://fm906.co.nz/images/nzc-logo.jpg" homepage="https://fm906.co.nz/"
 https://s26.myradiostream.com:20274/listen.mp3
-#EXTINF:0, 河南网络动感音乐台 | CN/chinese
+#EXTINF:0, 河南网络动感音乐台 countrycode="CN" country="China" language="chinese" tags="music,pop" codec="MP3" stream_type="hls" bitrate="128" hls="1" favicon="https://cmsres.dianzhenkeji.com/files/images/2019/03/28/1553753220447543.jpg" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/ufjjbZxV/playlist.m3u8
-#EXTINF:0, 白银新闻综合广播 | CN/chinese
+#EXTINF:0, 白银新闻综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-bys.xgsyun.com/bys/site1/resource/tv/bys/202310/17/2bb160c8-01c6-4cc7-82c8-f4bc23e5432b.png" homepage="https://nginx-bys.xgsyun.com/bys/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tYnlzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjIsInR2U3R5bGUiOjIsImNvbElkIjoxOSwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3gwZmNhYTMxMWRlNTZiZDJkIn0="
 https://play.kankanlive.com/live/1720516773210367.m3u8
-#EXTINF:0, 舞迷心窍 | CN/chinese
+#EXTINF:0, 舞迷心窍 countrycode="CN" country="China" language="chinese" tags="dance" codec="MP3" bitrate="320" hls="1" favicon="http://cmsres.dianzhenkeji.com/anonymous/2021/12/9/d64294d9f14ed39075cbb148f229d833.png" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
-#EXTINF:0, 心灵音乐馆 | CN/chinese
+#EXTINF:0, 心灵音乐馆 countrycode="CN" country="China" language="chinese" tags="instrumental,nature,relax" codec="MP3" stream_type="hls" bitrate="320" hls="1" favicon="https://cmsres.dianzhenkeji.com/anonymous/2021/12/9/f7cb3fc8f0bd8f94cb96fb35e12fbca3.png" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
-#EXTINF:0, 云南经济广播 | CN/chinese
+#EXTINF:0, 云南经济广播 countrycode="CN" country="China" language="chinese" tags="information" codec="AAC" bitrate="128" hls="1" favicon="https://ww2.sinaimg.cn/mw2000/79428b10gw1e28tpbmxn6j.jpg" homepage="https://www.ynradio.cn/"
 https://gbw.ynradio.cn/radio/jjgb.stream/playlist.m3u8
-#EXTINF:0, 武威新闻综合广播 FM89.9 | CN/chinese
+#EXTINF:0, 武威新闻综合广播 FM89.9 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://vod.kankanlive.com/userUpload/1648714039185931/1669991571342993/picture/488f114a-56ba-4c84-be94-2404ee4c46cb.png?x-oss-process=image/resize,w_1280" homepage="https://cloud.kankanlive.com/cloud/h5/1664439917433940"
 https://play.kankanlive.com/live/1664439917433940.m3u8
-#EXTINF:0, WHRW Binghamton 90.5 FM | US/chinese,english,korean,spanish
+#EXTINF:0, WHRW Binghamton 90.5 FM countrycode="US" country="United States" language="chinese,english,korean,spanish" tags="classical,experimental,folk,hip-hop,jazz,moe loogham,public affairs,punk,space,trivia" codec="MP3" bitrate="320" hls="0" favicon="https://whrw.fm/wp-content/uploads/2019/09/WHRW_logo.png" homepage="https://whrw.fm/"
 http://stream.whrwfm.org/new
-#EXTINF:0, 凤凰卫视资讯台 | CN/chinese
+#EXTINF:0, 凤凰卫视资讯台 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://d.ifengimg.com/w250_h160_q90_webp/x0.ifengimg.com/ucms/2021_23/4F53E3FD6DBDAF0374F35223C9F6316706F6A08F_size23_w250_h160.jpg" homepage="https://www.ifeng.com/"
 http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
-#EXTINF:0, 思奥电台 Live | CN/chinese
+#EXTINF:0, 思奥电台 Live countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="64" hls="0" favicon="https://cdn.sao.fm/wp-content/uploads/20220416145845425.jpg" homepage="https://sao.fm/"
 https://stream.zeno.fm/dx5ycbq2vc9uv
-#EXTINF:0, Sao.FM 思奥FM | CN/chinese
+#EXTINF:0, Sao.FM 思奥FM countrycode="CN" country="China" language="chinese" tags="entertainment,internet radio,music" codec="MP3" stream_type="generic" bitrate="64" hls="0" favicon="https://cdn.sao.fm/wp-content/uploads/20240329071020768.png" homepage="https://sao.fm/"
 https://stream.zeno.fm/98nz8aq2vc9uv
-#EXTINF:0, B&B RADIO 幫幫廣播網 | TW/chinese
+#EXTINF:0, B&B RADIO 幫幫廣播網 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="lifestyle" codec="AAC" stream_type="hls" bitrate="136" hls="1" favicon="https://bbradio.pch.org.tw/images/BB_radio_logo_200pix.jpg" homepage="https://bbradio.pch.org.tw/"
 https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
-#EXTINF:0, 和谐铁路之声 | CN/chinese
+#EXTINF:0, 和谐铁路之声 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/crh-radio/"
 https://stream.zeno.fm/gzsk9r47sc9uv
-#EXTINF:0, 佳音經典音樂網 | TW/chinese
+#EXTINF:0, 佳音經典音樂網 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="chirstian,classical" codec="AAC" stream_type="hls" bitrate="66" hls="1" homepage="http://www.goodnews.org.tw/forum.php?change_model=forum_detail&id=124"
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8
-#EXTINF:0, ZENO FM Candid Talk | CN/chinese,english
+#EXTINF:0, ZENO FM Candid Talk countrycode="CN" country="China" language="chinese,english" tags="music" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_288x288/https://images.zeno.fm/f-zftKXqIt3cYKWmpQ_jrntqDBzrMkXQhWl8u_BJTog/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3duLWZQa3drTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dyX25ieWdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY1MDAzNTI1NTAwMA.webp" homepage="https://zeno.fm/radio/candid-talknzz0q6p2p48uv/"
 https://stream.zeno.fm/7ue0q6p2p48uv
-#EXTINF:0, 幸福廣播電台TR Radio FM102.5 | TW/chinese
+#EXTINF:0, 幸福廣播電台TR Radio FM102.5 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="lifestyle,music" codec="MP3" stream_type="generic" bitrate="0" hls="0" favicon="https://www.tr-radio.com/images/all/logo--white.svg" homepage="https://www.tr-radio.com/index.htm"
 http://61.218.61.251:8080/
-#EXTINF:0, Fred Film Radio(中文) | CN/chinese
+#EXTINF:0, Fred Film Radio(中文) countrycode="CN" country="China" language="chinese" tags="culture,film,movie" codec="MP3" stream_type="generic" bitrate="128" hls="0" homepage="http://www.fred.fm/"
 https://s10.webradio-hosting.com/proxy/fredradiocn/stream
-#EXTINF:0, CRI环球资讯广播 | CN/chinese
+#EXTINF:0, CRI环球资讯广播 countrycode="CN" country="China" language="chinese" tags="905fm,china,information,news" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://newsradio.cri.cn/favicon.ico" homepage="https://newsradio.cri.cn/"
 https://sk.cri.cn/905.m3u8
-#EXTINF:0, 临夏综合广播 | CN/chinese
+#EXTINF:0, 临夏综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" stream_type="hls" bitrate="2560" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/8601a18b87d6277f9e2f4a96986a0830e924b8995658?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="http://www.chinalxnet.com/index.html"
 https://play.kankanlive.com/live/1719371517772901.m3u8
-#EXTINF:0, Anison动漫音乐台 | CN/chinese,english,japanese,russian
+#EXTINF:0, Anison动漫音乐台 countrycode="CN" country="China" language="chinese,english,japanese,russian" tags="anime,jpop,russia,俄罗斯动漫广播电台" codec="MP3" stream_type="generic" bitrate="320" hls="0" homepage="https://cn.anison.fm/"
 http://pool.anison.fm:9000/AniSonFM(320)?
-#EXTINF:0, 永昌综合广播FM106.2 | CN/Chinese
+#EXTINF:0, 永昌综合广播FM106.2 countrycode="CN" country="China" language="Chinese" tags="general" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-ycx.xgsyun.com/ycx/site1/resource/tv/ycx/202508/19/53f9e87f-77c0-4f0e-99d8-6d86c5e736c8.jpg" homepage="https://nginx-ycx.xgsyun.com/ycx/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4teWN4Lnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjEsInR2U3R5bGUiOjIsImNvbElkIjoyNjUsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4OWYxM2EzZmIyZTQ3OWNiMiJ9"
 https://play.kankanlive.com/live/1770863457995110.m3u8
-#EXTINF:0, 爵士乐 | CN/chinese
+#EXTINF:0, 爵士乐 countrycode="CN" country="China" language="chinese" tags="jazz" codec="MP3" bitrate="64" hls="0" favicon="https://pic.pngsucai.com/00/84/02/02845c3850e9e036.webp" homepage="https://big-radio.net/zh/online-radio/jazz/"
 https://ec3.yesstreaming.net:3455/stream
-#EXTINF:0, 河南警广之声 | CN/chinese
+#EXTINF:0, 河南警广之声 countrycode="CN" country="China" language="chinese" tags="lifestyle,music,news" codec="MP3" bitrate="320" hls="1" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/prIgXGFo/playlist.m3u8
-#EXTINF:0, 炫舞时代ol | CN/chinese
+#EXTINF:0, 炫舞时代ol countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/8dherqmfakhvv/"
 https://stream.zeno.fm/hdeerqmfakhvv
-#EXTINF:0, 南方之音 | TW/chinese
+#EXTINF:0, 南方之音 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="full service" codec="MP3" stream_type="icecast" bitrate="96" hls="0" favicon="https://myradio.com.tw/_next/image?url=https://image.myradio.com.tw/A7401.jpg&w=256&q=75" homepage="https://www.facebook.com/FM893RADIO/"
 http://43.254.16.40:8000/KS.FM89.3
-#EXTINF:0, 天水交通广播 | CN/chinese
+#EXTINF:0, 天水交通广播 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-tss.xgsyun.com/tss/site1/resource/tv/tss/202311/10/9cea7dbd-6aee-4660-af62-b645b7582ab2.png" homepage="https://nginx-tss.xgsyun.com/tss/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tdHNzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjQsInR2U3R5bGUiOjIsImNvbElkIjoxMTk1MSwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3hlYjE0MmJhMmExMGFhNzNjIn0="
 http://play.kankanlive.com/live/1735268253198106.m3u8
-#EXTINF:0, KBS韩国国际广播电台 | CN/chinese
+#EXTINF:0, KBS韩国国际广播电台 countrycode="CN" country="China" language="chinese" tags="international" codec="AAC" stream_type="generic" bitrate="128" hls="1" favicon="https://media2.fishtank.my/stations/astro-kbs-world/updated/square_md.png" homepage="https://kbsworld.kbs.co.kr/program/list.php"
 https://api.xmgspace.me/api/kbs-stream/
-#EXTINF:0, 江苏经典流行音乐广播 | CN/chinese
+#EXTINF:0, 江苏经典流行音乐广播 countrycode="CN" country="China" language="chinese" tags="chinese pop" codec="MP3" bitrate="0" hls="0" favicon="https://www.vojs.cn/favicon.ico" homepage="https://www.vojs.cn/2014new/c/g/"
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8?
-#EXTINF:0, 台北健康電台 | TW/chinese
+#EXTINF:0, 台北健康電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="information,music" codec="MP3" stream_type="mp3_direct" bitrate="128" hls="0" homepage="http://www.cityfm.tw/"
 http://fm901.cityfm.tw:8080/901.mp3
-#EXTINF:0, 中国风的歌曲 | CN/chinese
+#EXTINF:0, 中国风的歌曲 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/_/https://images.zeno.fm/i8lvTJJ4RxTAg2LCFe8whtXQfuLEpneivqCRq1e8qc4/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYmEzMGM5MzItODBmMy00NTljLTkzNjAtYTRjYmYyZTViYzhmL2ltYWdlLz91PTE2OTI0Mjg5ODkwMDA.webp" homepage="https://zeno.fm/radio/zhong-guo-feng-de-ge-qu/"
 https://stream.zeno.fm/ftaareifzcyvv
-#EXTINF:0, Translation of the Quran in Chinese | KW/chinese
+#EXTINF:0, Translation of the Quran in Chinese countrycode="KW" country="Kuwait" language="chinese" tags="chinese,islam,islamic,quran,religion" codec="MP3" bitrate="128" hls="0" homepage="https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9/"
 https://serverkw.quran-uni.com:8138/;
-#EXTINF:0, 巴音郭楞交通广播 | CN/chinese
+#EXTINF:0, 巴音郭楞交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.xjbz.gov.cn/favicon.ico" homepage="http://www.xjbz.gov.cn/"
 https://ls.qingting.fm/live/5022104/64k.m3u8
-#EXTINF:0, Xing Liming Palace - FengHuang FM | ES/chinese
+#EXTINF:0, Xing Liming Palace - FengHuang FM countrycode="ES" country="Spain" language="chinese" tags="classical" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/_/https://images.zeno.fm/0qBSkNIB6RjXz4bKTpWhgOzgXzlAMC93B4CwnWmHYuE/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTkyYjE4ZTEtMzkzNy00OTk4LTk1ZjQtOTRjNDhjZmZlYzgyL2ltYWdlLz91PTE3MzQ4OTAxNDgwMDA.webp" homepage="https://www.hkstv.tv/"
 https://stream.zeno.fm/mqk26vrxshstv
-#EXTINF:0, Culture Failure | US/chinese,english,french,german,japanese,korean
+#EXTINF:0, Culture Failure countrycode="US" country="United States" language="chinese,english,french,german,japanese,korean" tags="ambient,electronic,minimal,noise" codec="MP3" bitrate="128" hls="0" homepage="https://culturefailure.com/"
 http://culturefailure.com:8000/;
-#EXTINF:0, Asia Extreme FM | CN/chinese
+#EXTINF:0, Asia Extreme FM countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_next/image/?url=https://images.zeno.fm/n8BeRAfmIFGXgfMKXgRmwxVp5iO8M4Jov2ikVGBmKsY/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzgwMmQ5YTdhLTgzZDctNDUxYS1hYjJlLWNlYWFlM2VkNGI5Yy9pbWFnZS8_dXBkYXRlZD0xNjkyODUzNTQ3MDAw.webp&w=750&q=100" homepage="https://zeno.fm/radio/asia-extreme-fm/"
 https://stream.zeno.fm/v4a0afms4awvv
-#EXTINF:0, Gachi Station #2 | AQ/chinese,english,russian,украина,язык: русский
+#EXTINF:0, Gachi Station #2 countrycode="AQ" country="Antarctica" language="chinese,english,russian,украина,язык: русский" tags="chinese,gachi,gachibass,gachimuchi,gachiremix,local music,music,philosophy,pop music,regional music,russia,russian,russian hits,russian music,russian pop,russian rock,ukrainian,классическая музыка,лëгкая музыка,музыка,поп-музыка,популярная музыка,разная музыка,русская популярная музыка,русский,русский рок,русский шансон,современная музыка,танцевальная музыка,электронная музыка" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://images.zeno.fm/8hwRuEzG_asll1FvW-o7fWkMB6MNRZ_ZQdspvZ9rw_A/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnNGRtNjZBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRdk95bWtnc01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3MjU4Mzk1Mzg0MzQ.webp" homepage="https://felixfester.neocities.org/"
 https://stream.zeno.fm/p7ume1dmbd0uv
-#EXTINF:0, 优优宝贝广播 | CN/chinese
+#EXTINF:0, 优优宝贝广播 countrycode="CN" country="China" language="chinese" tags="children" codec="MP3" bitrate="128" hls="0" favicon="https://so1.360tres.com/t019dac03c3a9d0b20f.jpg" homepage="https://baike.so.com/doc/6970003-7192689.html"
 https://stream.zeno.fm/de26yhn9yy8uv
-#EXTINF:0, 圣大解脱经 | CN/chinese
+#EXTINF:0, 圣大解脱经 countrycode="CN" country="China" language="chinese" tags="buddhism,religion" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/shengda-jtj/"
 https://stream.zeno.fm/qu29gyku968uv
-#EXTINF:0, AsiaFM亚洲经典台 | CN/chinese
+#EXTINF:0, AsiaFM亚洲经典台 countrycode="CN" country="China" language="chinese" tags="classic hits,hd,music,oldies" codec="AAC+" stream_type="icecast" bitrate="128" hls="0" favicon="http://pic.qtfm.cn/2022/0712/20220712122112.jpeg!200" homepage="http://www.asiafm.net/index.php#page1"
 http://goldfm.cn:8000/goldfm
-#EXTINF:0, LOVE 972 | SG/chinese
+#EXTINF:0, LOVE 972 countrycode="SG" country="Singapore" language="chinese" tags="melisten" codec="AAC+" stream_type="aac_direct" bitrate="64" hls="0" favicon="https://www16.mediacorp.sg/melisten/radiostation-logos/love-972.png" homepage="https://www.melisten.sg/radio/love-972"
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac
-#EXTINF:0, REDfm | MY/chinese,english
+#EXTINF:0, REDfm countrycode="MY" country="Malaysia" language="chinese,english" tags="adult contemporary,classic hits,classical,contemporary pop,easy listening,feel good,local news,man,mandopop,pop,pop music,relaxing,soft rock,top 40" codec="AAC+" bitrate="64" hls="0" favicon="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" homepage="https://radio.rtm.gov.my/station/red-fm"
 https://22273.live.streamtheworld.com/RED_FMAAC.aac
-#EXTINF:0, Radio Collection | CN/chinese
+#EXTINF:0, Radio Collection countrycode="CN" country="China" language="chinese" tags="pop,rock" codec="MP3" stream_type="generic" bitrate="320" hls="0"
 http://listen.radioking.com/radio/251653/stream/296545
-#EXTINF:0, 庆阳新闻综合广播 | CN/chinese
+#EXTINF:0, 庆阳新闻综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-qys.xgsyun.com/qys/site1/resource/tv/qys/202404/08/5ba7723f-ec26-43f7-a7d4-f878cda1a940.jpg" homepage="https://nginx-qys.xgsyun.com/qys/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tcXlzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjQsInR2U3R5bGUiOjIsImNvbElkIjozMjQyLCJpc1NoYXJlIjoxLCJhcHBJZCI6MSwic2l0ZUlEIjoxLCJzaXRlSWQiOjEsInN5c3RlbVR5cGUiOjAsImFwcFZlcnNpb24iOiIzLjIuMSIsInd4QXBwSWQiOiJ3eDE3NWY4MTRlZDllYjhhMWIifQ=="
 https://play.kankanlive.com/live/1712564707088949.m3u8
-#EXTINF:0, club hot | CN/chinese
+#EXTINF:0, club hot countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/club-hot/"
 https://stream.zeno.fm/189p85yqyhhvv
-#EXTINF:0, muji music | CN/chinese
+#EXTINF:0, muji music countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/muji-music/"
 https://stream.zeno.fm/brv193g9468uv
-#EXTINF:0, T-Radio旅游广播104 | CN/chinese
+#EXTINF:0, T-Radio旅游广播104 countrycode="CN" country="China" language="chinese" tags="talk" codec="MP3" stream_type="generic" bitrate="96" hls="0" favicon="http://radio.666scly.com/img/logo/20160510142516401.png" homepage="http://radio.666scly.com/tradiolygb/"
 https://stream.zeno.fm/4x3gkv9zsy8uv
-#EXTINF:0, house remix set2023 | CN/chinese
+#EXTINF:0, house remix set2023 countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/house-remix-set2023/"
 https://stream.zeno.fm/seq238fmesytv
-#EXTINF:0, 海浪电台 | CN/chinese
+#EXTINF:0, 海浪电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/sso/48/1680485207774_HK_nYIlK3.jpeg" homepage="https://m.ajmide.com/m/hotradio?id=1311&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3137/nglive_3137.m3u8
-#EXTINF:0, 丽水交通音乐广播 | CN/chinese
+#EXTINF:0, 丽水交通音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/07/200-mB72TRYi6k1604678925011_599x599.jpg@350w_1l" homepage="https://www.lsol.com.cn/html/about/jigoushezhi/"
 https://rscdn.ajmide.com/r_2869/nglive_2869.m3u8
-#EXTINF:0, 1分钟推理 | CN/chinese
+#EXTINF:0, 1分钟推理 countrycode="CN" country="China" language="chinese" tags="culture,entertainment" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/11/22/ee7b4d14ad2a8c0ea79e5c3f8319b04e.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1380"
 https://rscdn.ajmide.com/r_3183/nglive_3183.m3u8
-#EXTINF:0, 历史档案 | CN/chinese
+#EXTINF:0, 历史档案 countrycode="CN" country="China" language="chinese" tags="history" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/10/23/6434dabb63ec631a5008a697918171b4.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1378&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3179/nglive_3179.m3u8
-#EXTINF:0, 美以袭击伊朗最新资讯 | CN/chinese
+#EXTINF:0, 美以袭击伊朗最新资讯 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2026/03/02/cbc9b695b4ba40198bc19e9d64b6f68f.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1339&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3848/nglive_3848.m3u8
-#EXTINF:0, 好学电台 | CN/chinese
+#EXTINF:0, 好学电台 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/11/28/94f7d0bb35ea74f8626819e9f8aee261.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1401&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3844/nglive_3844.m3u8
-#EXTINF:0, 巴赫电台 | CN/chinese
+#EXTINF:0, 巴赫电台 countrycode="CN" country="China" language="chinese" tags="classical" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/1c766ebbb3858c74659e2b04a0426033.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1354"
 https://rscdn.ajmide.com/r_3146/nglive_3146.m3u8
-#EXTINF:0, 雪声电台 | CN/chinese
+#EXTINF:0, 雪声电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/e5627dadd71ddc38154656da8d4c9c40.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1354&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3162/nglive_3162.m3u8
-#EXTINF:0, 流水潺潺 | CN/chinese
+#EXTINF:0, 流水潺潺 countrycode="CN" country="China" language="chinese" tags="nature,relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/18/83f4a49493c622feae5f3b1d9e21af8e.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1346&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3141/nglive_3141.m3u8
-#EXTINF:0, 金川乡村频道 | CN/chinese
+#EXTINF:0, 金川乡村频道 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://www.jinchuanrmt.com/static/defaultweb/images/logo.png" homepage="http://www.jinchuanrmt.com/#page3"
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8
-#EXTINF:0, 火声电台 | CN/chinese
+#EXTINF:0, 火声电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/5242295fcff296392a6be848c0c786c4.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1358&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3161/nglive_3161.m3u8
-#EXTINF:0, 讲座精选 | CN/chinese
+#EXTINF:0, 讲座精选 countrycode="CN" country="China" language="chinese" tags="lectures" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/30/db015289b8625ef5197c64f8aec8bab5.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1374&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3170/nglive_3170.m3u8
-#EXTINF:0, 悬疑电台 | CN/chinese
+#EXTINF:0, 悬疑电台 countrycode="CN" country="China" language="chinese" tags="storytelling" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/device/77b53413f0cb42388b7b90ffc8b48acb/1600852100658_5--ln3qaH.jpeg!200" homepage="https://m.ajmide.com/m/hotradio/player?id=1348"
 https://rscdn.ajmide.com/r_3143/nglive_3143.m3u8
-#EXTINF:0, 947爱乐厅·中国现场 | CN/chinese
+#EXTINF:0, 947爱乐厅·中国现场 countrycode="CN" country="China" language="chinese" tags="classical" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/10/14/37d45f025264f912e9dfb1b863286f47.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1344&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3829/nglive_3829.m3u8
-#EXTINF:0, 深圳宝安湾区之声 | CN/chinese
+#EXTINF:0, 深圳宝安湾区之声 countrycode="CN" country="China" language="chinese" tags="full service,local" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/storages/6d23-audiofreehighqps/F7/F3/GAqh4zIL84VjAABh6AOqZvAy.png" homepage="https://ibaoan.sznews.com/"
 https://live.ximalaya.com/radio-first-page-app/live/2912/64.m3u8?transcode=ts
-#EXTINF:0, 浙江城市之声 | CN/chinese
+#EXTINF:0, 浙江城市之声 countrycode="CN" country="China" language="chinese" tags="lifestyle" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2016/0620/20160620160738275.png" homepage="http://www.cztv.com/"
 http://ali-m-l.cztv.com/channels/lantian/fm107/128k.m3u8
-#EXTINF:0, 河南网络格莱美音乐台 Grammy Radio | CN/chinese
+#EXTINF:0, 河南网络格莱美音乐台 Grammy Radio countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="hls" bitrate="128" hls="1" favicon="https://cmsres.dianzhenkeji.com/files/images/2019/03/28/1553753143222941.jpg" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
-#EXTINF:0, Gachi Station #1 | AQ/chinese,english,russian,ukrainian
+#EXTINF:0, Gachi Station #1 countrycode="AQ" country="Antarctica" language="chinese,english,russian,ukrainian" tags="chinese,gachibass,gachimuchi,gachiremix,jazz,meme music,music,pop music,rap,russian,russian hits,russian pop,russian rock,trap,ukrainian,гачи,диско,классическая музыка,лëгкая музыка,металл,поп-музыка,популярная музыка,россия,русская популярная музыка,современная музыка,электронная музыка" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://images.zeno.fm/vbDcIPCT67c4hqHWfhezqD6K2482ISHirz9sZK9SsTM/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnNGRtNjZBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNRaG9MWWx3Z01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3MjU4MzkwNDYwNTQ.webp" homepage="https://felixfester.neocities.org/"
 https://stream.zeno.fm/y513614qvzzuv
-#EXTINF:0, 哈尔滨电视台 影视频道 | CN/chinese
+#EXTINF:0, 哈尔滨电视台 影视频道 countrycode="CN" country="China" language="chinese" tags="tv,哈尔滨,哈尔滨电视台,地方台,影视,电影,电视,电视伴音,电视剧" codec="UNKNOWN" stream_type="hls" bitrate="700" hls="1"
 http://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:0, 主内真生命 | CN/chinese
+#EXTINF:0, 主内真生命 countrycode="CN" country="China" language="chinese" tags="christian,religion" codec="MP3" bitrate="128" hls="0" homepage="http://www.tlig.tw/index_tw.php"
 https://stream.tligradio.org/listen/chinese/radio.mp3
-#EXTINF:0, HappyRadio | TW/chinese
+#EXTINF:0, HappyRadio countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="talk" codec="MP3" bitrate="128" hls="0" homepage="https://happyradio.com.tw/"
 https://happyradio.com.tw/live
-#EXTINF:0, Footprint Radio Broadcast Ministry 美蹤廣播電台 | US/chinese
+#EXTINF:0, Footprint Radio Broadcast Ministry 美蹤廣播電台 countrycode="US" country="United States" language="chinese" tags="christian music" codec="MP3" bitrate="128" hls="0" homepage="https://www.footprint.fm/"
 https://cast6.my-control-panel.com/proxy/footprint/stream
-#EXTINF:0, 常德交通广播 | CN/Chinese
+#EXTINF:0, 常德交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.cdyee.com/"
 https://ls.qingting.fm/live/15318209/64k.m3u8
-#EXTINF:0, 石家庄交通广播 | CN/Chinese
+#EXTINF:0, 石家庄交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.sjzntv.cn/"
 https://ls.qingting.fm/live/1655/64k.m3u8
-#EXTINF:0, 嘉兴交通广播 | CN/Chinese
+#EXTINF:0, 嘉兴交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.jxrtv.com/favicon.ico" homepage="http://www.jxrtv.com/"
 https://ls.qingting.fm/live/1135/64k.m3u8
-#EXTINF:0, 上海交通广播 | CN/chinese
+#EXTINF:0, 上海交通广播 countrycode="CN" country="China" language="chinese" tags="public radio,traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.fm1057.cn/template/conch/asset/img/favicon.png" homepage="http://www.fm1057.cn/"
 https://ls.qingting.fm/live/266/64k.m3u8
-#EXTINF:0, 上海东广新闻资讯广播 | CN/chinese
+#EXTINF:0, 上海东广新闻资讯广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://www.smg.cn/favicon.ico" homepage="https://www.smg.cn/review/index.html"
 https://ls.qingting.fm/live/275/64k.m3u8
-#EXTINF:0, 苗栗客家文化廣播電台 | TW/chinese
+#EXTINF:0, 苗栗客家文化廣播電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="culture" codec="MP3" stream_type="icecast" bitrate="0" hls="0" favicon="https://hakkafm917.org.tw/images/logo.svg" homepage="https://www.hakkafm917.org.tw/"
 http://test.taiwan-radio.tw:8000/ML.FM91.7
-#EXTINF:0, 秦皇岛综合广播 | CN/Chinese
+#EXTINF:0, 秦皇岛综合广播 countrycode="CN" country="China" language="Chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/0116/2015011617413414.jpg" homepage="http://www.qhdcm.com/"
 https://ls.qingting.fm/live/20855/64k.m3u8
-#EXTINF:0, 普洱交通广播 | CN/Chinese
+#EXTINF:0, 普洱交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.pegbw.com/"
 https://ls.qingting.fm/live/20212429/64k.m3u8
-#EXTINF:0, 安顺综合广播 | CN/Chinese
+#EXTINF:0, 安顺综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.gzastv.com/"
 https://ls.qingting.fm/live/5022203/64k.m3u8
-#EXTINF:0, 定陶人民广播电台 | CN/Chinese
+#EXTINF:0, 定陶人民广播电台 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://m.yybnet.net/heze/dingtao/"
 https://ls.qingting.fm/live/20211680/64k.m3u8
-#EXTINF:0, 山东体育休闲广播（2） | CN/chinese
+#EXTINF:0, 山东体育休闲广播（2） countrycode="CN" country="China" language="chinese" tags="sports" codec="UNKNOWN" bitrate="221" hls="1" favicon="http://news.iqilu.com/favicon.ico" homepage="http://www.iqilu.com/"
 http://audiolive302.iqilu.com/sdradioTiyu/sdradio08/playlist.m3u8
-#EXTINF:0, 九江交通广播 | CN/Chinese
+#EXTINF:0, 九江交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.jjntv.cn/"
 https://ls.qingting.fm/live/5021918/64k.m3u8
-#EXTINF:0, 江夏女主播电台 | CN/chinese
+#EXTINF:0, 江夏女主播电台 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2021/0502/20210502085445.jpeg" homepage="https://www.qingting.fm/radios/5022716"
 https://ls.qingting.fm/live/5022716/64k.m3u8
-#EXTINF:0, 淮安农村广播 | CN/Chinese
+#EXTINF:0, 淮安农村广播 countrycode="CN" country="China" language="Chinese" tags="music" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.habctv.com/"
 https://ls.qingting.fm/live/4588/64k.m3u8
-#EXTINF:0, 瑞安人民广播电台 | CN/Chinese
+#EXTINF:0, 瑞安人民广播电台 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.66ruian.com/"
 https://ls.qingting.fm/live/1143/64k.m3u8
-#EXTINF:0, 1766線上電臺-百家知識 | TW/chinese
+#EXTINF:0, 1766線上電臺-百家知識 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="news" codec="MP3" stream_type="mp3_direct" bitrate="48" hls="0" favicon="https://www.1766.today/wp-content/uploads/2016/11/cropped-radio_icon_660px-180x180.png" homepage="https://www.1766.today/"
 http://livestream.1766.today:1768/live1.mp3
-#EXTINF:0, 如东综合广播 | CN/Chinese
+#EXTINF:0, 如东综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://m.qingting.fm/favicon.ico" homepage="https://m.qingting.fm/channels/20579/"
 https://ls.qingting.fm/live/20579/64k.m3u8
-#EXTINF:0, 上海浦东FM106.5东上海之声 | CN/chinese
+#EXTINF:0, 上海浦东FM106.5东上海之声 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://www.pudongtv.cn/favicon.ico" homepage="https://www.pudongtv.cn/"
 https://ls.qingting.fm/live/21355/64k.m3u8
-#EXTINF:0, 无锡经济广播 | CN/chinese
+#EXTINF:0, 无锡经济广播 countrycode="CN" country="China" language="chinese" tags="economics" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://btv.thmz.com/__panyun/__platform/3/favicon.png" homepage="http://btv.thmz.com/"
 https://ls.qingting.fm/live/2778/64k.m3u8
-#EXTINF:0, 东营综合广播 | CN/Chinese
+#EXTINF:0, 东营综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.hhek.cn/"
 https://ls.qingting.fm/live/20144/64k.m3u8
-#EXTINF:0, 河南网络广播·爵士FM | CN/chinese
+#EXTINF:0, 河南网络广播·爵士FM countrycode="CN" country="China" language="chinese" tags="jazz" codec="MP3" bitrate="128" hls="1" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/p16uWRAi/playlist.m3u8
-#EXTINF:0, 绍兴交通广播 | CN/chinese
+#EXTINF:0, 绍兴交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/sso/48/1689237486257_cAzBAhuYR.png!200" homepage="http://www.shaoxing.com.cn/"
 https://ls.qingting.fm/live/5053/64k.m3u8
-#EXTINF:0, 秦皇岛交通广播 | CN/chinese
+#EXTINF:0, 秦皇岛交通广播 countrycode="CN" country="China" language="chinese" tags="100.4" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2019/0222/20190222114250.png" homepage="http://www.qhdcm.com/"
 https://ls.qingting.fm/live/20849/64k.m3u8
-#EXTINF:0, 泉州新闻综合广播 | CN/chinese
+#EXTINF:0, 泉州新闻综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="https://www.qztv.cn/"
 https://ls.qingting.fm/live/15318346/64k.m3u8
-#EXTINF:0, 湘潭交通广播 | CN/chinese
+#EXTINF:0, 湘潭交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2020/0405/20200405120158.jpeg" homepage="http://www.hnxttv.com/"
 https://ls.qingting.fm/live/21269/64k.m3u8
-#EXTINF:0, 济宁综合广播 | CN/chinese
+#EXTINF:0, 济宁综合广播 countrycode="CN" country="China" language="chinese" tags="full service,news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2021/1230/20211230074250.jpeg" homepage="https://www.jnnews.tv/"
 https://ls.qingting.fm/live/4901/64k.m3u8
-#EXTINF:0, Radio Maria Chinese | CN/chinese,mandarin
+#EXTINF:0, Radio Maria Chinese countrycode="CN" country="China" language="chinese,mandarin" tags="catholic,christian" codec="MP3" stream_type="generic" bitrate="128" hls="0" homepage="https://voiceofourmother.cn/"
 https://onair7.xdevel.com/proxy/xautocloud_nwct_1310?mp=/;stream/
-#EXTINF:0, 洛阳综合广播 | CN/chinese
+#EXTINF:0, 洛阳综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2019/1114/20191114040729.jpeg" homepage="http://www.lytv.com.cn/dist/#/"
 https://ls.qingting.fm/live/1225/64k.m3u8
-#EXTINF:0, FM98.6城市音乐广播·信都区融媒体中心 | CN/chinese
+#EXTINF:0, FM98.6城市音乐广播·信都区融媒体中心 countrycode="CN" country="China" language="chinese" tags="auto,music,pop" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/48/1700447043977_awkOlv6si.png" homepage="https://www.xinduqu.gov.cn/"
 https://ls.qingting.fm/live/20500196/64k.m3u8
-#EXTINF:0, 大愛網路電台 | TW/chinese
+#EXTINF:0, 大愛網路電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="religion,religious" codec="MP3" stream_type="icecast" bitrate="0" hls="0" favicon="https://daairadio.tw/UploadFile/IMG_1511539469137.png" homepage="https://daairadio.tw/Page/Home/Index.aspx"
 http://test.taiwan-radio.tw:8000/DaAiRadio
-#EXTINF:0, 前郭综合广播 | CN/Chinese
+#EXTINF:0, 前郭综合广播 countrycode="CN" country="China" language="Chinese" tags="news,public radio" codec="UNKNOWN" bitrate="76" hls="1" favicon="https://h5.sinaimg.cn/m/weibo-lite/appicon.png" homepage="https://m.weibo.cn/u/6598423813"
 http://stream3.jlntv.cn/qggb/playlist.m3u8
-#EXTINF:0, 会宁综合广播 | CN/Chinese
+#EXTINF:0, 会宁综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/da/31/39da31f6-ef91-35b7-01ee-5533094d504e/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/400x400ia-75.webp" homepage="https://apps.apple.com/cn/app/%E4%BC%9A%E5%AE%81%E8%9E%8D%E5%AA%92/id1492881278"
 https://play.kankanlive.com/live/1721805639071291.m3u8
-#EXTINF:0, 定西综合广播 | CN/chinese
+#EXTINF:0, 定西综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-dxs.xgsyun.com/dxs/site1/resource/tv/dxs/202312/21/04eeed37-9520-41ae-be2c-a225b72ee773.jpg" homepage="https://nginx-dxs.xgsyun.com/dxs/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tZHhzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjQsInR2U3R5bGUiOjIsImNvbElkIjoyOTE4LCJpc1NoYXJlIjoxLCJhcHBJZCI6MSwic2l0ZUlEIjoxLCJzaXRlSWQiOjEsInN5c3RlbVR5cGUiOjAsImFwcFZlcnNpb24iOiIzLjIuMSIsInd4QXBwSWQiOiJ3eDg4ZjFmNDBmNjQ4MjgyMjAifQ=="
 https://play.kankanlive.com/live/1745232015441290.m3u8
-#EXTINF:0, 雲端新廣播 | TW/chinese
+#EXTINF:0, 雲端新廣播 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="full service" codec="MP3" stream_type="icecast" bitrate="96" hls="0" favicon="http://www.taiwanradio.org.tw/images/bclogo/me107.png" homepage="https://newradio.tw/"
 http://test.taiwan-radio.tw:8000/KS.FM99.5
-#EXTINF:0, 集安综合广播 | CN/chinese
+#EXTINF:0, 集安综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" stream_type="hls" bitrate="75" hls="1" favicon="https://baike.baidu.com/favicon.ico" homepage="https://baike.baidu.com/item/%E9%9B%86%E5%AE%89%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0/13033562?ivk_sa=1022817p"
 http://stream3.jlntv.cn/jagb/playlist.m3u8
-#EXTINF:0, 士兵突击 | CN/chinese
+#EXTINF:0, 士兵突击 countrycode="CN" country="China" language="chinese" tags="soldiers sortie" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/q_85&fit_cover&s_224x224/https://images.zeno.fm/Dehy7LocbG9uNEPfaRliO0enHnh63W5W8zNQhS8Hwqc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOWE1NTYyN2QtNDFkMi00ODIzLTlkOGYtOWEwYmE3YmUwZTg5L2ltYWdlLz91PTE3MzM2ODQwNzYwMDA.webp" homepage="https://zeno.fm/radio/shibing"
 https://stream.zeno.fm/vs4zinqldp2vv
-#EXTINF:0, 雨声 | CN/chinese
+#EXTINF:0, 雨声 countrycode="CN" country="China" language="chinese" tags="ambient,relax,relaxing,sleep" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/rain-sounds/"
 https://stream.zeno.fm/ckptaagp6x8uv
-#EXTINF:0, A1中文电台 | CA/cantonese,chinese
+#EXTINF:0, A1中文电台 countrycode="CA" country="Canada" language="cantonese,chinese" tags="chinese,news,talk" codec="MP3" stream_type="generic" bitrate="64" hls="0" favicon="https://www.a1chineseradio.ca/images/a1_logo_114x114.png" homepage="https://www.a1chineseradio.ca/"
 http://s2.voscast.com:9530/
-#EXTINF:0, NHK WORLD RADIO | JP/chinese,japanese,korean
+#EXTINF:0, NHK WORLD RADIO countrycode="JP" country="Japan" language="chinese,japanese,korean" tags="international,news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" homepage="https://www3.nhk.or.jp/nhkworld/"
 https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media2/index.m3u8
-#EXTINF:0, LIVESSHHS | CN/chinese
+#EXTINF:0, LIVESSHHS countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fqk30wMWE4-6QjzjVZVn-JaB9l_amULNwFwBRp-eGPP0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzhlYWRmYzc5LWRmOTUtNDEzNC04Mzk3LTVlNGMwN2U2NWEzNS9pbWFnZS8_dXBkYXRlZD0xNjc0MjA2NTk2MDAw.webp&w=750&q=100" homepage="https://zeno.fm/radio/livesshhs/"
 https://stream.zeno.fm/f5j1tup1srouv
-#EXTINF:0, KVTO AM1400 FM93.7 旧金山湾区中文电台 | US/cantonese,chinese
+#EXTINF:0, KVTO AM1400 FM93.7 旧金山湾区中文电台 countrycode="US" country="United States" language="cantonese,chinese" tags="information" codec="MP3" stream_type="generic" bitrate="64" hls="0" favicon="https://kvto.net/assets/img/basic/AM1400logo.png" homepage="https://kvto.net/"
 https://us2.maindigitalstream.com/ssl/KVTO
-#EXTINF:0, 桃園GO GO104.3 | TW/chinese
+#EXTINF:0, 桃園GO GO104.3 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="music,talk" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://liveonlineradio.net/wp-content/uploads/2021/09/gogo-radio-fm-104.3-220x108.jpg" homepage="https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8"
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8
-#EXTINF:0, 刑警803 | CN/chinese
+#EXTINF:0, 刑警803 countrycode="CN" country="China" language="chinese" tags="radio drama" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/05/29/25232834a33d297bd05000947a306b07.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1339&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3827/ng3827.m3u8
-#EXTINF:0, 社会新闻 | CN/chinese
+#EXTINF:0, 社会新闻 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/04/24/2c824b1a27659dc421e7b3fce2956706.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1324&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3098/nglive_3098.m3u8
-#EXTINF:0, 金华交通音乐广播 | CN/chinese
+#EXTINF:0, 金华交通音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/07/200-sBcxKMfdkb1604681041144_499x499.jpg@350w_1l" homepage="https://www.jinhua.com.cn/"
 https://rscdn.ajmide.com/r_1345/nglive_1345.m3u8
-#EXTINF:0, 键盘之舞 | CN/chinese
+#EXTINF:0, 键盘之舞 countrycode="CN" country="China" language="chinese" tags="classical,piano" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/43b9fa9ab1543548aedaf1e0bc367e8d.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1396&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3149/nglive_3149.m3u8
-#EXTINF:0, SZFY971深圳飞扬971 | CN/chinese,guangdong
+#EXTINF:0, SZFY971深圳飞扬971 countrycode="CN" country="China" language="chinese,guangdong" tags="chinese music,guangzhou info" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://sao.fm/wp-content/uploads/20220725223526776-300x300.jpg" homepage="https://www.feiyang971.com/"
 https://ytcast.radio.cn/62/radios/20498/index_20498.m3u8?type=1&key=4b0a8a593739a93de62309d44f5106cc&time=6ae7fa08
-#EXTINF:0, 听·黄梅戏 | CN/chinese
+#EXTINF:0, 听·黄梅戏 countrycode="CN" country="China" language="chinese" tags="opera" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/05/20/85c0c431f517a5766f9d91f2c7ee5461.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1337&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3114/nglive_3114.m3u8
-#EXTINF:0, 鸟鸣电台 | CN/chinese
+#EXTINF:0, 鸟鸣电台 countrycode="CN" country="China" language="chinese" tags="nature,relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/b7f98d1e3eb9b1f7d4db5921c49736d1.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1354"
 https://rscdn.ajmide.com/r_3165/nglive_3165.m3u8
-#EXTINF:0, Big B Radio亚洲音乐台 | CN/chinese,japanese,korean
+#EXTINF:0, Big B Radio亚洲音乐台 countrycode="CN" country="China" language="chinese,japanese,korean" tags="music,pop,rock" codec="MP3" bitrate="128" hls="0" homepage="https://bigbradio.net/"
 https://antares.dribbcast.com/proxy/apop?mp=/s
-#EXTINF:0, 听·京剧 | CN/chinese
+#EXTINF:0, 听·京剧 countrycode="CN" country="China" language="chinese" tags="traditional opera" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/04/13/3abed6d930a8be8824bb513f90740b3e.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1354"
 https://rscdn.ajmide.com/r_3106/nglive_3106.m3u8
-#EXTINF:0, CNR-15 中国交通广播河北 | CN/chinese
+#EXTINF:0, CNR-15 中国交通广播河北 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://ad.cnr.cn/zytj/zgjtgb/20210926/W020211009633560655729.jpg" homepage="https://www.cnr.cn/gsgb/"
 https://rscdn.ajmide.com/r_1968/nglive_1968.m3u8
-#EXTINF:0, 抚顺音乐广播 | CN/chinese
+#EXTINF:0, 抚顺音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/08/200-JzihHNd3tA1604825119397_321x321.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10594959&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1801/nglive_1801.m3u8
-#EXTINF:0, 听·沪剧 | CN/chinese
+#EXTINF:0, 听·沪剧 countrycode="CN" country="China" language="chinese" tags="opera" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/04/06/cec308ea8095eb7adbcb45833fcef3f6.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1327&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3103/nglive_3103.m3u8
-#EXTINF:0, 淮北综合广播 | CN/chinese
+#EXTINF:0, 淮北综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2018/0502/20180502105316.jpeg" homepage="http://www.hbnews.net/"
 https://rscdn.ajmide.com/r_2445/nglive_2445.m3u8
-#EXTINF:0, 丽水综合广播 | CN/chinese
+#EXTINF:0, 丽水综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/07/200-J2S2zyybz41604679031075_599x599.jpg@350w_1l" homepage="https://www.lsol.com.cn/html/about/jigoushezhi/"
 https://rscdn.ajmide.com/r_2868/nglive_2868.m3u8
-#EXTINF:0, Sabah Vfm 92.7 | MY/bajau,chinese,dusun,english,kadazan,murut,rungus
+#EXTINF:0, Sabah Vfm 92.7 countrycode="MY" country="Malaysia" language="bajau,chinese,dusun,english,kadazan,murut,rungus" tags="community,kota kinabalu,local music,news,pop,rtm,sabah,talk" codec="AAC+" bitrate="64" hls="0" homepage="https://radio.rtm.gov.my/station/sabah-v-fm"
 https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac
-#EXTINF:0, 莫扎特电台 | CN/chinese
+#EXTINF:0, 莫扎特电台 countrycode="CN" country="China" language="chinese" tags="classical,classical mozart,mozart" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/59bdf552a78be6e7bd04b1ce8792ada7.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1339&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3147/nglive_3147.m3u8
-#EXTINF:0, CNR-15 中国交通广播长三角频率 | CN/chinese
+#EXTINF:0, CNR-15 中国交通广播长三角频率 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202109/16/340-8CincjdD8r1631802015104_638x638.png@350w_1l" homepage="https://m.ajmide.com/m/brand?id=25519184&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_2919/nglive_2919.m3u8
-#EXTINF:0, Chinese Classical Music (Mp3 stream) | CN/chinese,english
+#EXTINF:0, Chinese Classical Music (Mp3 stream) countrycode="CN" country="China" language="chinese,english" tags="classical,instrumental,traditional" codec="MP3" stream_type="mp3_direct" bitrate="128" hls="0" favicon="https://mytunein.com/images/logos/chineseclassicalmusiconlineradio.jpg" homepage="https://chinesemusicworld.com/"
 https://radio.chinesemusicworld.com/chinesemusic.mp3
-#EXTINF:0, 好事聯播網 高雄港都 | TW/chinese
+#EXTINF:0, 好事聯播網 高雄港都 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://cooltv.top/logo/best983.webp" homepage="https://www.apple-line.com/"
 http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
-#EXTINF:0, 人人電台 好事聯播網FM98.9 | TW/chinese
+#EXTINF:0, 人人電台 好事聯播網FM98.9 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://cooltv.top/logo/best989.webp" homepage="http://www.bestradio.com.tw/"
 http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
-#EXTINF:0, 黄石经济广播 | CN/chinese
+#EXTINF:0, 黄石经济广播 countrycode="CN" country="China" language="chinese" tags="lounge,traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pmof6a723.pic38.websiteonline.cn/upload/bitbug_favicon2.ico" homepage="http://www.hsgd.net.cn/"
 https://ls.qingting.fm/live/3964/64k.m3u8
-#EXTINF:0, 衡阳县综合广播 FM105.6汽车音乐电台 | CN/chinese
+#EXTINF:0, 衡阳县综合广播 FM105.6汽车音乐电台 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/storages/767b-audiofreehighqps/15/C0/GKwRIDoGGDJIAADK2AExVJei.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="http://www.e0734.com/"
 https://live.ximalaya.com/radio-first-page-app/live/1182/64.m3u8?transcode=ts
-#EXTINF:0, 双流综合广播·空港之声 | CN/Chinese
+#EXTINF:0, 双流综合广播·空港之声 countrycode="CN" country="China" language="Chinese" tags="general" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2018/0911/20180911032019.jpeg" homepage="http://www.sltv.net/"
 http://222.209.86.154:1009/hls/main/playlist.m3u8
-#EXTINF:0, 滁州旅游交通广播 | CN/chinese
+#EXTINF:0, 滁州旅游交通广播 countrycode="CN" country="China" language="chinese" tags="entertainment,lifestyle" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2020/0107/20200107031320.png" homepage="http://www.chuzhou.cn/"
 https://live.ximalaya.com/radio-first-page-app/live/174/64.m3u8?transcode=ts
-#EXTINF:0, 华藏净宗弘化网网络念佛堂 | CN/chinese
+#EXTINF:0, 华藏净宗弘化网网络念佛堂 countrycode="CN" country="China" language="chinese" tags="buddhism,religion" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" homepage="https://www.hwadzan.tv/"
 https://vod.amtb.de/liveedge/_definst_/smil:amtb.smil/chunklist_b828000.m3u8
-#EXTINF:0, 大連交通廣播 | HK/chinese
+#EXTINF:0, 大連交通廣播 countrycode="HK" country="Hong Kong" language="chinese" tags="full service" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://pic.baike.soso.com/ugc/baikepic2/17726/20160809183723-1630520041.jpg/0" homepage="http://www.dltv.cn/"
 http://live.ximalaya.com/radio-first-page-app/live/2817/64.m3u8
-#EXTINF:0, 听云评书台 | CN/chinese
+#EXTINF:0, 听云评书台 countrycode="CN" country="China" language="chinese" tags="storytelling" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2021/0111/upload_a4542a554db7e6d24ee477b93ebb10a7.4017072-1F1D2289-A720-442C-84B2-25A04EB61FBC!200" homepage="https://m.tyradio.uk/"
 https://m.tyradio.uk/typs.mp3
-#EXTINF:0, 秦安综合广播 | CN/chinese
+#EXTINF:0, 秦安综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://wucaiqinann.newgscloud.com/upload/app/image/f97b41652ec04648851dfc781b64168b.png" homepage="https://nwwwn.newgscloud.com/html/download.html?siteId=602e585829bb4d339c7261548309223e"
 https://play.kankanlive.com/live/1679542079162924.m3u8
-#EXTINF:0, 石家庄音乐广播 | CN/Chinese
+#EXTINF:0, 石家庄音乐广播 countrycode="CN" country="China" language="Chinese" tags="music" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.sjzntv.cn/"
 https://ls.qingting.fm/live/1654/64k.m3u8
-#EXTINF:0, 许昌交通广播 | CN/Chinese
+#EXTINF:0, 许昌交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2020/0119/20200119123125.jpeg!200" homepage="http://xctv.cn/"
 https://ls.qingting.fm/live/5022095/64k.m3u8
-#EXTINF:0, 扬州新闻广播 | CN/chinese
+#EXTINF:0, 扬州新闻广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://pic.qingting.fm/2015/0907/20150907174509839.jpg!200" homepage="http://www.yzntv.com/"
 https://ls.qingting.fm/live/5000/64k.m3u8
-#EXTINF:0, 江宁人民广播电台 | CN/Chinese
+#EXTINF:0, 江宁人民广播电台 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="https://h5.3ch.net.cn/"
 https://ls.qingting.fm/live/20500075/64k.m3u8
-#EXTINF:0, Supreme Master TV | TW/arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese
+#EXTINF:0, Supreme Master TV countrycode="TW" country="Taiwan, Province of China" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" tags="animal,art,culture,education,entertainment,environment,health,international,spiritual,worldpeace" codec="MP3" bitrate="128" hls="0" homepage="https://suprememastertv.com/"
 https://radio.suprememastertv.com/128K
-#EXTINF:0, 宁夏新闻广播 | CN/Chinese
+#EXTINF:0, 宁夏新闻广播 countrycode="CN" country="China" language="Chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="https://so1.360tres.com/t01b0dbaa6261f6a888.jpg" homepage="https://so1.360tres.com/t01b0dbaa6261f6a888.jpg"
 https://stream.zeno.fm/rxx6d9fbvv8uv
-#EXTINF:0, 上海浦东FM100.1新娱乐广播 | CN/chinese
+#EXTINF:0, 上海浦东FM100.1新娱乐广播 countrycode="CN" country="China" language="chinese" tags="entertainment" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.pudongtv.cn/favicon.ico" homepage="http://www.pudongtv.cn/"
 https://ls.qingting.fm/live/5022341/64k.m3u8
-#EXTINF:0, Fred Film Radio - 普通话 | CN/chinese
+#EXTINF:0, Fred Film Radio - 普通话 countrycode="CN" country="China" language="chinese" tags="电影" codec="MP3" stream_type="generic" bitrate="128" hls="0" homepage="https://global.superradio.cc/"
 https://s10.webradio-hosting.com/proxy/fredradiocn/stream/;
-#EXTINF:0, 欢乐调频107.1 | CN/Chinese
+#EXTINF:0, 欢乐调频107.1 countrycode="CN" country="China" language="Chinese" tags="crosstalk,entertainment,literature" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://m.hdbs.cn/"
 https://ls.qingting.fm/live/15318317/64k.m3u8
-#EXTINF:0, 台中歡喜之聲FM105.5 | TW/chinese
+#EXTINF:0, 台中歡喜之聲FM105.5 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="talk" codec="MP3" stream_type="generic" bitrate="0" hls="0" homepage="https://www.smileradio.com.tw/radio-info.asp?id=245"
 http://59.125.41.65:8081/
-#EXTINF:0, 东营交通音乐广播 | CN/Chinese
+#EXTINF:0, 东营交通音乐广播 countrycode="CN" country="China" language="Chinese" tags="music" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.hhek.cn/"
 https://ls.qingting.fm/live/20142/64k.m3u8
-#EXTINF:0, 潮州综合广播 | CN/chaoshan dialect,chinese,teochew
+#EXTINF:0, 潮州综合广播 countrycode="CN" country="China" language="chaoshan dialect,chinese,teochew" tags="full service" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ytmedia.radio.cn/CCYT%2F202412%2F06%2F19%2FFSWE1HaubEMU1jQezOWcvODhKz31tO2024120619140.png" homepage="https://www.czbtv.com/"
 https://ls.qingting.fm/live/4596/64k.m3u8
-#EXTINF:0, 黄岛综合广播 | CN/Chinese
+#EXTINF:0, 黄岛综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.qwmedia.cn/web/index.html"
 https://ls.qingting.fm/live/20176/64k.m3u8
-#EXTINF:0, 汉川少儿广播 | CN/chinese
+#EXTINF:0, 汉川少儿广播 countrycode="CN" country="China" language="chinese" tags="children" codec="MP3" bitrate="48" hls="0" favicon="https://i2.hdslb.com/bfs/face/51589874ae7fb25769d80b29414ea25f07310911.jpg@168w_168h_1c.webp" homepage="https://space.bilibili.com/3546652761656084"
 https://stream.zeno.fm/6pa9cwlcb98vv
-#EXTINF:0, Chenyifaer Radio | US/chinese
+#EXTINF:0, Chenyifaer Radio countrycode="US" country="United States" language="chinese" tags="pop" codec="MP3" bitrate="128" hls="0" favicon="https://cdn.chatcyf.com/static/2020/08/1597812673-10c41f7d6a5faf7.png" homepage="https://www.chatcyf.com/"
 https://radio.chatcyf.com/chenyifaer.mp3
-#EXTINF:0, 塞浦路斯CCN欧洲中国平台 | CY/chinese
+#EXTINF:0, 塞浦路斯CCN欧洲中国平台 countrycode="CY" country="Cyprus" language="chinese" tags="culture" codec="AAC,H.264" stream_type="hls" bitrate="1097" hls="1" favicon="https://ccnnetwork.cn/wp-content/uploads/2021/07/newccnlogo2021.png" homepage="https://ccnnetwork.cn/"
 https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8
-#EXTINF:0, 安康综合广播 | CN/Chinese
+#EXTINF:0, 安康综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.aktv.com.cn/#/Login"
 https://ls.qingting.fm/live/5021861/64k.m3u8
-#EXTINF:0, 上海戏剧曲艺广播 | CN/chinese
+#EXTINF:0, 上海戏剧曲艺广播 countrycode="CN" country="China" language="chinese" tags="literature,opera,traditional opera" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://www.smg.cn/favicon.ico" homepage="https://www.smg.cn/review/channel/channel_26/index.html"
 https://ls.qingting.fm/live/269/64k.m3u8
-#EXTINF:0, 金州综合广播 | CN/Chinese
+#EXTINF:0, 金州综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://tieba.baidu.com/favicon.ico" homepage="https://tieba.baidu.com/f?kw=%E9%87%91%E6%99%AE%E6%96%B0%E5%8C%BA%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
 https://ls.qingting.fm/live/15318307/64k.m3u8
-#EXTINF:0, 集美广播 | CN/chinese
+#EXTINF:0, 集美广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/0601/20150601103823392.jpg" homepage="http://www.xmtv.cn/jimei/news"
 https://ls.qingting.fm/live/5022479/64k.m3u8
-#EXTINF:0, 宣城综合广播 | CN/chinese
+#EXTINF:0, 宣城综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.newsxc.com/favicon.ico" homepage="http://www.newsxc.com/"
 https://ls.qingting.fm/live/5022/64k.m3u8
-#EXTINF:0, 嘉兴音乐广播 | CN/chinese
+#EXTINF:0, 嘉兴音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="http://www.jxrtv.com/favicon.ico" homepage="http://www.jxrtv.com/"
 https://ls.qingting.fm/live/1136/64k.m3u8
-#EXTINF:0, 河南网络广播·摇滚天空台 | CN/chinese
+#EXTINF:0, 河南网络广播·摇滚天空台 countrycode="CN" country="China" language="chinese" tags="music,rock" codec="MP3" bitrate="128" hls="1" homepage="http://www.hndt.com/"
 http://stream3.hndt.com/now/SXJtR4M4/playlist.m3u8
-#EXTINF:0, 临海人民广播电台 | CN/Chinese
+#EXTINF:0, 临海人民广播电台 countrycode="CN" country="China" language="Chinese" tags="general" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://lhnews.zjol.com.cn/"
 https://ls.qingting.fm/live/5022437/64k.m3u8
-#EXTINF:0, 金山人民广播电台 | CN/chinese
+#EXTINF:0, 金山人民广播电台 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://h5.sinaimg.cn/m/weibo-lite/appicon.png" homepage="https://m.weibo.cn/u/2119232542"
 https://ls.qingting.fm/live/4022/64k.m3u8
-#EXTINF:0, 贵州交通广播 | CN/chinese
+#EXTINF:0, 贵州交通广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://www.gzstv.com/favicon.ico" homepage="https://www.gzstv.com/"
 https://ls.qingting.fm/live/20057/64k.m3u8
-#EXTINF:0, 牽手之聲網路台 | TW/chinese
+#EXTINF:0, 牽手之聲網路台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="internet radio" codec="MP3" stream_type="generic" bitrate="192" hls="0" homepage="http://www.ilovetacp.org.tw/cancheers/cancheers.aspx"
 http://us3.internet-radio.com:8232/stream
-#EXTINF:0, 三门峡综合广播 | CN/chinese
+#EXTINF:0, 三门峡综合广播 countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="http://pic.qingting.fm/sso/198/1606877621778_JEQiD5n5q.png" homepage="http://pic.qingting.fm/sso/198/1606877621778_JEQiD5n5q.png"
 https://stream.zeno.fm/b7y9bwk1x68uv
-#EXTINF:0, 大自然的声音 | CN/chinese
+#EXTINF:0, 大自然的声音 countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/da-zi-ran-de-sheng-yin/"
 https://stream.zeno.fm/5wtp1dkamdluv
-#EXTINF:0, ZENO FM ZINGZING | CA/chinese
+#EXTINF:0, ZENO FM ZINGZING countrycode="CA" country="Canada" language="chinese" codec="MP3" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_288x288/https://images.zeno.fm/KKcXCTPke-V_mmPoZwYpQMPzQUqPkggaLlglYWZbAgA/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHd5LUwzLVFzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJREk4YmkzbHdzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY1OTc2MTgzMDAwMA.webp" homepage="https://zeno.fm/radio/zingzing/"
 https://stream.zeno.fm/qgaxw53e4zhvv
-#EXTINF:0, 靖宇县综合广播 | CN/chinese
+#EXTINF:0, 靖宇县综合广播 countrycode="CN" country="China" language="chinese" tags="news,public radio" codec="UNKNOWN" stream_type="hls" bitrate="76" hls="1" homepage="http://www.jlntv.cn/newpc/wlt/live/index.php?channel_id=244"
 http://stream9.jlntv.cn/jygb/playlist.m3u8
-#EXTINF:0, 中国药科大学广播电台 | CN/chinese
+#EXTINF:0, 中国药科大学广播电台 countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/cpu-radio/"
 https://stream.zeno.fm/fk6yq08hx38uv
-#EXTINF:0, say whaaaaaaaaaaaaaaat | CN/chinese
+#EXTINF:0, say whaaaaaaaaaaaaaaat countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F7P4QCm5D7iRUDLS7BfrENuf_h7RMccH3wYAW0OPAFz8%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FmYjg4NmY4LTI1ZTktNGNlYy04YTI0LWU0NDQ4M2JiMjUzZC9pbWFnZS8_dXBkYXRlZD0xNjcyMjM4NzcwMDAw.webp&w=750&q=100" homepage="https://zeno.fm/radio/say-whaaaaaaaaaaaaaaat/"
 https://stream.zeno.fm/afh4crom56mvv
-#EXTINF:0, 179music | CN/chinese
+#EXTINF:0, 179music countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/m2s_GHlJCj8KPIkj295khgQ3xtVZdh116e45WAjrdHo/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRFE5LWYtb3dvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFFwNWlnbmdvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTU2MTgxNzAwMA.webp" homepage="https://zeno.fm/radio/184179/"
 https://stream.zeno.fm/mss1yzbbbm8uv
-#EXTINF:0, 全澳华语广播华厦之声 | AU/chinese
+#EXTINF:0, 全澳华语广播华厦之声 countrycode="AU" country="Australia" language="chinese" tags="am1629" codec="AAC+" stream_type="generic" bitrate="64" hls="0" favicon="http://www.huaxia.net.au/static/image/acr.png" homepage="http://www.huaxia.net.au/"
 http://46.4.40.246:8059/stream
-#EXTINF:0, YES 933 | SG/chinese
+#EXTINF:0, YES 933 countrycode="SG" country="Singapore" language="chinese" tags="melisten" codec="AAC+" stream_type="aac_direct" bitrate="64" hls="0" favicon="https://www16.mediacorp.sg/melisten/radiostation-logos/yes-933.png" homepage="https://www.melisten.sg/radio/yes-933"
 https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac
-#EXTINF:0, 河南网络星河音乐台 | CN/chinese
+#EXTINF:0, 河南网络星河音乐台 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="AAC" stream_type="hls" bitrate="64" hls="1" favicon="http://cmsres.dianzhenkeji.com/files/images/2018/01/05/1515144881197542.png" homepage="http://www.hndt.com/"
 http://stream.hndt.com/live/1061/playlist.m3u8
-#EXTINF:0, Red FM | MY/chinese,english
+#EXTINF:0, Red FM countrycode="MY" country="Malaysia" language="chinese,english" tags="full service" codec="AAC+" stream_type="aac_direct" bitrate="64" hls="0" favicon="https://zuiai.tv/zb_users/upload/2026/2/2026021770053457_mini.jpg" homepage="https://so.zuiai.tv/link/?s=https://www.rtm.gov.my/"
 https://22253.live.streamtheworld.com/RED_FMAAC.aac
-#EXTINF:0, 中国之声 | CN/chinese
+#EXTINF:0, 中国之声 countrycode="CN" country="China" language="chinese" tags="中国之声" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://cnvod.cnr.cn/audio2017/ondemand/media/1100/20210425/1619317448858.jpg" homepage="https://www.cnr.cn/gbzb/"
 https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
-#EXTINF:0, GLRADIO | CN/chinese
+#EXTINF:0, GLRADIO countrycode="CN" country="China" language="chinese" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="https://zeno.fm/favicon.ico" homepage="https://zeno.fm/radio/glradio/"
 https://stream.zeno.fm/m43urb0wu38uv
-#EXTINF:0, _Wawa Radio 101.2 FM | CN/chinese,english
+#EXTINF:0, _Wawa Radio 101.2 FM countrycode="CN" country="China" language="chinese,english" tags="dance,hardcore,mixed" codec="MP3" stream_type="generic" bitrate="256" hls="0" homepage="https://xn--tmz.xn--6frz82g/"
 https://xn--tmz.xn--6frz82g/streams
-#EXTINF:0, 定西交通广播 | CN/chinese
+#EXTINF:0, 定西交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://nginx-dxs.xgsyun.com/dxs/site1/resource/tv/dxs/202312/21/0361207d-d032-4b80-948f-96c28f40d76a.png" homepage="https://nginx-dxs.xgsyun.com/dxs/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tZHhzLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjUsInR2U3R5bGUiOjIsImNvbElkIjoyOTE5LCJpc1NoYXJlIjoxLCJhcHBJZCI6MSwic2l0ZUlEIjoxLCJzaXRlSWQiOjEsInN5c3RlbVR5cGUiOjAsImFwcFZlcnNpb24iOiIzLjIuMSIsInd4QXBwSWQiOiJ3eDg4ZjFmNDBmNjQ4MjgyMjAifQ=="
 https://play.kankanlive.com/live/1745231947900292.m3u8
-#EXTINF:0, 香港普通话台 | HK/chinese
+#EXTINF:0, 香港普通话台 countrycode="HK" country="Hong Kong" language="chinese" tags="information,news,public radio" codec="AAC" stream_type="hls" bitrate="70" hls="1" favicon="https://www.rthk.hk/img/apple-icon-114x114.png" homepage="https://www.rthk.hk/radio/pth"
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
-#EXTINF:0, CCTV-4中文国际美洲伴音 | CN/chinese
+#EXTINF:0, CCTV-4中文国际美洲伴音 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://p2.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/18/1647595459147_432.png" homepage="http://tv.cctv.com/cctv4america/"
 https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
-#EXTINF:0, CNR-15 中国交通广播 | CN/chinese
+#EXTINF:0, CNR-15 中国交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://cnvod.cnr.cn/audio2017/ondemand/img/1100/20221211/1670743148470.jpg" homepage="http://www.cnr.cn/"
 https://ngcdn002.cnr.cn/live/gsgljtgb/index.m3u8
-#EXTINF:0, CNR-15 中国交通广播甘肃 | CN/chinese
+#EXTINF:0, CNR-15 中国交通广播甘肃 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/1JTNix.png@350w_1l" homepage="https://www.gstv.com.cn/"
 https://rscdn.ajmide.com/r_2865/nglive_2865.m3u8
-#EXTINF:0, 蛤蜊讲故事 | CN/chinese
+#EXTINF:0, 蛤蜊讲故事 countrycode="CN" country="China" language="chinese" tags="children" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/04/07/179075ed0d91731118a2745994df85a8.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1269&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_2951/nglive_2951.m3u8
-#EXTINF:0, 临汾交通文艺广播 | CN/chinese
+#EXTINF:0, 临汾交通文艺广播 countrycode="CN" country="China" language="chinese" tags="traffic information" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/group44/M09/7F/9F/wKgKjFsHqJOQeBmpAAK5tP5I6ek330.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="https://www.lfgdw.cn/"
 https://live.ximalaya.com/radio-first-page-app/live/2515/64.m3u8?transcode=ts
-#EXTINF:0, 听·昆曲 | CN/chinese
+#EXTINF:0, 听·昆曲 countrycode="CN" country="China" language="chinese" tags="opera" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/05/20/fb1de468e6fa86f603177aa8ca2e374c.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1349"
 https://rscdn.ajmide.com/r_3115/nglive_3115.m3u8
-#EXTINF:0, 厦门综合广播 | CN/chinese
+#EXTINF:0, 厦门综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Pg2WiaicAAsrdfUiaGkX0fOu7NVQVshcDQKxjDIEErAorNXXKQlCiaROl073kWhBM9ozuOcibcu09YYS7sTFPncib74EoyXlhIh55CU7MiaZAeWYOo/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5" homepage="https://www.xmtv.cn/"
 https://rscdn.ajmide.com/r_1274/nglive_1274.m3u8
-#EXTINF:0, 馒头说·历史的温度 | CN/chinese
+#EXTINF:0, 馒头说·历史的温度 countrycode="CN" country="China" language="chinese" tags="history" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/30/98afadba52ba3a9911f0ce4a53c6bdc7.jpeg@350w_1l" homepage="https://www.storymedia.com.cn/"
 https://rscdn.ajmide.com/r_3172/nglive_3172.m3u8
-#EXTINF:0, 来宾综合广播 | CN/chinese
+#EXTINF:0, 来宾综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/a1ec08fa513d269759ee649b95a7a5fb43166c2272fa?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="http://www.lbnews.com.cn/"
 http://zb.gxlbamc.com:9300/hls/live/7712.m3u8
-#EXTINF:0, 美食电台 | CN/chinese
+#EXTINF:0, 美食电台 countrycode="CN" country="China" language="chinese" tags="internet radio" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/04/18/3e064254040ffd5cb6758b03517a704b.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1331&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3107/nglive_3107.m3u8
-#EXTINF:0, 延边汉语新闻综合广播 | CN/chinese
+#EXTINF:0, 延边汉语新闻综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2018/1016/20181016033024.jpeg" homepage="http://www.iyb983.cn/"
 https://srs.iyb983.cn/audio/FM983/index.m3u8
-#EXTINF:0, 渠县新闻综合广播 | CN/Chinese
+#EXTINF:0, 渠县新闻综合广播 countrycode="CN" country="China" language="Chinese" tags="news, general" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://oss1.quxian.cn/images/jiemu/quxianguangbo.jpg" homepage="http://tv.quxian.cn/"
 http://183.222.248.153:81/hls/nu6vbbdw.m3u8
-#EXTINF:0, 云南卫视伴音 | CN/chinese
+#EXTINF:0, 云南卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://so1.360tres.com/t0154585026ef321e5a.png" homepage="https://www.yntv.cn/"
 https://piccpndali.v.myalicdn.com/audio/yunnan_2.m3u8
-#EXTINF:0, 河北私家车广播 | CN/chinese
+#EXTINF:0, 河北私家车广播 countrycode="CN" country="China" language="chinese" tags="hopei" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://www.hebtv.com/public/img/icon_ie.jpg" homepage="http://www.hebtv.com/"
 http://ls.qingting.fm/live/4868.m3u8
-#EXTINF:0, 喀什综合广播 | CN/chinese,kazakh,uyghur
+#EXTINF:0, 喀什综合广播 countrycode="CN" country="China" language="chinese,kazakh,uyghur" tags="information" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2017/0701/20170701083425.jpeg" homepage="http://www.zgkashi.com/yw/sp/"
 https://live.ximalaya.com/radio-first-page-app/live/2773/64.m3u8?transcode=ts
-#EXTINF:0, index.m3u8 | CN/chinese
+#EXTINF:0, index.m3u8 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="800" hls="1" homepage="https://www.fqxww.cn/"
 https://vip1.fhbf9.com/20210705/63Zb2fOi/index.m3u8
-#EXTINF:0, 河北卫视伴音 | CN/chinese
+#EXTINF:0, 河北卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://pics0.baidu.com/feed/d50735fae6cd7b8971b2a924449446b7db330eff.jpeg?token=555451cea8f01b0d8c87af9304e14ac2" homepage="https://www.hebtv.com/"
 https://piccpndali.v.myalicdn.com/audio/hebei_2.m3u8
-#EXTINF:0, 河北旅游文化广播 | CN/chinese
+#EXTINF:0, 河北旅游文化广播 countrycode="CN" country="China" language="chinese" tags="culture,oldies" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2012/0703/20120703040517929.jpg" homepage="https://www.hebtv.com/"
 https://radio.pull.hebtv.com/live/hebly.m3u8
-#EXTINF:0, CCTV-7国防军事伴音 | CN/chinese
+#EXTINF:0, CCTV-7国防军事伴音 countrycode="CN" country="China" language="chinese" tags="information,military,tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://so1.360tres.com/t012431846557889e55.png" homepage="https://tv.cctv.com/cctv7/index.shtml"
 https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8
-#EXTINF:0, 广东珠江之声 | CN/cantonese,chinese
+#EXTINF:0, 广东珠江之声 countrycode="CN" country="China" language="cantonese,chinese" tags="lifestyle" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/2022/0729/20220729092142.jpeg!200" homepage="https://www.gdtv.cn/audioChannelDetail/98"
 http://ls.qingting.fm/live/470.m3u8
-#EXTINF:0, MCBS 銘傳廣播電台 | TW/chinese
+#EXTINF:0, MCBS 銘傳廣播電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="full service" codec="MP3" stream_type="generic" bitrate="128" hls="0" favicon="http://radio.mcu.edu.tw/wp-content/uploads/2021/12/foot_pic_3-300x300-1.jpg" homepage="http://radio.mcu.edu.tw/"
 http://radio.mcu.edu.tw:8080/radio?1747274117052
-#EXTINF:0, 浙江旅游之声 | CN/chinese
+#EXTINF:0, 浙江旅游之声 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/sso/198/1631606706374_5N7WkixsO.jpeg" homepage="http://www.cztv.com/"
 http://ali-m-l.cztv.com/channels/lantian/fm1045/128k.m3u8
-#EXTINF:0, 江苏交通广播网 | CN/chinese
+#EXTINF:0, 江苏交通广播网 countrycode="CN" country="China" language="chinese" tags="information,traffic" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/sso/198/1631519000891__6ukgTMjU.jpeg" homepage="http://www.vojs.cn/"
 http://lzlive.vojs.cn/4TaHTeL/92/live.m3u8?
-#EXTINF:0, 河南影视广播 | CN/chinese
+#EXTINF:0, 河南影视广播 countrycode="CN" country="China" language="chinese" tags="90.0,90.0 fm,music,myradio,myradio 90.0,oldies,pop" codec="AAC" bitrate="64" hls="1" homepage="http://www.hndt.com/"
 https://stream.hndt.com/live/yingshi/playlist.m3u8
-#EXTINF:0, 河南交通广播 | CN/chinese
+#EXTINF:0, 河南交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="AAC" stream_type="hls" bitrate="64" hls="1" homepage="http://www.hndt.com/"
 https://stream.hndt.com/live/jiaotong/playlist.m3u8
-#EXTINF:0, 河南天籁之音 | CN/chinese
+#EXTINF:0, 河南天籁之音 countrycode="CN" country="China" language="chinese" tags="music" codec="AAC" bitrate="64" hls="1" homepage="http://www.hndt.com/"
 http://stream.hndt.com/live/gudian/playlist.m3u8
-#EXTINF:0, 福建东南卫视伴音 | CN/chinese
+#EXTINF:0, 福建东南卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://so1.360tres.com/t01d5fa9f952f1bddbd.jpg" homepage="https://www.fjtv.net/"
 https://piccpndali.v.myalicdn.com/audio/dongnan_2.m3u8
-#EXTINF:0, CCTV-8电视剧伴音 | CN/chinese
+#EXTINF:0, CCTV-8电视剧伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://p3.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/18/1647597522993_467.png" homepage="https://www.cctv.com/"
 https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
-#EXTINF:0, CNR-3 | CN/chinese
+#EXTINF:0, CNR-3 countrycode="CN" country="China" language="chinese" tags="economics" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://wx1.sinaimg.cn/mw2000/001Rnfqbly8h8vg9da1q8j60ro0romye02.jpg" homepage="http://www.cnr.cn/"
 https://ngcdn001.cnr.cn/live/jjzs/index.m3u8
-#EXTINF:0, 河南卫视伴音 | CN/chinese
+#EXTINF:0, 河南卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://so1.360tres.com/t019967eaec091ddc39.gif" homepage="https://www.hntv.tv/"
 https://piccpndali.v.myalicdn.com/audio/henan_2.m3u8
-#EXTINF:0, 重庆音乐广播 | CN/chinese
+#EXTINF:0, 重庆音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://h5.sinaimg.cn/m/weibo-lite/appicon.png" homepage="https://m.weibo.cn/u/1891083462"
 http://ls.qingting.fm/live/647.m3u8
-#EXTINF:0, 广西卫视伴音 | CN/chinese
+#EXTINF:0, 广西卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://www.3wen.com/userfiles/images/14p.jpg" homepage="https://www.gxtv.cn/"
 https://piccpndali.v.myalicdn.com/audio/guangxi_2.m3u8
-#EXTINF:0, 临汾综合广播 | CN/Chinese
+#EXTINF:0, 临汾综合广播 countrycode="CN" country="China" language="Chinese" tags="general" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/group44/M08/7F/69/wKgKjFsHpkiCD96jAAKTVSbqo-A845.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="https://www.lfgdw.cn/"
 https://live.ximalaya.com/radio-first-page-app/live/2514/64.m3u8?transcode=ts
-#EXTINF:0, 新疆卫视伴音 | CN/chinese
+#EXTINF:0, 新疆卫视伴音 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://so1.360tres.com/t0163e939dbcb523e4e.jpg" homepage="https://www.xjtvs.com.cn/"
 https://piccpndali.v.myalicdn.com/audio/xinjiang_2.m3u8
-#EXTINF:0, 重庆之声 | CN/chinese
+#EXTINF:0, 重庆之声 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://h5.sinaimg.cn/m/weibo-lite/appicon.png" homepage="https://m.weibo.cn/u/1917366833"
 http://ls.qingting.fm/live/1498.m3u8
-#EXTINF:0, CCTV-9纪录伴音 | CN/chinese
+#EXTINF:0, CCTV-9纪录伴音 countrycode="CN" country="China" language="chinese" tags="culture,documentary,science,tv" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31be570624b9118367adab444dd?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://tv.cctv.com/cctv9/"
 https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8
-#EXTINF:0, 河北文艺广播 | CN/chinese
+#EXTINF:0, 河北文艺广播 countrycode="CN" country="China" language="chinese" tags="literature" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2018/1031/20181031103406.jpeg" homepage="https://www.hebtv.com/"
 https://radio.pull.hebtv.com/live/hebwy.m3u8
-#EXTINF:0, 伊通综合广播（2） | CN/chinese
+#EXTINF:0, 伊通综合广播（2） countrycode="CN" country="China" language="chinese" tags="105.5,105.5 fm" codec="UNKNOWN" bitrate="76" hls="1" favicon="http://www.yitong.gov.cn/images/logo.png" homepage="http://www.yitong.gov.cn/zw/"
 http://stream3.jlntv.cn/ytgb/playlist.m3u8
-#EXTINF:0, 北京新闻广播 | CN/chinese
+#EXTINF:0, 北京新闻广播 countrycode="CN" country="China" language="chinese" tags="94.5,94.5 fm,am828,news" codec="MP3" stream_type="hls" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2015/0514/2015051417385422.jpg" homepage="https://www.rbc.cn/"
 https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
-#EXTINF:0, 嘉義環球廣播 | TW/chinese
+#EXTINF:0, 嘉義環球廣播 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="talk" codec="MP3" stream_type="generic" bitrate="0" hls="0" homepage="https://www.smileradio.com.tw/radio-info.asp?id=246"
 http://60.248.53.115:8081/
-#EXTINF:0, 青岛音乐•体育广播 | CN/chinese
+#EXTINF:0, 青岛音乐•体育广播 countrycode="CN" country="China" language="chinese" tags="music,pop music" codec="MP3" bitrate="0" hls="0" favicon="http://wap.qtv.com.cn/favicon.ico" homepage="http://wap.qtv.com.cn/"
 http://lhttp.qingting.fm/live/1677/64k.mp3
-#EXTINF:0, 沧州长书文艺广播 | CN/chinese
+#EXTINF:0, 沧州长书文艺广播 countrycode="CN" country="China" language="chinese" tags="music,沧州音乐广播" codec="MP3" stream_type="hls" bitrate="0" hls="0" homepage="http://www.czgd.tv/"
 https://ls.qingting.fm/live/5021902/64k.m3u8
-#EXTINF:0, CHMB FM1320华侨之声网络音乐台 | CA/chinese
+#EXTINF:0, CHMB FM1320华侨之声网络音乐台 countrycode="CA" country="Canada" language="chinese" tags="internet radio,music" codec="MP3" stream_type="mp3_direct" bitrate="0" hls="0" favicon="https://zuiai.tv/zb_users/upload/2025/7/2025072600997125.jpg" homepage="https://am1320.com/"
 https://stream.radiojar.com/60sqadqu97zuv.mp3
-#EXTINF:0, 延边旅游广播 | CN/chinese
+#EXTINF:0, 延边旅游广播 countrycode="CN" country="China" language="chinese" tags="entertainment,lifestyle,music,oldies" codec="MP3" bitrate="0" hls="0" favicon="https://wx2.sinaimg.cn/large/008dAahJly1gl9dfacjd8j30m80m8jt4.jpg" homepage="http://www.iyb983.cn/"
 https://srs.iyb983.cn/audio/FM1046/index.m3u8
-#EXTINF:0, 军事新闻 | CN/chinese
+#EXTINF:0, 军事新闻 countrycode="CN" country="China" language="chinese" tags="internet radio" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/device/0321e4beb0974428a6014337d5b4f422/1586016753554_BvKdeBko-.png!200" homepage="https://m.ajmide.com/m/hotradio?id=1342&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8
-#EXTINF:0, 长三角公共卫生网络电台 | CN/chinese
+#EXTINF:0, 长三角公共卫生网络电台 countrycode="CN" country="China" language="chinese" tags="health,lifestyle,public health" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2024/10/30/592d0239a6c51f8b8d1e6012b3a4a47f.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=21692064&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3142/nglive_3142.m3u8
-#EXTINF:0, 雨声电台 | CN/chinese
+#EXTINF:0, 雨声电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/17/d6b19401eb38a4e6742a3e5df0b95195.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1374&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3140/nglive_3140.m3u8
-#EXTINF:0, 金华综合广播 | CN/chinese
+#EXTINF:0, 金华综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/29376-1GFp8Z_500x500.jpg@350w_1l" homepage="https://www.jinhua.com.cn/"
 https://rscdn.ajmide.com/r_1346/nglive_1346.m3u8
-#EXTINF:0, 科技情报站 | CN/chinese
+#EXTINF:0, 科技情报站 countrycode="CN" country="China" language="chinese" tags="internet radio,science" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/sso/48/1679640320463_-BRIJKBBX.png" homepage="https://m.ajmide.com/m/hotradio?id=1303&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3144/nglive_3144.m3u8
-#EXTINF:0, 听云音乐台 | CN/chinese
+#EXTINF:0, 听云音乐台 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/device/3cf081e3ac9d4d379619837c028b43bf/1698026321500_OjBqkGwMS.jpg!200" homepage="https://m.tyradio.uk/"
 https://m.tyradio.uk/radio.mp3
-#EXTINF:0, 吉林旅游广播 | CN/chinese
+#EXTINF:0, 吉林旅游广播 countrycode="CN" country="China" language="chinese" tags="literature,tourism" codec="UNKNOWN" bitrate="62" hls="1" homepage="https://fm1033.jlradio.cn/"
 http://stream10.jlntv.cn/fm1033/playlist.m3u8
-#EXTINF:0, 新闻听天下 | CN/chinese
+#EXTINF:0, 新闻听天下 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202302/10/320-GZQP572dRS1676001441671_796x796.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1319"
 https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
-#EXTINF:0, 浙江音乐调频 | CN/chinese
+#EXTINF:0, 浙江音乐调频 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.cztv.com/"
 http://ali-m-l.cztv.com/channels/lantian/fm968/128k.m3u8
-#EXTINF:0, 听云相声台 | CN/chinese
+#EXTINF:0, 听云相声台 countrycode="CN" country="China" language="chinese" tags="crosstalk,entertainment" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2015/1009/20151009094853845.jpg!200" homepage="https://m.tyradio.uk/"
 https://m.tyradio.uk/tyxs.mp3
-#EXTINF:0, RANGEBØSS 24/7 Cyber Industrial Radio | US/chinese,english
+#EXTINF:0, RANGEBØSS 24/7 Cyber Industrial Radio countrycode="US" country="United States" language="chinese,english" tags="beats,coding,cyberpunk,dark wave,dreamvfia,electronic,focus,game audio,heavy bass,industrial trap,instrumental,rnoise" codec="MP3" bitrate="320" hls="0" favicon="https://rangeboss.dreamvfia.com/assets/favicon-512x512.png" homepage="https://rangeboss.dreamvfia.com/"
 https://rangeboss.dreamvfia.com/radio.mp3
-#EXTINF:0, 浙江交通之声 | CN/chinese
+#EXTINF:0, 浙江交通之声 countrycode="CN" country="China" language="chinese" tags="traffic" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.cztv.com/"
 http://ali-m-l.cztv.com/channels/lantian/fm93/128k.m3u8
-#EXTINF:0, 陇南综合广播 | CN/chinese
+#EXTINF:0, 陇南综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34f64716fec7a20cf430ad28a6?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" homepage="https://nginx-lns.xgsyun.com/lns/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4tbG5zLnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjMsInR2U3R5bGUiOjAsImNvbElkIjo2NCwiaXNTaGFyZSI6MSwiYXBwSWQiOjEsInNpdGVJRCI6MSwic2l0ZUlkIjoxLCJzeXN0ZW1UeXBlIjowLCJhcHBWZXJzaW9uIjoiMy4yLjEiLCJ3eEFwcElkIjoid3gxYTljZDc4Y2U4NmYwMTJlIn0="
 https://play.kankanlive.com/live/1709171646630903.m3u8
-#EXTINF:0, 获嘉人民广播电台 | CN/chinese
+#EXTINF:0, 获嘉人民广播电台 countrycode="CN" country="China" language="chinese" tags="lifestyle,music" codec="MP3" bitrate="0" hls="0" favicon="https://lhttp.qingting.fm/favicon.ico" homepage="http://www.huojia.gov.cn/"
 http://lhttp.qingting.fm/live/5021919/64k.mp3
-#EXTINF:0, 吉首综合广播飞扬101 | CN/Chinese
+#EXTINF:0, 吉首综合广播飞扬101 countrycode="CN" country="China" language="Chinese" tags="5g智慧电台" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/2017/03/31/partner_e78b380c455146ff0c84cb2fa34365e5.jpg!200" homepage="https://www.jssxww.cn/"
 https://liveplay-srs.voc.com.cn/hls/broadcast/143_a544b7.m3u8
-#EXTINF:0, 安徽交通广播 | CN/chinese
+#EXTINF:0, 安徽交通广播 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="226" hls="1" favicon="https://pic.qtfm.cn/2020/0311/20200311053004.png" homepage="http://www.ahrtv.cn/"
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
-#EXTINF:0, 主播读经典 | CN/chinese
+#EXTINF:0, 主播读经典 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/30/c32098b7e10790c265e637c43677b8d2.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1344&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3169/nglive_3169.m3u8
-#EXTINF:0, 情感电台 | CN/chinese
+#EXTINF:0, 情感电台 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/04/e4cb2f99d964b31802c13e6e3d9d7284.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1344&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3131/nglive_3131.m3u8
-#EXTINF:0, Teyvat Radio (Genshin Impact) | RU/chinese,english,japanese,korean
+#EXTINF:0, Teyvat Radio (Genshin Impact) countrycode="RU" country="Russia" language="chinese,english,japanese,korean" codec="MP3" bitrate="128" hls="0" favicon="http://170.168.112.96:8000/branding/logo" homepage="http://170.168.112.96:8000/"
 http://170.168.112.96:8000/live-mp3
-#EXTINF:0, KQEV 104.7 Walnut, California | US/chinese
+#EXTINF:0, KQEV 104.7 Walnut, California countrycode="US" country="United States" language="chinese" tags="chinese pop" bitrate="0" hls="0" favicon="https://i0.wp.com/fm1047.net/wp-content/uploads/2017/07/vola_fb-e1535406187945.jpg" homepage="https://fm1047.net/"
 http://livecast1.soundofhope.org:2086/KQEVLPlive
-#EXTINF:0, 陕西新闻广播 | CN/chinese
+#EXTINF:0, 陕西新闻广播 countrycode="CN" country="China" language="chinese" tags="health,news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2016/0715/20160715150648227.png" homepage="http://m.snrtv.com/"
 http://radio.snrtv.com/audio/news/index.m3u8
-#EXTINF:0, 音乐家推荐 | CN/chinese
+#EXTINF:0, 音乐家推荐 countrycode="CN" country="China" language="chinese" tags="classical" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/10/20/5d80bab92d1743a36154846c40fc7e63.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1397"
 https://rscdn.ajmide.com/r_3832/nglive_3832.m3u8
-#EXTINF:0, 四川财富生活频道 | CN/chinese
+#EXTINF:0, 四川财富生活频道 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="null" homepage="http://live.ximalaya.com/radio-first-page-app/live/1645/64.m3u8"
 http://live.ximalaya.com/radio-first-page-app/live/1645/64.m3u8
-#EXTINF:0, 滨海综合广播 100.1 | CN/chinese
+#EXTINF:0, 滨海综合广播 100.1 countrycode="CN" country="China" language="chinese" tags="news" codec="AAC+" stream_type="hls" bitrate="64" hls="1" homepage="https://a.app.qq.com/o/simple.jsp?pkgname=com.pdmi.binhai.media&fromcase=40003"
 http://traffic.jbh.tjbh.com/live/FM100.1/playlist.m3u8
-#EXTINF:0, 沅江综合广播 | CN/Chinese
+#EXTINF:0, 沅江综合广播 countrycode="CN" country="China" language="Chinese" tags="5g智慧电台" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.yjxww.cn/"
 https://liveplay-srs.voc.com.cn/hls/broadcast/163_a8d90e.m3u8
-#EXTINF:0, 日喀则综合广播 | CN/chinese
+#EXTINF:0, 日喀则综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://console.rkzrm.cn/image/0/843675392b1bbb9daca644b438a54beb/2024/07/11/a19042043f7511ef85c6b61a73cc5cc8.png" homepage="https://www.rkzrm.cn/"
 https://consolestream.rkzrm.cn:20323/0.m3u8
-#EXTINF:0, 上海纪实频道《文化中国》广播版 | CN/chinese
+#EXTINF:0, 上海纪实频道《文化中国》广播版 countrycode="CN" country="China" language="chinese" tags="culture,history" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/30/907a2950076ede67771b6d6d017ab13e.jpeg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1396&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3171/nglive_3171.m3u8
-#EXTINF:0, 贝多芬电台 | CN/chinese
+#EXTINF:0, 贝多芬电台 countrycode="CN" country="China" language="chinese" tags="classical" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/3b5033e3088b96f7b33d7ef4ca5e824a.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio/player?id=1349"
 https://rscdn.ajmide.com/r_3145/nglive_3145.m3u8
-#EXTINF:0, 听云戏曲台 | CN/chinese
+#EXTINF:0, 听云戏曲台 countrycode="CN" country="China" language="chinese" tags="opera" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2014/1216/20141216053044567.jpg!200" homepage="https://m.tyradio.uk/"
 https://m.tyradio.uk/tyxq.mp3
-#EXTINF:0, 抚顺经济交通广播 | CN/chinese
+#EXTINF:0, 抚顺经济交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/30069-1GGtrK_186x169.png@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10594995&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1798/nglive_1798.m3u8
-#EXTINF:0, 越夜越动听 | CN/chinese
+#EXTINF:0, 越夜越动听 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/11/22/063e8da3919526cdf256bfc293c8f606.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1381&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3184/nglive_3184.m3u8
-#EXTINF:0, 阳光悦读智听电台 | CN/chinese
+#EXTINF:0, 阳光悦读智听电台 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2026/08/04/20b9553803592ca141f584049cbd7541.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1415&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3853/nglive_3853.m3u8
-#EXTINF:0, 陕西农村广播 | CN/chinese
+#EXTINF:0, 陕西农村广播 countrycode="CN" country="China" language="chinese" tags="agriculture" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/sso/198/1631506829495_G_Sfqktqx.jpeg" homepage="http://m.snrtv.com/"
 http://radio.snrtv.com/audio/country/index.m3u8
-#EXTINF:0, 陕西经济广播 | CN/chinese
+#EXTINF:0, 陕西经济广播 countrycode="CN" country="China" language="chinese" tags="culture,music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2026/0423/20260423045410.jpeg" homepage="http://m.snrtv.com/"
 http://radio.snrtv.com/audio/encnomy/index.m3u8
-#EXTINF:0, 鲅鱼圈综合广播 | CN/chinese
+#EXTINF:0, 鲅鱼圈综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/storages/a7e0-audiofreehighqps/18/F9/CMCoOR8DgRKtAAI5ngBlxOjc.png!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="https://www.sohu.com/media/386591"
 https://live.ximalaya.com/radio-first-page-app/live/2733/64.m3u8?transcode=ts
-#EXTINF:0, 雷声电台 | CN/chinese
+#EXTINF:0, 雷声电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/c7dc175071be333d4db95265809f868e.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1357&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3163/nglive_3163.m3u8
-#EXTINF:0, 兴和综合广播 | CN/chinese
+#EXTINF:0, 兴和综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/35a85edf8db1cb13495426208a06414e9258d109ddfc?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://apps.apple.com/ms/app/%E8%9E%8D%E5%85%B4%E5%92%8C/id1540535015"
 https://live.ximalaya.com/radio-first-page-app/live/2907/64.m3u8?transcode=ts
-#EXTINF:0, 陕西音乐广播 | CN/chinese
+#EXTINF:0, 陕西音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/sso/198/1631506916079_0-KbsSKet.jpeg" homepage="http://m.snrtv.com/"
 http://radio.snrtv.com/audio/music/index.m3u8
-#EXTINF:0, 乐游广播 | CN/chinese
+#EXTINF:0, 乐游广播 countrycode="CN" country="China" language="chinese" tags="internet radio" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://tv.haoqu99.com/d/file/2024/0613/9089fdb832637080e619cc7cb6775e51.jpg" homepage="https://m.ajmide.com/m/hotradio?id=1398&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3834/nglive_3834.m3u8
-#EXTINF:0, Shenzhen Music Radio 深圳飞扬971 | CN/chinese,guangdong
+#EXTINF:0, Shenzhen Music Radio 深圳飞扬971 countrycode="CN" country="China" language="chinese,guangdong" tags="chinese music,guangzhou info" codec="UNKNOWN" bitrate="224" hls="1" favicon="https://sao.fm/wp-content/uploads/20220725223526776-300x300.jpg" homepage="https://www.feiyang971.com/"
 https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
-#EXTINF:0, 彭州综合广播 | CN/chinese
+#EXTINF:0, 彭州综合广播 countrycode="CN" country="China" language="chinese" tags="88.7,88.7 fm,electronic,hit fm,hits,music,pop" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2022/0115/20220115044031.gif" homepage="http://www.cri.cn/"
 http://live.xmcdn.com/live/2781/64.m3u8
-#EXTINF:0, 广州汽车音乐电台金曲音乐广播 | CN/cantonese,chinese
+#EXTINF:0, 广州汽车音乐电台金曲音乐广播 countrycode="CN" country="China" language="cantonese,chinese" tags="music,news" codec="MP3" bitrate="0" hls="0" favicon="https://load.gztv.com/filedata/gzbn/product/src/2023/0419/thumb/24b44c39a51141fcafc0c3d20d25a6291377801974915072.jpg" homepage="https://www.gztv.com/"
 http://lhttp.qingting.fm/live/20192/64k.mp3
-#EXTINF:0, Bunibear 一 | CN/chinese,english
+#EXTINF:0, Bunibear 一 countrycode="CN" country="China" language="chinese,english" tags="bunibear" codec="MP3" bitrate="0" hls="0" favicon="https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&dl=0" homepage="https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&dl=0"
 https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1
-#EXTINF:0, 海南卫视伴音 | CN/chinese
+#EXTINF:0, 海南卫视伴音 countrycode="CN" country="China" language="chinese" tags="culture,tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://so1.360tres.com/t0118cfde0225ce70e4.png" homepage="http://tc.hnntv.cn/"
 https://piccpndali.v.myalicdn.com/audio/travel_2.m3u8
-#EXTINF:0, 浙江经济广播 | CN/chinese
+#EXTINF:0, 浙江经济广播 countrycode="CN" country="China" language="chinese" tags="economics" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.cztv.com/"
 http://ali-m-l.cztv.com/channels/lantian/fm95/128k.m3u8
-#EXTINF:0, 辽宁生活广播 | CN/chinese
+#EXTINF:0, 辽宁生活广播 countrycode="CN" country="China" language="chinese" tags="lifestyle" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/34fae6cd7b899e510fb3caa645eace33c895d143a766?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://www.csytv.com/"
 https://rscdn.ajmide.com/r_1638/nglive_1638.m3u8
-#EXTINF:0, 崇州人民广播电台 | CN/chinese
+#EXTINF:0, 崇州人民广播电台 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" homepage="http://www.scmenhu.com/quxian/chongzhou/"
 http://lhttp.qingting.fm/live/20500066/64k.mp3
-#EXTINF:0, 马鞍山生活故事广播 | CN/chinese
+#EXTINF:0, 马鞍山生活故事广播 countrycode="CN" country="China" language="chinese" tags="lifestyle" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/1KtiDs.png@350w_1l" homepage="https://www.ahwang.cn/mashan/index.html"
 https://rscdn.ajmide.com/r_139/nglive_139.m3u8
-#EXTINF:0, 厦门交通旅游广播 | CN/chinese
+#EXTINF:0, 厦门交通旅游广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Pg2WiaicAAsrdfUiaGkX0fOu7NVQVshcDQKxjDIEErAorNXXKQlCiaROl073kWhBM9ozuOcibcu09YYS7sTFPncib74EoyXlhIh55CU7MiaZAeWYOo/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5" homepage="https://www.xmtv.cn/"
 https://rscdn.ajmide.com/r_1152/nglive_1152.m3u8
-#EXTINF:0, 银川交通音乐广播 | CN/chinese
+#EXTINF:0, 银川交通音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/1FWGte.png@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10594799&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1199/nglive_1199.m3u8
-#EXTINF:0, 德兴新闻综合广播 FM98.0 | CN/Chinese
+#EXTINF:0, 德兴新闻综合广播 FM98.0 countrycode="CN" country="China" language="Chinese" tags="news, general" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/b21bb051f8198618367a8d10d6bf39738bd4b31c485e?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://sj.qq.com/appdetail/com.jxmfkj.www.company.wdnx"
 http://218.64.164.152:5021/live_hls/1/playlist.m3u8
-#EXTINF:0, 947爱乐厅·欧洲现场 | CN/chinese
+#EXTINF:0, 947爱乐厅·欧洲现场 countrycode="CN" country="China" language="chinese" tags="classical" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/10/14/4e65690b1efd00198f1d58d18e793980.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1396&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3830/nglive_3830.m3u8
-#EXTINF:0, 龙山综合广播龙凤之声 | CN/chinese
+#EXTINF:0, 龙山综合广播龙凤之声 countrycode="CN" country="China" language="chinese" tags="5g智慧电台,full service" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://www.dt968.com/201911/27/2019112716545145261.jpg" homepage="http://www.hnlstv.cn/"
 https://liveplay-srs.voc.com.cn/hls/broadcast/146_80a15b.m3u8
-#EXTINF:0, 沈阳新闻综合广播 | CN/chinese
+#EXTINF:0, 沈阳新闻综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/d4239b357f933e2c90ef39a9?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" homepage="https://www.csytv.com/"
 https://rscdn.ajmide.com/r_1288/nglive_1288.m3u8
-#EXTINF:0, 闵行综合广播 | CN/chinese
+#EXTINF:0, 闵行综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/201808/10/25151-1DMWEJ_958x958.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10608771&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1614/nglive_1614.m3u8
-#EXTINF:0, 浙江之声 | CN/chinese
+#EXTINF:0, 浙江之声 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.am810.net/"
 http://ali-m-l.cztv.com/channels/lantian/fm88/128k.m3u8
-#EXTINF:0, 深圳新聞廣播 | HK/chinese
+#EXTINF:0, 深圳新聞廣播 countrycode="HK" country="Hong Kong" language="chinese" codec="MP3" bitrate="0" hls="0" favicon="https://so1.360tres.com/t016784d7db69638713.jpg" homepage="https://www.sztv.com.cn/"
 http://lhttp.qingting.fm/live/1270/64k.mp3
-#EXTINF:0, 電聲電台 | TW/chinese
+#EXTINF:0, 電聲電台 countrycode="TW" country="Taiwan, Province of China" language="chinese" codec="MP3" bitrate="48" hls="0" favicon="https://e-go.org.tw/esound/images/down02.gif" homepage="https://e-go.org.tw/esound/index.asp"
 http://59.120.102.91:8000/OnAir
-#EXTINF:0, 天籁之音 - 经典正流行 | CN/chinese
+#EXTINF:0, 天籁之音 - 经典正流行 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.hndt.com/"
 http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
-#EXTINF:0, 莫旗融媒FM103.5莫力达瓦综合广播 | CN/chinese
+#EXTINF:0, 莫旗融媒FM103.5莫力达瓦综合广播 countrycode="CN" country="China" language="chinese" tags="information" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qingting.fm/2019/0329/20190329020341.jpeg" homepage="http://www.mldw.gov.cn/News/showList/1466/page_1.html"
 https://live.ximalaya.com/radio-first-page-app/live/2899/64.m3u8?transcode=ts
-#EXTINF:0, 银川综合广播 | CN/chinese
+#EXTINF:0, 银川综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/1FWI43.png@350w_1l" homepage="https://m.weibo.cn/u/2504957760?jumpfrom=weibocom"
 https://rscdn.ajmide.com/r_1286/nglive_1286.m3u8
-#EXTINF:0, 浙江新闻频道 | CN/chinese
+#EXTINF:0, 浙江新闻频道 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://www.cztv.com/favicon.ico" homepage="http://www.cztv.com/"
 http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
-#EXTINF:0, 乐清人民广播电台 | CN/chinese
+#EXTINF:0, 乐清人民广播电台 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.yqbtv.cn/"
 http://lhttp.qingting.fm/live/20204/64k.mp3
-#EXTINF:0, 廊坊交通长书广播 | CN/chinese
+#EXTINF:0, 廊坊交通长书广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" homepage="http://www.lfnrtv.com/"
 http://lhttp.qingting.fm/live/3948/64k.mp3
-#EXTINF:0, 大连金普新区FM104.3 综合广播 | CN/chinese
+#EXTINF:0, 大连金普新区FM104.3 综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" homepage="http://www.dltv.cn/"
 http://lhttp.qingting.fm/live/15318307/64k.mp3
-#EXTINF:0, 嘉峪关交通广播 | CN/Chinese
+#EXTINF:0, 嘉峪关交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="UNKNOWN" bitrate="2560" hls="1" homepage="http://www.jygxw.com/"
 https://play.kankanlive.com/live/1677655747873919.m3u8
-#EXTINF:0, Siaoshan Life TV | CN/chinese
+#EXTINF:0, Siaoshan Life TV countrycode="CN" country="China" language="chinese" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.xianghunet.com/"
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:0, 音乐剧剧场 | CN/chinese
+#EXTINF:0, 音乐剧剧场 countrycode="CN" country="China" language="chinese" tags="classical,music drama,opera" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/8d812f878e23f597833bb8a89033a20b.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1352&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3148/nglive_3148.m3u8
-#EXTINF:0, 台海新闻 | CN/chinese
+#EXTINF:0, 台海新闻 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/05/23/00a4a976b3cc1f6b9fde2927f65eacac.png@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1340&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3133/nglive_3133.m3u8
-#EXTINF:0, 哈尔滨经济广播 | CN/chinese
+#EXTINF:0, 哈尔滨经济广播 countrycode="CN" country="China" language="chinese" tags="economics" codec="UNKNOWN" bitrate="49" hls="1" homepage="https://www.hrbtv.net/"
 https://stream.hrbtv.net/876pl/playlist.m3u8
-#EXTINF:0, 收音机无信号雪花音 | CN/chinese
+#EXTINF:0, 收音机无信号雪花音 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://k.sinaimg.cn/n/sinakd20200410ac/165/w550h415/20200410/67fc-iryninx1972222.jpg/w700d1q75cms.jpg" homepage="https://m.ajmide.com/m/brand?id=10608317&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_208/nglive_208.m3u8
-#EXTINF:0, 宜昌交通广播 | CN/Chinese
+#EXTINF:0, 宜昌交通广播 countrycode="CN" country="China" language="Chinese" tags="traffic" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/2018/0308/20180308105236.jpeg!200" homepage="https://www.cn3x.com.cn/index.html"
 https://liveplay.ycrmt.cn/fm/jtt.m3u8
-#EXTINF:0, 嘉峪关综合广播 | CN/chinese
+#EXTINF:0, 嘉峪关综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="2560" hls="1" favicon="http://wap.jygxw.cn/static/image/jiayuguan/jiayuguan.png" homepage="http://wap.jygxw.cn/"
 https://play.kankanlive.com/live/1754366461934397.m3u8
-#EXTINF:0, 通榆综合广播 | CN/chinese
+#EXTINF:0, 通榆综合广播 countrycode="CN" country="China" language="chinese" tags="agriculture,news,public radio" codec="UNKNOWN" bitrate="76" hls="1" homepage="http://www.tongyu.gov.cn/xwzx/jcdt1/"
 http://stream7.jlntv.cn/tygb/playlist.m3u8
-#EXTINF:0, 测试25 | CN/chinese
+#EXTINF:0, 测试25 countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="16" hls="0" favicon="https://d.liveatc.net/favicon.ico" homepage="https://www.fqxww.cn/"
 http://d.liveatc.net/rjoo1
-#EXTINF:0, 永宁电台 银川经典音乐广播 | CN/chinese
+#EXTINF:0, 永宁电台 银川经典音乐广播 countrycode="CN" country="China" language="chinese" tags="oldies" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/05/09/a9defeb22652b41d9d8cf84bb16241fe.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10609354&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_2023/nglive_2023.m3u8
-#EXTINF:0, 708090 Music | CN/chinese
+#EXTINF:0, 708090 Music countrycode="CN" country="China" language="chinese" tags="golden oldies,pop music" codec="AAC" bitrate="70" hls="1" homepage="https://myradio.023520.xyz:4443/public/pop7890"
 https://myradio.023520.xyz:4443/hls/pop7890/live.m3u8
-#EXTINF:0, 甘肃新闻综合广播 | CN/chinese
+#EXTINF:0, 甘肃新闻综合广播 countrycode="CN" country="China" language="chinese" tags="full service,information,music,news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://jiangsu-10.zos.ctyun.cn/gansu/3jhZLtbhFrame%20427319550.png" homepage="https://www.gstv.com.cn/"
 https://rscdn.ajmide.com/r_1249/nglive_1249.m3u8
-#EXTINF:0, 银川都市经济广播 | CN/chinese
+#EXTINF:0, 银川都市经济广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/29888-1GLtWe_640x640.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10609142&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1284/nglive_1284.m3u8
-#EXTINF:0, 那曲综合广播 | CN/chinese
+#EXTINF:0, 那曲综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://nq.tianma3600.com/uploads/20260728/20903583218623630651021914548013814845681220.png" homepage="https://nq.tianma3600.com/application/tenma01ds_tvradio/view/web/#/radio"
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzhgb.m3u8
-#EXTINF:0, 南昌综合广播 | CN/chinese
+#EXTINF:0, 南昌综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/64380cd7912397dda1440487f0dba5b7d0a20df429a4?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://www.nctv.net.cn/"
 https://rscdn.ajmide.com/r_1277/nglive_1277.m3u8
-#EXTINF:0, 金华对农广播 | CN/chinese
+#EXTINF:0, 金华对农广播 countrycode="CN" country="China" language="chinese" tags="agriculture" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/07/200-mBRrTS7R4P1604679979382_638x638.jpg@350w_1l" homepage="https://www.jinhua.com.cn/"
 https://rscdn.ajmide.com/r_1348/nglive_1348.m3u8
-#EXTINF:0, 怀柔综合广播 | CN/chinese
+#EXTINF:0, 怀柔综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://www.huairtv.com/liveshowoss/resource/dvw_1610609746703.png" homepage="https://www.huairtv.com/#/"
 https://pili-live-hls-bjhr-tv.huairtv.com/bjhr-tv/FM101.m3u8?sign=7f858402fef017cb7676deacd1835b4f&t=69bb65a3
-#EXTINF:0, 蚌埠综合广播 | CN/chinese
+#EXTINF:0, 蚌埠综合广播 countrycode="CN" country="China" language="chinese" tags="information" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://wx1.sinaimg.cn/mw2000/dcf6803fly8h8vghk5czrj20go0go3yu.jpg" homepage="https://www.weibo.com/u/3707142207"
 http://live.ximalaya.com/radio-first-page-app/live/2680/64.m3u8
-#EXTINF:0, 抚顺综合广播 | CN/chinese
+#EXTINF:0, 抚顺综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/11/200-zEwr8FE8DB1605103502756_499x499.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10594901&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_1800/nglive_1800.m3u8
-#EXTINF:0, DukeBox Radio中国站 惠灵顿国际学校中国校区电台 | CN/chinese,english
+#EXTINF:0, DukeBox Radio中国站 惠灵顿国际学校中国校区电台 countrycode="CN" country="China" language="chinese,english" tags="student,student radio" codec="MP3" bitrate="0" hls="0" favicon="https://dukeboxradio.cn/wp-content/uploads/2025/09/Logo-1.png" homepage="https://dukeboxradio.cn/"
 https://stream1.themediasite.co.uk:7006/stream
-#EXTINF:0, 嘉兴新闻广播 | CN/chinese
+#EXTINF:0, 嘉兴新闻广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://www.jxrtv.com/favicon.ico" homepage="http://www.jxrtv.com/"
 http://lhttp.qingting.fm/live/1154/64k.mp3
-#EXTINF:0, 哈尔滨音乐广播 | CN/chinese
+#EXTINF:0, 哈尔滨音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="50" hls="1" homepage="https://www.hrbtv.net/"
 https://stream.hrbtv.net/yypl/playlist.m3u8
-#EXTINF:0, 吉林音乐广播 | CN/chinese
+#EXTINF:0, 吉林音乐广播 countrycode="CN" country="China" language="chinese" tags="music,pop" codec="UNKNOWN" bitrate="62" hls="1" homepage="https://fm927.jlradio.cn/"
 http://stream10.jlntv.cn/fm927/playlist.m3u8
-#EXTINF:0, 广西经济广播 | CN/chinese
+#EXTINF:0, 广西经济广播 countrycode="CN" country="China" language="chinese" tags="97.0,97.0 fm,music,test" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://stream.bbrtv.com/favicon.ico" homepage="https://stream.bbrtv.com/?channelId=27"
 https://stream.bbrtv.com:10443/hls/wrr24LJGR/wrr24LJGR_live.m3u8
-#EXTINF:0, 锡林郭勒汉语广播 | CN/chinese
+#EXTINF:0, 锡林郭勒汉语广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://wx4.sinaimg.cn/mw2000/005Ap7KAly8hsoe0lj5pfj30go0go0tj.jpg" homepage="https://weibo.com/u/5118600252"
 https://satellitepull.cnr.cn/live/wx32nmgxlglhygb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174779662031724&wsIPSercert=2683acdad9e689f89519c7ec3f7e218b
-#EXTINF:0, 吉林交通广播 | CN/chinese
+#EXTINF:0, 吉林交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2017/0117/20170117092340.jpeg" homepage="https://www.jlntv.cn/index"
 https://live-jlr.jlntv.cn/live/fm1038.m3u8
-#EXTINF:0, 青岛故事广播 | CN/chinese
+#EXTINF:0, 青岛故事广播 countrycode="CN" country="China" language="chinese" tags="old age,银色年华" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2018/0726/20180726010222.png" homepage="http://www.qtv.com.cn/"
 http://video10.qtv.com.cn/zhibogsgb/manifest.m3u8
-#EXTINF:0, 青岛文艺广播 | CN/chinese
+#EXTINF:0, 青岛文艺广播 countrycode="CN" country="China" language="chinese" tags="lifestyle,music" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qingting.fm/2017/1002/20171002113757.jpeg" homepage="http://www.qtv.com.cn/"
 http://video10.qtv.com.cn/zhibosjcgb/manifest.m3u8
-#EXTINF:0, 衢州交通音乐广播 FM97.5 | CN/chinese
+#EXTINF:0, 衢州交通音乐广播 FM97.5 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2023/0725/20230725094329.jpeg" homepage="https://www.qz123.com/"
 https://rscdn.ajmide.com/r_1375/nglive_1375.m3u8
-#EXTINF:0, 张家口旅游广播 | CN/chinese
+#EXTINF:0, 张家口旅游广播 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-up.qtfm.cn/user/bb5aed386caf4ea09e90a59508b63671/ce7d982489822f693d75b8d83913476e.jpg" homepage="https://www.zjkgdcs.com/"
 https://rscdn.ajmide.com/r_1827/nglive_1827.m3u8
-#EXTINF:0, 马鞍山综合广播 | CN/chinese
+#EXTINF:0, 马鞍山综合广播 countrycode="CN" country="China" language="chinese" tags="information,news" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img-ossimg-qn.ajmide.com/program/1KtiDU.png@350w_1l" homepage="https://m.ajmide.com/m/brand?id=21189867&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_138/nglive_138.m3u8
-#EXTINF:0, 马鞍山交通音乐广播 | CN/chinese
+#EXTINF:0, 马鞍山交通音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/p/image/202011/07/200-DhPp4yeCpd1604681242366_638x638.jpg@350w_1l" homepage="https://m.ajmide.com/m/brand?id=10594989&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_2212/nglive_2212.m3u8
-#EXTINF:0, 宿州文艺广播 | CN/chinese
+#EXTINF:0, 宿州文艺广播 countrycode="CN" country="China" language="chinese" tags="entertainment,music" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/0611/20150611083613330.jpg" homepage="http://www.ahsz.tv/"
 https://lhttp-hw.qtfm.cn/live/5022400/64k.mp3
-#EXTINF:0, 济宁交通文艺广播 | CN/chinese
+#EXTINF:0, 济宁交通文艺广播 countrycode="CN" country="China" language="chinese" tags="entertainment,lifestyle,lounge,traffic" codec="MP3" bitrate="0" hls="0" favicon="http://www.jnnews.tv/favicon.ico" homepage="http://www.jnnews.tv/"
 https://lhttp.qtfm.cn/live/20087/64k.mp3
-#EXTINF:0, 沧州交通音乐广播 | CN/chinese
+#EXTINF:0, 沧州交通音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="http://www.czgd.tv/static/cztverlingyiba/img/favicon.ico" homepage="http://www.czgd.tv/"
 https://lhttp.qingting.fm/live/3954/64k.mp3
-#EXTINF:0, 山西故事广播 | CN/chinese
+#EXTINF:0, 山西故事广播 countrycode="CN" country="China" language="chinese" tags="storytelling" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2016/0425/20160425145725344.png" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/5022511/64k.mp3
-#EXTINF:0, 温州对农广播 | CN/chinese
+#EXTINF:0, 温州对农广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="https://ls.qingting.fm/favicon.ico" homepage="http://www.wztv.cn/"
 http://lhttp.qingting.fm/live/1158/64k.mp3
-#EXTINF:0, 台州音乐广播 | CN/chinese
+#EXTINF:0, 台州音乐广播 countrycode="CN" country="China" language="chinese" tags="fashion,music" codec="MP3" bitrate="0" hls="0" favicon="http://www.576tv.com/favicon.ico" homepage="http://www.576tv.com/"
 https://lhttp.qingting.fm/live/1144/64k.mp3
-#EXTINF:0, 象山综合广播 | CN/chinese
+#EXTINF:0, 象山综合广播 countrycode="CN" country="China" language="chinese" tags="music,news" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.cnxsg.cn/"
 http://l.cztvcloud.com/channels/lantian/SXxiangshanaud/128k.m3u8
-#EXTINF:0, 黑龙江生活广播 | CN/chinese
+#EXTINF:0, 黑龙江生活广播 countrycode="CN" country="China" language="chinese" tags="lifestyle" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2021/1205/20211205040132.png" homepage="http://www.hljtv.com/"
 https://lhttp.qtfm.cn/live/4970/64k.mp3
-#EXTINF:0, 驻马店综合广播 | CN/chinese
+#EXTINF:0, 驻马店综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2021/0412/20210412083321.jpeg" homepage="http://www.zmdnews.cn/"
 https://lhttp-hw.qtfm.cn/live/5022118/64k.mp3
-#EXTINF:0, 宁波综合广播 | CN/chinese
+#EXTINF:0, 宁波综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2017/0609/20170609033140.png!200" homepage="https://www.nbgdjt.com/"
 https://lhttp-hw.qtfm.cn/live/1138/64k.mp3
-#EXTINF:0, 大连音乐广播 | CN/chinese
+#EXTINF:0, 大连音乐广播 countrycode="CN" country="China" language="chinese" tags="children,music" codec="MP3" bitrate="0" hls="0" homepage="http://www.dltv.cn/"
 http://lhttp.qingting.fm/live/1084/64k.mp3
-#EXTINF:0, 故城县经典音乐FM90.5 | CN/chinese
+#EXTINF:0, 故城县经典音乐FM90.5 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="MP3" bitrate="0" hls="0" homepage="https://www.qingting.fm/radios/20212269/"
 http://lhttp.qingting.fm/live/20212269/64k.mp3?
-#EXTINF:0, AsiaFM 亚洲热歌台【2023.10.17】 | CN/chinese
+#EXTINF:0, AsiaFM 亚洲热歌台【2023.10.17】 countrycode="CN" country="China" language="chinese" tags="hot" codec="MP3" bitrate="192" hls="0" homepage="http://www.asiafm.hk/"
 http://hot.asiafm.net:8000/asiafm
-#EXTINF:0, 衢州综合广播 FM105.3 | CN/chinese
+#EXTINF:0, 衢州综合广播 FM105.3 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2023/0725/20230725094351.jpeg" homepage="https://www.qz123.com/"
 https://rscdn.ajmide.com/r_1374/nglive_1374.m3u8
-#EXTINF:0, 滨海文艺广播 | CN/chinese
+#EXTINF:0, 滨海文艺广播 countrycode="CN" country="China" language="chinese" tags="crosstalk,culture" codec="AAC+" bitrate="64" hls="1" homepage="https://a.app.qq.com/o/simple.jsp?pkgname=com.pdmi.binhai.media&fromcase=40003"
 http://traffic.jbh.tjbh.com/live/FM101.7/playlist.m3u8
-#EXTINF:0, CHTV百姓健康频道 | CN/chinese
+#EXTINF:0, CHTV百姓健康频道 countrycode="CN" country="China" language="chinese" tags="health,tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://www.mychtv.com/Public/Images/logo_02.png" homepage="http://www.mychtv.com/"
 https://p2hs.vzan.com/1532537644/njyq869272051046520219/live.m3u8
-#EXTINF:0, 玉门综合广播 | CN/chinese
+#EXTINF:0, 玉门综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e4cb44e535634970a304eec1d?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="https://nginx-yms.xgsyun.com/yms/site1/h/article/158/130.html?hm=s"
 http://live.yumentv.cn:30600/hls/_GuBFRBNR/playlist.m3u8
-#EXTINF:0, 乐至综合广播 | CN/chinese
+#EXTINF:0, 乐至综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://zyobs.zyrb.com.cn/frame2/2025/03/20/dfa81dcc-b9cc-3a07-2f96-6e2d501db179.png" homepage="https://lzapp.lzxrmtzx.com/application/tvradio/h5/detail.html?id=2"
 http://175.155.106.72:89/live6/live6.m3u8
-#EXTINF:0, 蝠声综合频道 | CN/chinese
+#EXTINF:0, 蝠声综合频道 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/group75/M06/D6/18/wKgO3V6G9PeA8v8LAABOtOgVnII956.png!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="http://www.xjrb.com/"
 https://live.ximalaya.com/radio-first-page-app/live/1428/64.m3u8?transcode=ts
-#EXTINF:0, Bravo FM 91.3 台北都會音樂台 | TW/chinese
+#EXTINF:0, Bravo FM 91.3 台北都會音樂台 countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="classical,new age" bitrate="0" hls="0" favicon="https://www.bravo913.com.tw/image/Classical-logo.png" homepage="https://www.bravo913.com.tw/"
 https://onair.bravo913.com.tw:9130/live.mp3
-#EXTINF:0, 广西文艺广播 | CN/chinese
+#EXTINF:0, 广西文艺广播 countrycode="CN" country="China" language="chinese" tags="95.0,95.0 fm,music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="https://stream.bbrtv.com/?channelId=27"
 https://stream.bbrtv.com:10443/hls/rCjJ4Y1MR/rCjJ4Y1MR_live.m3u8
-#EXTINF:0, 新疆交通广播 | CN/chinese
+#EXTINF:0, 新疆交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="MP3" bitrate="0" hls="0" favicon="https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7caa2f96bdef51fbe096b63a90f?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="http://www.xjtvs.com.cn/"
 https://lhttp.qtfm.cn/live/1910/64k.mp3
-#EXTINF:0, 永州新闻综合广播 | CN/chinese
+#EXTINF:0, 永州新闻综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2023/0726/20230726035317.png!200" homepage="https://www.hn0746.com/"
 https://lhttp-hw.qtfm.cn/live/15318594/64k.mp3
-#EXTINF:0, Komodo | ID/chinese,english,indonesian,thai
+#EXTINF:0, Komodo countrycode="ID" country="Indonesia" language="chinese,english,indonesian,thai" tags="alternative,asian alternative,rock" codec="AAC" bitrate="64" hls="0" homepage="https://www.radioseribatu.com/"
 https://komodo.out.airtime.pro/komodo_a
-#EXTINF:0, 河南信息广播 | CN/chinese
+#EXTINF:0, 河南信息广播 countrycode="CN" country="China" language="chinese" tags="old age" codec="AAC" bitrate="64" hls="1" homepage="http://www.hndt.com/"
 https://stream.hndt.com/live/leling/playlist.m3u8
-#EXTINF:0, 敦化综合广播 | CN/chinese
+#EXTINF:0, 敦化综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="75" hls="1" homepage="http://www.jlntv.cn/newpc/wlt/live/"
 http://stream9.jlntv.cn/dhgb/playlist.m3u8
-#EXTINF:0, 测试27 | CN/chinese
+#EXTINF:0, 测试27 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="500" hls="1" homepage="https://www.fqxww.cn/"
 http://gctxyc.liveplay.myqcloud.com/gc/ztd_1/index.m3u8
-#EXTINF:0, 山西文艺广播 | CN/chinese
+#EXTINF:0, 山西文艺广播 countrycode="CN" country="China" language="chinese" tags="entertainment,music" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2016/0125/20160125094414474.jpg" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/20485/64k.mp3
-#EXTINF:0, 山西健康之声 | CN/chinese
+#EXTINF:0, 山西健康之声 countrycode="CN" country="China" language="chinese" tags="health" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2020/0404/20200404115850.jpeg" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/20470/64k.mp3?
-#EXTINF:0, 山西农村广播 | CN/chinese
+#EXTINF:0, 山西农村广播 countrycode="CN" country="China" language="chinese" tags="agriculture" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2018/0214/20180214113747.jpeg" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/1186/64k.mp3
-#EXTINF:0, 山西经济广播 | CN/chinese
+#EXTINF:0, 山西经济广播 countrycode="CN" country="China" language="chinese" tags="economics" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2020/0404/20200404115229.jpeg" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/20501/64k.mp3
-#EXTINF:0, 云南新闻广播 | CN/chinese
+#EXTINF:0, 云南新闻广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2020/0404/20200404114731.jpeg" homepage="http://www.ynradio.com/v2/"
 https://lhttp.qtfm.cn/live/1926/64k.mp3
-#EXTINF:0, 阜阳综合广播 | CN/chinese
+#EXTINF:0, 阜阳综合广播 countrycode="CN" country="China" language="chinese" tags="information" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/48/1710835317734_QroSGniJC.png" homepage="https://www.fytv.com.cn/"
 https://lhttp.qtfm.cn/live/1970/64k.mp3
-#EXTINF:0, 山西交通广播 | CN/chinese
+#EXTINF:0, 山西交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2018/1025/20181025115102.jpeg" homepage="https://www.sxrtv.com/"
 https://lhttp-hw.qtfm.cn/live/20007/64k.mp3
-#EXTINF:0, 咸阳音乐广播 | CN/chinese
+#EXTINF:0, 咸阳音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="2560" hls="1" favicon="http://5b0988e595225.cdn.sohucs.com/images/20180613/7c19011295464d24b8fc1caffa6a593e.jpeg" homepage="http://www.xybtv.com/"
 https://hplayer1.juyun.tv/camera/63973146.m3u8
-#EXTINF:0, 新野综合广播 FM89.8 | CN/chinese
+#EXTINF:0, 新野综合广播 FM89.8 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/48/1788335739186_o2v2GgTtW.png" homepage="http://xinye.01ny.cn/"
 https://lhttp-hw.qtfm.cn/live/20500242/64k.mp3
-#EXTINF:0, 嘉善新闻综合广播 | CN/chinese
+#EXTINF:0, 嘉善新闻综合广播 countrycode="CN" country="China" language="chinese" tags="entertainment,full service,full severice" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://imagev2.xmcdn.com/storages/74ce-audiofreehighqps/1F/40/GKwRIDoJjQ-GAABv8QKhzeUq.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" homepage="https://apps.apple.com/cn/app/in%E5%98%89%E5%96%84/id1598078513"
 https://p2hs.vzan.com/slowlive/389856315099073802/live.m3u8
-#EXTINF:0, 长江水上安全信息台·长江之声 | CN/chinese
+#EXTINF:0, 长江水上安全信息台·长江之声 countrycode="CN" country="China" language="chinese" tags="information" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2023/0831/20230831085934.jpeg" homepage="https://cjhy.mot.gov.cn/?key=%EF%BF%BD%CF%B1%EF%BF%BD%EF%BF%BD%EF%BF%BD"
 https://lhttp-hw.qtfm.cn/live/5021868/64k.mp3
-#EXTINF:0, 安阳综合新闻广播 | CN/chinese
+#EXTINF:0, 安阳综合新闻广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2021/0215/20210215102555.png" homepage="https://www.aynews.net.cn/"
 https://lhttp-hw.qtfm.cn/live/15318224/64k.mp3
-#EXTINF:0, 上虞广播-1 | CN/chinese
+#EXTINF:0, 上虞广播-1 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31be570624b9118367adab444dd?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="http://www.sybtv.com/sylive?cid=60401"
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:0, 菏泽音乐广播 | CN/chinese
+#EXTINF:0, 菏泽音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" bitrate="0" hls="1" homepage="https://www.hezegd.com/"
 http://live.hznet.tv:1935/live/live918/32k/tzwj_video.m3u8
-#EXTINF:0, 佛山电台FM92.4交通广播 | CN/cantonese,chinese
+#EXTINF:0, 佛山电台FM92.4交通广播 countrycode="CN" country="China" language="cantonese,chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://radio5.cn/file/2023/05/2023051008220764.jpg" homepage="https://www.fscmjt.com/"
 https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_42_audio.m3u8
-#EXTINF:0, 海南交通广播 | CN/chinese
+#EXTINF:0, 海南交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" bitrate="0" hls="0" homepage="http://www.hnntv.cn/"
 http://lhttp.qingting.fm/live/5022079/64k.mp3
-#EXTINF:0, 陕西青少广播 | CN/chinese
+#EXTINF:0, 陕西青少广播 countrycode="CN" country="China" language="chinese" tags="education,educational,music,oldies" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2020/0410/20200410094502.jpeg" homepage="http://m.snrtv.com/?from=www.snrtv.com"
 http://radio.snrtv.com/audio/kids/index.m3u8
-#EXTINF:0, 青岛新闻综合广播 | CN/Chinese
+#EXTINF:0, 青岛新闻综合广播 countrycode="CN" country="China" language="Chinese" tags="news, general" codec="UNKNOWN" bitrate="0" hls="1" favicon="http://pic.qtfm.cn/2021/0112/20210112095009.jpeg!200" homepage="http://guangdian.qtv.com.cn/"
 http://video10.qtv.com.cn/zhiboxwgb/manifest.m3u8
-#EXTINF:0, 891线上音乐台 高清 | CN/chinese
+#EXTINF:0, 891线上音乐台 高清 countrycode="CN" country="China" language="chinese" tags="internet radio,music" codec="AAC+" bitrate="2" hls="0" favicon="https://pic.qtfm.cn/2025/1001/20251001070637.png" homepage="https://www.fm891.net/"
 https://live.fm891.net/192k.aac
-#EXTINF:0, 金融青年电台 | CN/chinese
+#EXTINF:0, 金融青年电台 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2025/11/16/39877617f904e358ed704d060833f9d3.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1324&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3836/nglive_3836.m3u8
-#EXTINF:0, 津南之声 | CN/chinese
+#EXTINF:0, 津南之声 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="182" hls="1" favicon="https://pic.xfdown.com/uploads/2019-4/20194151041336252.png" homepage="http://www.xfdown.com/soft/60365.html"
 http://play.jinnantv.top/live/JNTV2.m3u8
-#EXTINF:0, 朝阳经济广播 AM648 | CN/chinese
+#EXTINF:0, 朝阳经济广播 AM648 countrycode="CN" country="China" language="chinese" tags="economics,full service" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/1126/2015112616135145.jpg" homepage="https://www.cygbdst.com/"
 https://lhttp.qtfm.cn/live/5021880/64k.mp3
-#EXTINF:0, Kiangsu Classical Music Radio | CN/chinese
+#EXTINF:0, Kiangsu Classical Music Radio countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.vojs.cn/"
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8
-#EXTINF:0, 鄂尔多斯汉语综合广播 | CN/chinese
+#EXTINF:0, 鄂尔多斯汉语综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" homepage="http://erdszs.org.cn/"
 https://live.nxw.org.cn/lsdream/oRu0aoe/1000/live.m3u8
-#EXTINF:0, 东盟电视台 | LA/chinese
+#EXTINF:0, 东盟电视台 countrycode="LA" country="The Lao Peoples Democratic Republic" language="chinese" tags="tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img1.wsimg.com/isteam/ip/b4b5610f-9197-46fd-b84b-9960a86df716/图片 1.gif/:/rs=w:406,h:380,cg:true,m/cr=w:406,h:380/qt=q:100/ll" homepage="https://tvasean.com/"
 https://stream.tvasean.com/live/test/hls.m3u8
-#EXTINF:0, 伊春第二套广播 | CN/chinese
+#EXTINF:0, 伊春第二套广播 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/b7fd5266d0160924ab1880027a4b22fae6cd7b899edc?x-bce-process=image/format,f_auto" homepage="https://www.dbw.cn/"
 https://liveplaysr.dbw.cn/lsdream/nktcdk0/2000/live.m3u8
-#EXTINF:0, 宁波音乐广播 | CN/chinese
+#EXTINF:0, 宁波音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2016/0919/20160919041852.jpeg" homepage="https://www.nbgdjt.com/"
 https://lhttp-hw.qtfm.cn/live/1142/64k.mp3
-#EXTINF:0, 新余综合广播 | CN/chinese
+#EXTINF:0, 新余综合广播 countrycode="CN" country="China" language="chinese" tags="entertainment,full service,information,news" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2019/0130/20190130101528481.jpg" homepage="https://xy.jxntv.cn/"
 https://lhttp-hw.qtfm.cn/live/20178/64k.mp3
-#EXTINF:0, 宿州综合广播 | CN/chinese
+#EXTINF:0, 宿州综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2015/0409/20150409103501988.jpg" homepage="http://www.ahsz.tv/"
 https://lhttp-hw.qtfm.cn/live/5022399/64k.mp3
-#EXTINF:0, 任丘综合广播 | CN/chinese
+#EXTINF:0, 任丘综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2024/0320/20240320095039.jpeg!200" homepage="https://zhuanti.hebnews.cn/2016/node_145151.htm"
 https://lhttp-hw.qtfm.cn/live/5022470/64k.mp3
-#EXTINF:0, 宁波交通广播 | CN/chinese
+#EXTINF:0, 宁波交通广播 countrycode="CN" country="China" language="chinese" tags="traffic information" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2026/0422/20260422021039.jpeg" homepage="https://www.nbgdjt.com/"
 https://lhttp-hw.qtfm.cn/live/1140/64k.mp3
-#EXTINF:0, 青岛FM105.8 | CN/chinese
+#EXTINF:0, 青岛FM105.8 countrycode="CN" country="China" language="chinese" tags="music" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.qtv.com.cn/"
 http://video10.qtv.com.cn/zhibo875/manifest.m3u8
-#EXTINF:0, 杭州交通经济广播 | CN/chinese
+#EXTINF:0, 杭州交通经济广播 countrycode="CN" country="China" language="chinese" tags="entertainment,lifestyle,music,talk show,traffic radio broadcast" codec="MP3" bitrate="0" hls="0" homepage="https://www.hoolo.tv/"
 https://lhttp.qtfm.cn/live/1133/64k.mp3
-#EXTINF:0, 东阳综合广播 | CN/chinese
+#EXTINF:0, 东阳综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" homepage="https://www.qingting.fm/radios/21181"
 https://lhttp.qtfm.cn/live/21181/64k.mp3
-#EXTINF:0, 邢台交通•音乐广播 | CN/chinese
+#EXTINF:0, 邢台交通•音乐广播 countrycode="CN" country="China" language="chinese" tags="public radio,traffic" codec="MP3" bitrate="0" hls="0" homepage="http://www.xttv.com.cn/"
 http://lhttp.qingting.fm/live/15318481/64k.mp3
-#EXTINF:0, 深圳龙岗频道 | CN/chinese
+#EXTINF:0, 深圳龙岗频道 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" homepage="http://www.szmg.com.cn/"
 http://lhttp.qingting.fm/live/20160/64k.mp3
-#EXTINF:0, 1766 網路廣播電台 - 音樂頻道-民俗風 Folk | TW/chinese
+#EXTINF:0, 1766 網路廣播電台 - 音樂頻道-民俗風 Folk countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="internet radio,music" codec="AAC" bitrate="0" hls="0" favicon="https://cdn.radoxo.com/images/taiwan/1766-folk.webp?v=1791194402" homepage="https://www.1766.today/interactive"
 https://n05-eu.rcs.revma.com/q2m07dc59duvv
-#EXTINF:0, Melody FM | MY/chinese
+#EXTINF:0, Melody FM countrycode="MY" country="Malaysia" language="chinese" tags="chinese,music,pop" codec="AAC" bitrate="22" hls="1" homepage="https://melody.my/"
 https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8
-#EXTINF:0, 安阳交通广播 | CN/chinese
+#EXTINF:0, 安阳交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2020/1118/20201118103623.png" homepage="https://www.aynews.net.cn/"
 https://lhttp-hw.qtfm.cn/live/2138/64k.mp3
-#EXTINF:0, 安阳音乐生活广播 | CN/chinese
+#EXTINF:0, 安阳音乐生活广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2023/0529/20230529103404.png" homepage="https://www.aynews.net.cn/"
 https://lhttp-hw.qtfm.cn/live/2123/64k.mp3
-#EXTINF:0, 江山市广播电视台广播节目 | CN/chinese
+#EXTINF:0, 江山市广播电视台广播节目 countrycode="CN" country="China" language="chinese" tags="104.7,104.7 fm" codec="UNKNOWN" bitrate="0" hls="1" homepage="https://shouyou.3dmgame.com/zt/100694_game/"
 http://play-sh.quklive.com/live/1621846880977914.m3u8
-#EXTINF:0, 红河综合广播 | CN/chinese
+#EXTINF:0, 红河综合广播 countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2011/1205/20111205010903385.jpg" homepage="https://www.hh.cn/"
 https://lhttp-hw.qtfm.cn/live/4033/64k.mp3
-#EXTINF:0, 内蒙古城乡生活广播（视频直播线路） | CN/chinese
+#EXTINF:0, 内蒙古城乡生活广播（视频直播线路） countrycode="CN" country="China" language="chinese" tags="lifestyle" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://cdn-bt.nmtv.cn/saas/image/2026-06/8f87a320-1a36-4ee5-a075-2be56feddf0a.png?sign=1783672339-2ptqpf2f-0-103e3cd96a570bd3ffb43fcd9171c3b6&imageMogr2/format/webp" homepage="https://www.nmtv.cn/index"
 http://play1-qk.nmtv.cn/live/1902718general.m3u8
-#EXTINF:0, 温州音乐之声 | CN/chinese
+#EXTINF:0, 温州音乐之声 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" homepage="http://www.wztv.cn/"
 https://lhttp.qtfm.cn/live/1149/64k.mp3
-#EXTINF:0, 云南音乐广播 | CN/chinese
+#EXTINF:0, 云南音乐广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" homepage="http://www.ynradio.com/v2/"
 https://lhttp.qtfm.cn/live/1929/64k.mp3
-#EXTINF:0, 荆州交通广播 | CN/chinese
+#EXTINF:0, 荆州交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" bitrate="0" hls="0" homepage="http://v.jznews.com.cn/"
 https://lhttp.qtfm.cn/live/1312/64k.mp3
-#EXTINF:0, 新乡交通广播 | CN/chinese
+#EXTINF:0, 新乡交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" bitrate="0" hls="0" favicon="https://lhttp.qtfm.cn/favicon.ico" homepage="http://www.tv373.com/"
 https://lhttp.qtfm.cn/live/1229/64k.mp3
-#EXTINF:0, 兵团之声 | CN/chinese
+#EXTINF:0, 兵团之声 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="https://pic.btzx.com.cn/photoAlbum/page/performance/img/2023/7/11/1689043197147_169.png" homepage="https://www.btzx.com.cn/"
 https://lhttp.qtfm.cn/live/5022410/64k.mp3
-#EXTINF:0, 高阳人民广播电台 | CN/chinese
+#EXTINF:0, 高阳人民广播电台 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="https://lhttp.qingting.fm/favicon.ico" homepage="http://www.gaoyang.gov.cn/gao.asp"
 http://lhttp.qingting.fm/live/5021555/64k.mp3
-#EXTINF:0, 陕西交通广播 | CN/chinese
+#EXTINF:0, 陕西交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2018/0201/20180201120816.png" homepage="http://m.snrtv.com/"
 http://radio.snrtv.com/audio/traffic/index.m3u8
-#EXTINF:0, 甘肃移动电视 | CN/chinese
+#EXTINF:0, 甘肃移动电视 countrycode="CN" country="China" language="chinese" tags="tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://jiangsu-10.zos.ctyun.cn/gansu/JkJhceTS%E5%8F%B0%E6%A0%87logo%201.png" homepage="https://www.gstv.com.cn/"
 https://live.gstv.com.cn/live/j6od116.m3u8
-#EXTINF:0, MY FM | MY/chinese
+#EXTINF:0, MY FM countrycode="MY" country="Malaysia" language="chinese" tags="chinese,music,pop" codec="AAC" bitrate="22" hls="1" homepage="https://my.com.my/"
 https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8
-#EXTINF:0, Yunho TV | CN/Chinese
+#EXTINF:0, Yunho TV countrycode="CN" country="China" language="Chinese" codec="UNKNOWN" bitrate="0" hls="1" homepage="http://www.yunhe.gov.cn/"
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
-#EXTINF:0, 张家口综艺广播 | CN/chinese
+#EXTINF:0, 张家口综艺广播 countrycode="CN" country="China" language="chinese" tags="culture,entertainment" codec="MP3" bitrate="0" hls="0" favicon="http://m.zjknews.com/favicon.ico" homepage="http://m.zjknews.com/"
 https://lhttp.qtfm.cn/live/5021910/64k.mp3
-#EXTINF:0, AFO Radio Chinese | MY/chinese
+#EXTINF:0, AFO Radio Chinese countrycode="MY" country="Malaysia" language="chinese" codec="AAC" bitrate="0" hls="0" favicon="https://manyfm.com/images/i125300.png" homepage="https://aforadio.my/"
 https://stream.rcs.revma.com/7x3gv2y4bshvv
-#EXTINF:0, 奎屯综合广播 | CN/chinese
+#EXTINF:0, 奎屯综合广播 countrycode="CN" country="China" language="chinese" tags="music,news" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/48/1638178888016_H4yQSkpzP.jpeg" homepage="https://www.qingting.fm/radios/20500121"
 https://lhttp.qtfm.cn/live/20500121/64k.mp3
-#EXTINF:0, 宜昌新闻综合广播 | CN/chinese
+#EXTINF:0, 宜昌新闻综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2018/0318/20180318102659.jpeg" homepage="http://www.3xgd.com/"
 https://lhttp.qingting.fm/live/20565/64k.mp3
-#EXTINF:0, 风声电台 | CN/chinese
+#EXTINF:0, 风声电台 countrycode="CN" country="China" language="chinese" tags="relax" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://upload-qn.ajmide.com/image/2023/08/25/453180a8ecc0ab45acb642e2f3275c7a.jpg@350w_1l" homepage="https://m.ajmide.com/m/hotradio?id=1356&ajmdShareChannel=8"
 https://rscdn.ajmide.com/r_3164/nglive_3164.m3u8
-#EXTINF:0, 义乌新闻 | CN/chinese
+#EXTINF:0, 义乌新闻 countrycode="CN" country="China" language="chinese" tags="106.2" codec="MP3" bitrate="0" hls="0" homepage="http://www.ywcity.cn/#/homepage"
 https://lhttp.qtfm.cn/live/20537/64k.mp3
-#EXTINF:0, 杭州市广播电视台西湖之声 | CN/chinese
+#EXTINF:0, 杭州市广播电视台西湖之声 countrycode="CN" country="China" language="chinese" tags="entertainment" codec="MP3" bitrate="0" hls="0" homepage="https://www.hoolo.tv/"
 https://lhttp.qtfm.cn/live/1163/64k.mp3
-#EXTINF:0, 台州综合广播 | CN/chinese
+#EXTINF:0, 台州综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" homepage="http://www.576tv.com/"
 https://lhttp.qingting.fm/live/1145/64k.mp3
-#EXTINF:0, BIGCOWFM大牛网络电台 | 马来西亚中文网络电台 | MY/chinese
+#EXTINF:0, BIGCOWFM大牛网络电台 | 马来西亚中文网络电台 countrycode="MY" country="Malaysia" language="chinese" tags="ai music,entertainment,lifestyle,music,talk" codec="MP3" bitrate="0" hls="0" favicon="http://live.bigcowfm.com/uploads/1/3/8/0/138088062/bigcowfm-2024logo.png" homepage="http://live.bigcowfm.com/index.html"
 https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3
-#EXTINF:0, AsiaFM郫都区综合广播 | CN/chinese
+#EXTINF:0, AsiaFM郫都区综合广播 countrycode="CN" country="China" language="chinese" tags="96.5,96.5 fm,music,pop,亚洲音乐96.5" codec="MP3" bitrate="0" hls="0" homepage="http://www.asiafm.cn/"
 https://lhttp.qingting.fm/live/4581/64k.mp3?
-#EXTINF:0, 甘肃农村广播 | CN/chinese
+#EXTINF:0, 甘肃农村广播 countrycode="CN" country="China" language="chinese" tags="agriculture" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://jiangsu-10.zos.ctyun.cn/gansu/hQP9aqJpFrame%20427319548.png" homepage="https://www.gstv.com.cn/"
 https://live.gstv.com.cn/live/lpe9j17.m3u8
-#EXTINF:0, 甘肃交通广播 | CN/chinese
+#EXTINF:0, 甘肃交通广播 countrycode="CN" country="China" language="chinese" tags="traffic radio broadcast" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://jiangsu-10.zos.ctyun.cn/gansu/rBploJrGFrame%20427319549.png" homepage="https://www.gstv.com.cn/"
 https://live.gstv.com.cn/live/jvd00wc.m3u8
-#EXTINF:0, 晋江电视台 | CN/chinese,hokkien
+#EXTINF:0, 晋江电视台 countrycode="CN" country="China" language="chinese,hokkien" tags="television,tv" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://web.archive.org/web/20170606212629im_/http://www.jinjiang.tv/t/icon/201609/20160908140648VDtC.png" homepage="https://www.ijjnews.com/"
 https://live.ijjnews.com/jjtv/sd/live.m3u8
-#EXTINF:0, .听梦想FM（原态度电台）24小时音乐不打烊 | CN/chinese,english
+#EXTINF:0, .听梦想FM（原态度电台）24小时音乐不打烊 countrycode="CN" country="China" language="chinese,english" tags="internet radio,music,podcast" codec="MP3" bitrate="0" hls="0" favicon="https://imx.fm/wp-content/uploads/2025/09/logo.png" homepage="http://imx.fm/"
 https://lhttp-hw.qtfm.cn/live/4917/64k.mp3
-#EXTINF:0, Yurao News TV | CN/chinese
+#EXTINF:0, Yurao News TV countrycode="CN" country="China" language="chinese" tags="chekiang,hls video" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.yysee.net/"
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:0, Wukin Life TV | CN/chinese
+#EXTINF:0, Wukin Life TV countrycode="CN" country="China" language="chinese" tags="hls video,kiangsu" codec="UNKNOWN" stream_type="hls" bitrate="0" hls="1" homepage="http://www.wjyanghu.com/"
 http://live.wjyanghu.com/live/CH2.m3u8
-#EXTINF:0, Taiwan Plus | TW/Chinese, English
+#EXTINF:0, Taiwan Plus countrycode="TW" country="Taiwan, Province of China" language="Chinese, English" tags="english,international,tv" codec="AAC,H.264" stream_type="hls" bitrate="4292" hls="1" favicon="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/17/8d/7c178dc3-1dcc-48ab-6949-044cfdee5fdb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/492x0w.webp" homepage="https://apps.apple.com/fm/app/taiwanplus/id1561888712"
 https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
-#EXTINF:0, Voice of Korea | KP/arabic,chinese,english,espaňol,german,japanese,korean,russian,spanish
+#EXTINF:0, Voice of Korea countrycode="KP" country="North Korea" language="arabic,chinese,english,espaňol,german,japanese,korean,russian,spanish" tags="music,news" codec="AAC" stream_type="hls" bitrate="195" hls="1" favicon="https://vok.rep.kp/resources/img/logo_k.png" homepage="https://vok.rep.kp/"
 https://radio.intchoson.com/vok/index.m3u8
-#EXTINF:0, 承德旅游生活广播 | CN/chinese
+#EXTINF:0, 承德旅游生活广播 countrycode="CN" country="China" language="chinese" tags="music,pop" codec="MP3" bitrate="0" hls="0" homepage="https://www.chengdetv.com/"
 https://lhttp.qtfm.cn/live/15318158/64k.mp3
-#EXTINF:0, 桂林旅游音乐广播 | CN/chinese
+#EXTINF:0, 桂林旅游音乐广播 countrycode="CN" country="China" language="chinese" tags="lifestyle,music" codec="MP3" bitrate="0" hls="0" favicon="http://www.gltvs.com/images/台标.jpg" homepage="https://www.gltvs.com/"
 https://lhttp-hw.qtfm.cn/live/1760/64k.mp3
-#EXTINF:0, 安溪FM946茶频率 | CN/chinese
+#EXTINF:0, 安溪FM946茶频率 countrycode="CN" country="China" language="chinese" tags="music,oldies" codec="MP3" bitrate="0" hls="0" favicon="https://so1.360tres.com/t01134500b86ba400ab.jpg" homepage="http://www.anxinews.com/"
 https://lhttp.qtfm.cn/live/5022135/64k.mp3
-#EXTINF:0, 江西故事广播 | CN/chinese
+#EXTINF:0, 江西故事广播 countrycode="CN" country="China" language="chinese" tags="electronic,hits,music,pop,潮台969" codec="MP3" bitrate="0" hls="0" homepage="https://www.jxntv.cn/"
 https://lhttp.qtfm.cn/live/20500092/64k.mp3
-#EXTINF:0, 南宁故事广播 | CN/chinese
+#EXTINF:0, 南宁故事广播 countrycode="CN" country="China" language="chinese" tags="culture,entertainment,music" codec="UNKNOWN" bitrate="2560" hls="1" favicon="https://www.mlzhongguo.com/uploads/image/08/15669638846523.png" homepage="http://www.nntv.cn/"
 https://hls.nntv.cn/nnradio/895_24.m3u8
-#EXTINF:0, 长春少儿与老年生活广播 | CN/chinese
+#EXTINF:0, 长春少儿与老年生活广播 countrycode="CN" country="China" language="chinese" tags="lifestyle,music" codec="MP3" bitrate="0" hls="0" homepage="http://www.chinactv.com/"
 https://lhttp.qtfm.cn/live/4984/64k.mp3
-#EXTINF:0, 云南交通之声 | CN/chinese
+#EXTINF:0, 云南交通之声 countrycode="CN" country="China" language="chinese" tags="traffic information" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/0302/20150302154215601.png" homepage="https://www.yntv.cn/ygw.html"
 https://lhttp-hw.qtfm.cn/live/1928/64k.mp3
-#EXTINF:0, 伊春第一套广播 | CN/chinese
+#EXTINF:0, 伊春第一套广播 countrycode="CN" country="China" language="chinese" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/b7fd5266d0160924ab1880027a4b22fae6cd7b899edc?x-bce-process=image/format,f_auto" homepage="https://www.dbw.cn/"
 https://liveplaysr.dbw.cn/lsdream/lYKK5cb/2000/live.m3u8
-#EXTINF:0, 南京溧水综合广播YO!FM 92.3 | CN/chinese
+#EXTINF:0, 南京溧水综合广播YO!FM 92.3 countrycode="CN" country="China" language="chinese" tags="music,pop" codec="UNKNOWN" stream_type="hls" bitrate="10000" hls="1" favicon="https://image.cm.jstv.com/images/2024/9/5/2024951725522063507_773_s.png" homepage="http://www.njls.gov.cn/jrs/syw/index_15.html"
 http://lishui-tv-hls.cm.jstv.com/lishui-tv/lsrmgbdt.m3u8
-#EXTINF:0, Haikow Music Radio | CN/chinese
+#EXTINF:0, Haikow Music Radio countrycode="CN" country="China" language="chinese" codec="MP3" bitrate="0" hls="0" homepage="http://www.hkbtv.cn/"
 http://lhttp.qingting.fm/live/20010/64k.mp3
-#EXTINF:0, TAIWAN LOUNGE RADIO | TW/chinese
+#EXTINF:0, TAIWAN LOUNGE RADIO countrycode="TW" country="Taiwan, Province of China" language="chinese" tags="music" codec="MP3" bitrate="192" hls="0" favicon="https://azuracast.conceptradio.fr/favicon.ico" homepage="http://www.taiwan-lounge.com/"
 https://azuracast.conceptradio.fr/radio/8030/stream.mp3
-#EXTINF:0, 新乡综合广播 | CN/chinese
+#EXTINF:0, 新乡综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="https://lhttp.qtfm.cn/favicon.ico" homepage="http://www.tv373.com/"
 https://lhttp.qtfm.cn/live/1228/64k.mp3
-#EXTINF:0, 恩施综合广播 | CN/chinese
+#EXTINF:0, 恩施综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2020/0703/20200703061323.jpeg" homepage="https://estv.com.cn/"
 https://lhttp.qingting.fm/live/5022718/64k.mp3
-#EXTINF:0, 北部湾之声 | CN/chinese
+#EXTINF:0, 北部湾之声 countrycode="CN" country="China" language="chinese" tags="international" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://stream.bbrtv.com/favicon.ico" homepage="https://stream.bbrtv.com/?channelId=27"
 https://stream.bbrtv.com:10443/hls/_6ax4Y1MR/_6ax4Y1MR_live.m3u8
-#EXTINF:0, 恩施交通音乐广播 | CN/chinese
+#EXTINF:0, 恩施交通音乐广播 countrycode="CN" country="China" language="chinese" tags="easy listening,enjoy,music,pop" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2015/1122/20151122230110526.png" homepage="https://www.estv.com.cn/"
 https://lhttp.qtfm.cn/live/5022719/64k.mp3
-#EXTINF:0, 安徽交通广播 高清 | CN/chinese
+#EXTINF:0, 安徽交通广播 高清 countrycode="CN" country="China" language="chinese" tags="traffic information" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2020/0311/20200311053004.png" homepage="https://www.ahtv.cn/"
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174830326162340&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
-#EXTINF:0, 鹤壁综合广播 | CN/chinese
+#EXTINF:0, 鹤壁综合广播 countrycode="CN" country="China" language="chinese" tags="public radio" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qtfm.cn/2018/0510/20180510050806.jpeg!200" homepage="http://hebitv.net/news/topic/"
 https://lhttp.qtfm.cn/live/5022055/64k.mp3
-#EXTINF:0, 塔城汉语综合广播 | CN/chinese
+#EXTINF:0, 塔城汉语综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/198/1576826506358_0tWMi8ZoN.png" homepage="https://www.tcxw.cc/"
 https://lhttp.qtfm.cn/live/20500031/64k.mp3
-#EXTINF:0, 朝阳交通广播 | CN/chinese
+#EXTINF:0, 朝阳交通广播 countrycode="CN" country="China" language="chinese" tags="103.1,103.1 fm,88.6,88.6 fm,92.1,92.1 fm,96.6,public service,radio reading service,traffic radio broadcast" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2020/0325/20200325015646.jpeg" homepage="https://www.cygbdst.com/"
 https://lhttp.qtfm.cn/live/20719/64k.mp3
-#EXTINF:0, 淮北交通广播 | CN/chinese
+#EXTINF:0, 淮北交通广播 countrycode="CN" country="China" language="chinese" tags="traffic" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2018/0427/20180427032448.jpeg" homepage="http://www.hbnews.net/"
 https://lhttp-hw.qtfm.cn/live/20211647/64k.mp3
-#EXTINF:0, 托峰明珠交通音乐·温宿人民广播电台 | CN/chinese
+#EXTINF:0, 托峰明珠交通音乐·温宿人民广播电台 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="https://www.wszf.gov.cn/favicon.ico" homepage="https://www.wszf.gov.cn/"
 https://lhttp.qingting.fm/live/20207780/64k.mp3
-#EXTINF:0, 荆门综合广播 | CN/chinese
+#EXTINF:0, 荆门综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="MP3" bitrate="0" hls="0" favicon="https://bkimg.cdn.bcebos.com/pic/377adab44aed2e738bd4fc272f53b68b87d6277f4c27?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" homepage="http://www.jmtv.com.cn/"
 https://lhttp-hw.qtfm.cn/live/20211577/64k.mp3
-#EXTINF:0, 长沙县综合广播 | CN/chinese
+#EXTINF:0, 长沙县综合广播 countrycode="CN" country="China" language="chinese" tags="5g智慧电台,children,educational,music" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2021/0602/20210602055905.jpeg" homepage="https://www.csxrmt.com/"
 https://lhttp.qtfm.cn/live/4930/64k.mp3
-#EXTINF:0, 贵州综合广播 | CN/chinese
+#EXTINF:0, 贵州综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07ee25d41721bd7912396dd278e?x-bce-process=image/format,f_auto" homepage="https://www.gzstv.com/"
 http://satellitepull.cnr.cn/live/wx32gzwxwzhgb/playlist.m3u8?wsSession=d8b4488aebb72eb396f72a83-174701403997765&wsIPSercert=5bb043949891952939522be8c9bd5410
-#EXTINF:0, 桃江电台 | CN/chinese
+#EXTINF:0, 桃江电台 countrycode="CN" country="China" language="chinese" tags="entertainment" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/198/1606786293040_YuKtUNYKb.png" homepage="https://www.taojiangnews.com/"
 https://lhttp.qtfm.cn/live/20500086/64k.mp3
-#EXTINF:0, 淮安交通文艺 | CN/chinese
+#EXTINF:0, 淮安交通文艺 countrycode="CN" country="China" language="chinese" tags="culture" codec="MP3" bitrate="0" hls="0" homepage="http://www.habctv.com/"
 https://lhttp.qtfm.cn/live/4586/64k.mp3
-#EXTINF:0, 安徽综合广播 高清 | CN/chinese
+#EXTINF:0, 安徽综合广播 高清 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://pic.qtfm.cn/2023/0209/20230209105349.jpeg" homepage="https://www.ahtv.cn/"
 http://satellitepull.cnr.cn/live/wxahxxgb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174830198864311&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
-#EXTINF:0, 新安县乐享1007 | CN/chinese
+#EXTINF:0, 新安县乐享1007 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/sso/48/1648800164964_D1iMs0_Ff.png" homepage="https://weibo.com/u/1859158462?is_all=1&sudaref=m.baidu.com"
 https://lhttp.qtfm.cn/live/20500141/64k.mp3
-#EXTINF:0, 娄底综合广播 | CN/chinese
+#EXTINF:0, 娄底综合广播 countrycode="CN" country="China" language="chinese" tags="107.2,98.0" codec="MP3" bitrate="0" hls="0" favicon="https://pic.qtfm.cn/2015/1023/2015102321234631.png" homepage="http://www.ldnews.cn/"
 https://lhttp.qtfm.cn/live/21213/64k.mp3
-#EXTINF:0, 仙桃综合广播 | CN/chinese
+#EXTINF:0, 仙桃综合广播 countrycode="CN" country="China" language="chinese" tags="5g智慧电台,full service" codec="MP3" bitrate="0" hls="0" favicon="http://pic.qingting.fm/2017/1018/20171018100108.jpeg" homepage="http://www.cnxiantao.com/?f=pad"
 https://lhttp-hw.qtfm.cn/live/20211562/64k.mp3
-#EXTINF:0, 崇阳之声应急广播 FM89.9 | CN/Chinese
+#EXTINF:0, 崇阳之声应急广播 FM89.9 countrycode="CN" country="China" language="Chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://bkimg.cdn.bcebos.com/pic/1b4c510fd9f9d72a6059ddf0ea7c3f34349b023b0d9d?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" homepage="https://cyxw.cn/"
 http://61.184.176.248:10500/live/cydt.m3u8
-#EXTINF:0, 安徽老年广播 | CN/chinese
+#EXTINF:0, 安徽老年广播 countrycode="CN" country="China" language="chinese" tags="107.4,old age" codec="UNKNOWN" bitrate="0" hls="1" homepage="https://www.ahrtv.cn/"
 http://satellitepull.cnr.cn/live/wxahxspsgb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174830349218686&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
-#EXTINF:0, 新疆文化旅游广播 | CN/chinese
+#EXTINF:0, 新疆文化旅游广播 countrycode="CN" country="China" language="chinese" tags="culture" codec="MP3" bitrate="0" hls="0" homepage="http://www.xjtvs.com.cn/"
 https://lhttp.qtfm.cn/live/1909/64k.mp3
-#EXTINF:0, 塔城市综合广播 | CN/chinese
+#EXTINF:0, 塔城市综合广播 countrycode="CN" country="China" language="chinese" tags="music" codec="MP3" bitrate="0" hls="0" homepage="http://www.tcxw.cc/"
 https://lhttp.qtfm.cn/live/20500145/64k.mp3
-#EXTINF:0, 吉木萨尔综合广播 | CN/chinese
+#EXTINF:0, 吉木萨尔综合广播 countrycode="CN" country="China" language="chinese" tags="full service" codec="UNKNOWN" bitrate="0" hls="1" favicon="https://img.itmop.com/upload/2021-6/2021611151085379.png" homepage="https://m.itmop.com/downinfo/454325.html#:~:text=%E5%90%89%E6%9C%A8%E8%90%A8%E5%B0%94%E5%A5%BD%E5%9C%B0%E6%96%B9%E4%BD%9C%E4%B8%BA%E5%90%89%E6%9C%A8%E8%90%A8%E5%B0%94%E5%8E%BF%E8%9E%8D%E5%AA%92%E4%BD%93%E4%B8%AD%E5%BF%83%E4%B8%BB%E5%8A%9E%E7%9A%84%E2%80%9C%E6%96%B0%E9%97%BB%2B%E6%94%BF%E5%8A%A1%2B%E6%9C%8D%E5%8A%A1%E2%80%9D%E7%9A%84%E7%BB%BC%E5%90%88APP%EF%BC%8C%E6%98%AF%E6%9D%83%E5%A8%81%E7%9A%84%E8%88%86%E8%AE%BA%E5%AE%A3%E4%BC%A0%E4%B8%BB%E9%98%B5%E5%9C%B0%E3%80%82%20%E5%BC%80%E8%AE%BE%E4%BA%86%E6%96%B0%E9%97%BB%E3%80%81%E9%AD%85%E5%8A%9B%E6%96%B0%E5%8C%97%E5%BA%AD%E7%AD%89%E6%A0%8F%E7%9B%AE%EF%BC%8C%E7%BB%BC%E5%90%88%E4%BA%86%E5%8E%BF%E5%9F%9F%E5%86%85%E7%BD%91%E7%AB%99%E3%80%81%20%E5%BE%AE%E4%BF%A1,%E3%80%81%E5%BE%AE%E5%8D%9A%E7%AD%89%E8%87%AA%E5%AA%92%E4%BD%93%E5%92%8C%E9%83%A8%E9%97%A8%E3%80%81%E7%A4%BE%E5%8C%BA%E3%80%81%20%E6%94%BF%E5%8A%A1%E6%9C%8D%E5%8A%A1%20%E8%B5%84%E6%BA%90%E3%80%82%20%E7%94%A8%E6%88%B7%E9%80%9A%E8%BF%87%E5%AE%A2%E6%88%B7%E7%AB%AF%EF%BC%8C%E5%8F%AF%E7%AC%AC%E4%B8%80%E6%97%B6%E9%97%B4%E4%BA%86%E8%A7%A3%E6%9C%AC%E5%9C%B0%E6%94%BF%E6%B2%BB%E3%80%81%E7%BB%8F%E6%B5%8E%E3%80%81%E6%B0%91%E7%94%9F%E7%AD%89%E6%96%B9%E9%9D%A2%E7%9A%84%E8%B5%84%E8%AE%AF%EF%BC%8C%E5%90%8C%E6%97%B6%E6%8F%90%E4%BE%9B%E5%90%84%E7%A7%8D%E4%BE%BF%E6%B0%91%E6%9C%8D%E5%8A%A1%EF%BC%8C%E8%BF%98%E5%8F%AF%E4%BB%A5%E5%8F%82%E4%B8%8E%E5%AE%9E%E6%97%B6%E4%BA%92%E5%8A%A8%EF%BC%8C%E5%AE%9E%E7%8E%B0%E2%80%9C%E4%B8%80%E7%AB%AF%E5%9C%A8%E6%89%8B%EF%BC%8C%E5%B0%BD%E4%BA%AB%E6%99%BA%E6%85%A7%E2%80%9D%E3%80%82"
 http://218.31.201.189:9000/api/material/local/mnt/yinping1/prog_index.m3u8
-#EXTINF:0, 内江综合广播 | CN/chinese
+#EXTINF:0, 内江综合广播 countrycode="CN" country="China" language="chinese" tags="news" codec="UNKNOWN" bitrate="0" hls="1" homepage="https://www.scnj.tv/"
 https://www.scnj.tv/hls_njtv/live/zhgb.m3u8
-#EXTINF:0, 测试17 | CN/Chinese
+#EXTINF:0, 测试17 countrycode="CN" country="China" language="Chinese" codec="UNKNOWN" bitrate="0" hls="1" homepage="https://www.fqxww.cn/"
 http://cdn71.liveonlineservices.com/hls/stv.m3u8

@@ -13,6 +13,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 80.3,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -26,6 +29,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 80,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -39,6 +45,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 79,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -51,6 +60,9 @@
       "tags": "eclectic,california,free",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 78.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -64,6 +76,9 @@
       "stream_type": "generic",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -76,6 +91,9 @@
       "tags": "california,alternative,eclectic,mellow,free,internet,non-commercial",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -88,6 +106,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -101,6 +122,9 @@
       "stream_type": "generic",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -114,6 +138,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -126,6 +153,9 @@
       "tags": "california,eclectic,world music,free,internet,non-commercial",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -139,6 +169,9 @@
       "stream_type": "hls",
       "codec": "AAC",
       "bitrate": 252,
+      "hls": 1,
+      "quality_score": 77.3,
+      "audio_ok": true,
       "favicon": "https://www.radio.de/images/broadcasts/db/5c/35809/1/c175.png",
       "homepage": "https://www.abc.net.au/classic"
     },
@@ -151,6 +184,9 @@
       "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77.3,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -163,6 +199,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://www.radioparadise.com/apple-touch-icon.png",
       "homepage": "https://www.radioparadise.com/"
     },
@@ -176,6 +215,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 76.9,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -189,6 +231,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 128,
+      "hls": 0,
+      "quality_score": 76.3,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -201,6 +246,9 @@
       "tags": "music,talk",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 76.1,
+      "audio_ok": true,
       "favicon": "https://radio-libertaire.org/images/bandRL.jpg",
       "homepage": "https://radio-libertaire.org/"
     },
@@ -214,6 +262,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 76,
+      "audio_ok": true,
       "favicon": "https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png",
       "homepage": "https://ambientmodern.com/"
     },
@@ -227,6 +278,9 @@
       "stream_type": "hls",
       "codec": "AAC",
       "bitrate": 322,
+      "hls": 1,
+      "quality_score": 76,
+      "audio_ok": true,
       "favicon": "http://www.radio.gov.taipei/images/favicon.ico",
       "homepage": "http://www.radio.gov.taipei/"
     },
@@ -239,6 +293,9 @@
       "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 76,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/home"
     },
@@ -252,6 +309,9 @@
       "stream_type": "aac_direct",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.9,
+      "audio_ok": true,
       "favicon": "https://www.fip.fr/dist/favicons/logo-120.png",
       "homepage": "https://www.fip.fr/jazz/webradio"
     },
@@ -264,6 +324,9 @@
       "tags": "internet,radio",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://reachonair.com/images/apple-touch-icon.png",
       "homepage": "https://reachonair.com/"
     },
@@ -277,6 +340,9 @@
       "stream_type": "aac_direct",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://cdn.radiofrance.fr/s3/cruiser-production/2017/06/d135f74f-6c96-4b6f-90ac-2d3b6ca96b53/200x200_fmwebradiosnormalcontemp.jpg",
       "homepage": "https://www.francemusique.fr/webradio-la-contemporaine"
     },
@@ -289,6 +355,9 @@
       "tags": "sprechen,tale,talk",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://charlie.nu/",
       "homepage": "https://charlie.nu/"
     },
@@ -302,6 +371,9 @@
       "stream_type": "aac_direct",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://www.fip.fr/dist/favicons/logo-120.png",
       "homepage": "https://www.fip.fr/reggae/webradio"
     },
@@ -314,6 +386,9 @@
       "tags": "arabic,community radio,danish,talk",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://nmradio.dk/wp-content/uploads/2023/07/afspiller-bg.jpg",
       "homepage": "https://nmradio.dk/"
     },
@@ -327,6 +402,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://resources.live24.gr/resources/images/stations/fb499e9f-26da-449e-8d80-ec27a0b6a7f3.jpg",
       "homepage": "https://lepantortv.gr/"
     },
@@ -339,6 +417,9 @@
       "stream_type": "mp3_direct",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://www.canalsur.es/css/cssimg/favicon.ico",
       "homepage": "https://www.canalsur.es/radio_directo-2014.html?directo=player_csr"
     },
@@ -351,6 +432,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://img.rtvslo.si/_static/novi/bootstrap/public/themes/rasi/icons/apple-touch-icon.png",
       "homepage": "http://radiosi.eu/"
     },
@@ -363,6 +447,9 @@
       "tags": "country,eclectic,hits,jazz,pop,talk,top 40",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://i.ibb.co/qYxrFMyM/logo.png",
       "homepage": "https://radio.sydney/"
     },
@@ -376,6 +463,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://img.rtvslo.si/_static/r180/rakp/icons/favicon-194x194.png",
       "homepage": "http://www.rtvslo.si/radiokoper"
     }

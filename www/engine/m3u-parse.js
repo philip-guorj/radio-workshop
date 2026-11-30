@@ -20,8 +20,11 @@
 
   var URL_KEYS = ['url', 'url_resolved', 'stream', 'address', 'location', 'streamurl'];
   var NAME_KEYS = ['name', 'title', 'stationname', 'station'];
-  var META_KEYS = ['country', 'countrycode', 'language', 'tags', 'favoritecode',
-                   'stream_type', 'codec', 'bitrate', 'hls', 'favicon', 'homepage'];
+  // 同构字段集（对齐 radiobreeze.stations 核心列）；M3U 扩展属性 / JSON / CSV 统一透传这些
+  var META_KEYS = ['country', 'countrycode', 'state', 'language', 'languagecodes',
+                   'content_type', 'tags', 'favoritecode', 'stream_type', 'codec',
+                   'bitrate', 'hls', 'delay_ms', 'quality_score', 'audio_ok',
+                   'timezone', 'favicon', 'homepage'];
 
   // 单条对象 → {name, url, ...非空元数据}；缺有效 URL 返回 null
   function normalizeEntry(raw) {
@@ -49,28 +52,43 @@
     return out;
   }
 
-  // 解析 M3U/M3U8 文本 → [{name, url}]
+  // 解析 #EXTINF 逗号后内容 → {name, ...扩展属性}（M3U 扩展属性：key="value"）
+  function parseExtInf(rest) {
+    var e = {};
+    var reAttr = /([A-Za-z0-9_]+)\s*=\s*"([^"]*)"/g;
+    var m;
+    while ((m = reAttr.exec(rest)) !== null) e[m[1].toLowerCase()] = m[2];
+    // 台名：去掉所有 k="v" 扩展属性段后取前段（保留逗号/竖杠等原样 name）
+    var namePart = String(rest || '').replace(reAttr, ' ').replace(/\s+/g, ' ').trim();
+    e.name = namePart;
+    return e;
+  }
+
+  // 解析 M3U/M3U8 文本 → [{name, url, ...元数据}]
   function parseM3U(text) {
     var lines = String(text || '').split(/\r?\n/);
     var out = [];
-    var pendingName = null;
+    var pending = null; // {name, ...扩展属性}
     for (var i = 0; i < lines.length; i++) {
       var line = lines[i].trim();
       if (!line) continue;
       if (line.charAt(0) === '#') {
-        if (/^#EXTM3U/i.test(line)) { pendingName = null; continue; }
+        if (/^#EXTM3U/i.test(line)) { pending = null; continue; }
         if (/^#EXTINF:/i.test(line)) {
           var m = line.match(/^#EXTINF:\s*(-?\d+(?:\.\d+)?)?\s*,(.*)$/i);
-          if (m) pendingName = (m[2] || '').trim();
+          if (m) pending = parseExtInf(m[2] || '');
           continue;
         }
         continue; // 其它 # 标签忽略
       }
       var url = line.replace(/^#\s*/, '').trim();
       if (/^https?:\/\//i.test(url)) {
-        out.push({ name: pendingName || url.split('/').pop() || '未命名', url: url });
+        var e = { url: url };
+        if (pending) { for (var k in pending) { if (Object.prototype.hasOwnProperty.call(pending, k)) e[k] = pending[k]; } }
+        e.name = e.name || url.split('/').pop() || '未命名';
+        out.push(e);
       }
-      pendingName = null;
+      pending = null;
     }
     return out;
   }

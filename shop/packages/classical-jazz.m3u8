@@ -1,73 +1,73 @@
 #EXTM3U
 # 古典 · 爵士包
 # 电台工坊类型包 · 台目来自电台自身公开端点（非托管）
-#EXTINF:0, Radio Paradise Rock Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise Rock Mix 320k AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="AAC" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/rock-320
-#EXTINF:0, Radio Paradise World/Etc Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise World/Etc Mix 320k AAC countrycode="US" country="United States" language="english" tags="california,eclectic,world music,free,internet,non-commercial" codec="AAC" stream_type="generic" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 https://stream.radioparadise.com/world-etc-320
-#EXTINF:0, Radio Paradise Mellow Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise Mellow Mix 320k AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,mellow,free,internet,non-commercial" codec="AAC" stream_type="generic" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/mellow-320
-#EXTINF:0, Radio Paradise Eclectic Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise Eclectic Mix 320k AAC countrycode="US" country="United States" language="english" tags="eclectic,california,free" codec="AAC" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/eclectic-320
-#EXTINF:0, Radio Paradise Main Mix FLAC | US/american english,english
+#EXTINF:0, Radio Paradise Main Mix FLAC countrycode="US" country="United States" language="american english,english" tags="california,eclectic,free,internet,non-commercial,paradise,radio" codec="OGG" stream_type="generic" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 https://stream.radioparadise.com/flac
-#EXTINF:0, Radio Paradise Mellow Mix FLAC+meta | US/english
+#EXTINF:0, Radio Paradise Mellow Mix FLAC+meta countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,mellow,free,internet,non-commercial" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/mellow-flacm
-#EXTINF:0, Radio Paradise Rock Mix FLAC+meta | US/english
+#EXTINF:0, Radio Paradise Rock Mix FLAC+meta countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/rock-flacm
-#EXTINF:0, Radio Paradise Rock Mix FLAC | US/american english,english
+#EXTINF:0, Radio Paradise Rock Mix FLAC countrycode="US" country="United States" language="american english,english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="OGG" stream_type="generic" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 https://stream.radioparadise.com/rock-flac
-#EXTINF:0, Radio Paradise World/Etc Mix FLAC | US/american english,english
+#EXTINF:0, Radio Paradise World/Etc Mix FLAC countrycode="US" country="United States" language="american english,english" tags="california,eclectic,world music,free,internet,non-commercial" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 https://stream.radioparadise.com/world-etc-flac
-#EXTINF:0, KLCBS New Age | ID/english,indonesian
+#EXTINF:0, KLCBS New Age countrycode="ID" country="Indonesia" language="english,indonesian" tags="jazz,new age" codec="AAC" stream_type="generic" bitrate="192" hls="0" favicon="https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon.png" homepage="https://klcbsofficial.com/"
 https://streaming.klcbsofficial.com/listen/newage/klcbs-newage
-#EXTINF:0, ABC Classic SA HLS | AU/english
+#EXTINF:0, ABC Classic SA HLS countrycode="AU" country="Australia" language="english" tags="abc,classical,public radio" codec="AAC" stream_type="hls" bitrate="252" hls="1" favicon="https://www.radio.de/images/broadcasts/db/5c/35809/1/c175.png" homepage="https://www.abc.net.au/classic"
 https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8
-#EXTINF:0, Radio Paradise Main Mix 320 MP3 | US/english
+#EXTINF:0, Radio Paradise Main Mix 320 MP3 countrycode="US" country="United States" language="english" tags="california,eclectic,free,internet,non-commercial,paradise,radio" codec="MP3" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/mp3-320
-#EXTINF:0, Radio Paradise Rock Mix (EU) 320 AAC | US/english
+#EXTINF:0, Radio Paradise Rock Mix (EU) 320 AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="AAC" bitrate="320" hls="0" favicon="https://www.radioparadise.com/apple-touch-icon.png" homepage="https://www.radioparadise.com/"
 http://stream-uk1.radioparadise.com/rock-320
-#EXTINF:0, 1st Greek New Age FLAC Radio AAC+ 320kbps | GR/english,greek
+#EXTINF:0, 1st Greek New Age FLAC Radio AAC+ 320kbps countrycode="GR" country="Greece" language="english,greek" tags="ambient,audiophile radio,chillout,downtempo,electronic,flac radio,greek internet radio,healing music,instrumental,lounge,meditation,new age,relax,space music,yoga" codec="AAC" stream_type="aac_direct" bitrate="320" hls="0" favicon="https://newageradio.gr/Greek_New_Age_1200x1200.png" homepage="https://newageradio.gr/"
 https://stream.newageradio.gr/listen/hq/radio.aac
-#EXTINF:0, Yle Klassinen (HLS) | FI/finnish
+#EXTINF:0, Yle Klassinen (HLS) countrycode="FI" country="Finland" language="finnish" tags="classical" codec="AAC" bitrate="256" hls="1" favicon="https://images.cdn.yle.fi/image/upload/c_scale,h_180,w_180/yle-areena-app.png" homepage="https://areena.yle.fi/podcastit/opas"
 https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8
-#EXTINF:0, Radio Paradise Main Mix (EU) 320k AAC | US/english
+#EXTINF:0, Radio Paradise Main Mix (EU) 320k AAC countrycode="US" country="United States" language="english" tags="california,eclectic,free,internet,non-commercial,paradise,radio" codec="AAC" stream_type="generic" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream-uk1.radioparadise.com/aac-320
-#EXTINF:0, Radio Paradise Main Mix 128 AAC | US/english
+#EXTINF:0, Radio Paradise Main Mix 128 AAC countrycode="US" country="United States" language="english" tags="california,eclectic,free,internet,non-commercial,paradise,radio" codec="AAC" stream_type="generic" bitrate="128" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/aac-128
-#EXTINF:0, KLCBS Fusion | ID/english,indonesian
+#EXTINF:0, KLCBS Fusion countrycode="ID" country="Indonesia" language="english,indonesian" tags="fusion,jazz,jazz fusion" codec="AAC" stream_type="generic" bitrate="128" hls="0" favicon="https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon.png" homepage="https://klcbsofficial.com/"
 https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion
-#EXTINF:0, Ambient Modern | US/english
+#EXTINF:0, Ambient Modern countrycode="US" country="United States" language="english" tags="ambient,chillout,non-commercial,relaxation music,relaxing" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" homepage="https://ambientmodern.com/"
 http://radio.stereoscenic.com/mod-h
-#EXTINF:0, Radio Paradise Main Mix FLAC+Meta | US/english
+#EXTINF:0, Radio Paradise Main Mix FLAC+Meta countrycode="US" country="United States" language="english" tags="california,eclectic,free,internet,non-commercial,paradise,radio" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/home"
 https://stream.radioparadise.com/flacm
-#EXTINF:0, FIP Jazz | FR/french
+#EXTINF:0, FIP Jazz countrycode="FR" country="France" language="french" tags="aac,jazz,public radio,radio france" codec="AAC" stream_type="aac_direct" bitrate="192" hls="0" favicon="https://www.fip.fr/dist/favicons/logo-120.png" homepage="https://www.fip.fr/jazz/webradio"
 http://icecast.radiofrance.fr/fipjazz-hifi.aac
-#EXTINF:0, MIBL Radio | AU/english,persian
+#EXTINF:0, MIBL Radio countrycode="AU" country="Australia" language="english,persian" tags="24/7,ai music,ambient,australia,electronic,persian,sydney,world music" codec="MP3" bitrate="320" hls="0" favicon="https://www.miblradio.com.au/LOGO.webp" homepage="https://www.miblradio.com.au/"
 https://www.miblradio.com.au/mibl
-#EXTINF:0, Charlie Classical | DK
+#EXTINF:0, Charlie Classical countrycode="DK" country="Denmark" tags="classical" codec="MP3" bitrate="320" hls="0" favicon="https://charlie.nu/" homepage="https://charlie.nu/"
 https://ec6.yesstreaming.net:4365/stream
-#EXTINF:0, bringthenoise | FR/english,french
+#EXTINF:0, bringthenoise countrycode="FR" country="France" language="english,french" tags="disco,drum and bass,folk,funk,fusion,house,indie,jazz,pop,stoner rock" codec="AAC" bitrate="192" hls="0" favicon="https://bringthenoi.se/apple-touch-icon.png" homepage="https://bringthenoi.se/"
 https://radio.bringthenoi.se/listen/dj_nocide/default
-#EXTINF:0, FIP Cultes (hifi + metadata) | FR/french
+#EXTINF:0, FIP Cultes (hifi + metadata) countrycode="FR" country="France" language="french" tags="classics,eclectic,music,radio france" codec="AAC" bitrate="192" hls="0" favicon="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/FIP_logo_2021.svg/960px-FIP_logo_2021.svg.png" homepage="https://www.radiofrance.fr/fip"
 http://radio-metadata.fr:8000/fipcultes
-#EXTINF:0, Ness Radio | MA
+#EXTINF:0, Ness Radio countrycode="MA" country="Morocco" tags="eclectic" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://image.spreadshirtmedia.net/image-server/v1/products/T1459A839PA4459PT28D14937484W10000H3633/views/1,width=500,height=500,appearanceId=839,backgroundColor=fff/logo-ness-typo-sticker.jpg" homepage="https://nessradio.com/"
 https://radio.nessradio.net:8212/nessradio-hd
-#EXTINF:0, Rondiamusic | NL/dutch
+#EXTINF:0, Rondiamusic countrycode="NL" country="Netherlands" language="dutch" tags="country music,duits,english,hollands,jazz,musical,nederlandstalig,piratenhits,pop,remixes,rock,various pop hits oldies easylistening nederlands" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://i.ibb.co/BKcds9h2/2974722-ico.png" homepage="https://rondiamusic.nl/"
 https://mars.streamerr.co:7094/stream
-#EXTINF:0, a.m. ambient | US/english
+#EXTINF:0, a.m. ambient countrycode="US" country="United States" language="english" tags="ambient,chillout,relax" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://d3rt1990lpmkn.cloudfront.net/640/0634887695e4eae902001f7a0043fabf315ca85137b2bc48b0f7bc471027db292203d32bf423475d5d684fa192549c8167a024502282748d7082779ba7e53d4d6ea32ef5b8b2ab1dccd5c8d6b75db291" homepage="https://amambient.com/"
 http://radio.stereoscenic.com/ama-h
-#EXTINF:0, IMAGO.FM | MD
+#EXTINF:0, IMAGO.FM countrycode="MD" country="Moldova" tags="alternative,eclectic,indie,jazz,pop,rock" codec="MP3" bitrate="256" hls="0" favicon="https://imago.fm/img/favicons/android-icon-192x192.png" homepage="https://imago.fm/"
 https://radio.imago.fm:8007/_a
-#EXTINF:0, Loose FM | GB/british english
+#EXTINF:0, Loose FM countrycode="GB" country="United Kingdom" language="british english" tags="eclectic,electronic,experimental" codec="MP3" bitrate="320" hls="0" favicon="https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.loose.fm%2F" homepage="https://www.loose.fm/"
 https://loosefm.radiocult.fm/stream
-#EXTINF:0, Radio.Sydney (MP3 320k) | AU/english
+#EXTINF:0, Radio.Sydney (MP3 320k) countrycode="AU" country="Australia" language="english" tags="country,eclectic,hits,jazz,pop,talk,top 40" codec="MP3" bitrate="320" hls="0" favicon="https://i.ibb.co/qYxrFMyM/logo.png" homepage="https://radio.sydney/"
 http://cast3.asurahosting.com/proxy/radiosyd/stream
-#EXTINF:0, SENSUAL LOUNGE RADIO | CA/english
+#EXTINF:0, SENSUAL LOUNGE RADIO countrycode="CA" country="Canada" language="english" tags="ambient,ambient lounge,canada,chillout,chillout+lounge,deep ambient,easy listening,erotic,jazz,jazz lounge,lounge,lounge music,lounge radio,sensual,sensuale,smooth jazz,smooth lounge,soft music,toronto,vocal lounge" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-02-16/253ad4a8eaed27bf80efa9d428914089.ico.png" homepage="https://radiosuitenetwork.torontocast.stream/sensual-lounge"
 https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
-#EXTINF:0, Jazz London Radio | GB
+#EXTINF:0, Jazz London Radio countrycode="GB" country="United Kingdom" tags="jazz" codec="MP3" stream_type="mp3_direct" bitrate="256" hls="0" favicon="https://www.jazzlondonradio.com/images/favicon.ico" homepage="http://www.jazzlondonradio.com/"
 http://radio.canstream.co.uk:8075/live.mp3
-#EXTINF:0, RADCAP: AMBIENT | RU
+#EXTINF:0, RADCAP: AMBIENT countrycode="RU" country="Russia" tags="ambient" codec="AAC+" stream_type="icecast" bitrate="320" hls="0" favicon="http://radcap.ru/stylegraf/ambient-c.jpg" homepage="http://radcap.ru/ambient.html"
 http://79.111.119.111:8000/ambient
-#EXTINF:0, Antena 2 (AAC) | PT/portuguese
+#EXTINF:0, Antena 2 (AAC) countrycode="PT" country="Portugal" language="portuguese" tags="classical" codec="AAC" stream_type="hls" bitrate="259" hls="1" favicon="https://www.rtp.pt/favicon.ico" homepage="https://www.rtp.pt/antena2/"
 http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8

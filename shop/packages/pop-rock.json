@@ -13,6 +13,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 80.3,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -25,6 +28,9 @@
       "tags": "pop,rock",
       "codec": "AAC",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 80,
+      "audio_ok": true,
       "favicon": "https://images.noiceid.cc/catalog/300x300/content-1665646151940",
       "homepage": "https://www.voksradiojogja.com/"
     },
@@ -38,6 +44,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 79,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -51,6 +60,9 @@
       "stream_type": "hls",
       "codec": "AAC",
       "bitrate": 262,
+      "hls": 1,
+      "quality_score": 78.6,
+      "audio_ok": true,
       "favicon": "https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt",
       "homepage": "https://www.supla.fi/radiorock"
     },
@@ -63,6 +75,9 @@
       "tags": "alternative,electronic,folk,rock",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -75,6 +90,9 @@
       "tags": "california,alternative,eclectic,mellow,free,internet,non-commercial",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -87,6 +105,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -100,6 +121,9 @@
       "stream_type": "generic",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 77.5,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/apple-touch-icon.png",
       "homepage": "https://radioparadise.com/"
     },
@@ -113,6 +137,9 @@
       "stream_type": "mp3_direct",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77.4,
+      "audio_ok": true,
       "favicon": "https://www.lannaradio.com/favicon.ico",
       "homepage": "https://www.lannaradio.com/"
     },
@@ -126,6 +153,9 @@
       "stream_type": "hls",
       "codec": "AAC",
       "bitrate": 252,
+      "hls": 1,
+      "quality_score": 77.3,
+      "audio_ok": true,
       "favicon": "https://www.abc.net.au/favicon.ico",
       "homepage": "https://www.abc.net.au/triplej/"
     },
@@ -138,6 +168,9 @@
       "tags": "alternative,community,electronic,underground",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77.1,
+      "audio_ok": true,
       "favicon": "https://idaidaida.net/og-image.png",
       "homepage": "https://www.idaidaida.net/"
     },
@@ -150,6 +183,9 @@
       "tags": "oldies,rock,rockabilly",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77.1,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/rockabilly.html"
     },
@@ -162,6 +198,9 @@
       "tags": "folk metal,metal,radio caprice",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/"
     },
@@ -174,6 +213,9 @@
       "tags": "heavy metal,metal,radio caprice,symphonic metal,symphonic power metal",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png",
       "homepage": "http://radcap.ru/"
     },
@@ -186,6 +228,9 @@
       "tags": "california,alternative,eclectic,rock,free,internet,non-commercial",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://www.radioparadise.com/apple-touch-icon.png",
       "homepage": "https://www.radioparadise.com/"
     },
@@ -198,6 +243,9 @@
       "tags": "heavy metal,metal,pagan,pagan metal,radio caprice,viking,viking metal",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png",
       "homepage": "http://radcap.ru/"
     },
@@ -211,6 +259,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://radiojackie.com/wp-content/uploads/2023/07/logo-mike-artwork-flat.jpg",
       "homepage": "https://radiojackie.com/"
     },
@@ -222,6 +273,9 @@
       "tags": "pop,pop music,radcap,radio caprice,russian,russian pop",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/favicon.ico",
       "homepage": "http://radcap.ru/popru.html"
     },
@@ -235,6 +289,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/graf2/rclogo.png",
       "homepage": "http://radcap.ru/mintechhouse.html"
     },
@@ -248,6 +305,9 @@
       "stream_type": "generic",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://cdn.prod.website-files.com/63222115e90f0d1c63a9e53a/63222115e90f0de32da9e58c_fav-20.png",
       "homepage": "https://www.heady.fm/"
     },
@@ -260,6 +320,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/stylegraf/symphonicmetal-c.jpg",
       "homepage": "http://www.radcap.ru/symphometal.html"
     },
@@ -273,6 +336,9 @@
       "stream_type": "aac_direct",
       "codec": "AAC",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://newageradio.gr/Greek_New_Age_1200x1200.png",
       "homepage": "https://newageradio.gr/"
     },
@@ -285,6 +351,9 @@
       "tags": "french,french music,french pop,pop,radcap,radio caprice",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/frenchpop.html"
     },
@@ -298,6 +367,9 @@
       "stream_type": "icecast",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/"
     },
@@ -310,6 +382,9 @@
       "tags": "country,country music",
       "codec": "AAC",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://mmo.aiircdn.com/418/6849a29f3139d.png",
       "homepage": "https://www.1063coastcountry.com/"
     },
@@ -322,6 +397,9 @@
       "tags": "british metal,heavy metal,metal,nwobhm",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://www.radcap.ru/favicon.ico",
       "homepage": "http://www.radcap.ru/nwobhm.html"
     },
@@ -334,6 +412,9 @@
       "tags": "club,club dance,electronic,radcap,russian",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/clubru.html"
     },
@@ -347,6 +428,9 @@
       "stream_type": "hls",
       "codec": "AAC",
       "bitrate": 297,
+      "hls": 1,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
       "homepage": "https://oe3.orf.at/m/"
     },
@@ -359,6 +443,9 @@
       "tags": "heavy metal,metal,radio caprice,thrash metal",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 77,
+      "audio_ok": true,
       "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png",
       "homepage": "http://radcap.ru/"
     },
@@ -370,6 +457,9 @@
       "tags": "airy,ambiant,concentration,electronic,experimental,hi-res,low-energy,mood musik",
       "codec": "OGG",
       "bitrate": 1441,
+      "hls": 0,
+      "quality_score": 76,
+      "audio_ok": true,
       "favicon": "https://radioparadise.com/rpassets/images/logo/logo_2022_nav_244x64.svg",
       "homepage": "http://stream.radioparadise.com/"
     },
@@ -382,6 +472,9 @@
       "tags": "country,folk",
       "codec": "MP3",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 76,
+      "audio_ok": true,
       "favicon": "https://1015fm.com.au/favicon.ico",
       "homepage": "https://1015fm.com.au/"
     },
@@ -393,6 +486,9 @@
       "tags": "hard rock,metal,thrash",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.9,
+      "audio_ok": true,
       "favicon": "https://www.radiofrance.fr/s3/cruiser-production/2022/07/160994f8-296b-4cd8-97a0-34c9111cdd9d/400x400_fip-metal-20222x_2.webp",
       "homepage": "https://www.radiofrance.fr/fip/radio-metal"
     },
@@ -405,6 +501,9 @@
       "tags": "24/7,ai music,ambient,australia,electronic,persian,sydney,world music",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://www.miblradio.com.au/LOGO.webp",
       "homepage": "https://www.miblradio.com.au/"
     },
@@ -417,6 +516,9 @@
       "tags": "dance,pop,rock",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://flaixandorra.com/continguts/multimedia/imatges/8p0oa06li8kckkwosw.png",
       "homepage": "https://flaixandorra.com/ca/"
     },
@@ -430,6 +532,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://mmo.aiircdn.com/339/67698698b4c61.png",
       "homepage": "https://www.radioessex.com/"
     },
@@ -443,6 +548,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://i0.wp.com/iskcrocks.com/wp-content/uploads/2014/10/cropped-Baloon720.jpg?fit=192%2C192&ssl=1",
       "homepage": "https://iskcrocks.com/"
     },
@@ -456,6 +564,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://somafm.com/img3/bootliquor-400.jpg",
       "homepage": "https://somafm.com/bootliquor/"
     },
@@ -468,6 +579,9 @@
       "tags": "disco,drum and bass,folk,funk,fusion,house,indie,jazz,pop,stoner rock",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://bringthenoi.se/apple-touch-icon.png",
       "homepage": "https://bringthenoi.se/"
     },
@@ -480,6 +594,9 @@
       "tags": "oldies,pop",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://www.radiopuisaleine.fr/wp-content/uploads/2015/01/logo-Puisaleine.jpg",
       "homepage": "http://www.radiopuisaleine.fr/"
     },
@@ -493,6 +610,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://play-lh.googleusercontent.com/mVz6RPCPV4vBX875xKk8tiBJ-z-A2hqbf3QO2SSSYxe_RtyPUumEXlxmETuYbsXHsUw",
       "homepage": "https://listen.dublindigitalradio.com/home"
     },
@@ -506,6 +626,9 @@
       "stream_type": "aac_direct",
       "codec": "AAC",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://cdn.radiofrance.fr/s3/cruiser-production/2020/06/14f16d25-960c-4cf4-8e39-682268b1a0c1/200x200_fip-pop_ok.jpg",
       "homepage": "https://www.fip.fr/pop/webradio"
     },
@@ -519,6 +642,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://i.ibb.co/BKcds9h2/2974722-ico.png",
       "homepage": "https://rondiamusic.nl/"
     },
@@ -531,6 +657,9 @@
       "tags": "alternative,breakbeat,deep house,disco,drum and bass,electronica,funk,hiphop,house,minimal techno,rap,soul,techno",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://674.fm/favicon.ico",
       "homepage": "http://674.fm/"
     },
@@ -543,6 +672,9 @@
       "tags": "classic rock,rock",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://scontent.fath7-1.fna.fbcdn.net/v/t39.30808-1/295462106_8482254551788373_4521284502791351531_n.jpg?stp=dst-jpg_s200x200&_nc_cat=109&ccb=1-7&_nc_sid=f4b9fd&_nc_eui2=AeHZG6BTaA4F7GwsJPF_GEH1pNkd97nJcs6k2R33uclyzuYtaMpWp1kBCpBVBTgshKdyDnTkxql_ovqdkTEX1XAu&_nc_ohc=NtdrC0gbLIIQ7kNvgFQLKNY&_nc_ht=scontent.fath7-1.fna&oh=00_AYBmQepLcCn1ORlUn0XHYQrnSUcM0CAa-SdvJeBNgxJdUw&oe=66DC0A62",
       "homepage": "http://atlantisradio.gr/index.html"
     },
@@ -556,6 +688,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 192,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "http://resources.live24.gr/resources/images/stations/fb499e9f-26da-449e-8d80-ec27a0b6a7f3.jpg",
       "homepage": "https://lepantortv.gr/"
     },
@@ -569,6 +704,9 @@
       "stream_type": "mp3_direct",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://image.jimcdn.com/app/cms/image/transf/none/path/s675bb103aa2abcec/image/id622a339c4db4ea1/version/1510517411/image.jpg",
       "homepage": "http://www.radioirene.it/"
     },
@@ -580,6 +718,9 @@
       "tags": "alternative,eclectic,indie,jazz,pop,rock",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://imago.fm/img/favicons/android-icon-192x192.png",
       "homepage": "https://imago.fm/"
     },
@@ -592,6 +733,9 @@
       "tags": "classic hits,classic rock,hits,pop",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://radio2.online/favicon.ico",
       "homepage": "https://radio2.online/"
     },
@@ -605,6 +749,9 @@
       "stream_type": "mp3_direct",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://cast.megapolis.fm/static/uploads/kryvyi_rih/album_art.1708626006.png",
       "homepage": "https://cast.megapolis.fm/public/kryvyi_rih"
     },
@@ -618,6 +765,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://somafm.com/img3/seventies400.jpg",
       "homepage": "https://somafm.com/seventies/"
     },
@@ -631,6 +781,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 256,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://www.purewestradio.com/media/jjvja3hb/pure-west-radio-450x450.png",
       "homepage": "https://www.purewestradio.com/"
     },
@@ -643,6 +796,9 @@
       "tags": "eclectic,electronic,experimental",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.loose.fm%2F",
       "homepage": "https://www.loose.fm/"
     },
@@ -656,6 +812,9 @@
       "stream_type": "generic",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://static.wixstatic.com/media/2bbd78_a51b1b16db544c5a8c15c35f3aa814dd~mv2.png/v1/fill/w_386,h_304,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/PicsArt_05-19-04_25_59.png",
       "homepage": "https://www.radiogoldies.org/"
     },
@@ -668,6 +827,9 @@
       "tags": "country,eclectic,hits,jazz,pop,talk,top 40",
       "codec": "MP3",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.8,
+      "audio_ok": true,
       "favicon": "https://i.ibb.co/qYxrFMyM/logo.png",
       "homepage": "https://radio.sydney/"
     },
@@ -680,6 +842,9 @@
       "tags": "electronic,garage house,house,new york house,radcap",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.6,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/garagehouse.html"
     },
@@ -691,6 +856,9 @@
       "tags": "electro,electro funk,electronic,radcap",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.5,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/electro.html"
     },
@@ -704,6 +872,9 @@
       "stream_type": "icecast",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.5,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/favicon.ico",
       "homepage": "http://radcap.ru/arabicpop.html"
     },
@@ -716,6 +887,9 @@
       "tags": "metal,nu metal,radio caprice",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.5,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/"
     },
@@ -728,6 +902,9 @@
       "tags": "electronic,industrial,industrial music,radcap",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.5,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/industrial.html"
     },
@@ -740,6 +917,9 @@
       "stream_type": "generic",
       "codec": "AAC+",
       "bitrate": 320,
+      "hls": 0,
+      "quality_score": 75.5,
+      "audio_ok": true,
       "favicon": "http://radcap.ru/apple-touch-icon.png",
       "homepage": "http://radcap.ru/"
     }

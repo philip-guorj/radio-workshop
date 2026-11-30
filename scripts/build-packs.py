@@ -72,11 +72,15 @@ def to_m3u8(pack, stations):
              '# 电台工坊类型包 · 台目来自电台自身公开端点（非托管）']
     for s in stations:
         name = s.get('name') or station_url(s).split('/')[-1] or '未命名'
-        cc = s.get('countrycode') or ''
-        lang = s.get('language') or ''
-        meta = '/'.join(x for x in (cc, lang) if x)
-        label = ('%s | %s' % (name, meta)) if meta else name
-        # 标准 M3U：#EXTINF:duration, name —— 逗号必须有，App 解析器据此取台名
+        # 同构属性（M3U 扩展属性 key="value"）：非空才编码，导入后落进本地 stations 表
+        attrs = []
+        for key in ('countrycode', 'country', 'language', 'tags', 'codec',
+                    'stream_type', 'bitrate', 'hls', 'favicon', 'homepage'):
+            v = s.get(key)
+            if v not in (None, ''):
+                attrs.append('%s="%s"' % (key, str(v).replace('"', '')))
+        label = name + ((' ' + ' '.join(attrs)) if attrs else '')
+        # 标准 M3U：#EXTINF:0, name + 扩展属性（逗号必须有，App 解析器据此取台名 + 属性）
         lines.append('#EXTINF:0, %s' % label)
         lines.append(station_url(s))
     return '\n'.join(lines) + '\n'
@@ -87,8 +91,10 @@ def to_import_json(pack, stations):
     for s in stations:
         row = {'name': s.get('name') or station_url(s).split('/')[-1] or '未命名',
                'url': station_url(s)}
-        for k in ('country', 'countrycode', 'language', 'tags', 'stream_type',
-                  'codec', 'bitrate', 'favicon', 'homepage'):
+        for k in ('country', 'countrycode', 'state', 'language', 'languagecodes',
+                  'content_type', 'tags', 'stream_type', 'codec', 'bitrate',
+                  'hls', 'delay_ms', 'quality_score', 'audio_ok', 'timezone',
+                  'favicon', 'homepage'):
             if s.get(k) not in (None, ''):
                 row[k] = s[k]
         rows.append(row)

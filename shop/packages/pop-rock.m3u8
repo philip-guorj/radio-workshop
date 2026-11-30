@@ -1,123 +1,123 @@
 #EXTM3U
 # 流行 · 摇滚包
 # 电台工坊类型包 · 台目来自电台自身公开端点（非托管）
-#EXTINF:0, Radio Paradise Rock Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise Rock Mix 320k AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="AAC" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/rock-320
-#EXTINF:0, Voks Radio Jogja 105.3 FM | ID/indonesian
+#EXTINF:0, Voks Radio Jogja 105.3 FM countrycode="ID" country="Indonesia" language="indonesian" tags="pop,rock" codec="AAC" bitrate="256" hls="0" favicon="https://images.noiceid.cc/catalog/300x300/content-1665646151940" homepage="https://www.voksradiojogja.com/"
 https://svara-stream.radioddns.net/yogyakarta_voksradio
-#EXTINF:0, Radio Paradise Mellow Mix 320k AAC | US/english
+#EXTINF:0, Radio Paradise Mellow Mix 320k AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,mellow,free,internet,non-commercial" codec="AAC" stream_type="generic" bitrate="320" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/mellow-320
-#EXTINF:0, Radio Rock | FI/english,finnish
+#EXTINF:0, Radio Rock countrycode="FI" country="Finland" language="english,finnish" tags="finland rock fm 90 92.2 100.4 100.9 supla.fi/radiorock asenne on rock mainstream rock and some shows. evening shows by klaus fleming are extremely good(mon-thr from 8 p.m to 10 p.m gmt2),helsinki,metal,rock" codec="AAC" stream_type="hls" bitrate="262" hls="1" favicon="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt" homepage="https://www.supla.fi/radiorock"
 https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
-#EXTINF:0, Radio paradise Beyond FLAC+meta | US/english
+#EXTINF:0, Radio paradise Beyond FLAC+meta countrycode="US" country="United States" language="english" tags="alternative,electronic,folk,rock" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/beyond-flacm
-#EXTINF:0, Radio Paradise Mellow Mix FLAC+meta | US/english
+#EXTINF:0, Radio Paradise Mellow Mix FLAC+meta countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,mellow,free,internet,non-commercial" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/mellow-flacm
-#EXTINF:0, Radio Paradise Rock Mix FLAC+meta | US/english
+#EXTINF:0, Radio Paradise Rock Mix FLAC+meta countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 http://stream.radioparadise.com/rock-flacm
-#EXTINF:0, Radio Paradise Rock Mix FLAC | US/american english,english
+#EXTINF:0, Radio Paradise Rock Mix FLAC countrycode="US" country="United States" language="american english,english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="OGG" stream_type="generic" bitrate="1441" hls="0" favicon="https://radioparadise.com/apple-touch-icon.png" homepage="https://radioparadise.com/"
 https://stream.radioparadise.com/rock-flac
-#EXTINF:0, ไทยลานนาเรดิโอ FM 106.5 จังหวัดตาก | TH/thai
+#EXTINF:0, ไทยลานนาเรดิโอ FM 106.5 จังหวัดตาก countrycode="TH" country="Thailand" language="thai" tags="country,hits 90's,indie,looktung,thailanna,top 40" codec="MP3" stream_type="mp3_direct" bitrate="320" hls="0" favicon="https://www.lannaradio.com/favicon.ico" homepage="https://www.lannaradio.com/"
 https://inter.lannaradio.com/radio/8000/radio.mp3
-#EXTINF:0, ABC Triple J Queensland 20220701 | AU/english
+#EXTINF:0, ABC Triple J Queensland 20220701 countrycode="AU" country="Australia" language="english" tags="current affairs,news,progressive,rock,youth" codec="AAC" stream_type="hls" bitrate="252" hls="1" favicon="https://www.abc.net.au/favicon.ico" homepage="https://www.abc.net.au/triplej/"
 https://mediaserviceslive.akamaized.net/hls/live/2038347/triplejqld/masterhq.m3u8
-#EXTINF:0, IDA Radio | FI/finnish
+#EXTINF:0, IDA Radio countrycode="FI" country="Finland" language="finnish" tags="alternative,community,electronic,underground" codec="AAC" bitrate="320" hls="0" favicon="https://idaidaida.net/og-image.png" homepage="https://www.idaidaida.net/"
 https://broadcast.idaidaida.net:8000/stream
-#EXTINF:0, Rockabilly - Caprice Radio | RU/English
+#EXTINF:0, Rockabilly - Caprice Radio countrycode="RU" country="Russia" language="English" tags="oldies,rock,rockabilly" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/rockabilly.html"
 http://79.111.14.76:8000/rockabilly
-#EXTINF:0, Radio Caprice - Folk Metal | RU/english
+#EXTINF:0, Radio Caprice - Folk Metal countrycode="RU" country="Russia" language="english" tags="folk metal,metal,radio caprice" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/"
 http://79.120.39.202:8000/folkmetal
-#EXTINF:0, Radio Caprice - Symphonic Power Metal | RU/english
+#EXTINF:0, Radio Caprice - Symphonic Power Metal countrycode="RU" country="Russia" language="english" tags="heavy metal,metal,radio caprice,symphonic metal,symphonic power metal" codec="AAC+" bitrate="320" hls="0" favicon="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" homepage="http://radcap.ru/"
 http://213.141.131.10:8000/symphopower
-#EXTINF:0, Radio Paradise Rock Mix (EU) 320 AAC | US/english
+#EXTINF:0, Radio Paradise Rock Mix (EU) 320 AAC countrycode="US" country="United States" language="english" tags="california,alternative,eclectic,rock,free,internet,non-commercial" codec="AAC" bitrate="320" hls="0" favicon="https://www.radioparadise.com/apple-touch-icon.png" homepage="https://www.radioparadise.com/"
 http://stream-uk1.radioparadise.com/rock-320
-#EXTINF:0, Radio Caprice - Viking Metal | RU/english
+#EXTINF:0, Radio Caprice - Viking Metal countrycode="RU" country="Russia" language="english" tags="heavy metal,metal,pagan,pagan metal,radio caprice,viking,viking metal" codec="AAC+" bitrate="320" hls="0" favicon="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" homepage="http://radcap.ru/"
 http://79.111.14.76:8000/vikingmetal
-#EXTINF:0, Radio Jackie | GB/english
+#EXTINF:0, Radio Jackie countrycode="GB" country="United Kingdom" language="english" tags="berkshire,community radio,hits,news,pop,rock,south west london,surrey" codec="AAC+" stream_type="generic" bitrate="320" hls="0" favicon="https://radiojackie.com/wp-content/uploads/2023/07/logo-mike-artwork-flat.jpg" homepage="https://radiojackie.com/"
 http://media.radiojackie.com:5873/
-#EXTINF:0, Radio Caprice - Russian Pop Music | RU
+#EXTINF:0, Radio Caprice - Russian Pop Music countrycode="RU" country="Russia" tags="pop,pop music,radcap,radio caprice,russian,russian pop" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/favicon.ico" homepage="http://radcap.ru/popru.html"
 http://79.120.77.11:8000/popru
-#EXTINF:0, Radio Caprice - Minimal Tech House [3] | RU/russian
+#EXTINF:0, Radio Caprice - Minimal Tech House [3] countrycode="RU" country="Russia" language="russian" tags="electronic,minimal,minimal tech house,minimal techno,radcap,tech house" codec="AAC+" stream_type="generic" bitrate="320" hls="0" favicon="http://radcap.ru/graf2/rclogo.png" homepage="http://radcap.ru/mintechhouse.html"
 http://79.111.119.111:8004/mintechhouse
-#EXTINF:0, HEADY | US/english
+#EXTINF:0, HEADY countrycode="US" country="United States" language="english" tags="indie,indie rock,psychedelic rock,rock" codec="AAC" stream_type="generic" bitrate="320" hls="0" favicon="https://cdn.prod.website-files.com/63222115e90f0d1c63a9e53a/63222115e90f0de32da9e58c_fav-20.png" homepage="https://www.heady.fm/"
 https://c22.radioboss.fm:18364/stream
-#EXTINF:0, Radio Caprice - Symponic Metal | RU
+#EXTINF:0, Radio Caprice - Symponic Metal countrycode="RU" country="Russia" tags="metal,symphonic" codec="AAC+" stream_type="generic" bitrate="320" hls="0" favicon="http://radcap.ru/stylegraf/symphonicmetal-c.jpg" homepage="http://www.radcap.ru/symphometal.html"
 http://79.120.77.11:8004/symphometal
-#EXTINF:0, 1st Greek New Age FLAC Radio AAC+ 320kbps | GR/english,greek
+#EXTINF:0, 1st Greek New Age FLAC Radio AAC+ 320kbps countrycode="GR" country="Greece" language="english,greek" tags="ambient,audiophile radio,chillout,downtempo,electronic,flac radio,greek internet radio,healing music,instrumental,lounge,meditation,new age,relax,space music,yoga" codec="AAC" stream_type="aac_direct" bitrate="320" hls="0" favicon="https://newageradio.gr/Greek_New_Age_1200x1200.png" homepage="https://newageradio.gr/"
 https://stream.newageradio.gr/listen/hq/radio.aac
-#EXTINF:0, Radio Caprice - French Pop | RU/French
+#EXTINF:0, Radio Caprice - French Pop countrycode="RU" country="Russia" language="French" tags="french,french music,french pop,pop,radcap,radio caprice" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/frenchpop.html"
 http://79.120.12.130:8000/frenchpop
-#EXTINF:0, Radio Caprice - Heavy Metal | RU/english
+#EXTINF:0, Radio Caprice - Heavy Metal countrycode="RU" country="Russia" language="english" tags="heavy metal,metal,radio caprice" codec="AAC+" stream_type="icecast" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/"
 http://79.111.14.76:8000/heavymetal
-#EXTINF:0, WKOE - Coast Country 106.3 | US/english
+#EXTINF:0, WKOE - Coast Country 106.3 countrycode="US" country="United States" language="english" tags="country,country music" codec="AAC" bitrate="256" hls="0" favicon="https://mmo.aiircdn.com/418/6849a29f3139d.png" homepage="https://www.1063coastcountry.com/"
 https://stream.aiir.com/46gpfxpm7qzuv
-#EXTINF:0, Radio CAPrise | RU/English
+#EXTINF:0, Radio CAPrise countrycode="RU" country="Russia" language="English" tags="british metal,heavy metal,metal,nwobhm" codec="AAC+" bitrate="320" hls="0" favicon="http://www.radcap.ru/favicon.ico" homepage="http://www.radcap.ru/nwobhm.html"
 http://79.120.12.130:8000/nwobhm
-#EXTINF:0, Radio Caprice - Russian Club Dance Music [2] | RU/Russian
+#EXTINF:0, Radio Caprice - Russian Club Dance Music [2] countrycode="RU" country="Russia" language="Russian" tags="club,club dance,electronic,radcap,russian" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/clubru.html"
 http://79.120.77.11:8000/clubru
-#EXTINF:0, ORF Hitradio Ö3 (290k HLS) | AT/german
+#EXTINF:0, ORF Hitradio Ö3 (290k HLS) countrycode="AT" country="Austria" language="german" tags="at_orf,pop" codec="AAC" stream_type="hls" bitrate="297" hls="1" favicon="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png" homepage="https://oe3.orf.at/m/"
 https://orf-live-oe3.mdn.ors.at/out/u/oe3/q4a/manifest.m3u8
-#EXTINF:0, Radio Caprice - Thrash Metal | RU/English
+#EXTINF:0, Radio Caprice - Thrash Metal countrycode="RU" country="Russia" language="English" tags="heavy metal,metal,radio caprice,thrash metal" codec="AAC+" bitrate="320" hls="0" favicon="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" homepage="http://radcap.ru/"
 http://79.120.77.11:8000/thrashmetal
-#EXTINF:0, Radio Paradise Serenity (fixed) - FLAC | US
+#EXTINF:0, Radio Paradise Serenity (fixed) - FLAC countrycode="US" country="United States" tags="airy,ambiant,concentration,electronic,experimental,hi-res,low-energy,mood musik" codec="OGG" bitrate="1441" hls="0" favicon="https://radioparadise.com/rpassets/images/logo/logo_2022_nav_244x64.svg" homepage="http://stream.radioparadise.com/"
 http://stream.radioparadise.com/serenity-flac
-#EXTINF:0, 4OUR 101.5 fm | AU/english
+#EXTINF:0, 4OUR 101.5 fm countrycode="AU" country="Australia" language="english" tags="country,folk" codec="MP3" bitrate="192" hls="0" favicon="https://1015fm.com.au/favicon.ico" homepage="https://1015fm.com.au/"
 http://streaming.lava.net.au/au_qld_4our_caboolture1015
-#EXTINF:0, FIP Metal | FR
+#EXTINF:0, FIP Metal countrycode="FR" country="France" tags="hard rock,metal,thrash" codec="AAC" bitrate="192" hls="0" favicon="https://www.radiofrance.fr/s3/cruiser-production/2022/07/160994f8-296b-4cd8-97a0-34c9111cdd9d/400x400_fip-metal-20222x_2.webp" homepage="https://www.radiofrance.fr/fip/radio-metal"
 https://icecast.radiofrance.fr/fipmetal-hifi.aac?id=radiofrance
-#EXTINF:0, MIBL Radio | AU/english,persian
+#EXTINF:0, MIBL Radio countrycode="AU" country="Australia" language="english,persian" tags="24/7,ai music,ambient,australia,electronic,persian,sydney,world music" codec="MP3" bitrate="320" hls="0" favicon="https://www.miblradio.com.au/LOGO.webp" homepage="https://www.miblradio.com.au/"
 https://www.miblradio.com.au/mibl
-#EXTINF:0, Flaixbac Andorra | AD/catalan
+#EXTINF:0, Flaixbac Andorra countrycode="AD" country="Andorra" language="catalan" tags="dance,pop,rock" codec="MP3" bitrate="320" hls="0" favicon="https://flaixandorra.com/continguts/multimedia/imatges/8p0oa06li8kckkwosw.png" homepage="https://flaixandorra.com/ca/"
 https://streaming.giraweb.com/8010/stream
-#EXTINF:0, Radio Essex | GB/english
+#EXTINF:0, Radio Essex countrycode="GB" country="United Kingdom" language="english" tags="contemporary hits radio,pop,top 40 hits" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://mmo.aiircdn.com/339/67698698b4c61.png" homepage="https://www.radioessex.com/"
 https://stream.aiir.com/ujzy590c3stvv
-#EXTINF:0, ISKC Radio Active | NL/english
+#EXTINF:0, ISKC Radio Active countrycode="NL" country="Netherlands" language="english" tags="rock" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://i0.wp.com/iskcrocks.com/wp-content/uploads/2014/10/cropped-Baloon720.jpg?fit=192%2C192&ssl=1" homepage="https://iskcrocks.com/"
 http://mediaserv68.live-streams.nl:8012/RadioActive
-#EXTINF:0, SomaFM Boot Liquor (320k MP3) | US/english
+#EXTINF:0, SomaFM Boot Liquor (320k MP3) countrycode="US" country="United States" language="english" tags="americana,country" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://somafm.com/img3/bootliquor-400.jpg" homepage="https://somafm.com/bootliquor/"
 https://ice4.somafm.com/bootliquor-320-mp3
-#EXTINF:0, bringthenoise | FR/english,french
+#EXTINF:0, bringthenoise countrycode="FR" country="France" language="english,french" tags="disco,drum and bass,folk,funk,fusion,house,indie,jazz,pop,stoner rock" codec="AAC" bitrate="192" hls="0" favicon="https://bringthenoi.se/apple-touch-icon.png" homepage="https://bringthenoi.se/"
 https://radio.bringthenoi.se/listen/dj_nocide/default
-#EXTINF:0, radio puisaleine | FR/French
+#EXTINF:0, radio puisaleine countrycode="FR" country="France" language="French" tags="oldies,pop" codec="MP3" bitrate="320" hls="0" favicon="http://www.radiopuisaleine.fr/wp-content/uploads/2015/01/logo-Puisaleine.jpg" homepage="http://www.radiopuisaleine.fr/"
 http://radiopuisaleine.ice.infomaniak.ch/radiopuisaleine-128.mp3
-#EXTINF:0, Dublin Digital Radio | IE/english
+#EXTINF:0, Dublin Digital Radio countrycode="IE" country="Ireland" language="english" tags="alternative,art,community,independent,listener supported,politics" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://play-lh.googleusercontent.com/mVz6RPCPV4vBX875xKk8tiBJ-z-A2hqbf3QO2SSSYxe_RtyPUumEXlxmETuYbsXHsUw" homepage="https://listen.dublindigitalradio.com/home"
 https://dublin-digital-radio.radiocult.fm/stream
-#EXTINF:0, FIP Pop | FR/french
+#EXTINF:0, FIP Pop countrycode="FR" country="France" language="french" tags="pop" codec="AAC" stream_type="aac_direct" bitrate="192" hls="0" favicon="https://cdn.radiofrance.fr/s3/cruiser-production/2020/06/14f16d25-960c-4cf4-8e39-682268b1a0c1/200x200_fip-pop_ok.jpg" homepage="https://www.fip.fr/pop/webradio"
 https://icecast.radiofrance.fr/fippop-hifi.aac
-#EXTINF:0, Rondiamusic | NL/dutch
+#EXTINF:0, Rondiamusic countrycode="NL" country="Netherlands" language="dutch" tags="country music,duits,english,hollands,jazz,musical,nederlandstalig,piratenhits,pop,remixes,rock,various pop hits oldies easylistening nederlands" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://i.ibb.co/BKcds9h2/2974722-ico.png" homepage="https://rondiamusic.nl/"
 https://mars.streamerr.co:7094/stream
-#EXTINF:0, 674FM | DE/german
+#EXTINF:0, 674FM countrycode="DE" country="Germany" language="german" tags="alternative,breakbeat,deep house,disco,drum and bass,electronica,funk,hiphop,house,minimal techno,rap,soul,techno" codec="MP3" bitrate="320" hls="0" favicon="http://674.fm/favicon.ico" homepage="http://674.fm/"
 http://audio.674.fm/stream
-#EXTINF:0, Atlantis Radio | GR/english,greek
+#EXTINF:0, Atlantis Radio countrycode="GR" country="Greece" language="english,greek" tags="classic rock,rock" codec="MP3" bitrate="256" hls="0" favicon="https://scontent.fath7-1.fna.fbcdn.net/v/t39.30808-1/295462106_8482254551788373_4521284502791351531_n.jpg?stp=dst-jpg_s200x200&_nc_cat=109&ccb=1-7&_nc_sid=f4b9fd&_nc_eui2=AeHZG6BTaA4F7GwsJPF_GEH1pNkd97nJcs6k2R33uclyzuYtaMpWp1kBCpBVBTgshKdyDnTkxql_ovqdkTEX1XAu&_nc_ohc=NtdrC0gbLIIQ7kNvgFQLKNY&_nc_ht=scontent.fath7-1.fna&oh=00_AYBmQepLcCn1ORlUn0XHYQrnSUcM0CAa-SdvJeBNgxJdUw&oe=66DC0A62" homepage="http://atlantisradio.gr/index.html"
 https://radio.streamings.gr/proxy/atlantisfm?mp=/stream
-#EXTINF:0, Lepanto Ναύπακτος | GR/greek
+#EXTINF:0, Lepanto Ναύπακτος countrycode="GR" country="Greece" language="greek" tags="greek,news,pop,talk" codec="AAC+" stream_type="generic" bitrate="192" hls="0" favicon="http://resources.live24.gr/resources/images/stations/fb499e9f-26da-449e-8d80-ec27a0b6a7f3.jpg" homepage="https://lepantortv.gr/"
 https://s30.myradiostream.com/:31754/listen.mp3
-#EXTINF:0, Radio Irene | IT/italian
+#EXTINF:0, Radio Irene countrycode="IT" country="Italy" language="italian" tags="00s,70s,80s,90s,foggia,pop" codec="MP3" stream_type="mp3_direct" bitrate="256" hls="0" favicon="https://image.jimcdn.com/app/cms/image/transf/none/path/s675bb103aa2abcec/image/id622a339c4db4ea1/version/1510517411/image.jpg" homepage="http://www.radioirene.it/"
 http://centauri.shoutca.st:8402/;stream.mp3
-#EXTINF:0, IMAGO.FM | MD
+#EXTINF:0, IMAGO.FM countrycode="MD" country="Moldova" tags="alternative,eclectic,indie,jazz,pop,rock" codec="MP3" bitrate="256" hls="0" favicon="https://imago.fm/img/favicons/android-icon-192x192.png" homepage="https://imago.fm/"
 https://radio.imago.fm:8007/_a
-#EXTINF:0, Radio 2 Komsomolsk-na-Amure | RU/russian
+#EXTINF:0, Radio 2 Komsomolsk-na-Amure countrycode="RU" country="Russia" language="russian" tags="classic hits,classic rock,hits,pop" codec="MP3" bitrate="256" hls="0" favicon="https://radio2.online/favicon.ico" homepage="https://radio2.online/"
 http://212.19.18.133:8000/stream
-#EXTINF:0, Megapolis FM 105.2 Kryvyi Rih | UA/ukrainian
+#EXTINF:0, Megapolis FM 105.2 Kryvyi Rih countrycode="UA" country="Ukraine" language="ukrainian" tags="pop" codec="MP3" stream_type="mp3_direct" bitrate="320" hls="0" favicon="https://cast.megapolis.fm/static/uploads/kryvyi_rih/album_art.1708626006.png" homepage="https://cast.megapolis.fm/public/kryvyi_rih"
 https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3
-#EXTINF:0, SomaFM Left Coast 70s (320k MP3) | US/english
+#EXTINF:0, SomaFM Left Coast 70s (320k MP3) countrycode="US" country="United States" language="english" tags="easy listening,mellow album rock,rock,yacht rock" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://somafm.com/img3/seventies400.jpg" homepage="https://somafm.com/seventies/"
 https://ice5.somafm.com/seventies-320-mp3
-#EXTINF:0, Pure West Radio | GB/british english,english
+#EXTINF:0, Pure West Radio countrycode="GB" country="United Kingdom" language="british english,english" tags="local radio,pop,pop music,south wales" codec="MP3" stream_type="generic" bitrate="256" hls="0" favicon="https://www.purewestradio.com/media/jjvja3hb/pure-west-radio-450x450.png" homepage="https://www.purewestradio.com/"
 https://uksoutha.streaming.broadcast.radio/stream/8580/purewest
-#EXTINF:0, Loose FM | GB/british english
+#EXTINF:0, Loose FM countrycode="GB" country="United Kingdom" language="british english" tags="eclectic,electronic,experimental" codec="MP3" bitrate="320" hls="0" favicon="https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.loose.fm%2F" homepage="https://www.loose.fm/"
 https://loosefm.radiocult.fm/stream
-#EXTINF:0, Radio Goldies | RO/romanian
+#EXTINF:0, Radio Goldies countrycode="RO" country="Romania" language="romanian" tags="80s,90s,dance,oldies,pop,retro" codec="MP3" stream_type="generic" bitrate="320" hls="0" favicon="https://static.wixstatic.com/media/2bbd78_a51b1b16db544c5a8c15c35f3aa814dd~mv2.png/v1/fill/w_386,h_304,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/PicsArt_05-19-04_25_59.png" homepage="https://www.radiogoldies.org/"
 https://s10.streamingcloud.online/stream/13664
-#EXTINF:0, Radio.Sydney (MP3 320k) | AU/english
+#EXTINF:0, Radio.Sydney (MP3 320k) countrycode="AU" country="Australia" language="english" tags="country,eclectic,hits,jazz,pop,talk,top 40" codec="MP3" bitrate="320" hls="0" favicon="https://i.ibb.co/qYxrFMyM/logo.png" homepage="https://radio.sydney/"
 http://cast3.asurahosting.com/proxy/radiosyd/stream
-#EXTINF:0, Radio Caprice - Garage / New York House [2] | RU/Russian
+#EXTINF:0, Radio Caprice - Garage / New York House [2] countrycode="RU" country="Russia" language="Russian" tags="electronic,garage house,house,new york house,radcap" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/garagehouse.html"
 http://79.120.12.130:8000/garagehouse
-#EXTINF:0, Radio Caprice - Electro / Electro Funk [3] | RU
+#EXTINF:0, Radio Caprice - Electro / Electro Funk [3] countrycode="RU" country="Russia" tags="electro,electro funk,electronic,radcap" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/electro.html"
 http://79.111.119.111:8004/electro
-#EXTINF:0, Radio Caprice - Arabic Pop | RU/arabic
+#EXTINF:0, Radio Caprice - Arabic Pop countrycode="RU" country="Russia" language="arabic" tags="arabic,pop,radcap,radio caprice" codec="AAC+" stream_type="icecast" bitrate="320" hls="0" favicon="http://radcap.ru/favicon.ico" homepage="http://radcap.ru/arabicpop.html"
 http://79.120.39.202:8000/arabicpop
-#EXTINF:0, Radio Caprice - Nu Metal | RU/English
+#EXTINF:0, Radio Caprice - Nu Metal countrycode="RU" country="Russia" language="English" tags="metal,nu metal,radio caprice" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/"
 http://79.111.14.76:8000/numetal
-#EXTINF:0, Radio Caprice - Industrial Music [3] | RU/russian
+#EXTINF:0, Radio Caprice - Industrial Music [3] countrycode="RU" country="Russia" language="russian" tags="electronic,industrial,industrial music,radcap" codec="AAC+" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/industrial.html"
 http://79.111.14.76:8004/industrial
-#EXTINF:0, Radio Caprice - Retrowave | RU
+#EXTINF:0, Radio Caprice - Retrowave countrycode="RU" country="Russia" tags="80s,electronic,retrowave,synthwave" codec="AAC+" stream_type="generic" bitrate="320" hls="0" favicon="http://radcap.ru/apple-touch-icon.png" homepage="http://radcap.ru/"
 http://79.120.39.202:9125/
