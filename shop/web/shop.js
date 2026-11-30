@@ -28,6 +28,7 @@
     cat_新闻: { zh: '新闻', en: 'News' },
     cat_古典爵士: { zh: '古典爵士', en: 'Classical & Jazz' },
     cat_流行摇滚: { zh: '流行摇滚', en: 'Pop & Rock' },
+    cat_华语: { zh: '华语', en: 'Chinese' },
     cat_none: { zh: '暂无该类型包。', en: 'No packs in this category.' },
     cat_load_fail: {
       zh: '商店目录加载失败，请确认已运行 build-packs.py 生成 catalog.json。',
@@ -50,8 +51,18 @@
       zh: '生产环境请配置 GATEWAY=stripe|wechat|alipay 与商户凭据后，本页即可真实收款并签发下载。',
       en: 'In production, set GATEWAY=stripe|wechat|alipay with merchant credentials to enable real payment and download issuance.'
     },
+    payScan: {
+      zh: '请用微信「扫一扫」付款 ¥{amt}。付款后卖家到账确认，本页自动解锁下载。',
+      en: 'Scan with WeChat to pay ¥{amt}. After the seller confirms receipt, this page unlocks the download automatically.'
+    },
+    polling: {
+      zh: '等待卖家确认到账… 本页面每 5 秒轮询一次订单状态，到账后自动显示下载按钮。',
+      en: 'Waiting for the seller to confirm payment… this page polls every 5s and shows the download buttons automatically once paid.'
+    },
+    orderNo: { zh: '订单号', en: 'Order no.' },
     checkoutFail: { zh: '下单失败：', en: 'Checkout failed: ' },
     gatewayNotConfig: { zh: '⏳ 支付通道未配置', en: '\u23f3 Payment gateway not configured' },
+    gatewayPending: { zh: '⏳ 待付款', en: '\u23f3 Awaiting payment' },
     dlGenerated: { zh: '✅ 下载链接已生成', en: '\u2705 Download link ready' },
     footer: {
       zh: '台目来自电台自身公开端点，非托管 · 权利人投诉 24h 内下架（takedown）· 电台工坊 是一个用户自建电台信息工具。',
@@ -60,7 +71,7 @@
   };
 
   // 包类别中文名 → 字典 key 的映射（用于 chips 与卡片类别）
-  var CAT_KEY = { '体验': 'cat_体验', '新闻': 'cat_新闻', '古典爵士': 'cat_古典爵士', '流行摇滚': 'cat_流行摇滚' };
+  var CAT_KEY = { '体验': 'cat_体验', '新闻': 'cat_新闻', '古典爵士': 'cat_古典爵士', '流行摇滚': 'cat_流行摇滚', '华语': 'cat_华语' };
 
   var lang = (navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'zh';
 
@@ -136,9 +147,50 @@
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
     }).then(function (r) { return r.json(); }).then(function (res) {
-      if (res.downloadUrl) showDownload(p, res);
+      if (res.status === 'pending') showPending(p, res);
+      else if (res.downloadUrl) showDownload(p, res);
       else showNotConfigured(p, res);
     }).catch(function (e) { alert(t('checkoutFail') + e); });
+  }
+
+  // wechat 收款码：展示收款码 + 订单号，轮询 /api/order/status 直到卖家核到账解锁
+  function showPending(p, res) {
+    var box = $('download-box');
+    box.hidden = false;
+    $('dl-title').textContent = t('gatewayPending') + ' \u201c' + packTitle(p) + '\u201d';
+    $('dl-text').textContent = t('payScan').replace('{amt}', res.amount_cny != null ? res.amount_cny : p.price_cny);
+    // 收款码区
+    var qr = $('qr-box');
+    qr.hidden = false;
+    var img = $('qr-img');
+    // 强制重新加载收款码（缓存）
+    img.style.display = '';
+    img.src = API + (res.qrUrl || '/wechat-pay-qr.png') + '?t=' + Date.now();
+    $('qr-order-id').textContent = res.orderId || '';
+    // 隐藏下载按钮直到解锁
+    $('dl-m3u').style.display = 'none';
+    $('dl-json').style.display = 'none';
+    $('dl-note').textContent = t('polling');
+    box.scrollIntoView({ behavior: 'smooth' });
+    pollOrder(res.orderId, p);
+  }
+
+  function pollOrder(orderId, p) {
+    if (!orderId || pollOrder._stopped) return;
+    pollOrder._timer = setTimeout(function () {
+      fetch(API + '/api/order/status?orderId=' + encodeURIComponent(orderId))
+        .then(function (r) { return r.json(); })
+        .then(function (s) {
+          if (s.found && s.status === 'paid' && s.downloadUrl) {
+            clearInterval(pollOrder._timer);
+            showDownload(p, { downloadUrl: s.downloadUrl, orderId: s.orderId || orderId, gateway: s.gateway });
+          } else if (s.found && s.status === 'pending') {
+            pollOrder(orderId, p); // 仍在等待，继续轮询
+          }
+          // not_found 等情况停止（避免死循环）
+        })
+        .catch(function () { pollOrder(orderId, p); }); // 网络抖动重试
+    }, 5000);
   }
 
   function showNotConfigured(p, res) {
@@ -157,6 +209,9 @@
   }
 
   function showDownload(p, res) {
+    // 停止仍在进行的轮询
+    if (pollOrder._timer) { clearTimeout(pollOrder._timer); pollOrder._timer = null; }
+    pollOrder._stopped = true;
     var box = $('download-box');
     box.hidden = false;
     $('dl-title').textContent = t('dlGenerated') + ' \u201c' + packTitle(p) + '\u201d';
@@ -166,6 +221,8 @@
     $('dl-m3u').href = API + res.downloadUrl + '?fmt=m3u8';
     $('dl-json').href = API + res.downloadUrl + '?fmt=json';
     $('dl-note').textContent = res.note || '';
+    // 隐藏收款码区（已解锁）
+    var qr = $('qr-box'); if (qr) qr.hidden = true;
     box.scrollIntoView({ behavior: 'smooth' });
   }
 
