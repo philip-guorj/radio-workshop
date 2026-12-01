@@ -57,20 +57,20 @@
   <section class="finder" aria-label="筛选电台包">
     <div class="searchbar">
       <input type="search" id="search" autocomplete="off" placeholder="搜索包：国家 / 语言 / 场景 / 包号…" aria-label="搜索电台包" />
-      <button id="filter-reset" class="filter-reset" type="button" hidden>
-        <span aria-hidden="true">↩</span> <span data-i18n="filterReset">清除筛选，重新选</span>
-      </button>
-      <span id="resultCount" class="result-count"></span>
-    </div>
-    <div class="filters" id="filters" role="group" aria-label="一级分类"></div>
-    <div class="subfilter-row">
-      <label for="category-select" id="subfilter-label">细分</label>
-      <select id="category-select" aria-label="细分筛选"></select>
-      <div class="ac" id="category-ac" hidden>
-        <input id="category-ac-input" type="search" autocomplete="off" aria-label="搜索细分分类" />
-        <div id="category-ac-list" class="ac-list" role="listbox"></div>
+      <div class="subfilter-row inline" id="subfilter-row">
+        <label for="category-select" id="subfilter-label">细分</label>
+        <select id="category-select" aria-label="细分筛选"></select>
+        <div class="ac" id="category-ac" hidden>
+          <input id="category-ac-input" type="search" autocomplete="off" aria-label="搜索细分分类" />
+          <div id="category-ac-list" class="ac-list" role="listbox"></div>
+        </div>
       </div>
+      <button id="filter-reset" class="filter-reset" type="button">
+        <span aria-hidden="true">↩</span> <span data-i18n="filterReset">重新筛选</span>
+      </button>
     </div>
+    <div class="finder-meta"><span id="resultCount" class="result-count"></span></div>
+    <div class="filters" id="filters" role="group" aria-label="一级分类"></div>
   </section>
 
   <section id="grid" class="grid" aria-live="polite"></section>

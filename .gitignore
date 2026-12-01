@@ -25,3 +25,6 @@ shop/orders/
 # 编辑器/系统
 .DS_Store
 *.xcuserstate
+
+# 内部开发日志 / 运营记录（不公开）
+.workbuddy/

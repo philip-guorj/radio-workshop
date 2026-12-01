@@ -12,8 +12,10 @@
   var catalog = { packs: [] };
   var byId = {};
   var lang = (navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'zh';
-  var activeGroup = 'all';
+  var activeGroup = 'featured'; // 默认展示精选包
   var subCat = '';
+  // 商店不卖字幕/激活码（kind=license）与字幕数据包（kind=subtitle）
+  var HIDE_KINDS = { subtitle: true, license: true };
   var keyword = '';
   var cart = [];
   var recentOrders = [];
@@ -27,7 +29,6 @@
     { key: 'catLanguage', zh: '语言', en: 'Languages' },
     { key: 'catRegion', zh: '洲', en: 'Continents' },
     { key: 'catCountry', zh: '国家/地区', en: 'Countries' },
-    { key: 'subtitle', zh: '字幕码', en: 'Subtitles' },
   ];
   var GROUP_ORDER = GROUPS.map(function (g) { return g.key; });
 
@@ -98,7 +99,7 @@
     lookup: { zh: '查询', en: 'Look up' },
     lookupPlaceholder: { zh: '输入 RW... 订单号', en: 'Enter RW... order no.' },
     lookupNone: { zh: '没有查到这个订单。', en: 'Order not found.' },
-    filterReset: { zh: '清除筛选，重新选', en: 'Clear filters' },
+    filterReset: { zh: '重新筛选', en: 'Reset' },
     backToShop: { zh: '回商店改选', en: 'Back to shop' },
     cartEdit: { zh: '可移除或改选，结账前随时调整。', en: 'Remove or swap items any time before checkout.' },
     order: { zh: '订单', en: 'Order' },
@@ -162,6 +163,7 @@
   function load() {
     fetch(API + '/api/catalog').then(function (r) { return r.json(); }).then(function (data) {
       catalog = data.catalog || { packs: [] };
+      catalog.packs = catalog.packs.filter(function (p) { return !HIDE_KINDS[p.kind]; }); // 商店不卖字幕/激活码
       byId = {};
       catalog.packs.forEach(function (p) { byId[p.id] = p; });
       var gw = data.gateway;
@@ -194,13 +196,13 @@
   }
 
   function resetFilters() {
-    activeGroup = 'all'; subCat = ''; keyword = '';
+    activeGroup = 'featured'; subCat = ''; keyword = '';
     $('search').value = '';
-    $('filter-reset').hidden = true;
+    syncFilterReset();
     buildChips(); buildSubSelect(); render();
   }
   function syncFilterReset() {
-    $('filter-reset').hidden = activeGroup === 'all' && !subCat && !keyword;
+    $('filter-reset').hidden = activeGroup === 'featured' && !subCat && !keyword;
   }
   function selectSubCat(c) {
     subCat = c;
@@ -335,6 +337,7 @@
         frag.appendChild(h);
       }
       var isSub = p.kind === 'subtitle', isLic = p.kind === 'license';
+      if (isSub || isLic) return; // 双保险：字幕/激活码不上商店
       var el = document.createElement('article');
       el.className = 'card' + (p.type === 'free' ? ' free' : '');
       el.innerHTML =
