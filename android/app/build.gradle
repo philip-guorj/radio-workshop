@@ -11,6 +11,12 @@ android {
         versionCode 1
         versionName "0.1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        // 只打 arm64-v8a：现代真机基本全是 64 位 ARM，砍掉 32 位(armeabi-v7a)。
+        // @capacitor-community/sqlite 自带 libsqlcipher.so，每多一个架构 APK 就 +1~1.4MB。
+        // 32 位老机（2017 前）极少，权衡后只保 arm64；要覆盖 32 位再改回加 'armeabi-v7a'。
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
              // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
@@ -27,9 +33,19 @@ android {
     }
     buildTypes {
         release {
-            minifyEnabled false
+            // R8 摇树+混淆：dex 3.08MB → ~1.5MB。keep 规则见 proguard-rules.pro
+            //（net.sqlcipher native 绑定 / sqlite 插件 / MainActivity 整包保留）。
+            minifyEnabled true
             signingConfig signingConfigs.release
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    // .so 走 zip 压缩存储（useLegacyPackaging=true），安装时再解压。
+    // AGP 默认 .so 原样存（extractNativeLibs=false），libsqlcipher.so 会白白多占 ~3MB；
+    // 压缩后 sqlcipher 从 ~6M 降到 ~2.5M。
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
         }
     }
     compileOptions {
