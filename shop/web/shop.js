@@ -6,7 +6,7 @@
  */
 (function () {
   'use strict';
-  var API = ''; // 同源；跨域时改成 https://radiolist.ccbreeze.cloud
+  var API = ''; // 同源；跨域时改成 https://radioworkshop.ccbreeze.cloud
   var CART_KEY = 'rw-shop-cart-v1';
   var ORDERS_KEY = 'rw-shop-orders-v1';
   var catalog = { packs: [] };

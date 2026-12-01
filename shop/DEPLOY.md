@@ -1,4 +1,4 @@
-# 电台工坊 · 官网商店部署（radiolist.ccbreeze.cloud）
+# 电台工坊 · 官网商店部署（radioworkshop.ccbreeze.cloud）
 
 > Route A 另一半：官网卖「电台信息类型包」，用户在浏览器买 → 下载 m3u/json → **手动导入** App。
 > App 内唯一付费入口是字幕高级功能 IAP；数据包支付与发货全在官网，与 App 代码解耦（见 `docs/BUSINESS-LEGAL.md`）。
@@ -101,7 +101,7 @@ GATEWAY=manual node shop/server/server.js 8090
 - 改商品时长/价格：改 `packs.json` 的 `license_hours` / `price_cny` → 重跑 `/usr/bin/python3 scripts/build-all-packs.py`（会保留 license 商品的自定义价格，不再用台数定价覆盖）。
 - App 侧脚本：`rw-iap.js`（原生桥）、`rw-license.js`（双路径权益）、`subtitle-client.js`（寰宇听风移植）、`rw-subtitle.js`（双版本 UI），改后 `npx cap copy ios`。
 
-## 2. 线上部署（radiolist.ccbreeze.cloud）
+## 2. 线上部署（radioworkshop.ccbreeze.cloud）
 
 ### 2.1 服务器侧（与 breezeradio 同机或新机，跑 Node）
 
@@ -136,11 +136,11 @@ sudo systemctl enable --now radiolist
 
 ### 2.2 nginx 反代 + HTTPS
 
-域名 `radiolist.ccbreeze.cloud` 的 A/CNAME 指向服务器后，配 nginx：
+域名 `radioworkshop.ccbreeze.cloud` 的 A/CNAME 指向服务器后，配 nginx：
 ```nginx
 server {
     listen 443 ssl http2;
-    server_name radiolist.ccbreeze.cloud;
+    server_name radioworkshop.ccbreeze.cloud;
     ssl_certificate     /path/to/fullchain.pem;
     ssl_certificate_key /path/to/privkey.pem;
 
@@ -151,11 +151,11 @@ server {
     }
 }
 ```
-> 若 `ccbreeze.cloud` 主站已有证书可用泛域名证书；没有就单独给 `radiolist.` 申请（Let's Encrypt：`certbot -d radiolist.ccbreeze.cloud`）。
+> 若 `ccbreeze.cloud` 主站已有证书可用泛域名证书；没有就单独给 `radiolist.` 申请（Let's Encrypt：`certbot -d radioworkshop.ccbreeze.cloud`）。
 
 ### 2.3 前端跨域（若商店与 App 非同源）
 
-商店前端 `shop/web/shop.js` 顶部 `var API = ''`（同源）。线上部署后一般同源无需改；若前后端分离，把它设为 `https://radiolist.ccbreeze.cloud`。
+商店前端 `shop/web/shop.js` 顶部 `var API = ''`（同源）。线上部署后一般同源无需改；若前后端分离，把它设为 `https://radioworkshop.ccbreeze.cloud`。
 
 ### 2.4 线上实况（2026-11-30 已上线，与 §2 模板的偏差）
 
@@ -167,8 +167,8 @@ server {
 | 服务端口 | `127.0.0.1:8102` | **不是模板的 8090**——源站 8090 已被 python 占用，故改 8102 |
 | 网关 | `GATEWAY=wechat` | 个人收款码 + 人工核账（§3.1） |
 | 进程守护 | systemd `radiolist.service` | `User=ubuntu`、`Restart=on-failure`、开机自启；**不用** nohup |
-| nginx | vhost `radiolist.ccbreeze.cloud`：80→301 443，443 代理 8102 | `/etc/nginx/sites-available/radiolist.ccbreeze.cloud`（软链到 sites-enabled） |
-| TLS | Let's Encrypt 独立证书 `radiolist.ccbreeze.cloud` | `certbot certonly --nginx`（http-01，Cloudflare 放行 acme-challenge），443 已指向该证书 |
+| nginx | vhost `radioworkshop.ccbreeze.cloud`：80→301 443，443 代理 8102 | `/etc/nginx/sites-available/radioworkshop.ccbreeze.cloud`（软链到 sites-enabled） |
+| TLS | Let's Encrypt 独立证书 `radioworkshop.ccbreeze.cloud` | `certbot certonly --nginx`（http-01，Cloudflare 放行 acme-challenge），443 已指向该证书 |
 | 域名 | Cloudflare → `<SERVER_IP>` | 上线前 radiolist 被源站某 vhost 落到 FastAPI:8100 返回 `{"detail":"Not Found"}`；新增专属 vhost 后接管 |
 
 **全链路已实测通过**：HTTPS 首页 200 / wechat 付费下单 pending / 卖家 confirm→paid→下载 / 错口令 confirm=401。
@@ -184,7 +184,7 @@ server {
 
 2. **卖家核账放行**：买家扫码付后，在微信里逐笔核对「金额=包价」，再调确认接口解锁下载：
    ```bash
-   curl -X POST https://radiolist.ccbreeze.cloud/api/order/confirm \
+   curl -X POST https://radioworkshop.ccbreeze.cloud/api/order/confirm \
      -H 'Content-Type: application/json' \
      -d '{"orderId":"<买家订单号>","token":"<核账口令>"}'
    ```

@@ -3,7 +3,7 @@
 > 2026-12-01 三次修订：**首次提审不包含 IAP，字幕功能整体屏蔽**（见 §零）。
 > 2026-11-30 二次修订：字幕是**电台工坊 App 的高级功能**。
 > iOS 原生走 **StoreKit IAP**（¥12/月自动续订 + 1 小时免费体验），App 内不放任何激活码输入框或官网购买引导；
-> 官网 `radiolist.ccbreeze.cloud` 继续卖激活码，但**仅用于网页版 / 安卓版**。
+> 官网 `radioworkshop.ccbreeze.cloud` 继续卖激活码，但**仅用于网页版 / 安卓版**。
 > 早期「预生成字幕 JSON 包」方案已废弃；`engine/subtitle-store.js` 不加载。
 
 ## 零、首次提审形态（2026-12-01 起，当前状态）
@@ -63,7 +63,7 @@ RWIAP 桥 → RWLicense 同步权益快照
 ### Web / PWA（官网路径，不进 App Store）
 
 ```
-radiolist.ccbreeze.cloud 下单（体验码免费 / 月卡 ¥12 微信人工核账）
+radioworkshop.ccbreeze.cloud 下单（体验码免费 / 月卡 ¥12 微信人工核账）
   → licenseCode RW-SUB-XXXX-XXXX-XXXX
   → 网页版「我的 → 激活字幕」输入
   → POST /api/license/activate → 本地缓存到期 → CC 解锁
@@ -112,7 +112,7 @@ radiolist.ccbreeze.cloud 下单（体验码免费 / 月卡 ¥12 微信人工核�
 ## 六、运营注意
 
 - **Worker 白名单**：`subtitle.breezeradio.com.cn` 需放行 `capacitor://localhost`（iOS WebView）；
-  若网页版使用字幕，还需在寰宇听风 Worker（`subtitle-worker/src/index.ts:43`）加 `radiolist.ccbreeze.cloud`。
+  若网页版使用字幕，还需在寰宇听风 Worker（`subtitle-worker/src/index.ts:43`）加 `radioworkshop.ccbreeze.cloud`。
 - **额度**：Worker 每日 1 小时/设备硬限制是防滥用，与 IAP 月卡时长无关。
 - **离线**：字幕本身必须联网；IAP 快照本地缓存到期时间，短期断网不影响 `isUnlocked()`。
 - **换设备**：IAP 由 Apple ID 管理，登录同一 Apple ID 后「恢复购买」即可；官网码仍一码一设备。

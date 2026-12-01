@@ -23,7 +23,7 @@ const PACK = '/Users/mac/radio-workshop/shop/packages/news-talk.json';
   // 用于回归「上架后」的 IAP / 激活码链路；第 8 节再用全新 context 验证默认屏蔽形态。
   await page.addInitScript(() => { window.RW_CONFIG = { subtitlePremium: true }; });
   // 本机 Chrome 出网被环境限制：mock 官网状态查询与字幕 Worker，验证 App 侧链路本身
-  await page.route('**/radiolist.ccbreeze.cloud/api/license/**', (route) => {
+  await page.route('**/radioworkshop.ccbreeze.cloud/api/license/**', (route) => {
     route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ ok: false, reason: 'mock' }) });
   });
   await page.route('**/subtitle.breezeradio.com.cn/api/subtitle**', (route) => {

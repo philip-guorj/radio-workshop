@@ -63,4 +63,4 @@ scripts/
 - App 本身免费：手填 / M3U 导入 / 流体检 / 本地库 / 播放。
 - App 内唯一 IAP：「实时英文字幕」高级功能（¥12/月自动续订 + 1 小时免费体验 + 恢复购买）。
 - **首次提交审核的包不含 IAP**：`www/rw-config.js` 的 `subtitlePremium=false` 且原生 `IAPBridge.featureEnabled=false`，字幕卡片/CC/购买入口全部不出现；上架后再两处同改打开（步骤见 `docs/SUBTITLE-PACK.md` §零）。
-- 官网 `radiolist.ccbreeze.cloud` 卖电台数据包与字幕激活码；激活码仅用于网页版 / 安卓版，iOS 版字幕暂未开放（IAP 后续版本上线）。
+- 官网 `radioworkshop.ccbreeze.cloud` 卖电台数据包与字幕激活码；激活码仅用于网页版 / 安卓版，iOS 版字幕暂未开放（IAP 后续版本上线）。

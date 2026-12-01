@@ -260,6 +260,17 @@
     });
   };
 
+  // ============ 本地「恒已认证」：补上 br-authenticated class ============
+  // 主容器 .app-container / .bottom-nav 默认被 CSS 隐藏，仅当 body 带
+  // br-authenticated 才显示（原由 user-auth.js 登录后加，工坊已剥离登录故无人加，
+  // 导致进 App 全空白只剩 fixed 的迷你播放栏）。工坊 = 本地游客模式，恒视为已认证。
+  // 同时满足 pure-listen.js 等模块对 body.classList.contains('br-authenticated') 的前置判断。
+  function _markAuthenticated() {
+    if (document.body) document.body.classList.add('br-authenticated');
+  }
+  _markAuthenticated();
+  if (!document.body) document.addEventListener('DOMContentLoaded', _markAuthenticated);
+
   function rwRefreshStats() {
     var el = document.getElementById('rwImportStats');
     if (!el || !window.LocalDB) return;

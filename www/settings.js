@@ -134,7 +134,7 @@
     // 各来源定义（官方源在首位）。url 为空表示该条不可跳转（纯说明）。
     // nameKey/descKey/openKey 与 i18n-manager.js 词条严格对应，逐条显式给出，避免拼写漂移。
     var SOURCES = [
-        { key: 'breeze',   icon: '📻', official: true, url: 'https://radiolist.ccbreeze.cloud/',
+        { key: 'breeze',   icon: '📻', official: true, url: 'https://radioworkshop.ccbreeze.cloud/',
           nameKey: 'srcBreezeName', descKey: 'srcBreezeDesc', openKey: 'srcBreezeOpen' },
         { key: 'rb',       icon: '🌐', url: 'https://www.radio-browser.info/',
           nameKey: 'srcRadioBrowserName', descKey: 'srcRadioBrowserDesc', openKey: 'srcVisitOpen' },

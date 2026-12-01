@@ -30,5 +30,5 @@ sshpass -p "$PASS" ssh $SSH_OPTS "$USR@$SRV" \
 echo "===== 公网验证：卡片渲染 + APK 直链（经 Cloudflare）====="
 # 取线上 index.html 确认含下载卡片
 sshpass -p "$PASS" ssh $SSH_OPTS "$USR@$SRV" "curl -s http://127.0.0.1:8102/ | grep -o 'app-dl' | head -1" && echo "(源站已含 app-dl)"
-curl -sI --max-time 20 https://radiolist.ccbreeze.cloud/radioworkshop-release.apk | head -3
+curl -sI --max-time 20 https://radioworkshop.ccbreeze.cloud/radioworkshop-release.apk | head -3
 echo "DONE"

@@ -6,7 +6,7 @@
  *   打开 → 两条互斥路径：
  *   ① iOS 原生（IAP）：StoreKit 交易是真相源，RWIAP 桥读权益，本地只缓存快照供同步判定；
  *      月卡 ¥12/月 + 1 小时体验（Tier 0），带「恢复购买」。
- *   ② Web / PWA（官网码）：radiolist.ccbreeze.cloud 买码 → 输入 → 官网校验 → 本地缓存到期。
+ *   ② Web / PWA（官网码）：radioworkshop.ccbreeze.cloud 买码 → 输入 → 官网校验 → 本地缓存到期。
  *
  * 之所以同步暴露 isUnlocked()：subtitle-client.js 用它决定 CC 按钮显隐，
  * 必须是同步布尔值，不能每次都等异步 StoreKit 查询。
@@ -14,7 +14,7 @@
 (function () {
   'use strict';
 
-  var SHOP = 'https://radiolist.ccbreeze.cloud';
+  var SHOP = 'https://radioworkshop.ccbreeze.cloud';
   var KEY = 'rw_subtitle_license';    // Web 激活码缓存 { code, type, expiresAt, deviceId }
   var IAP_KEY = 'rw_subtitle_iap';    // iOS IAP 快照 { kind, productId, expiresAtMs, unlocked }
   var _cache = null;
@@ -110,7 +110,7 @@
       return (s.kind === 'monthly' ? '月卡' : '1 小时体验') + ' · 剩余 ' + remain;
     }
     var c = read();
-    if (!c) return '未激活 · 在官网 radiolist.ccbreeze.cloud 获取激活码';
+    if (!c) return '未激活 · 在官网 radioworkshop.ccbreeze.cloud 获取激活码';
     var left2 = new Date(c.expiresAt).getTime() - Date.now();
     if (left2 <= 0) return '已过期（' + c.code + '）· 请重新获取激活码';
     var h2 = Math.floor(left2 / 3600000);

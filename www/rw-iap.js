@@ -2,7 +2,7 @@
  * rw-iap.js — 电台工坊 iOS 高级功能（实时字幕）IAP 桥
  *
  * 只在 Capacitor iOS 原生环境生效；浏览器/PWA 下 RWIAP.available() === false，
- * 字幕继续走官网激活码（radiolist.ccbreeze.cloud）。
+ * 字幕继续走官网激活码（radioworkshop.ccbreeze.cloud）。
  *
  * 原生侧：ios/App/App/AppDelegate.swift 的 IAPBridge（message handler: rwIAP）
  * 产品：com.radioworkshop.app.subtitle.month / .trial1h

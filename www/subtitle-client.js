@@ -7,7 +7,7 @@
  *
  * 与寰宇听风的唯一差异：权益闸门从 VIP 账号改为「字幕高级功能」（window.RWLicense）。
  *   iOS 原生：StoreKit IAP（月卡 / 1 小时体验），无激活码、无官网引导；
- *   Web/PWA：官网激活码（radiolist.ccbreeze.cloud）。
+ *   Web/PWA：官网激活码（radioworkshop.ccbreeze.cloud）。
  * 字幕服务本身仍是同一个 Worker（subtitle.breezeradio.com.cn），不连 br-api。
  *
  * 依赖：window.__BR._currentPlayingStation / window.resolveStreamUrl /
@@ -790,7 +790,7 @@
             return;
         }
         // Web/PWA：沿用官网激活码，不进入 App Store 审核路径。
-        toast('字幕需激活码：请在官网 radiolist.ccbreeze.cloud 获取后，到「我的 → 激活字幕」输入', 'info', 4000);
+        toast('字幕需激活码：请在官网 radioworkshop.ccbreeze.cloud 获取后，到「我的 → 激活字幕」输入', 'info', 4000);
     }
 
     function start() {
