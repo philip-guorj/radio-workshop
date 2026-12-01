@@ -588,31 +588,51 @@ var API_BASE_URL = 'https://breezeradio.com.cn';  // API 基础 URL
         
         // 加载策略：启动时直接显示内置电台（BUILTIN_STATIONS，200个），8分钟后尝试从服务器更新
         try {
+            // 电台工坊：本地库优先。启动先同步展示内置示意台（≤50，快），
+            // 再异步读 LocalDB（你导入/清空的库）覆盖；本地库有数据用本地，否则回退示意台。
+            var RW_BUILTIN_CAP = 50;
+            var _lpFiltered = [];
             if (typeof BUILTIN_STATIONS !== 'undefined' && BUILTIN_STATIONS.length > 0) {
-                // 将压缩字段展开为全名（stations_data.js 用 n/c/l/t 等，但描述/相似推荐需要全名）
-                // 播听语言偏好过滤：只滤语言类节目（新闻/访谈等），音乐台保留（language-prefs.js）
+                // 只取前 50 台示意（200 台太慢且无意义）；播听语言偏好过滤（language-prefs.js）
+                var _bPool = BUILTIN_STATIONS.slice(0, RW_BUILTIN_CAP);
                 var _lp = (typeof window.LanguagePrefs !== 'undefined') ? window.LanguagePrefs : null;
-                try { window._lpBasicRaw = BUILTIN_STATIONS.slice(); } catch (e) {}
-                var _lpFiltered = _lp ? _lp.filterList(BUILTIN_STATIONS) : BUILTIN_STATIONS;
+                try { window._lpBasicRaw = _bPool.slice(); } catch (e) {}
+                _lpFiltered = _lp ? _lp.filterList(_bPool) : _bPool;
                 if (window.SafeSources) _lpFiltered = window.SafeSources.filterList(_lpFiltered);
-                _lpFiltered.length !== BUILTIN_STATIONS.length && console.log('[LP] 内置电台按播听语言偏好过滤: ' + BUILTIN_STATIONS.length + ' → ' + _lpFiltered.length);
                 BRState.setStations(_lpFiltered);
                 displayStations(stations, false);
                 updateHeaderPlaceholder();
-                console.log('已显示内置电台（' + stations.length + '个），8分钟后尝试从服务器更新...');
+                console.log('已显示内置示意电台（' + _lpFiltered.length + '个，上限' + RW_BUILTIN_CAP + '），正在读本地库...');
             } else {
                 // 降级：使用备份的5个电台
                 BRState.setStations(getBackupStations());
                 displayStations(stations, true, true);
                 updateHeaderPlaceholder();
-                console.log('内置电台数据缺失，已显示备用电台，8分钟后尝试从服务器更新...');
+                console.log('内置示意电台数据缺失，已显示备用电台');
+            }
+            // 异步：读本地电台库（导入的台），有则覆盖示意台；清空后回退示意台
+            if (window.LocalDB && window.LocalDB.getAll) {
+                window.LocalDB.getAll().then(function (rows) {
+                    rows = rows || [];
+                    window._rwLocalLibraryCount = rows.length;
+                    if (rows.length > 0) {
+                        BRState.setStations(rows);
+                        displayStations(stations, true);
+                        if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
+                        if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
+                        console.log('[rw] 本地电台库 ' + rows.length + ' 台已覆盖主页');
+                    } else {
+                        console.log('[rw] 本地电台库为空，主页保留 ' + _lpFiltered.length + ' 台示意台');
+                    }
+                }).catch(function (e) { console.warn('[rw] 本地库读取失败:', e); });
             }
         } catch (e) {
-            console.error('加载内置电台失败:', e);
+            console.error('加载电台列表失败:', e);
         }
 
-        // 启动后第 8 分钟（480 秒）尝试从服务器更新内置电台列表
-        _scheduleBuiltinStationsUpdate();
+        // 电台工坊走本地库，br-api 的 8 分钟后台刷新不适用；_scheduleBuiltinStationsUpdate
+        // 在工坊未定义（寰宇听风遗留调用），原样调用会抛 ReferenceError 中断后续，故加存在判断。
+        if (typeof _scheduleBuiltinStationsUpdate === 'function') _scheduleBuiltinStationsUpdate();
 
         // 启动后第 10 秒，提前拉取用户语言对应的电台数据（所有语言都拉，包括英文）
         setTimeout(function() {
