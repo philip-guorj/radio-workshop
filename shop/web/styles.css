@@ -50,8 +50,8 @@ main { max-width: 960px; margin: 0 auto; padding: 16px 14px 24px; }
 .pricing-note { display: block; margin-top: 12px !important; padding: 9px 12px; background: rgba(255,255,255,.04);
   border-left: 3px solid var(--accent); border-radius: 6px; font-size: 12px; line-height: 1.65; }
 
-/* 下载 App 卡片 */
-.app-dl { margin: 18px 0 0; background: linear-gradient(135deg, rgba(77,163,255,.14), rgba(124,92,255,.10));
+/* 下载 App 卡片（页面底部） */
+.app-dl { margin: 24px 0 0; background: linear-gradient(135deg, rgba(77,163,255,.14), rgba(124,92,255,.10));
   border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 .app-dl h2 { margin: 0 0 6px; font-size: 18px; }
 .app-dl p { color: var(--dim); font-size: 13px; margin: 0 0 12px; line-height: 1.6; }
