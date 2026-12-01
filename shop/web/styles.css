@@ -54,8 +54,7 @@ main { max-width: 960px; margin: 0 auto; padding: 16px 14px 24px; }
 .trust { margin-top: 18px; background: linear-gradient(135deg, rgba(77,163,255,.10), rgba(124,92,255,.08));
   border: 1px solid rgba(77,163,255,.35); border-radius: 14px; padding: 14px; }
 .trust h3 { margin: 0; font-size: 17px; }
-.trust-desc { color: var(--dim); font-size: 13px; margin: 4px 0 12px; }
-.trust-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px; }
+.trust-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 8px 0 14px; }
 .trust-stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
   padding: 9px 10px; display: flex; flex-direction: column; gap: 1px; }
 .trust-stat b { font-size: 20px; color: var(--accent); line-height: 1.2; }

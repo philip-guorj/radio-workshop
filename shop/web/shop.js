@@ -67,12 +67,8 @@
     cat_none: { zh: '没有符合条件的包，换个筛选或关键词试试。', en: 'No packs match. Try another filter or keyword.' },
     cat_load_fail: { zh: '商店目录加载失败，请确认已生成 catalog.json。', en: 'Could not load the catalog. Make sure catalog.json exists.' },
     trustTitle: {
-      zh: '每一台，服务器上真听过',
-      en: 'Every station actually played on our servers'
-    },
-    trustDesc: {
-      zh: '不是抓来就卖的电台表：先在我们服务器上逐台探测，出声了、质量分打上了，才进你的清单。',
-      en: 'Not a scraped list: we probe each station on our servers first. It has to actually play and earn a quality score before it can reach your lists.'
+      zh: '每一台，都经过了体检',
+      en: 'Every station has been health-checked'
     },
     trustNote: {
       zh: '检测数据为 2026-11-30 离线快照：46992 台可出声（全库 audio_ok 通过）、覆盖 218 个国家/地区、其中 2336 台无损（bitrate ≥ 320k 或 FLAC/ALAC）。台目为电台自身公开端点，非托管、不转码。',
