@@ -128,6 +128,16 @@
     licenseCode: { zh: '激活码', en: 'Activation code' },
     copy: { zh: '复制', en: 'Copy' },
     copied: { zh: '已复制', en: 'Copied' },
+    appDlTitle: { zh: '电台工坊 App', en: 'RadioWorkshop App' },
+    appDlDesc: {
+      zh: '安卓 App 装好后，在「我的 → 导入清单」导入你购买的包即可收听；免费包无需登录。APK 从本域名直链安装，无需应用商店。',
+      en: 'After installing the Android app, import your packs under Me → Import Stations to start listening; free packs need no login. The APK installs via this domain’s direct link — no app store.'
+    },
+    appDlBtn: { zh: '下载安卓 APK', en: 'Download Android APK' },
+    appDlHint: {
+      zh: '安装时若提示「未知来源」，允许「电台工坊」即可；文件请认准本域名直链，勿从第三方渠道下载。',
+      en: 'If prompted about “unknown source” during install, allow “RadioWorkshop”. Always grab the file from this domain’s direct link, not a third party.'
+    },
     footer: {
       zh: '台目来自电台自身公开端点，非托管 · 权利人投诉 24h 内下架（takedown）· 电台工坊 是一个用户自建电台信息工具。',
       en: 'Stations come from broadcasters’ own public endpoints, not hosted · takedown within 24h of a rights holder’s request · RadioWorkshop is a user-built radio toolkit.'

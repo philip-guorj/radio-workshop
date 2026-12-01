@@ -28,3 +28,7 @@ shop/orders/
 
 # 内部开发日志 / 运营记录（不公开）
 .workbuddy/
+
+# 电台工坊 Android release 签名密钥（勿入库）
+android/keystore/
+android/*.keystore
