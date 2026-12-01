@@ -215,6 +215,7 @@ main { max-width: 960px; margin: 0 auto; padding: 16px 14px 24px; }
 footer { max-width: 960px; margin: 10px auto 20px; padding: 14px; color: var(--dim);
   font-size: 11px; border-top: 1px solid var(--line); }
 footer p { margin: 0; }
+footer .gw { margin-bottom: 6px; }
 .footer-note { margin-top: 8px; line-height: 1.6; }
 
 /* ── 平板/桌面 ── */
