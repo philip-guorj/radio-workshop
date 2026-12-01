@@ -66,6 +66,28 @@
     free: { zh: '免费', en: 'Free' },
     cat_none: { zh: '没有符合条件的包，换个筛选或关键词试试。', en: 'No packs match. Try another filter or keyword.' },
     cat_load_fail: { zh: '商店目录加载失败，请确认已生成 catalog.json。', en: 'Could not load the catalog. Make sure catalog.json exists.' },
+    trustTitle: {
+      zh: '每一台，服务器上真听过',
+      en: 'Every station actually played on our servers'
+    },
+    trustDesc: {
+      zh: '不是抓来就卖的电台表：先在我们服务器上逐台探测，出声了、质量分打上了，才进你的清单。',
+      en: 'Not a scraped list: we probe each station on our servers first. It has to actually play and earn a quality score before it can reach your lists.'
+    },
+    trustNote: {
+      zh: '检测数据为 2026-11-30 离线快照：46992 台可出声（全库 audio_ok 通过）、覆盖 218 个国家/地区、其中 2336 台无损（bitrate ≥ 320k 或 FLAC/ALAC）。台目为电台自身公开端点，非托管、不转码。',
+      en: 'Detection data is a 2026-11-30 offline snapshot: 46,992 stations passed the play test, covering 218 countries/regions, 2,336 of them lossless (bitrate ≥ 320k or FLAC/ALAC). Station URLs are broadcasters’ own public endpoints — not hosted, not transcoded.'
+    },
+    statStations: { zh: '实测可出声电台', en: 'playable stations' },
+    statCountries: { zh: '国家 / 地区', en: 'countries / regions' },
+    statLossless: { zh: '无损电台', en: 'lossless stations' },
+    statLanguages: { zh: '语言', en: 'languages' },
+    trustStep1: { zh: '逐台探测', en: 'Probe each stream' },
+    trustStep1d: { zh: '服务器直接请求每台的公开流端点，确认真能出声，过滤死台、假台。', en: 'We request each station’s public stream endpoint and confirm it actually plays, filtering out dead or fake entries.' },
+    trustStep2: { zh: '打分分级', en: 'Score & grade' },
+    trustStep2d: { zh: '按码率与编码识别无损（≥ 320k / FLAC·ALAC），逐台打质量分，挑台按热度 + 质量排。', en: 'Lossless detection (≥320k / FLAC·ALAC) plus a per-station quality score; packs are sorted by popularity and quality.' },
+    trustStep3: { zh: '标注交付', en: 'Deliver labeled' },
+    trustStep3d: { zh: '每个包都标普通 / 无损台数，导入即听；不托管、不转码，台目仍是电台自己的端点。', en: 'Every pack is labeled with normal / lossless counts. Import and listen — no hosting, no transcoding; the streams stay with the broadcasters.' },
     packs: { zh: ' 个包', en: ' packs' },
     cartTitle: { zh: '购物车', en: 'Cart' },
     cartItems: { zh: ' 个包', en: ' items' },
@@ -134,6 +156,7 @@
       var key = el.getAttribute('data-i18n');
       if (I18N[key]) el.textContent = t(key);
     });
+    renderTrustStats();
     $('search').placeholder = t('searchPlaceholder');
     $('lookup-order').placeholder = t('lookupPlaceholder');
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
@@ -150,8 +173,27 @@
       cart = cart.filter(function (id) { return !!byId[id]; });
       saveCart(false);
       buildChips(); buildSubSelect(); render(); renderCart(); renderRecentOrders();
-    }).catch(function () {
+    })    .catch(function () {
       $('grid').innerHTML = '<p class="empty">' + t('cat_load_fail') + '</p>';
+    });
+  }
+
+  // 检测数据看板（服务器检测优势：全库口径，非单包口径）
+  var TRUST_STATS = [
+    { key: 'stations', zh: '46,992', en: '46,992' },
+    { key: 'countries', zh: '218', en: '218' },
+    { key: 'lossless', zh: '2,336', en: '2,336' },
+    { key: 'languages', zh: '139', en: '139' },
+  ];
+  function renderTrustStats() {
+    var box = $('trust-stats');
+    if (!box) return;
+    box.innerHTML = '';
+    TRUST_STATS.forEach(function (s) {
+      var d = document.createElement('div');
+      d.className = 'trust-stat';
+      d.innerHTML = '<b>' + (lang === 'en' ? s.en : s.zh) + '</b><i>' + t('stat' + s.key.charAt(0).toUpperCase() + s.key.slice(1)) + '</i>';
+      box.appendChild(d);
     });
   }
 

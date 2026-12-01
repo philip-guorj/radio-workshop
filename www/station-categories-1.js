@@ -743,76 +743,37 @@
 
         // 先搜索、再探索：搜索框是首屏主角；场景 chip 一键出结果；类型/地区磁贴墙在其下。
         // 1475：探索页「快速筛选」行（音乐/新闻/谈话/体育/财经/儿童）已删除——类型磁贴墙已覆盖同一入口
+        // 电台工坊（本地库形态）：探索页只保留「本地电台库搜索」。
+        // 磁贴墙（类型/地区/语种，依赖 /continents、/categories、/languages 云统计）与
+        // AI「大白话」语义搜索（依赖 /ai/semantic-search）在本地库下都无数据源，已下架。
         var html = '<div class="explore-container">'
-            + '<div class="serif-group-title serif-accent-bar" style="margin-bottom:16px;">' + _t('exploreTitle', '探索') + '<span class="serif-group-title-sub">' + _t('exploreSub', '按地区、类型、场景筛选') + '</span></div>'
+            + '<div class="serif-group-title serif-accent-bar" style="margin-bottom:16px;">' + _t('exploreTitle', '搜索') + '<span class="serif-group-title-sub">' + _t('exploreSub', '搜索你导入的本地电台') + '</span></div>'
             + '<div class="explore-section explore-search-card">'
             + '  <div class="explore-search-hero">'
             + '    <div class="explore-search-field">'
-            + '      <input class="explore-input" id="exploreKeyword" placeholder="' + _t('explorePlaceholder') + '" aria-label="' + _t('exploreKeyword') + '" oninput="_syncExploreClear()" onkeypress="if(event.key===\'Enter\') _doExploreSearchUnified()">'
+            + '      <input class="explore-input" id="exploreKeyword" placeholder="' + _t('explorePlaceholder') + '" aria-label="' + _t('exploreKeyword') + '" oninput="_syncExploreClear()" onkeypress="if(event.key===\'Enter\') _doExploreSearch()">'
             + '      <button type="button" class="explore-clear-btn" id="exploreClearBtn" aria-label="' + _t('exploreClear', '清空') + '" onclick="_clearExploreKeyword()">×</button>'
             + '    </div>'
             + '  </div>'
-            // 1547：搜索按钮在「AI 接入（大白话）」与「重置」之间的正中间。
-            // 该行用三栏 grid（1fr / auto / 1fr），中间列天然居中，不受左右宽度影响。
             + '  <div class="explore-search-meta">'
-            + '    <label class="explore-ai-opt" id="exploreAiOpt" hidden><input type="checkbox" id="exploreAiOptChk" onchange="_setExploreAiPref(this.checked)"><span>' + _t('exploreAiPlain', '大白话') + '</span></label>'
-            + '    <button class="explore-search-btn" id="exploreSearchBtn" onclick="_doExploreSearchUnified()">' + _t('exploreSearch') + '</button>'
+            + '    <button class="explore-search-btn" id="exploreSearchBtn" onclick="_doExploreSearch()">' + _t('exploreSearch') + '</button>'
             + '    <button class="explore-reset-link" id="exploreResetBtn" onclick="_resetExploreFilters()">' + _t('exploreReset') + '</button>'
             + '  </div>'
-            + '</div>'
-            + '<div class="explore-section explore-browse-card">'
-            + '  <div class="explore-tiles" id="exploreTiles">'
-            // 1478：三段式分段控件替代三个折叠标题（手风琴标题显旧，且同时只开一组本就等价于切换）
-            + '    <div class="explore-seg" id="exploreSeg" role="tablist">'
-            + '      <button type="button" class="explore-seg-btn is-on" role="tab" data-seg="cat" onclick="_exploreSegPick(\'cat\')">' + _t('exploreTileCategory', '类型') + '</button>'
-            + '      <button type="button" class="explore-seg-btn" role="tab" data-seg="cont" onclick="_exploreSegPick(\'cont\')">' + _t('exploreTileContinent', '地区') + '</button>'
-            + '      <button type="button" class="explore-seg-btn" role="tab" data-seg="lang" onclick="_exploreSegPick(\'lang\')">' + _t('exploreTileLang', '语种') + '</button>'
-            + '    </div>'
-            + '    <div class="explore-tiles-grid explore-seg-grid" id="exploreTilesCat"></div>'
-            + '    <div class="explore-tiles-grid explore-seg-grid" id="exploreTilesContinent" style="display:none"></div>'
-            + '    <div class="explore-tiles-grid explore-seg-grid" id="exploreTilesLang" style="display:none"></div>'
-            + '  </div>'
-            + '  <div class="explore-drill" id="exploreDrill" hidden></div>'
             + '</div>'
             + '<div class="explore-results" id="exploreResults"></div>';
 
         container.innerHTML = html + _buildConnectivityHTML();
 
-        // 搜索结果持久：本容器原有进行中搜索结果（未点「重置」）→ 迁回新建容器并恢复筛选视图
+        // 搜索结果持久：本容器原有进行中搜索结果（未点「重置」）→ 迁回新建容器并恢复关键词
         if (keepActive && prevResults) {
             var newRes = container.querySelector('#exploreResults');
             if (newRes) newRes.replaceWith(prevResults);
             var newKw = container.querySelector('#exploreKeyword');
             if (newKw) newKw.value = prevKwValue || (_exploreState.keyword || '');
-            var langBtn2 = document.getElementById('exploreLangBtn');
-            if (langBtn2 && _exploreState.language && typeof _exploreLangMeta === 'function') {
-                var lm = _exploreLangMeta(_exploreState.language);
-                langBtn2.textContent = lm.emoji + ' ' + _tileLangDisp(_exploreState.language);
-            }
-            if (_exploreState.view === 'list') {
-                var tiles2 = document.getElementById('exploreTiles');
-                if (tiles2) tiles2.style.display = 'none';
-                if (typeof _renderExploreFilterBar === 'function') _renderExploreFilterBar();
-            } else if (_exploreState.view === 'music_genres' && typeof window._exploreOpenMusicGenres === 'function') {
-                window._exploreOpenMusicGenres();
-            }
         }
 
-        _loadExploreTiles();
-        // 分段控件：恢复上次所在的段（默认「类型」）
-        try {
-            var _seg = localStorage.getItem('brExploreSeg');
-            if (_seg && _seg !== 'cat' && typeof window._exploreSegPick === 'function') window._exploreSegPick(_seg);
-        } catch (e) {}
+        // 本地库形态：无磁贴墙、无 AI 锁。仅同步清空按钮态。
         if (typeof window._syncExploreClear === 'function') window._syncExploreClear();
-        // AI 按钮的 VIP 锁：渲染后同步一次；登录态变化时再同步
-        if (typeof window._syncExploreAiLock === 'function') window._syncExploreAiLock();
-        if (!window._brAiLockHooked) {
-            window._brAiLockHooked = true;
-            document.addEventListener('br:auth-changed', function() {
-                if (typeof window._syncExploreAiLock === 'function') window._syncExploreAiLock();
-            });
-        }
     }
 
     // 供底部导航「搜索」页调用：渲染到独立的探索页容器
@@ -829,11 +790,8 @@
         if ((typeof window.isAISearchEnabled === 'function') && !window.isAISearchEnabled()) return false;
         return !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip());
     };
+    // 电台工坊（本地库形态）：搜索统一走本地电台库，不再路由到云端 AI 语义搜索。
     window._doExploreSearchUnified = function() {
-        if (window._exploreAiPrefOn() && typeof window._doExploreAISearch === 'function') {
-            window._doExploreAISearch();
-            return;
-        }
         window._doExploreSearch();
     };
     window._setExploreAiPref = function(on) {

@@ -525,7 +525,8 @@
                         </div>
                     </div>
                 </div>
-                <div class="mine-card" id="mineListeningCard" data-mine-collapse data-mine-lazy="_mineLoadListening">
+                <!-- 收听历史：依赖 fetchTopStations/fetchListeningHistory（云），本地库桩全空 → 恒「暂无收听记录」，首提形态下架 -->
+                <div class="mine-card" id="mineListeningCard" data-mine-collapse data-mine-lazy="_mineLoadListening" style="display:none;">
                     <div class="mine-card-title mine-card-clickable" id="mineListeningHeader">
                         <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg></span><span id="mineHistoryTitle">收听历史</span>
                         <span class="mine-row-value" id="mineListeningStats" style="font-size:11px;color:var(--gray-400);font-weight:400;"></span>
@@ -566,8 +567,8 @@
                         </div>
                     </div>
 
-                    <!-- 收藏与同步 -->
-                    <div class="mine-card" id="mineGroupDataCard" data-mine-collapse>
+                    <!-- 收藏与同步：云同步 FavGroupsSync.enabled=false、mineSyncFavorites no-op → 点了没反应，首提形态下架 -->
+                    <div class="mine-card" id="mineGroupDataCard" data-mine-collapse style="display:none;">
                         <div class="mine-card-title mine-card-clickable" mine-title-row>
                             <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 17l4 4 4-4'/><path d='M12 12v9'/><path d='M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3.12 12.09'/></svg></span><span id="mineGroupDataTitle">收藏与同步</span>
                             <span class="mine-row-value" id="mineGroupDataValue"></span>
@@ -587,7 +588,8 @@
 
     <!-- 新台登记（添加电台）：跳独立表单页，提交后由管理员人工审核入库。
          一行式卡片（与其它栏目同高）：描述并入点击行为，卡片本体不再占第二行 -->
-    <div class="mine-card" id="mineRegisterCard">
+    <!-- 新台登记：跳转 station-register.html，该页在本地库形态下不存在（404 死入口），首提形态下架 -->
+    <div class="mine-card" id="mineRegisterCard" style="display:none;">
         <div class="mine-card-title mine-card-clickable" onclick="if(window.mineOpenStationRegister)window.mineOpenStationRegister()">
             <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='2'/><path d='M16.24 7.76a6 6 0 0 1 0 8.49m7.05-11.41a10 10 0 0 1 0 14.04m-18.49 0a10 10 0 0 1 0-14.04m7.05 11.41a6 6 0 0 1 0-8.49'/></svg></span><span id="mineRegisterTitle">新台登记</span>
             <span class="mine-card-arrow">▸</span>

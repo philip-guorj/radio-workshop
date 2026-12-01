@@ -176,14 +176,16 @@
      * 固定 100 条上限，每次显示 24 条，点「显示更多」继续拉取。
      * 非会员：「加载更多」加 VIP 🔒；会员：可翻完这 100 条。
      */
+    /**
+     * 本地电台库搜索（电台工坊本地库形态）：
+     * 直接在 window.stations（用户导入/本地库）上按 名字/标签/国家/语言/域名 过滤，
+     * 不走 /explore 云桩（本地库下恒空）。无关键词且无筛选时提示先输入。
+     */
     window._doExploreSearch = function() {
-        console.log('[DEBUG] _doExploreSearch called');
         var resultsEl = document.getElementById('exploreResults');
-        console.log('[DEBUG] resultsEl:', resultsEl);
         if (!resultsEl) return;
         var keyword = document.getElementById('exploreKeyword');
         var kw = keyword ? keyword.value.trim() : '';
-        // 空关键词且无任何筛选 → 不发全量目录请求：聚焦输入框 + 3 秒温和内联提示（与搜索页提示同风格，不用 toast）
         var hasFilter = !!(_exploreState.continent || _exploreState.country || _exploreState.state
             || _exploreState.category || _exploreState.language);
         if (!kw && !hasFilter) {
@@ -191,14 +193,44 @@
             _showExploreNeedKwHint(keyword);
             return;
         }
-        // 有关键词/筛选时，结果优先：收起磁贴墙和语种行，避免用户还要先滚过几十个磁贴。
-        var _tiles = document.getElementById('exploreTiles');
-        if (_tiles) _tiles.style.display = 'none';
-        var _langRow = document.querySelector('.explore-lang-row');
-        if (_langRow) _langRow.style.display = 'none';
+        resultsEl.innerHTML = '';
         _exploreState.keyword = kw;
-        _exploreFetchAPI(kw, ++_exploreReqSeq, resultsEl);
+        _exploreLocalSearch(kw, hasFilter, resultsEl);
     };
+
+    /** 本地库搜索实现：过滤 window.stations，渲染到结果区（复用 _exploreResultsData 分页渲染）。 */
+    function _exploreLocalSearch(kw, hasFilter, resultsEl) {
+        var _t = window.t || function(k) { return k; };
+        var all = (Array.isArray(window.stations) ? window.stations : []) || [];
+        var q = String(kw || '').toLowerCase();
+        var filtered = all.filter(function(s) {
+            if (!s) return false;
+            // 有磁贴筛选态时按筛选（category 对应 tags，language/country/continent 对应字段）
+            if (hasFilter) {
+                if (_exploreState.category) {
+                    var tags = (s.tags || '').toLowerCase();
+                    if (tags.indexOf(_exploreState.category) === -1) return false;
+                }
+                if (_exploreState.language && ((s.language || '').toLowerCase().indexOf(_exploreState.language) === -1)) return false;
+                if (_exploreState.country && String(s.countrycode || s.country || '').toUpperCase() !== _exploreState.country.toUpperCase()) return false;
+                if (_exploreState.continent && String(s.continent || '').toLowerCase() !== _exploreState.continent.toLowerCase()) return false;
+            }
+            if (!q) return true;
+            var hay = [s.name, s.display_name, s.station_name, s.tags, s.language, s.country, s.url, s.url_resolved]
+                .map(function(x) { return String(x || '').toLowerCase(); }).join(' ');
+            return hay.indexOf(q) !== -1;
+        });
+        if (!filtered.length) {
+            resultsEl.innerHTML = '<div class="explore-empty">'
+                + (q ? _t('exploreNoResults', '未找到相关电台') : '本地电台库暂无电台，请先在「我的 → 导入清单」导入') + '</div>';
+            return;
+        }
+        var header = _t('exploreResultCount', '共 {0} 个结果').replace('{0}', filtered.length);
+        _exploreResultsData = { stations: filtered, offset: 0, pageSize: 12, keyword: kw };
+        resultsEl.innerHTML = '<div class="explore-result-header">' + header + '</div>'
+            + '<div class="category-grid"></div>';
+        _renderExploreChunk(resultsEl);
+    }
 
     /** 空关键词提示：灰色内联文字（.explore-hint 同款），插在输入行下方，3 秒自动移除；重复触发先清旧提示 */
     function _showExploreNeedKwHint(input) {
