@@ -413,25 +413,9 @@
             return;
         }
 
-        // 无 uuid 无法请求 AI，到此为止
-        if (!uuid) return;
+        // 电台工坊：本地库形态，无 AI 简介服务
+        return;
 
-        // 后台请求 AI 简介：只接受真正的 AI 结果，忽略服务端字段拼接的 fallback
-        var fetchFn = (typeof window.fetchWithTimeout === 'function') ? window.fetchWithTimeout : window.fetch;
-        var apiBase = (typeof window.getApiUrl === 'function') ? window.getApiUrl() : '';
-        fetchFn(apiBase + '/ai/describe?station_uuid=' + encodeURIComponent(uuid) + '&lang=' + encodeURIComponent(lang), 35000)
-            .then(function (resp) { if (!resp.ok) throw new Error('http ' + resp.status); return resp.json(); })
-            .then(function (data) {
-                if (currentStation !== st) return;
-                if (!data || data.source === 'fallback') return;
-                var text = data.description || data.ai_description || data.text || '';
-                var ok = acceptDescText(text, lang);
-                if (!ok) return;
-                if (cacheKey) descCache[cacheKey] = ok;
-                st.ai_description = ok; // 回写电台对象，与播放页/分享链路共享
-                fillDesc(st, ok); // 已关闭或换台时内部会丢弃，但缓存已留好
-            })
-            .catch(function () {});
     }
 
     // ---------- 开关 ----------

@@ -144,31 +144,16 @@
 
     var _exploreReqSeq = 0;
 
-    /** 同步 AI 按钮状态：VIP 才解锁；设置里关掉 AI 时直接隐藏 */
+    /** 电台工坊：无 AI 搜索 —— 恒隐藏所有 AI 入口，搜索按钮保持纯文字 */
     window._syncExploreAiLock = function() {
-        var aiEnabled = (typeof window.isAISearchEnabled === 'function') ? window.isAISearchEnabled() : true;
-        var isVip = !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip());
-        // P2（2026-11-07 插入修正）：AI 搜索是「仅 VIP 可设」的选项 —— 非 VIP / 功能关闭 → 整行隐藏
         var opt = document.getElementById('exploreAiOpt');
-        if (opt) {
-            opt.hidden = !(aiEnabled && isVip);
-            var chk = document.getElementById('exploreAiOptChk');
-            if (chk) chk.checked = !!(window._exploreAiPrefOn && window._exploreAiPrefOn());
-        }
-        // AI 选项开启时「搜索」按钮加 ✨ 前缀（视觉提示当前走 AI 语义搜索）
+        if (opt) opt.hidden = true;
         var sbtn = document.getElementById('exploreSearchBtn');
-        if (sbtn) {
-            var aiOn = !!(window._exploreAiPrefOn && window._exploreAiPrefOn());
-            sbtn.textContent = (aiOn ? 'AI · ' : '') + (window.t ? window.t('exploreSearch') : '搜索');
-        }
-        // 旧独立 AI 按钮（1349 及以前 DOM 兼容）
+        if (sbtn) sbtn.textContent = (window.t ? window.t('exploreSearch') : '搜索');
         var btn = document.getElementById('exploreAiBtn');
-        if (btn) {
-            btn.style.display = aiEnabled ? '' : 'none';
-            btn.classList.toggle('vip-locked', !isVip);
-        }
+        if (btn) btn.style.display = 'none';
         var lock = document.getElementById('exploreAiLock');
-        if (lock) lock.textContent = (aiEnabled && isVip) ? '' : 'VIP 🔒';
+        if (lock) lock.textContent = '';
     };
 
     /**
@@ -248,124 +233,6 @@
         else host.appendChild(div);
         setTimeout(function() { if (div.parentNode) div.remove(); }, 3000);
     };
-
-    /** AI 搜索：大白话语义检索。显式按钮触发，仅 VIP 可用。 */
-    window._doExploreAISearch = function() {
-        console.log('[DEBUG] _doExploreAISearch called');
-        var _t = window.t || function(k) { return k; };
-        var resultsEl = document.getElementById('exploreResults');
-        if (!resultsEl) { console.log('[DEBUG] exploreResults NOT FOUND'); return; }
-        console.log('[DEBUG] exploreResults found:', resultsEl);
-        if (!resultsEl) return;
-        var kwInput = document.getElementById('exploreKeyword');
-        var kw = kwInput ? kwInput.value.trim() : '';
-
-        if (!kw) {
-            if (typeof window.showToast === 'function') {
-                window.showToast(_t('aiNeedKeyword') || '先输入想听的场景或内容，再用 AI 搜索', 'info', 2600);
-            }
-            if (kwInput) kwInput.focus();
-            return;
-        }
-
-        var _tiles2 = document.getElementById('exploreTiles');
-        if (_tiles2) _tiles2.style.display = 'none';
-        var _langRow2 = document.querySelector('.explore-lang-row');
-        if (_langRow2) _langRow2.style.display = 'none';
-
-        window._syncExploreAiLock();
-        var isVip = !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip());
-        if (!isVip) {
-            if (window.Entitlement && window.Entitlement.showVipPrompt) {
-                window.Entitlement.showVipPrompt('AI 智能搜索');
-            }
-            return;
-        }
-
-        _exploreState.keyword = kw;
-        _exploreAISearch(kw, ++_exploreReqSeq, resultsEl);
-    };
-
-    /** 把 AI 理解出的核心词填回输入框，方便用户改完再搜 */
-    window._editAiIntent = function() {
-        var coreEl = document.querySelector('.ai-intent-core');
-        var input = document.getElementById('exploreKeyword');
-        if (!coreEl || !input) return;
-        input.value = coreEl.textContent.trim();
-        try { input.focus(); input.select(); } catch (e) {}
-        if (input.scrollIntoView) {
-            input.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-        if (typeof window.showToast === 'function') {
-            window.showToast((window.t ? window.t('aiEditHint') : '改完点「AI 智能搜索」重搜'), 'info', 2600);
-        }
-    };
-
-    /**
-     * AI 搜索实现。
-     * - 402：明确引导开通（这是用户主动点的按钮，不能静默降级成简单搜索）
-     * - 其他失败：退回简单搜索，避免白屏
-     */
-    async function _exploreAISearch(kw, seq, el) {
-        var _t = window.t || function(k) { return k; };
-        var apiBase = (typeof window.getApiUrl === 'function') ? window.getApiUrl('').replace(/\/+$/, '') : 'https://breezeradio.com.cn/api/v1';
-        var url = apiBase + '/ai/semantic-search?q=' + encodeURIComponent(kw) + '&limit=12&rerank=1';
-        if (window.Entitlement) {
-            url += '&platform=' + encodeURIComponent(window.Entitlement.platform())
-                 + '&device_id=' + encodeURIComponent(window.Entitlement.deviceId());
-        }
-        // VIP 判定依赖 Authorization 头：走 authApiFetch 带登录 token
-        var fetcher = (typeof window.authApiFetch === 'function')
-            ? window.authApiFetch
-            : function(u) { return fetch(u, { signal: AbortSignal.timeout(30000) }); };
-
-        el.innerHTML = '<div class="explore-loading">' + (_t('aiSearching') || 'AI 智能搜索中...') + '</div>';
-        try {
-            var r = await fetcher(url);
-            if (seq !== _exploreReqSeq) return;
-
-            if (r.status === 402) {
-                el.innerHTML = '<div class="explore-empty">'
-                    + (_t('aiVipRequired') || 'AI 智能搜索为会员功能，开通后可用') + '</div>';
-                if (window.Entitlement && window.Entitlement.showVipPrompt) {
-                    window.Entitlement.showVipPrompt('AI 智能搜索');
-                }
-                return;
-            }
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-
-            var j = await r.json();
-            if (seq !== _exploreReqSeq) return;
-            var data = (j && j.data) || [];
-            if (!data.length) {
-                el.innerHTML = '<div class="explore-empty">'
-                    + (_t('aiNoResult') || '没找到贴合的电台，换个说法试试') + '</div>';
-                return;
-            }
-            // AI 结果固定 12 条，不分页
-            _exploreResultsData = { stations: data, offset: 0, pageSize: 12, keyword: kw };
-
-            // 意图回显：让用户看到 AI 把你的话理解成了什么，并能直接改词重搜
-            var core = (j && (j.semantic_core || (j.intent && j.intent.semantic_core))) || '';
-            var intentBar = '';
-            if (core) {
-                intentBar = '<div class="ai-intent-bar">'
-                    + '<span class="ai-intent-label">' + (_t('aiUnderstood') || 'AI 理解为：') + '</span>'
-                    + '<span class="ai-intent-core">' + _escapeHtml(core) + '</span>'
-                    + '<button class="ai-intent-edit" onclick="_editAiIntent()">'
-                    + (_t('aiEditQuery') || '改词') + '</button>'
-                    + '</div>';
-            }
-
-            el.innerHTML = intentBar
-                + '<div class="explore-result-header">' + _t('exploreResultCount').replace('{0}', data.length) + '</div>'
-                + '<div class="category-grid"></div>';
-            _renderExploreChunk(el);
-        } catch (e) {
-            if (seq !== _exploreReqSeq) return;
-            _exploreFetchAPI(kw, ++_exploreReqSeq, el);
-        }
-    }
 
     /** 简单搜索：/explore 关键词 + 筛选。取至多 200 条，不做翻页。 */
     /** 单次 /explore 请求：参数构造与结果解析都收敛在这里，供原词与英文补充词并行调用；失败不抛错，返回 {ok,data} */

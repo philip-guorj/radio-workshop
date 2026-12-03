@@ -953,51 +953,16 @@
     // 与备用电台同样的策略：启动时立即用 APK 内嵌数据（秒开+离线兜底），
     // 后台静默从 API 拉最新数据更新
     function _refreshPlaylistsData() {
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        // 用 fetch（而非 XHR），15 秒超时（playlists 响应较大，弱网下 5s 不够曾被误杀）
-        var controller = new AbortController();
-        var timer = setTimeout(function() { controller.abort(); }, 15000);
-        fetch(apiBase + '/playlists', { signal: controller.signal, mode: 'cors' })
-            .then(function(r) { return r.ok ? r.json() : Promise.reject(r.status); })
-            .then(function(data) {
-                clearTimeout(timer);
-                if (data && data.playlists && data.playlists.length) {
-                    window.PLAYLISTS_DATA = data;
-                    // 当前处于场景歌单相关页面时，局部刷新对应区域
-                    _rerenderSceneSection();
-                }
-            })
-            .catch(function() { clearTimeout(timer); /* 无网络/超时/API 未就绪，静默跳过，继续用内嵌数据 */ });
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 刷新已移除）
     }
-    // 启动后稍后执行（不阻塞首页渲染）
-    setTimeout(_refreshPlaylistsData, 3000);
 
     // ============ 节假日作息方案（决定 工作日/周末 场景时间表） ============
     // 服务器 /api/v1/date-status 返回：法定放假日→weekend 时间表；调休补班的周六日→weekday 时间表。
     // 未就绪/离线时，slot 判定退回本地“按星期”判断。
     function _refreshDateStatus(retries) {
-        retries = retries || 0;
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        var controller = new AbortController();
-        var timer = setTimeout(function() { controller.abort(); }, 15000);
-        fetch(apiBase + '/date-status', { signal: controller.signal, mode: 'cors' })
-            .then(function(r) { return r.ok ? r.json() : Promise.reject(r.status); })
-            .then(function(data) {
-                clearTimeout(timer);
-                if (data && data.scheme) {
-                    window.DATE_STATUS = data;
-                    console.log('[SceneSlot] 作息方案:', data.date, data.scheme,
-                        data.is_holiday ? '(法定假日)' : (data.is_makeup_workday ? '(调休补班)' : ''));
-                    _rerenderSceneSection();
-                }
-            })
-            .catch(function() {
-                clearTimeout(timer); /* 离线/超时：先退回本地星期判断，稍后自动重试 */
-                if (retries < 4) {
-                    setTimeout(function() { _refreshDateStatus(retries + 1); }, (retries + 1) * 10000);
-                }
-            });
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 刷新已移除）
     }
+
     function _rerenderSceneSection() {
         if (window._currentCategory === 'recommend' || window._currentCategory === 'discover') {
             var sceneContainer = document.getElementById('pageHome');
@@ -1007,40 +972,16 @@
         }
     }
     // 启动后稍后执行（不阻塞首页渲染）
-    setTimeout(_refreshDateStatus, 3000);
 
     // ============ 全球热播 TOP 数据后台刷新 ============
     // 原静态文件 stations_top.js 改为 API 动态拉取：启动后先以内置/兜底数据秒开，
     // 后台静默从 /api/v1/stations/top 拉最新数据更新 window.TOP_DURATION_STATIONS
     function _refreshTopStations() {
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        // 用 fetch（而非 XHR），8 秒超时
-        var controller = new AbortController();
-        var timer = setTimeout(function() { controller.abort(); }, 8000);
-        fetch(apiBase + '/stations/top?limit=50', { signal: controller.signal, mode: 'cors' })
-            .then(function(r) { return r.ok ? r.json() : Promise.reject(r.status); })
-            .then(function(data) {
-                clearTimeout(timer);
-                if (data && data.data && data.data.length) {
-                    window.TOP_DURATION_STATIONS = data.data;
-                    // 如果当前在热播相关页面，局部刷新对应区域
-                    if (window._currentCategory === 'recommend') {
-                        var container = document.getElementById('pageHome');
-                        if (container) _renderRecommendPage(container);
-                    }
-                    // 热播类栏目以 showCategoryAll 覆盖层展示：若覆盖层正打开，用最新 TOP 数据重渲染
-                    var _hotOverlay = document.querySelector('.category-all-overlay[data-category-key="hot"], .category-all-overlay[data-category-key="localHot"]');
-                    if (_hotOverlay) {
-                        window.showCategoryAll(_hotOverlay.getAttribute('data-category-key'));
-                    }
-                }
-            })
-            .catch(function() { clearTimeout(timer); /* 无网络/超时/API 未就绪，静默跳过，继续用内置数据 */ });
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 刷新已移除）
     }
+
     // 启动后稍后执行（不阻塞首页渲染）
-    setTimeout(_refreshTopStations, 3000);
     // 服务器连通检测（启动后立即测一次，后续每 60 秒自动轮询）
-    setTimeout(_startConnectivityCheck, 100);
 
     // ============ 用户位置感知（每 60 秒更新，变化时重新拉取电台）============
     // 定位优先级：手动选择 > 浏览器定位 > IP 兜底，解析链由 user-location.js 负责，
@@ -1139,151 +1080,21 @@
     // 结果写入 window.NEARBY_STATIONS，完成后若在推荐页则局部刷新
     var _nearbyReqSeq = 0;
     function _fetchNearbyStations(loc) {
-        if (!loc || !loc.country) return;
-        var cc = (loc.country || '').toUpperCase();
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        var keys = [];
-        if (loc.state_name) keys.push(loc.state_name);
-        if (loc.state && loc.state !== loc.state_name) keys.push(loc.state);
-
-        var seq = ++_nearbyReqSeq;   // 请求序号：防止旧位置响应覆盖新位置结果
-        var collected = [];
-        var seen = {};
-
-        // 1477：走 /stations/nearby（不受会员搜索深度门控，不按在线状态裁剪），
-        // 一次拿满整个省/州，首屏 12 个 +「显示更多」分段放出
-        var NEARBY_LIMIT = 200;
-        function _pull(stateKey) {
-            var url = apiBase + '/stations/nearby?country=' + encodeURIComponent(cc)
-                + '&limit=' + NEARBY_LIMIT;
-            if (stateKey) url += '&state=' + encodeURIComponent(stateKey);
-            return fetch(url, { mode: 'cors' })
-                .then(function(r) { return r.ok ? r.json() : null; })
-                .then(function(j) {
-                    var batch = (j && (j.data || j)) || [];
-                    if (Array.isArray(batch)) {
-                        batch.forEach(function(s) {
-                            if (!s) return;
-                            var k = s.station_uuid || resolveStreamUrl(s) || s.id;
-                            if (k && !seen[k]) { seen[k] = 1; collected.push(s); }
-                        });
-                    }
-                })
-                .catch(function() {});
-        }
-
-        var steps = keys.slice();
-        var needFallback = keys.length > 0;
-        if (!steps.length) steps.push('');   // 无州省信息：直接国家级
-
-        var p = Promise.resolve();
-        steps.forEach(function(k) {
-            p = p.then(function() {
-                if (collected.length >= NEARBY_LIMIT) return;   // 已够上限条数，无需继续
-                return _pull(k);
-            });
-        });
-        p.then(function() {
-            if (collected.length === 0 && needFallback) return _pull('');   // 州省均无结果 → 国家级兜底
-        }).then(function() {
-            if (seq !== _nearbyReqSeq) return;   // 已被更新的请求取代，丢弃
-            if (collected.length === 0) {
-                // 线上没结果（含请求失败/超时）：退回本地兜底的同地区电台，
-                // 否则推荐页那一栏会一直停在「加载中」占位
-                if (typeof _nearbyLocalFallback === 'function' && cc) {
-                    var _fb = _nearbyLocalFallback(cc, loc.state, window.currentLanguage || 'english');
-                    if (_fb.length) {
-                        window.NEARBY_STATIONS = _fb;
-                        _paintNearbySection();
-                    }
-                }
-                return;
-            }
-            // 按距离排序：用户有 GPS 经纬度且电台有 geo_lat/geo_long 时启用
-            var userLat = loc.geo_lat;
-            var userLon = loc.geo_long;
-            if (typeof userLat === 'number' && typeof userLon === 'number') {
-                collected.sort(function(a, b) {
-                    var aLat = a.geo_lat, aLon = a.geo_long;
-                    var bLat = b.geo_lat, bLon = b.geo_long;
-                    if (aLat == null || aLon == null) return 1;
-                    if (bLat == null || bLon == null) return -1;
-                    return _haversineDist(userLat, userLon, aLat, aLon)
-                         - _haversineDist(userLat, userLon, bLat, bLon);
-                });
-            }
-            window.NEARBY_STATIONS = collected.slice(0, NEARBY_LIMIT);
-            window._nearbyCacheMeta = { cc: cc, state: loc.state || '' };
-            _writeNearbyCache(cc, loc.state, loc.state_name, window.NEARBY_STATIONS);
-            console.log('[nearby] ' + cc + (loc.state_name ? '/' + loc.state_name : '') + ' → ' + window.NEARBY_STATIONS.length + ' 个附近电台');
-            _paintNearbySection();
-        });
-    }
-    /** 附近电台结果就绪后刷新推荐页那一栏：优先就地补齐（不整页重渲染） */
-    function _paintNearbySection() {
-        if (typeof window._refreshNearbySection === 'function') {
-            window._refreshNearbySection(window.NEARBY_STATIONS);   // 该入口自己会按需退回整页重渲染
-            return;
-        }
-        if (window._currentCategory === 'recommend') {
-            var c = document.getElementById('pageHome');
-            if (c) _renderRecommendPage(c);
-        }
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 调用已移除）
     }
 
-    // 启动后先解析一次，之后每 60 秒轮询；手动切换地区时由 UserLocation 主动广播
-    if (window.UserLocation) {
-        window.UserLocation.subscribe(_applyUserLocation);
-        _fetchUserLocation();
-        _userLocationTimer = setInterval(_fetchUserLocation, 60 * 1000);
-    }
-
-    // ============ 服务器连通检测（固定阈值 + 连续失败确认）============
-    var _connectivityTimer = null;
     var _failStreak = 0;     // 连续失败次数，>=3 次才判定"断开"
     var CONNECT_OK_MS = 1000;    // <1s → 畅通
     var CONNECT_SLOW_MS = 3000;  // 1s~3s+ → 缓慢（慢≠断开，最多标"缓慢"）
     // 缓存最新检测结果，供所有页面渲染时使用
     window._connectivityStatus = { time: '', label: 'checking', dotColor: '#aaa' };
     function _checkConnectivity() {
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        var t0 = Date.now();
-        fetch(apiBase + '/ping', { mode: 'cors' })
-            .then(function(r) {
-                if (!r.ok) throw new Error(r.status);
-                return r.json();
-            })
-            .then(function() {
-                var ms = Date.now() - t0;
-                _failStreak = 0;  // 恢复成功，清零失败计数
-                var label = ms < CONNECT_OK_MS ? 'ok' : 'slow';
-                var dotColor = ms < CONNECT_OK_MS ? '#4caf50' : '#ff9800';
-                var timeStr = ('0' + new Date().getHours()).slice(-2) + ':' + ('0' + new Date().getMinutes()).slice(-2);
-                window._connectivityStatus = { time: timeStr, label: label, dotColor: dotColor };
-                _renderMineConnStatus();
-            })
-            .catch(function() {
-                // 单次失败不立即标"断开"，连续 3 次才确认（避免网络抖动误报）
-                _failStreak++;
-                var timeStr = ('0' + new Date().getHours()).slice(-2) + ':' + ('0' + new Date().getMinutes()).slice(-2);
-                if (_failStreak >= 3) {
-                    window._connectivityStatus = { time: timeStr, label: 'offline', dotColor: '#f44336' };
-                } else {
-                    window._connectivityStatus = { time: timeStr, label: 'slow', dotColor: '#ff9800' };
-                }
-                _renderMineConnStatus();
-            });
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 调用已移除）
     }
+
     // 每 60 秒轮询
     function _startConnectivityCheck() {
-        _checkConnectivity();
-        _fetchStationStats();
-        _renderMineConnStatus();
-        if (_connectivityTimer) clearInterval(_connectivityTimer);
-        _connectivityTimer = setInterval(function() {
-            _checkConnectivity();
-            _fetchStationStats();
-        }, 60000);
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 调用已移除）
     }
 
     // ============ 电台统计（底部显示：可用/今日新增/检测进度）============
@@ -1310,31 +1121,13 @@
         }
     }
     function _ensureStatsSub() {
-        if (_statsSubBound || !(typeof window._BRStats === 'object' && window._BRStats)) return;
-        _statsSubBound = true;
-        window._BRStats.subscribe(_applyStationStats);
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 调用已移除）
     }
+
     function _fetchStationStats() {
-        if (typeof window._BRStats === 'object' && window._BRStats) {
-            // P2-③ stats 单一真源：Promise 去重 + 60s TTL 缓存（与 server-status 探针共享同一请求）
-            _ensureStatsSub();
-            window._BRStats.get().then(_applyStationStats).catch(function() {
-                // 统计拉取失败不影响主流程，保留上次缓存
-            });
-            return;
-        }
-        // 兜底：stats-source.js 缺失时保留原直连 fetch 行为
-        var apiBase = (typeof window.getApiUrl === 'function' ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1');
-        fetch(apiBase + '/stats', { mode: 'cors' })
-            .then(function(r) {
-                if (!r.ok) throw new Error(r.status);
-                return r.json();
-            })
-            .then(_applyStationStats)
-            .catch(function() {
-                // 统计拉取失败不影响主流程，保留上次缓存
-            });
+        // 电台工坊：本地库形态，无云端数据源（原 br-api 调用已移除）
     }
+
     /** 生成连贯单段的统计信息（可用/今日新增 + 三项检测进度） */
     function _buildStatsHTML() {
         var _t = window.t || function(k) { return k; };

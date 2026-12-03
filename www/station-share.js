@@ -92,25 +92,9 @@
             });
         });
         
-        var aiPromise;
-        if (uuid) {
-            var aiLang = lang || 'zh';
-            aiPromise = fetch(API_BASE_URL + '/api/v1/ai/describe?station_uuid=' + uuid + '&lang=' + aiLang)
-                .then(function(r) { return r.json(); })
-                .then(function(data) {
-                    // 后端 AI 不可用时返回的字段拼接也跳过，只用真正的 AI 简介
-                    if (data.source === 'fallback') return '';
-                    var d = data.description || data.ai_description || '';
-                    // 二次兜底：服务端字段拼接文本特征
-                    if (/，来自.+电台，标签:/.test(d) || /, a .* radio station from .*\. Tags:/i.test(d)) return '';
-                    if (d === 'AI 生成失败' || d === 'AI generation failed') return '';
-                    return d;
-                })
-                .catch(function() { return ''; });
-        } else {
-            aiPromise = Promise.resolve('');
-        }
-        
+        // 电台工坊：本地库形态，无 AI 简介（分享走本地 Web Share）
+        var aiPromise = Promise.resolve('');
+
         // 5. 所有并行任务完成后，更新弹窗内容
         Promise.all([shortUrlPromise, aiPromise]).then(function(results) {
             var shortUrl = results[0];
@@ -122,17 +106,7 @@
                 var parts = shortUrl.split('/');
                 shortCode = parts[parts.length - 1] || '';
             }
-            if (shortCode || uuid) {
-                fetch((API_BASE_URL || 'https://breezeradio.com.cn') + '/api/v2/share/log', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        station_id: uuid,
-                        duration: 0,
-                        source: shortCode
-                    })
-                }).catch(function() {});
-            }
+            // 电台工坊：本地库形态，无分享日志上报
 
             // 构建完整的分享文本：优先使用浮动页已缓存的 AI 简介，无缓存时才调用 AI
             // 语言校验：AI 简介必须与当前界面语言匹配（按中文字符占比判断），否则弃用兜底字段拼接
@@ -248,165 +222,10 @@
      * 获取短链接
      */
     function _getShortUrl(originalUrl, callback) {
-        // 使用完整 API URL（兼容 App 内 WebView）
-        var apiUrl = API_BASE_URL + '/api/shorten';
-        
-        // 优先使用后端 API
-        fetch(apiUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ url: originalUrl })
-        })
-        .then(function(response) { return response.json(); })
-        .then(function(data) {
-            callback(data.short_url);
-        })
-        .catch(function() {
-            // 如果后端 API 失败，使用前端 Base62 编码缩短
-            _encodeShortUrl(originalUrl).then(function(shortUrl) {
-                callback(shortUrl);
-            });
-        });
+        // 电台工坊：本地库形态，无短链服务 —— 直接返回原始 URL（分享文本仍可播放）
+        if (typeof callback === 'function') callback(originalUrl);
     }
 
-    /**
-     * 前端 Base62 编码缩短 URL（降级方案）
-     * 注意：后端 /s/{code} 只认数据库里注册过的短码，
-     * 因此这里生成的短码必须同时 POST /api/shorten 注册，
-     * 否则打开会 404。注册失败则返回完整链接（保证可播放）。
-     */
-    function _encodeShortUrl(url) {
-        var encoder = new TextEncoder();
-        var data = encoder.encode(url);
-
-        return crypto.subtle.digest('SHA-256', data).then(function(hashBuffer) {
-            var hashArray = new Uint8Array(hashBuffer);
-            // 取前 6 字节拼接为整数（修复 parseInt 逗号解析 NaN 的 bug）
-            var hashInt = 0;
-            for (var i = 0; i < 6; i++) {
-                hashInt = hashInt * 256 + hashArray[i];
-            }
-            var base62 = _toBase62(hashInt);
-
-            // 先尝试注册到后端，让 /s/{code} 可解析
-            var apiUrl = API_BASE_URL + '/api/shorten';
-            return fetch(apiUrl, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ url: url })
-            }).then(function(resp) {
-                return resp.json();
-            }).then(function(d) {
-                if (d && d.short_url) return d.short_url;
-                // 注册失败（后端未收录），返回完整链接保证可播放
-                return url;
-            }).catch(function() {
-                // 后端不可用，直接返回完整链接
-                return url;
-            });
-        });
-    }
-
-    function _toBase62(num) {
-        var BASE62 = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-        if (num === 0) return BASE62[0];
-        var result = [];
-        while (num > 0) {
-            result.push(BASE62[num % 62]);
-            num = Math.floor(num / 62);
-        }
-        return result.reverse().join('');
-    }
-
-
-
-
-
-
-
-    function _copyToClipboard(text, onSuccess, onFail) {
-        // 1. 优先使用 Capacitor Clipboard 插件（Android WebView）
-        var capClipboard = null;
-        try { capClipboard = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Clipboard; } catch(e) {}
-        if (capClipboard && capClipboard.write) {
-            capClipboard.write({
-                string: text
-            }).then(function() {
-                if (onSuccess) onSuccess();
-                if (window.showToast) window.showToast(window.t ? window.t('shareLinkCopied') : '电台链接已复制，赶快去粘贴分享吧', 'info', 5000);
-            }).catch(function() {
-                _webClipboardCopy(text, onSuccess, onFail);
-            });
-            return;
-        }
-        _webClipboardCopy(text, onSuccess, onFail);
-    }
-
-    function _webClipboardCopy(text, onSuccess, onFail) {
-        // 2. 使用 Web Clipboard API
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function() {
-                if (onSuccess) onSuccess();
-                if (window.showToast) window.showToast(window.t ? window.t('shareLinkCopied') : '电台链接已复制，赶快去粘贴分享吧', 'info', 5000);
-            }).catch(function() {
-                _fallbackCopy(text, onSuccess, onFail);
-            });
-        } else {
-            _fallbackCopy(text, onSuccess, onFail);
-        }
-    }
-
-    function _fallbackCopy(text, onSuccess, onFail) {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.style.position = 'fixed';
-        ta.style.left = '0';
-        ta.style.top = '0';
-        ta.style.width = '1px';
-        ta.style.height = '1px';
-        ta.style.opacity = '0.01';
-        ta.style.pointerEvents = 'none';
-        ta.style.zIndex = '-1';
-        ta.readOnly = true;
-        document.body.appendChild(ta);
-        try {
-            ta.focus();
-            ta.select();
-            var ok = document.execCommand('copy');
-            if (ok) {
-                if (onSuccess) onSuccess();
-                if (window.showToast) window.showToast(window.t ? window.t('shareLinkCopied') : '电台链接已复制，赶快去粘贴分享吧', 'info', 5000);
-            } else {
-                if (onFail) onFail();
-            }
-        } catch (e) {
-            if (onFail) onFail();
-        }
-        document.body.removeChild(ta);
-    }
-
-    // 暴露给虚拟滚动等其他模块（使用 getter/setter 保持同步）
-    Object.defineProperty(window, 'currentLanguage', {
-        get() { return currentLanguage; },
-        set(val) { currentLanguage = val; },
-        configurable: true
-    });
-    // P4：移除 setter —— 所有写操作已收口到 BRState.setDisplayList（原地调和，P2），
-    // 原生重推副作用已改由 subscribe('displaylist', pushDisplayListToNative) 承载（station-state.js P3）。
-    // 仅保留 getter 作为只读镜像：180 个读站点继续经 window._currentDisplayList 访问，不再可被直接写绕过。
-    Object.defineProperty(window, '_currentDisplayList', {
-        get() { return _currentDisplayList; },
-        configurable: true
-    });
-
-    // ============ ExoPlayer 播放状态确认轮询 ============
-    // 点击/切换电台时，图标立即进入等待状态（月亮脉动）并停止字幕滚动，
-    // 等 ExoPlayer 确认真正开始播放后才切换到太阳旋转+字幕滚动。
-    // 防止电台链接无法播放时仍错误显示"太阳旋转+滚动字幕"
-    // 【2026-11-20 折中方案】不做"停旧再播新"（静音空窗风险），改为"播放态诚实"：
-    // isPlaying() 只说明"有台在响"，慢台起播期间可能是旧台残留 → 必须再比对原生
-    // getCurrentOriginalUrl() 是否等于本次目标台真实源站 URL，匹配才算新台真起播。
-    // 不匹配时保持月亮脉动（连接中），不误报播放成功。
     /** 归一化播放 URL：剥协议/代理包装，取可用于比对的源站标识。
      *  原生 getCurrentOriginalUrl() 已剥 exoplayer:// + direct:// + tencent://；
      *  JS 侧 BR.currentExoPlayerUrl 需做同样处理。代理地址则解出 url= 参数。 */

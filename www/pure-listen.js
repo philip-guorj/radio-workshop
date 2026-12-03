@@ -1807,58 +1807,10 @@
         if (!st._plAI) st._plAI = {};
         if (st._plAI[lang]) { applyAI(uuid, st._plAI[lang]); return; }
         if (state.aiFor === uuid + ':' + lang) return;
-        // 1580：缓存未命中时先出「加载中…」，避免信息页空白
-        if (stationKey(currentStation()) === uuid) {
-            el.infoAILabel.textContent = t('pureInfoAI', 'AI 简介');
-            el.infoAI.textContent = t('pureInfoAILoading', '加载中…');
-        }
-        state.aiFor = uuid + ':' + lang;
-        var apiBase = (typeof window.getApiUrl === 'function') ? window.getApiUrl() : 'https://breezeradio.com.cn/api/v1';
-        var ctl = (typeof AbortController === 'function') ? new AbortController() : null;
-        var timer = ctl ? setTimeout(function () { ctl.abort(); }, 30000) : null;
-        fetch(apiBase + '/ai/describe?station_uuid=' + encodeURIComponent(uuid) + '&lang=' + lang + directApiParams(st, uuid),
-            { mode: 'cors', signal: ctl ? ctl.signal : undefined })
-            .then(function (r) { return r.ok ? r.json() : null; })
-            .then(function (data) {
-                if (timer) clearTimeout(timer);
-                if (state.aiFor === uuid + ':' + lang) state.aiFor = '';
-                var text = data ? (data.description || data.ai_description || data.text || '') : '';
-                text = String(text || '').trim();
-                if (!text) {
-                    // 1410：直连台服务端无 AI 简介（404/空）——给出可见说明，不再空白
-                    if (uuid.indexOf('direct-') === 0 && stationKey(currentStation()) === uuid) {
-                        el.infoAILabel.textContent = t('pureInfoAI', 'AI 简介');
-                        el.infoAI.textContent = t('pureAIDirect', '直连电台暂无 AI 简介');
-                    }
-                    return;
-                }
-                // 1580：接受服务端 fallback 兜底文案（不再静默丢弃），但不缓存到 _plAI
-                // （fallback 是模板拼装、质量不如真实 AI 生成，显示总比空白好）
-                if (/，来自.+电台，标签:/.test(text)) {
-                    if (stationKey(currentStation()) === uuid) applyAI(uuid, text);
-                    return;
-                }
-                if (/,\s*a\s.*\sradio station from .*\. Tags:/i.test(text)) {
-                    if (stationKey(currentStation()) === uuid) applyAI(uuid, text);
-                    return;
-                }
-                if (lang === 'zh') {
-                    var zh = (text.match(/[\u4e00-\u9fff]/g) || []).length;
-                    if (zh / Math.max(text.length, 1) < 0.3) return;
-                }
-                st._plAI[lang] = text;
-                try { st.ai_description = text; } catch (e) {}
-                applyAI(uuid, text);
-            })
-            .catch(function () {
-                if (timer) clearTimeout(timer);
-                if (state.aiFor === uuid + ':' + lang) state.aiFor = '';
-                // 1580：加载失败时清除「加载中…」提示，给出兜底说明
-                if (stationKey(currentStation()) === uuid) {
-                    el.infoAILabel.textContent = t('pureInfoAI', 'AI 简介');
-                    el.infoAI.textContent = t('pureAIError', '简介加载失败');
-                }
-            });
+        // 电台工坊：本地库形态，无 AI 简介服务
+        if (el.infoAILabel) el.infoAILabel.textContent = '';
+        if (el.infoAI) el.infoAI.textContent = '';
+        state.aiFor = '';
     }
     function applyAI(uuid, text) {
         if (stationKey(currentStation()) !== uuid) return;

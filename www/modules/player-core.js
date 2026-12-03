@@ -229,11 +229,7 @@
             var sid = station.station_uuid || station.stationuuid || station.id;
             var _uuidRe = /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/;
             if (!sid || !_uuidRe.test(String(sid))) return;
-            fetch('https://breezeradio.com.cn/api/v1/checkin', {
-                method: 'POST', headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ station_id: String(sid), delay_ms: Math.round(delayMs || 0), success: !!ok })
-            }).catch(function () {});
-            console.log('📡 自动上报延迟: ' + Math.round(delayMs || 0) + 'ms' + (note || ''));
+            // 电台工坊：本地库形态，无服务端 checkin 上报；仅保留本地延迟字段刷新
             if (ok && delayMs > 0) {
                 station.delay_ms = Math.round(delayMs);
                 station.lastcheckok = true;
@@ -450,22 +446,9 @@
         }, _NETWORK_STABLE_DELAY);
     }
 
-    // ==================== 回传统计上报 ====================
+    // ==================== 回传统计上报（电台工坊：本地库无上报） ====================
     function reportPlayback(station, delayMs, success) {
-        if (!station) return;
-        var sid = station.station_uuid || station.stationuuid || station.id;
-        if (!sid) return;
-        var UUID_RE = /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/;
-        if (!UUID_RE.test(String(sid))) return;
-        var ok = (typeof success === 'boolean') ? success : true;
-        try {
-            var body = JSON.stringify({station_id: String(sid), delay_ms: Math.round(delayMs || 0), success: ok});
-            var checkinTimeout = new Promise(function(_, reject) { setTimeout(function() { reject(new Error('Timeout')); }, 5000); });
-            Promise.race([
-                fetch('https://breezeradio.com.cn/api/v1/checkin', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: body }),
-                checkinTimeout
-            ]).catch(function(){});
-        } catch(e) {}
+        // 保留函数签名兼容调用方；本地库形态不向任何服务端上报
     }
 
     // ==================== 导出 ====================

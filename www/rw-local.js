@@ -173,6 +173,21 @@
     off: function () {},
   };
 
+  // ============ 5b. 已移除功能的空桩（防残留调用报错）============
+  // 电台工坊已彻底删除：行为统计/响度上报/云同步/定位/服务器状态/排行。
+  // 保留函数名与空实现，兼容 fork 代码中散落的 guard 调用（window.xxx && xxx()）。
+  window.trackBehavior = {
+    event: function () {},
+    pageView: function () {},
+    click: function () {},
+    custom: function () {},
+  };
+  window.LoudnessCollector = { onPlay: function () {}, onStop: function () {}, flush: function () {} };
+  window.AudioRUM = { recordExit: function () {}, record: function () {}, flush: function () {} };
+  window.mineSyncFavorites = function () { return Promise.resolve(); };
+  window.getGeoStationLang = function (cb) { if (typeof cb === 'function') cb(null); };
+  window._brServerStatus = null;
+
   // ============ 6. 引擎兼容 shim ============
   // 寰宇听风 stream-router.js 的 window.StreamRouter 是 {createRouter,...}，
   // 而 stream-diagnose.js 期待顶层 detectType。补一个惰性兼容方法。

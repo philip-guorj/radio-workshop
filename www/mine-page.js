@@ -228,27 +228,13 @@
         var sep = t('mineSummaryAutoSep', ' · ');
         el.textContent = t('mineAutoPlay', '自动播放').replace(/^[^\u4e00-\u9fa5A-Za-z]+/, '') + ' ' +
             (on ? t('mineSummaryAutoOn', '开') : t('mineSummaryAutoOff', '关'));
-        // 音量稳定（VIP）状态
+        // 音量稳定状态（本地功能，无 VIP 门控）
         try {
-            var isVip = !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip());
-            if (isVip) {
-                var vsOn = (typeof window.getSetting === 'function')
-                    ? !!window.getSetting('radioVolumeStabilization', true) : true;
-                el.textContent += sep + t('mineVolStabTitle', '音量稳定') + ' ' +
-                    (vsOn ? t('mineSummaryAutoOn', '开') : t('mineSummaryAutoOff', '关'));
-            }
+            var vsOn = (typeof window.getSetting === 'function')
+                ? !!window.getSetting('radioVolumeStabilization', true) : true;
+            el.textContent += sep + t('mineVolStabTitle', '音量稳定') + ' ' +
+                (vsOn ? t('mineSummaryAutoOn', '开') : t('mineSummaryAutoOff', '关'));
         } catch (e) {}
-    }
-
-    function refreshDataGroup() {
-        var el = $('mineGroupDataValue');
-        if (!el) return;
-        var loggedIn = false;
-        try { loggedIn = !!(window.isLoggedIn && window.isLoggedIn()); } catch (e) {}
-        var sep = t('mineSummaryThemeSep', ' · ');
-        el.textContent = loggedIn
-            ? (t('mineSummarySync', '同步') + sep + t('mineSummaryDl', '下载'))
-            : t('mineAccountGuest', '未登录');
     }
 
     function refreshAboutGroup() {
@@ -267,48 +253,6 @@
     }
 
     // ---------- 账号头部 ----------
-    function refreshAccountHead() {
-        var nameEl = $('mineAccountTitle');
-        var subEl = $('mineAccountSub');
-        var avEl = $('mineAvatar');
-        if (!nameEl || !subEl) return;
-
-        var loggedIn = false, info = null;
-        try {
-            loggedIn = !!(window.isLoggedIn && window.isLoggedIn());
-            info = (window.getUserInfo && window.getUserInfo()) || null;
-        } catch (e) {}
-
-        if (loggedIn) {
-            var nm = (info && (info.name || info.nickname || info.email)) || t('mineAccountUser', '用户');
-            nameEl.textContent = nm;
-            var sub = (info && info.email) ? info.email : t('mineAccountFree', '普通用户');
-            var vip = false, isTrial = false;
-            try {
-                vip = !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip());
-                isTrial = !!(window.Entitlement && window.Entitlement.isTrial && window.Entitlement.isTrial());
-            } catch (e) {}
-            if (vip && isTrial) {
-                var rem = (window.Entitlement.getVipRemainingDays ? window.Entitlement.getVipRemainingDays() : null);
-                sub = t('mineAccountTrialBadge', 'VIP 体验中')
-                    + (rem != null && rem > 0 ? t('mineAccountTrialLeft', '（剩 {0} 天）').replace('{0}', rem) : '')
-                    + ' · ' + sub;
-            } else if (vip) {
-                sub = 'VIP · ' + sub;
-            }
-            subEl.textContent = sub;
-            if (avEl) {
-                avEl.textContent = String(nm).trim().charAt(0).toUpperCase() || '👤';
-                avEl.style.background = '';
-            }
-        } else {
-            nameEl.textContent = t('mineAccountGuest', '未登录');
-            subEl.textContent = t('mineGuestHint', '点击登录');
-            if (avEl) avEl.textContent = '👤';
-        }
-    }
-
-    // ---------- 组标题（随语言切换） ----------
     function refreshLabels() {
         setText('mineGroupCommonTitle', t('mineGroupNameCommon', '常用'));
         setText('mineListenModeTitle', t('mineListenMode', '收听模式'));
@@ -349,7 +293,6 @@
 
     var refreshAll = function () {
         try { refreshLabels(); } catch (e) {}
-        try { refreshAccountHead(); } catch (e) {}
         try { refreshAudible(); } catch (e) {}
         try { refreshUiLang(); } catch (e) {}
         try { refreshTheme(); } catch (e) {}
@@ -359,7 +302,6 @@
         try { refreshCarMode(); } catch (e) {}
         try { refreshPlayGroup(); } catch (e) {}
         try { refreshListenCap(); } catch (e) {}
-        try { refreshDataGroup(); } catch (e) {}
         try { refreshAboutGroup(); } catch (e) {}
     };
     window.refreshMineSummaries = refreshAll;

@@ -22,26 +22,13 @@
     window.getSetting = getSetting;
     window.setSetting = setSetting;
 
-    // AI 搜索开关（无次数限制）
-    window.isAISearchEnabled = function() { return getSetting('radioAISearch', true); };
+    // 电台工坊：无 AI 搜索（本地库形态），AI 开关恒关
+    window.isAISearchEnabled = function() { return false; };
+    window.checkAndUseAISearch = function() { return false; };
+    window.getAISearchRemaining = function() { return 0; };
+
     // 自动播放开关
     window.isAutoPlayEnabled = function() { return getSetting('radioAutoPlay', true); };
-
-    // ============ 外部接口：AI 搜索（无限制） ============
-
-    /**
-     * 检查能否使用 AI 搜索（仅检查开关状态，无次数限制）
-     */
-    window.checkAndUseAISearch = function() {
-        return getSetting('radioAISearch', true);
-    };
-
-    /**
-     * 获取 AI 搜索剩余次数（已取消限制，始终返回 99）
-     */
-    window.getAISearchRemaining = function() {
-        return 99;
-    };
 
     // ============ 关于面板 ============
 

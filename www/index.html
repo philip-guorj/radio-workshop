@@ -37,13 +37,13 @@
     <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1284x2778.png">
     <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1179x2556.png">
     <meta name="description" content="电台工坊 - 自建电台信息工具">
-    <meta name="version" content="0.3.0">
+    <meta name="version" content="0.4.0">
     <meta name="app-version-code" content="1">
     <title>电台工坊</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.3.0&sb=rw">
+    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.4.0&sb=rw">
     <script>
         // 全局 JS 错误捕获（用于诊断闪退）
         window.onerror = function(msg, url, line, col, err) {
@@ -87,7 +87,7 @@
 
         // ============ SW 版本缓存清除：旧版 APK 升级时重置 SW 缓存 ============
         (function() {
-            window.CURRENT_APP_VER = (document.querySelector('meta[name="version"]') || {}).content || '0.3.0';
+            window.CURRENT_APP_VER = (document.querySelector('meta[name="version"]') || {}).content || '0.4.0';
             var storedVer = localStorage.getItem('br_app_ver_sw');
             if (storedVer !== CURRENT_APP_VER) {
                 localStorage.setItem('br_app_ver_sw', CURRENT_APP_VER);
@@ -166,24 +166,17 @@
     <script defer src="stream-router.js"></script>
     <script defer src="audio-prefetch.js"></script>
     <script defer src="event-bus.js"></script>
-    <script defer src="stats-source.js"></script>
-    <script defer src="heartbeat-beacon.js"></script>
-    <script defer src="server-status.js"></script>
     <script defer src="i18n-manager.js"></script>
     <script defer src="safe-sources.js"></script>
-    <script defer src="user-location.js"></script>
     <script defer src="language-prefs.js"></script>
     <script defer src="audio-context.js"></script>
     <script defer src="visualization.js"></script>
     <script defer src="volume-stabilizer.js"></script>
-    <script defer src="loudness-collector.js"></script>
     <script defer src="station-hls.js"></script>
     <script defer src="station-util.js"></script>
     <script defer src="station-state.js"></script>
     <script defer src="modules/player-core.js"></script>
-    <script defer src="listen-heartbeat.js"></script>
     <script defer src="install-hint.js"></script>
-    <script defer src="audio-rum.js"></script>
     <script defer src="quality-tiers.js"></script>
     <script defer src="station-media.js"></script>
     <script defer src="station-player-page.js"></script>
@@ -208,8 +201,6 @@
     <script defer src="subtitle-client.js"></script>
     <script defer src="rw-subtitle.js"></script>
     <script defer src="mine-page.js"></script>
-    <script defer src="region-picker.js"></script>
-    <script defer src="js/user-behavior.js"></script>
     <script defer src="gesture-handler.js"></script>
     <script defer src="longpress-favorite.js"></script>
     <script defer src="page-router.js"></script>
@@ -222,7 +213,7 @@
         // ============ Toast 通知 - 已禁用（产品决定：弹出式通知不再展示，保留函数签名兼容调用方）============
         window.showToast = function() {};
     </script>
-    <link rel="stylesheet" href="styles.css?v=0.3.0&sb=rw">
+    <link rel="stylesheet" href="styles.css?v=0.4.0&sb=rw">
 </head>
 <body>
 
@@ -567,51 +558,11 @@
                         </div>
                     </div>
 
-                    <!-- 收藏与同步：云同步 FavGroupsSync.enabled=false、mineSyncFavorites no-op → 点了没反应，首提形态下架 -->
-                    <div class="mine-card" id="mineGroupDataCard" data-mine-collapse style="display:none;">
-                        <div class="mine-card-title mine-card-clickable" mine-title-row>
-                            <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 17l4 4 4-4'/><path d='M12 12v9'/><path d='M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3.12 12.09'/></svg></span><span id="mineGroupDataTitle">收藏与同步</span>
-                            <span class="mine-row-value" id="mineGroupDataValue"></span>
-                            <span class="mine-card-arrow">▸</span>
-                        </div>
-                        <div class="mine-card-body" id="mineGroupDataBody">
-                            <div class="mine-sub" id="mineSyncCard">
-                                <div class="mine-sub-head" id="mineSyncTitle">☁️ 同步收藏</div>
-                                <div class="mine-sub-body">
-                                    <div id="mineSyncModeTabs"></div>
-                                    <div id="mineSyncStatus" style="text-align:center;font-size:12px;color:var(--gray-500);margin:8px 0;min-height:18px;"></div>
-                                    <button id="mineSyncNowBtn" onclick="mineSyncFavorites()" style="width:100%;padding:10px;background:var(--primary);color:#fff;border:none;border-radius:10px;cursor:pointer;font-size:14px;font-weight:500;"></button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-    <!-- 新台登记（添加电台）：跳独立表单页，提交后由管理员人工审核入库。
-         一行式卡片（与其它栏目同高）：描述并入点击行为，卡片本体不再占第二行 -->
-    <!-- 新台登记：跳转 station-register.html，该页在本地库形态下不存在（404 死入口），首提形态下架 -->
-    <div class="mine-card" id="mineRegisterCard" style="display:none;">
-        <div class="mine-card-title mine-card-clickable" onclick="if(window.mineOpenStationRegister)window.mineOpenStationRegister()">
-            <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='2'/><path d='M16.24 7.76a6 6 0 0 1 0 8.49m7.05-11.41a10 10 0 0 1 0 14.04m-18.49 0a10 10 0 0 1 0-14.04m7.05 11.41a6 6 0 0 1 0-8.49'/></svg></span><span id="mineRegisterTitle">新台登记</span>
-            <span class="mine-card-arrow">▸</span>
-        </div>
-    </div>
-
     <!-- 本地电台库（本地库为主方案）：下载全量电台到手机本地，离线可听、无需会员。
          点击开 showLocalDbPanel（状态 + 下载 + 清除）。一行式卡片，与「新台登记」同高 -->
     <div class="mine-card" id="mineLocalDbCard">
         <div class="mine-card-title mine-card-clickable" onclick="if(window.showLocalDbPanel)window.showLocalDbPanel()">
             <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='12' cy='5' rx='9' ry='3'/><path d='M3 5v14a9 3 0 0 0 18 0V5'/><path d='M3 12a9 3 0 0 0 18 0'/></svg></span><span id="mineLocalDbTitle">💾 本地电台库</span>
-            <span class="mine-card-arrow">▸</span>
-        </div>
-    </div>
-
-    <!-- 电台库商店（radiolist 前台，整库¥99 买断 / 分类子集按量计价 / 免费层）。
-         首次提审隐藏：当前 www 内没有 showStorePanel 实现（点击无反应 = 死入口），
-         且属「App 内展示站外购买数字内容」，3.1.1/3.1.3 风险高。
-         以后要放进 App，先补 showStorePanel 并确认合规，再摘掉 display:none。 -->
-    <div class="mine-card" id="mineStoreCard" style="display:none;">
-        <div class="mine-card-title mine-card-clickable" onclick="if(window.showStorePanel)window.showStorePanel()">
-            <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='21' r='1'/><circle cx='20' cy='21' r='1'/><path d='M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6'/></svg></span><span id="mineStoreTitle">🛒 电台库商店</span>
             <span class="mine-card-arrow">▸</span>
         </div>
     </div>
@@ -672,8 +623,6 @@
                                     <span id="minePrivacyTitle"></span><span class="mine-sub-chev">›</span>
                                 </div>
                             </div>
-                            <div class="mine-sub mine-sub-link" id="mineReportCard" onclick="if(window.openReportFromMine)window.openReportFromMine()">
-                                <div class="mine-sub-head" id="mineReportTitle"></div>
                                 <span class="mine-sub-chev">›</span>
                             </div>
                             <div class="mine-sub" id="mineAboutCard">
@@ -685,11 +634,6 @@
                         </div>
                     </div>
                 </section>
-                <!-- P2（2026-11-07）：服务器状态运营信息由各列表页迁入「我的」（station-data.js 60s 轮询刷新以下两个 id） -->
-                <div class="mine-server-status" id="mineServerStatus">
-                    <div class="page-footer-status" id="mineConnStatus"><span class="cstatus-dot" style="color:#aaa">●</span> <span id="mineConnText"></span></div>
-                    <div class="page-footer-stats" id="pageFooterStats"></div>
-                </div>
             </div>
         </div>
 
@@ -900,115 +844,6 @@
 
             // 初始化乒乓视图键（由 station-manager.js 的 setViewMode 直接同步）
 
-            // 排行列表点击处理（从全局存储的数据中查找）
-            window.playRankingStation = function(idx) {
-                var list = window._rankingData;
-                if (!list || !list[idx]) return;
-                var st = list[idx];
-                window.playDirectUrl(st.url || st.url_resolved, st.station_name, st.favicon, st.station_id);
-            };
-
-
-            // 收听排行
-            window.showListeningRanking = function(btn) {
-                var _t = window.t || function(k) { return k; };
-                window.currentLanguage = 'ranking';
-
-                // 销毁虚拟滚动
-                if (typeof window._destroyVirtualScroll === 'function') {
-                    window._destroyVirtualScroll();
-                }
-                var wrapper = document.getElementById('virtualScrollWrapper');
-                var listEl = document.getElementById('stationList');
-                if (wrapper && listEl && wrapper.parentNode) {
-                    wrapper.parentNode.insertBefore(listEl, wrapper);
-                    wrapper.remove();
-                }
-
-                // 更新筛选按钮 active 状态
-                document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
-                if (btn) btn.classList.add('active');
-
-                if (!listEl) {
-                    listEl = document.getElementById('stationList');
-                    if (!listEl) return;
-                }
-
-                listEl.innerHTML = '<div class="loading" style="text-align:center;padding:40px 0;"><div class="spinner"></div><p style="margin-top:12px;font-size:13px;color:#94a3b8;">' + _t('historyLoading') + '</p></div>';
-                listEl.style.paddingTop = '';
-                listEl.style.paddingBottom = '';
-                if (typeof window.updateHeaderPlaceholder === 'function') window.updateHeaderPlaceholder();
-
-                var apiUrl = (typeof getApiUrl === 'function' ? getApiUrl() : '');
-                var fetchFn = typeof apiFetch === 'function' ? apiFetch : fetch;
-                fetchFn(apiUrl.replace('/api/v1', '') + '/api/v2/ranking', {}, 15000)
-                    .then(function(resp) {
-                        if (resp.ok) return resp.json();
-                        return resp.json().then(function(body) {
-                            var detail = body && (body.detail || body.error || body.message || '');
-                            throw new Error(detail || ('HTTP ' + resp.status));
-                        }, function() {
-                            throw new Error('HTTP ' + resp.status);
-                        });
-                    })
-                    .then(function(json) {
-                        var data = json && json.data ? json.data : [];
-                        if (!data.length) {
-                            listEl.innerHTML = '<div style="text-align:center;font-size:13px;color:#94a3b8;padding:40px 0;">' + _t('historyNoData') + '</div>';
-                            return;
-                        }
-                        window._rankingData = data;
-                        var html = data.map(function(st, idx) {
-                            if (!st) return '';
-                            var name = st.station_name || _t('unknownStation');
-                            // 构造 station 对象供 renderStationItemHTML 使用
-                            var stationObj = {
-                                name: name,
-                                url: st.url || st.url_resolved || '',
-                                url_resolved: st.url_resolved || st.url || '',
-                                favicon: st.favicon || '',
-                                country: st.country || '',
-                                codec: st.codec || '',
-                                bitrate: st.bitrate || 0,
-                                tags: st.tags || '',
-                                language: st.language || '',
-                                delay_ms: st.delay_ms || 0,
-                                lastcheckok: st.lastcheckok
-                            };
-                            return window.renderStationItemHTML(stationObj, {
-                                idPrefix: 'station-item-rank-',
-                                idSuffix: idx,
-                                onclick: 'playRankingStation',
-                                rankPrefix: (idx + 1) + '. ',
-                                favBtnHandler: 'toggleRankingFavorite(' + idx + ')'
-                            });
-                        }).join('');
-                        listEl.innerHTML = html;
-                        listEl.style.paddingTop = '';
-                        listEl.style.paddingBottom = '';
-                        if (typeof window.updateHeaderPlaceholder === 'function') window.updateHeaderPlaceholder();
-                    })
-                    .catch(function(err) {
-                        var errMsg = (err && (err.detail || err.message || err.error)) || _t('historyLoadError');
-                        listEl.innerHTML = '<div style="text-align:center;font-size:13px;color:#ef4444;padding:40px 0;">' + errMsg + '</div>';
-                        if (typeof window.showToast === 'function') {
-                            window.showToast(errMsg, 'error', 4000);
-                        }
-                    });
-            };
-
-
-            // 顶部搜索框连接状态指示器 — 轮询 _brServerStatus 实时变色
-            var searchBox = document.querySelector('.top-search-box');
-            if (searchBox) {
-                function syncStatus() {
-                    var s = window._brServerStatus;
-                    if (!s) return;
-                    searchBox.dataset.status = s.get();
-                }
-                syncStatus();
-                setInterval(syncStatus, 2000);
-            }
             // 初始化手势模块（必须放在所有脚本之后）
             if (typeof window.initGestures === 'function') {
                 window.initGestures();
@@ -1126,20 +961,13 @@
 
             // ============ Service Worker 注册（本地预览时跳过）============
             if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
-                navigator.serviceWorker.register('sw.js?v=0.3.0', { scope: '/', updateViaCache: 'none' })
+                navigator.serviceWorker.register('sw.js?v=0.4.0', { scope: '/', updateViaCache: 'none' })
                     .then(function(reg) {
                         console.log('[SW] 注册成功, scope:', reg.scope);
                     })
                     .catch(function(err) {
                         console.warn('[SW] 注册失败:', err);
                     });
-            }
-
-            // ============ 服务器状态监测 ============
-            if (window._brServerStatus) {
-                window._brServerStatus.start();
-
-
             }
 
         });
