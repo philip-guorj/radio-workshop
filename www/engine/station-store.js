@@ -29,7 +29,7 @@
   // ─────────────────────────────────────────────
   function makeSqliteStore() {
     var DB = 'rw'; // capacitor-sqlite 数据库名
-    var D = global.RW_SQLITE_DDL || { DDL: [], INDEXES: [], COLS: [] };
+    var D = global.RW_SQLITE_DDL || { DDL: [], INDEXES: [], MIGRATIONS: [], COLS: [] };
     var COLS = D.COLS.slice();
     var proxy = null;
     var ready = null;
@@ -40,7 +40,28 @@
       return Promise.resolve(proxy);
     }
 
-    // 建表（幂等，IF NOT EXISTS）
+    // 老库升级：只补缺失列，不覆盖已有数据；重复执行安全
+    function migrateColumns() {
+      var M = D.MIGRATIONS || [];
+      if (!M.length) return Promise.resolve();
+      return proxy.query({ database: DB, statement: 'PRAGMA table_info(stations)' })
+        .then(function (res) {
+          var have = {};
+          ((res && res.values) || []).forEach(function (r) { have[r.name] = 1; });
+          var need = M.filter(function (m) { return !have[m.name]; });
+          if (!need.length) return;
+          // 逐条执行：单条失败不影响其他列，下次启动可重试
+          var chain = Promise.resolve();
+          need.forEach(function (m) {
+            chain = chain.then(function () {
+              return proxy.execute({ database: DB, statements: m.sql }).catch(function () {});
+            });
+          });
+          return chain;
+        }).catch(function () {});
+    }
+
+    // 建表（幂等，IF NOT EXISTS）+ 老库字段迁移
     function init() {
       if (ready) return ready;
       ready = plugin().then(function (p) {
@@ -49,7 +70,8 @@
           .then(function () {
             var stmts = D.DDL.concat(D.INDEXES).join(';\n');
             return p.execute({ database: DB, statements: stmts });
-          });
+          })
+          .then(function () { return migrateColumns(); });
       });
       ready.catch(function () { ready = null; }); // 失败可重试
       return ready;
@@ -62,14 +84,25 @@
       o.uuid = row.station_uuid;
       return o;
     }
-    // 对外 station → INSERT 列值（只取 schema 已知列；NOT NULL 字段兜底）
+    // 单元格值归一化：bool→0/1，对象/数组→JSON 字符串（SQLite 无对象类型）
+    function toCell(val) {
+      if (val === undefined || val === null) return undefined;
+      if (typeof val === 'boolean') return val ? 1 : 0;
+      if (typeof val === 'object') {
+        try { return JSON.stringify(val); } catch (e) { return String(val); }
+      }
+      return val;
+    }
+
+    // 对外 station → INSERT 列值（全字段透传；NOT NULL 字段兜底）
     function insertValues(st) {
       var v = {};
       for (var i = 0; i < COLS.length; i++) {
         var c = COLS[i];
-        if (st[c] !== undefined && st[c] !== null) v[c] = st[c];
+        var cv = toCell(st[c]);
+        if (cv !== undefined) v[c] = cv;
       }
-      v.station_uuid = st.station_uuid || st.uuid || uuidOf(st.url, st.name);
+      v.station_uuid = st.station_uuid || st.uuid || st.stationuuid || uuidOf(st.url, st.name);
       v.name = st.name || '未命名';
       v.url = st.url || '';
       v.url_resolved = st.url_resolved || st.url || v.station_uuid; // CHECK 非空兜底
@@ -98,9 +131,11 @@
               var exists = !!(res && res.values && res.values.length);
               if (exists) {
                 var sets = [], vals = [];
-                ['name','url','url_resolved','homepage','favicon','country','countrycode','state','language','languagecodes','content_type','tags','codec','bitrate','hls','stream_type','source'].forEach(function (c) {
+                for (var ci = 0; ci < COLS.length; ci++) {
+                  var c = COLS[ci];
+                  if (c === 'id' || c === 'station_uuid' || c === 'created_at' || c === 'updated_at_ms') continue;
                   if (stt[c] !== undefined) { sets.push(c + ' = ?'); vals.push(stt[c]); }
-                });
+                }
                 sets.push("updated_at_ms = " + Date.now());
                 vals.push(stt.station_uuid);
                 return proxy.run({ database: DB, statement: 'UPDATE stations SET ' + sets.join(', ') + ' WHERE station_uuid = ?', values: vals });

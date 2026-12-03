@@ -42,13 +42,15 @@
       var nv = lower[NAME_KEYS[j]];
       if (nv && String(nv).trim()) { name = String(nv).trim(); break; }
     }
-    var out = { name: name || url.split('/').pop() || '未命名', url: url };
-    for (var k = 0; k < META_KEYS.length; k++) {
-      var mk = META_KEYS[k];
-      if (lower[mk] !== undefined && lower[mk] !== null && String(lower[mk]).trim() !== '') {
-        out[mk] = lower[mk];
-      }
-    }
+    // 电台工坊：全字段透传。寰宇听风导出的电台包字段必须原样保留，
+    // 不再用 META_KEYS 白名单截断（否则 stationuuid/votes/clickcount 等会丢）。
+    var out = {};
+    Object.keys(raw).forEach(function (k) {
+      if (k === '__proto__' || k === 'constructor' || k === 'prototype') return;
+      out[k] = raw[k];
+    });
+    out.name = name || url.split('/').pop() || '未命名';
+    out.url = url;
     return out;
   }
 
@@ -118,9 +120,15 @@
     try { data = JSON.parse(String(text || '')); } catch (e) { return []; }
     var arr;
     if (Array.isArray(data)) arr = data;
-    else if (data && Array.isArray(data.stations)) arr = data.stations;
-    else if (data && typeof data === 'object') arr = [data];
-    else return [];
+    else if (data && typeof data === 'object') {
+      // 兼容寰宇听风各类导出包外壳：stations / data / items / results / stations_data
+      var keys = ['stations', 'data', 'items', 'results', 'stations_data'];
+      arr = null;
+      for (var ki = 0; ki < keys.length; ki++) {
+        if (Array.isArray(data[keys[ki]])) { arr = data[keys[ki]]; break; }
+      }
+      if (!arr) arr = [data];
+    } else return [];
     var out = [];
     for (var i = 0; i < arr.length; i++) {
       var e = normalizeEntry(arr[i]);

@@ -24,6 +24,9 @@
     if (!s) return s;
     var out = {};
     for (var k in s) if (Object.prototype.hasOwnProperty.call(s, k)) out[k] = s[k];
+    // 寰宇听风导出包用 stationuuid；工坊主键列叫 station_uuid —— 沿用原始 UUID，
+    // 否则收藏/历史记录按 UUID 回查时对不上（原本会重新生成 rw-xxx，导致记录丢失）
+    if (!out.station_uuid && out.stationuuid) out.station_uuid = out.stationuuid;
     if (!out.station_uuid && out.uuid) out.station_uuid = out.uuid;
     if (!out.station_uuid && out.url) out.station_uuid = S.uuidOf(out.url, out.name);
     if (!out.url_resolved && out.url) out.url_resolved = out.url;

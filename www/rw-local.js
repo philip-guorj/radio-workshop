@@ -264,20 +264,21 @@
     var entries = M.parse(text, 'auto');
     if (!entries || !entries.length) return { added: 0, skipped: 0, total: 0 };
     var rows = entries.map(function (e) {
-      var s = {
-        name: e.name || '未命名',
-        url: e.url,
-        url_resolved: e.url_resolved || e.url,
-        station_uuid: e.station_uuid || (window.StationStore ? window.StationStore.uuidOf(e.url, e.name) : e.url),
-        source: 'import',
-        import_file: filename || '',
-      };
-      // 透传全部同构字段
-      ['country', 'countrycode', 'language', 'languagecodes', 'tags', 'favoritecode',
-       'stream_type', 'codec', 'bitrate', 'hls', 'favicon', 'homepage', 'state',
-       'quality_score', 'audio_ok', 'delay_ms'].forEach(function (k) {
-        if (e[k] !== undefined && e[k] !== null && String(e[k]).trim() !== '') s[k] = e[k];
+      // 电台工坊：全字段透传。寰宇听风导出的电台包必须原样转入本地库，
+      // 不再用白名单筛选（原来只留 17 个字段，stationuuid/votes/clickcount/geo_* 全丢）。
+      var s = {};
+      Object.keys(e).forEach(function (k) {
+        if (k === '__proto__' || k === 'constructor' || k === 'prototype') return;
+        s[k] = e[k];
       });
+      s.name = e.name || '未命名';
+      s.url = e.url;
+      s.url_resolved = e.url_resolved || e.url;
+      // 沿用寰宇听风的原始 stationuuid，保证收藏/历史按 UUID 仍能对上
+      s.station_uuid = e.station_uuid || e.stationuuid || e.uuid ||
+        (window.StationStore ? window.StationStore.uuidOf(e.url, e.name) : e.url);
+      s.source = e.source || 'import';
+      s.import_file = filename || '';
       if (!s.stream_type && window.StreamRouter && window.StreamRouter.detectType) {
         s.stream_type = window.StreamRouter.detectType(s.url);
       }
