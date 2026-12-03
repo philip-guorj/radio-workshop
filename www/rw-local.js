@@ -133,12 +133,63 @@
   window.syncFavorites = function () { return Promise.resolve(); };
   window.mergeFavoritesFromCloud = function () { return Promise.resolve(); };
   window.downloadFavoritesFromCloud = function () { return Promise.resolve(); };
-  window.fetchListeningHistory = function () { return Promise.resolve([]); };
+  window.fetchListeningHistory = function (limit, offset) {
+    try {
+      var raw = JSON.parse(localStorage.getItem(LOCAL_HISTORY_KEY) || '[]');
+      var list = Array.isArray(raw) ? raw.slice() : [];
+      list.sort(function (a, b) { return (b._t || 0) - (a._t || 0); });
+      var off = Math.max(0, Number(offset) || 0);
+      var lim = Number(limit) || 50;
+      return Promise.resolve({ data: list.slice(off, off + lim), status: 'ok' });
+    } catch (e) { return Promise.resolve({ data: [], status: 'ok' }); }
+  };
   window.fetchTopStations = function () { return Promise.resolve([]); };
   window.mergeDeviceHistory = function () { return Promise.resolve(); };
   window.mergeDeviceHistoryOnce = function () { return Promise.resolve(); };
   window.getLocalListenTotalSec = function () { return 0; };
-  window.recordListeningHistory = function () { return Promise.resolve(); };
+
+  // ============ 本地播放历史（电台工坊：纯 localStorage，无服务端） ============
+  // 寰宇听风原版 recordListeningHistory 走 br-api 上报；工坊改为只写本地，
+  // 供主页「最近收听」栏目与「收听历史」页使用。字段与 station-history._norm 对齐。
+  var LOCAL_HISTORY_KEY = 'brListeningHistory';
+  var LOCAL_HISTORY_MAX = 200;
+  function _saveLocalHistoryRecord(stationId, duration, stationName, stationMeta) {
+    try {
+      var history = JSON.parse(localStorage.getItem(LOCAL_HISTORY_KEY) || '[]');
+      if (!Array.isArray(history)) history = [];
+      var now = Date.now();
+      var tenMinAgo = now - 10 * 60 * 1000;
+      var idx = -1;
+      for (var i = 0; i < history.length; i++) {
+        if (String(history[i].station_id) === String(stationId) && history[i]._t > tenMinAgo) { idx = i; break; }
+      }
+      var meta = (stationMeta && typeof stationMeta === 'object') ? stationMeta : {};
+      var patch = {
+        station_id: String(stationId),
+        duration: Math.round(duration || 0),
+        source: 'play',
+        name: String(stationName || meta.name || '').substring(0, 100),
+        _t: now
+      };
+      var url = meta.url_resolved || meta.url || meta.r || '';
+      if (url) patch.url_resolved = String(url).substring(0, 500);
+      if (meta.favicon || meta.f) patch.favicon = String(meta.favicon || meta.f).substring(0, 500);
+      if (meta.countrycode || meta.cc) patch.countrycode = String(meta.countrycode || meta.cc).substring(0, 8);
+      if (meta.country || meta.c) patch.country = String(meta.country || meta.c).substring(0, 80);
+      if (idx >= 0) {
+        for (var k in patch) if (Object.prototype.hasOwnProperty.call(patch, k)) history[idx][k] = patch[k];
+      } else {
+        history.unshift(patch);
+        if (history.length > LOCAL_HISTORY_MAX) history = history.slice(0, LOCAL_HISTORY_MAX);
+      }
+      localStorage.setItem(LOCAL_HISTORY_KEY, JSON.stringify(history));
+    } catch (e) { /* 存储不可用不影响播放 */ }
+  }
+  window.recordListeningHistory = function (stationId, duration, source, sessionId, stationName, stationMeta) {
+    if (!stationId || stationId === 'undefined' || stationId === 'null') return Promise.resolve(null);
+    _saveLocalHistoryRecord(stationId, duration, stationName, stationMeta);
+    return Promise.resolve(null);
+  };
 
   // ============ 4. 权益桩：恒 VIP、无付费弹窗、无门控 ============
   var Entitlement = {

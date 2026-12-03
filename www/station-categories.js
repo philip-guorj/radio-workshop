@@ -124,13 +124,90 @@ window._refreshRecommendFavSection = function() {
     } catch (e) { /* 刷新失败不影响收藏操作本身 */ }
 };
 
+/** 推荐页「最近收听」就地刷新：从播放页/探索页回主页时更新，不动其他栏目 */
+window._refreshRecommendRecentSection = function () {
+    try {
+        if ((window._currentCategory || '') !== 'recommend') return;
+        var content = document.querySelector('#pageHome .category-content');
+        if (!content) return;
+        var _t = window.t || function (k, fb) { return fb || k; };
+        var recentList = _recentPlayedStations();
+        var old = content.querySelector('.recommend-section[data-section-key="recommend-recent"]');
+        if (recentList.length === 0) {
+            if (old) old.remove();
+            return;
+        }
+        var html = _buildListSectionHTML({
+            icon: _recIcon('headphones'),
+            title: _t('catRecentPlayed', '最近收听'),
+            sub: _t('catRecentPlayedSub', '按最近播放时间排序'),
+            sectionKey: 'recommend-recent',
+            defaultExpand: !content.querySelector('.recommend-section[data-section-key="recommend-favorites"]')
+        });
+        var wrap = document.createElement('div');
+        wrap.innerHTML = html;
+        var node = wrap.firstChild;
+        if (old) {
+            old.replaceWith(node);
+        } else {
+            var favSec = content.querySelector('.recommend-section[data-section-key="recommend-favorites"]');
+            if (favSec && favSec.nextSibling) content.insertBefore(node, favSec.nextSibling);
+            else content.insertBefore(node, content.firstChild);
+        }
+        _setListSection('recommend-recent', recentList, recentList.length);
+    } catch (e) { /* 刷新失败不影响切页 */ }
+};
+
+    /** 最近收听：从 localStorage 历史映射到本地库台对象（去重、按时间倒序）。
+     *  历史只有 station_id/name/url 等精简字段，卡片渲染需要完整台对象，
+     *  因此按 id / url / 名称回查 window.stations，查不到时用历史字段就地构造可播放对象。 */
+    function _recentPlayedStations() {
+        var raw;
+        try { raw = JSON.parse(localStorage.getItem('brListeningHistory') || '[]'); }
+        catch (e) { return []; }
+        if (!Array.isArray(raw) || !raw.length) return [];
+        var pool = window.stations || [];
+        function findStation(h) {
+            var sid = String(h.station_id != null ? h.station_id : '');
+            var hurl = h.url_resolved || (window.resolveStreamUrl && window.resolveStreamUrl(h)) || h.url || '';
+            var nm = String(h.name || h.station_name || '');
+            for (var i = 0; i < pool.length; i++) {
+                var s = pool[i];
+                if (sid && (String(s.station_uuid) === sid || String(s.id) === sid || String(s.station_id || '') === sid)) return s;
+                if (hurl && (s.url_resolved === hurl || s.url === hurl || s.r === hurl)) return s;
+                if (nm && s.name === nm) return s;
+            }
+            return null;
+        }
+        var seen = {};
+        var out = [];
+        raw.slice().sort(function (a, b) { return (b._t || 0) - (a._t || 0); }).forEach(function (h) {
+            var base = findStation(h);
+            var key = base ? String(base.station_uuid || base.id || base.url || base.name)
+                           : String(h.station_id || h.url_resolved || h.name);
+            if (!key || seen[key]) return;
+            seen[key] = 1;
+            if (base) { out.push(base); return; }
+            var st = {
+                name: h.name || h.station_name || '',
+                url: h.url_resolved || h.url || '',
+                url_resolved: h.url_resolved || h.url || '',
+                station_uuid: String(h.station_id || ''),
+                favicon: h.favicon || '',
+                countrycode: h.countrycode || '',
+                country: h.country || ''
+            };
+            if (st.name && st.url) out.push(st);
+        });
+        return out;
+    }
+
 function _renderRecommendPage(container) {
         var _t = window.t || function(k) { return k; };
         var html = '<div class="category-content">';
 
-        // 电台工坊（本地库形态）：推荐页只展示「我的收藏」+「全部本地电台」。
-        // 猜你喜欢 / 场景歌单 / 附近电台 / 本地热播 / 全球热播 依赖云端策展数据
-        //（/playlists、/stations/nearby、TOP_DURATION_STATIONS、AI 推荐），本地库无数据源，已下架。
+        // 电台工坊（本地库形态）：推荐页 = 「我的收藏」+「最近收听」。
+        // 全部本地电台已在探索页承担；场景歌单/附近电台依赖云端策展与定位，本地库无数据源，不加。
 
         // -1. 我的收藏（列表型逐步展开，含全部收藏；首屏 12 + 显示更多每次 24）
         var _favList = _favOrderedList();
@@ -145,15 +222,15 @@ function _renderRecommendPage(container) {
             });
         }
 
-        // 0. 全部本地电台（列表型：本地库全量，首屏 12 + 显示更多逐步展开）
-        var _allLocal = (window.stations || []).slice();
-        if (_allLocal.length > 0) {
+        // 0. 最近收听（列表型：按播放时间倒序，无历史时整栏不渲染）
+        var _recentList = _recentPlayedStations();
+        if (_recentList.length > 0) {
             html += _buildListSectionHTML({
-                icon: _recIcon('radio'),
-                title: _t('catAllLocalStations', '全部本地电台'),
-                sub: _t('catAllLocalStationsSub', '你导入的本地电台库 · 共 ' + _allLocal.length + ' 台'),
-                sectionKey: 'recommend-all-local',
-                defaultExpand: true
+                icon: _recIcon('headphones'),
+                title: _t('catRecentPlayed', '最近收听'),
+                sub: _t('catRecentPlayedSub', '按最近播放时间排序'),
+                sectionKey: 'recommend-recent',
+                defaultExpand: _favList.length === 0
             });
         }
 
@@ -169,8 +246,8 @@ function _renderRecommendPage(container) {
         if (_favList.length > 0) {
             _setListSection('recommend-favorites', _favList, _favList.length);
         }
-        if (_allLocal.length > 0) {
-            _setListSection('recommend-all-local', _allLocal, _allLocal.length);
+        if (_recentList.length > 0) {
+            _setListSection('recommend-recent', _recentList, _recentList.length);
         }
 
     }

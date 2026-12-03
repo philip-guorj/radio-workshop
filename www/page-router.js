@@ -121,6 +121,8 @@
                     try { if (typeof window._refreshCategoryPages === 'function') window._refreshCategoryPages(); } catch (e) {}
                     try { if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages(); } catch (e) {}
                 }
+                // 回主页时刷新「最近收听」栏（历史在播放时更新，仅动这一栏）
+                try { if (typeof window._refreshRecommendRecentSection === 'function') window._refreshRecommendRecentSection(); } catch (e) {}
                 // 主页：恢复电台列表滚动位置
                 _restoreScrollPosition();
                 break;
