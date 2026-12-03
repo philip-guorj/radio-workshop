@@ -215,11 +215,7 @@ window._refreshRecommendRecentSection = function () {
     var RW_SCENE_MAX = 12;
     var RW_NEARBY_MAX = 24;
     var RW_GUESS_SALT_KEY = 'rwGuessSalt';
-    var RW_SCENE_KEY = 'rwSceneKey';
     var RW_SCENE_AUTO = 'auto';
-    var RW_NEARBY_COUNTRY_KEY = 'rwNearbyCountry';
-    var RW_NEARBY_STATE_KEY = 'rwNearbyState';
-    var RW_NEARBY_AUTO = 'auto';
     var RW_SCENE_POLL_MS = 60000;
     var RW_NEARBY_RESOLVED_KEY = 'rwNearbyResolved';
     var RW_NEARBY_TTL_MS = 30 * 60 * 1000;
@@ -368,33 +364,18 @@ window._refreshRecommendRecentSection = function () {
     }
 
     function _rwCurrentSceneKey() {
-        var key = '';
-        try { key = localStorage.getItem(RW_SCENE_KEY) || ''; } catch (e) {}
-        // 自动模式：按当前时段选场景（用户点「自动」或从未手动选过时）
-        if (key === RW_SCENE_AUTO || !key) {
-            var h = new Date().getHours();
-            if (h >= 5 && h < 9) return 'morning';
-            if (h >= 9 && h < 12) return 'light';
-            if (h >= 12 && h < 14) return 'commute';
-            if (h >= 14 && h < 18) return 'afternoon';
-            if (h >= 18 && h < 22) return 'evening';
-            return 'night';
-        }
-        if (RW_LOCAL_SCENES.some(function (sc) { return sc.key === key; })) return key;
-        // 存储了非法值：兜底回自动
-        var hh = new Date().getHours();
-        if (hh >= 5 && hh < 9) return 'morning';
-        if (hh >= 9 && hh < 12) return 'light';
-        if (hh >= 12 && hh < 14) return 'commute';
-        if (hh >= 14 && hh < 18) return 'afternoon';
-        if (hh >= 18 && hh < 22) return 'evening';
+        // 全自动：只按设备当前时段选场景，忽略任何手动锁定（v0.11.0 起场景歌单无手动控件）
+        var h = new Date().getHours();
+        if (h >= 5 && h < 9) return 'morning';
+        if (h >= 9 && h < 12) return 'light';
+        if (h >= 12 && h < 14) return 'commute';
+        if (h >= 14 && h < 18) return 'afternoon';
+        if (h >= 18 && h < 22) return 'evening';
         return 'night';
     }
 
     function _rwSceneIsAuto() {
-        var key = '';
-        try { key = localStorage.getItem(RW_SCENE_KEY) || ''; } catch (e) {}
-        return !key || key === RW_SCENE_AUTO;
+        return true; // 场景歌单恒为自动
     }
 
     function _rwSceneByKey(key) {
@@ -456,21 +437,6 @@ window._refreshRecommendRecentSection = function () {
             return _rwSceneLabel(eff) + ' · ' + _rwT('rwSceneAutoSub', '按时段自动 · 本地标签匹配');
         }
         return _rwSceneLabel(key) + ' · ' + _rwT('rwSceneLocalSub', '本地标签匹配');
-    }
-
-    function _rwScenePickerHTML(current) {
-        var isAuto = _rwSceneIsAuto();
-        var html = '<div class="rw-scene-picker">';
-        html += '<button type="button" class="rw-scene-chip' + (isAuto ? ' active' : '') + '" data-scene="' + RW_SCENE_AUTO + '"'
-            + ' title="' + _escapeHtml(_rwT('rwSceneAuto', '自动')) + '" onclick="event.stopPropagation();window._rwSetScene(\'' + RW_SCENE_AUTO + '\')">'
-            + _escapeHtml(_rwT('rwSceneAuto', '自动')) + '</button>';
-        RW_LOCAL_SCENES.forEach(function (sc) {
-            var active = !isAuto && sc.key === current;
-            html += '<button type="button" class="rw-scene-chip' + (active ? ' active' : '') + '" data-scene="' + sc.key + '"'
-                + ' title="' + _escapeHtml(_rwSceneLabel(sc.key)) + '" onclick="event.stopPropagation();window._rwSetScene(\'' + sc.key + '\')">'
-                + _escapeHtml(_rwSceneLabel(sc.key).replace(/^[^\s]+\s/, '')) + '</button>';
-        });
-        return html + '</div>';
     }
 
     function _rwCountryLabel(code, fallback) {
@@ -615,29 +581,21 @@ window._refreshRecommendRecentSection = function () {
     }
 
     function _rwNearbySelection() {
+        // 全自动：忽略任何手动国家/省州选择（v0.11.0 起附近栏无下拉），恒走自动链路
         var lang = _rwSystemLangCode();
         var regions = _rwNearbyRegions();
-        var cc = '', st = '', manual = false, auto = false;
-        try {
-            cc = String(localStorage.getItem(RW_NEARBY_COUNTRY_KEY) || '');
-            st = String(localStorage.getItem(RW_NEARBY_STATE_KEY) || '');
-            manual = !!cc;
-        } catch (e) {}
-        var source = '';
-        if (!manual) {
-            auto = true;
-            var cached = _rwAutoResolveCached();
-            var resolved = cached || _rwAutoResolveInstant();
-            cc = resolved.cc; st = resolved.state; source = resolved.source;
-            if (!cached) _rwRunNearbyAutoLocate(); // 无新鲜缓存 → 异步 GPS 升级
-        } else {
-            source = 'manual';
-        }
+        var cc = '', st = '';
+        var cached = _rwAutoResolveCached();
+        var resolved = cached || _rwAutoResolveInstant();
+        cc = resolved.cc; st = resolved.state;
+        var source = cached ? cached.source : 'instant';
+        if (!cached) _rwRunNearbyAutoLocate(); // 无新鲜 GPS 缓存 → 异步定位升级
         var region = null;
         for (var i = 0; i < regions.length; i++) if (regions[i].code === cc) { region = regions[i]; break; }
         if (!region && !cc) { region = regions[0] || null; cc = region ? region.code : ''; }
         if (region && st && st !== '__all__' && region.stateList.indexOf(st) < 0) st = '';
-        return { cc: cc, state: st, lang: lang, regions: regions, region: region, auto: auto, manual: manual, source: source || (manual ? 'manual' : (cc ? 'lang' : 'hot')) };
+        if (!source || source === 'instant') source = cached ? 'gps' : (cc ? 'lang' : 'hot');
+        return { cc: cc, state: st, lang: lang, regions: regions, region: region, auto: true, manual: false, source: source };
     }
 
     function _rwNearbyStations(sel) {
@@ -698,34 +656,6 @@ window._refreshRecommendRecentSection = function () {
         return (label ? label + ' · ' : '') + _rwNearbySourceTag(sel) + (langLabel ? ' · ' + langLabel + '电台' : '');
     }
 
-    function _rwStateOptionsHTML(region, current) {
-        var html = '<option value="__all__"' + (!current || current === '__all__' ? ' selected' : '') + '>'
-            + _escapeHtml(_rwT('exploreStateNation', '全国')) + '</option>';
-        if (region) {
-            region.stateList.forEach(function (st) {
-                html += '<option value="' + _escapeHtml(st) + '"' + (current === st ? ' selected' : '') + '>'
-                    + _escapeHtml(_rwStateLabel(st)) + '</option>';
-            });
-        }
-        return html;
-    }
-
-    function _rwNearbyPickerHTML(sel) {
-        var autoSelected = sel.auto && !sel.manual; // 自动定位模式：高亮「自动定位」项
-        var html = '<div class="rw-nearby-picker">';
-        html += '<select id="rwNearbyCountry" class="rw-nearby-select" onclick="event.stopPropagation()" onchange="event.stopPropagation();window._rwSetNearbyCountry(this.value)">';
-        html += '<option value="' + RW_NEARBY_AUTO + '"' + (autoSelected ? ' selected' : '') + '>'
-            + _escapeHtml(_rwT('rwNearbyAuto', '自动定位')) + '</option>';
-        sel.regions.forEach(function (r) {
-            html += '<option value="' + _escapeHtml(r.code) + '"' + (!autoSelected && r.code === sel.cc ? ' selected' : '') + '>'
-                + _escapeHtml(_rwCountryLabel(r.code, r.name)) + '</option>';
-        });
-        html += '</select>';
-        html += '<select id="rwNearbyState" class="rw-nearby-select" onclick="event.stopPropagation()" onchange="event.stopPropagation();window._rwSetNearbyState(this.value)">'
-            + _rwStateOptionsHTML(sel.region, sel.state) + '</select>';
-        return html + '</div>';
-    }
-
     function _rwApplySection(key, list, sub, desc) {
         _setListSection(key, list, list.length);
         var sec = _recommendSectionEl(key);
@@ -745,42 +675,6 @@ window._refreshRecommendRecentSection = function () {
             if (descEl) descEl.textContent = desc;
         }
     }
-
-    window._rwSetScene = function (key) {
-        if (key !== RW_SCENE_AUTO && !RW_LOCAL_SCENES.some(function (sc) { return sc.key === key; })) return;
-        try { localStorage.setItem(RW_SCENE_KEY, key || RW_SCENE_AUTO); } catch (e) {}
-        document.querySelectorAll('.rw-scene-chip').forEach(function (btn) {
-            var d = btn.getAttribute('data-scene');
-            var wantAuto = key === RW_SCENE_AUTO;
-            var active = wantAuto ? d === RW_SCENE_AUTO : (!wantAuto && d === key);
-            btn.classList.toggle('active', active);
-        });
-        // 自动模式下实际渲染的是当前时段对应的场景
-        var effKey = (key === RW_SCENE_AUTO) ? _rwCurrentSceneKey() : key;
-        _rwApplySection('recommend-playlist', _rwSceneStations(effKey), _rwSceneSub(key), _rwSceneDesc(key));
-    };
-
-    window._rwSetNearbyCountry = function (cc) {
-        var manual = cc && cc !== RW_NEARBY_AUTO;
-        try {
-            localStorage.setItem(RW_NEARBY_COUNTRY_KEY, manual ? cc : '');
-            localStorage.setItem(RW_NEARBY_STATE_KEY, '');
-            if (!manual) {
-                // 切回自动：清掉手动覆盖，重新走 GPS 自动定位
-                _rwRunNearbyAutoLocate();
-            }
-        } catch (e) {}
-        var sel = _rwNearbySelection();
-        var stateSel = document.getElementById('rwNearbyState');
-        if (stateSel) stateSel.innerHTML = _rwStateOptionsHTML(sel.region, '');
-        _rwApplySection('recommend-nearby-station', _rwNearbyStations(sel), _rwNearbySub(sel));
-    };
-
-    window._rwSetNearbyState = function (st) {
-        try { localStorage.setItem(RW_NEARBY_STATE_KEY, st || ''); } catch (e) {}
-        var sel = _rwNearbySelection();
-        _rwApplySection('recommend-nearby-station', _rwNearbyStations(sel), _rwNearbySub(sel));
-    };
 
     window._rwShuffleGuess = function () {
         var salt = 0;
@@ -870,23 +764,21 @@ function _renderRecommendPage(container) {
             });
         }
 
-        // 2. 场景歌单：本地 tags 聚合；场景切换按钮就地重绘
+        // 2. 场景歌单：全自动（按设备时段自动选场景 + 停留跨时段自动刷新），无手动控件
         var _sceneKey = _rwCurrentSceneKey();
-        var _sceneAuto = _rwSceneIsAuto();
         var _sceneList = _rwSceneStations(_sceneKey);
         if (_sceneList.length > 0) {
             html += _buildListSectionHTML({
                 icon: _recIcon('radio'),
                 title: _t('pureSrcScene', '场景歌单'),
-                sub: _rwSceneSub(_sceneAuto ? RW_SCENE_AUTO : _sceneKey),
-                desc: _rwSceneDesc(_sceneAuto ? RW_SCENE_AUTO : _sceneKey),
+                sub: _rwSceneSub(RW_SCENE_AUTO),
+                desc: _rwSceneDesc(RW_SCENE_AUTO),
                 sectionKey: 'recommend-playlist',
-                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0,
-                headerActionHtml: _rwScenePickerHTML(_sceneAuto ? RW_SCENE_AUTO : _sceneKey)
+                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0
             });
         }
 
-        // 3. 附近电台：默认自动定位（GPS 逆地理 → 语言码 → 热门国家兜底），可手动切国家/省州
+        // 3. 附近电台：全自动（GPS 定位 → 本语种 + 定位国家并集），无手动控件
         var _nearbySel = _rwNearbySelection();
         var _nearbyList = _rwNearbyStations(_nearbySel);
         if (_nearbyList.length > 0) {
@@ -895,8 +787,7 @@ function _renderRecommendPage(container) {
                 title: _t('catNearbyStation', '附近电台'),
                 sub: _rwNearbySub(_nearbySel),
                 sectionKey: 'recommend-nearby-station',
-                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0 && _sceneList.length === 0,
-                headerActionHtml: _rwNearbyPickerHTML(_nearbySel)
+                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0 && _sceneList.length === 0
             });
         }
 

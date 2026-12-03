@@ -104,15 +104,18 @@ const PACK = '/Users/mac/radio-workshop/shop/packages/news-talk.json';
     return out;
   });
   console.log(' ', JSON.stringify(sections));
-  await page.evaluate(() => {
-    const btn = document.querySelector('.rw-scene-chip[data-scene="night"]');
-    if (btn) btn.click();
+  // v0.11.0：场景歌单/附近电台全自动（无场景 chips、无国家/州下拉）
+  const autoMode = await page.evaluate(() => {
+    const sec = document.querySelector('.recommend-section[data-section-key="recommend-playlist"]');
+    const subEl = sec ? sec.querySelector('.serif-group-title-sub') : null;
+    return {
+      sceneChips: document.querySelectorAll('.rw-scene-chip').length,
+      nearbySelects: document.querySelectorAll('.rw-nearby-select').length,
+      sceneSubHasAuto: subEl ? /自动/.test(subEl.textContent || '') : false,
+      sceneCards: sec ? sec.querySelectorAll('.recommend-card').length : 0
+    };
   });
-  const sceneSwitch = await page.evaluate(() => ({
-    active: !!document.querySelector('.rw-scene-chip[data-scene="night"].active'),
-    cards: (document.querySelector('.recommend-section[data-section-key="recommend-playlist"]') || { querySelectorAll: () => [] }).querySelectorAll('.recommend-card').length
-  }));
-  console.log('  场景切换:', JSON.stringify(sceneSwitch));
+  console.log('  全自动场景:', JSON.stringify(autoMode));
 
   console.log('=== 6) 字幕激活码闸门 ===');
   // 6a. 未激活：CC 隐藏
@@ -230,7 +233,8 @@ const PACK = '/Users/mac/radio-workshop/shop/packages/news-talk.json';
   const pass = brRequests.length === 0 && errors.length === 0 && imp.count >= 18 &&
     sections['recommend-personal'] > 0 && sections['recommend-playlist'] > 0 &&
     sections['recommend-nearby-station'] > 0 && sections.allLocalGone &&
-    sceneSwitch.active && sceneSwitch.cards > 0 &&
+    autoMode.sceneChips === 0 && autoMode.nearbySelects === 0 &&
+    autoMode.sceneSubHasAuto && autoMode.sceneCards > 0 &&
     globals.LocalDB === 'object' && globals.RWLicense === 'object' &&
     globals.isUnlocked === false && globals.BRSubtitle === 'object' &&
     globals.subInputInDom === true && before.unlocked === false &&
