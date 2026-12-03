@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 把「电台工坊」母版图标灌进 android 各密度 mipmap（legacy + adaptive foreground），
-# 并把自适应图标底色从默认白改成母版的红棕色（#BE4733）。
+# 自适应图标底色与寰宇听风对齐为 #D5432F（母版背景已由 PIL 重映射为同色，不再渐变偏暗）。
 set -e
 cd /Users/mac/radio-workshop
 SRC="www/icons/rw-appicon-master-1024.png"
@@ -26,8 +26,8 @@ for pair in "$@"; do
   echo "  $d: $sz px"
 done
 
-echo "== 自适应图标底色 → #BE4733（母版红棕）=="
-sed -i '' 's|<color name="ic_launcher_background">#FFFFFF</color>|<color name="ic_launcher_background">#BE4733</color>|' \
+echo "== 自适应图标底色 → #D5432F（与寰宇听风对齐）=="
+sed -i '' 's|<color name="ic_launcher_background">#FFFFFF</color>|<color name="ic_launcher_background">#D5432F</color>|' \
   "$RES/values/ic_launcher_background.xml"
 cat "$RES/values/ic_launcher_background.xml"
 
