@@ -593,7 +593,29 @@ window._refreshRecommendRecentSection = function () {
         }).catch(function () { _rwNearbyLocating = false; });
     }
 
+    // 系统语言码（ISO 639-1）：navigator.language → 'zh-CN'→'zh'；用于「本语种电台」维度
+    function _rwSystemLangCode() {
+        try {
+            var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language, navigator.userLanguage];
+            var raw = String((list && (list[0] || list[1])) || '').toLowerCase();
+            var m = raw.match(/^([a-z]{2})/);
+            return m ? m[1] : '';
+        } catch (e) { return ''; }
+    }
+
+    var _RW_LANG_NAMES = {
+        en: '英语', zh: '中文', es: '西语', fr: '法语', de: '德语',
+        nl: '荷兰语', ar: '阿拉伯语', it: '意大利语', hi: '印地语',
+        ja: '日语', ko: '韩语', ru: '俄语', pt: '葡语'
+    };
+
+    function _rwLangLabel(code) {
+        code = String(code || '').toLowerCase();
+        return _RW_LANG_NAMES[code] || (code ? code : '');
+    }
+
     function _rwNearbySelection() {
+        var lang = _rwSystemLangCode();
         var regions = _rwNearbyRegions();
         var cc = '', st = '', manual = false, auto = false;
         try {
@@ -615,21 +637,45 @@ window._refreshRecommendRecentSection = function () {
         for (var i = 0; i < regions.length; i++) if (regions[i].code === cc) { region = regions[i]; break; }
         if (!region && !cc) { region = regions[0] || null; cc = region ? region.code : ''; }
         if (region && st && st !== '__all__' && region.stateList.indexOf(st) < 0) st = '';
-        return { cc: cc, state: st, regions: regions, region: region, auto: auto, manual: manual, source: source || (manual ? 'manual' : (cc ? 'lang' : 'hot')) };
+        return { cc: cc, state: st, lang: lang, regions: regions, region: region, auto: auto, manual: manual, source: source || (manual ? 'manual' : (cc ? 'lang' : 'hot')) };
     }
 
     function _rwNearbyStations(sel) {
         sel = sel || _rwNearbySelection();
         var pool = _rwLocalPool();
-        if (sel.cc) pool = pool.filter(function (s) {
-            return String(s.countrycode || s.country || '').toUpperCase().trim() === sel.cc;
-        });
-        if (sel.state && sel.state !== '__all__') {
-            var picked = pool.filter(function (s) { return String(s.state || '').indexOf(sel.state) >= 0; });
-            var rest = pool.filter(function (s) { return String(s.state || '').indexOf(sel.state) < 0; });
-            pool = picked.concat(rest); // 省州优先 + 本国补足，沿用原口径
+        // 本语种电台：系统语言码命中 languagecodes / language（按逗号分隔的语言列表）
+        function langHit(s) {
+            if (!sel.lang) return false;
+            var hay = (String(s.languagecodes || '').toLowerCase() + ' ' + String(s.language || '').toLowerCase());
+            return hay.split(/[,;\s]+/).some(function (c) { return c === sel.lang; });
         }
-        return pool.sort(function (a, b) { return _rwScore(b) - _rwScore(a); }).slice(0, RW_NEARBY_MAX);
+        var langPool = [];
+        if (sel.lang) langPool = pool.filter(langHit);
+        // 定位国家电台：按 sel.cc 过滤
+        var countryPool = [];
+        if (sel.cc) {
+            countryPool = pool.filter(function (s) {
+                return String(s.countrycode || s.country || '').toUpperCase().trim() === sel.cc;
+            });
+            if (sel.state && sel.state !== '__all__') {
+                var picked = countryPool.filter(function (s) { return String(s.state || '').indexOf(sel.state) >= 0; });
+                var rest = countryPool.filter(function (s) { return String(s.state || '').indexOf(sel.state) < 0; });
+                countryPool = picked.concat(rest); // 省州优先 + 本国补足
+            }
+        }
+        // 并集：本语种 ∪ 本国；去重后按语种命中优先、质量分排序
+        var seen = {};
+        var merged = [];
+        langPool.forEach(function (s) { var k = _rwKey(s); if (!k || seen[k]) return; seen[k] = 1; merged.push({ s: s, lang: 1 }); });
+        countryPool.forEach(function (s) { var k = _rwKey(s); if (!k || seen[k]) return; seen[k] = 1; merged.push({ s: s, lang: 0 }); });
+        merged.sort(function (a, b) {
+            if (a.lang !== b.lang) return b.lang - a.lang; // 本语种在前
+            return _rwScore(b.s) - _rwScore(a.s);
+        });
+        var out = merged.map(function (x) { return x.s; });
+        // 兜底：并集为空（如库内无该国家且无该语种）→ 退回全库质量分，避免栏目消失
+        if (!out.length) out = pool.slice().sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
+        return out.slice(0, RW_NEARBY_MAX);
     }
 
     function _rwNearbySourceTag(sel) {
@@ -648,7 +694,8 @@ window._refreshRecommendRecentSection = function () {
         var label = sel.region ? _rwCountryLabel(sel.region.code, sel.region.name) : '';
         if (sel.state && sel.state !== '__all__') label += ' · ' + _rwStateLabel(sel.state);
         else if (label) label += ' · ' + _rwT('exploreStateNation', '全国');
-        return (label ? label + ' · ' : '') + _rwNearbySourceTag(sel);
+        var langLabel = sel.lang ? _rwLangLabel(sel.lang) : '';
+        return (label ? label + ' · ' : '') + _rwNearbySourceTag(sel) + (langLabel ? ' · ' + langLabel + '电台' : '');
     }
 
     function _rwStateOptionsHTML(region, current) {

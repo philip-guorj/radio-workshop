@@ -622,7 +622,30 @@ var API_BASE_URL = 'https://breezeradio.com.cn';  // API 基础 URL
                         if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
                         console.log('[rw] 本地电台库 ' + rows.length + ' 台已覆盖主页');
                     } else {
-                        console.log('[rw] 本地电台库为空，主页保留 ' + _lpFiltered.length + ' 台示意台');
+                        // 空库（首次安装或用户清空后）：把 200 台内置电台全量 seed 进本地库，
+                        // bulkImport 会 setMeta(ready)；清空后下次启动 getAll 仍空 → 自动重新 seed，
+                        // 保证「永远有备用电台可用」。seed 完读回本地库作为唯一数据源。
+                        if (typeof BUILTIN_STATIONS !== 'undefined' && BUILTIN_STATIONS.length > 0) {
+                            window.LocalDB.bulkImport(BUILTIN_STATIONS.slice()).then(function () {
+                                return window.LocalDB.getAll();
+                            }).then(function (seedRows) {
+                                seedRows = seedRows || [];
+                                if (seedRows.length > 0) {
+                                    window._rwLocalLibraryCount = seedRows.length;
+                                    BRState.setStations(seedRows);
+                                    displayStations(stations, true);
+                                    if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
+                                    if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
+                                    console.log('[rw] 空库已 seed ' + seedRows.length + ' 台内置电台进本地库');
+                                } else {
+                                    console.log('[rw] 本地库为空且 seed 后仍空，主页保留 ' + _lpFiltered.length + ' 台示意台');
+                                }
+                            }).catch(function (e) {
+                                console.warn('[rw] 空库 seed 失败，保留示意台:', e);
+                            });
+                        } else {
+                            console.log('[rw] 本地库为空且无内置数据，主页保留 ' + _lpFiltered.length + ' 台示意台');
+                        }
                     }
                 }).catch(function (e) { console.warn('[rw] 本地库读取失败:', e); });
             }

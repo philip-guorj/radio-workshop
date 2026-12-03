@@ -26,24 +26,24 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="电台工坊">
     <meta name="mobile-web-app-capable" content="yes">
-    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=0.9.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=0.10.0">
     <!-- P0.1 iPhone Duo：通用兜底启动图（无 media，全设备匹配；置于精确组之前，Apple「多匹配取靠后者」规则保证精确设备仍用精确图；未列新设备落 428×926@3x 兜底，零新资源） -->
-    <link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1170x2532.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1125x2436.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1080x2340.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-828x1792.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-750x1334.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1284x2778.png?v=0.9.0">
-    <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1179x2556.png?v=0.9.0">
+    <link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1170x2532.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1125x2436.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1080x2340.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-828x1792.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-750x1334.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1284x2778.png?v=0.10.0">
+    <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1179x2556.png?v=0.10.0">
     <meta name="description" content="电台工坊 - 自建电台信息工具">
-    <meta name="version" content="0.9.0">
+    <meta name="version" content="0.10.0">
     <meta name="app-version-code" content="1">
     <title>电台工坊</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.9.0&sb=rw">
+    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.10.0&sb=rw">
     <script>
         // 全局 JS 错误捕获（用于诊断闪退）
         window.onerror = function(msg, url, line, col, err) {
@@ -87,7 +87,7 @@
 
         // ============ SW 版本缓存清除：旧版 APK 升级时重置 SW 缓存 ============
         (function() {
-            window.CURRENT_APP_VER = (document.querySelector('meta[name="version"]') || {}).content || '0.9.0';
+            window.CURRENT_APP_VER = (document.querySelector('meta[name="version"]') || {}).content || '0.10.0';
             var storedVer = localStorage.getItem('br_app_ver_sw');
             if (storedVer !== CURRENT_APP_VER) {
                 localStorage.setItem('br_app_ver_sw', CURRENT_APP_VER);
@@ -151,69 +151,69 @@
                    EPG/字幕（epg-now/subtitle-client）、云同步（fav-groups-sync）、沙箱桥
          - 已桩掉：api-manager / local-db（由 rw-local*.js 提供同名全局）
     -->
-    <script src="engine/hls.js?v=0.9.0"></script>
-    <script src="engine/sqlite-schema.js?v=0.9.0"></script>
-    <script src="engine/station-store.js?v=0.9.0"></script>
-    <script src="engine/m3u-parse.js?v=0.9.0"></script>
-    <script src="engine/batch-parse.js?v=0.9.0"></script>
-    <script src="engine/stream-diagnose.js?v=0.9.0"></script>
-    <script src="rw-local.js?v=0.9.0"></script>
-    <script src="rw-local-db.js?v=0.9.0"></script>
-    <script src="rw-bridge.js?v=0.9.0"></script>
+    <script src="engine/hls.js?v=0.10.0"></script>
+    <script src="engine/sqlite-schema.js?v=0.10.0"></script>
+    <script src="engine/station-store.js?v=0.10.0"></script>
+    <script src="engine/m3u-parse.js?v=0.10.0"></script>
+    <script src="engine/batch-parse.js?v=0.10.0"></script>
+    <script src="engine/stream-diagnose.js?v=0.10.0"></script>
+    <script src="rw-local.js?v=0.10.0"></script>
+    <script src="rw-local-db.js?v=0.10.0"></script>
+    <script src="rw-bridge.js?v=0.10.0"></script>
 
-    <script defer src="stations_data.js?v=0.9.0"></script>
-    <script defer src="proxy-config.js?v=0.9.0"></script>
-    <script defer src="stream-router.js?v=0.9.0"></script>
-    <script defer src="audio-prefetch.js?v=0.9.0"></script>
-    <script defer src="event-bus.js?v=0.9.0"></script>
-    <script defer src="i18n-manager.js?v=0.9.0"></script>
-    <script defer src="safe-sources.js?v=0.9.0"></script>
-    <script defer src="language-prefs.js?v=0.9.0"></script>
-    <script defer src="audio-context.js?v=0.9.0"></script>
-    <script defer src="visualization.js?v=0.9.0"></script>
-    <script defer src="volume-stabilizer.js?v=0.9.0"></script>
-    <script defer src="station-hls.js?v=0.9.0"></script>
-    <script defer src="station-util.js?v=0.9.0"></script>
-    <script defer src="station-state.js?v=0.9.0"></script>
-    <script defer src="modules/player-core.js?v=0.9.0"></script>
-    <script defer src="install-hint.js?v=0.9.0"></script>
-    <script defer src="quality-tiers.js?v=0.9.0"></script>
-    <script defer src="station-media.js?v=0.9.0"></script>
-    <script defer src="station-player-page.js?v=0.9.0"></script>
-    <script defer src="station-data.js?v=0.9.0"></script>
-    <script defer src="station-share.js?v=0.9.0"></script>
-    <script defer src="widget-station-sync.js?v=0.9.0"></script>
-    <script defer src="query-en.js?v=0.9.0"></script>
-    <script defer src="station-categories.js?v=0.9.0"></script>
-    <script defer src="station-categories-1.js?v=0.9.0"></script>
-    <script defer src="station-categories-2.js?v=0.9.0"></script>
-    <script defer src="station-categories-3.js?v=0.9.0"></script>
-    <script defer src="favicon-resolver.js?v=0.9.0"></script>
-    <script defer src="station-renderer.js?v=0.9.0"></script>
-    <script defer src="station-favorites.js?v=0.9.0"></script>
-    <script defer src="station-groups.js?v=0.9.0"></script>
-    <script defer src="sleep-timer.js?v=0.9.0"></script>
-    <script defer src="settings.js?v=0.9.0"></script>
-    <script defer src="pure-listen.js?v=0.9.0"></script>
-    <script defer src="rw-config.js?v=0.9.0"></script>
-    <script defer src="rw-iap.js?v=0.9.0"></script>
-    <script defer src="rw-license.js?v=0.9.0"></script>
-    <script defer src="subtitle-client.js?v=0.9.0"></script>
-    <script defer src="rw-subtitle.js?v=0.9.0"></script>
-    <script defer src="mine-page.js?v=0.9.0"></script>
-    <script defer src="gesture-handler.js?v=0.9.0"></script>
-    <script defer src="longpress-favorite.js?v=0.9.0"></script>
-    <script defer src="page-router.js?v=0.9.0"></script>
-    <script defer src="station-history.js?v=0.9.0"></script>
-    <script defer src="playlists_data.js?v=0.9.0"></script>
-    <script defer src="data-saver.js?v=0.9.0"></script>
+    <script defer src="stations_data.js?v=0.10.0"></script>
+    <script defer src="proxy-config.js?v=0.10.0"></script>
+    <script defer src="stream-router.js?v=0.10.0"></script>
+    <script defer src="audio-prefetch.js?v=0.10.0"></script>
+    <script defer src="event-bus.js?v=0.10.0"></script>
+    <script defer src="i18n-manager.js?v=0.10.0"></script>
+    <script defer src="safe-sources.js?v=0.10.0"></script>
+    <script defer src="language-prefs.js?v=0.10.0"></script>
+    <script defer src="audio-context.js?v=0.10.0"></script>
+    <script defer src="visualization.js?v=0.10.0"></script>
+    <script defer src="volume-stabilizer.js?v=0.10.0"></script>
+    <script defer src="station-hls.js?v=0.10.0"></script>
+    <script defer src="station-util.js?v=0.10.0"></script>
+    <script defer src="station-state.js?v=0.10.0"></script>
+    <script defer src="modules/player-core.js?v=0.10.0"></script>
+    <script defer src="install-hint.js?v=0.10.0"></script>
+    <script defer src="quality-tiers.js?v=0.10.0"></script>
+    <script defer src="station-media.js?v=0.10.0"></script>
+    <script defer src="station-player-page.js?v=0.10.0"></script>
+    <script defer src="station-data.js?v=0.10.0"></script>
+    <script defer src="station-share.js?v=0.10.0"></script>
+    <script defer src="widget-station-sync.js?v=0.10.0"></script>
+    <script defer src="query-en.js?v=0.10.0"></script>
+    <script defer src="station-categories.js?v=0.10.0"></script>
+    <script defer src="station-categories-1.js?v=0.10.0"></script>
+    <script defer src="station-categories-2.js?v=0.10.0"></script>
+    <script defer src="station-categories-3.js?v=0.10.0"></script>
+    <script defer src="favicon-resolver.js?v=0.10.0"></script>
+    <script defer src="station-renderer.js?v=0.10.0"></script>
+    <script defer src="station-favorites.js?v=0.10.0"></script>
+    <script defer src="station-groups.js?v=0.10.0"></script>
+    <script defer src="sleep-timer.js?v=0.10.0"></script>
+    <script defer src="settings.js?v=0.10.0"></script>
+    <script defer src="pure-listen.js?v=0.10.0"></script>
+    <script defer src="rw-config.js?v=0.10.0"></script>
+    <script defer src="rw-iap.js?v=0.10.0"></script>
+    <script defer src="rw-license.js?v=0.10.0"></script>
+    <script defer src="subtitle-client.js?v=0.10.0"></script>
+    <script defer src="rw-subtitle.js?v=0.10.0"></script>
+    <script defer src="mine-page.js?v=0.10.0"></script>
+    <script defer src="gesture-handler.js?v=0.10.0"></script>
+    <script defer src="longpress-favorite.js?v=0.10.0"></script>
+    <script defer src="page-router.js?v=0.10.0"></script>
+    <script defer src="station-history.js?v=0.10.0"></script>
+    <script defer src="playlists_data.js?v=0.10.0"></script>
+    <script defer src="data-saver.js?v=0.10.0"></script>
     <script>
         // ============ showStatusMsg - 已禁用（所有状态栏消息直接忽略）============
         window.showStatusMsg = function() {};
         // ============ Toast 通知 - 已禁用（产品决定：弹出式通知不再展示，保留函数签名兼容调用方）============
         window.showToast = function() {};
     </script>
-    <link rel="stylesheet" href="styles.css?v=0.9.0&sb=rw">
+    <link rel="stylesheet" href="styles.css?v=0.10.0&sb=rw">
 </head>
 <body>
 
@@ -961,7 +961,7 @@
 
             // ============ Service Worker 注册（本地预览时跳过）============
             if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
-                navigator.serviceWorker.register('sw.js?v=0.9.0', { scope: '/', updateViaCache: 'none' })
+                navigator.serviceWorker.register('sw.js?v=0.10.0', { scope: '/', updateViaCache: 'none' })
                     .then(function(reg) {
                         console.log('[SW] 注册成功, scope:', reg.scope);
                     })
