@@ -3105,6 +3105,50 @@
         .rec-sec-edit:active { color: var(--primary); background: rgba(0,0,0,0.05); }
         html.br-dark-mode .rec-sec-edit { color: #b8b2ac; }
         html.br-dark-mode .rec-sec-edit:active { background: rgba(255,255,255,0.08); }
+        /* 电台工坊本地三栏的场景/地区切换控件：不干扰标题折叠 */
+        .rw-scene-picker {
+            flex: 0 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 5px;
+            max-width: 58%;
+        }
+        .rw-scene-chip {
+            border: 1px solid rgba(176,71,47,0.24);
+            background: transparent;
+            color: var(--gray-500);
+            font-size: var(--font-xs);
+            line-height: 1.2;
+            padding: 3px 8px;
+            border-radius: 999px;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+        .rw-scene-chip.active {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: #fff;
+        }
+        html.br-dark-mode .rw-scene-chip { color: #b8b2ac; border-color: rgba(255,255,255,0.18); }
+        html.br-dark-mode .rw-scene-chip.active { color: #fff; border-color: var(--primary); }
+        .rw-nearby-picker {
+            flex: 0 0 auto;
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            margin-left: auto;
+        }
+        .rw-nearby-select {
+            max-width: 96px;
+            border: 1px solid rgba(176,71,47,0.24);
+            border-radius: 8px;
+            background: transparent;
+            color: var(--gray-600);
+            font-size: var(--font-xs);
+            padding: 3px 4px;
+        }
+        html.br-dark-mode .rw-nearby-select { color: #d8d3ce; border-color: rgba(255,255,255,0.18); background: #2a2724; }
         .recommend-section[data-section-key="recommend-favorites"] .recommend-header::after { display: none; }
 
         /* ============ 页面容器 ============ */

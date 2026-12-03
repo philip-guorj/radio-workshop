@@ -123,6 +123,8 @@
                 }
                 // 回主页时刷新「最近收听」栏（历史在播放时更新，仅动这一栏）
                 try { if (typeof window._refreshRecommendRecentSection === 'function') window._refreshRecommendRecentSection(); } catch (e) {}
+                // 猜你喜欢/场景歌单/附近电台：基于本地历史与本地库即时重算，避免陈旧
+                try { if (typeof window._rwRefreshLocalRecommendSections === 'function') window._rwRefreshLocalRecommendSections(); } catch (e) {}
                 // 主页：恢复电台列表滚动位置
                 _restoreScrollPosition();
                 break;

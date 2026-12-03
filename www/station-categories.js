@@ -52,6 +52,12 @@ function _filterChineseRegion(list) {
         return translated + ' · ' + _t('nearbyPlayableHint', '仅显示可播电台');
     }
 
+    /** 当前分类：station-share.js 维护的是闭包变量 + getCurrentCategory()，window._currentCategory 不一定存在 */
+    function _rwCurrentCategory() {
+        try { if (typeof window.getCurrentCategory === 'function') return window.getCurrentCategory() || ''; } catch (e) {}
+        return (typeof window._currentCategory === 'string') ? window._currentCategory : '';
+    }
+
 function _skeletonGrid(n) {
     var cells = '';
     for (var i = 0; i < n; i++) cells += '<div class="skeleton-grid-cell"></div>';
@@ -93,7 +99,7 @@ function _favOrderedList() {
  */
 window._refreshRecommendFavSection = function() {
     try {
-        if ((window._currentCategory || '') !== 'recommend') return;
+        if (_rwCurrentCategory() !== 'recommend') return;
         var content = document.querySelector('#pageHome .category-content');
         if (!content) return;
         var _t = window.t || function(k) { return k; };
@@ -127,7 +133,7 @@ window._refreshRecommendFavSection = function() {
 /** 推荐页「最近收听」就地刷新：从播放页/探索页回主页时更新，不动其他栏目 */
 window._refreshRecommendRecentSection = function () {
     try {
-        if ((window._currentCategory || '') !== 'recommend') return;
+        if (_rwCurrentCategory() !== 'recommend') return;
         var content = document.querySelector('#pageHome .category-content');
         if (!content) return;
         var _t = window.t || function (k, fb) { return fb || k; };
@@ -202,12 +208,415 @@ window._refreshRecommendRecentSection = function () {
         return out;
     }
 
+    // ===== 电台工坊：本地三段推荐（猜你喜欢 / 场景歌单 / 附近电台）=====
+    // 全部数据来自 window.stations（本地库）与 localStorage（历史/收藏/选择），
+    // 不触发任何云端定位、云端策展或 /recommend 请求。
+    var RW_GUESS_MAX = 12;
+    var RW_SCENE_MAX = 12;
+    var RW_NEARBY_MAX = 24;
+    var RW_GUESS_SALT_KEY = 'rwGuessSalt';
+    var RW_SCENE_KEY = 'rwSceneKey';
+    var RW_NEARBY_COUNTRY_KEY = 'rwNearbyCountry';
+    var RW_NEARBY_STATE_KEY = 'rwNearbyState';
+
+    var RW_STOP_TAGS = {
+        radio: 1, music: 1, online: 1, fm: 1, station: 1, live: 1,
+        the: 1, and: 1, www: 1, com: 1, org: 1, net: 1, http: 1, https: 1
+    };
+
+    var RW_LOCAL_SCENES = [
+        { key: 'morning', pattern: /news|talk|information|current|weather|traffic|新闻|资讯|谈话/i },
+        { key: 'light', pattern: /ambient|acoustic|soft|piano|chill|轻音乐|舒缓/i },
+        { key: 'work', pattern: /instrumental|electronic|focus|study|classical|古典|专注/i },
+        { key: 'commute', pattern: /pop|dance|hit|top 40|rock|流行|摇滚/i },
+        { key: 'afternoon', pattern: /jazz|blues|soul|lounge|爵士|蓝调/i },
+        { key: 'evening', pattern: /variety|entertainment|culture|comedy|world|文化|娱乐/i },
+        { key: 'reading', pattern: /classical|instrumental|piano|soundtrack|古典|钢琴/i },
+        { key: 'night', pattern: /sleep|meditation|calm|quiet|relax|ambient|夜|助眠/i }
+    ];
+
+    function _rwT(key, fallback) {
+        try {
+            var v = (typeof window.t === 'function') ? window.t(key) : '';
+            return (v && v !== key) ? v : fallback;
+        } catch (e) { return fallback; }
+    }
+
+    function _rwLocalPool() {
+        var pool = Array.isArray(window.stations) ? window.stations : [];
+        return pool.filter(function (s) {
+            if (!s || !(s.name || s.station_name)) return false;
+            try { return !!resolveStreamUrl(s); } catch (e) { return !!(s.url_resolved || s.url); }
+        });
+    }
+
+    function _rwKey(s) {
+        if (!s) return '';
+        return String(s.station_uuid || s.stationuuid || s.uuid || s.id || s.url_resolved || s.url || s.name || '').toLowerCase();
+    }
+
+    function _rwHash(str) {
+        var h = 0;
+        str = String(str || '');
+        for (var i = 0; i < str.length; i++) { h = ((h << 5) - h + str.charCodeAt(i)) | 0; }
+        return Math.abs(h);
+    }
+
+    function _rwScore(s) {
+        var q = Number(s.quality_score) || 0;
+        var c = Number(s.clickcount) || 0;
+        var langBonus = 0;
+        try {
+            var cw = String(window.currentLanguage || '').toLowerCase();
+            if (cw && cw !== 'all' && cw !== 'recommend' && cw !== 'favorites') {
+                var lang = String(s.language || s.languagecodes || '').toLowerCase();
+                if (lang.indexOf(cw) >= 0) langBonus = 2;
+            }
+        } catch (e) {}
+        return q / 25 + Math.min(4, c / 1000) + langBonus + ((s.lastcheckok === true || s.lastcheckok === 1) ? 0.5 : 0);
+    }
+
+    function _rwTokens(s) {
+        if (!s) return [];
+        var raw = [s.tags, s.language, s.languagecodes, s.country, s.countrycode, s.state]
+            .filter(Boolean).join(' ').toLowerCase();
+        var parts = raw.split(/[,;\s|/]+/);
+        var seen = {};
+        var out = [];
+        parts.forEach(function (t) {
+            t = t.replace(/[^a-z0-9\u4e00-\u9fff]/g, '');
+            if (t.length < 2 || RW_STOP_TAGS[t] || seen[t]) return;
+            seen[t] = 1;
+            out.push(t);
+        });
+        return out;
+    }
+
+    function _rwFindLocalStation(h) {
+        if (!h) return null;
+        var pool = _rwLocalPool();
+        var sid = String(h.station_id != null ? h.station_id : (h.stationuuid || h.uuid || ''));
+        var url = String(h.url_resolved || h.url || h.r || '');
+        var name = String(h.name || h.station_name || '');
+        for (var i = 0; i < pool.length; i++) {
+            var s = pool[i];
+            if (sid && (String(s.station_uuid) === sid || String(s.stationuuid || '') === sid || String(s.id || '') === sid)) return s;
+            if (url && (s.url_resolved === url || s.url === url || s.r === url)) return s;
+            if (name && (s.name === name || s.station_name === name)) return s;
+        }
+        return null;
+    }
+
+    function _rwTasteWeights() {
+        var weights = {};
+        function add(s, w) {
+            if (!s) return;
+            _rwTokens(s).forEach(function (t) { weights[t] = (weights[t] || 0) + w; });
+        }
+        try {
+            var favs = Array.isArray(window.favorites) ? window.favorites : [];
+            favs.forEach(function (f) { add(_rwFindLocalStation(f) || f, 3); });
+            var hist = JSON.parse(localStorage.getItem('brListeningHistory') || '[]');
+            if (Array.isArray(hist)) {
+                var used = {};
+                hist.forEach(function (h) {
+                    var base = _rwFindLocalStation(h);
+                    if (!base) return;
+                    var k = _rwKey(base);
+                    if (used[k]) return;
+                    used[k] = 1;
+                    var dur = Number(h.duration) || 0;
+                    add(base, 1 + Math.min(2, dur / 600000));
+                });
+            }
+        } catch (e) {}
+        return weights;
+    }
+
+    function _rwGuessSub() {
+        var weights = _rwTasteWeights();
+        return Object.keys(weights).length
+            ? _rwT('rwGuessLocalSub', '按本地收听与收藏口味推荐')
+            : _rwT('rwGuessHotSub', '按本地库热度推荐');
+    }
+
+    function _rwGuessStations() {
+        var pool = _rwLocalPool();
+        if (!pool.length) return [];
+        var weights = _rwTasteWeights();
+        var salt = 0;
+        try { salt = parseInt(localStorage.getItem(RW_GUESS_SALT_KEY) || '0', 10) || 0; } catch (e) {}
+        var excluded = {};
+        try {
+            (Array.isArray(window.favorites) ? window.favorites : []).forEach(function (s) { excluded[_rwKey(s)] = 1; });
+            _recentPlayedStations().slice(0, 8).forEach(function (s) { excluded[_rwKey(s)] = 1; });
+        } catch (e) {}
+        var scored = pool.map(function (s) {
+            var overlap = 0;
+            _rwTokens(s).forEach(function (t) { overlap += weights[t] || 0; });
+            var noise = (_rwHash(_rwKey(s) + '#' + salt) % 100) / 100 * 1.2;
+            return { s: s, key: _rwKey(s), score: _rwScore(s) + overlap * 4 + noise };
+        }).sort(function (a, b) { return b.score - a.score; });
+        var fresh = scored.filter(function (x) { return !excluded[x.key]; });
+        var chosen = fresh.length >= 8 ? fresh : scored;
+        return chosen.slice(0, RW_GUESS_MAX).map(function (x) { return x.s; });
+    }
+
+    function _rwCurrentSceneKey() {
+        var key = '';
+        try { key = localStorage.getItem(RW_SCENE_KEY) || ''; } catch (e) {}
+        if (RW_LOCAL_SCENES.some(function (sc) { return sc.key === key; })) return key;
+        var h = new Date().getHours();
+        if (h >= 5 && h < 9) return 'morning';
+        if (h >= 9 && h < 12) return 'light';
+        if (h >= 12 && h < 14) return 'commute';
+        if (h >= 14 && h < 18) return 'afternoon';
+        if (h >= 18 && h < 22) return 'evening';
+        return 'night';
+    }
+
+    function _rwSceneByKey(key) {
+        for (var i = 0; i < RW_LOCAL_SCENES.length; i++) {
+            if (RW_LOCAL_SCENES[i].key === key) return RW_LOCAL_SCENES[i];
+        }
+        return RW_LOCAL_SCENES[0];
+    }
+
+    function _rwSceneText(s) {
+        return [s.tags, s.name, s.station_name, s.language, s.country].filter(Boolean).join(' ');
+    }
+
+    function _rwSceneStations(key) {
+        var scene = _rwSceneByKey(key || _rwCurrentSceneKey());
+        var pool = _rwLocalPool();
+        var matched = pool.filter(function (s) { return scene.pattern.test(_rwSceneText(s)); });
+        matched.sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
+        var top = pool.slice().sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
+        var out = [];
+        var seen = {};
+        function push(s) {
+            var k = _rwKey(s);
+            if (!k || seen[k]) return;
+            seen[k] = 1;
+            out.push(s);
+        }
+        matched.forEach(push);
+        if (out.length < 6) top.forEach(push);
+        return out.slice(0, RW_SCENE_MAX);
+    }
+
+    function _rwSceneLabel(key) {
+        try {
+            if (typeof window.tPlaylist === 'function') {
+                var v = window.tPlaylist(key);
+                if (v && v !== key) return v;
+            }
+        } catch (e) {}
+        var map = { morning: '晨间唤醒', light: '上午轻语', work: '专注工作', commute: '通勤路上', afternoon: '下午陪伴', evening: '晚间放松', reading: '静心阅读', night: '睡前放松' };
+        return map[key] || key;
+    }
+
+    function _rwSceneDesc(key) {
+        try {
+            if (typeof window.tPlaylist === 'function') {
+                var v = window.tPlaylist(key + 'Desc');
+                if (v && v !== key + 'Desc') return v;
+            }
+        } catch (e) {}
+        return _rwT('rwSceneLocalSub', '本地标签匹配');
+    }
+
+    function _rwSceneSub(key) {
+        return _rwSceneLabel(key) + ' · ' + _rwT('rwSceneLocalSub', '本地标签匹配');
+    }
+
+    function _rwScenePickerHTML(current) {
+        var html = '<div class="rw-scene-picker">';
+        RW_LOCAL_SCENES.forEach(function (sc) {
+            html += '<button type="button" class="rw-scene-chip' + (sc.key === current ? ' active' : '') + '" data-scene="' + sc.key + '"'
+                + ' title="' + _escapeHtml(_rwSceneLabel(sc.key)) + '" onclick="event.stopPropagation();window._rwSetScene(\'' + sc.key + '\')">'
+                + _escapeHtml(_rwSceneLabel(sc.key).replace(/^[^\s]+\s/, '')) + '</button>';
+        });
+        return html + '</div>';
+    }
+
+    function _rwCountryLabel(code, fallback) {
+        try {
+            var names = (typeof window.t === 'function') ? window.t('countryNames') : null;
+            if (names && names[code]) return names[code];
+        } catch (e) {}
+        return fallback || code;
+    }
+
+    function _rwStateLabel(name) {
+        try {
+            var names = (typeof window.t === 'function') ? window.t('stateNames') : null;
+            if (names && names[name]) return names[name];
+        } catch (e) {}
+        return name || '';
+    }
+
+    function _rwNearbyRegions() {
+        var byCC = {};
+        _rwLocalPool().forEach(function (s) {
+            var cc = String(s.countrycode || s.country || '').toUpperCase().trim();
+            if (!cc) return;
+            if (!byCC[cc]) byCC[cc] = { code: cc, name: s.country || cc, count: 0, states: {} };
+            byCC[cc].count++;
+            var st = String(s.state || '').trim();
+            if (st) byCC[cc].states[st] = (byCC[cc].states[st] || 0) + 1;
+        });
+        return Object.keys(byCC).map(function (cc) {
+            var r = byCC[cc];
+            r.stateList = Object.keys(r.states).sort(function (a, b) { return r.states[b] - r.states[a]; });
+            return r;
+        }).sort(function (a, b) { return b.count - a.count; });
+    }
+
+    function _rwNearbySelection() {
+        var regions = _rwNearbyRegions();
+        var cc = '';
+        var st = '';
+        var explicitCountry = false;
+        try {
+            cc = String(localStorage.getItem(RW_NEARBY_COUNTRY_KEY) || '');
+            explicitCountry = !!cc;
+            st = String(localStorage.getItem(RW_NEARBY_STATE_KEY) || '');
+        } catch (e) {}
+        // 仅首次（用户没手动选过国家）借用已有定位结果；一旦手动选择，定位不再覆盖用户意图
+        try {
+            if (!explicitCountry && window.USER_LOCATION && window.USER_LOCATION.country) {
+                cc = String(window.USER_LOCATION.country).toUpperCase();
+                var cand = window.USER_LOCATION.state_name || window.USER_LOCATION.state || '';
+                if (!st && cand) st = String(cand);
+            }
+        } catch (e) {}
+        var region = null;
+        for (var i = 0; i < regions.length; i++) if (regions[i].code === cc) { region = regions[i]; break; }
+        if (!region) { region = regions[0] || null; cc = region ? region.code : ''; }
+        if (region && st && st !== '__all__' && region.stateList.indexOf(st) < 0) st = '';
+        return { cc: cc, state: st, regions: regions, region: region };
+    }
+
+    function _rwNearbyStations(sel) {
+        sel = sel || _rwNearbySelection();
+        var pool = _rwLocalPool();
+        if (sel.cc) pool = pool.filter(function (s) {
+            return String(s.countrycode || s.country || '').toUpperCase().trim() === sel.cc;
+        });
+        if (sel.state && sel.state !== '__all__') {
+            var picked = pool.filter(function (s) { return String(s.state || '').indexOf(sel.state) >= 0; });
+            var rest = pool.filter(function (s) { return String(s.state || '').indexOf(sel.state) < 0; });
+            pool = picked.concat(rest); // 省州优先 + 本国补足，沿用原口径
+        }
+        return pool.sort(function (a, b) { return _rwScore(b) - _rwScore(a); }).slice(0, RW_NEARBY_MAX);
+    }
+
+    function _rwNearbySub(sel) {
+        sel = sel || _rwNearbySelection();
+        var label = sel.region ? _rwCountryLabel(sel.region.code, sel.region.name) : '';
+        if (sel.state && sel.state !== '__all__') label += ' · ' + _rwStateLabel(sel.state);
+        else if (label) label += ' · ' + _rwT('exploreStateNation', '全国');
+        return (label ? label + ' · ' : '') + _rwT('rwNearbyLocalSub', '本地库地区筛选');
+    }
+
+    function _rwStateOptionsHTML(region, current) {
+        var html = '<option value="__all__"' + (!current || current === '__all__' ? ' selected' : '') + '>'
+            + _escapeHtml(_rwT('exploreStateNation', '全国')) + '</option>';
+        if (region) {
+            region.stateList.forEach(function (st) {
+                html += '<option value="' + _escapeHtml(st) + '"' + (current === st ? ' selected' : '') + '>'
+                    + _escapeHtml(_rwStateLabel(st)) + '</option>';
+            });
+        }
+        return html;
+    }
+
+    function _rwNearbyPickerHTML(sel) {
+        var html = '<div class="rw-nearby-picker">';
+        html += '<select id="rwNearbyCountry" class="rw-nearby-select" onclick="event.stopPropagation()" onchange="event.stopPropagation();window._rwSetNearbyCountry(this.value)">';
+        sel.regions.forEach(function (r) {
+            html += '<option value="' + _escapeHtml(r.code) + '"' + (r.code === sel.cc ? ' selected' : '') + '>'
+                + _escapeHtml(_rwCountryLabel(r.code, r.name)) + '</option>';
+        });
+        html += '</select>';
+        html += '<select id="rwNearbyState" class="rw-nearby-select" onclick="event.stopPropagation()" onchange="event.stopPropagation();window._rwSetNearbyState(this.value)">'
+            + _rwStateOptionsHTML(sel.region, sel.state) + '</select>';
+        return html + '</div>';
+    }
+
+    function _rwApplySection(key, list, sub, desc) {
+        _setListSection(key, list, list.length);
+        var sec = _recommendSectionEl(key);
+        if (!sec) return;
+        var titleEl = sec.querySelector('.serif-group-title');
+        if (titleEl && sub) {
+            var subEl = titleEl.querySelector('.serif-group-title-sub');
+            if (!subEl) {
+                subEl = document.createElement('span');
+                subEl.className = 'serif-group-title-sub';
+                titleEl.appendChild(subEl);
+            }
+            subEl.textContent = sub;
+        }
+        if (desc) {
+            var descEl = sec.querySelector('.playlist-hero-desc');
+            if (descEl) descEl.textContent = desc;
+        }
+    }
+
+    window._rwSetScene = function (key) {
+        if (!RW_LOCAL_SCENES.some(function (sc) { return sc.key === key; })) return;
+        try { localStorage.setItem(RW_SCENE_KEY, key); } catch (e) {}
+        document.querySelectorAll('.rw-scene-chip').forEach(function (btn) {
+            btn.classList.toggle('active', btn.getAttribute('data-scene') === key);
+        });
+        _rwApplySection('recommend-playlist', _rwSceneStations(key), _rwSceneSub(key), _rwSceneDesc(key));
+    };
+
+    window._rwSetNearbyCountry = function (cc) {
+        try {
+            localStorage.setItem(RW_NEARBY_COUNTRY_KEY, cc || '');
+            localStorage.setItem(RW_NEARBY_STATE_KEY, '');
+        } catch (e) {}
+        var sel = _rwNearbySelection();
+        var stateSel = document.getElementById('rwNearbyState');
+        if (stateSel) stateSel.innerHTML = _rwStateOptionsHTML(sel.region, '');
+        _rwApplySection('recommend-nearby-station', _rwNearbyStations(sel), _rwNearbySub(sel));
+    };
+
+    window._rwSetNearbyState = function (st) {
+        try { localStorage.setItem(RW_NEARBY_STATE_KEY, st || ''); } catch (e) {}
+        var sel = _rwNearbySelection();
+        _rwApplySection('recommend-nearby-station', _rwNearbyStations(sel), _rwNearbySub(sel));
+    };
+
+    window._rwShuffleGuess = function () {
+        var salt = 0;
+        try { salt = (parseInt(localStorage.getItem(RW_GUESS_SALT_KEY) || '0', 10) || 0) + 1; } catch (e) {}
+        try { localStorage.setItem(RW_GUESS_SALT_KEY, String(salt)); } catch (e) {}
+        _rwApplySection('recommend-personal', _rwGuessStations(), _rwGuessSub());
+    };
+
+    window._rwRefreshLocalRecommendSections = function () {
+        if (_rwCurrentCategory() !== 'recommend') return;
+        try { _rwApplySection('recommend-personal', _rwGuessStations(), _rwGuessSub()); } catch (e) {}
+        try {
+            var sk = _rwCurrentSceneKey();
+            _rwApplySection('recommend-playlist', _rwSceneStations(sk), _rwSceneSub(sk), _rwSceneDesc(sk));
+        } catch (e) {}
+        try {
+            var ns = _rwNearbySelection();
+            _rwApplySection('recommend-nearby-station', _rwNearbyStations(ns), _rwNearbySub(ns));
+        } catch (e) {}
+    };
+
 function _renderRecommendPage(container) {
         var _t = window.t || function(k) { return k; };
         var html = '<div class="category-content">';
 
-        // 电台工坊（本地库形态）：推荐页 = 「我的收藏」+「最近收听」。
-        // 全部本地电台已在探索页承担；场景歌单/附近电台依赖云端策展与定位，本地库无数据源，不加。
+        // 电台工坊（本地库形态）：推荐页 = 收藏 / 最近收听 / 猜你喜欢 / 场景歌单 / 附近电台。
+        // 后三栏全部由本地库 + localStorage 生成；无云端定位、无云端策展请求。
 
         // -1. 我的收藏（列表型逐步展开，含全部收藏；首屏 12 + 显示更多每次 24）
         var _favList = _favOrderedList();
@@ -234,13 +643,56 @@ function _renderRecommendPage(container) {
             });
         }
 
+        // 1. 猜你喜欢：历史/收藏口味权重 + 本地质量分；换一批只改本地 salt
+        var _guessList = _rwGuessStations();
+        if (_guessList.length > 0) {
+            html += _buildListSectionHTML({
+                icon: _recIcon('sparkles'),
+                title: _t('recommendPersonal', '猜你喜欢'),
+                sub: _rwGuessSub(),
+                sectionKey: 'recommend-personal',
+                defaultExpand: _favList.length === 0 && _recentList.length === 0,
+                headerActionHtml: '<button type="button" class="rec-sec-edit" onclick="event.stopPropagation();window._rwShuffleGuess()">'
+                    + _rwT('rwShuffleGuess', '换一批') + '</button>'
+            });
+        }
+
+        // 2. 场景歌单：本地 tags 聚合；场景切换按钮就地重绘
+        var _sceneKey = _rwCurrentSceneKey();
+        var _sceneList = _rwSceneStations(_sceneKey);
+        if (_sceneList.length > 0) {
+            html += _buildListSectionHTML({
+                icon: _recIcon('radio'),
+                title: _t('pureSrcScene', '场景歌单'),
+                sub: _rwSceneSub(_sceneKey),
+                desc: _rwSceneDesc(_sceneKey),
+                sectionKey: 'recommend-playlist',
+                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0,
+                headerActionHtml: _rwScenePickerHTML(_sceneKey)
+            });
+        }
+
+        // 3. 附近电台：手动选择国家/省州，按本地库筛选；不请求定位服务
+        var _nearbySel = _rwNearbySelection();
+        var _nearbyList = _rwNearbyStations(_nearbySel);
+        if (_nearbyList.length > 0) {
+            html += _buildListSectionHTML({
+                icon: _recIcon('pin'),
+                title: _t('catNearbyStation', '附近电台'),
+                sub: _rwNearbySub(_nearbySel),
+                sectionKey: 'recommend-nearby-station',
+                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0 && _sceneList.length === 0,
+                headerActionHtml: _rwNearbyPickerHTML(_nearbySel)
+            });
+        }
+
         html += _buildConnectivityHTML();
         html += '</div>';
         container.innerHTML = html;
         _bindCategoryItemEvents(container);
 
-        // 推荐页手风琴折叠
-        _enableAccordion(container, 'brRecommendCollapsedV4', true);
+        // 推荐页手风琴折叠（V5：新增三栏后重置折叠状态，避免旧 V4 状态与新栏目错位）
+        _enableAccordion(container, 'brRecommendCollapsedV5', true);
 
         // 本地数据的列表型栏目：登记数据并渲染首屏
         if (_favList.length > 0) {
@@ -248,6 +700,15 @@ function _renderRecommendPage(container) {
         }
         if (_recentList.length > 0) {
             _setListSection('recommend-recent', _recentList, _recentList.length);
+        }
+        if (_guessList.length > 0) {
+            _setListSection('recommend-personal', _guessList, _guessList.length);
+        }
+        if (_sceneList.length > 0) {
+            _setListSection('recommend-playlist', _sceneList, _sceneList.length);
+        }
+        if (_nearbyList.length > 0) {
+            _setListSection('recommend-nearby-station', _nearbyList, _nearbyList.length);
         }
 
     }
@@ -452,7 +913,7 @@ function _renderRecommendPage(container) {
             _setListSection('recommend-nearby-station', list, Math.min(list.length, NEARBY_MAX));
             return true;
         }
-        if (window._currentCategory === 'recommend') {
+        if (_rwCurrentCategory() === 'recommend') {
             var c = document.getElementById('pageHome');
             if (c) { _renderRecommendPage(c); return true; }
         }
@@ -506,7 +967,10 @@ function _renderRecommendPage(container) {
                 if (out.length) return out;
             }
             if (secKey === 'recommend-favorites') return _favOrderedList();
-            if (secKey === 'recommend-nearby-station') return (Array.isArray(window.NEARBY_STATIONS) ? window.NEARBY_STATIONS : []).slice();
+            // 电台工坊：三栏兜底全部从本地数据即时生成，绝不借云端缓存
+            if (secKey === 'recommend-personal') return _rwGuessStations();
+            if (secKey === 'recommend-playlist') return _rwSceneStations(_rwCurrentSceneKey());
+            if (secKey === 'recommend-nearby-station') return _rwNearbyStations();
         } catch (e) {}
         return [];
     };
@@ -527,16 +991,19 @@ function _renderRecommendPage(container) {
                 if (fl.length) _setListSection('recommend-favorites', fl, fl.length);
                 return;
             }
+            if (secKey === 'recommend-personal') {
+                var gl = _rwGuessStations();
+                if (gl.length) _setListSection('recommend-personal', gl, gl.length);
+                return;
+            }
             if (secKey === 'recommend-playlist') {
-                var pd = window.PLAYLISTS_DATA;
-                if (pd && pd.playlists && pd.playlists.length) {
-                    var slot = _getCurrentSceneSlotKey();
-                    var pl = null;
-                    for (var i = 0; i < pd.playlists.length; i++) if (pd.playlists[i].key === slot) { pl = pd.playlists[i]; break; }
-                    if (!pl) pl = pd.playlists[0];
-                    var plList = _filterChineseRegion(pl.stations.slice());
-                    if (plList.length) _setListSection('recommend-playlist', plList, plList.length);
-                }
+                var plList = _rwSceneStations(_rwCurrentSceneKey());
+                if (plList.length) _setListSection('recommend-playlist', plList, plList.length);
+                return;
+            }
+            if (secKey === 'recommend-nearby-station') {
+                var nl = _rwNearbyStations();
+                if (nl.length) _setListSection('recommend-nearby-station', nl, nl.length);
                 return;
             }
             var now = Date.now();

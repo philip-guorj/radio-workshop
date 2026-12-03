@@ -92,6 +92,28 @@ const PACK = '/Users/mac/radio-workshop/shop/packages/news-talk.json';
   });
   console.log('  渲染卡片数:', rendered.cardCount, '| 首卡:', rendered.firstCardText);
 
+  console.log('=== 5b) 推荐页三栏是否到位 ===');
+  const sections = await page.evaluate(() => {
+    const keys = ['recommend-personal', 'recommend-playlist', 'recommend-nearby-station'];
+    const out = {};
+    keys.forEach(k => {
+      const sec = document.querySelector('.recommend-section[data-section-key="' + k + '"]');
+      out[k] = sec ? sec.querySelectorAll('.recommend-card').length : -1;
+    });
+    out.allLocalGone = !document.querySelector('.recommend-section[data-section-key="recommend-all-local"]');
+    return out;
+  });
+  console.log(' ', JSON.stringify(sections));
+  await page.evaluate(() => {
+    const btn = document.querySelector('.rw-scene-chip[data-scene="night"]');
+    if (btn) btn.click();
+  });
+  const sceneSwitch = await page.evaluate(() => ({
+    active: !!document.querySelector('.rw-scene-chip[data-scene="night"].active'),
+    cards: (document.querySelector('.recommend-section[data-section-key="recommend-playlist"]') || { querySelectorAll: () => [] }).querySelectorAll('.recommend-card').length
+  }));
+  console.log('  场景切换:', JSON.stringify(sceneSwitch));
+
   console.log('=== 6) 字幕激活码闸门 ===');
   // 6a. 未激活：CC 隐藏
   const before = await page.evaluate(() => {
@@ -206,6 +228,9 @@ const PACK = '/Users/mac/radio-workshop/shop/packages/news-talk.json';
 
   await browser.close();
   const pass = brRequests.length === 0 && errors.length === 0 && imp.count >= 18 &&
+    sections['recommend-personal'] > 0 && sections['recommend-playlist'] > 0 &&
+    sections['recommend-nearby-station'] > 0 && sections.allLocalGone &&
+    sceneSwitch.active && sceneSwitch.cards > 0 &&
     globals.LocalDB === 'object' && globals.RWLicense === 'object' &&
     globals.isUnlocked === false && globals.BRSubtitle === 'object' &&
     globals.subInputInDom === true && before.unlocked === false &&

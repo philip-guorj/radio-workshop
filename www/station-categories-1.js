@@ -135,7 +135,7 @@
         // 点击标题：手风琴切换，并保存状态
         container.querySelectorAll('.recommend-section.collapsible .recommend-header').forEach(function(hdr) {
             hdr.addEventListener('click', function(e) {
-                if (e.target && e.target.closest && e.target.closest('.rec-sec-edit')) return;
+                if (e.target && e.target.closest && e.target.closest('.rec-sec-edit, .rw-scene-picker, .rw-scene-chip, .rw-nearby-picker, .rw-nearby-select')) return;
                 var section = hdr.parentNode;
                 var willExpand = section.classList.contains('collapsed');
                 // 先收拢所有
@@ -164,7 +164,7 @@
             });
             hdr.addEventListener('keydown', function(e) {
                 if (e.key !== 'Enter' && e.key !== ' ') return;
-                if (e.target && e.target.closest && e.target.closest('.rec-sec-edit')) return;
+                if (e.target && e.target.closest && e.target.closest('.rec-sec-edit, .rw-scene-picker, .rw-scene-chip, .rw-nearby-picker, .rw-nearby-select')) return;
                 e.preventDefault();
                 hdr.click();
             });
