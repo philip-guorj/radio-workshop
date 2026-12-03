@@ -483,18 +483,30 @@ window._refreshRecommendRecentSection = function () {
         } catch (e) { return null; }
     }
 
+    // 语言码 → 主要国家（ISO 3166）。仅当 navigator.language 不带地区码时作兜底推断
+    var _RW_LANG_COUNTRY = {
+        zh: 'CN', en: 'US', es: 'ES', fr: 'FR', de: 'DE', nl: 'NL',
+        ar: 'SA', it: 'IT', hi: 'IN', ja: 'JP', ko: 'KR', ru: 'RU', pt: 'PT'
+    };
+
     function _rwAutoResolveInstant() {
-        // 同步即时推断（GPS 前）：设备语言码 → 国家；匹配不到本地库就用库内台数最多的国家兜底
+        // 同步即时推断（GPS 前）：从设备语言取「地区码」对应国家；匹配不到本地库才用语言兜底/热门兜底
         var cc = '';
         try {
-            var lang = String(navigator.language || navigator.userLanguage || '').toUpperCase();
-            var m = lang.match(/^([A-Z]{2})/);
-            if (m) cc = m[1];
-        } catch (e) {}
+            var raw = String(navigator.language || navigator.userLanguage || '');
+            // 地区码在连字符之后：zh-CN → CN；只有语言码（zh）→ 语言→主要国家映射
+            var m = raw.match(/-([A-Za-z]{2})$/);
+            if (m) cc = m[1].toUpperCase();
+            else {
+                var lc = raw.toLowerCase().replace(/[-_]/g, '');
+                cc = _RW_LANG_COUNTRY[lc] || '';
+            }
+        } catch (e) { cc = ''; }
         var regions = _rwNearbyRegions();
         var found = null;
         for (var i = 0; i < regions.length; i++) if (regions[i].code === cc) { found = regions[i]; break; }
-        if (found) return { cc: found.code, state: '', source: 'lang' };
+        if (found) return { cc: found.code, state: '', source: 'region' };
+        // 设备地区不在本地库 → 库内台数最多的国家兜底
         var top = regions[0] || null;
         return { cc: top ? top.code : '', state: '', source: 'hot' };
     }
@@ -588,13 +600,12 @@ window._refreshRecommendRecentSection = function () {
         var cached = _rwAutoResolveCached();
         var resolved = cached || _rwAutoResolveInstant();
         cc = resolved.cc; st = resolved.state;
-        var source = cached ? cached.source : 'instant';
+        var source = cached ? cached.source : resolved.source; // gps / region / hot
         if (!cached) _rwRunNearbyAutoLocate(); // 无新鲜 GPS 缓存 → 异步定位升级
         var region = null;
         for (var i = 0; i < regions.length; i++) if (regions[i].code === cc) { region = regions[i]; break; }
         if (!region && !cc) { region = regions[0] || null; cc = region ? region.code : ''; }
         if (region && st && st !== '__all__' && region.stateList.indexOf(st) < 0) st = '';
-        if (!source || source === 'instant') source = cached ? 'gps' : (cc ? 'lang' : 'hot');
         return { cc: cc, state: st, lang: lang, regions: regions, region: region, auto: true, manual: false, source: source };
     }
 
@@ -641,7 +652,7 @@ window._refreshRecommendRecentSection = function () {
         if (sel.manual) return _rwT('rwNearbyLocalSub', '本地库地区筛选');
         switch (sel.source) {
             case 'gps': return _rwT('rwNearbyGpsSub', 'GPS 定位');
-            case 'lang': return _rwT('rwNearbyLangSub', '语言推断');
+            case 'region': return _rwT('rwNearbyRegionSub', '所在国家');
             case 'hot': return _rwT('rwNearbyHotSub', '热门国家兜底');
             default: return _rwT('rwNearbyLocalSub', '本地库地区筛选');
         }
