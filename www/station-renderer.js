@@ -28,7 +28,8 @@ window.isValidFavicon = isValidFavicon;
 
 function safeFaviconUrl(url) {
     if (!url) return '';
-    return url.replace(/^http:\/\//i, 'https://');
+    // 电台工坊：无服务端图标代理，强制 https 会让 http-only 台标全挂。保持原始 URL。
+    return url;
 }
 window.safeFaviconUrl = safeFaviconUrl;
 
@@ -69,17 +70,16 @@ function _brIconHash(url) {
  * SVG 与 worker 的过滤条件保持一致（worker 跳过 SVG，避免必然 404 的额外请求）。
  */
 function faviconLocalUrl(favicon) {
-    if (!favicon || !/^https?:\/\//i.test(favicon)) return '';
-    if (/\.svg($|\?)/i.test(favicon)) return '';
-    var h = _brIconHash(favicon);
-    return _FAV_LOCAL_BASE + '/icons/' + h.substring(0, 2) + '/' + h + '.png';
+    // 电台工坊：无服务端 /icons/ 固化目录，返回空 → 回落到原始 favicon URL
+    return '';
 }
 window.faviconLocalUrl = faviconLocalUrl;
 
 // 服务端按需图标代理：未命中本地缓存时，统一经 /proxy/icon 抓取+落盘（落盘路径同静态
 // /icons/<hash>.png），客户端不再直连电台源站（移动端直连出图率仅 ~57%）。
 function _iconProxyUrl(favicon) {
-    return _FAV_LOCAL_BASE + '/proxy/icon?url=' + encodeURIComponent(favicon);
+    // 电台工坊：无服务端图标代理，直接用原始 favicon URL
+    return favicon || '';
 }
 
 // SVG 台标专用通道：icon_fetcher 按设计跳过 SVG（不落静态 PNG），/proxy/icon 会 404；
@@ -88,9 +88,8 @@ function _iconProxyUrl(favicon) {
 // data-fav-svg 找图、标签却没设该属性 → 栅格化完成后永不回填，表现为「页面兜底图、
 // 通知栏正常」（如 NPO Radio 1 的 .svg 台标）。
 function _iconRasterUrl(favicon) {
-    var base = (window.RadioConfig && window.RadioConfig.cloudProxyUrl)
-        || 'https://breezeradio.com.cn/proxy/audio?url=';
-    return base + encodeURIComponent(favicon);
+    // 电台工坊：无栅格化代理，SVG favicon 直接给 <img>（多数现代 WebView 支持）
+    return favicon || '';
 }
 
 /**

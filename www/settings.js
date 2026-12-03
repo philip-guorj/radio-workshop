@@ -525,7 +525,12 @@
                 if (/^https:\/\/[a-z0-9.-]+/i.test(h)) return h.replace(/\/+$/, '');
             }
         } catch (e) { /* 桥异常 → 回退 */ }
-        return 'https://breezeradio.com.cn';
+        // 电台工坊：更新清单在自家域；本地开发环境（浏览器冒烟测试）走同源，避免跨域被拦
+        try {
+            var host = String(location.hostname || '');
+            if (host === 'localhost' || host === '127.0.0.1') return '';
+        } catch (e) {}
+        return 'https://radioworkshop.ccbreeze.cloud';
     };
 
     /**

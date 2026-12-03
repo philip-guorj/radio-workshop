@@ -237,9 +237,6 @@ window._favMonoDataUrl = function (name) {
  * 系统拉取不经过页面，data: SVG 不可用）；页面卡片/迷你栏继续用 _favMonoDataUrl（零请求）。
  */
 window._favMonoUrl = function (name) {
-    name = String(name || '');
-    if (!name) return '';
-    var base = '';
-    try { base = (typeof _FAV_LOCAL_BASE !== 'undefined' && _FAV_LOCAL_BASE) ? _FAV_LOCAL_BASE : location.origin; } catch (e) { base = ''; }
-    return base + '/proxy/monogram?name=' + encodeURIComponent(name);
+    // 电台工坊：无服务端 /proxy/monogram。返回空 → 系统 artwork 回退本地 App 图标。
+    return '';
 };
