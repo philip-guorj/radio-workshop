@@ -66,6 +66,8 @@ function fulfill(rec) {
   // 兼容老前端 / 老查单逻辑：单商品订单保留 legacy 字段
   if (rec.downloads.length === 1) rec.dlToken = rec.downloads[0].url.split('/').pop();
   if (rec.licenses.length === 1) rec.licenseCode = rec.licenses[0].code;
+  // 多包订单额外签发一个「合并包」链接：一次下载、一次导入即可（逐包链接仍保留）
+  rec.bundleToken = rec.downloads.length >= 2 ? token() : null;
 }
 
 /** 统一订单响应：新字段 downloads[]/licenseCodes[] + legacy 单数字段 */
@@ -84,6 +86,7 @@ function responseFor(rec, already) {
     downloads: downloads, licenseCodes: licenseCodes,
     downloadUrl: downloads.length ? downloads[0].url : null,
     licenseCode: licenseCodes.length ? licenseCodes[0].code : null,
+    bundleUrl: rec.bundleToken ? '/download-all/' + rec.bundleToken : null,
   };
 }
 

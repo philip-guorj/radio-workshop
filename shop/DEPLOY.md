@@ -68,13 +68,14 @@ GATEWAY=manual node shop/server/server.js 8090
 
 - 前端把选中的包号存入 `localStorage`（`rw-shop-cart-v1`），手机底部常驻购物车条；一单可含电台包 + 字幕码，合计 = 各包价格之和。
 - `POST /api/checkout` 请求 `{ "packIds": ["free-experience", "tile-chill", ...], "payer": {} }`（兼容老的单包 `packId`）。
-- 返回 `{ orderId, status, amount_cny, downloads:[{packId,title,url,kind}], licenseCodes:[{packId,title,code}], qrUrl?, note }`。
-- manual / 0 元：`status=paid`，立即逐包签发；wechat 付费：`status=pending` + 收款码，核账后 `status()` 与凭证接口返回同样的 `downloads[]/licenseCodes[]`。
+- 返回 `{ orderId, status, amount_cny, downloads:[{packId,title,url,kind}], licenseCodes:[{packId,title,code}], bundleUrl?, qrUrl?, note }`。
+- **合并下载（2026-12-05）**：订单含 ≥2 个电台包时，签发 `bundleUrl: '/download-all/<token>'`（订单字段 `bundleToken`）。`GET /download-all/<token>?fmt=m3u8|json` 把订单内所有电台包合成**一个文件**，按流地址 `url` 去重（m3u8 保留 EXTINF 元数据、json 保留全字段并写 `packs[]` 来源）。前端下载面板顶部显示「📦 合并包（推荐）」，原来的逐包链接仍保留。买家一次付款 → 一次下载 → 在 App「我的 → 导入清单」导入一次即可。单包订单不签发 `bundleUrl`。
+- manual / 0 元：`status=paid`，立即逐包签发；wechat 付费：`status=pending` + 收款码，核账后 `status()` 与凭证接口返回同样的 `downloads[]/licenseCodes[]/bundleUrl`。
 - `GET /api/order/status?orderId=...` 是买家轮询与「凭订单号取回」的统一入口；`GET /download/<token>?fmt=m3u8|json` 通过订单内逐包 token 鉴权（老单 `dlToken` 仍可用）。
 - **核账金额 = 购物车总额**，不是单个包价；`POST /api/order/proof` 的 OCR 校验也按 `rec.amount_cny` 比对，防止批量单被按单包价误放。
 - 关键步骤「反悔」：筛选栏「↩ 清除筛选，重新选」；购物车抽屉可移除/改选；结账结果区「↩ 回商店改选」回到编辑抽屉；订单生成后锁定购物车（未付款防止误触改单），解锁后仍可回商店继续加购新单；语言切换不丢筛选与购物车状态。
 - 长列表搜索：细分选项 > 5 项时（国家 105 / 语言 32 / 洲 6 等）自动出现「搜索」自动补全输入框（输入过滤 + 点选即生效 + Esc 清空 + 点别处收起），原生 `select` 视觉隐藏保留可访问性兜底；≤ 5 项（如精选 2、内容 1 等）只用原生下拉。
-- 测试覆盖：390×844 手机视口 181 卡无横向溢出；国家→德国筛出 1 包；包号直达；3 包一次结账（2 个电台包 4 个下载链接 + 1 个激活码）；刷新凭订单号取回；wechat pending → confirm → 自动解锁；以上反悔路径 Playwright 全 PASS，零 JS 错误。
+- 测试覆盖：390×844 手机视口 179 卡（已去字幕包）无横向溢出；国家→德国筛出 1 包；包号直达；3 包一次结账（1 合并行 + 3 包行 = 8 链接，首个下载为 `radioworkshop-bundle.m3u8`）；刷新凭订单号取回（合并行一并恢复）；wechat pending → confirm → 自动解锁；反悔路径、长列表搜索 Playwright 全 PASS，零 JS 错误。合并文件经 `M3U.parse(text,'auto')` 实测 533 台全解析（m3u8 / json 同结果）。
 
 ### 1.1 字幕高级功能：iOS IAP / Web 激活码（2026-11-30 二次修订）
 

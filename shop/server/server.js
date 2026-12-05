@@ -10,6 +10,7 @@
  *   POST /api/license/activate { code, deviceId } → 激活/查询字幕码（首次激活开始计时）
  *   GET  /api/license/status?code=&deviceId= → 只读字幕码状态
  *   GET  /download/<token>?fmt=json|m3u8 → 一次性下载对应包文件（按订单 dlToken 鉴权）
+ *   GET  /download-all/<token>?fmt=json|m3u8 → 合并包：订单内所有电台包合成一个文件（按流地址去重）
  *
  * 启动：node shop/server/server.js [port]   （默认 8090）
  * 网关：GATEWAY=manual|stripe|wechat|alipay（默认 manual，零外部依赖跑通全流程）
@@ -180,6 +181,7 @@ http.createServer(async (req, res) => {
         licenseCodes: rec.licenses || [],
         downloadUrl: rec.dlToken ? '/download/' + rec.dlToken : null,
         licenseCode: rec.licenseCode || null,
+        bundleUrl: rec.bundleToken ? '/download-all/' + rec.bundleToken : null,
       });
     }
 
@@ -247,6 +249,7 @@ http.createServer(async (req, res) => {
         licenseCodes: c.licenseCodes || [],
         downloadUrl: c.downloadUrl || null,
         licenseCode: c.licenseCode || null,
+        bundleUrl: c.bundleUrl || null,
       });
     }
 
@@ -289,6 +292,71 @@ http.createServer(async (req, res) => {
       'Access-Control-Allow-Origin': '*',
     });
     return res.end(fs.readFileSync(file));
+  }
+
+  // ── 合并下载 /download-all/<token>?fmt=m3u8|json ──
+  // 多包订单一次付款后，把订单内所有电台包合成单个文件（按流地址去重），
+  // 让买家「一次下载 + 在 App 里一次导入」即可；逐包 /download/<token> 仍保留。
+  if (/^\/download-all\//.test(p)) {
+    const bToken = p.split('/')[2];
+    const rec = loadOrders().find(o => o.bundleToken === bToken);
+    if (!rec || rec.status !== 'paid') return sendJSON(res, 404, { error: 'invalid or expired bundle link' });
+    const ids = (rec.downloads || []).filter(d => d.kind !== 'subtitle').map(d => d.packId);
+    if (ids.length < 2) return sendJSON(res, 404, { error: 'bundle requires at least 2 station packs' });
+    const fmt = u.searchParams.get('fmt') === 'm3u8' ? 'm3u8' : 'json';
+    let body, filename;
+
+    if (fmt === 'm3u8') {
+      const lines = ['#EXTM3U'];
+      const seen = new Set();
+      ids.forEach(function (id) {
+        const f = path.join(PACKAGES, id + '.m3u8');
+        if (!fs.existsSync(f)) return;
+        let extinf = null;
+        fs.readFileSync(f, 'utf-8').split(/\r?\n/).forEach(function (raw) {
+          const line = raw.trim();
+          if (!line) return;
+          if (/^#EXTINF/i.test(line)) { extinf = line; return; }
+          if (line.charAt(0) === '#') return;               // 标题/说明注释跳过
+          if (extinf && !seen.has(line)) {                  // 流地址行：按 URL 去重
+            seen.add(line);
+            lines.push(extinf, line);
+          }
+          extinf = null;
+        });
+      });
+      body = lines.join('\n') + '\n';
+      filename = 'radioworkshop-bundle.m3u8';
+    } else {
+      const seen = new Set();
+      const stations = [], packs = [];
+      ids.forEach(function (id) {
+        const f = path.join(PACKAGES, id + '.json');
+        if (!fs.existsSync(f)) return;
+        let j;
+        try { j = JSON.parse(fs.readFileSync(f, 'utf-8')); } catch (e) { return; }
+        const arr = Array.isArray(j) ? j : (j.stations || []);
+        packs.push({ id: id, title: j.title || id, count: arr.length });
+        arr.forEach(function (s) {
+          const key = String(s.url || '').trim();
+          if (!key || seen.has(key)) return;
+          seen.add(key);
+          stations.push(s);
+        });
+      });
+      body = JSON.stringify({
+        source: 'radioworkshop-bundle/' + rec.orderId,
+        pack: 'bundle', title: '合并电台包', count: stations.length,
+        packs: packs, stations: stations,
+      }, null, 2);
+      filename = 'radioworkshop-bundle.json';
+    }
+    res.writeHead(200, {
+      'Content-Type': MIME[fmt === 'm3u8' ? '.m3u8' : '.json'],
+      'Content-Disposition': 'attachment; filename="' + filename + '"',
+      'Access-Control-Allow-Origin': '*',
+    });
+    return res.end(body);
   }
 
   // ── 静态（shop/web）──

@@ -107,6 +107,10 @@
     manualNote: { zh: '手动发货通道', en: 'manual fulfillment' },
     dlM3u: { zh: '下载 .m3u8', en: 'Download .m3u8' },
     dlJson: { zh: '下载 .json', en: 'Download .json' },
+    bundleTitle: { zh: '📦 合并包（推荐）：所有电台包合成一个文件，一次下载、一次导入', en: '📦 Combined pack (recommended): all packs in one file — download once, import once' },
+    bundleM3u: { zh: '合并下载 .m3u8', en: 'Combined .m3u8' },
+    bundleJson: { zh: '合并下载 .json', en: 'Combined .json' },
+    bundleNote: { zh: '已按流地址去掉重复电台；原有逐包下载仍可用。', en: 'Duplicate streams removed by URL; per-pack downloads still available.' },
     dlHint: {
       zh: '导入方法：把文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入清单」→ 选此文件。字幕码在「我的 → 激活字幕」输入。',
       en: 'Save the file to your phone’s Files app → open RadioWorkshop → Me → Import Stations. Enter subtitle codes under Me → Activate Subtitles.'
@@ -575,6 +579,19 @@
       codes = [{ packId: lid, title: (byId[lid] && packTitle(byId[lid])) || lid, code: res.licenseCode }];
     }
     var list = $('dl-list'); list.innerHTML = '';
+    // 多包订单：优先给「合并包」链接，一次下载 + 一次导入即可
+    if (res.bundleUrl && downloads.length >= 2) {
+      var bRow = document.createElement('div'); bRow.className = 'dl-row dl-bundle';
+      var bTitle = document.createElement('div'); bTitle.className = 'dl-row-title';
+      bTitle.textContent = t('bundleTitle');
+      var bLinks = document.createElement('div'); bLinks.className = 'dl-links';
+      bLinks.appendChild(dlLink(res.bundleUrl + '?fmt=m3u8', t('bundleM3u'), true));
+      bLinks.appendChild(dlLink(res.bundleUrl + '?fmt=json', t('bundleJson'), false));
+      var bNote = document.createElement('p'); bNote.className = 'dl-bundle-note';
+      bNote.textContent = t('bundleNote');
+      bRow.appendChild(bTitle); bRow.appendChild(bLinks); bRow.appendChild(bNote);
+      list.appendChild(bRow);
+    }
     downloads.forEach(function (d) {
       var row = document.createElement('div'); row.className = 'dl-row';
       var title = document.createElement('div'); title.className = 'dl-row-title'; title.textContent = d.title || d.packId;
