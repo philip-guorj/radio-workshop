@@ -1,96 +1,96 @@
 #EXTM3U
 # PACK: 新加坡电台包
-#EXTINF:0,Warna 942 Radio country="Singapore" countrycode="SG" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="malay" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/warna-942fm",Warna 942 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac
-#EXTINF:0,WARNA 942 country="Singapore" countrycode="SG" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="malay" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/warna-942.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/warna-942",WARNA 942
 https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac
-#EXTINF:0,Kiss92 country="Singapore" countrycode="SG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://static.kiss92.sg/uploads/sites/5/2017/10/ABOUT_US_Station_920.png" country="Singapore" codec="MP3" bitrate="96" stream_type="generic" tags="pop" homepage="https://www.kiss92.sg/",Kiss92
 https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC
-#EXTINF:0,LOVE 972 country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/love-972.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/love-972",LOVE 972
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac
-#EXTINF:0,YES 933 country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/yes-933.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/yes-933",YES 933
 https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac
-#EXTINF:0,Jia 883 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" country="Singapore" codec="AAC+" bitrate="96" stream_type="aac_direct" homepage="http://www.883jia.com.sg/",Jia 883 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac
-#EXTINF:0,Oli 96.8 FM country="Singapore" countrycode="SG" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="tamil" tvg-logo="https://www.melisten.sg/static/apple-touch-icon.png?v=2023" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="https://www.melisten.sg/radio/oli968?c=968fm",Oli 96.8 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
-#EXTINF:0,Class 95 Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/class-95",Class 95 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95AAC.aac
-#EXTINF:0,Love 972 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/love-972",Love 972 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aac
-#EXTINF:0,CLASS 95 country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/class-95.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/class-95",CLASS 95
 https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac
-#EXTINF:0,CAPITAL 958 country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/capital-958.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/capital-958",CAPITAL 958
 https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac
-#EXTINF:0,YES 933 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/yes-933",YES 933 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac
-#EXTINF:0,GOLD 905 country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/gold-905.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/gold-905",GOLD 905
 https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905_PREM.aac
-#EXTINF:0,Gold 905 Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/gold-905",Gold 905 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905AAC.aac
-#EXTINF:0,987FM country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www.melisten.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="music,news" homepage="https://www.melisten.sg/radio/987",987FM
 https://22393.live.streamtheworld.com/987FM_PREM.aac
-#EXTINF:0,CNA 938 Live Singapore country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/CNA938_logo.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="generic" tags="news,talk" homepage="https://www.channelnewsasia.com/news/cna938",CNA 938 Live Singapore
 http://19183.live.streamtheworld.com:3690/938NOW_PREM_SC
-#EXTINF:0,Channel News Asia TV country="Singapore" countrycode="SG" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.channelnewsasia.com/favicon.ico" country="Singapore" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.channelnewsasia.com/",Channel News Asia TV
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:0,UFM 100.3 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="http://www.ufm1003.sg/",UFM 100.3 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
-#EXTINF:0,987 country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/987.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/987",987
 https://playerservices.streamtheworld.com/api/livestream-redirect/987FM_PREM.aac
-#EXTINF:0,Singapore Chinese POP YES FM 933 country="Singapore" countrycode="SG" language="mandarin" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-language="mandarin" country="Singapore" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.melisten.sg/radio/yes-933/",Singapore Chinese POP YES FM 933
 https://22893.live.streamtheworld.com/YES933_SC?dist=radiosingapore
-#EXTINF:0,SPH 963 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="http://www.963haofm.sg/",SPH 963 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac
-#EXTINF:0,Capital 958 Radio country="Singapore" countrycode="SG" language="chinese" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/capital-958",Capital 958 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FMAAC.aac
-#EXTINF:0,Ufm 1003 country="Singapore" countrycode="SG" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct",Ufm 1003
 http://28093.live.streamtheworld.com/UFM_1003AAC.aac
-#EXTINF:0,Bible Witness Web Radio country="Singapore" countrycode="SG" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" country="Singapore" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://biblewitness.com/bwwr/",Bible Witness Web Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3179571_SC
-#EXTINF:0,RIA 897 country="Singapore" countrycode="SG" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="malay" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/ria-897.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/ria-897",RIA 897
 https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FM_PREM.aac
-#EXTINF:0,Radio Melody with Brother Bjorn country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-logo="https://www.rmelody.net/img/static_logo.jpg" country="Singapore" codec="MP3" bitrate="128" tags="pop" homepage="https://www.rmelody.net/",Radio Melody with Brother Bjorn
 https://ssl.geckohost.nz/proxy/bjorn?mp=/stream&1703130377563
-#EXTINF:0,One FM 91.3 country="Singapore" countrycode="SG" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-logo="https://cdn.webrad.io/images/logos/radiosingapore-org/one-fm.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.onefm.sg/",One FM 91.3
 https://22283.live.streamtheworld.com/ONE_FM_913AAC_SC
-#EXTINF:0,Symphony 924 Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.meradio.sg/static/apple-touch-icon.png?v=2023" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/symphony924",Symphony 924 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924AAC.aac
-#EXTINF:0,CNA938 country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/cna-938.png" country="Singapore" codec="AAC+" bitrate="64" tags="melisten" homepage="https://www.melisten.sg/radio/cna938",CNA938
 https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac
-#EXTINF:0,Power 98 Love Songs country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" country="Singapore" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://camokakis.sg/",Power 98 Love Songs
 https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS.mp3
-#EXTINF:0,Beam FM country="Singapore" countrycode="SG" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/817/beam-fm-uk.edf8798f.png" country="Singapore" codec="AAC" bitrate="64" stream_type="aac_direct" tags="hits,pop,top 40" homepage="https://x.com/beamFmLive",Beam FM
 https://beamfm.streeemer.com/listen/beam_fm/radio.aac
-#EXTINF:0,88.3JIA Cantopop - Best of All Time Cantonese Song country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-logo="https://www.kakee.sg/images/camokakislibraries/kakee-reskin/img-kakee-logo.png" country="Singapore" codec="MP3" bitrate="96" homepage="https://kakee.sg/",88.3JIA Cantopop - Best of All Time Cantonese Song
 https://22253.live.streamtheworld.com/HARRYS_S02.mp3
-#EXTINF:0,Mediacorp 987 Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/987",Mediacorp 987 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac
-#EXTINF:0,Money 893 Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="http://www.moneyfm893.sg/",Money 893 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac
-#EXTINF:0,ONE FM country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct",ONE FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/one_FM_913AAC.aac?dist=radiosingaporeapp
-#EXTINF:0,CNA 938 country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-logo="http://melisten.sg/static/apple-icon-120x120.png" country="Singapore" codec="MP3" stream_type="generic" tags="news" homepage="http://melisten.sg/cna938",CNA 938
 https://22893.live.streamtheworld.com/938NOW_SC
-#EXTINF:0,XRadio: The Worldwide Superstation country="Singapore" countrycode="SG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://xradio.zone/images/hero-logo.webp" country="Singapore" codec="MP3" bitrate="128" tags="bass,club,electronic music,freeform,hip hop,live dj,mix,pop music,rave,remixes,rock" homepage="https://xradio.zone/",XRadio: The Worldwide Superstation
 http://xradio.zone:9420/stream.mp3
-#EXTINF:0,Symphony 924 country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/symphony-924.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/symphony-924",Symphony 924
 https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924_PREM.aac
-#EXTINF:0,OLI 968 country="Singapore" countrycode="SG" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="tamil" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/oli-968.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/oli-968",OLI 968
 https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac
-#EXTINF:0,indiego country="Singapore" countrycode="SG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/indiego.png" country="Singapore" codec="MP3" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/indiego",indiego
 https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac
-#EXTINF:0,973FM Blasts That Last country="Singapore" countrycode="SG" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-logo="https://973fm.weebly.com/uploads/6/2/8/3/62839335/published/973logo-1_1.png?1531151203" country="Singapore" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://973fm.weebly.com/",973FM Blasts That Last
 http://c16.radioboss.fm:8115/autodj
-#EXTINF:0,UFM 1003 (MP3) country="Singapore" countrycode="SG" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="SG" tvg-language="chinese" tvg-logo="https://www.ufm1003.sg/wp-content/assets/5/img/NAV_01_Logo_1003.svg" country="Singapore" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.ufm1003.sg/",UFM 1003 (MP3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC
-#EXTINF:0,938 Now Radio country="Singapore" countrycode="SG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="english" tvg-logo="http://www.meradio.sg/static/apple-touch-icon.png?v=2023" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/938now",938 Now Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/938NOWAAC.aac
-#EXTINF:0,Ria 897 Radio country="Singapore" countrycode="SG" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="malay" tvg-logo="http://www.meradio.sg/static/apple-icon-120x120.png" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="http://www.meradio.sg/radio/ria-897",Ria 897 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC.aac
-#EXTINF:0,AXR Manila country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" country="Singapore" codec="MP3" bitrate="96" homepage="https://www.axr.online/",AXR Manila
 https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3
-#EXTINF:0,.113FM Hits 1987 country="Singapore" countrycode="SG" codec="MP3"
+#EXTINF:-1 tvg-country="SG" country="Singapore" codec="MP3" bitrate="128" stream_type="icecast" tags="80s" homepage="https://www.melisten.sg/radio/987?c=987fm",.113FM Hits 1987
 http://113fm.cdnstream1.com:80/1761_128?fromyp=true
-#EXTINF:0,Hitz.FM Singapore country="Singapore" countrycode="SG"
+#EXTINF:-1 tvg-country="SG" country="Singapore" tags="electronic",Hitz.FM Singapore
 http://188.165.205.112:8260/stream1

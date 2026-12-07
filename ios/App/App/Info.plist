@@ -22,6 +22,8 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>用于「附近电台」按您所在国家和省州自动筛选电台</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
@@ -33,6 +35,13 @@
 	<array>
 		<string>audio</string>
 	</array>
+	<!-- 让「文件」App 显示本 App 的文档目录：用户可把 m3u/json 清单拷进来，
+	     再由导入选择器直接选取（WKWebView 无法访问沙盒外的文件，必须经系统选择器）。
+	     注意：cap sync 可能重写本文件，如丢失需重新添加。 -->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>

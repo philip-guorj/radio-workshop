@@ -1,86 +1,86 @@
 #EXTM3U
 # PACK: 巴基斯坦电台包
-#EXTINF:0,City FM 89 Islamabad country="Pakistan" countrycode="PK" language="english,urdu" codec="AAC"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,urdu" tvg-logo="https://cityfm89.com/favicon.ico" country="Pakistan" codec="AAC" bitrate="96" stream_type="generic" tags="city fm 89 islamabad" homepage="https://cityfm89.com/",City FM 89 Islamabad
 https://radio.cityfm89.com/stream
-#EXTINF:0,Samaa FM 107.4 country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" tags="news,talk" homepage="https://www.samaafm.com/",Samaa FM 107.4
 https://samaakhi107-itelservices.radioca.st/stream
-#EXTINF:0,FM 100 Pakistan Jhelum country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu/punjabi/seraiki" country="Pakistan" codec="MP3" bitrate="32" homepage="http://fm100pakistan.com/",FM 100 Pakistan Jhelum
 http://162.244.80.118:4900/stream.mp3
-#EXTINF:0,Radio Pakistan Multan country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" tags="🇵🇰" homepage="https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",Radio Pakistan Multan
 https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
-#EXTINF:0,Radio Pak Filmi country="Pakistan" countrycode="PK" language="punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="punjabi,urdu" tvg-logo="https://hpanel.hostinger.com/favicons/hostinger.png" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" tags="lollywood,radio pak filmi,urdu" homepage="https://www.pakfilmi.com/",Radio Pak Filmi
 http://s17.ssl-stream.com:8214/stream
-#EXTINF:0,Hot FM 105 country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" tvg-logo="http://www.hotfm.com.pk/favicon.ico" country="Pakistan" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="entertainment,news,sports,talk" homepage="http://www.hotfm.com.pk/home.php",Hot FM 105
 http://172.93.237.106:8000/listen.mp3
-#EXTINF:0,FM 101 Khairpur country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="https://radio.gov.pk/",FM 101 Khairpur
 https://whmsonic.radio.gov.pk:8054/stream
-#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://listenonlineradio.com/wp-content/uploads/All4Masti.jpg" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" tags="beats,jazz,rock,easy listening" homepage="https://all4masti.com/",All4Masti
 http://stream.zeno.fm/bahhkuge5zhvv
-#EXTINF:0,Hum FM 106.2 country="Pakistan" countrycode="PK" language="english,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,urdu" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfsXeLHe8pcIRbGUSr7KczIjjpiMiGNh101nywFkEQkHmz1yKAftWRL06&s=10" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" tags="world" homepage="https://www.1062.fm/",Hum FM 106.2
 https://server.mediacast4u.stream/8002/stream
-#EXTINF:0,Radio Pakistan Islamabad country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan Islamabad
 https://whmsonic.radio.gov.pk:7003/stream
-#EXTINF:0,Hot fm Nawabshah country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="32" homepage="http://zeno.fm/",Hot fm Nawabshah
 https://stream.zeno.fm/t961q1d0vp6vv/
-#EXTINF:0,Radio Pakistan World Service country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan World Service
 https://whmsonic.radio.gov.pk:7005/stream
-#EXTINF:0,fm country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" tags="classical",fm
 http://canada1.reliastream.com:8191/stream
-#EXTINF:0,FM 100 Pakistan country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" tvg-logo="http://fm100pakistan.com/favicon.ico" country="Pakistan" codec="MP3" bitrate="32" stream_type="mp3_direct" tags="folk,islamic,talk" homepage="http://fm100pakistan.com/",FM 100 Pakistan
 http://162.244.80.118:4900/;stream.mp3
-#EXTINF:0,Radio Pakistan Hyderabad MW 1008 KHz country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan Hyderabad MW 1008 KHz
 https://whmsonic.radio.gov.pk:8042/stream
-#EXTINF:0,Radio Pakistan Peshawar MW country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan Peshawar MW
 https://whmsonic.radio.gov.pk:8072/relay
-#EXTINF:0,FM 93 Lahore country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Lahore
 https://whmsonic.radio.gov.pk:8088/stream
-#EXTINF:0,FM 100 Pakistan Karachi country="Pakistan" countrycode="PK" language="english,sindhi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,sindhi,urdu" tvg-logo="http://fm100pakistan.com/favicon.ico" country="Pakistan" codec="MP3" bitrate="32" stream_type="mp3_direct" homepage="http://fm100pakistan.com/",FM 100 Pakistan Karachi
 http://162.244.80.118:3024/stream.mp3?ver=349829
-#EXTINF:0,FM 93 Rawalpindi country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Rawalpindi
 https://whmsonic.radio.gov.pk:8036/relay
-#EXTINF:0,FM 101 Karachi country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 101 Karachi
 https://whmsonic.radio.gov.pk:8048/stream
-#EXTINF:0,FM 101 Larkana country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 101 Larkana
 https://whmsonic.radio.gov.pk:8050/stream
-#EXTINF:0,Love-Islam-Radio country="Pakistan" countrycode="PK" language="arabic,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="arabic,urdu" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream-52.zeno.fm/",Love-Islam-Radio
 https://stream-52.zeno.fm/f9h69cgbu68uv
-#EXTINF:0,FM 93 Faisalabad country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Faisalabad
 https://whmsonic.radio.gov.pk:8022/relay
-#EXTINF:0,FM 93 Mianwali country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Mianwali
 https://whmsonic.radio.gov.pk:8028/relay
-#EXTINF:0,HOT FM Karachi country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" tvg-logo="http://www.hotfm.com.pk/favicon.ico" country="Pakistan" codec="MP3" bitrate="64" stream_type="icecast" homepage="http://www.hotfm.com.pk/home.php",HOT FM Karachi
 http://172.93.237.106:8000/
-#EXTINF:0,fm.92 country="Pakistan" countrycode="PK" codec="AAC+"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="AAC+" bitrate="32" stream_type="generic" tags="classical",fm.92
 http://s33.myradiostream.com:13872/listen.m4a
-#EXTINF:0,Universal Health Radio (اردو) country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" tvg-logo="https://universalhealthradio.org/favicon.png" country="Pakistan" codec="MP3" tags="cdc,education,fda,health,news,public health,urdu,who" homepage="https://universalhealthradio.org/",Universal Health Radio (اردو)
 https://radio.universalhealthradio.org/uhr-ur.mp3
-#EXTINF:0,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
 https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
-#EXTINF:0,live country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical",live
 http://live.mp3quran.net:9752/
-#EXTINF:0,FM 93 Karachi country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Karachi
 https://whmsonic.radio.gov.pk:7022/stream
-#EXTINF:0,FM 93 Multan country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Multan
 https://whmsonic.radio.gov.pk:8032/stream
-#EXTINF:0,FM 101 Mithi country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gov.pk/",FM 101 Mithi
 https://whmsonic.radio.gov.pk:8052/stream
-#EXTINF:0,Papa John's Pizza Pakistan country="Pakistan" countrycode="PK" language="english,hindi,sindhi,spanish,tamil,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,sindhi,spanish,tamil,urdu" tvg-logo="https://media.licdn.com/dms/image/C4D0BAQEI7mldY8HjDQ/company-logo_200_200/0/1646142095845/papajohnspk_logo?e=2147483647&v=beta&t=RFodNsVeiGcT4jU520HdsgjnHcfRiyJMk0WoLbBQ4XY" country="Pakistan" codec="MP3" bitrate="48" stream_type="generic" homepage="https://www/papajohns.com.pk",Papa John's Pizza Pakistan
 http://162.252.85.85:7086/
-#EXTINF:0,Radio Pakistan Quetta MW country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-logo="https://radio.gov.pk/site_logo.png" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radio.gov.pk/",Radio Pakistan Quetta MW
 https://whmsonic.radio.gov.pk:8060/relay
-#EXTINF:0,Mera FM 107.4 Lahore country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu/punjabi/seraiki" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.merafm.com/radio-stations/",Mera FM 107.4 Lahore
 https://samaalhr107-itelservices.radioca.st/stream
-#EXTINF:0,101peshawar country="Pakistan" countrycode="PK" language="pashto /urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="pashto /urdu" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" homepage="https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9",101peshawar
 https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
-#EXTINF:0,Radio Mirpur country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" country="Pakistan" codec="MP3" bitrate="40" stream_type="generic" tags="☕" homepage="https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9",Radio Mirpur
 https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
-#EXTINF:0,FM 93 Chitral country="Pakistan" countrycode="PK" codec="MP3"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" codec="MP3" bitrate="96" stream_type="generic" homepage="https://radio.gov.pk/",FM 93 Chitral
 https://whmsonic.radio.gov.pk:8066/relay
-#EXTINF:0,Aladin Radio Network country="Pakistan" countrycode="PK" language="urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" homepage="http://aladinradio.com/",Aladin Radio Network
 https://cc.vmakerhost.com/proxy/magic?mp=/live
-#EXTINF:0,Shopen Anime Radio country="Pakistan" countrycode="PK" codec="AAC"
+#EXTINF:-1 tvg-country="PK" tvg-logo="https://myecomshop.imgix.net/store_16799/b542879182d332fe6628d9504fc1f66d.png?fit=clip&h=30&ixlib=php-1.2.1&q=75&auto=format" country="Pakistan" codec="AAC" bitrate="96" stream_type="generic" homepage="https://shopen.pk/",Shopen Anime Radio
 https://s97.radiolize.com:8040/radio.mp3
-#EXTINF:0,Radio FM100 Pakistan country="Pakistan" countrycode="PK"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" tags="pop",Radio FM100 Pakistan
 http://162.244.80.118:4900/stream/1/
-#EXTINF:0,FM100 Islamabad country="Pakistan" countrycode="PK"
+#EXTINF:-1 tvg-country="PK" country="Pakistan" tags="music",FM100 Islamabad
 http://162.244.80.118:4900/stream/

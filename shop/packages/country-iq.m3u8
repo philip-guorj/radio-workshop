@@ -1,42 +1,42 @@
 #EXTM3U
 # PACK: 伊拉克电台包
-#EXTINF:0,radio maria iraq country="Iraq" countrycode="IQ" language="Arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="Arabic" tvg-logo="http://dreamsiteradiocp4.com:8046/stream" country="Iraq" codec="MP3" bitrate="64" stream_type="generic" tags="classical" homepage="http://dreamsiteradiocp4.com:8046/stream",radio maria iraq
 http://dreamsiteradiocp4.com:8046/stream
-#EXTINF:0,راديو الغد، alghad FM country="Iraq" countrycode="IQ" language="Arabic" codec="AAC+"
+#EXTINF:-1 tvg-country="IQ" tvg-language="Arabic" country="Iraq" codec="AAC+" bitrate="64" stream_type="generic" tags="various" homepage="https://alghad.fm/",راديو الغد، alghad FM
 http://s10.voscast.com:9410/
-#EXTINF:0,SumerFm Iraq country="Iraq" countrycode="IQ" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="arabic music,iraq,iraq radio,music,sumer,sumerfm" homepage="https://www.alsumaria.tv/SumerFm",SumerFm Iraq
 https://l3.itworkscdn.net/itwaudio/9012/stream
-#EXTINF:0,kanal 8 country="Iraq" countrycode="IQ" hls="1" codec="MP4"
+#EXTINF:-1 tvg-country="IQ" country="Iraq" codec="MP4" hls="1" homepage="https://live.channel8.com/Channel8-Kurdish/tracks-a1/index.fmp4.m3u8",kanal 8
 https://live.channel8.com/Channel8-Kurdish/tracks-a1/index.fmp4.m3u8
-#EXTINF:0,speda radio country="Iraq" countrycode="IQ" language="kurdish" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="kurdish" tvg-logo="https://radio.host247.net/spedafm" country="Iraq" codec="MP3" tags="news" homepage="https://live.channel8.com/Channel8-Kurdish/tracks-a1/index.fmp4.m3u8",speda radio
 https://radio.host247.net/spedafm
-#EXTINF:0,Ankawa country="Iraq" countrycode="IQ" language="arabic." codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic." country="Iraq" codec="MP3" bitrate="128" stream_type="generic" homepage="http://178.32.146.187/proxy/radioankawa?mp=/1/",Ankawa
 http://178.32.146.187/proxy/radioankawa?mp=/1/
-#EXTINF:0,Al rasheed fm country="Iraq" countrycode="IQ" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" country="Iraq" codec="MP3" bitrate="320" stream_type="generic" tags="arabic,baghdad,iraq" homepage="https://www.alrasheedmedia.com/fm/",Al rasheed fm
 https://streaming.shoutcast.com/alrasheed-fm?1719771692024
-#EXTINF:0,FM المستقبل country="Iraq" countrycode="IQ" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic" country="Iraq" codec="MP3" stream_type="generic" tags="various" homepage="https://mustaqbal-fm.com/",FM المستقبل
 https://edge.mixlr.com/channel/vnvcj
-#EXTINF:0,Turkmen FM  تركمان إف إم country="Iraq" countrycode="IQ" language="arabic,iraqi turkmen" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic,iraqi turkmen" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="music talk" homepage="https://www.facebook.com/Turkmen-FM-569800026440016",Turkmen FM  تركمان إف إم
 https://radyo1.radyo-dinle.tc/8284/stream;
-#EXTINF:0,Radyo  Şirvan Perwer country="Iraq" countrycode="IQ" language="kurdish" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="kurdish" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://zeno.com/",Radyo  Şirvan Perwer
 https://stream-156.zeno.fm/x0xhw6c6g2zuv?zs=AfL9IRdsQ_qHIebZBo-9GA
-#EXTINF:0,Al-bilad Radio/Yaqoubi country="Iraq" countrycode="IQ" language="arabic,persian" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic,persian" tvg-logo="https://images.radio.co/station_logos/sb38bf6e66.20180614123831.jpg" country="Iraq" codec="MP3" bitrate="64" stream_type="generic" tags="al-bilad radio,baghdad,iraq radio,islamic,shia" homepage="http://www.albilad.org/",Al-bilad Radio/Yaqoubi
 https://streamer.radio.co/sb38bf6e66/listen
-#EXTINF:0,Al rasheed fm )Kirkuk) country="Iraq" countrycode="IQ" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" country="Iraq" codec="MP3" bitrate="128" tags="arabic,iraq,kirkuk" homepage="https://www.alrasheedfm.com/",Al rasheed fm )Kirkuk)
 https://streaming.shoutcast.com/alrasheed-kirkuk
-#EXTINF:0,Alseraj Radio Quran country="Iraq" countrycode="IQ" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic" tvg-logo="https://cdn.raddio.net/storage/photos/229793/dd4r5adb3503ef462370861608_100x100.webp" country="Iraq" codec="MP3" bitrate="96" stream_type="generic" tags="alseraj radio quran,quran radio,quran station" homepage="https://raddio.net/229793-alseraj-radio-quran",Alseraj Radio Quran
 http://192.99.170.8:5550/stream
-#EXTINF:0,Kurdistan 24 country="Iraq" countrycode="IQ" language="kurdish." codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="kurdish." country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://www.kurdistan24.net/ar/",Kurdistan 24
 https://audio-edge-3mayu.fra.h.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf
-#EXTINF:0,Radio Duhok FM country="Iraq" countrycode="IQ" language="kurdish" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="kurdish" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="newstalkculturekurdish music" homepage="https://www.radioduhok.com/",Radio Duhok FM
 https://stream-149.zeno.fm/unwq3jdyhmbuv
-#EXTINF:0,Alseraj Radio Islam country="Iraq" countrycode="IQ" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="alseraj,iraq,islamic" homepage="https://www.alserajradio.com/",Alseraj Radio Islam
 https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1
-#EXTINF:0,Shafaq radio country="Iraq" countrycode="IQ" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.shafaq.com/ar",Shafaq radio
 https://radio.shafaq.com/radio
-#EXTINF:0,Darusalam Radio country="Iraq" countrycode="IQ" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-language="arabic" tvg-logo="https://images.radio.co/station_logos/s0975ec186.20220716110749.jpg" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" tags="darusalam,islamic,sunni" homepage="https://www.darusalamradio.net/",Darusalam Radio
 https://streams.radio.co/s0975ec186/listen
-#EXTINF:0,Radio Ashur  راديو أشور ܦܪܵܣ ܩܵܠܵܐ ܕܐܵܫܘܿܪ country="Iraq" countrycode="IQ" codec="MP3"
+#EXTINF:-1 tvg-country="IQ" tvg-logo="https://zowaa.org/ashur-radio/" country="Iraq" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioashur.goodbarber.app/",Radio Ashur  راديو أشور ܦܪܵܣ ܩܵܠܵܐ ܕܐܵܫܘܿܪ
 https://eu7.fastcast4u.com/proxy/radioashur?mp=/1
-#EXTINF:0,Sumer FM (سومر اف ام) country="Iraq" countrycode="IQ"
+#EXTINF:-1 tvg-country="IQ" country="Iraq" tags="arabic",Sumer FM (سومر اف ام)
 http://audiostreaming.itworkscdn.com:9012/

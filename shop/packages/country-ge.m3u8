@@ -1,44 +1,44 @@
 #EXTM3U
 # PACK: 格鲁吉亚电台包
-#EXTINF:0,არდაიდარდო country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/fortuna-logo-2024-02-08_07-57-34_538522.png" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" tags="folk,pop" homepage="https://ardaidardo.ge/",არდაიდარდო
 https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/tracks-a1/mono.m3u8
-#EXTINF:0,Tbilisi FM 93，5 country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" country="Georgia" codec="MP3" bitrate="128" tags="news,talk" homepage="http://tbilisifm.com/",Tbilisi FM 93,5
 http://iis.ge:8000/radiotbilisi.mp3
-#EXTINF:0,რადიო ჩევნებური (Radio Chveneburi) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://radiochveneburi.ge/images/LOGO%20GE.png" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://radiochveneburi.ge/",რადიო ჩევნებური (Radio Chveneburi)
 https://radio.cdn.xsg.ge/cld9-1050/chveneburi/tracks-a1/mono.m3u8
-#EXTINF:0,რადიო ობიექტივი (Radio Obieqtivi) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://obieqtivi.info/imgs/logo.png" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://obieqtivi.info/",რადიო ობიექტივი (Radio Obieqtivi)
 https://nue01-edge01.itdc.ge/fm-obieqtivi-105.1/mono.m3u8
-#EXTINF:0,რადიო ჩვენებური country="Georgia" countrycode="GE" language="georgian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" country="Georgia" codec="AAC" bitrate="290" hls="1" stream_type="hls" tags="folk,pop" homepage="https://radiochveneburi.ge/",რადიო ჩვენებური
 https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
-#EXTINF:0,უცნობი FM (Ucnobi FM) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="http://ucnobifm.ge/wp-content/uploads/2020/10/mainlogo-white.png" country="Georgia" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://ucnobifm.ge/",უცნობი FM (Ucnobi FM)
 http://149.3.104.166:8000/stream.ogg
-#EXTINF:0,Marneuli FM country="Georgia" countrycode="GE" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-logo="https://marneulifm.ge//images/temp/2017/06/14/91d0264419f7bc69b396106ffac4345e.png" country="Georgia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://marneulifm.ge/",Marneuli FM
 http://stream.it-solutions.ge:8000/mp3-radiomarneulifm
-#EXTINF:0,Radio dardimandi country="Georgia" countrycode="GE" language="georgian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" country="Georgia" codec="AAC" bitrate="210" hls="1" tags="folk,talk" homepage="https://dardimandi.com.ge/",Radio dardimandi
 https://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8
-#EXTINF:0,Арадио Sputnik Аҧсны country="Georgia" countrycode="GE" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-logo="https://cdnn1.img.sputnik-abkhazia.info/i/logo/logo.svg" country="Georgia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://sputnik-abkhazia.info/",Арадио Sputnik Аҧсны
 https://icecast-rian.cdnvideo.ru/voicesuh
-#EXTINF:0,რიონი FM country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" country="Georgia" codec="MP3" tags="folk music,soft music" homepage="https://radio.rionitv.com/",რიონი FM
 https://video.rionitv.com/s;stream
-#EXTINF:0,რადიო პალიტრა (Radio Palitra) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://www.radiopalitra.ge/static/logos/logo_icon.svg" country="Georgia" codec="MP3" stream_type="mp3_direct" homepage="https://www.radiopalitra.ge/",რადიო პალიტრა (Radio Palitra)
 https://radiostream.palitra.ge/stream.mp3
-#EXTINF:0,Radio 2 - Tbilisi FM 100，9 country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio2ge.jpg" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" tags="jazz" homepage="https://player.1tv.ge/radio2",Radio 2 - Tbilisi FM 100,9
 https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
-#EXTINF:0,რადიო კომერსანტი (Radio Commersant) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://www.commersant.ge/assets/images/logo.svg" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.commersant.ge/",რადიო კომერსანტი (Radio Commersant)
 https://radio.cdn.xsg.ge/fm-commersant-95.5/tracks-a1/mono.m3u8
-#EXTINF:0,ავტორადიო (Avtoradio) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/avtoradio-logo-2024-01-30-14-11-32-376900-2024-02-08_07-48-41_122881.svg" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://fortuna.ge/autoradio/",ავტორადიო (Avtoradio)
 https://tv.cdn.xsg.ge/cld9-0386/avtoradio/tracks-a1/mono.m3u8
-#EXTINF:0,JUKEBOX 94.3 country="Georgia" countrycode="GE" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-logo="https://www.radiojukebox.ge/logo.png" country="Georgia" codec="MP3" bitrate="96" homepage="https://www.radiojukebox.ge/",JUKEBOX 94.3
 https://stream.radiojukebox.ge/stream.ogg
-#EXTINF:0,WVFJ 93.3 & 102.1 The JOY FM country="Georgia" countrycode="GE" codec="AAC+"
+#EXTINF:-1 tvg-country="GE" country="Georgia" codec="AAC+" bitrate="96" stream_type="aac_direct" homepage="https://georgia.thejoyfm.com/",WVFJ 93.3 & 102.1 The JOY FM
 https://rtn.cdnstream1.com/2576_96.aac?rand=81562
-#EXTINF:0,LF Radio country="Georgia" countrycode="GE" codec="AAC+"
+#EXTINF:-1 tvg-country="GE" country="Georgia" codec="AAC+" bitrate="96" stream_type="aac_direct" homepage="https://lf.radio/",LF Radio
 https://rtn.cdnstream1.com/2582_96.aac
-#EXTINF:0,Hereti FM country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://cdn.onlineradiobox.com/img/logo/6/43916.png" country="Georgia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk,news,pop" homepage="http://www.heretifm.com/",Hereti FM
 http://iis.ge:8000/hereti.mp3
-#EXTINF:0,რადიო სივრცე (Radio Sivrce) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://spnews.io/img/logoRadio.png" country="Georgia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://spnews.io/",რადიო სივრცე (Radio Sivrce)
 https://proxy.streamer.mediabox.ge/ice/8000/sivrce
-#EXTINF:0,რადიო ფორტუნა (Radio Fortuna) country="Georgia" countrycode="GE" language="georgian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/fortuna-logo-2024-02-08_07-57-34_538522-e1709715846610.png" country="Georgia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://fortuna.ge/",რადიო ფორტუნა (Radio Fortuna)
 https://tv.cdn.xsg.ge/cld9-0386/fortuna/tracks-a1/mono.m3u8
-#EXTINF:0,რადიო პოზიტივი (Radio Positive) country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" tvg-logo="https://www.positive.ge/img/logo.png" country="Georgia" codec="MP3" stream_type="generic" homepage="https://www.positive.ge/",რადიო პოზიტივი (Radio Positive)
 https://stream.radiojar.com/sr4vzamzfnruv

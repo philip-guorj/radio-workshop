@@ -1,7 +1,7 @@
 /**
  * RadioWorkshop · 胶水层
  * 把 engine/ 四个模块（路由/本地库/M3U/体检）接到 index.html。
- * 自包含，不依赖寰宇听风。
+ * 自包含，不依赖上游项目。
  */
 (function (global) {
   'use strict';

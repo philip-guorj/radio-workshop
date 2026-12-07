@@ -80,7 +80,7 @@
         if (favicon) params.set('favicon', favicon);
         params.set('lang', lang);
         
-        var originalUrl = 'https://breezeradio.com.cn/live/' + (uuid || 'unknown');
+        var originalUrl = 'https://radioworkshop.ccbreeze.cloud/live/' + (uuid || 'unknown');
         if (params.toString()) {
             originalUrl += '?' + params.toString();
         }
@@ -588,7 +588,7 @@
                 navigator.mediaSession.metadata = new MediaMetadata({
                     title: station.name || '电台',
                     artist: station.country || '',
-                    album: 'GlobalBreezeRadio',
+                    album: 'RadioWorkshop',
                     artwork: stationArtwork(station)
                 });
             } catch (e) {
@@ -819,7 +819,12 @@
         var stationsSection = document.getElementById('stationsSection');
         var pageHome = document.getElementById('pageHome');
         if (stationsSection) stationsSection.style.display = 'none';
-        if (pageHome) pageHome.style.display = 'block';
+        if (pageHome) {
+            pageHome.style.display = 'block';
+            pageHome.style.pointerEvents = 'auto';
+        }
+        var mainContent = document.getElementById('mainContent');
+        if (mainContent) mainContent.style.pointerEvents = 'auto';
         // 切换分类时确保其他页面容器关闭（防止从"我的"/历史/探索页切换分类后残留）
         ['pageMine', 'pageRecording', 'pageExplore'].forEach(function(id) {
             var el = document.getElementById(id);

@@ -1,96 +1,96 @@
 #EXTM3U
 # PACK: El Salvador电台包
-#EXTINF:0,ABC 100.1 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://cdn.instant.audio/images/logos/radios-com-sv/abc.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,pop,top 40" homepage="https://radiocorporacionelsalvador.com/",ABC 100.1
 https://streaming.rcs.com.sv/proxy/abc/stream
-#EXTINF:0,Radio Verdad 95.7 FM | Voz del Pentecostes country="El Salvador" countrycode="SV" language="espanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="espanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="christian,pentecostalism" homepage="https://www.radioverdad.com/",Radio Verdad 95.7 FM | Voz del Pentecostes
 https://cloudstream2036.conectarhosting.com/8168/stream
-#EXTINF:0,Radio YSKL 104.1 FM country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="MP3" bitrate="192" stream_type="icecast" homepage="https://radioyskl.com/",Radio YSKL 104.1 FM
 https://media.dominiocreativo.com:8000/stream/1/
-#EXTINF:0,Radio Rumba Latina country="El Salvador" countrycode="SV" codec="AAC"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://radiorumbalatina.com/wp-content/uploads/2023/10/LOGO2021.png" country="El Salvador" codec="AAC" bitrate="48" stream_type="generic" homepage="https://radiorumbalatina.com/#",Radio Rumba Latina
 https://c11.radioboss.fm:8303/stream
-#EXTINF:0,Restauracion / 100.5 FM - Mision Cristiana Elim country="El Salvador" countrycode="SV" language="espanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="espanish" tvg-logo="https://www.elim.org.sv/wp-content/uploads/2023/04/cropped-imagotipo-elim-blanco-1-180x180.png" country="El Salvador" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.elim.org.sv/restauracion/",Restauracion / 100.5 FM - Mision Cristiana Elim
 https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_320
-#EXTINF:0,Radio Láser Español country="El Salvador" countrycode="SV" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="https://www.laser.com.sv/wp-content/uploads/2020/09/cropped-favicon-180x180.png" country="El Salvador" codec="AAC" bitrate="96" stream_type="generic" homepage="https://www.laser.com.sv/",Radio Láser Español
 https://sp4.colombiatelecom.com.co/8030/stream
-#EXTINF:0,La Mejor FM 98.9 country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="latin,salsa,tropical" homepage="http://www.miradio.com.sv/",La Mejor FM 98.9
 http://158.69.219.162:8024/stream
-#EXTINF:0,C3 Radio country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="MP3" bitrate="128" homepage="https://www.iglesiac3.org/",C3 Radio
 https://azuracast.myautodj.com/radio/8170/radio.mp3
-#EXTINF:0,La Jefa Radio El Salvador country="El Salvador" countrycode="SV" language="latin,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="latin,spanish" tvg-logo="https://lajefaradio.blogspot.com/favicon.ico" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="banda,grupera,romantic,variety" homepage="https://lajefaradio.blogspot.com/?m=0",La Jefa Radio El Salvador
 http://stream.zeno.fm/b264csn0sy8uv
-#EXTINF:0,Cuscatlán 98.5 FM country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="https://cadenacuscatlan.com.sv/assets/img/logo.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,entertainment,hits,latin,music,pop,urban" homepage="https://cadenacuscatlan.com.sv/",Cuscatlán 98.5 FM
 http://icecasthd.net:8298/;
-#EXTINF:0,Radio Astral 102.9 FM country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241106_171436681.jpg?alt=media&token=79b5a454-56cf-4717-9002-5e8428978448" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="astral,metal,radio astral 102.9 fm,rock" homepage="https://radios.com.sv/astral-san-salvador",Radio Astral 102.9 FM
 https://streaming.rcs.com.sv/proxy/astral/stream
-#EXTINF:0,Radio María El Salvador 107.3 FM country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,christian,talk" homepage="http://www.radiomaria.org.sv/",Radio María El Salvador 107.3 FM
 http://dreamsiteradiocp.com:8098/stream
-#EXTINF:0,AURA FM 99.3 country="El Salvador" countrycode="SV" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="english,spanish" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/460/mesias-radio-993-fm.8fb08a60.jpg" country="El Salvador" codec="MP3" bitrate="128" tags="99.3 fm,aura fm 99.3,aura.fm,electronic,radio mesias 99.3" homepage="https://auraradio.fm/",AURA FM 99.3
 https://stream.miradio.in/proxy/aura/stream
-#EXTINF:0,Radio Láser Inglés country="El Salvador" countrycode="SV" codec="AAC"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://laser.com.sv/wp-content/uploads/2020/09/cropped-favicon-180x180.png" country="El Salvador" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.laser.com.sv/",Radio Láser Inglés
 https://sp4.colombiatelecom.com.co/8032/stream
-#EXTINF:0,105 Salsa country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="salsa" homepage="https://zeno.fm/radio/105salsa/",105 Salsa
 https://stream.zeno.fm/mdn371ycuwzuv
-#EXTINF:0,YXY 105.7 country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="bachata,latin,merengue,reggaeton,salsa" homepage="http://www.miradio.com.sv/",YXY 105.7
 http://158.69.200.1:8020/stream
-#EXTINF:0,Radio Ranchera country="El Salvador" countrycode="SV" codec="AAC"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://ranchera.com.sv/wp-content/uploads/2020/07/logo-1.png" country="El Salvador" codec="AAC" bitrate="96" stream_type="generic" homepage="https://ranchera.com.sv/",Radio Ranchera
 https://sp4.colombiatelecom.com.co/8024/stream
-#EXTINF:0,Exa FM 91.3 El Salvador country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="56" stream_type="generic" tags="pop,top 40" homepage="http://www.miradio.com.sv/",Exa FM 91.3 El Salvador
 http://158.69.219.162:8028/stream
-#EXTINF:0,COOL FM 89.3 country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg" country="El Salvador" codec="MP3" bitrate="192" stream_type="generic" tags="entertainment,hits,reggaeton,urban" homepage="https://www.radiocoolfm.com/",COOL FM 89.3
 http://media.dominiocreativo.com:8006/coolfm
-#EXTINF:0,Radio Soda Stereo 105.3 FM country="El Salvador" countrycode="SV" language="san salvador,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="san salvador,spanish" tvg-logo="https://radiocorporacionelsalvador.com/favicon.ico" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="gospel,pop,top 40,urban" homepage="https://radiocorporacionelsalvador.com/?fbclid=IwZXh0bgNhZW0CMTEAAR2IEzjcJKLAcqiTFqHg9W7iuQtn7erH10LNRBN-DjuY8KWvo2gjst9S3BY_aem_3VsPtkSHHR6dK-ZKmMJ8hA",Radio Soda Stereo 105.3 FM
 http://streaming.rcs.com.sv/proxy/soda/stream
-#EXTINF:0,Taylor Swift Radio country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://e1.pngegg.com/pngimages/630/656/png-clipart-taylor-swift-taylor-swift-1-thumbnail.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/taylor-swift-radio/",Taylor Swift Radio
 https://stream.zeno.fm/xiothj9jrxfvv
-#EXTINF:0,100.7 Stereo country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://cdn-profiles.tunein.com/s221823/images/logog.png?t=1" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://rocknpopsv.com/",100.7 Stereo
 https://stream20.usastreams.com/8138/stream
-#EXTINF:0,FM Globo 93.3 country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="latin" homepage="http://www.miradio.com.sv/",FM Globo 93.3
 http://158.69.219.162:8026/stream
-#EXTINF:0,Radio La Caliente 90.1 FM country="El Salvador" countrycode="SV" language="san miguel,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="san miguel,spanish" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,top 40,urban" homepage="http://radiocorporacionelsalvador.com/",Radio La Caliente 90.1 FM
 http://streaming.rcs.com.sv:8014/stream
-#EXTINF:0,Radio Supra 90.5 FM country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiosupra905.com/",Radio Supra 90.5 FM
 https://stream-52.zeno.fm/cpoqmejvb7ftv?zs=r9mYF1zHSD-C0In5SO_XUg
-#EXTINF:0,92.5 Club country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="adult contemporary" homepage="http://www.miradio.com.sv/",92.5 Club
 http://158.69.200.1:8030/stream
-#EXTINF:0,Radio El Mundo - 93.7 FM country="El Salvador" countrycode="SV" language="castellano. español" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="castellano. español" country="El Salvador" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://www.radioelmundo.com.sv/",Radio El Mundo - 93.7 FM
 http://streaming.mundoclasicaupa.com:8000/radioelmundo
-#EXTINF:0,Radio Bautista country="El Salvador" countrycode="SV" language="espanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="espanish" tvg-logo="https://tabernaculo.net/favicon.ico" country="El Salvador" codec="MP3" bitrate="192" stream_type="generic" tags="christian praise&worship" homepage="https://tabernaculo.net/radio/",Radio Bautista
 https://s2.radio.co/s3a7dc3d82/listen
-#EXTINF:0,Radio La Paz FM country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="https://www.lapaz.fm/img/logonuevoico.ico" country="El Salvador" codec="MP3" bitrate="256" stream_type="generic" tags="spanish,pop" homepage="https://www.lapaz.fm/",Radio La Paz FM
 https://stream.consultoradas.com/8042/stream
-#EXTINF:0,Radio  Cadena YSKL La Poderosa country="El Salvador" countrycode="SV" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="MP3" bitrate="192" stream_type="icecast" homepage="https://radioyskl.com/",Radio  Cadena YSKL La Poderosa
 http://media.dominiocreativo.com:8000/radioyskl
-#EXTINF:0,La Urbana 94.9 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://radiocorporacionelsalvador.com/wp-content/uploads/2024/10/La-Urbana.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiocorporacionelsalvador.com/",La Urbana 94.9
 https://streaming.rcs.com.sv/proxy/urbana/stream
-#EXTINF:0,Scan 96.1 country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="spanish pop" homepage="http://www.miradio.com.sv/",Scan 96.1
 http://158.69.200.1:8022/stream
-#EXTINF:0,Super Estrella 94.1 FM country="El Salvador" countrycode="SV" language="san salvador,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="san salvador,spanish" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="estrella,music,pop,top 40" homepage="https://radiocorporacionelsalvador.com/",Super Estrella 94.1 FM
 http://streaming.rcs.com.sv/proxy/super/stream
-#EXTINF:0,Radio Salem 92.5 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="MP3" bitrate="96" stream_type="generic" tags="christian,education,talk" homepage="http://radiosalem.org/",Radio Salem 92.5
 http://streamingcontrol.com:8500/;
-#EXTINF:0,Radio Legislativa de El Salvador country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://www.asamblea.gob.sv/themes/asamblea/favicon.ico" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.asamblea.gob.sv/asamblea-social-media/radio-legislativa",Radio Legislativa de El Salvador
 https://streaming.asamblea.gob.sv/stream
-#EXTINF:0,Radio Campirana country="El Salvador" countrycode="SV" language="español - latinoamerica" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="español - latinoamerica" country="El Salvador" codec="MP3" bitrate="64" tags="latin,ranchera" homepage="https://lacampirana973.com/",Radio Campirana
 https://sonicpanel.cloudstreaming.eu/7206/stream
-#EXTINF:0,Radio Nacional de El Salvador  - 96.9 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RNES_logo.svg/320px-RNES_logo.svg.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tunein.com/radio/Radio-El-Salvador-s306352/",Radio Nacional de El Salvador  - 96.9
 https://streamingcwsradio30.com/8156/stream
-#EXTINF:0,Radio la Chvere 100.9 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://cdn.instant.audio/images/logos/radios-com-sv/radio-la-chevere.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiocorporacionelsalvador.com/",Radio la Chvere 100.9
 https://streaming.rcs.com.sv/proxy/chevere/stream
-#EXTINF:0,Exa FM El Salvador country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" tvg-logo="http://exaelsalvador.com/wp-content/uploads/2020/01/cropped-favicon-01-1-180x180.png" country="El Salvador" codec="AAC+" bitrate="56" stream_type="generic" tags="91.3,91.3 fm,el salvador,entertainment,youth,latin,music,spanish,pop,urban,pop rock,san salvador" homepage="http://www.exaelsalvador.com/",Exa FM El Salvador
 http://158.69.219.162:8028/
-#EXTINF:0,Plenitud Radio country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://radio.elim.org.sv/plenitud/tmp/images/default.png" country="El Salvador" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radio.elim.org.sv/plenitud/",Plenitud Radio
 https://ssl.rockhost.com/proxy/plenitud?mp=/mp3_64
-#EXTINF:0,Radio Que Buena 88.9 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.quebuena.com.sv/",Radio Que Buena 88.9
 https://cast3.my-control-panel.com/proxy/gabriel4/stream
-#EXTINF:0,Radio Fiesta country="El Salvador" countrycode="SV" codec="AAC"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" codec="AAC" bitrate="96" homepage="https://www.fiesta.com.sv/",Radio Fiesta
 https://sp4.colombiatelecom.com.co/8026/stream
-#EXTINF:0,Plus 101.3 country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://plus1013.com/img/logoplus.png" country="El Salvador" codec="MP3" bitrate="192" stream_type="generic" homepage="https://plus1013.com/",Plus 101.3
 https://media.dominiocreativo.com:9006/;?type=http&nocache=1693284624
-#EXTINF:0,Xtremevibes country="El Salvador" countrycode="SV" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-logo="https://xtremevibes.com/img/covers/cover.png" country="El Salvador" codec="MP3" bitrate="320" stream_type="generic" homepage="https://xtremevibes.com/",Xtremevibes
 https://c17.radioboss.fm:8162/stream
-#EXTINF:0,La Tribu FM country="El Salvador" countrycode="SV" language="espanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="espanish" tvg-logo="https://latribu.fm/logo2.png" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" homepage="https://latribu.fm/",La Tribu FM
 https://streamer.radio.co/s3a3c12873/listen
-#EXTINF:0,Radio YSUCA， 91.7 FM country="El Salvador" countrycode="SV" language="castellano. español" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="castellano. español" tvg-logo="https://ysuca.org.sv/wp-content/uploads/2024/08/favicon-base-blanca-circle.png" country="El Salvador" codec="MP3" bitrate="96" stream_type="generic" homepage="https://ysuca.org.sv/",Radio YSUCA, 91.7 FM
 https://fast.citrus3.com:8314/stream
-#EXTINF:0,Radio Latina El Salvador country="El Salvador" countrycode="SV"
+#EXTINF:-1 tvg-country="SV" country="El Salvador" tags="70s",Radio Latina El Salvador
 https://sp3.servidorrprivado.com:8218/stream

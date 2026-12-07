@@ -113,7 +113,7 @@
 
     // ============ 电台来源推荐 ============
     // 「我的」页「关于与支持」组入口 → 弹出来源面板。
-    // 定位：解决用户「免费电台从哪找」的问题；同时把自家官网（寰宇听风）作为
+    // 定位：解决用户「免费电台从哪找」的问题；同时把官方电台目录作为
     // 官方源置顶推荐，其余为免费公开来源。点击统一走平台感知的 openExternal
     // （Capacitor/Android 原生/iOS/Web 全分支），不裸用 window.open。
     var sourcesOverlay = null;
@@ -121,6 +121,8 @@
     // 各来源定义（官方源在首位）。url 为空表示该条不可跳转（纯说明）。
     // nameKey/descKey/openKey 与 i18n-manager.js 词条严格对应，逐条显式给出，避免拼写漂移。
     var SOURCES = [
+        // App 不提供清单直链下载（产品决策 2026-12-06）：
+        // 「官方目录」只承担浏览职能；清单获取走「导入外部清单文件」行。
         { key: 'breeze',   icon: '📻', official: true, url: 'https://radioworkshop.ccbreeze.cloud/',
           nameKey: 'srcBreezeName', descKey: 'srcBreezeDesc', openKey: 'srcBreezeOpen' },
         { key: 'rb',       icon: '🌐', url: 'https://www.radio-browser.info/',
@@ -130,7 +132,10 @@
         { key: 'myradio',  icon: '📡', url: 'https://www.myradio.com/',
           nameKey: 'srcMyRadioName', descKey: 'srcMyRadioDesc', openKey: 'srcVisitOpen' },
         { key: 'wiki',     icon: '📖', url: 'https://en.wikipedia.org/wiki/Category:Radio_stations',
-          nameKey: 'srcWikipediaName', descKey: 'srcWikipediaDesc', openKey: 'srcVisitOpen' }
+          nameKey: 'srcWikipediaName', descKey: 'srcWikipediaDesc', openKey: 'srcVisitOpen' },
+        // 外部清单导入：不是外链，点击直接调起系统文件选择器
+        { key: 'import',   icon: '📥', action: 'import',
+          nameKey: 'srcImportExternalName', descKey: 'srcImportExternalDesc', openKey: 'srcImportExternalOpen' }
     ];
 
     function _srcText(key, def) {
@@ -149,9 +154,24 @@
         }
         try { window.open(url, '_blank'); } catch (e) {}
     }
+    // 暴露给 index.html 的「我的」页内联兜底（旧 CSS 缓存缺 .help-overlay 时，按钮自建内联样式面板）
+    window.RW_SOURCES = SOURCES;
+    window.RW_SRC_OPEN_EXTERNAL = openExternal;
 
     window.showSourcesPanel = function() {
-        if (sourcesOverlay && sourcesOverlay.isConnected) { closeSourcesPanel(); return; }
+        // 用 DOM 查询判断是否已打开（闭包变量 sourcesOverlay 可能被 gesture-handler
+        // 的全局关闭器 remove 掉而没置 null，导致 stale 引用；以 DOM 实际状态为准）。
+        var existing = document.querySelector('.help-overlay');
+        if (existing && existing.querySelector('.help-panel[data-src-panel="1"]')) {
+            // 已开着 → 关
+            existing.remove();
+            if (existing === sourcesOverlay) sourcesOverlay = null;
+            return;
+        }
+        // 清掉任何残留的无关 help-overlay（例如关于面板未关干净），避免叠层
+        if (existing) existing.remove();
+
+        try { if (window.RW_diag) window.RW_diag('src', 'panel-open'); } catch (e0) {}
         console.log('[BR] Station sources panel opened');
 
         sourcesOverlay = document.createElement('div');
@@ -162,6 +182,7 @@
 
         var panel = document.createElement('div');
         panel.className = 'help-panel';
+        panel.setAttribute('data-src-panel', '1');
 
         // 关闭按钮
         var closeBtn = document.createElement('button');
@@ -193,18 +214,19 @@
             var s = SOURCES[i];
             var official = !!s.official;
 
-            var name = _srcText(s.nameKey, official ? '寰宇听风（官方）' : (s.url || ''));
+            var isImport = s.action === 'import';
+            var name = _srcText(s.nameKey, isImport ? '导入外部清单文件' : (official ? '官方目录' : (s.url || '')));
             var d = _srcText(s.descKey, '');
-            var openLabel = _srcText(s.openKey, '打开');
+            var openLabel = _srcText(s.openKey, isImport ? '选择文件' : '打开');
 
             var row = document.createElement('div');
             row.className = 'help-item';
-            row.style.cursor = s.url ? 'pointer' : 'default';
+            row.style.cursor = (s.url || isImport) ? 'pointer' : 'default';
 
-            // 官方源徽标
+            // 官方源徽标；导入行加「导入」徽标
             var badge = official
                 ? '<span style="display:inline-block;font-size:11px;color:#0f172a;background:#f0764f;padding:1px 7px;border-radius:9999px;margin-left:6px;vertical-align:middle;font-weight:600;">官方</span>'
-                : '';
+                : (isImport ? '<span style="display:inline-block;font-size:11px;color:#fff;background:#b0472f;padding:1px 7px;border-radius:9999px;margin-left:6px;vertical-align:middle;font-weight:600;">导入</span>' : '');
             var nameText = name || s.url;
 
             row.innerHTML =
@@ -212,13 +234,22 @@
                 + '<span class="help-item-text">'
                 + '<div style="color:#f0f4f8;font-size:14px;font-weight:600;overflow-wrap:anywhere;">' + nameText + badge + '</div>'
                 + (d ? '<div style="color:#94a3b8;font-size:12px;margin-top:2px;">' + d + '</div>' : '')
-                + (s.url ? '<div style="color:#f0764f;font-size:13px;margin-top:3px;">' + openLabel + ' ›</div>' : '')
+                + ((s.url || isImport) ? '<div style="color:#f0764f;font-size:13px;margin-top:3px;">' + openLabel + ' ›</div>' : '')
                 + '</span>';
 
             if (s.url) {
                 (function (url) {
                     row.onclick = function () { openExternal(url); };
                 })(s.url);
+            } else if (isImport) {
+                // 外部清单导入：统一入口（原生桥优先，回退 Web file input）
+                (function () {
+                    row.onclick = function () {
+                        closeSourcesPanel();
+                        if (window.rwPickImportFile) { window.rwPickImportFile(); return; }
+                        try { var el = document.getElementById('rwImportFile'); if (el) el.click(); } catch (e2) {}
+                    };
+                })();
             }
 
             list.appendChild(row);
@@ -230,7 +261,12 @@
     };
 
     window.closeSourcesPanel = function() {
-        if (sourcesOverlay) {
+        // 以 DOM 实际状态为准（gesture-handler 可能已 remove 元素但闭包变量未清）
+        var el = document.querySelector('.help-overlay');
+        if (el && el.querySelector('.help-panel[data-src-panel="1"]')) {
+            el.remove();
+            if (el === sourcesOverlay) sourcesOverlay = null;
+        } else if (sourcesOverlay) {
             sourcesOverlay.remove();
             sourcesOverlay = null;
         }
@@ -427,17 +463,23 @@
 
     // ============ 隐私政策 ============
 
-    // 在线地址，须与 App Store Connect 的「隐私政策 URL」保持一致：<https://breezeradio.com.cn/privacy/>
-    // 仓库内另有离线副本 releases/Google Play/privacy_policy.html
+    // 在线地址：电台工坊官网
     if (!window.BR_PRIVACY_URL) {
-        window.BR_PRIVACY_URL = 'https://breezeradio.com.cn/privacy/';
+        window.BR_PRIVACY_URL = 'https://radioworkshop.ccbreeze.cloud/privacy-policy.html';
     }
 
     // 用户协议（EULA）：与隐私政策同一套平台分支打开逻辑；
     // 页面为 App 内静态页（www/user-agreement.html），线上地址与 App Store
-    // Connect 元数据可填 <https://breezeradio.com.cn/user-agreement.html>
+    // Connect 元数据可填 <https://radioworkshop.ccbreeze.cloud/user-agreement.html>
     if (!window.BR_EULA_URL) {
-        window.BR_EULA_URL = 'https://breezeradio.com.cn/user-agreement.html';
+        window.BR_EULA_URL = 'https://radioworkshop.ccbreeze.cloud/user-agreement.html';
+    }
+    if (!window.BR_HELP_URL) {
+        window.BR_HELP_URL = 'https://radioworkshop.ccbreeze.cloud/usage-help.html';
+    }
+    // 使用帮助入口：App 内弹窗优先；若需外链则打开官网帮助页
+    if (!window.BR_HELP_EXTERNAL_URL) {
+        window.BR_HELP_EXTERNAL_URL = 'https://radioworkshop.ccbreeze.cloud/usage-help.html';
     }
     window.openUserAgreement = function() {
         window.openPrivacyPolicy(window.BR_EULA_URL);
@@ -773,7 +815,7 @@
 
     // iOS 专用：跳转到 App Store 更新
     window.openAppStore = function() {
-        var url = window.BR_IOS_STORE_URL || 'https://apps.apple.com/app/breezeradio/id123456789';
+        var url = window.BR_IOS_STORE_URL || 'https://radioworkshop.ccbreeze.cloud/';
         if (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Browser) {
             window.Capacitor.Plugins.Browser.open({ url: url });
         } else {
@@ -785,7 +827,7 @@
     // 从 app-version.json 取最新 apkUrl（带 ?v= 版本号，避免 CF 缓存旧包），
     // 失败时回退到固定地址。用隐藏 <a download> 同源下载，页面不跳转。
     window.downloadAndroidApk = function() {
-        var fallback = '/breezeradio.apk?v=' + (window.CURRENT_APP_VER || '');
+        var fallback = '/radioworkshop-release.apk?v=' + (window.CURRENT_APP_VER || '');
         function _go(url) {
             try {
                 var a = document.createElement('a');

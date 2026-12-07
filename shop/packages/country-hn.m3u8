@@ -1,54 +1,54 @@
 #EXTM3U
 # PACK: Honduras电台包
-#EXTINF:0,Vox FM Honduras - Tegucigalpa 101.7 FM - San Pedro Sula 106.1 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/fUUCyJC8RU.png" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="101.7 fm,106.1 fm,centroamerica,entertainment,spanish,honduras,music,pop,pop en ingles,pop rock,san pedro sula,tegucigalpa,vox,vox fm" homepage="https://es.streema.com/radios/Vox_FM_2",Vox FM Honduras - Tegucigalpa 101.7 FM - San Pedro Sula 106.1 FM
 https://ice42.securenetsystems.net/VOXFM
-#EXTINF:0,EXA FM Honduras: Tegucigalpa 100.5 FM / San Pedro Sula 89.3 FM / Choluteca 95.9 FM / Litoral 93.9 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://exafm.com/u/plantillas/p/exa-fm/imgs/favicons//apple-touch-icon.png?v2" country="Honduras" codec="AAC" bitrate="128" stream_type="generic" tags="centroamerica,choluteca,entertainment,spanish,honduras,youth,latin,litoral,music,pop,urban,san pedro sula,tegucigalpa" homepage="https://exafm.com/",EXA FM Honduras: Tegucigalpa 100.5 FM / San Pedro Sula 89.3 FM / Choluteca 95.9 FM / Litoral 93.9 FM
 https://stream.zeno.fm/0n4tnx3wd5zuv
-#EXTINF:0,XY 90.5 FM - Tegucigalpa， Honduras country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/60/0c/600c1a1e138241853bf8bc925f0edf9a.jpg" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="90.5 fm,centroamerica,emisoras unidas,entertainment,spanish,honduras,music,pop,urban,tegucigalpa,xy la rompebocinas" homepage="https://es.streema.com/radios/XY_90.5",XY 90.5 FM - Tegucigalpa, Honduras
 http://ice42.securenetsystems.net/XY905
-#EXTINF:0,DCR Difusora Cristiana de Radio 103.1 FM country="Honduras" countrycode="HN" language="English, Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="HN" tvg-language="English, Spanish" country="Honduras" codec="AAC+" bitrate="32" stream_type="generic" tags="christian,radio cristiana" homepage="http://dcr103.net/dcr/",DCR Difusora Cristiana de Radio 103.1 FM
 http://stream.playerlive.info:8165/
-#EXTINF:0,GD Dubai country="Honduras" countrycode="HN" codec="MP3"
+#EXTINF:-1 tvg-country="HN" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" homepage="https://exclusive.radio/how-to-listen/",GD Dubai
 https://streaming.exclusive.radio/er/gratefuldead/icecast.audio
-#EXTINF:0,NUEVA VISIÓN 88.3 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://nuevavisionhn.com/reproductor/js/logo.jpg" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://nuevavisionhn.com/",NUEVA VISIÓN 88.3 FM
 http://159.69.43.96:9304/;
-#EXTINF:0,La Top 102.9 FM - San Pedro Sula， Honduras country="Honduras" countrycode="HN" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" country="Honduras" codec="AAC+" bitrate="128" stream_type="generic" tags="102.9 fm,centroamerica,entertainment,spanish,honduras,youth,la top,latin urban,latino urbano,mainstream urban,music,urban,reggaeton,regueton,san pedro sula,urbana" homepage="https://www.latop.hn/",La Top 102.9 FM - San Pedro Sula, Honduras
 https://us9.maindigitalstream.com/ssl/latop102
-#EXTINF:0,Dee Jay country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://deejayfm.com/wp-content/themes/deejayTemplate/assets/img/logo.png" country="Honduras" codec="AAC" bitrate="128" stream_type="generic" tags="dance,pop,electronic,hits" homepage="https://deejayfm.com/",Dee Jay
 https://stream.zeno.fm/6wpxyt9htg0uv
-#EXTINF:0,Stereo Dimensión - La 96 country="Honduras" countrycode="HN" language="español - latinoamerica" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="español - latinoamerica" country="Honduras" codec="MP3" bitrate="192" tags="music,urbana" homepage="https://crh.hn/",Stereo Dimensión - La 96
 https://rr5100.globalhost1.com:7328/stream
-#EXTINF:0,Girasol Stereo 102.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://girasolradiotvhn.com/wp-content/uploads/2020/10/radio-girasolfm-logo.png" country="Honduras" codec="AAC" bitrate="128" stream_type="generic" tags="bachata,banda,cumbia,grupera,latin,music,regional mexican,tropical" homepage="https://radiogirasolfm.girasolradiotvhn.com/",Girasol Stereo 102.3 FM
 https://stream.playerlive.info:8037/live.aac
-#EXTINF:0,94 SU FM 94.1 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="70s,80s,90s,tegucigalpa" homepage="http://www.94sufm.hn/",94 SU FM 94.1 Tegucigalpa
 http://ice42.securenetsystems.net/94SUFM
-#EXTINF:0,Otoro Radio country="Honduras" countrycode="HN" language="español - latinoamerica" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="español - latinoamerica" country="Honduras" codec="AAC" bitrate="96" stream_type="generic" tags="variety" homepage="https://radios.hn/",Otoro Radio
 https://stream.playerlive.info:8089/live.aac
-#EXTINF:0,Neformatnoe Radio country="Honduras" countrycode="HN" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="english,russian" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" homepage="https://neformatnoe.ru/",Neformatnoe Radio
 http://neformatnoe.ru:8777/live
-#EXTINF:0,HRYW 95.9 Radio Panamericana - Tegucigalpa country="Honduras" countrycode="HN" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="http://www.panamericanafm.com/favicon.ico" country="Honduras" codec="AAC" bitrate="32" hls="1" stream_type="hls" tags="news,tegucigalpa" homepage="http://www.panamericanafm.com/",HRYW 95.9 Radio Panamericana - Tegucigalpa
 http://online.radiodifusion.net:1935/panam-hn/panam.stream/master.m3u8
-#EXTINF:0,Radio Globo 88.5 HN country="Honduras" countrycode="HN" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="HN" tvg-language="Spanish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240417_102647045.jpg?alt=media&token=e9afe8f7-5120-4cbb-832a-a1a2654eef3b" country="Honduras" codec="AAC+" bitrate="128" stream_type="generic" tags="88.5,globo,honduras,info,news,ultima hora" homepage="https://radioglobohonduras.com/",Radio Globo 88.5 HN
 https://stream.radiosmundiales.com:8016/GLOBO885
-#EXTINF:0,1 FM Hits Radio country="Honduras" countrycode="HN" language="ingles español,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="ingles español,spanish" tvg-logo="http://1fm.mex.tl/imagesnew2/0/1/0/0/0/2/4/4/6/0/favicon.ico" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,hits,top 40" homepage="http://1fm.mex.tl/",1 FM Hits Radio
 https://stream.zeno.fm/yg1gkzwabzzuv
-#EXTINF:0,Estereo Sur 91.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://images.radiovolna.net/_files/images/stations/428799/f8aac16829ee95b1e5949009a47f3461_165x165.webp" country="Honduras" codec="AAC" bitrate="64" stream_type="generic" tags="oldies,romantic,spanish,religion" homepage="https://radiovolna.net/en/428799-estereo-sur.html",Estereo Sur 91.3 FM
 https://cast.az-streamingserver.com/proxy/estereosur2?mp=/stream
-#EXTINF:0,RADIO FÉNIX INTERNACIONAL country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://radiosdehonduras.live/images/radio-fenix-internacional.png" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" tags="regional mexican,variety,social" homepage="https://radiofenixinternacional.com/",RADIO FÉNIX INTERNACIONAL
 http://listen.usuarios.space:8036/live
-#EXTINF:0,LA RADIO GLOBAL country="Honduras" countrycode="HN" codec="MP3"
+#EXTINF:-1 tvg-country="HN" country="Honduras" codec="MP3" bitrate="320" stream_type="generic" homepage="https://infinityradiohn.com/",LA RADIO GLOBAL
 https://sonicpanel.us/8022/stream
-#EXTINF:0,Cadena Radial del Centro 89.7 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://static.wixstatic.com/media/d122c2_81a0b7f03bfc47aa90399fee5bbfad6e~mv2.jpg/v1/fill/w_178,h_176,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/cadena.jpg" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" tags="bachata,ballads,entertainment,grupera,latin,merengue,variety,news,regional mexican,salsa" homepage="https://www.rcrcyorohn.net/programas-de-radio",Cadena Radial del Centro 89.7 FM
 https://sonic.portalfoxmix.cl/8442/stream
-#EXTINF:0,Stereo Exitos 88.1 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="tegucigalpa,variedad" homepage="http://stereoexitos.hn/",Stereo Exitos 88.1 Tegucigalpa
 http://ice42.securenetsystems.net/EXITOS
-#EXTINF:0,Suave FM 102.5 Tegucigalpa country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="pop,tegucigalpa,top 40" homepage="http://www.suave.hn/",Suave FM 102.5 Tegucigalpa
 http://ice42.securenetsystems.net/SUAVE
-#EXTINF:0,Estereo Clásica country="Honduras" countrycode="HN" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="english,spanish" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" tags="70s,80s,90s,oldies,music,retro" homepage="https://www.estereoclasica.com/",Estereo Clásica
 https://streaming.radio.co/s0c06b7076/listen
-#EXTINF:0,Cortes FM country="Honduras" countrycode="HN" language="español - latinoamerica" codec="AAC+"
+#EXTINF:-1 tvg-country="HN" tvg-language="español - latinoamerica" country="Honduras" codec="AAC+" bitrate="32" stream_type="generic" tags="variety" homepage="https://radios.hn/",Cortes FM
 https://cortesfm-zikoxweb.radioca.st/stream/1/
-#EXTINF:0,Stereo Luz country="Honduras" countrycode="HN" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="Spanish" country="Honduras" codec="MP3" bitrate="64" stream_type="generic" homepage="https://estereoluz.com/",Stereo Luz
 https://stream.playerlive.info:8081/;
-#EXTINF:0,Spitalradio LUZ country="Honduras" countrycode="HN" codec="MP3"
+#EXTINF:-1 tvg-country="HN" country="Honduras" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.lradio.fr",Spitalradio LUZ
 http://s10.streamingcloud.online:13552/radioluz128.mp3

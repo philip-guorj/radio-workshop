@@ -218,7 +218,7 @@ window._refreshRecommendRecentSection = function () {
     var RW_SCENE_AUTO = 'auto';
     var RW_SCENE_POLL_MS = 60000;
     var RW_NEARBY_RESOLVED_KEY = 'rwNearbyResolved';
-    var RW_NEARBY_TTL_MS = 30 * 60 * 1000;
+    var RW_NEARBY_TTL_MS = 5 * 60 * 1000; // 定位结果 5 分钟过期，移动后快速重新定位
 
     var RW_STOP_TAGS = {
         radio: 1, music: 1, online: 1, fm: 1, station: 1, live: 1,
@@ -393,8 +393,9 @@ window._refreshRecommendRecentSection = function () {
         var scene = _rwSceneByKey(key || _rwCurrentSceneKey());
         var pool = _rwLocalPool();
         var matched = pool.filter(function (s) { return scene.pattern.test(_rwSceneText(s)); });
+        // 严格标签匹配：只显示命中场景关键词的电台。宁可少显示，也不用全库质量分兜底
+        // （旧逻辑 <6 台时用 top 补全，导致「上午轻语」混入新闻台/流行台，场景名不副实）。
         matched.sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
-        var top = pool.slice().sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
         var out = [];
         var seen = {};
         function push(s) {
@@ -404,7 +405,6 @@ window._refreshRecommendRecentSection = function () {
             out.push(s);
         }
         matched.forEach(push);
-        if (out.length < 6) top.forEach(push);
         return out.slice(0, RW_SCENE_MAX);
     }
 
@@ -431,15 +431,22 @@ window._refreshRecommendRecentSection = function () {
     }
 
     function _rwSceneSub(key) {
+        var eff = (key === RW_SCENE_AUTO) ? _rwCurrentSceneKey() : key;
+        var label = _rwSceneLabel(eff);
+        var strict = _rwSceneStations(eff).length === 0
+            ? ' · ' + _rwT('rwSceneNoMatch', '本地库暂无匹配标签的电台') : '';
         if (key === RW_SCENE_AUTO) {
             // 自动模式：副标题同时显示「实际生效的场景 + 自动说明」
-            var eff = _rwCurrentSceneKey();
-            return _rwSceneLabel(eff) + ' · ' + _rwT('rwSceneAutoSub', '按时段自动 · 本地标签匹配');
+            return label + ' · ' + _rwT('rwSceneAutoSub', '按时段自动 · 本地标签匹配') + strict;
         }
-        return _rwSceneLabel(key) + ' · ' + _rwT('rwSceneLocalSub', '本地标签匹配');
+        return label + ' · ' + _rwT('rwSceneLocalSub', '本地标签匹配') + strict;
     }
 
     function _rwCountryLabel(code, fallback) {
+        code = String(code || '').toUpperCase();
+        // 中国领土相关的地区码统一用规范称谓，不按独立国家展示。
+        var special = { HK: '中国香港', MO: '中国澳门', TW: '中国台湾' };
+        if (special[code]) return special[code];
         try {
             var names = (typeof window.t === 'function') ? window.t('countryNames') : null;
             if (names && names[code]) return names[code];
@@ -455,10 +462,56 @@ window._refreshRecommendRecentSection = function () {
         return name || '';
     }
 
+    // 国家字段归一化：优先 ISO 3166 两位码；缺失时由中文/英文国名映射，
+    // 避免「country=中国 / country=China 但 countrycode 为空」的台被附近筛选漏掉。
+    var _RW_COUNTRY_NAME_TO_CODE = {
+        '中国': 'CN', 'china': 'CN', 'mainland china': 'CN',
+        '中国香港': 'HK', 'hong kong': 'HK', 'hong kong sar china': 'HK',
+        '中国澳门': 'MO', 'macao': 'MO', 'macau': 'MO', 'macao sar china': 'MO',
+        '中国台湾': 'TW', 'taiwan': 'TW', 'taiwan province of china': 'TW',
+        '美国': 'US', 'united states': 'US', 'usa': 'US', 'america': 'US',
+        '英国': 'GB', 'united kingdom': 'GB', 'uk': 'GB', 'england': 'GB',
+        '日本': 'JP', 'japan': 'JP', '德国': 'DE', 'germany': 'DE',
+        '法国': 'FR', 'france': 'FR', '意大利': 'IT', 'italy': 'IT',
+        '西班牙': 'ES', 'spain': 'ES', '荷兰': 'NL', 'netherlands': 'NL',
+        '印度': 'IN', 'india': 'IN', '俄罗斯': 'RU', 'russia': 'RU',
+        '加拿大': 'CA', 'canada': 'CA', '澳大利亚': 'AU', 'australia': 'AU',
+        '巴西': 'BR', 'brazil': 'BR', '葡萄牙': 'PT', 'portugal': 'PT',
+        '新加坡': 'SG', 'singapore': 'SG', '韩国': 'KR', 'south korea': 'KR', 'korea': 'KR'
+    };
+    function _rwCountryCodeOf(s) {
+        if (!s) return '';
+        var cc = String(s.countrycode || s.country_code || '').toUpperCase().trim();
+        if (/^[A-Z]{2}$/.test(cc)) return cc;
+        var name = String(s.country || '').toLowerCase().trim();
+        return _RW_COUNTRY_NAME_TO_CODE[name] || cc;
+    }
+    // 语言归一化：Chinese/chinese/zh/zho/chi/cmn/yue 统一为 zh，English/en 统一为 en …
+    var _RW_LANG_CODE_MAP = {
+        'chinese': 'zh', 'zh': 'zh', 'zho': 'zh', 'chi': 'zh', 'cmn': 'zh', 'yue': 'zh',
+        'english': 'en', 'en': 'en', 'eng': 'en',
+        'japanese': 'ja', 'ja': 'ja', 'korean': 'ko', 'ko': 'ko',
+        'french': 'fr', 'fr': 'fr', 'german': 'de', 'de': 'de',
+        'spanish': 'es', 'es': 'es', 'italian': 'it', 'it': 'it',
+        'portuguese': 'pt', 'pt': 'pt', 'russian': 'ru', 'ru': 'ru',
+        'arabic': 'ar', 'ar': 'ar', 'hindi': 'hi', 'hi': 'hi',
+        'dutch': 'nl', 'nl': 'nl'
+    };
+    function _rwLangCodesOf(s) {
+        var raw = [s && s.languagecodes, s && s.language].filter(Boolean).join(' ').toLowerCase();
+        var out = [];
+        raw.split(/[,;\s/|]+/).forEach(function (c) {
+            if (!c) return;
+            var n = _RW_LANG_CODE_MAP[c] || c;
+            if (out.indexOf(n) < 0) out.push(n);
+        });
+        return out;
+    }
+
     function _rwNearbyRegions() {
         var byCC = {};
         _rwLocalPool().forEach(function (s) {
-            var cc = String(s.countrycode || s.country || '').toUpperCase().trim();
+            var cc = _rwCountryCodeOf(s);
             if (!cc) return;
             if (!byCC[cc]) byCC[cc] = { code: cc, name: s.country || cc, count: 0, states: {} };
             byCC[cc].count++;
@@ -515,6 +568,26 @@ window._refreshRecommendRecentSection = function () {
 
     function _rwGetGpsPosition() {
         return new Promise(function (resolve, reject) {
+            // iOS 原生 CoreLocation 桥（GeoBridge）：优先，避免 capacitor:// origin 下
+            // navigator.geolocation 无权限提示/被拒的问题。
+            if (window.RWGeo && typeof window.RWGeo.get === 'function') {
+                var done = false;
+                var prev = window.__rwGeoResult;
+                var finish = function (lat, lng, err) {
+                    if (done) return;
+                    done = true;
+                    window.__rwGeoResult = prev;
+                    if (err || !lat || !lng) reject(new Error(err || '定位失败'));
+                    else resolve({ lat: lat, lng: lng });
+                };
+                window.__rwGeoResult = finish;
+                var timer = setTimeout(function () { finish(0, 0, '定位超时'); }, 13000);
+                var origFinish = finish;
+                finish = function (lat, lng, err) { clearTimeout(timer); origFinish(lat, lng, err); };
+                window.__rwGeoResult = finish;
+                if (!window.RWGeo.get()) { clearTimeout(timer); finish(0, 0, '定位桥调用失败'); }
+                return;
+            }
             var cap = window.Capacitor;
             var g = cap && cap.Plugins && cap.Plugins.Geolocation;
             if (g && typeof g.getCurrentPosition === 'function') {
@@ -536,7 +609,9 @@ window._refreshRecommendRecentSection = function () {
     }
 
     function _rwReverseGeocode(lat, lng) {
-        var url = 'https://nominatim.openstreetmap.org/reverse?format=json&accept-language=zh&lat='
+        // 用英文反查：本地库 state 多为 Beijing / Guangdong 等英文名，
+        // 中文反查会得到「广东省」，匹配不上导致省州定位被丢掉。
+        var url = 'https://nominatim.openstreetmap.org/reverse?format=json&accept-language=en&lat='
             + encodeURIComponent(lat) + '&lon=' + encodeURIComponent(lng);
         return fetch(url)
             .then(function (r) { return (r && r.ok) ? r.json() : null; })
@@ -552,7 +627,11 @@ window._refreshRecommendRecentSection = function () {
 
     function _rwRunNearbyAutoLocate() {
         if (_rwNearbyLocating) return;
-        if (_rwCurrentCategory() !== 'recommend') return;
+        // 只在用户进入「附近电台」时才真正请求系统定位权限。
+        // 推荐页渲染时若也触发，iOS 会在启动瞬间弹出定位授权框并压暗整页，
+        // 表现为「启动黑屏」——这是必须避免的。
+        var _cat = _rwCurrentCategory();
+        if (_cat !== 'nearby') return;
         _rwNearbyLocating = true;
         _rwGetGpsPosition().then(function (coords) {
             if (!coords) { _rwNearbyLocating = false; return; }
@@ -612,19 +691,18 @@ window._refreshRecommendRecentSection = function () {
     function _rwNearbyStations(sel) {
         sel = sel || _rwNearbySelection();
         var pool = _rwLocalPool();
-        // 本语种电台：系统语言码命中 languagecodes / language（按逗号分隔的语言列表）
+        // 本语种电台：字段值先归一化（Chinese→zh、English→en），再与系统语言码比对
         function langHit(s) {
             if (!sel.lang) return false;
-            var hay = (String(s.languagecodes || '').toLowerCase() + ' ' + String(s.language || '').toLowerCase());
-            return hay.split(/[,;\s]+/).some(function (c) { return c === sel.lang; });
+            return _rwLangCodesOf(s).indexOf(String(sel.lang).toLowerCase()) >= 0;
         }
         var langPool = [];
         if (sel.lang) langPool = pool.filter(langHit);
-        // 定位国家电台：按 sel.cc 过滤
+        // 定位国家电台：countrycode 缺失时按中文/英文国名回退，避免漏筛
         var countryPool = [];
         if (sel.cc) {
             countryPool = pool.filter(function (s) {
-                return String(s.countrycode || s.country || '').toUpperCase().trim() === sel.cc;
+                return _rwCountryCodeOf(s) === sel.cc;
             });
             if (sel.state && sel.state !== '__all__') {
                 var picked = countryPool.filter(function (s) { return String(s.state || '').indexOf(sel.state) >= 0; });
@@ -642,8 +720,7 @@ window._refreshRecommendRecentSection = function () {
             return _rwScore(b.s) - _rwScore(a.s);
         });
         var out = merged.map(function (x) { return x.s; });
-        // 兜底：并集为空（如库内无该国家且无该语种）→ 退回全库质量分，避免栏目消失
-        if (!out.length) out = pool.slice().sort(function (a, b) { return _rwScore(b) - _rwScore(a); });
+        // 严格模式：并集为空就返回空，不再全库兜底（避免在中国混入美国等无关国家的台）
         return out.slice(0, RW_NEARBY_MAX);
     }
 
@@ -660,11 +737,17 @@ window._refreshRecommendRecentSection = function () {
 
     function _rwNearbySub(sel) {
         sel = sel || _rwNearbySelection();
-        var label = sel.region ? _rwCountryLabel(sel.region.code, sel.region.name) : '';
+        var label = sel.region ? _rwCountryLabel(sel.region.code, sel.region.name)
+            : (sel.cc ? _rwCountryLabel(sel.cc) : '');
         if (sel.state && sel.state !== '__all__') label += ' · ' + _rwStateLabel(sel.state);
         else if (label) label += ' · ' + _rwT('exploreStateNation', '全国');
         var langLabel = sel.lang ? _rwLangLabel(sel.lang) : '';
-        return (label ? label + ' · ' : '') + _rwNearbySourceTag(sel) + (langLabel ? ' · ' + langLabel + '电台' : '');
+        var head = label ? label + ' · ' : '';
+        var tail = langLabel ? ' · ' + langLabel + _rwT('rwNearbyLangTail', '电台') : '';
+        if (_rwNearbyStations(sel).length === 0) {
+            return head + _rwNearbySourceTag(sel) + tail + ' · ' + _rwT('rwNearbyNoMatch', '本地库暂无匹配电台');
+        }
+        return head + _rwNearbySourceTag(sel) + tail;
     }
 
     function _rwApplySection(key, list, sub, desc) {
@@ -778,16 +861,15 @@ function _renderRecommendPage(container) {
         // 2. 场景歌单：全自动（按设备时段自动选场景 + 停留跨时段自动刷新），无手动控件
         var _sceneKey = _rwCurrentSceneKey();
         var _sceneList = _rwSceneStations(_sceneKey);
-        if (_sceneList.length > 0) {
-            html += _buildListSectionHTML({
-                icon: _recIcon('radio'),
-                title: _t('pureSrcScene', '场景歌单'),
-                sub: _rwSceneSub(RW_SCENE_AUTO),
-                desc: _rwSceneDesc(RW_SCENE_AUTO),
-                sectionKey: 'recommend-playlist',
-                defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0
-            });
-        }
+        // 严格匹配后可能无命中台：仍显示栏目 + 空状态提示，不让栏目凭空消失。
+        html += _buildListSectionHTML({
+            icon: _recIcon('radio'),
+            title: _t('pureSrcScene', '场景歌单'),
+            sub: _rwSceneSub(RW_SCENE_AUTO),
+            desc: _rwSceneDesc(RW_SCENE_AUTO),
+            sectionKey: 'recommend-playlist',
+            defaultExpand: _favList.length === 0 && _recentList.length === 0 && _guessList.length === 0
+        });
 
         // 3. 附近电台：全自动（GPS 定位 → 本语种 + 定位国家并集），无手动控件
         var _nearbySel = _rwNearbySelection();
@@ -802,13 +884,34 @@ function _renderRecommendPage(container) {
             });
         }
 
-        html += _buildConnectivityHTML();
+        // 连通性卡片由 station-data.js 提供，跨文件调用必须走 window 且容错：
+        // 之前裸名调用在未挂载时抛 ReferenceError，发生在 innerHTML 赋值之前，
+        // 会让整个推荐页保持空白（外壳正常、内容区全白、无任何可点元素）。
+        try {
+            if (typeof window._buildConnectivityHTML === 'function') html += window._buildConnectivityHTML();
+        } catch (e) {
+            console.warn('[recommend] 连通性卡片渲染失败（已跳过）:', e);
+        }
         html += '</div>';
+
+        // 关键：先落 DOM，再进行任何可能失败的事件绑定/折叠初始化。
         container.innerHTML = html;
-        _bindCategoryItemEvents(container);
+
+        try {
+            if (typeof _bindCategoryItemEvents === 'function') _bindCategoryItemEvents(container);
+            else if (typeof window._bindCategoryItemEvents === 'function') window._bindCategoryItemEvents(container);
+            else console.warn('[recommend] _bindCategoryItemEvents 未就绪，卡片点击将不可用');
+        } catch (e) {
+            console.warn('[recommend] 卡片事件绑定失败:', e);
+        }
 
         // 推荐页手风琴折叠（V5：新增三栏后重置折叠状态，避免旧 V4 状态与新栏目错位）
-        _enableAccordion(container, 'brRecommendCollapsedV5', true);
+        try {
+            if (typeof _enableAccordion === 'function') _enableAccordion(container, 'brRecommendCollapsedV5', true);
+            else if (typeof window._enableAccordion === 'function') window._enableAccordion(container, 'brRecommendCollapsedV5', true);
+        } catch (e) {
+            console.warn('[recommend] 折叠初始化失败:', e);
+        }
 
         // 本地数据的列表型栏目：登记数据并渲染首屏
         if (_favList.length > 0) {

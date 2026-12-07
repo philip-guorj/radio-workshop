@@ -1,68 +1,3 @@
-    window._openStatePicker = function() {
-        if (!_exploreState.country) return;
-        var apiBase = (typeof window.getApiUrl === 'function') ? window.getApiUrl('').replace(/\/+$/, '') : 'https://breezeradio.com.cn/api/v1';
-        var _t = window.t || function(k) { return k; };
-        // 关闭已打开的 picker
-        var existing = document.querySelector('.explore-overlay');
-        if (existing) { existing.remove(); return; }
-        // picker 头部国家名跟随界面语言：countryNames 有译名用译名，查不到回退 API 原名
-        var _cn = ((_t('countryNames') || {})[String(_exploreState.country || '').toUpperCase()]) || _exploreState.countryName || '';
-        var overlay = document.createElement('div');
-        overlay.className = 'explore-overlay';
-        overlay.innerHTML = '<div class="explore-picker"><div class="explore-picker-header"><span>' + _escapeHtml(_cn) + '</span><button class="explore-picker-close" onclick="this.closest(\'.explore-overlay\').remove()">✕</button></div><div class="explore-picker-list" id="exploreStateList">' + _t('exploreLoading') + '</div></div>';
-        // 挂载到按钮所在行（position:relative），使 top:100% 的下拉紧贴按钮下方，而非 explore-section 底部
-        var stateBtn = document.getElementById('exploreStateBtn');
-        var row = stateBtn ? stateBtn.closest('.explore-row') : null;
-        if (row) row.appendChild(overlay);
-        else { var section = document.querySelector('.explore-section'); if (section) section.appendChild(overlay); }
-        setTimeout(function() { document.addEventListener('click', _closeExplorePicker); }, 0);
-        fetch(apiBase + '/states?country=' + _exploreState.country)
-            .then(function(r) { return r.json(); })
-            .then(function(j) {
-                // 剔除「其他/??」兜底项，按电台数量降序
-                var data = (j.data || [])
-                    .filter(function(s) {
-                        var n = String(s.state || '').trim().toLowerCase();
-                        return !!n && n !== 'other' && n !== 'others' && n !== 'xx' && n !== '??' && n !== 'none' && n !== '无';
-                    })
-                    .sort(function(a, b) { return (b.total || 0) - (a.total || 0); });
-                var list = document.getElementById('exploreStateList');
-                if (!list) return;
-                var _t = window.t || function(k) { return k; };
-                list.innerHTML = '<div class="explore-picker-item" onclick="_selectState(\'\')"><span class="explore-picker-name">' + _t('exploreStateUnlimited') + '</span><span class="explore-picker-count"></span></div>'
-                    + data.map(function(s) {
-                        var name = _escapeHtml(s.state || '');
-                        var total = s.total || 0;
-                        var encName = encodeURIComponent(s.state || '').replace(/'/g, '%27');
-                        // 翻译省份名称
-                        var sNames = _t('stateNames') || {};
-                        var _stateKey = s.state || '';
-                        var _translated = sNames[_stateKey] || sNames[_stateKey.toLowerCase()] || _stateKey;
-                        var displayName = _translated ? _escapeHtml(_translated) : name;
-                        return '<div class="explore-picker-item" onclick="_selectState(\'' + encName + '\')">'
-                            + '<span class="explore-picker-name">' + displayName + '</span>'
-                            + '<span class="explore-picker-count">' + total + '台</span></div>';
-                    }).join('');
-            })
-            .catch(function() {
-                var _t = window.t || function(k) { return k; };
-                var list = document.getElementById('exploreStateList');
-                if (list) list.innerHTML = '<div class="explore-picker-empty">' + _t('exploreFailed') + '</div>';
-            });
-    };
-
-    window._selectState = function(name) {
-        _exploreState.state = name ? decodeURIComponent(name) : null;
-        var _t = window.t || function(k) { return k; };
-        var sn = _t('stateNames') || {};
-        var raw = _exploreState.state;
-        var btn = document.getElementById('exploreStateBtn');
-        // 省/州按钮跟随界面语言：stateNames 有译名用译名，查不到回退 API 原名；不限用对应语言文案
-        if (btn) btn.textContent = raw ? (sn[raw] || sn[raw.toLowerCase()] || raw) : _t('exploreStateUnlimited');
-        var overlay = document.querySelector('.explore-overlay');
-        if (overlay) overlay.remove();
-    };
-
     // ============ 探索搜索 ============
 
     var _exploreResultsData = null;
@@ -76,7 +11,7 @@
         var chunk = data.stations.slice(start, end);
         if (chunk.length === 0) return;
 
-        var _t = window.t || function(k) { return k; };
+        var _t = function (k, fb) { try { if (typeof window.brT === 'function') return window.brT(k, fb); var s = window.t && window.t(k); if (s && s !== k) return s; } catch (e) {} return fb || k; };
         var grid = resultsEl.querySelector('.category-grid');
         if (!grid) return;
 
@@ -142,8 +77,6 @@
         }
     }
 
-    var _exploreReqSeq = 0;
-
     /** 电台工坊：无 AI 搜索 —— 恒隐藏所有 AI 入口，搜索按钮保持纯文字 */
     window._syncExploreAiLock = function() {
         var opt = document.getElementById('exploreAiOpt');
@@ -171,34 +104,38 @@
         if (!resultsEl) return;
         var keyword = document.getElementById('exploreKeyword');
         var kw = keyword ? keyword.value.trim() : '';
+        // 同步磁贴墙筛选到搜索状态（本地库形态：大洲通过国家码映射）
+        if (typeof window._rwSyncTileFiltersToSearch === 'function') window._rwSyncTileFiltersToSearch();
         var hasFilter = !!(_exploreState.continent || _exploreState.country || _exploreState.state
             || _exploreState.category || _exploreState.language);
-        if (!kw && !hasFilter) {
-            if (keyword) keyword.focus();
-            _showExploreNeedKwHint(keyword);
-            return;
-        }
+        // 本地库搜索：允许“只筛选、不输入关键词”；此时结果区展示筛选后的全部电台
         resultsEl.innerHTML = '';
         _exploreState.keyword = kw;
-        _exploreLocalSearch(kw, hasFilter, resultsEl);
+        _exploreLocalSearch(kw, hasFilter, resultsEl, true);
     };
 
     /** 本地库搜索实现：过滤 window.stations，渲染到结果区（复用 _exploreResultsData 分页渲染）。 */
-    function _exploreLocalSearch(kw, hasFilter, resultsEl) {
-        var _t = window.t || function(k) { return k; };
-        var all = (Array.isArray(window.stations) ? window.stations : []) || [];
+    function _exploreLocalSearch(kw, hasFilter, resultsEl, allowFilterOnly) {
+        var _t = function (k, fb) { try { if (typeof window.brT === 'function') return window.brT(k, fb); var s = window.t && window.t(k); if (s && s !== k) return s; } catch (e) {} return fb || k; };
+        var all = (typeof _localStationList === 'function') ? _localStationList() : (Array.isArray(window.stations) ? window.stations : []) || [];
         var q = String(kw || '').toLowerCase();
         var filtered = all.filter(function(s) {
             if (!s) return false;
             // 有磁贴筛选态时按筛选（category 对应 tags，language/country/continent 对应字段）
             if (hasFilter) {
                 if (_exploreState.category) {
-                    var tags = (s.tags || '').toLowerCase();
+                    var tags = String(s.tags || '').toLowerCase();
                     if (tags.indexOf(_exploreState.category) === -1) return false;
                 }
-                if (_exploreState.language && ((s.language || '').toLowerCase().indexOf(_exploreState.language) === -1)) return false;
-                if (_exploreState.country && String(s.countrycode || s.country || '').toUpperCase() !== _exploreState.country.toUpperCase()) return false;
-                if (_exploreState.continent && String(s.continent || '').toLowerCase() !== _exploreState.continent.toLowerCase()) return false;
+                if (_exploreState.language && (String(s.language || '').toLowerCase().indexOf(_exploreState.language) === -1)) return false;
+                if (_exploreState.country && String(s.countrycode || s.country || '').toUpperCase() !== String(_exploreState.country).toUpperCase()) return false;
+                if (_exploreState.state) {
+                    var sSt = String(s.state || '').trim().toLowerCase();
+                    if (sSt !== String(_exploreState.state).trim().toLowerCase()) return false;
+                }
+                if (_exploreState.continent) {
+                    if (typeof window._rwContinentMatch === 'function' && !window._rwContinentMatch(s, _exploreState.continent)) return false;
+                }
             }
             if (!q) return true;
             var hay = [s.name, s.display_name, s.station_name, s.tags, s.language, s.country, s.url, s.url_resolved]
@@ -206,105 +143,24 @@
             return hay.indexOf(q) !== -1;
         });
         if (!filtered.length) {
-            resultsEl.innerHTML = '<div class="explore-empty">'
-                + (q ? _t('exploreNoResults', '未找到相关电台') : '本地电台库暂无电台，请先在「我的 → 导入清单」导入') + '</div>';
+            var msg;
+            if (q) {
+                msg = _t('exploreNoResults', '未找到相关电台');
+            } else if (hasFilter && allowFilterOnly) {
+                msg = _t('exploreFilterNoMatch', '当前筛选条件下无匹配电台');
+            } else {
+                msg = '本地电台库暂无电台，请先在「我的 → 导入清单」导入';
+            }
+            resultsEl.innerHTML = '<div class="explore-empty">' + msg + '</div>';
             return;
         }
-        var header = _t('exploreResultCount', '共 {0} 个结果').replace('{0}', filtered.length);
+        var header = (hasFilter && allowFilterOnly && !q)
+            ? _t('exploreResultFilter', '共 {0} 台符合条件').replace('{0}', filtered.length)
+            : _t('exploreResultCount', '共 {0} 个结果').replace('{0}', filtered.length);
         _exploreResultsData = { stations: filtered, offset: 0, pageSize: 12, keyword: kw };
         resultsEl.innerHTML = '<div class="explore-result-header">' + header + '</div>'
             + '<div class="category-grid"></div>';
         _renderExploreChunk(resultsEl);
-    }
-
-    /** 空关键词提示：灰色内联文字（.explore-hint 同款），插在输入行下方，3 秒自动移除；重复触发先清旧提示 */
-    function _showExploreNeedKwHint(input) {
-        var _t = window.t || function(k, fb) { return fb || k; };
-        var old = document.getElementById('exploreNeedKwHint');
-        if (old) old.remove();
-        var div = document.createElement('div');
-        div.id = 'exploreNeedKwHint';
-        div.className = 'explore-hint';
-        div.textContent = _t('exploreNeedKeyword', '先输入电台名或关键词，再搜索');
-        var row = input ? input.parentNode : null;
-        var host = row ? row.parentNode : null;
-        if (!host) return;
-        if (row) host.insertBefore(div, row.nextSibling);
-        else host.appendChild(div);
-        setTimeout(function() { if (div.parentNode) div.remove(); }, 3000);
-    };
-
-    /** 简单搜索：/explore 关键词 + 筛选。取至多 200 条，不做翻页。 */
-    /** 单次 /explore 请求：参数构造与结果解析都收敛在这里，供原词与英文补充词并行调用；失败不抛错，返回 {ok,data} */
-    function _exploreFetchOne(keyword) {
-        var apiBase = (typeof window.getApiUrl === 'function') ? window.getApiUrl('').replace(/\/+$/, '') : 'https://breezeradio.com.cn/api/v1';
-        var params = [];
-        if (_exploreState.continent) params.push('continent=' + _exploreState.continent);
-        if (_exploreState.country) params.push('country=' + _exploreState.country);
-        if (_exploreState.state) params.push('state=' + encodeURIComponent(_exploreState.state));
-        if (_exploreState.category) params.push('category=' + _exploreState.category);
-        if (_exploreState.language) params.push('language=' + _exploreState.language);
-        if (keyword) params.push('keyword=' + encodeURIComponent(keyword));
-        params.push('limit=200');
-
-        var url = apiBase + '/explore?' + params.join('&');
-        return fetch(url)
-            .then(function(r) { return r.json(); })
-            .then(function(j) { return { ok: true, data: (j && j.data) || [], total: (j && typeof j.total === 'number') ? j.total : 0 }; })
-            .catch(function() { return { ok: false, data: [], total: 0 }; });
-    }
-
-    /**
-     * 简单搜索入口：原词结果在前；中文界面下再按本地翻译的英文词补搜一遍（query-en.js 护栏：
-     * 仅 zh + 含 CJK + 词典全命中才返回非 null，翻译绝不出网），英文结果去重后排在后面。
-     */
-    function _exploreFetchAPI(kw, seq, el) {
-        var _t = window.t || function(k) { return k; };
-        var enKw = (typeof window.queryToEn === 'function') ? window.queryToEn(kw) : null;
-
-        el.innerHTML = '<div class="explore-loading">' + _t('exploreLoading') + '</div>';
-
-        Promise.all([_exploreFetchOne(kw), enKw ? _exploreFetchOne(enKw) : Promise.resolve({ ok: true, data: [], total: 0 })])
-            .then(function(res) {
-                if (seq !== _exploreReqSeq) return;
-                var orig = res[0], sup = res[1];
-                if (!orig.ok && !sup.ok) {
-                    el.innerHTML = '<div class="explore-empty">' + _t('exploreFailed') + '</div>';
-                    return;
-                }
-                // 原始结果在前，英文补充结果按 station_uuid||id||url 去重后追加
-                var merged = orig.data.slice();
-                var seen = {};
-                for (var i = 0; i < merged.length; i++) {
-                    var m = merged[i];
-                    seen[m.station_uuid || m.id || m.url || ''] = 1;
-                }
-                for (var k = 0; k < sup.data.length; k++) {
-                    var s = sup.data[k];
-                    var key = s.station_uuid || s.id || s.url || '';
-                    if (!seen[key]) { seen[key] = 1; merged.push(s); }
-                }
-                if (!merged.length) {
-                    el.innerHTML = '<div class="explore-empty">' + _t('exploreNoResults') + '</div>';
-                    return;
-                }
-                // 原词没搜到、英文补搜有结果时，给一句说明（zh 界面才会走到这里）
-                var hint = '';
-                if (!orig.data.length && enKw) {
-                    hint = '<div class="explore-en-hint" style="padding:8px 12px;font-size:11px;color:var(--gray-500,#999)">'
-                        + _t('exploreEnHint').replace('{0}', _escapeHtml(kw)).replace('{1}', _escapeHtml(enKw)) + '</div>';
-                }
-                // 保存完整数据集，分页只在本地合并集里翻（「加载更多」行为不变）
-                // 头部文案：服务端回传 total 且被 200 上限截断 → 「显示 X / 共 N」；未截断（或无 total，如 AI 搜索）→ 原「共 X 个结果」
-                var header = (orig.ok && orig.total > merged.length)
-                    ? _t('exploreResultPartial').replace('{0}', merged.length).replace('{1}', orig.total)
-                    : _t('exploreResultCount').replace('{0}', merged.length);
-                _exploreResultsData = { stations: merged, offset: 0, pageSize: 12, keyword: kw };
-                el.innerHTML = hint
-                    + '<div class="explore-result-header">' + header + '</div>'
-                    + '<div class="category-grid"></div>';
-                _renderExploreChunk(el);
-            });
     }
 
     /**
@@ -314,8 +170,6 @@
      *        tileType='region' 时传 { country, countryName, state }
      */
     window.goExploreWithFilter = function(tileType, tileValue) {
-        var _t = window.t || function(k) { return k; };
-
         // 保存筛选参数（_renderExplorePage 会清空 _exploreState，需在 setTimeout 中重新设置）
         var _pendingFilter = { type: tileType, value: tileValue };
 
@@ -326,70 +180,37 @@
             window.renderExplorePage();
         }
 
-        // 渲染完成后重新设置筛选条件、同步按钮文本并自动搜索
+        // 渲染完成后重新设置筛选条件、同步视图并自动搜索
         setTimeout(function() {
-            // 重置筛选状态
-            _exploreState.language = '';
-            _exploreState.category = '';
-            _exploreState.continent = '';
-            _exploreState.country = null;
-            _exploreState.countryName = null;
-            _exploreState.state = null;
-            _exploreState.keyword = '';
-
-            // 根据磁贴类型设置对应筛选
+            var s = (typeof _RW_EXPLORE_TILE_STATE !== 'undefined') ? _RW_EXPLORE_TILE_STATE : null;
+            if (!s) return;
+            s.type = ''; s.language = ''; s.country = null; s.countryName = null; s.state = ''; s.continent = '';
             if (_pendingFilter.type === 'language') {
-                _exploreState.language = _pendingFilter.value;
-                var langBtn = document.getElementById('exploreLangBtn');
-                if (langBtn) {
-                    var langItem = _LANG_LIST.filter(function(l) { return l.code === _pendingFilter.value; })[0];
-                    langBtn.textContent = langItem ? langItem.name : _t('exploreAll');
-                }
+                s.language = _pendingFilter.value;
+                s.view = 'list';
             } else if (_pendingFilter.type === 'category') {
-                _exploreState.category = _pendingFilter.value;
-                var catBtn = document.getElementById('exploreCatBtn');
-                if (catBtn) {
-                    var catItem = _CAT_LIST.filter(function(c) { return c.code === _pendingFilter.value; })[0];
-                    catBtn.textContent = catItem ? (catItem.icon ? catItem.icon + ' ' : '') + _t(catItem.label) : _t('exploreAll');
-                }
+                s.type = _pendingFilter.value;
+                s.view = 'list';
             } else if (_pendingFilter.type === 'continent') {
-                // 003：大洲磁贴进国家下钻视图（两级下钻），不再直接搜全洲
-                if (typeof window._exploreTileContinent === 'function') {
-                    _exploreTileContinent(_pendingFilter.value);
-                    return;
-                }
-                _exploreState.continent = _pendingFilter.value;
-                var contNames = {
-                    'asia': _t('contAsia'),
-                    'europe': _t('contEurope'),
-                    'africa': _t('contAfrica'),
-                    'north_america': _t('contNorthAmerica'),
-                    'south_america': _t('contSouthAmerica'),
-                    'oceania': _t('contOceania')
-                };
-                _exploreState.countryName = contNames[_pendingFilter.value] || _pendingFilter.value;
-                var countryBtn = document.getElementById('exploreCountryBtn');
-                if (countryBtn) countryBtn.textContent = _exploreState.countryName || _t('exploreAll');
+                // 大洲磁贴 → 国家下钻视图（两级下钻，不再直搜全洲）
+                s.continent = _pendingFilter.value;
+                s.view = 'countries';
             } else if (_pendingFilter.type === 'region') {
                 var rv = _pendingFilter.value || {};
-                _exploreState.country = rv.country || null;
-                _exploreState.countryName = rv.countryName || rv.country || null;
-                _exploreState.state = rv.state || null;
-                var regionBtn = document.getElementById('exploreCountryBtn');
-                if (regionBtn) regionBtn.textContent = _exploreState.countryName || _t('exploreAll');
-                var regionStateBtn = document.getElementById('exploreStateBtn');
-                if (regionStateBtn) {
-                    regionStateBtn.textContent = _exploreState.state || _t('exploreStateUnlimited');
-                    regionStateBtn.classList.toggle('explore-btn-hidden', !_exploreState.state);
-                }
+                s.country = rv.country || null;
+                s.countryName = rv.countryName || rv.country || null;
+                s.state = rv.state || '';
+                s.continent = s.country ? (typeof _rwContinentOf === 'function' ? _rwContinentOf(s.country) : '') : '';
+                s.view = 'list';
+            } else {
+                return;
             }
-            // 003：非大洲的「查看更多」跳转进电台列表视图，顶部显示组合筛选条
-            _exploreState.view = 'list';
-            if (typeof window._renderExploreFilterBar === 'function') _renderExploreFilterBar();
+            if (typeof window._rwSyncTileFiltersToSearch === 'function') window._rwSyncTileFiltersToSearch();
+            if (typeof window._rwApplyTileState === 'function') window._rwApplyTileState();
+            if (_pendingFilter.type === 'continent') return; // 大洲：停留国家下钻，不搜
             if (typeof window._doExploreSearch === 'function') window._doExploreSearch();
         }, 60);
     };
-
 
 
     /**
@@ -433,6 +254,10 @@
             + '<span class="station-card-dot ' + delayCls + '" title="' + (window.t ? window.t('delay') : '延迟') + ': ' + (delayMs > 0 ? delayMs + 'ms' : '--') + '">' + (isFav ? '★' : '●') + '</span>'
             // 1449：音质短标（收藏卡与其它网格统一，无数据不显示）
             + (window.qualityTagHtml ? window.qualityTagHtml(station) : '')
+            // 方案A（对齐 BR 卡片内容）：热度🔥/点击量（clickcount 现成，heatLevel/formatClicks 由 station-renderer.js 全局提供，无数据不显示）
+            + ((typeof heatLevel === 'function' && typeof formatClicks === 'function' && station.clickcount) ? '<span class="station-card-heat" title="' + (window.t ? window.t('clicks') : '点击量') + ': ' + (station.clickcount || 0) + '">' + heatLevel(station.clickcount) + formatClicks(station.clickcount) + '</span>' : '')
+            // 方案A（对齐 BR 卡片内容）：语言🌐（station.language 现成，无数据不显示）
+            + (station.language ? '<span class="station-card-lang" title="' + (window.t ? window.t('language') : '语言') + '">' + '\u{1F310} ' + _escapeHtml(station.language) + '</span>' : '')
             + '</div>'
             + '<span class="card-ring" aria-hidden="true"></span>'
             + '</button>';

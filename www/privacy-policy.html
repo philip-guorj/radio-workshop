@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 电台工坊</title>
+<style>
+  :root { --brand:#b0472f; --text:#2c3138; --muted:#6b7280; --line:#e5e7eb; --bg:#fff; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Noto Sans SC", sans-serif; margin:0; color:var(--text); background:var(--bg); line-height:1.8; }
+  .wrap { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:18px; margin-top:32px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; }
+  a { color:var(--brand); text-decoration:none; }
+  .en { display:none; }
+  body.en .en { display:block; }
+  body.en .zh { display:none; }
+  .lang-toggle { position:fixed; top:20px; right:20px; z-index:9; }
+  .lang-toggle button { padding:8px 14px; border:1px solid var(--line); background:#fff; color:var(--text); border-radius:8px; font-size:13px; cursor:pointer; }
+  .lang-toggle button.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+</style>
+</head>
+<body class="zh">
+<div class="lang-toggle">
+  <button id="zhBtn" class="active" onclick="setLang('zh')">中文</button>
+  <button id="enBtn" onclick="setLang('en')">EN</button>
+</div>
+<div class="wrap">
+  <h1 class="zh">隐私政策</h1>
+  <h1 class="en">Privacy Policy</h1>
+  <div class="meta zh">电台工坊 · 最近更新：2026 年 12 月 5 日</div>
+  <div class="meta en">RadioWorkshop · Last updated: December 5, 2026</div>
+
+  <div class="zh">
+    <h2>我们收集的信息</h2>
+    <ul>
+      <li><strong>电台清单</strong>：你在 App 内导入的 M3U / M3U8 / JSON / CSV 文件仅保存在本机，不会上传到服务器。</li>
+      <li><strong>设备与权限</strong>：使用附近电台功能时，我们请求定位权限以判断你所在国家/省份；使用通知或小组件时请求相应系统权限。</li>
+      <li><strong>本地存储</strong>：播放记录、收藏、分组、界面偏好等保存在设备本地数据库中，除非你主动分享，否则不会离开你的设备。</li>
+    </ul>
+
+    <h2>我们不收集的信息</h2>
+    <ul>
+      <li>不要求手机号、不强制注册。</li>
+      <li>不收集短信、通话记录、通讯录或照片。</li>
+      <li>不在电台清单文件中植入跟踪代码，也不向第三方共享可识别个人身份的数据。</li>
+    </ul>
+
+    <h2>数据使用</h2>
+    <p>我们仅将上述信息用于提供收音、导入、筛选、播放与设置功能。附近电台筛选会在本地完成，定位数据不长期云端保存。</p>
+
+    <h2>第三方服务</h2>
+    <p>App 内可能调用公开 API 获取天气、翻译或媒体信息（视功能启用情况）。此类请求只发送必要的设备或语言标识，不附带你的电台清单内容。</p>
+
+    <h2>儿童隐私</h2>
+    <p>电台工坊不面向 13 岁以下儿童收集个人信息。</p>
+
+    <h2>联系我们</h2>
+    <p>如有隐私相关问题，请发邮件至 <a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>。</p>
+
+    <h2>版本更新</h2>
+    <p>版本更新仅通过官方渠道进行：iOS 用户请在 <strong>App Store</strong> 中更新；安卓用户可在 <strong>Google Play</strong> 或 <a href="https://radioworkshop.ccbreeze.cloud" target="_blank">官方网站</a> 下载最新 APK。</p>
+  </div>
+
+  <div class="en">
+    <h2>Information We Collect</h2>
+    <ul>
+      <li><strong>Station lists</strong>: M3U / M3U8 / JSON / CSV files you import are kept only on your device and are not uploaded to any server.</li>
+      <li><strong>Device &amp; permissions</strong>: Nearby station filtering requests location access to detect your country or state; notifications and widgets request their standard system permissions.</li>
+      <li><strong>Local storage</strong>: Playback history, favorites, groups, and preferences are stored in an on-device database and do not leave your device unless you share them.</li>
+    </ul>
+
+    <h2>What We Do Not Collect</h2>
+    <ul>
+      <li>No phone number or mandatory registration.</li>
+      <li>No access to your messages, calls, contacts, or photos.</li>
+      <li>No tracking scripts inside station files, and no sharing of personally identifiable data with third parties.</li>
+    </ul>
+
+    <h2>How We Use Data</h2>
+    <p>The above information is used solely to provide radio listening, import, filtering, playback, and settings features. Nearby filtering is resolved locally; location data is not retained on our servers.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>Certain features may call public APIs for weather, translation, or media metadata. These requests send only the minimum device or language identifiers and never your station list contents.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>RadioWorkshop does not knowingly collect personal information from children under 13.</p>
+
+    <h2>Contact Us</h2>
+    <p>For privacy questions, email <a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>.</p>
+
+    <h2>Updates</h2>
+    <p>App updates are delivered only through official channels: iOS users should update via the <strong>App Store</strong>; Android users can update via <strong>Google Play</strong> or download the latest APK from the <a href="https://radioworkshop.ccbreeze.cloud" target="_blank">official website</a>.</p>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.body.className = l;
+  document.getElementById('zhBtn').classList.toggle('active', l==='zh');
+  document.getElementById('enBtn').classList.toggle('active', l==='en');
+}
+</script>
+</body>
+</html>

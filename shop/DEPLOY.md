@@ -55,6 +55,25 @@ GATEWAY=manual node shop/server/server.js 8090
 
 2026-11-30 复建后：共 **181 包**（磁贴 67 + 国家 105 + 全库/精选 2 + 原有 7），包目录 112MB（全库包 JSON 30MB / m3u8 6.3MB，5000 台包 3.4MB）。分类包上限 2000 台，全库包不受上限。价格分布：¥99×1 / ¥10×1 / ¥5×54 / ¥1×24 / ¥0.5×29 / 免费×71 / 字幕¥12×1。
 
+#### 包内 M3U 格式（2026-12-06 改版）
+
+包文件统一用**标准 IPTV 写法**：扩展属性在逗号前，逗号后是纯台名。
+
+```
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://…/icon.png" country="United States" codec="AAC" bitrate="320" tags="rock,alternative" homepage="https://…",Radio Paradise Rock Mix
+http://stream.radioparadise.com/rock-320
+```
+
+- 标准属性：`tvg-country`（←countrycode）、`tvg-language`（←language）、`tvg-logo`（←favicon），VLC / Kodi / IPTVnator 直接认。
+- 本库扩展属性（播放器忽略、App 解析器读入本地表）：`country` / `codec` / `bitrate` / `hls` / `stream_type` / `tags` / `homepage`。
+- 台名里的逗号（`Radio Orion 96,6 FM`）原样保留；旧写法为兼容旧解析器会把逗号替成全角「，」。
+- 上游脏值（`http:host/x` 少两个斜杠、`name` 为空、`favicon="null"`）在生成时已修正/兜底，不写进包。
+
+改版后 m3u8 体积 6.3MB → 12MB（全库包），因为补上了此前缺失的标签/图标/码率；同一份信息的 json 仍是 31MB。改版背景是 App 解析器修好了「属性在逗号前」的标准写法（详见 `www/engine/m3u-parse.js` 与 `scripts/selftest.js`）。
+
+回归：`node scripts/verify-shop-packs.cjs` —— 179 个电台包全量校验（条数 = catalog、台名无污染、无老式写法、url 合法、属性覆盖），当前 **899 项全过**。
+
+
 手动验收（对齐 M3）：
 - `GET /api/catalog` → 181 个包，全部带 `group`
 - 手机视口：筛选到任一包 → 点「加入购物车」→ 底部条「查看购物车」→「统一结账」→ 逐个下载按钮
@@ -196,13 +215,85 @@ server {
 
 ```bash
 # 本机：改了 packs.json / master 后，重新生成
-cd /Users/mac/radio-workshop && /usr/bin/python3 scripts/build-packs.py
+cd /Users/mac/radio-workshop && /usr/bin/python3 scripts/build-all-packs.py   # 179 个切分包
 # SFTP 上传到源站 /var/www/radiolist/：packages/* + catalog.json（改了前端/服务再传 web/ 或 server/）
 # ⚠️ macOS 自带 tar 会写入 ._* AppleDouble 元数据，打包务必加 --exclude='._*'，否则线上多出几百个垃圾文件：
 #   tar czf /tmp/rw-deploy.tgz -C shop --exclude='._*' catalog.json packages web/ server/
-# 重启服务：
+# 只改 m3u8 格式时不必传 json（json 未变）：用 --files-from 只列 *.m3u8 + catalog.json 即可，9MB 而非 130MB
+# 静态文件由 server.js 实时读盘，改前端/web 文件无需重启；改了 server/ 才需：
 sudo systemctl restart radiolist
 ```
+
+**静态包文件不裸公开**：`/packages/*` 不走静态路由（404 属正常），必须经 `/download/<token>` 签发下载。校验线上包内容用 `ssh md5sum` 与本地比对，别用 curl 直接拉。
+
+#### 线上目录边界（2026-12-06 事故后明确）
+
+服务器 `/var/www/radiolist/` 下三个目录职责严格分离，**不要交叉覆盖**：
+
+| 目录 | 谁在用 | 内容 | 更新方式 |
+|---|---|---|---|
+| `web/` | nginx 反代到 8102，根路径 `/` | **只有商店**：index.html / shop.js / styles.css / sw.js / app-version.json / 收款码 / 图标 / APK + 历史 APK 备份 | `scripts/deploy-rw-web.sh` |
+| `app-web/` | nginx `location /app/` | App 远程 web（= 仓库 `www/`） | 打包后解压，**不要传 `app-version.json`**（线上版本号与已发 APK 绑定） |
+| `packages/` | server.js 签发下载 | 179 个电台包 | `build-all-packs.py` 后按需传 |
+| `_archive/` | 无（不对外） | 历史备份 tgz | 只增不删 |
+
+**事故复盘**：`web/` 曾同时堆放 App 的 PWA 文件（`app.js`、`station-*.js`、`engine/`、App 版 `styles.css` 388KB）。一次以绝对路径打包 App 时把 `web/styles.css` 覆盖成 App 版 → 商店页结构正常但零样式，看起来像「网站被删/回滚到旧版」。已于 12-06 清理：`web/` 由 121MB / 98 文件收敛到 5.9MB / 14 文件，残留打包进 `_archive/web-appleftovers-20261206.tgz`。
+
+**Service Worker 红线**：根作用域 `/sw.js` 现为「自毁 SW」，负责清掉访客浏览器里 PWA 时期残留的旧 App SW 与 `rw-*` 缓存。**商店自身不注册 SW**；`/app/` 的 SW 由 `app-web/sw.js` 单独管（作用域 `/app/`），两者不可混用。若有人把 App 的 sw.js 放回根路径，商店页会被缓存的 App 页面顶掉。
+
+#### 明暗双主题（2026-12-06 新增）
+
+前端支持两套配色，用同一组 CSS 变量切换，**所有颜色必须走令牌，禁止写死**：
+
+| 机制 | 实现 |
+|---|---|
+| 默认 | 暗色（`:root`） |
+| 跟随系统 | `@media (prefers-color-scheme: light)` 覆盖 `:root` |
+| 手动切换 | `:root[data-theme="light"|"dark"]`，点顶部 🌙/☀️ 按钮，存 `localStorage['rw-theme']` |
+| 防闪 | `index.html` 的 `<head>` 内联脚本在 `styles.css` **之前**读 localStorage 套 `data-theme` |
+| 顶栏配色 | 切换时同步更新 `meta[name=theme-color]` |
+
+令牌清单：`bg / card / card2 / line / line-strong / text / dim / accent / accent-ink / ok / warn / surface / scrim / shadow / hero-1 / hero-2 / ok-tint / ok-tint-soft`。
+
+对比度基线（`node scripts/verify-shop-contrast.cjs`，46 项全过）：
+
+| 令牌 | 暗色 | 浅色 | 最差对比度（按 card2） |
+|---|---|---|---|
+| text | `#f2f4f9` | `#14171d` | 暗 13.9 / 浅 15.7 |
+| dim（次要字，11–13px 大量使用） | `#c2c9d6` | `#4d5563` | 暗 8.9 / 浅 6.6 |
+| accent | `#7cb6ff` | `#0a58c9` | 暗 7.4 / 浅 5.7 |
+| ok | `#4ade9b` | `#0a6f45` | 暗 9.1 / 浅 5.5 |
+| warn | `#ffb340` | `#9a5300` | 暗 8.7 / 浅 5.1 |
+
+改配色后必须跑 `verify-shop-contrast.cjs`；脚本会同时检查两套主题的「文字 × bg/card/card2」全组合，并断言没有硬编码 `#fff` 文字（二维码白底除外，扫码需要纯白）。
+
+旧版对比度问题（已修）：`--dim` 仅 `#9aa0ad`（对 card2 只有 5.77，11–13px 小字发灰）、`--line` `#2a2e37`（1.24，卡片边框几乎看不见）、`.pricing-note` 用 `rgba(255,255,255,.04)` 几乎看不出块、`.arrow` 用 `--line` 导致箭头极淡。
+
+**部署后自检（三条）**：
+
+```bash
+curl -s -o /dev/null -w '%{http_code}\n' https://radioworkshop.ccbreeze.cloud/          # 200，且 /styles.css 约 15.9KB（不是 388KB）
+ssh ... "grep -c cart-bar /var/www/radiolist/web/styles.css"                            # >0 才是商店样式
+ssh ... "grep -c app-container /var/www/radiolist/web/styles.css"                        # =0（出现说明又被 App 样式覆盖）
+```
+
+#### 版本清单一致性（2026-12-06 修正）
+
+`app-version.json` 有**三份**，必须同值，否则 App 更新提示误判：
+
+| 位置 | 谁读它 |
+|---|---|
+| 仓库 `www/app-version.json` | 打进 APK 的基线（`/app/` 部署源） |
+| 服务器 `app-web/app-version.json`（`/app/app-version.json`） | App 内 `settings.js` 的 `fetch('/app-version.json')` 相对路径解析到这里 |
+| 服务器 `web/app-version.json`（根 `/app-version.json`） | App 内 `fetch(getUpdateHost() + '/app-version.json')` —— **`getUpdateHost()` 返回域名本身、不带 `/app`，所以更新检查实际读的是根路径这一份** |
+
+判断"要不要更新 APK"的优先级（`www/settings.js`）：`apkCode` → `apkUrl` 的 `?v=` → `versionCode` 兜底。因此 `apkCode` 必须等于**实际放在 `web/` 的那个 APK 的 versionCode**。
+
+当前基线（2026-12-06）：**v29 / versionCode 27 / 0.18.8 / apkCode 27 / `?v=27`**。之前根路径那份残留 v31/apkCode 22，与实际分发的 apkCode 27 不符——会让已装 27 的用户被误判为"已最新"而错过更新，反之也可能弹假更新。已统一。
+
+改版本时三步一起改：`www/app-version.json` → 传到 `app-web/` 与 `web/` → 确认三处 md5 相同。
+
+**历史 APK 备份**：`web/radioworkshop-release.apk.bak*` 共 21 个（约 111MB），是历次出包的兜底副本，**按用户要求保留**，勿清理。它们与 `radioworkshop-release.apk` 同目录，因此也能被公网直接下载（`/radioworkshop-release.apk.bak.2026...`）；如需收敛体积或阻止裸下载，移到 `_archive/` 或加 nginx `location ~ \.bak` 拒绝规则。
 
 ## 3. 接入真实支付
 

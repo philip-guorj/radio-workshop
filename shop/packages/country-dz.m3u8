@@ -1,104 +1,104 @@
 #EXTM3U
 # PACK: Algeria电台包
-#EXTINF:0,Antinea Radio country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" tvg-logo="https://www.radio.net/images/broadcasts/06/f5/126428/1/c300.png" country="Algeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.antinearadio.com/",Antinea Radio
 https://listen.radioking.com/radio/6640/stream/347
-#EXTINF:0,صوت الغد استراليا country="Algeria" countrycode="DZ" language="arabesk" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" tvg-language="arabesk" country="Algeria" codec="MP3" bitrate="80" stream_type="mp3_direct" tags="rock" homepage="https://www.sawtelgad.com/",صوت الغد استراليا
 http://s4.voscast.com:7648/;stream.mp3
-#EXTINF:0,.صور من حياة الصحابة country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" stream_type="generic" tags="classical",.صور من حياة الصحابة
 https://qurango.net/radio/sahabah
-#EXTINF:0,.مختصر السيرة country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" stream_type="generic" tags="classical",.مختصر السيرة
 https://qurango.net/radio/almukhtasar_fi_alsiyra
-#EXTINF:0,Radio Zaman country="Algeria" countrycode="DZ" language="Arabic, French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic, French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2023-06/logo_zmen_fm.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/fr/zamanfm",Radio Zaman
 https://radiozamen.ice.infomaniak.ch/zamen.mp3
-#EXTINF:0,Algérie Chaîne 3 country="Algeria" countrycode="DZ" language="French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/ch-3.png?itok=SAUuH5FM" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="culture,music,news,society" homepage="https://my.radioalgerie.dz/fr/chaine3",Algérie Chaîne 3
 https://radiochaine3.ice.infomaniak.ch/chaine3.mp3
-#EXTINF:0,Algérie Chaine 1 country="Algeria" countrycode="DZ" language="Arabic, French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic, French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/logo-ch1-en-bleu.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/",Algérie Chaine 1
 https://radiochaine1.ice.infomaniak.ch/chaine1.mp3
-#EXTINF:0,Radio El Bahdja country="Algeria" countrycode="DZ" language="Arabic, French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic, French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/Logo-Bahdja.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/fr/bahdja",Radio El Bahdja
 https://radioelbahdja.ice.infomaniak.ch/elbahdja.mp3
-#EXTINF:0,France Maghreb 2 country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="international",France Maghreb 2
 https://francemaghreb2.ice.infomaniak.ch/francemaghreb2-high.mp3
-#EXTINF:0,Hits 1 Algérie country="Algeria" countrycode="DZ" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" tvg-language="french" country="Algeria" codec="MP3" bitrate="192" stream_type="generic" tags="pop,top 40" homepage="https://www.hits1radio.com/",Hits 1 Algérie
 https://radio12.pro-fhi.net/listen/whmnrlow/stream
-#EXTINF:0,Radio Tizi Ouzou country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://radioalgerie.dz/player/sites/default/files/logo90bleu_0.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="news" homepage="https://radioalgerie.dz/",Radio Tizi Ouzou
 https://radiotiziouzou.ice.infomaniak.ch/tiziouzou.mp3
-#EXTINF:0,109.0 FM Christmas Kids country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream.dar.fm/97821",109.0 FM Christmas Kids
 http://stream.dar.fm/97821
-#EXTINF:0,Beur FM country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" tags="international",Beur FM
 https://beurfm.ice.infomaniak.ch/beurfm-high.mp3
-#EXTINF:0,Radio Setif country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---019.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/setif",Radio Setif
 https://radiosetif.ice.infomaniak.ch/setif.mp3
-#EXTINF:0,Radio Tlemcen country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://radioalgerie.dz/player/sites/default/files/logo_2.ico" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://radioalgerie.dz/player/fr/live/13-tlemcen",Radio Tlemcen
 https://radiotlemcen.ice.infomaniak.ch/tlemcen.mp3
-#EXTINF:0,Radio Oran country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---031.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/oran",Radio Oran
 https://radiooran.ice.infomaniak.ch/oran.mp3
-#EXTINF:0,Radio Coran country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/coran.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="coran" homepage="https://my.radioalgerie.dz/fr/coran",Radio Coran
 https://radiocoran.ice.infomaniak.ch/coran.mp3
-#EXTINF:0,Radio Bejaïa country="Algeria" countrycode="DZ" language="Arabic, French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic, French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---006.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/bejaia",Radio Bejaïa
 https://radiobejaia.ice.infomaniak.ch/bejaia.mp3
-#EXTINF:0,Radio Algérie Internationale country="Algeria" countrycode="DZ" language="Arabic, English, French" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic, English, French" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/logo-rai-en-rouge.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/fr/rai",Radio Algérie Internationale
 https://radiointernationale.ice.infomaniak.ch/internationale.mp3
-#EXTINF:0,International  radio country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" bitrate="128" homepage="https://xat.com/Internacional_1",International  radio
 https://radio.jump.bg/proxy/mariana4/stream
-#EXTINF:0,Algérie Chaine 2 country="Algeria" countrycode="DZ" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/chaine2.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/ar/chaine2",Algérie Chaine 2
 https://radiochaine2.ice.infomaniak.ch/chaine2.mp3
-#EXTINF:0,Radio Culture country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/culture.png" country="Algeria" codec="AAC" stream_type="mp3_direct" homepage="https://my.radioalgerie.dz/fr/culture",Radio Culture
 https://radioculture.ice.infomaniak.ch/culture.mp3
-#EXTINF:0,Radio Adrar country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---001.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="news,local radio" homepage="https://my.radioalgerie.dz/fr/adrar",Radio Adrar
 https://radioadrar.ice.infomaniak.ch/adrar.mp3
-#EXTINF:0,Radio Constantine country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---025.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/constantine",Radio Constantine
 https://radioconstantine.ice.infomaniak.ch/constantine.mp3
-#EXTINF:0,Radio Bechar country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---008.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/bechar",Radio Bechar
 https://radiobechar.ice.infomaniak.ch/bechar.mp3
-#EXTINF:0,Radio Mostaganem country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---027.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/mostaganem",Radio Mostaganem
 https://radiomostaganem.ice.infomaniak.ch/mostaganem.mp3
-#EXTINF:0,Radio Tebessa country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/locales.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="news" homepage="https://my.radioalgerie.dz/fr/tebessa",Radio Tebessa
 https://radiotebessa-1.ice.infomaniak.ch/tebessa.mp3
-#EXTINF:0,Radio Blida country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---009.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="news" homepage="https://my.radioalgerie.dz/fr/blida",Radio Blida
 https://radioblida.ice.infomaniak.ch/blida.mp3
-#EXTINF:0,ygg country="Algeria" countrycode="DZ" language="gallo" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" tvg-language="gallo" country="Algeria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://online.svitle.org:6728/kids.128.mp3",ygg
 http://online.svitle.org:6728/kids.128.mp3
-#EXTINF:0,Radio Ouargla country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/2021-10/wilaya---030.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/ouargla",Radio Ouargla
 https://radioouargla.ice.infomaniak.ch/ouargla.mp3
-#EXTINF:0,Radio M'sila country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---028.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/msila",Radio M'sila
 https://radiomsila.ice.infomaniak.ch/msila.mp3
-#EXTINF:0,Radio Illizi country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---033.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/illizi",Radio Illizi
 https://radioillizi.ice.infomaniak.ch/illizi.mp3
-#EXTINF:0,Radio Biskra country="Algeria" countrycode="DZ" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---007.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/biskra",Radio Biskra
 https://radiobiskra.ice.infomaniak.ch/biskra.mp3
-#EXTINF:0,Radio Medea country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---026.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/medea",Radio Medea
 https://radiomedea.ice.infomaniak.ch/medea.mp3
-#EXTINF:0,Radio Saïda country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---020.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/saida",Radio Saïda
 https://radiosaida.ice.infomaniak.ch/saida.mp3
-#EXTINF:0,Radio Tamanrasset country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---011.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/tamanrasset",Radio Tamanrasset
 https://radiotamanrasset.ice.infomaniak.ch/tamanrasset.mp3
-#EXTINF:0,Radio Laghouat country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---003.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/laghouat",Radio Laghouat
 https://radiolaghouat.ice.infomaniak.ch/laghouat.mp3
-#EXTINF:0,Radio Batna country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---005.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/batna",Radio Batna
 https://radiobatna.ice.infomaniak.ch/batna.mp3
-#EXTINF:0,Radio Chlef country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---002.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/chlef",Radio Chlef
 https://radiochlef.ice.infomaniak.ch/chlef.mp3
-#EXTINF:0,Radio El Bayadh country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---032.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/elbayadh",Radio El Bayadh
 https://radioelbayedh.ice.infomaniak.ch/radioelbayedh.mp3
-#EXTINF:0,Radio Tiaret country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---014.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="news" homepage="https://my.radioalgerie.dz/fr/tiaret",Radio Tiaret
 https://radiotiaret.ice.infomaniak.ch/tiaret.mp3
-#EXTINF:0,Radio Sidi Bel Abbes country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---022.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/sba",Radio Sidi Bel Abbes
 https://radiosidibelabes.ice.infomaniak.ch/sidibelabes.mp3
-#EXTINF:0,Radio Djelfa country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---017.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/djelfa",Radio Djelfa
 https://radiodjelfa.ice.infomaniak.ch/djelfa.mp3
-#EXTINF:0,Radio Jijel country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---018.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/jijel",Radio Jijel
 https://radiojijel.ice.infomaniak.ch/jijel.mp3
-#EXTINF:0,Radio Oum Bouaghi country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---004.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/oeb",Radio Oum Bouaghi
 https://radiooumbouaghi.ice.infomaniak.ch/oumbouaghi.mp3
-#EXTINF:0,Radio Skikda country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---021.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/skikda",Radio Skikda
 https://radioskikda.ice.infomaniak.ch/skikda.mp3
-#EXTINF:0,Radio Bouira country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---010.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/bouira",Radio Bouira
 https://radiobouira.ice.infomaniak.ch/bouira.mp3
-#EXTINF:0,Radio Annaba country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---023.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://radioannaba.ice.infomaniak.ch/annaba.mp3",Radio Annaba
 https://radioannaba.ice.infomaniak.ch/annaba.mp3
-#EXTINF:0,Radio Guelma country="Algeria" countrycode="DZ" language="Arabic" codec="AAC"
+#EXTINF:-1 tvg-country="DZ" tvg-language="Arabic" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/wilaya---024.png" country="Algeria" codec="AAC" stream_type="mp3_direct" tags="local radio" homepage="https://my.radioalgerie.dz/fr/guelma",Radio Guelma
 https://radioguelma.ice.infomaniak.ch/guelma.mp3
-#EXTINF:0,Favor Radio (Algeria) country="Algeria" countrycode="DZ" codec="MP3"
+#EXTINF:-1 tvg-country="DZ" country="Algeria" codec="MP3" tags="arabic",Favor Radio (Algeria)
 https://a10.asurahosting.com:7660/algeria.mp3
-#EXTINF:0,Skyrock Alger country="Algeria" countrycode="DZ"
+#EXTINF:-1 tvg-country="DZ" tvg-logo="https://icecast.skyrock.net/favicon.ico" country="Algeria" tags="hip_hop",Skyrock Alger
 https://icecast.skyrock.net/s/alger_aac_128k?tvr_name=radioline&tvr_section1=64aac

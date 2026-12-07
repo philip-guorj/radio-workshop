@@ -1,384 +1,384 @@
 #EXTM3U
 # PACK: 波黑电台包
-#EXTINF:0,BIG radio 1 Banja Luka country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" country="Bosnia and Herzegovina" codec="AAC+" bitrate="36" stream_type="generic" tags="evergreen,pop,rock" homepage="https://bigportal.ba/",BIG radio 1 Banja Luka
 http://big1.bigportal.ba:8100/big1
-#EXTINF:0,Big2 country="Bosnia and Herzegovina" countrycode="BA" language="Serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="Serbian" country="Bosnia and Herzegovina" codec="AAC+" bitrate="36" stream_type="generic" tags="banja luka,republica srbska" homepage="http://bigportal.ba/",Big2
 http://big2.bigportal.ba:8100/big2
-#EXTINF:0,Radio MIX， BiH country="Bosnia and Herzegovina" countrycode="BA" language="Bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://radio.radiomix.ba/images/mix/logo.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="narodna - folk" homepage="https://radio.radiomix.ba/",Radio MIX, BiH
 https://stream.rsgmedia.ba/listen/radio_mix/radio.mp3
-#EXTINF:0,Moj Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="http://www.mojradio.ba/",Moj Radio
 https://webtvstream.bhtelecom.ba/moj_radio.m3u8
-#EXTINF:0,Patrisamato Radio country="Bosnia and Herzegovina" countrycode="BA" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english,russian" tvg-logo="https://patrisamato.com/cover.png" country="Bosnia and Herzegovina" codec="MP3" tags="80s synth,ambient,breakbeat,breaks,chillout,house,electronic,ethnic,hip-hop,instrumental,metal,punk,reggae,rock,techno,trip-hop" homepage="https://patrisamato.com/",Patrisamato Radio
 https://patrisamato.com/listen/live/radio.mp3
-#EXTINF:0,Radio M country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiom.ba/wp-content/uploads/2021/06/Radio-M-rotacija.gif" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" homepage="https://radiom.ba/",Radio M
 http://www.team-data.ba:8030/stream/
-#EXTINF:0,RADIO ZENIT country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="classical",RADIO ZENIT
 http://5.189.168.133:8020/1
-#EXTINF:0,Day Dee Eurodance Radio country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://daydeeeurodance.blogspot.com/",Day Dee Eurodance Radio
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance
-#EXTINF:0,BH Radio 1 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://bhrt.ba/favicon.ico" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://bhrt.ba/bhr1-uzivo/",BH Radio 1
 https://webtvstream.bhtelecom.ba/bh_radio1.m3u8
-#EXTINF:0,Kalman Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="bih,bosna,kalman,narodni,sarajevo" homepage="https://kalmanradio.ba/",Kalman Radio
 http://188.40.62.20:8004/stream
-#EXTINF:0,Alpha 93.1 FM Riscado country="Bosnia and Herzegovina" countrycode="BA" language="bonaire,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bonaire,spanish" country="Bosnia and Herzegovina" codec="MP3" bitrate="100" stream_type="generic" tags="dance,latin,pop,top 40" homepage="http://www.vozdibonaire.com/",Alpha 93.1 FM Riscado
 https://kadushi.westream.cloud/listen/alfafm/xstream
-#EXTINF:0,radio aranas fm country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="generic" tags="Various" homepage="https://www.atvbl.rs/radio",radio aranas fm
 http://www.appradio.app:8137/live
-#EXTINF:0,Radio Bobar country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="https://radiobobar.com/wp-content/uploads/2017/11/logo_new_radio1.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk,pop" homepage="https://radiobobar.com/",Radio Bobar
 https://stream.radios.rs:9082/stream
-#EXTINF:0,Narodni Radio - Sarajevo country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://narodni.ba/wp-content/uploads/2020/08/cropped-narodni-logo-512-180x180.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="bih,bosna,narodni,narodni radio,sarajevo" homepage="http://narodni.ba/",Narodni Radio - Sarajevo
 http://server1.tnt.ba:8010/
-#EXTINF:0,Radio Marija country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="http://www.radiomarija.ba/templates/t3_bs3_blank/favicon.ico" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic" homepage="http://www.radiomarija.ba/",Radio Marija
 http://dreamsiteradiocp.com:8034/
-#EXTINF:0,Radio M Cafe country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://radiom.ba/assets/storage/photos/shares/radio-m-caffe.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" homepage="https://radiom.ba/bs/radio-m-cafe",Radio M Cafe
 https://team-data.ba:9032/play?sid=1&t=1781439858301
-#EXTINF:0,Radio BN country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://rtvbn.com/storage/settings/res_1720552469_favicon.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="folk" homepage="http://www.rtvbn.com/",Radio BN
 http://stream.rtvbn.com:8522/;.mp3
-#EXTINF:0,Radio Srebrenik country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="256" stream_type="generic" tags="folk",Radio Srebrenik
 http://live.radiosrebrenik.ba:7600/
-#EXTINF:0,Radio Sehara country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiosehara.net/wp-content/uploads/2017/02/logo-2.png" country="Bosnia and Herzegovina" codec="AAC" bitrate="320" stream_type="icecast" tags="bosnia,folk,zabavna - narodna" homepage="https://radiosehara.net/",Radio Sehara
 https://cast.name.ba:8000/;
-#EXTINF:0,Radio Studio M country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.studiomteslic.net/images/logo_new.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" tags="folk,pop,regional,zabavna" homepage="https://www.studiomteslic.net/",Radio Studio M
 https://stream.leftor.com/proxy/studiom2/stream
-#EXTINF:0,Radio Bihać Folk country="Bosnia and Herzegovina" countrycode="BA" language="Bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="Bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiobihac.com/",Radio Bihać Folk
 http://5.9.13.39:8071/stream
-#EXTINF:0,Radio Sarajevo 90.2 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiosarajevo.ba/assets/img/logo.svg" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" tags="pop,rock" homepage="https://radiosarajevo.ba/",Radio Sarajevo 90.2
 https://443-1.autopo.st/45?type=http
-#EXTINF:0,Esoterica Radio S1 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="big room,club house,electro house,house" homepage="https://esoterica.live/",Esoterica Radio S1
 https://esoterica.servemp3.com:444/listen/bigroom_electrohouse/radio.mp3
-#EXTINF:0,Skala Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.skalaradio.net/wp-content/uploads/2016/02/logoskala.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk" homepage="https://www.skalaradio.net/",Skala Radio
 http://cast2.name.ba:9049/
-#EXTINF:0,Radio DAŠ country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.radiodas.net/",Radio DAŠ
 http://158.69.119.6:8095/;&type=mp3
-#EXTINF:0,Pop FM country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://popfm.ba/slike/popfm-logo.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.popfm.ba/",Pop FM
 http://188.40.62.20:8032/
-#EXTINF:0,RADIO MARIA BOSNIA country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,religion" homepage="https://www.radiomarija.ba/",RADIO MARIA BOSNIA
 http://dreamsiteradiocp.com:8034/stream
-#EXTINF:0,Radio Bihać country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.radiobihac.com/images/logo/logo.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiobihac.com/",Radio Bihać
 http://radiobihaclive.radioca.st:8249/stream
-#EXTINF:0,Radio Rujnica Zavidovici country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiorujnica.net/",Radio Rujnica Zavidovici
 https://r.name.ba:7115/stream
-#EXTINF:0,Radiopostaja Mir - Međugorje country="Bosnia and Herzegovina" countrycode="BA" language="croatian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="croatian" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="catholic,christian,religion" homepage="https://radio-medjugorje.com/",Radiopostaja Mir - Međugorje
 https://mirm.live/mir.mp3
-#EXTINF:0,Radio Grude country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="misc",Radio Grude
 http://radio.pa-hosting.de:1040/
-#EXTINF:0,Narodni Radio Zenica country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://narodni.ba/",Narodni Radio Zenica
 http://server1.tnt.ba:9010/
-#EXTINF:0,Krajiški Radio Dubica country="Bosnia and Herzegovina" countrycode="BA" language="Serbian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="Serbian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.krajiski-radio-dubica.com/",Krajiški Radio Dubica
 https://stream1.srvnetplus.com:18039/
-#EXTINF:0,Radio Busovača country="Bosnia and Herzegovina" countrycode="BA" language="bosnian,croatian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian,croatian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="news,music,public radio,talk" homepage="https://radio-busovaca.eu/",Radio Busovača
 https://ec2s.crolive.com.hr:1510/stream
-#EXTINF:0,Radio Slon country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" stream_type="mp3_direct" homepage="https://www.rtvslon.ba/",Radio Slon
 http://31.47.0.130:88/broadwavehigh.mp3
-#EXTINF:0,Radio Trebinje country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiotrebinje.com/assets/rt/images/logo.jpg" country="Bosnia and Herzegovina" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://radiotrebinje.com/?lang=lat",Radio Trebinje
 https://radio.dukahosting.com:7002/
-#EXTINF:0,Radio Slobodna Evropa country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.slobodnaevropa.org/Content/responsive/RFE/sh-SH/img/logo.svg" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" homepage="https://www.slobodnaevropa.org/",Radio Slobodna Evropa
 https://n11.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABihgJBEQA_ptijcBtD6_jYw
-#EXTINF:0,Pakao Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://www.pakaoradio.net/img/bigthumb.jpg" country="Bosnia and Herzegovina" codec="MP3" bitrate="160" stream_type="generic" tags="rock" homepage="https://www.pakaoradio.net/",Pakao Radio
 https://securestream.pakaoradio.net/live
-#EXTINF:0,A Radio Banja Luka country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="https://radiouzivo.online/files/images/radio-uzivo/A-Radio-Banja-Luka.png" country="Bosnia and Herzegovina" codec="AAC" bitrate="96" tags="jazz,pop,easy listening,urban" homepage="https://atvbl.rs/",A Radio Banja Luka
 https://aradiostream.atvbl.com/live
-#EXTINF:0,Radio Cazin country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://crt.ba/wp-content/uploads/2021/11/crtLogo.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://crt.ba/",Radio Cazin
 http://195.222.33.217:8095/
-#EXTINF:0,Radio Glas Drine country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://rtvglasdrine.com/wp-content/uploads/2021/03/favicon-16x16-1.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk,zabavna" homepage="https://rtvglasdrine.com/",Radio Glas Drine
 https://cast2.name.ba/proxy/glasdrine/stream
-#EXTINF:0,Kakanj， Radio Kakanj country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://cdn-profiles.tunein.com/s9967/images/logog.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="generic" tags="folk,news,pop,talk" homepage="https://radiokakanj.co.ba/",Kakanj, Radio Kakanj
 http://cast2.name.ba:8067/
-#EXTINF:0,Radio Feral Kalesija country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.radio-feral.ba/wp-content/uploads/2022/10/FERAL-LOGO-STRANICA-WEB-1.jpg" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://www.radio-feral.ba/",Radio Feral Kalesija
 https://webtvstream.bhtelecom.ba/radio_feral_kalesija.m3u8
-#EXTINF:0,Radio Džungla Doboj 2 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://dzungla.net/radio-live/wp-content/uploads/2019/11/dzungla-radio-wh-m.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://dzungla.net/",Radio Džungla Doboj 2
 http://cast2.name.ba:9054/
-#EXTINF:0,Velkaton country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="http://www.velkaton.ba/",Velkaton
 http://188.40.62.20:8044/;stream.mp3?_=1
-#EXTINF:0,RADIO KISS KISELJAK country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="140" stream_type="generic" tags="classical",RADIO KISS KISELJAK
 http://stream.kissfm.ba:8010/live
-#EXTINF:0,Radio Studio D country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="http://www.exyuradio.net/pub/catalog/149-radio-studio-d-uzivo.jpg" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk,zabavna - narodna" homepage="http://www.studiod.ba/",Radio Studio D
 http://studiod.omerovic.info:8018/;
-#EXTINF:0,Radio Čaršija country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk" homepage="http://ba.radiocarsija.ca/",Radio Čaršija
 http://cast2.name.ba:8081/
-#EXTINF:0,BIG 3 country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="http://www.bigradiobl.com/favicon.png" country="Bosnia and Herzegovina" codec="AAC+" bitrate="36" stream_type="generic" tags="banja luka,big 3,big radio" homepage="http://www.bigradiobl.com/",BIG 3
 http://big3.bigportal.ba:8100/big3?1548653014620
-#EXTINF:0,Radio USK country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://www.rtvusk.ba/",Radio USK
 https://webtvstream.bhtelecom.ba/radio_usk.m3u8
-#EXTINF:0,Radio Daš Extra country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" homepage="https://dasextra.ba/",Radio Daš Extra
 http://cast2.name.ba:8085/stream
-#EXTINF:0,Radio Merak country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="http://konjicanka.com/",Radio Merak
 http://176.9.113.180:8084/stream
-#EXTINF:0,Radio Olovo country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radio.olovo.ba/storage/2020/04/logo_radio_olovo@2x.png" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://radio.olovo.ba/",Radio Olovo
 http://sonicpanel.vmakerhost.com:8038/stream
-#EXTINF:0,Radio Goražde country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://rtvbpk.ba/wp-content/uploads/2017/12/radio-gz.jpg" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://rtvbpk.ba/",Radio Goražde
 https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8
-#EXTINF:0,Radio Magic country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.magic.ba/",Radio Magic
 http://stream.iradio.pro:8034/radiomagic
-#EXTINF:0,Radio Valentino ORV Life country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="128" homepage="https://valentinobh.com/",Radio Valentino ORV Life
 https://otv.ovh/live_radio/orv/icecast.audio
-#EXTINF:0,Radio Bosanska Krupa country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiobk.ba/wp-content/uploads/2024/11/Radio1-300x112.png" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://radiobk.ba/",Radio Bosanska Krupa
 https://webtvstream.bhtelecom.ba/radio_bosanska_krupa.m3u8
-#EXTINF:0,Radio USK 2 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rtvusk.ba/",Radio USK 2
 https://radiousk2.radioca.st/;
-#EXTINF:0,Radio Ključ country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="56" stream_type="generic" homepage="https://www.media-kljuc.ba/",Radio Ključ
 http://195.222.33.217:8093/;
-#EXTINF:0,Esoterica Radio S4 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,progressive psytrance,rock,psychedelic rock,psytrance" homepage="https://esoterica.live/",Esoterica Radio S4
 https://esoterica.servemp3.com:444/listen/psytrance_progressivepsytrance/radio.mp3
-#EXTINF:0,Esoterica Radio S5 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="darksynth,electronic,electronic rock,rock,synthwave" homepage="https://esoterica.live/",Esoterica Radio S5
 https://esoterica.servemp3.com:444/listen/synthwave_electronicrock/radio.mp3
-#EXTINF:0,Radio Visoko country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.visoko-rtv.ba/wp-content/uploads/2019/07/visocka_icon.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,local radio" homepage="http://radio.visoko-rtv.ba/",Radio Visoko
 http://188.40.62.20:8080/
-#EXTINF:0,Kontakt Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://mojkontakt.com/wp-content/uploads/2022/11/Mediamodifier-Design-2.svg" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" homepage="https://mojkontakt.com/",Kontakt Radio
 http://mojstream.eu:8114/kontaktradio
-#EXTINF:0,Radio Bet country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk,izvorna" homepage="https://radiobet.eu/",Radio Bet
 https://cast1.asurahosting.com/proxy/betradio/stream
-#EXTINF:0,Nes Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="news,music" homepage="http://www.nesradio.com/",Nes Radio
 http://188.40.62.20:8070/;
-#EXTINF:0,Radio Posušje country="Bosnia and Herzegovina" countrycode="BA" language="croatian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="croatian" country="Bosnia and Herzegovina" codec="AAC+" bitrate="128" stream_type="generic" tags="croatian,domaca,glazba,herceg-bosna,hercegovina,hrvatska,posusje" homepage="http://www.radioposusje.ba/",Radio Posušje
 http://136.243.144.93:9994/
-#EXTINF:0,Radio Bihać Caffe country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiobihac.com/",Radio Bihać Caffe
 http://5.9.13.39:8075/stream
-#EXTINF:0,Radio Avlija country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioavlija.com/",Radio Avlija
 http://51.255.127.128:8900/;
-#EXTINF:0,Radio HIT FM country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://hitfm.ba/wp-content/uploads/2022/08/Logo-hitfmradio.png" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://hitfm.ba/",Radio HIT FM
 https://webtvstream.bhtelecom.ba/radio_hit_fm.m3u8
-#EXTINF:0,Radio Gračanica country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://radiogracanica.ba/",Radio Gračanica
 https://webtvstream.bhtelecom.ba/radio_gracanica.m3u8
-#EXTINF:0,Narodni Radio Tuzla country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://narodni.ba/",Narodni Radio Tuzla
 http://server1.tnt.ba:9080/
-#EXTINF:0,Radio Zenit - caffe country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.zenit.ba/",Radio Zenit - caffe
 http://5.189.168.133:8020/stream/2/;
-#EXTINF:0,Radio Posavina Zagreb country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://radioposavina.com/",Radio Posavina Zagreb
 http://cmr-hosting.com:8500/;stream.mp3
-#EXTINF:0,Koprivljanski radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.koprivljanskiradio.com/images/13654287_1017881974927424_7392547567572622816_n.jpg" country="Bosnia and Herzegovina" codec="AAC+" bitrate="112" stream_type="generic" homepage="https://www.koprivljanskiradio.com/",Koprivljanski radio
 http://cast2.name.ba:8101/
-#EXTINF:0,Radio Veseli Bosanac country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://veselibosanac.com/",Radio Veseli Bosanac
 http://opportunity.shoutca.st:8038/
-#EXTINF:0,Radio Bosanski Petrovac country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://bosanskipetrovac.gov.ba/",Radio Bosanski Petrovac
 https://webtvstream.bhtelecom.ba/radio_bosanski_petrovac.m3u8
-#EXTINF:0,Islamski Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.islamski-radio.com/index.php/sr/",Islamski Radio
 http://eu3.fastcast4u.com:5762/stream
-#EXTINF:0,Federalni Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="http://www.rtvfbih.ba/",Federalni Radio
 https://webtvstream.bhtelecom.ba/radio_fbih.m3u8
-#EXTINF:0,Radio Valentino country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://valentinobh.com/",Radio Valentino
 https://webtvstream.bhtelecom.ba/radio_valentino.m3u8
-#EXTINF:0,RADIO VITEZ country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical" homepage="https://www.radiovitez.ba/",RADIO VITEZ
 https://radio.iti.hr/listen/radio_vitez/radio.mp3
-#EXTINF:0,RSG Sarajevo country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://radio.rsg.ba/static/assets/rsg-logo.svg" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://radio.rsg.ba/",RSG Sarajevo
 https://stream.rsgmedia.ba/listen/radio_stari_grad/radio.mp3
-#EXTINF:0,Esoterica Radio S3 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="bass house,dark electro,dark techno,electronic,house" homepage="https://esoterica.live/",Esoterica Radio S3
 https://esoterica.servemp3.com:444/listen/darkclubbing_darkelectro/radio.mp3
-#EXTINF:0,Esoterica Radio S2 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="bass house,cyberpunk,dark electro,house" homepage="https://esoterica.live/",Esoterica Radio S2
 https://esoterica.servemp3.com:444/listen/darkbasshouse_cyberpunk_hybridtrap/radio.mp3
-#EXTINF:0,Radio Breza country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.phonostar.de/images/auto_created/Radio_Breza2124x124.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="bosna" homepage="https://www.radiobreza.com.ba/",Radio Breza
 https://sonicpanel.vmakerhost.com/8192/stream
-#EXTINF:0,Radio Miljacka country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiomiljacka.ba/static/images/visuals/logo-miljacka.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="narodna,zabavna" homepage="https://radiomiljacka.ba/",Radio Miljacka
 https://stream1.custom.ba/listen/radio_miljacka/radio.mp3
-#EXTINF:0,Kalesijski Ba country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://kalesijski.ba/wp-content/uploads/2024/09/cropped-images-180x180.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://kalesijski.ba/",Kalesijski Ba
 http://5.9.95.57:8102/stream
-#EXTINF:0,Balkan Hip-Hop Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian,croatian,macedonian,montenegrin,serbian,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian,croatian,macedonian,montenegrin,serbian,slovenian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="balkan,banja luka,bosnia,cool,ex-yu,hip-hop" homepage="https://balkanhiphopradio.com/",Balkan Hip-Hop Radio
 http://centova.dukahosting.com:2022/stream
-#EXTINF:0,Radio Bir country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="religion,talk" homepage="http://www.bir.ba/",Radio Bir
 http://188.40.62.20:8090/
-#EXTINF:0,Radio Sana country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://sanartv.ba/wp-content/uploads/2017/03/Logo_Kapica.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://sanartv.ba/",Radio Sana
 http://quasar.shoutca.st:8174/stream
-#EXTINF:0,RadioMajevica.com country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.radiomajevica.com/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="generic" tags="izvorna,folk,zabavna" homepage="https://www.radiomajevica.com/",RadioMajevica.com
 https://live.radiomajevica.com:7520/live
-#EXTINF:0,Radio M plus country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://radiom.ba/assets/storage/photos/shares/radio-m-plus.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" tags="folk,zabavna" homepage="https://radiom.ba/bs/radio-m-plus",Radio M plus
 https://team-data.ba:10000/stream
-#EXTINF:0,Radio Laktasi country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" homepage="https://laktasiturizam.org/",Radio Laktasi
 https://radio.laktasiturizam.org/live
-#EXTINF:0,Kupreški Radio country="Bosnia and Herzegovina" countrycode="BA" language="Bosnian, Croatian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="Bosnian, Croatian" tvg-logo="https://www.kupreskiradio.com/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="nebeski radio" homepage="https://www.kupreskiradio.com/",Kupreški Radio
 http://178.209.2.100:10000/live.mp3
-#EXTINF:0,Radio Brcko District country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="icecast" tags="news,music" homepage="http://www.radio-brcko.co.ba/",Radio Brcko District
 http://91.191.0.45:8000/
-#EXTINF:0,RVK country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.radiovkladusa.ba/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radiovkladusa.ba/",RVK
 http://rvk2021.radioca.st:8206/stream
-#EXTINF:0,HIT Radio Brčko country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="folk,pop" homepage="http://www.rtvhit.com/",HIT Radio Brčko
 http://51.254.61.148:8152/;autostart=1
-#EXTINF:0,﻿﻿Radio Osvit country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="bosnia,serbian music" homepage="https://www.radioosvit.com/",﻿﻿Radio Osvit
 https://radio.dukahosting.com/8020/stream
-#EXTINF:0,Radio Usora country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" homepage="https://www.radio-usora-dijaspora.com/",Radio Usora
 https://webtvstream.bhtelecom.ba/radio_usora.m3u8
-#EXTINF:0,Radio ASK Ilidža country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="http://www.ask.ba/",Radio ASK Ilidža
 https://webtvstream.bhtelecom.ba/radio_ask.m3u8
-#EXTINF:0,Radio Magic Milići country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" country="Bosnia and Herzegovina" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="folk" homepage="https://www.magic.ba/",Radio Magic Milići
 http://stream.iradio.pro:8034/;*.mp3
-#EXTINF:0,Radio Tešanj 92.2MHz country="Bosnia and Herzegovina" countrycode="BA" language="Bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="Bosnian" tvg-logo="https://www.radiotesanj.ba/assets/site/assets/images/logo-white-mobile.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiotesanj.ba/",Radio Tešanj 92.2MHz
 http://radio.daj.ba:8082/stream
-#EXTINF:0,RadioAktivan country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioaktivan.ba/",RadioAktivan
 https://stream-152.zeno.fm/4qe0awx37wquv?zs=LaZXevHRRP2c8j2V0O-NOA
-#EXTINF:0,Radio Bugojno country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://rtvbugojno.ba/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://rtvbugojno.ba/",Radio Bugojno
 https://s3.free-shoutcast.com/stream/18156
-#EXTINF:0,Yes Radio country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" tags="exyu,exyu pop,exyu rock,pop,rock,sarajevo" homepage="http://77.78.198.84:8000/",Yes Radio
 http://77.78.198.84:8000/
-#EXTINF:0,Radio Konjic country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://radiokonjic.ba/",Radio Konjic
 https://webtvstream.bhtelecom.ba/radio_konjic.m3u8
-#EXTINF:0,Radio - Livno country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiolivno.ba/",Radio - Livno
 http://cast2.name.ba:8127/stream/
-#EXTINF:0,Radio Mango country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://radiomango.eu/wp-content/uploads/2020/11/cropped-MANGO-PROZIRNA.png" country="Bosnia and Herzegovina" codec="AAC+" bitrate="112" homepage="https://radiomango.eu/",Radio Mango
 http://158.69.119.6:8780/stream
-#EXTINF:0,ROBOT HIT RADIO country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="http://robothitradio.com/pause.png" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" homepage="http://robothitradio.com/",ROBOT HIT RADIO
 https://slusaj.off.ba/radio/8000/robot
-#EXTINF:0,Radio Bosanski Brod country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.brodradio.com/bb/",Radio Bosanski Brod
 https://zpilipov-geckohost.radioca.st/stream
-#EXTINF:0,Radio Kalesijski Ba country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://kalesijski.ba/radio" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://kalesijski.ba/",Radio Kalesijski Ba
 https://stream1.srvnetplus.com:18102/
-#EXTINF:0,Radio 7 Tuzla country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://rtv7.ba/favicon.ico" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://rtv7.ba/",Radio 7 Tuzla
 https://webtvstream.bhtelecom.ba/radio_7_tuzla.m3u8
-#EXTINF:0,Radio Vogošća country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://www.rtvvogosca.ba/logo6.png" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://www.rtvvogosca.ba/",Radio Vogošća
 https://webtvstream.bhtelecom.ba/radio_vogosca.m3u8
-#EXTINF:0,Radio RTRS country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://lat.rtrs.tv/_bmp/logo-127x37.png" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://lat.rtrs.tv/",Radio RTRS
 https://webtvstream.bhtelecom.ba/radio_rtrs.m3u8
-#EXTINF:0,Radio TK country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" homepage="https://rtvtk.ba/",Radio TK
 https://webtvstream.bhtelecom.ba/radio_tk.m3u8
-#EXTINF:0,Radio Novi Grad country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="folk,pop,rock" homepage="https://.radionovigrad.com/",Radio Novi Grad
 http://s2.myradiostream.com:5584/
-#EXTINF:0,Big Radio 4 Domaćica country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="https://bigportal.ba/wp-content/uploads/2023/09/cropped-big-1-180x180.png" country="Bosnia and Herzegovina" codec="AAC+" bitrate="36" stream_type="generic" homepage="http://bigportal.ba/",Big Radio 4 Domaćica
 http://domacica.bigportal.ba:8100/domacica
-#EXTINF:0,Radio USK 1 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="24" stream_type="generic" homepage="https://www.rtvusk.ba/",Radio USK 1
 https://radiousk.radioca.st/stream/
-#EXTINF:0,RITMO country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://images.zeno.fm/On2A_vHsWNu0RkScyur72jYEgxE9IgVkfpbTYtXJ7VY/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHcxdDNZZ2drTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHd6cFdKMWdzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTc0ODU4MjkwNDAwMA.webp" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic",RITMO
 https://stream-179.zeno.fm/3xufu087fc9uv
-#EXTINF:0,Antena Radio， Jelah Tešanj country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.antena-radio.ba/",Antena Radio, Jelah Tešanj
 https://radio.tnt.ba/radio/8020/live?1616060583
-#EXTINF:0,Radio Džungla Doboj 3 country="Bosnia and Herzegovina" countrycode="BA" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="bosnian" tvg-logo="https://dzungla.net/radio-live/wp-content/uploads/2019/11/dzungla-radio-wh-m.png" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://dzungla.net/",Radio Džungla Doboj 3
 http://cast2.name.ba:8006/
-#EXTINF:0,BIG Radio 2 Banja Luka country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/26412.v4.png" country="Bosnia and Herzegovina" codec="AAC+" bitrate="36" homepage="https://bigportal.ba/",BIG Radio 2 Banja Luka
 https://big2.bigportal.ba:8080/big2
-#EXTINF:0,Mindalia Radio Voz country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="espiritualidad salud conocimiento" homepage="https://www.atvbl.rs/radio",Mindalia Radio Voz
 http://online.vibacomunicacion.com:8010/live
-#EXTINF:0,Soca Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="soca" homepage="https://www.atvbl.rs/radio",Soca Radio
 http://ec1.yesstreaming.net:3260/stream
-#EXTINF:0,Golgotha Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="https://www.atvbl.rs/radio",Golgotha Radio
 http://cheetah.streemlion.com:1280/stream
-#EXTINF:0,Radio Avallon country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="Various" homepage="https://www.atvbl.rs/radio",Radio Avallon
 http://hosting.radiomedia.fr:2700/stream
-#EXTINF:0,STELLA RADIO country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="electronic" homepage="https://www.radiostellaweb.it/",STELLA RADIO
 http://hosting.radiomedia.fr:1510/stream
-#EXTINF:0,Nice Tunes Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="256" stream_type="generic" tags="Blues Disco Funk Pop Reggae   Psychedelic Folk Progressive Rock" homepage="http://www.nesradio.com",Nice Tunes Radio
 http://eu10.fastcast4u.com:5120/stream
-#EXTINF:0,Today's Office Mix Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="icecast" tags="adult contemporary" homepage="http://www.radiomix.ba",Today's Office Mix Radio
 http://das-edge35-sa25-dal03.cdnstream.com:80/1697_192?fromyp=true
-#EXTINF:0,La radio du Lotus country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="various" homepage="https://www.atvbl.rs/radio",La radio du Lotus
 http://ecmanager2.pro-fhi.net:2460/stream
-#EXTINF:0,Radio Apodimos Stream country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="greek" homepage="https://www.atvbl.rs/radio",Radio Apodimos Stream
 http://cast.streams.ovh:12344/autodj
-#EXTINF:0,web radio aan zee country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="varios" homepage="https://www.atvbl.rs/radio",web radio aan zee
 http://cast1.torontocast.com:2000/stream
-#EXTINF:0,Tapatia Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="https://www.atvbl.rs/radio",Tapatia Radio
 http://radio.amgroupmkt.com:1580/stream
-#EXTINF:0,RADIO ARMERIA country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="regional mexicano" homepage="https://www.atvbl.rs/radio",RADIO ARMERIA
 http://c19.radioboss.fm:8114/autodj
-#EXTINF:0,PLAINES RADIO country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="Chanson franÃ§aise  radio locale funk disco variÃ©tÃ©s francaise internationale reggae pop 60s 50s 70s 80s 90s" homepage="http://www.nesradio.com",PLAINES RADIO
 http://ecmanager4.pro-fhi.net:3510/stream
-#EXTINF:0,L'unica Radio di Crotone e Provincia country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="256" stream_type="generic" tags="pop" homepage="https://www.atvbl.rs/radio",L'unica Radio di Crotone e Provincia
 http://stream.ets-sistemi.it:8032/radiomovida
-#EXTINF:0,Pure Ibiza Radio - Encoder country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="various" homepage="http://www.radioibiza.it",Pure Ibiza Radio - Encoder
 http://control.streaming-pro.com:8028/stream.mp3
-#EXTINF:0,CAYA Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" tags="Rock Alternative 90s Decades Indie Punk Ska Metal Hard Rock Classic Rock" homepage="https://www.atvbl.rs/radio",CAYA Radio
 https://www.tuneintoradio1.com:8020/radio.mp3
-#EXTINF:0,Reggea Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="reggea" homepage="https://www.atvbl.rs/radio",Reggea Radio
 http://mnlvmradio1.pro-fhi.net:2430/stream
-#EXTINF:0,kizomba Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="https://www.atvbl.rs/radio",kizomba Radio
 http://mnlvmradio1.pro-fhi.net:3770/stream
-#EXTINF:0,Ashohra Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="unspecified" homepage="https://www.atvbl.rs/radio",Ashohra Radio
 http://cp9.serverse.com:7003/autodj
-#EXTINF:0,Voice of Yeshua Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://www.yeshuaradio.org",Voice of Yeshua Radio
 http://quincy.torontocast.com:2460/stream
-#EXTINF:0,Pegada Radio Gospel country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="gospel" homepage="https://www.atvbl.rs/radio",Pegada Radio Gospel
 http://stm1.xcast.com.br:9090/stream
-#EXTINF:0,Radio Altitude country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="ganaraliste" homepage="https://www.atvbl.rs/radio",Radio Altitude
 http://ecmanager2.pro-fhi.net:1380/stream
-#EXTINF:0,Carla Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.atvbl.rs/radio",Carla Radio
 http://puma.streemlion.com:5010/stream
-#EXTINF:0,RADIO ADN country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.atvbl.rs/radio",RADIO ADN
 http://hosting.radiomedia.fr:1040/stream
-#EXTINF:0,La Radio de la Diaspora country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC" bitrate="128" stream_type="generic" tags="african" homepage="https://www.atvbl.rs/radio",La Radio de la Diaspora
 http://global2.citrus3.com:8282/senaliounemedia
-#EXTINF:0,Antenna 1 La Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="icecast" tags="pop rock hit jazz italiane" homepage="https://www.atvbl.rs/radio",Antenna 1 La Radio
 http://icecast.top-ix.org:80/antennauno
-#EXTINF:0,Rock Mix Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="icecast" tags="rock alternative metal" homepage="http://www.radiomix.ba",Rock Mix Radio
 http://stream.rocksradio.net:8000/stream
-#EXTINF:0,FREQUENCE 3 - La radio locale du Loir-et-Cher - 89.9 FM country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="Top 40 Dance Pop Rock Locale Loir-et-Cher VENDOME" homepage="https://www.atvbl.rs/radio",FREQUENCE 3 - La radio locale du Loir-et-Cher - 89.9 FM
 http://hivane01.net-radio.fr:80/frequence3-fm41.mp3
-#EXTINF:0,Guagrahuma Radio country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC" bitrate="64" stream_type="generic" tags="music" homepage="https://www.atvbl.rs/radio",Guagrahuma Radio
 http://sv2.globalhostlive.com:7210/autodj
-#EXTINF:0,Radio Acam country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="Other" homepage="https://www.atvbl.rs/radio",Radio Acam
 http://everest.servercast.com.br:1350/stream
-#EXTINF:0,Radio Azzura country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.atvbl.rs/radio",Radio Azzura
 http://ice09.fluidstream.net:80/fluid0906.mp3
-#EXTINF:0,Fiesta Mix Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="latin" homepage="http://www.radiomix.ba",Fiesta Mix Radio
 http://c15.radioboss.fm:8566/autodj
-#EXTINF:0,Radio Arabella country="Bosnia and Herzegovina" countrycode="BA" codec="OGG"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="OGG" bitrate="128" stream_type="generic" tags="bcn" homepage="https://www.atvbl.rs/radio",Radio Arabella
 http://cdn05.radio.cloud:8042/bcn-client31
-#EXTINF:0,NIUS Das Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radioas.ro/",NIUS Das Radio
 http://server17.streamserver24.com:44212/mp3-256
-#EXTINF:0,Radio Energy Balkans country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="http://stream.ghost.rs.ba/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" tags="top_40",Radio Energy Balkans
 http://stream.ghost.rs.ba/radio/8000/radio.mp3
-#EXTINF:0,Radio Arabella Classic Rock country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="rock" homepage="http://www.radio-arabella.de",Radio Arabella Classic Rock
 http://live.stream.radioarabella.de/radioarabella-classicrock/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Europa Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.atvbl.rs/radio",Europa Radio
 http://frontend.streamonkey.net/fho-europaradio/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radio Amharic Ethiopia country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="islamic" homepage="https://www.atvbl.rs/radio",Radio Amharic Ethiopia
 http://islamicbulletin.site:8032/stream
-#EXTINF:0,FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="touraine chateau-renault" homepage="https://www.atvbl.rs/radio",FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM
 http://hivane01.net-radio.fr:80/frequence3-fm37.mp3
-#EXTINF:0,Radio ABF - The DJs' Frequency (128kbps) country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="house techno electronic" homepage="https://www.atvbl.rs/radio",Radio ABF - The DJs' Frequency (128kbps)
 http://stream.radioabf.com:8000/abf-sd.mp3
-#EXTINF:0,[BACKUP] FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="Top 40 Dance Pop Rock Locale Touraine CHATEAU-RENAULT" homepage="https://www.atvbl.rs/radio",[BACKUP] FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM
 http://hivane01.net-radio.fr:80/z_frequence3-fm37.mp3
-#EXTINF:0,Radio Aandhikhola country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="genre2" homepage="https://www.atvbl.rs/radio",Radio Aandhikhola
 http://live.itech.host:8858/live
-#EXTINF:0,Radio Arabella Austro Pop country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Bosnia and Herzegovina" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.atvbl.rs/radio",Radio Arabella Austro Pop
 http://live.stream.radioarabella.de/radioarabella-austropop/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Radio Arabella Live Classics country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Bosnia and Herzegovina" codec="AAC" stream_type="generic" tags="classics" homepage="https://www.atvbl.rs/radio",Radio Arabella Live Classics
 http://live.stream.radioarabella.de/radioarabella-liveclassics/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Canela Radio - 106.5 FM country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="generic" tags="cotopaxi" homepage="https://www.atvbl.rs/radio",Canela Radio - 106.5 FM
 http://canelaradio.makrodigital.com:9260/stream
-#EXTINF:0,Offshore Music Radio AAC country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="generic" tags="oldies 60s 70s 80s decades" homepage="https://www.atvbl.rs/radio",Offshore Music Radio AAC
 http://bitsmitter.com:9000/omr
-#EXTINF:0,G-Radio AAC+ - 64kbps country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="christian" homepage="https://www.atvbl.rs/radio",G-Radio AAC+ - 64kbps
 http://88.212.34.18:8000/aacphighband.aac
-#EXTINF:0,AIDA Radio. Meer Gefühl. country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.atvbl.rs/radio",AIDA Radio. Meer Gefühl.
 http://frontend.streamonkey.net/aidaradio-meergefuehl/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radio Arabella Latino country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="latin" homepage="https://www.atvbl.rs/radio",Radio Arabella Latino
 http://live.stream.radioarabella.de/radioarabella-latino/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,La Guarida Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="makrodigital" homepage="https://www.atvbl.rs/radio",La Guarida Radio
 http://streamingecuador.com:7060/stream
-#EXTINF:0,Urantia Radio Stream country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.atvbl.rs/radio",Urantia Radio Stream
 http://s7.voscast.com:8090/stream
-#EXTINF:0,Fogonera Radio country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://www.atvbl.rs/radio",Fogonera Radio
 http://playradio.mx:5040/stream
-#EXTINF:0,Rap Africa Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="32" stream_type="generic" tags="various" homepage="https://www.atvbl.rs/radio",Rap Africa Radio
 http://mnlvmradio1.pro-fhi.net:3910/stream
-#EXTINF:0,la gruperrona radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.atvbl.rs/radio",la gruperrona radio
 http://hello.citrus3.com:9114/stream
-#EXTINF:0,Juba Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.atvbl.rs/radio",Juba Radio
 http://s10.citrus3.com:8030/stream
-#EXTINF:0,Iglesia Armonía Radio country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://www.atvbl.rs/radio",Iglesia Armonía Radio
 http://v4.tustreaming.cl:18146/stream
-#EXTINF:0,RADIO ALVORADA 94.5 MHZ country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC" bitrate="64" stream_type="generic" tags="mais perto de voce" homepage="https://www.atvbl.rs/radio",RADIO ALVORADA 94.5 MHZ
 http://stm10.virtualcast.com.br:8342/alvoradasantacecilia
-#EXTINF:0,Avaria Radio country="Bosnia and Herzegovina" countrycode="BA" codec="OGG"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="OGG" bitrate="64" stream_type="icecast" tags="avarian music" homepage="https://www.atvbl.rs/radio",Avaria Radio
 http://www.mindtingle.net:8000/avariaradio.ogg
-#EXTINF:0,Fiesta Mania Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.atvbl.rs/radio",Fiesta Mania Radio
 http://frontend.streamonkey.net/fhn-fiestamaniaradio/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Gospel iDEA Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="generic" tags="gospel" homepage="https://www.atvbl.rs/radio",Gospel iDEA Radio
 http://start.miradio.in:7471/stream
-#EXTINF:0,RADIO MARIA BOSNIA - 64 kbit/s country="Bosnia and Herzegovina" countrycode="BA"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" tags="talk",RADIO MARIA BOSNIA - 64 kbit/s
 http://dreamsiteradiocp.com:8034/stream/1/
-#EXTINF:0,Ibiza Global Radio AAC country="Bosnia and Herzegovina" countrycode="BA" codec="AAC+"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="https://www.atvbl.rs/radio",Ibiza Global Radio AAC
 http://cdn-peer032.streaming-pro.com:8026/ibizaglobalradio.aac
-#EXTINF:0,FREQUENCE 3 - La radio locale du Loir-et-Cher - 89.9 FM - en FLAC ! country="Bosnia and Herzegovina" countrycode="BA" codec="OGG"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="OGG" bitrate="1" stream_type="icecast" tags="Top 40 Dance Pop Rock Locale Loir-et-Cher VENDOME" homepage="https://www.atvbl.rs/radio",FREQUENCE 3 - La radio locale du Loir-et-Cher - 89.9 FM - en FLAC !
 http://hivane01.net-radio.fr:80/frequence3-fm41.flac
-#EXTINF:0,FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM - en FLAC ! country="Bosnia and Herzegovina" countrycode="BA" codec="OGG"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="OGG" bitrate="1" stream_type="icecast" tags="Top 40 Dance Pop Rock Locale Touraine CHATEAU-RENAULT" homepage="https://www.atvbl.rs/radio",FREQUENCE 3 - La radio locale de la Touraine - 99.0 FM - en FLAC !
 http://debi2026.net-radio.fr:80/frequence3-fm37.flac
-#EXTINF:0,HIT FM Radio Sarajevo country="Bosnia and Herzegovina" countrycode="BA"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" tags="techno",HIT FM Radio Sarajevo
 https://slusaj.off.ba:8010/hit
-#EXTINF:0,Radio Arabella Muenchen country="Bosnia and Herzegovina" countrycode="BA" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Bosnia and Herzegovina" codec="AAC" stream_type="generic" tags="adult contemporary" homepage="https://www.atvbl.rs/radio",Radio Arabella Muenchen
 http://live.stream.radioarabella.de/radioarabella-muenchen/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,radio aporee country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.atvbl.rs/radio",radio aporee
 http://radio.aporee.org:8000/aporee
-#EXTINF:0,[Xena Radio] country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" stream_type="generic" tags="r&amp;b gospel rap jazz" homepage="https://www.atvbl.rs/radio",[Xena Radio]
 http://pstnet7.shoutcastnet.com:10080/stream
-#EXTINF:0,Black Agenda Radio country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="24" stream_type="generic" tags="assorted" homepage="https://www.atvbl.rs/radio",Black Agenda Radio
 http://s6.voscast.com:10818/stream
-#EXTINF:0,Radio a Colori country="Bosnia and Herzegovina" countrycode="BA" codec="OGG"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="OGG" bitrate="16" stream_type="icecast" tags="Various" homepage="https://www.atvbl.rs/radio",Radio a Colori
 http://radioacolori.net:8000/stream

@@ -1,58 +1,58 @@
 #EXTM3U
 # PACK: Reunion电台包
-#EXTINF:0,Exo FM country="Reunion" countrycode="RE" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.Zy_N3_PJo7HCVKT1v4e1KQHaHa%26pid%3DApi&f=1&ipt=f66ce81e4c07f2889f8927e37f92e277716bfac06da60f0e1530c2e38d6ec189&ipo=images" country="Reunion" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="reunion" homepage="https://www.facebook.com/EXOFM974",Exo FM
 https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac
-#EXTINF:0,Antenne Réunion Radio country="Reunion" countrycode="RE" language="French" codec="AAC+"
+#EXTINF:-1 tvg-country="RE" tvg-language="French" tvg-logo="https://static.wixstatic.com/media/dafa71_883786e5405c4e909d9dcfe152dfb89d%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/dafa71_883786e5405c4e909d9dcfe152dfb89d%7Emv2.png" country="Reunion" codec="AAC+" bitrate="64" tags="reunion" homepage="https://www.antennereunionradio.fr/",Antenne Réunion Radio
 https://rtlre.ice.infomaniak.ch/rtlre-64.aac
-#EXTINF:0,Radio Pikan Réunion country="Reunion" countrycode="RE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="French" tvg-logo="https://i.ibb.co/238FR0wM/radio-pikan-958bdfac-upscayl-2x-digital-art-4x.png" country="Reunion" codec="MP3" bitrate="320" tags="reunion" homepage="https://radiopikan.fr/",Radio Pikan Réunion
 https://stream4.vestaradio.com/RADIOPIKAN?nocache=6650
-#EXTINF:0,Réunion la 1ère (La1er) country="Reunion" countrycode="RE" language="Seselwa, French" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="Seselwa, French" tvg-logo="https://la1ere.francetvinfo.fr/favicon.png" country="Reunion" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://la1ere.francetvinfo.fr/reunion/direct-radio/",Réunion la 1ère (La1er)
 https://reunion.ice.infomaniak.ch/reunion-128.mp3
-#EXTINF:0,Free Dom country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://e7.pngegg.com/pngimages/333/638/png-clipart-reunion-radio-freedom-fm-radio-omroep-logo-hui-culture-purple-blue.png" country="Reunion" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://freedom.fr/",Free Dom
 http://freedomice.streamakaci.com/freedom.mp3
-#EXTINF:0,Rire et Chansons Réunion country="Reunion" countrycode="RE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/882/1065-rire-chansons-reunion.1c74c9f1.png" country="Reunion" codec="AAC" bitrate="128" stream_type="generic" tags="creole,reunion" homepage="http://rireetchansons.re/",Rire et Chansons Réunion
 https://streaming.nrjaudio.fm/oun3wuqn5eyc
-#EXTINF:0,Kreolkoneksyon Radio country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/343/kreolkoneksyon-radio.ce0c7492.jpg" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reggae,reunion" homepage="https://www.instagram.com/kreolkoneksyon/",Kreolkoneksyon Radio
 https://listen.radioking.com/radio/511600/stream/569401
-#EXTINF:0,Azot Radio country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/kjys9gmfn5ce.png" country="Reunion" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="creole,reunion" homepage="https://www.azotradio.com/",Azot Radio
 https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3
-#EXTINF:0,Radio Merveille Océan Indien country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/940/radio-merveille-ocean-indien.d4bccf3f.jpg" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reunion" homepage="https://play.radioking.io/radio-merveille-oc%C3%A9an-indien",Radio Merveille Océan Indien
 https://listen.radioking.com/radio/694373/stream/759203
-#EXTINF:0,RSL Radio country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/DfrhWk8F/epk-VRTsjbz-upscayl-2x-digital-art-4x.png" country="Reunion" codec="MP3" bitrate="128" tags="reunion" homepage="http://www.rslradio.fm/",RSL Radio
 https://rslradio.ice.infomaniak.ch/rslradio-128.mp3
-#EXTINF:0,Passion Tropical country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/142/passion-tropical.cdd411fb.jpg" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="creole,reunion" homepage="http://www.passiontropical.re/",Passion Tropical
 https://listen.radioking.com/radio/7495/stream/16988
-#EXTINF:0,Sunlight FM country="Reunion" countrycode="RE" language="creole,french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="creole,french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/832/austral-fm.a3b2cae3.jpg" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reunion,saint-philippe" homepage="http://www.sunlightfm.fr/",Sunlight FM
 https://listen.radioking.com/radio/355933/stream/405250
-#EXTINF:0,102FM.RE country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" country="Reunion" codec="MP3" bitrate="320" stream_type="generic" tags="creole,reunion,saint-pierre" homepage="https://www.102fm.re/",102FM.RE
 https://ecmanager4.pro-fhi.net/102fmoriginale
-#EXTINF:0,Radio Oxygène Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/203/radio-oxygene-reunion-reunion.423a79d3.png" country="Reunion" codec="MP3" bitrate="320" stream_type="generic" tags="974,creole,reunion,sainte-rose" homepage="https://oxygenereunion.re/",Radio Oxygène Réunion
 https://ecmanager2.pro-fhi.net:1535/stream
-#EXTINF:0,Sensuelle Radio Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/dycw4yxnq8jx.png" country="Reunion" codec="MP3" bitrate="320" stream_type="generic" tags="974,creole,le tampon,reunion" homepage="http://sensuelleradio.com/",Sensuelle Radio Réunion
 https://radio10.pro-fhi.net/radio/9169/stream
-#EXTINF:0,Urban Hit Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/Gf8jmD25/urban-hit-36b7398e-upscayl-2x-digital-art-4x.png" country="Reunion" codec="MP3" bitrate="128" tags="reunion" homepage="https://www.urbanhit.re/",Urban Hit Réunion
 https://listen.radioking.com/radio/400111/stream/452236
-#EXTINF:0,Chérie FM Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/n8PyG1KB/1019-cherie-fm-reunion-1c6097d3.png" country="Reunion" codec="MP3" bitrate="128" tags="reunion" homepage="https://www.cheriefm.re/",Chérie FM Réunion
 https://streaming.nrjaudio.fm/ouw82wsk6j4d
-#EXTINF:0,RPI 974 country="Reunion" countrycode="RE" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/t9WMVL6/ntfz4-Eg57-V-upscayl-2x-digital-art-4x.png" country="Reunion" codec="AAC+" bitrate="64" tags="974,reunion" homepage="http://www.rpi974.com/",RPI 974
 http://rpiradio974.ice.infomaniak.ch/rpiradio974-32.aac
-#EXTINF:0,NRJ Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/B5w8zvHr/nrj-reunion-9d96388c.png" country="Reunion" codec="MP3" bitrate="128" homepage="http://www.nrj.re/",NRJ Réunion
 https://streaming.nrjaudio.fm/ougonmrb92oc
-#EXTINF:0,Radio First Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/VcQK8qWc/eurgd3jmfcyh-upscayl-2x-digital-art-4x.png" country="Reunion" codec="MP3" bitrate="128" tags="reunion" homepage="http://www.firstreunion.fr/",Radio First Réunion
 http://radio7.pro-fhi.net/listen-zntwyaal-stream.mp3
-#EXTINF:0,RC Radio Reconnaissance du Coeur country="Reunion" countrycode="RE" language="creole,french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="creole,french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/830/rc-radio-renaissance-du-coeur.cba7149a.png" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reunion" homepage="https://www.rc-radio-renaissanceducoeur.com/",RC Radio Reconnaissance du Coeur
 https://listen.radioking.com/radio/672001/stream/736156
-#EXTINF:0,Waho country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/779/waho.0fd25aeb.png" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reunion" homepage="https://fr.welove.radio/radio/wa-ho/",Waho
 https://listen.radioking.com/radio/214300/stream/257431
-#EXTINF:0,Love Hit Reunion country="Reunion" countrycode="RE" codec="MP3"
+#EXTINF:-1 tvg-country="RE" country="Reunion" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://stream.zeno.fm/wcfjkonehdlvv.m3u",Love Hit Reunion
 https://stream.zeno.fm/wcfjkonehdlvv.mp3
-#EXTINF:0,Capital FM Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/4qa2fweqmadn.jpg" country="Reunion" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="974,creole,reunion,saint-denis" homepage="http://www.capitalfm.re/",Capital FM Réunion
 https://capitalfmreunion.ice.infomaniak.ch/capitalfmreunion.mp3
-#EXTINF:0,RFM Réunion country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://i.ibb.co/bj9cXm6N/rfm-reunion-b42948f8-upscayl-2x-digital-art-4x.png" country="Reunion" codec="MP3" bitrate="128" tags="reunion" homepage="https://rfm.re/",RFM Réunion
 https://rfmreunio.ice.infomaniak.ch/rfmrun-128.mp3
-#EXTINF:0,Radio Kayanm country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/g3ZH3BfWkR.png" country="Reunion" codec="MP3" bitrate="256" stream_type="generic" tags="creole,reunion" homepage="https://www.facebook.com/Kayanmfm106.9/?locale=fr_FR",Radio Kayanm
 https://hosting.studioradiomedia.fr:2245/stream
-#EXTINF:0,SUN FM | 97.8 | 102 | 94.1 country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/832/sun-fm-reunion.c24f8d79.png" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="974,creole,reunion,saint-pierre" homepage="https://www.sunfm.yt/",SUN FM | 97.8 | 102 | 94.1
 https://listen.radioking.com/radio/669814/stream/733864
-#EXTINF:0,Le passage du chat blanc country="Reunion" countrycode="RE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="RE" tvg-language="french" country="Reunion" codec="MP3" bitrate="128" stream_type="generic" tags="pop,raggae,rock" homepage="http://www.chatblanc.re/",Le passage du chat blanc
 https://play.radioking.io/wa-ho

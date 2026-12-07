@@ -1,154 +1,154 @@
 #EXTM3U
 # PACK: 财经电台包
-#EXTINF:0,Citi FM country="Ghana" countrycode="GH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="english" tvg-logo="https://citinewsroom.com/wp-content/uploads/2019/08/cnr_logo_web.png" country="Ghana" codec="MP3" bitrate="128" tags="business,entertainment,mrcrosby,news,politics,sports,talks" homepage="https://citinewsroom.com/livestream/",Citi FM
 https://citi973fm.radioca.st/index.html:80/;stream.mp3
-#EXTINF:0,Atlantic Radio Maroc country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/logos/atlantic-radio.webp" country="Morocco" codec="MP3" bitrate="64" tags="actualites,business,economie,informations" homepage="https://radiolive.ma/station/atlantic-radio",Atlantic Radio Maroc
 https://atlantic-sonic.nindohost.net:9300/stream
-#EXTINF:0,Бизнес FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://www.bfm.ru/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="256" tags="business,business news,business programs" homepage="https://www.bfm.ru/",Бизнес FM
 https://bfm.hostingradio.ru:9075/fm
-#EXTINF:0,MEDI 1 RADIO country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/icons/MEDI%201%20RADIO.jpg" country="Morocco" codec="AAC" bitrate="192" hls="1" tags="actualites,business,news,music" homepage="https://radiolive.ma/station/medi-1-radio/",MEDI 1 RADIO
 https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8
-#EXTINF:0,Radio 24， Il Sole 24 Ore， AAC 48k country="Italy" countrycode="IT" codec="AAC+"
+#EXTINF:-1 tvg-country="IT" tvg-logo="https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png" country="Italy" codec="AAC+" bitrate="48" stream_type="icecast" tags="business,business news,economics,finance,news,politics" homepage="https://www.radio24.ilsole24ore.com/",Radio 24, Il Sole 24 Ore, AAC 48k
 http://shoutcast.radio24.it:8000/
-#EXTINF:0,Radio Asharq country="Saudi Arabia" countrycode="SA" language="Arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SA" tvg-language="Arabic" tvg-logo="https://asharqbusiness.com/favicon.ico" country="Saudi Arabia" codec="AAC" bitrate="258" hls="1" stream_type="hls" tags="business,classical" homepage="https://asharqbusiness.com/radio",Radio Asharq
 https://svs.itworkscdn.net/asharqradioalive/asharqradioa/playlist.m3u8
-#EXTINF:0,Al Jazeera - English country="Qatar" countrycode="QA" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="QA" tvg-language="english" tvg-logo="https://www.aljazeera.com/wp-content/uploads/2025/05/english-live-1747222410.png?resize=270%2C270&quality=80" country="Qatar" codec="UNKNOWN" hls="1" stream_type="hls" tags="business news,cultural news,documentaries,international news,news,news and talk,sports" homepage="https://www.aljazeera.com/audio/live/",Al Jazeera - English
 https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
-#EXTINF:0,第一财经 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="finance,economy" homepage="https://m.yicai.com/",第一财经
 https://ls.qingting.fm/live/276/64k.m3u8
-#EXTINF:0,WBBR 1130 "Bloomberg Radio" New York， NY country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" country="United States" codec="AAC+" bitrate="32" stream_type="generic" tags="business news,economic news" homepage="https://www.bloombergradio.com/",WBBR 1130 "Bloomberg Radio" New York, NY
 http://26433.live.streamtheworld.com/WBBRAMAAC_SC
-#EXTINF:0,每日经济新闻AI电视 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t01e088341f8d9bba61.jpg" country="China" codec="UNKNOWN" hls="1" tags="economy,business,news" homepage="https://www.nbd.com.cn/corp/AiTv/index.html",每日经济新闻AI电视
 https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
-#EXTINF:0,Коммерсантъ FM 93.6 country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" country="Russia" codec="MP3" bitrate="128" stream_type="generic" tags="economics,finance,news,talk" homepage="https://www.kommersant.ru/fm",Коммерсантъ FM 93.6
 https://kommersant77.hostingradio.ru:8085/kommersant128.mp3
-#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,azeri,english,russian" tvg-logo="https://boss.com.az/wp-content/uploads/2018/04/BOSS-MAGAZINE-LOGO.png" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="rock,baku,business,easy listening,hip-hop and rap oldies,motivational,pop,rap hiphop rnb,hits" homepage="https://boss.com.az/radio",Caspian Business Radio BOSS
 https://myradio24.org/bosscomaz
-#EXTINF:0,Radio Bitcoin country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiobitcoin.org/icon-512.png" country="Brazil" codec="MP3" tags="bitcoin,brasil,crypto,cryptocurrency,finance,music" homepage="https://radiobitcoin.org/",Radio Bitcoin
 https://stream.radiobitcoin.org/radio
-#EXTINF:0,Bloomberg AM New York， NY country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" country="United States" codec="AAC+" bitrate="32" stream_type="generic" tags="business news" homepage="https://www.bloombergradio.com/",Bloomberg AM New York, NY
 http://20593.live.streamtheworld.com:3690/WBBRNYAAC_SC
-#EXTINF:0,Radio Intereconomía country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="Spanish" tvg-logo="https://scontent-mty2-1.xx.fbcdn.net/v/t39.30808-6/473158869_1511175113158325_8027410635159064941_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=3adM1fSemxYQ7kNvgFAOZyC&_nc_oc=AdgNZU98qoawDQGphWEPoOWihqZh3rmHZggM9YRxXjcPoClkUTS-4JOmzEonZSv8BKw&_nc_zt=23&_nc_ht=scontent-mty2-1.xx&_nc_gid=AQLe83pEfKWD-Tykx4-aTy2&oh=00_AYB6OHxM7Mh1twmR9Azkh347cn-pDCA0ef-ri-lT0wQp4A&oe=67AFCB04" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="economia,economic,economics,economy,news" homepage="https://intereconomia.com/",Radio Intereconomía
 https://intereconomia.emitironline.com/
-#EXTINF:0,Bloomberg HT Radyo country="Turkey" countrycode="TR" language="turkish" codec="AAC"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" country="Turkey" codec="AAC" bitrate="128" tags="business,ekonomi,finance,haber,news" homepage="https://www.bloomberghtradyo.com/",Bloomberg HT Radyo
 https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
-#EXTINF:0,Aspen Waite Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://mmo.aiircdn.com/429/60867c5b6d71c.png" country="United Kingdom" codec="MP3" bitrate="128" tags="business,rock,speech" homepage="https://www.aspenwaiteradio.com/",Aspen Waite Radio
 http://listen-awaite.sharp-stream.com/aspenwaiteprem.mp3
-#EXTINF:0,Nhyira 104.5 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english" tvg-logo="https://cdn-profiles.tunein.com/s113346/images/logod.jpg?t=638925144420000000" country="Ghana" codec="MP3" bitrate="128" tags="world,akan,business,entertainment,highlife,hiplife,mrcrosby,news,politics,sports,talks" homepage="https://www.facebook.com/nhyira104.5fm",Nhyira 104.5 FM
 https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1
-#EXTINF:0,Agoo 96.9 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english" tvg-logo="https://cdn-profiles.tunein.com/s228220/images/logod.jpg?t=636911170360000000" country="Ghana" codec="MP3" bitrate="128" tags="world,akan,business,entertainment,highlife,hiplife,mrcrosby,news,politics,sports,talks" homepage="https://www.facebook.com/agoofm/",Agoo 96.9 FM
 https://agoofm-atunwadigital.streamguys1.com/agoofm
-#EXTINF:0,Bloomberg 99.1/105.7 HD2 country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" country="United States" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="business news" homepage="https://www.bloombergradio.com/",Bloomberg 99.1/105.7 HD2
 https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRDCAAC.aac
-#EXTINF:0,ST Endüstri Radyo country="Turkey" countrycode="TR" language="turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" country="Turkey" codec="MP3" bitrate="128" tags="business,ekonomi,endüstri,industry" homepage="https://radyo.stendustri.com.tr/",ST Endüstri Radyo
 https://endustriradyo.radyotvonline.net/endustriradyo
-#EXTINF:0,淮安经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="economy,business" homepage="http://www.habctv.com/",淮安经济广播
 https://lhttp.qtfm.cn/live/4587/64k.mp3
-#EXTINF:0,Bloomberg 960 country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" country="United States" codec="AAC" stream_type="generic" tags="business news" homepage="https://www.bloombergradio.com/",Bloomberg 960
 https://stream.revma.ihrhls.com/zc301
-#EXTINF:0,天津经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://tjtv.enorth.com.cn/gb/jjgb/images/jjpd201812_02.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://tjtv.enorth.com.cn/",天津经济广播
 https://lhttp-hw.qtfm.cn/live/15318227/64k.mp3
-#EXTINF:0,UgOnlineMedia - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://i.ibb.co/M2HDS4N/image.jpg" country="Uganda" codec="MP3" bitrate="128" tags="business,entertainment,news,music,politics,sports,technology" homepage="https://www.ugonlinemedia.com/",UgOnlineMedia - Kampala (MP3)
 http://stream.zeno.fm/8t4dtkxfgkuuv
-#EXTINF:0,ATL FM 100.5MHz country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english" tvg-logo="https://cdn-profiles.tunein.com/s190555/images/logod.jpg?t=637048450040000000" country="Ghana" codec="MP3" bitrate="128" tags="world,akan,business,entertainment,highlife,hiplife,mrcrosby,news,politics,sports,talks" homepage="https://atlfmnews.com/",ATL FM 100.5MHz
 https://atlfm1005.radioca.st/stream?type=http&nocache=231
-#EXTINF:0,Бизнес ФМ Нижний Новгород 107.8 FM country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_194525355.jpg?alt=media&token=333ccb31-8fa5-4ae1-bb36-f87e940d6abc" country="Russia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="army,business fm,news,nizhniy novgorod,talk" homepage="https://top-radio.ru/nizhnij-novgorod/business-fm",Бизнес ФМ Нижний Новгород 107.8 FM
 http://online-2.gkvr.ru:8000/bfm_nno_64.aac
-#EXTINF:0,TW Radio 88.9 FM country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english" tvg-logo="https://cdn-profiles.tunein.com/s235196/images/logod.jpg?t=638798349370000000" country="Ghana" codec="MP3" bitrate="96" tags="world,akan,business,entertainment,highlife,hiplife,mrcrosby,news,politics,sports,talks" homepage="https://twradiogh.com/",TW Radio 88.9 FM
 https://a00.w3gradle.com/a21.mp3
-#EXTINF:0,Inform Me Radio country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" country="Nigeria" codec="MP3" bitrate="64" stream_type="generic" tags="business programs,family,farming,news,relationship,talk" homepage="https://www.informmeradio.com/",Inform Me Radio
 http://stream.zeno.fm/ta1fke6sz1zuv
-#EXTINF:0,厦门经济交通广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,traffic" homepage="https://2020.xmtv.cn/",厦门经济交通广播
 https://ls.qingting.fm/live/1738/64k.m3u8
-#EXTINF:0,WXLW 950 "Freedom 95" Indianapolis， IN country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC" bitrate="32" tags="conservative,finance,local weather,news,talk,traffic" homepage="http://www.freedom95.us/",WXLW 950 "Freedom 95" Indianapolis, IN
 http://ice24.securenetsystems.net/WFDM
-#EXTINF:0,Imagen (San Luis Potosí) - 103.1 FM - XHEPO-FM - GlobalMedia - San Luis Potosí， SL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://globalmediarocks.s3.us-west-1.amazonaws.com/LOGOS/IMAGEN+RADIO.png" country="Mexico" codec="MP3" bitrate="128" tags="103.1,103.1 fm,business news,cultural news,deporte,sports,economic news,finance,finanzas,globalmedia,talk,imagen,imagen radio,international news,news,noticias en espanol,san luis potosi,sport" homepage="https://www.globalmedia.mx/ImagenRadio",Imagen (San Luis Potosí) - 103.1 FM - XHEPO-FM - GlobalMedia - San Luis Potosí, SL
 https://imagen.b-cdn.net/stream
-#EXTINF:0,江苏财经广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2015/1119/20151119171655413.jpg" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="finance,economy" homepage="http://www.vojs.cn/",江苏财经广播
 http://lzlive.vojs.cn/caijing/92/live.m3u8?
-#EXTINF:0,辽宁经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://wx3.sinaimg.cn/mw2000/69bd303cly8h8vg9csnobj20u00u0jsh.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="https://weibo.com/u/1774006332?is_all=1",辽宁经济广播
 https://lhttp-hw.qtfm.cn/live/20019/64k.mp3
-#EXTINF:0,PAS FM Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsubCdRTyqGsUEtzBTE6iJh35oWDCdEMY6Xw&s" country="Indonesia" codec="AAC+" bitrate="64" stream_type="generic" tags="business,finance,news" homepage="https://pasfm.com/",PAS FM Jakarta
 https://i.klikhost.com/8266/stream
-#EXTINF:0,云南经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://ww2.sinaimg.cn/mw2000/79428b10gw1e28tpbmxn6j.jpg" country="China" codec="AAC" bitrate="128" hls="1" tags="economy,business" homepage="https://www.ynradio.cn/",云南经济广播
 https://gbw.ynradio.cn/radio/jjgb.stream/playlist.m3u8
-#EXTINF:0,Kyebi Radio country="Ghana" countrycode="GH" language="akan,english" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english" tvg-logo="https://cdn-profiles.tunein.com/s306196/images/logod.jpg?t=636909194580000000" country="Ghana" codec="MP3" bitrate="128" tags="world,akan,business,entertainment,highlife,hiplife,mrcrosby,news,politics,sports,talks" homepage="https://facebook.com/profile.php?id=100063815206908",Kyebi Radio
 https://stream.zenolive.com/ep91zyvc9zquv
-#EXTINF:0,邵阳经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://www.sytv.net.cn/",邵阳经济广播
 https://ls.qingting.fm/live/20500058/64k.m3u8
-#EXTINF:0,苏州交通经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,traffic" homepage="http://www.csztv.com/",苏州交通经济广播
 https://ls.qingting.fm/live/2806/64k.m3u8
-#EXTINF:0,青岛经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://wap.qtv.com.cn/",青岛经济广播
 http://video10.qtv.com.cn/zhibojjgb/manifest.m3u8
-#EXTINF:0,南京经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="economy,business" homepage="http://www.njgb.com/",南京经济广播
 http://hls.njgb.com/live_hls/6/playlist.m3u8
-#EXTINF:0,陕西经济广播·唐诗电台 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/sso/48/1770280204570_lDEzs_RFV.jpeg" country="China" codec="MP3" tags="economy,business" homepage="http://www.snrtv.com/",陕西经济广播·唐诗电台
 https://lhttp-hw.qtfm.cn/live/1603/64k.mp3
-#EXTINF:0,太原经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2016/1020/20161020044258.png" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://www.tynews.com.cn/",太原经济广播
 https://lhttp-hw.qtfm.cn/live/4018/64k.mp3
-#EXTINF:0,青海经济生活广播 FM90.3 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="china,economy,life,qinghai,xining" homepage="https://m.qingting.fm/channels/5008",青海经济生活广播 FM90.3
 http://lhttp.qtfm.cn/live/5008/64k.mp3
-#EXTINF:0,福建经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://www.fjtv.net/",福建经济广播
 https://lhttp.qtfm.cn/live/1732/64k.mp3
-#EXTINF:0,郑州经济生活广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="economy,business,lifestyle" homepage="http://www.zzradio.cn/",郑州经济生活广播
 https://lhttp.qtfm.cn/live/1221/64k.mp3
-#EXTINF:0,黄石经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pmof6a723.pic38.websiteonline.cn/upload/bitbug_favicon2.ico" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://www.hsgd.net.cn/",黄石经济广播
 https://ls.qingting.fm/live/3964/64k.m3u8
-#EXTINF:0,邯郸经济文艺广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="culture,entertainment,economy,business" homepage="http://www.hdbs.cn/",邯郸经济文艺广播
 https://ls.qingting.fm/live/4601/64k.m3u8
-#EXTINF:0,贵州经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://www.gzstv.com/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="https://www.gzstv.com/",贵州经济广播
 https://satellitepull.cnr.cn/live/wx32gzjjgb/playlist.m3u8
-#EXTINF:0,安徽经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://www.ahrtv.cn/",安徽经济广播
 https://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
-#EXTINF:0,江西财经广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/device/e8b7c0db119448519c00e06d2e85d3f8/1647400893279_FVZJhoDAh.png" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="finance,economy" homepage="https://www.jxntv.cn/?mnlhl=16821",江西财经广播
 http://live.ximalaya.com/radio-first-page-app/live/614/64.m3u8
-#EXTINF:0,扬州经济音乐广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,music" homepage="http://www.yzntv.com/",扬州经济音乐广播
 https://ls.qingting.fm/live/2805/64k.m3u8
-#EXTINF:0,秦皇岛旅游经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,travel" homepage="http://www.qhdcm.com/",秦皇岛旅游经济广播
 https://ls.qingting.fm/live/20859/64k.m3u8
-#EXTINF:0,山东经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2017/0113/20170113053011.jpeg" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://v.iqilu.com/radio/",山东经济广播
 https://satellitepull.cnr.cn/live/wxsdjjgb/playlist.m3u8
-#EXTINF:0,邢台经济生活广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qtfm.cn/2023/0519/20230519010552.jpeg!200" country="China" codec="UNKNOWN" hls="1" tags="economy,business,lifestyle" homepage="https://www.xttv.com.cn/",邢台经济生活广播
 https://jwcdnqx.hebyun.com.cn/live/wkx/1500k/tzwj_video.m3u8
-#EXTINF:0,四川经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://scgcscreen.sctv-tf.com/favicon.ico" country="China" codec="MP3" tags="economy,business" homepage="http://www.sctv.com/",四川经济广播
 https://lhttp.qtfm.cn/live/4927/64k.mp3
-#EXTINF:0,大同经济文艺广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="culture,entertainment,economy,business" homepage="http://www.dtradio.com.cn/?companyId=2AE520B59BD04FDB&productId=6E86CE0D16CE429EB0B293945EB4679E",大同经济文艺广播
 https://ls.qingting.fm/live/20211689/64k.m3u8
-#EXTINF:0,长春经济广播U FM88.0 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://www.chinactv.com/",长春经济广播U FM88.0
 https://ls.qingting.fm/live/4850/64k.m3u8
-#EXTINF:0,珠海交通875·环保经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,traffic" homepage="http://www.n21.cc/",珠海交通875·环保经济广播
 https://ls.qingting.fm/live/1275/64k.m3u8
-#EXTINF:0,Business News Network Audio Channel country="Canada" countrycode="CA" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="http://www.bnn.ca/pf/resources/images/bnn-bloomberg/favicon.ico?d=46" country="Canada" codec="AAC+" bitrate="40" stream_type="generic" tags="business news,business programs" homepage="http://www.bnn.ca/",Business News Network Audio Channel
 http://18183.live.streamtheworld.com/TV_BNNAAC_SC
-#EXTINF:0,芜湖交通经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2018/0710/20180710115339.jpeg" country="China" codec="MP3" tags="economy,business,traffic" homepage="https://www.wuhubtv.com/",芜湖交通经济广播
 https://lhttp-hw.qtfm.cn/live/5027/64k.mp3
-#EXTINF:0,阳泉经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business" homepage="http://www.yqrtv.com/",阳泉经济广播
 https://ls.qingting.fm/live/20211652/64k.m3u8
-#EXTINF:0,锦州经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t015d5934a1e5bf6e97.jpg" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="economy,business" homepage="https://sj.qq.com/appdetail/com.cmstop.beijihainews",锦州经济广播
 https://srs.beijihainews.com.cn/video/jjgb/index.m3u8
-#EXTINF:0,泸州对农经济生活广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2015/0210/2015021016132358.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business,lifestyle,agriculture" homepage="http://m.luzhoubs.com/",泸州对农经济生活广播
 https://lhttp-hw.qtfm.cn/live/5021565/64k.mp3
-#EXTINF:0,长春经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://www.chinactv.com/",长春经济广播
 https://lhttp.qtfm.cn/live/4850/64k.mp3
-#EXTINF:0,济南经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://jnradio.ijntv.cn/fm909/",济南经济广播
 https://lhttp.qtfm.cn/live/1668/64k.mp3
-#EXTINF:0,河南经济广播 country="China" countrycode="CN" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://cmsres.dianzhenkeji.com/files/images/2017/06/23/1498188242717818.png" country="China" codec="AAC" bitrate="64" hls="1" stream_type="hls" tags="economy,business" homepage="http://www.hndt.com/",河南经济广播
 https://stream.hndt.com/live/jingji/playlist.m3u8
-#EXTINF:0,聊城经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="http://www.lcbtv.com/",聊城经济广播
 https://lhttp.qtfm.cn/live/5022262/64k.mp3
-#EXTINF:0,衡阳交通经济广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business,traffic" homepage="http://www.hydst.com/wrapindex.html",衡阳交通经济广播
 https://lhttp.qtfm.cn/live/15318385/64k.mp3
-#EXTINF:0,潍坊经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://www.wfcmw.cn/favicon.ico" country="China" codec="MP3" tags="economy,business" homepage="http://www.wfcmw.cn/",潍坊经济广播
 https://lhttp.qtfm.cn/live/20839/64k.mp3
-#EXTINF:0,临沂经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="economy,business" homepage="https://www.ilinyi.net/",临沂经济广播
 https://lhttp.qtfm.cn/live/3994/64k.mp3
-#EXTINF:0,常州经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="economy,business" homepage="http://www.cztv.tv/",常州经济广播
 https://lhttp.qtfm.cn/live/2794/64k.mp3
-#EXTINF:0,河北经济广播（故事广播） country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://www.hebtv.com/public/img/icon_ie.jpg" country="China" codec="UNKNOWN" hls="1" tags="economy,business,storytelling" homepage="https://www.hebtv.com/",河北经济广播（故事广播）
 https://radio.pull.hebtv.com/live/hebjj.m3u8
-#EXTINF:0,盐城经济生活广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2022/0107/20220107080432.png" country="China" codec="MP3" tags="economy,business,lifestyle" homepage="http://www.0515yc.cn/",盐城经济生活广播
 https://lhttp.qtfm.cn/live/20326/64k.mp3
-#EXTINF:0,岳阳经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2020/1007/20201007035220.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business" homepage="https://www.0730news.com/",岳阳经济广播
 https://lhttp-hw.qtfm.cn/live/5022391/64k.mp3
-#EXTINF:0,新余经济交通广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2019/0130/20190130101740781.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="economy,business,traffic" homepage="https://xy.jxntv.cn/",新余经济交通广播
 https://lhttp-hw.qtfm.cn/live/20093/64k.mp3

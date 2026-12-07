@@ -147,17 +147,76 @@ def match_cont(s, cont, rules):
     return str(s.get('countrycode') or '').upper() in rules['continent_countries'].get(cont, [])
 
 
+def _attr_val(v):
+    """属性值转义：双引号会提前闭合属性，换行会截断 EXTINF 行。"""
+    return str(v).replace('"', "'").replace('\r', ' ').replace('\n', ' ').strip()
+
+
+# 上游库里「没有值」常写成这些字符串（不是 None），直接输出会出现 tvg-logo="null"
+_JUNK = {'', 'null', 'none', 'undefined', 'false', 'nan'}
+
+
+def _clean_attr(v):
+    """返回可写入的字符串，或 None 表示该字段应跳过。"""
+    if v is None or v is False or v == 0:
+        return None
+    s = _attr_val(v)
+    return None if s.lower() in _JUNK else s
+
+
+def _fix_url(u):
+    """上游有 `http:host/path`（少两个斜杠）的笔误，包内写成规范地址。"""
+    s = str(u or '').strip()
+    m = re.match(r'^(https?):/*', s, re.I)
+    return (m.group(1).lower() + '://' + s[m.end():]) if m else s
+
+
+def _station_name(s):
+    """台名为空/占位值时用主机名兜底，别在包里写「未命名」。"""
+    name = str(s.get('name') or '').replace('\r', ' ').replace('\n', ' ').strip()
+    if name and name.lower() not in _JUNK and name != '未命名':
+        return name
+    m = re.match(r'^https?://([^/:]+)', _fix_url(s.get('url')), re.I)
+    return m.group(1) if m else '未命名'
+
+
+# 标准 IPTV 扩展属性（VLC / Kodi / IPTVnator 通用）→ 本库字段名。
+# tvg-country / tvg-language / tvg-logo 是通名，第三方播放器只认这三个；
+# 其余为本库扩展属性（播放器忽略，App 解析器读取后落进本地表）。
+IPTV_ATTR = [
+    ('tvg-country', 'countrycode'),
+    ('tvg-language', 'language'),
+    ('tvg-logo', 'favicon'),
+    ('country', 'country'),
+    ('codec', 'codec'),
+    ('bitrate', 'bitrate'),
+    ('hls', 'hls'),
+    ('stream_type', 'stream_type'),
+    ('tags', 'tags'),
+    ('homepage', 'homepage'),
+]
+
+
 def to_m3u8(pack, stations):
+    """标准 IPTV 写法：扩展属性在逗号前，逗号后是纯台名。
+
+    旧写法是 `#EXTINF:0,台名 countrycode="DE" ...`（属性在逗号后）：
+      - 第三方播放器不认，会把整串属性当台名显示；
+      - 台名里的逗号必须替换成全角「，」才能不被截断，属信息损失。
+    现在解析器已支持逗号前属性 + 台名自带逗号，两处都能恢复原样。
+    """
     out = ['#EXTM3U', '# PACK: ' + pack['title']]
     for s in stations:
-        name = str(s.get('name') or '未命名').replace('\n', ' ').replace(',', '，')
+        name = _station_name(s)
         attrs = []
-        for k, src in [('country', 'country'), ('countrycode', 'countrycode'),
-                       ('language', 'language'), ('hls', 'hls'), ('codec', 'codec')]:
-            v = s.get(src)
-            if v not in (None, '', 0, False): attrs.append('%s="%s"' % (k, str(v).replace('"', '')))
-        out.append('#EXTINF:0,' + name + ((' ' + ' '.join(attrs)) if attrs else ''))
-        out.append(str(s.get('url')))
+        for key, src in IPTV_ATTR:
+            v = _clean_attr(s.get(src))
+            if v is None:
+                continue
+            attrs.append('%s="%s"' % (key, v))
+        head = (' ' + ' '.join(attrs)) if attrs else ''
+        out.append('#EXTINF:-1%s,%s' % (head, name))
+        out.append(_fix_url(s.get('url')))
     return '\n'.join(out) + '\n'
 
 
@@ -303,8 +362,13 @@ def main():
                 with open(os.path.join(OUTDIR, p['id'] + '.json'), encoding='utf-8') as f:
                     srows = json.load(f).get('stations') or []
                 qcount = quality_counts(srows)
-            except Exception:
-                pass
+                # 这些包是 build-packs.py 早期生成的，m3u8 还是「属性在逗号后」的老写法
+                # （第三方播放器不认）。这里用同一条 to_m3u8 重写，格式全站统一。
+                if srows:
+                    with open(os.path.join(OUTDIR, p['id'] + '.m3u8'), 'w', encoding='utf-8') as f:
+                        f.write(to_m3u8(p, srows))
+            except Exception as e:
+                print('  warning: %s 包文件读取/重写失败: %s' % (p['id'], e))
         new_price = (p.get('price_cny', 0) if p.get('kind') in ('subtitle', 'license')
                      else price_for(pcount))
         catalog_packs.append({

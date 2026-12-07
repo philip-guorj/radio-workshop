@@ -10,7 +10,7 @@
  *   - JSON（数组 / {stations:[..]} / 单对象；字段名容错）
  *   - CSV（首行表头，至少含 url/stream/name 列；其余列原样保留）
  *
- * 元数据保留字段（对齐寰宇听风 stations 导出，便于其数据库筛出文件直接导入）：
+ * 元数据保留字段（对齐上游项目 stations 导出，便于其数据库筛出文件直接导入）：
  *   country / countrycode / language / tags / favoritecode /
  *   stream_type / codec / bitrate / hls / favicon / homepage
  * URL/名称字段名容错：url|url_resolved|stream|address|location|streamurl；name|title|stationname|station。
@@ -26,6 +26,16 @@
                    'bitrate', 'hls', 'delay_ms', 'quality_score', 'audio_ok',
                    'timezone', 'favicon', 'homepage'];
 
+  // URL 归一化：上游清单里常有 `http:host/path`（少两个斜杠）、`http:/host`（少一个）
+  // 这类笔误，浏览器里 fake 不出来但真的打不开。补齐成 `http://host/path` 再判断协议。
+  function fixUrl(raw) {
+    var s = String(raw || '').trim();
+    if (!s) return '';
+    var m = /^(https?):\/*/i.exec(s);
+    if (m) return m[1].toLowerCase() + '://' + s.slice(m[0].length);
+    return s;
+  }
+
   // 单条对象 → {name, url, ...非空元数据}；缺有效 URL 返回 null
   function normalizeEntry(raw) {
     if (!raw || typeof raw !== 'object') return null;
@@ -34,15 +44,15 @@
     var url = '';
     for (var i = 0; i < URL_KEYS.length; i++) {
       var v = lower[URL_KEYS[i]];
-      if (v && String(v).trim()) { url = String(v).trim(); break; }
+      if (v && String(v).trim()) { url = fixUrl(v); break; }
     }
-    if (!/^https?:\/\//i.test(url)) return null;
+    if (!/^https?:\/\/[^\s/]+/i.test(url)) return null;
     var name = '';
     for (var j = 0; j < NAME_KEYS.length; j++) {
       var nv = lower[NAME_KEYS[j]];
       if (nv && String(nv).trim()) { name = String(nv).trim(); break; }
     }
-    // 电台工坊：全字段透传。寰宇听风导出的电台包字段必须原样保留，
+    // 电台工坊：全字段透传。上游项目导出的电台包字段必须原样保留，
     // 不再用 META_KEYS 白名单截断（否则 stationuuid/votes/clickcount 等会丢）。
     var out = {};
     Object.keys(raw).forEach(function (k) {
@@ -54,15 +64,55 @@
     return out;
   }
 
-  // 解析 #EXTINF 逗号后内容 → {name, ...扩展属性}（M3U 扩展属性：key="value"）
-  function parseExtInf(rest) {
-    var e = {};
-    var reAttr = /([A-Za-z0-9_]+)\s*=\s*"([^"]*)"/g;
+  // 解析 #EXTINF 行 → {name, ...扩展属性}
+  // 兼容两种主流写法（此前只认第二种，标准 IPTV 清单会丢台名和全部属性）：
+  //   1) 标准 IPTV / VLC：属性在逗号前 —— #EXTINF:-1 tvg-id="x" tvg-country="CH",One FM
+  //   2) 部分工具：属性在逗号后 —— #EXTINF:0,countrycode="CH" codec="MP3",One FM
+  // 台名 = 逗号后去掉属性段剩下的文本（为空时退回逗号前剩余文本），
+  // 因此台名里自带逗号（"Radio, The Best"）也能完整保留。
+  var RE_ATTR_SRC = '([A-Za-z0-9_-]+)\\s*=\\s*"([^"]*)"';
+  // 常见 IPTV 扩展属性 → 本库字段；语义不明确的（tvg-id/tvg-name/group-title）不硬塞
+  var ATTR_ALIAS = { 'tvg-country': 'countrycode', 'tvg-language': 'language', 'tvg-logo': 'favicon' };
+
+  function collectAttrs(s, out) {
+    var re = new RegExp(RE_ATTR_SRC, 'g');
     var m;
-    while ((m = reAttr.exec(rest)) !== null) e[m[1].toLowerCase()] = m[2];
-    // 台名：去掉所有 k="v" 扩展属性段后取前段（保留逗号/竖杠等原样 name）
-    var namePart = String(rest || '').replace(reAttr, ' ').replace(/\s+/g, ' ').trim();
-    e.name = namePart;
+    while ((m = re.exec(String(s || ''))) !== null) {
+      var k = m[1].toLowerCase();
+      var key = Object.prototype.hasOwnProperty.call(ATTR_ALIAS, k) ? ATTR_ALIAS[k] : k;
+      if (!key) continue;
+      out[key] = m[2];
+    }
+  }
+  function stripAttrs(s) {
+    return String(s || '').replace(new RegExp(RE_ATTR_SRC, 'g'), ' ');
+  }
+  // 定位「属性段」与「台名」之间的分隔逗号：必须跳过引号内的逗号。
+  // 反例：tags="pop,top 40" —— 用 indexOf(',') 会切在引号内部，head 变成
+  // `-1 tags="pop`（属性不闭合被丢弃），台名被污染成 `top 40",真实台名`。
+  // 导出器补齐 tags/country 之后，这种值大量存在，必须先按引号状态切分。
+  function splitCommaIndex(s) {
+    var inQ = false;
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charAt(i);
+      if (c === '"') inQ = !inQ;
+      else if (c === ',' && !inQ) return i;
+    }
+    return -1;
+  }
+
+  function parseExtInfLine(line) {
+    var body = String(line || '').replace(/^#EXTINF:\s*/i, '');
+    var ci = splitCommaIndex(body);
+    var head = ci >= 0 ? body.slice(0, ci) : body;
+    var tail = ci >= 0 ? body.slice(ci + 1) : '';
+    head = head.replace(/^\s*-?\d+(?:\.\d+)?\s*/, ''); // 去掉时长（-1 / 0 / 120.5）
+    var e = {};
+    collectAttrs(head, e);
+    collectAttrs(tail, e); // 逗号后的属性覆盖逗号前
+    var name = stripAttrs(tail).replace(/^[\s,]+/, '').replace(/\s+/g, ' ').trim();
+    if (!name) name = stripAttrs(head).replace(/^[\s,]+/, '').replace(/\s+/g, ' ').trim();
+    e.name = name;
     return e;
   }
 
@@ -76,15 +126,11 @@
       if (!line) continue;
       if (line.charAt(0) === '#') {
         if (/^#EXTM3U/i.test(line)) { pending = null; continue; }
-        if (/^#EXTINF:/i.test(line)) {
-          var m = line.match(/^#EXTINF:\s*(-?\d+(?:\.\d+)?)?\s*,(.*)$/i);
-          if (m) pending = parseExtInf(m[2] || '');
-          continue;
-        }
+        if (/^#EXTINF:/i.test(line)) { pending = parseExtInfLine(line); continue; }
         continue; // 其它 # 标签忽略
       }
-      var url = line.replace(/^#\s*/, '').trim();
-      if (/^https?:\/\//i.test(url)) {
+      var url = fixUrl(line.replace(/^#\s*/, ''));
+      if (/^https?:\/\/[^\s/]+/i.test(url)) {
         var e = { url: url };
         if (pending) { for (var k in pending) { if (Object.prototype.hasOwnProperty.call(pending, k)) e[k] = pending[k]; } }
         e.name = e.name || url.split('/').pop() || '未命名';
@@ -121,7 +167,7 @@
     var arr;
     if (Array.isArray(data)) arr = data;
     else if (data && typeof data === 'object') {
-      // 兼容寰宇听风各类导出包外壳：stations / data / items / results / stations_data
+      // 兼容上游项目各类导出包外壳：stations / data / items / results / stations_data
       var keys = ['stations', 'data', 'items', 'results', 'stations_data'];
       arr = null;
       for (var ki = 0; ki < keys.length; ki++) {

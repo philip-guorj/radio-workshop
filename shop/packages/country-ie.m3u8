@@ -1,254 +1,254 @@
 #EXTM3U
 # PACK: 爱尔兰电台包
-#EXTINF:0,Newstalk Ireland country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.newstalk.com/i/android-icon-192x192.png?v=6" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://www.newstalk.com/",Newstalk Ireland
 https://edge.audioxi.com/NT
-#EXTINF:0,Free FM Ireland country="Ireland" countrycode="IE" language="english,german,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,german,spanish" tvg-logo="https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" tags="#free,#freefm,80s,90s,free fm" homepage="http://freefmradio.net/",Free FM Ireland
 https://rocafmadrid.radioca.st/stream
-#EXTINF:0,RTE1 country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="http://i.imgur.com/KDHt1eb.jpg" country="Ireland" codec="MP3" bitrate="160" stream_type="generic" tags="music,news,talk,variety" homepage="https://www.rte.ie/radio/radio1/",RTE1
 http://icecast.rte.ie/radio1
-#EXTINF:0,Bob FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.eastcoast.fm/player/bobfm/" country="Ireland" codec="MP3" bitrate="128" tags="whatever" homepage="https://www.eastcoast.fm/player/bobfm/",Bob FM
 https://bobfm-seanashmore.radioca.st/stream
-#EXTINF:0,Irish Pub Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,celtic,irish folk,irish music,irish traditional" homepage="https://www.irishpubradio.com/index.php",Irish Pub Radio
 http://solid24.streamupsolutions.com:8026/stream
-#EXTINF:0,Dublin's FM104 country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mm.aiircdn.com/620/5d9f214ccc05f.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="pop" homepage="https://www.fm104.ie/",Dublin's FM104
 https://wg.cdn.tibus.net/fm104MP3128
-#EXTINF:0,Irish Country Music Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://irishcountrymusicradio.com/favicon.ico" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="country,folk,irish" homepage="https://irishcountrymusicradio.com/",Irish Country Music Radio
 http://streaming.galaxywebsolutions.com:7502/stream
-#EXTINF:0,PowerFM Dublin 320Kbps MP3 country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://powerfm.org/favicon.ico" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" tags="dance,electronic,house" homepage="https://www.powerfm.org/",PowerFM Dublin 320Kbps MP3
 https://www.powerfm.org:8443/powerfm.mp3
-#EXTINF:0,Today FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.todayfm.com/favicon.ico" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,pop,rock" homepage="https://www.todayfm.com/",Today FM
 https://stream.audioxi.com/TD
-#EXTINF:0,Gem Radio Gold country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://uk.radio.net/300/gemradiogold.png?version=821b631d86bb60e11cc1f872384823d6" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="ad free,classics,gold,hits,pop,rock" homepage="https://www.gemnewwave.com/",Gem Radio Gold
 https://gemradio.radioca.st/stream/1/
-#EXTINF:0,Spin1038 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.spin1038.com/i/android-icon-192x192.png" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.spin1038.com/",Spin1038
 https://live-bauerie.sharp-stream.com/SP
-#EXTINF:0,Funky Ass Tunes country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://funkyasstunes.com/public_3a05_aceb1777f3554a7da05b8a52cb676132.png" country="Ireland" codec="MP3" bitrate="128" tags="funk,lounge,rare groove,soul" homepage="https://funkyasstunes.com/",Funky Ass Tunes
 https://ams1.reliastream.com/proxy/john12/stream
-#EXTINF:0,Ignoreradio Shoegaze country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://ignoreradio.com/",Ignoreradio Shoegaze
 https://sp1.autopo.st/8026/stream
-#EXTINF:0,Classic Hits 4FM country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mmo.aiircdn.com/286/650a94ce36fd7.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.classichits.ie/",Classic Hits 4FM
 http://stream.audioxi.com/CLASSIC
-#EXTINF:0,NEAR FM country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://nearfm.ie/favicon.ico" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="community radio,local radio" homepage="https://nearfm.ie/",NEAR FM
 http://stream11.shoutcastsolutions.com:8114/stream
-#EXTINF:0,Radio Nova 100 country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.nova.ie/wp-content/uploads/2024/11/color-logo.png" country="Ireland" codec="MP3" bitrate="128" tags="rock" homepage="https://www.nova.ie/",Radio Nova 100
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3
-#EXTINF:0,XT Independent Alternative country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://pri.ie/wp-content/uploads/2025/01/5b80707a-6c35-40eb-98bb-f1f29938c3cd_small.png" country="Ireland" codec="AAC+" bitrate="64" stream_type="generic" tags="alternative,alternative indie rock,independent radio,pop,rock" homepage="http://xt.ie/",XT Independent Alternative
 http://xt.stream.ie/xt
-#EXTINF:0,Retro Rewind country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="192" tags="90s,dance" homepage="https://www.retrorewind.ie/",Retro Rewind
 https://a10.asurahosting.com:7050/radio.mp3
-#EXTINF:0,Beat 102-103 country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.beat102103.com/images/ico/android-icon-192x192.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.beat102103.com/",Beat 102-103
 https://live-bauerie.sharp-stream.com/BEAT
-#EXTINF:0,Classic Hits 80s country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.google.com/imgres?q=classic%20hits%2080%27s%20icon&imgurl=https%3A%2F%2Fstatic.mytuner.mobi%2Fmedia%2Ftvos_radios%2F935%2Fclassic-hits-80s.570a3c5f.png&imgrefurl=https%3A%2F%2Fwww.radio-ireland.com%2Fclassic-hits-80s&docid=y6gt-Cu1A1HPtM&tbnid=Hla6m0zY1ls_TM&vet=12ahUKEwjapfbv9NuKAxX4VEEAHWPxHa4QM3oECBUQAA..i&w=512&h=512&hcb=2&ved=2ahUKEwjapfbv9NuKAxX4VEEAHWPxHa4QM3oECBUQAA" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="80s" homepage="https://www.classichits.ie/classic-hits-80s/",Classic Hits 80s
 https://edge7.audioxi.com/CH80S
-#EXTINF:0,CFC FM country="Ireland" countrycode="IE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="AAC+" bitrate="384" stream_type="generic" homepage="http://crcfm.ie/index.html",CFC FM
 https://visual.shoutca.st/stream/crcfm
-#EXTINF:0,TrancePulse Dublin country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://trancepulsefm.ie/wp-content/uploads/elementor/thumbs/Trancepulse-1-qhvmeannx5ha8zqboniuwvif323gi2k5pqrpcwjovs.png" country="Ireland" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://trancepulsefm.ie/",TrancePulse Dublin
 https://stream.trance.ie:8443/stream
-#EXTINF:0,Dublin's Q102 80s country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s306851/images/logog.jpg" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="80s,oldies" homepage="https://www.q102.ie/on-air/streams/q102-80s/",Dublin's Q102 80s
 http://wg.cdn.tibus.net/Q10280s
-#EXTINF:0,sunshine soul country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="AAC+" bitrate="48" homepage="https://www.sunshineradio.ie/sunshine-soul/",sunshine soul
 https://live-bauerie.sharp-stream.com/SSOULAAC
-#EXTINF:0,LCRfm 102.9 country="Ireland" countrycode="IE" language="english,irish" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,irish" tvg-logo="https://lcrfm.ie/upload/players/63e18c0f077144.38140615.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" tags="community,community radio,eclectic programming" homepage="https://lcrfm.ie/",LCRfm 102.9
 http://stream1.hippynet.co.uk/stream/loughrea
-#EXTINF:0,Clonmellon Community Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.liveradio.ie/files/images/344781/resized/180x172c/clonmellon_community_radio.jpg" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,dance,irish,irish music,local music,news,talk" homepage="https://www.clonmelloncommunityradio.com/",Clonmellon Community Radio
 https://eu8.fastcast4u.com/proxy/ccr?mp=/1
-#EXTINF:0,Radio Maria Ireland country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="catholic,christian" homepage="http://www.radiomaria.ie/",Radio Maria Ireland
 http://dreamsiteradiocp2.com:8014/live
-#EXTINF:0,LiveIreland country="Ireland" countrycode="IE" language="english,gaelic" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,gaelic" country="Ireland" codec="MP3" bitrate="128" tags="celtic,irish" homepage="https://linktr.ee/liveireland",LiveIreland
 http://lynx.prostreaming.net:8058/;
-#EXTINF:0,Rana Sundi country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://i.pinimg.com/1200x/81/c0/44/81c044d4553049ecbc09296ca53b2eae.jpg" country="Ireland" codec="MP3" tags="jazz,pop,rock",Rana Sundi
 https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/1189115bf_AmordeAltavoz1.mp3
-#EXTINF:0,Phantom Radio Ireland country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="http://www.phantomradio.ie/wp-content/uploads/2020/06/Logo-Transparent-2.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.phantomradio.ie/",Phantom Radio Ireland
 https://streaming05.liveboxstream.uk/proxy/prienter?mp=/stream&_=1739569292206
-#EXTINF:0,Flirt FM 101.3 country="Ireland" countrycode="IE" language="english,gaeilge,irish" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,gaeilge,irish" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,irish,irish language,student,university radio,university" homepage="https://www.flirtfm.ie/",Flirt FM 101.3
 http://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
-#EXTINF:0,GEM New Wave Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="80s,new wave" homepage="https://gemradio.webs.com/",GEM New Wave Radio
 http://95.217.34.48:8928/stream
-#EXTINF:0,TrancePulse [FLAC] country="Ireland" countrycode="IE" codec="OGG"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="OGG" bitrate="700" stream_type="icecast" tags="trance" homepage="https://trancepulsefm.ie/",TrancePulse [FLAC]
 http://stream.trance.ie:8000/tpmixes
-#EXTINF:0,Cork 96 FM country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="talk" homepage="https://96fm.ie/",Cork 96 FM
 http://wg.cdn.tibus.net/96fm
-#EXTINF:0,Dance Nation Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://dancenationradio.ie/api/image/77596c2b-b8f8-47a5-a169-61cfc6f938ea.png?g=center&h=200" country="Ireland" codec="MP3" homepage="https://dancenationradio.ie/",Dance Nation Radio
 https://uksoutha.streaming.broadcast.radio/dancenationradio?1786022890575=
-#EXTINF:0,Newstalk Ireland AAC country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.newstalk.com/i/android-icon-192x192.png" country="Ireland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.newstalk.ie/",Newstalk Ireland AAC
 https://live-bauerie.sharp-stream.com/NTAAC
-#EXTINF:0,Live95FM country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/617/5d77b07fec8c4.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" homepage="https://www.live95fm.ie/",Live95FM
 https://wg.cdn.tibus.net/Live95fm?aw_0_1st.playerId=wireless-website&listenerid=48213c18339e02bbc93dc6ed298c2192&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&_=796350
-#EXTINF:0,Onic Alternative country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eea83a947d4.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" tags="alternative" homepage="https://www.onic.ie/player/onic-alternative/",Onic Alternative
 https://live.onic.ie/stream-alternative?_=623178
-#EXTINF:0,Midlands 103 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" homepage="https://www.midlands103.com/",Midlands 103
 https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103.mp3
-#EXTINF:0,Dublin Digital Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://play-lh.googleusercontent.com/mVz6RPCPV4vBX875xKk8tiBJ-z-A2hqbf3QO2SSSYxe_RtyPUumEXlxmETuYbsXHsUw" country="Ireland" codec="MP3" bitrate="256" stream_type="generic" tags="alternative,art,community,independent,listener supported,politics" homepage="https://listen.dublindigitalradio.com/home",Dublin Digital Radio
 https://dublin-digital-radio.radiocult.fm/stream
-#EXTINF:0,Over the West Online Radio country="Ireland" countrycode="IE" language="english,irish" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,irish" tvg-logo="https://irishradiolive.com/public/uploads/radio_img/over-the-west-online-radio/play_250_250.webp" country="Ireland" codec="AAC" bitrate="128" tags="country,folk,pop,rock" homepage="https://overthewestonlineradio.com/",Over the West Online Radio
 http://fast.citrus3.com:8302/stream
-#EXTINF:0,Deephouse radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" tags="deephouse" homepage="http://dhr.com/",Deephouse radio
 http://ec1.everestcast.host:1490/stream?xi1amefeqvksbquhue3jidp6boikushz
-#EXTINF:0,80s Rewind country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="http://80s-rewind.com/branding/80s_Rewind_Poster.jpg" country="Ireland" codec="MP3" bitrate="192" homepage="http://www.80s-rewind.com/",80s Rewind
 https://a8.asurahosting.com:7170/radio.mp3
-#EXTINF:0,Raidió na Life country="Ireland" countrycode="IE" language="irish" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="irish" tvg-logo="https://www.raidionalife.ie/wp-content/uploads/cropped-favicon-180x180.png" country="Ireland" codec="MP3" bitrate="224" stream_type="generic" tags="community" homepage="http://www.raidionalife.ie/",Raidió na Life
 http://beryl.streamguys.com:5010/live
-#EXTINF:0,Rewind country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="60s,70s,80s,oldies" homepage="https://rewind.ie/",Rewind
 https://christmasfm.cdnstream1.com/2551_128.mp3
-#EXTINF:0,Club FM Dublin country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.liveradio.ie/files/images/491331/resized/180x172c/screenshot_20211216_030436_instagram.jpg" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.clubfmdublin.com/",Club FM Dublin
 https://c6.radioboss.fm:8225/stream
-#EXTINF:0,iRadio country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://pbs.twimg.com/profile_images/1425495497410818050/btb4eQjn_400x400.jpg" country="Ireland" codec="AAC" bitrate="64" stream_type="generic" tags="top 40" homepage="https://iradio.ie/",iRadio
 https://live-bauerie.sharp-stream.com/IRADNWAAC
-#EXTINF:0,Freedom FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/606/655bcddbaa77f.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,90s,dance,pop,rnb,rock" homepage="https://freedomfm.ie/",Freedom FM
 https://edge3.audioxi.com/FREEDOMFM
-#EXTINF:0,XT Alternative country="Ireland" countrycode="IE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://pri.ie/wp-content/uploads/2025/01/5b80707a-6c35-40eb-98bb-f1f29938c3cd.png" country="Ireland" codec="AAC+" bitrate="64" tags="alternative,alternative / indie,alternative indie rock,alternative rock,indie,indie music,indie pop,indie rock" homepage="https://pri.ie/xt_independent_alternative",XT Alternative
 https://xt.stream.ie:8443/xt
-#EXTINF:0,Wired FM - FM 99.9 - Limerick， Ireland country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="college,education,science,technology" homepage="http://www.wiredfm.ie/",Wired FM - FM 99.9 - Limerick, Ireland
 https://s2.radio.co/sf0986595a/listen
-#EXTINF:0,Sunshine 106.8 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/529/5e1463a7c9707.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.sunshineradio.ie/",Sunshine 106.8
 https://live-bauerie.sharp-stream.com/SUN?_=808250
-#EXTINF:0,MixLive.net - Psybient Sunset country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" tags="darkpsy,psybient,psychill" homepage="https://mixlive.ie/stream/psybient-sunset/",MixLive.net - Psybient Sunset
 https://listen.openstream.co/6517/audio
-#EXTINF:0,Ceol FM country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="192" stream_type="icecast" tags="irish music" homepage="https://web.archive.org/web/20250118062911/https://www.ceol.fm/",Ceol FM
 http://ceol.fm:8000/live
-#EXTINF:0,HITMIX RADIO IRELAND country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="dance,top 40,variety" homepage="https://hitmixradioireland.blogspot.com/?m=1",HITMIX RADIO IRELAND
 https://a8.asurahosting.com:7180/radio.mp3
-#EXTINF:0,92.5 Phoenix FM country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.phoenixfm.ie/wp-content/uploads/2023/07/cropped-favicon-270x270.png" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" tags="community radio" homepage="https://phoenixfm.ie/",92.5 Phoenix FM
 https://audio-edge-5r6yd.cdg.o.radiomast.io/cfee4afe-9f7e-4902-84bd-807f6b5d1c02
-#EXTINF:0,MPB Radio 2 country="Ireland" countrycode="IE" language="english,irish" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,irish" tvg-logo="https://radiodns.mpbnl.nl/logos/mpb/radio2.png" country="Ireland" codec="AAC+" bitrate="320" stream_type="mp3_direct" tags="pop,hit music,70s,80s,90s,2000s,oldies" homepage="https://mpbradio2.com",MPB Radio 2
 https://sc.mpbnl.nl/radio2.mp3
-#EXTINF:0,The 90s Network country="Ireland" countrycode="IE" language="irish" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="irish" tvg-logo="https://90snetwork.com/" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="90s,dance,pop,rock" homepage="https://90snetwork.com/",The 90s Network
 http://uk1.streamingpulse.com:7020/stream
-#EXTINF:0,HeadWax Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.wix.com/favicon.ico" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="jazz fusion" homepage="https://www.headwaxradio.ie/",HeadWax Radio
 https://headwaxradio.radioca.st/stream
-#EXTINF:0,RabbitHole Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://scontent-ord5-3.xx.fbcdn.net/v/t39.30808-1/436440440_970042031791081_1555864966190315055_n.jpg?stp=cp0_dst-jpg_s40x40_tt6&_nc_cat=106&ccb=1-7&_nc_sid=f4b9fd&_nc_ohc=VOS4bnUf8uAQ7kNvgFCWn0t&_nc_zt=24&_nc_ht=scontent-ord5-3.xx&_nc_gid=ACDBfq4x0451vwpJ3N_UoIL&oh=00_AYCp0eS4BeH0Gz0LZgSFMgjLoIfWeWp9UuAy5As-TIWP6w&oe=675D2DE1" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rabbitholeradio.ie/",RabbitHole Radio
 http://stream.zeno.fm/c88dha3fmzzuv
-#EXTINF:0,Tipperary Hospital Radio Clonmel country="Ireland" countrycode="IE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.thrcl.com/assets/images/thrcl-fm-logo-128x128.png" country="Ireland" codec="AAC+" bitrate="48" stream_type="generic" tags="community radio,hospital radio" homepage="https://www.thrcl.com/",Tipperary Hospital Radio Clonmel
 https://de2.streamingpulse.com/ssl/THRCL
-#EXTINF:0,Phever Dublin country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="dance,house,techno" homepage="https://www.phever.ie/",Phever Dublin
 http://uk1.internet-radio.com:8200/live
-#EXTINF:0,Gravity Hits country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://gravityhits.ie/wp-content/uploads/2024/10/gravity512_3.png" country="Ireland" codec="MP3" bitrate="128" homepage="https://gravityhits.ie/",Gravity Hits
 https://live.btsstream.com/stream/gravityhits
-#EXTINF:0,Christmas FM Ireland country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-192x192.png" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://christmasfm.com/",Christmas FM Ireland
 https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esTrackblock097016&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448019
-#EXTINF:0,C103 North country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/619/5d5199be0aa8e.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" homepage="https://www.c103.ie/",C103 North
 http://wg.cdn.tibus.net/C103
-#EXTINF:0,LMFM Country country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/616/5d77b00deee6a.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.lmfm.ie/player/lmfms-country-express/",LMFM Country
 http://gbradio.cdn.tibus.net/LMFMCountry?aw_0_1st.platform=website&aw_0_1st.playerid=wireless-website&aw_0_req.gdpr=true&aw_0_awz.listenerid=#ADVERTISINGID&_=223438
-#EXTINF:0,Radio Zodiac Ireland country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,80s,90s,alternative,music,new wave,punk,reggae,rock" homepage="http://www.radiozodiac.com/",Radio Zodiac Ireland
 http://www.radioking.com/play/radio-zodiac-ireland
-#EXTINF:0,[ vinyl stacks ] country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://vinylstacks.uncool.club/favicon.png" country="Ireland" codec="MP3" stream_type="mp3_direct" homepage="https://vinylstacks.uncool.club/",[ vinyl stacks ]
 https://vinylstacks.uncool.club/vinyl-stacks.mp3
-#EXTINF:0,Onic Gold country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eecec1208af.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="gold" homepage="https://onic.ie/",Onic Gold
 https://live.onic.ie/stream-gold?_=718030
-#EXTINF:0,Off The Ball country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.offtheball.com/images/logo-stacked-otb.svg?v1694182767" country="Ireland" codec="MP3" bitrate="64" stream_type="generic" tags="ireland,sport,sports" homepage="https://www.offtheball.com/",Off The Ball
 https://stream.audioxi.com/OTB?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false
-#EXTINF:0,Biggest Disco Radio country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.biggestdiscoradio.com/apple-touch-icon.png" country="Ireland" codec="AAC" bitrate="64" stream_type="generic" homepage="https://www.biggestdiscoradio.com/",Biggest Disco Radio
 https://s5.radio.co/s823d25743/low
-#EXTINF:0,C103 West country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/619/5d5199be0aa8e.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" homepage="https://www.liveradio.ie/stations/c103-west",C103 West
 https://wg.cdn.tibus.net/C103West
-#EXTINF:0,98fm Dance country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.98fm.com/",98fm Dance
 https://edge.audioxi.com/98DANCE
-#EXTINF:0,Raidió Rí-Rá country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.rrr.ie/wp24/wp-content/uploads/2024/07/RiRa-LARGE-Trans-Back-768x415.png" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.rrr.ie/",Raidió Rí-Rá
 http://icy-zurich.mpbnl.nl/rrr
-#EXTINF:0,RetroNow country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://irp.cdn-website.com/af95f693/site_favicon_16_1676457849374.ico" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="90s,club,dance" homepage="https://www.retronow.ie/",RetroNow
 http://retronow.radioca.st/stream
-#EXTINF:0,University College Cork country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" tags="college,cork,ireland,ucc" homepage="https://www.ucc.ie/en/983fm/",University College Cork
 https://stream.btsstream.com:8060/ucc.mp3
-#EXTINF:0,Dundalk FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="http://www.liveradio.ie/files/images/101415/resized/140x134c/dundalk_fm.jpg" country="Ireland" codec="MP3" bitrate="128" stream_type="icecast" tags="community,local,variety" homepage="http://www.dundalkfm.com/",Dundalk FM
 http://80.249.249.245:8000/;?1485109331489
-#EXTINF:0,Finn Valley FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="icecast" tags="hits" homepage="https://finnvalleyfm.co.uk/",Finn Valley FM
 http://visual.shoutca.st:8000/;
-#EXTINF:0,UCBI WORSHIP country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.google.com/imgres?imgurl=https%3A%2F%2Fuk.radio.net%2Fimages%2Fbroadcasts%2F93%2F9f%2F130137%2F1%2Fc300.png&tbnid=_l8rjHnL2ip3MM&vet=12ahUKEwjBkOeNpIaBAxWBs4sKHWJKCJwQMygAegQIARA9..i&imgrefurl=https%3A%2F%2Fuk.radio.net%2Fs%2Fucbirelandworship&docid=LLoJBiNVqqetTM&w=300&h=300&q=ucbi%20worship&client=firefox-b-lm&ved=2ahUKEwjBkOeNpIaBAxWBs4sKHWJKCJwQMygAegQIARA9" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="praise & worship" homepage="https://www.ucbireland.ie/",UCBI WORSHIP
 https://stream.btsstream.com/stream/iworship
-#EXTINF:0,PlanetRadioie country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="1960s and 1970s,1980s hits,1990s hits,oldies" homepage="https://planetradio.ie/",PlanetRadioie
 https://media.planetradio.ie/radio/8000/OnAir
-#EXTINF:0,Radio Psychobilly country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://assets.laut.fm/ab112c237fd76ec3e2a43ad3ac46f8e9?t=_120x120" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://laut.fm/radio-psychobilly",Radio Psychobilly
 http://radio-psychobilly.stream.laut.fm/radio-psychobilly?pl=m3u&t302=2026-01-15_08-36-16&uuid=2c2a02d6-f3e1-408f-bf5a-0f06cd14d64a
-#EXTINF:0,Community Radio Youghal country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.cry104fm.com/wp-content/uploads/2021/07/cropped-cropped-cry104fm-logo-official-youghal-radio-cork-ireland-square--192x192.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.cry104fm.com/",Community Radio Youghal
 http://142.132.158.102:8221/stream
-#EXTINF:0,Deise Christmas Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://img1.wsimg.com/isteam/ip/0f31d834-d4d9-411f-9779-2be3e50de7a6/dc1.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:710,cg:true" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://deisechristmas.com/",Deise Christmas Radio
 https://drn.radioca.st/stream
-#EXTINF:0,MixLive.ie - InsomniaFM country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="progressive trance" homepage="https://www.mixlive.ie/",MixLive.ie - InsomniaFM
 http://635.cloudrad.io:8092/;stream
-#EXTINF:0,Energy 106 Belfast Northern Ireland country="Ireland" countrycode="IE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="AAC+" bitrate="320" tags="electronic" homepage="https://www.energy106.co.uk/",Energy 106 Belfast Northern Ireland
 https://stream1.hippynet.co.uk:8189/Studio
-#EXTINF:0,PHEVER Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.phever.ie/images/placeholder.png" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="djs" homepage="https://www.phever.ie/",PHEVER Radio
 https://uk1.internet-radio.com/proxy/phever?mp=/live
-#EXTINF:0,MPB Radio 1 country="Ireland" countrycode="IE" language="english,irish" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-language="english,irish" tvg-logo="https://radiodns.mpbnl.nl/logos/mpb/radio1.png" country="Ireland" codec="AAC+" bitrate="320" stream_type="mp3_direct" tags="pop,hit music" homepage="https://mpbradio1.com",MPB Radio 1
 https://sc.mpbnl.nl/radio1.mp3
-#EXTINF:0,GOCOM Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.gocomradio.ie/wp-content/uploads/2022/09/favicon-113x113.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.gocomradio.ie/",GOCOM Radio
 https://stream-57.zeno.fm/6rx2z8u2um0uv?zs=1dODRfWFRzyrlJXub0Ru6Q
-#EXTINF:0,Christmas FM Classical country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-180x180.png" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://christmasfm.com/",Christmas FM Classical
 https://christmasfm.cdnstream1.com/2549_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448390
-#EXTINF:0,eist country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="256" stream_type="generic" homepage="https://eist.radio/",eist
 https://eist-radio.radiocult.fm/stream
-#EXTINF:0,Total Country Inchicore country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.totalcountryfm.com/",Total Country Inchicore
 https://totalcountry.radioca.st/stream
-#EXTINF:0,Club FM  Dublin Dublins hottest dance mix country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://ww25.clubfmdublin.com/?subid1=20250221-0653-50ad-8577-339602e4b772",Club FM  Dublin Dublins hottest dance mix
 https://c6.radioboss.fm:8225/autodj
-#EXTINF:0,Circle Of White Light Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="talk,news,world" homepage="https://www.circleofwhitelight.com/",Circle Of White Light Radio
 https://eu4.fastcast4u.com/proxy/cowlradio?mp=/1
-#EXTINF:0,West Cork FM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="local radio" homepage="https://westcorkfm.ie/",West Cork FM
 http://lyra.shoutca.st:8147/live
-#EXTINF:0,Radio Leinster country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://pri.ie/wp-content/uploads/2025/01/abb5e732-a0f9-4881-b587-3ac1201eb889_200x200.jpg" country="Ireland" codec="AAC+" bitrate="64" stream_type="generic" tags="alternative country,bluegrass,country,country rock,indie folk,new country,roots,western" homepage="http://radioleinster.com/",Radio Leinster
 http://xt.stream.ie/leinster
-#EXTINF:0,The Zone - Dublin country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,rock" homepage="https://www.thezonedublin.org/",The Zone - Dublin
 https://uk1.internet-radio.com/proxy/thezone/stream
-#EXTINF:0,Planet Radio ACC country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://planetradio.ie/wp-content/uploads/2020/06/PR-1800-x-1720-PNG.png" country="Ireland" codec="AAC" bitrate="96" stream_type="generic" homepage="https://planetradio.ie/",Planet Radio ACC
 https://media.planetradio.ie/radio/8000/ACC
-#EXTINF:0,MixLive - Progressive & Tech-house country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mixlive.net/wp-content/uploads/2025/12/cropped-sound-mixer-192x192.png" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="house,progressive trance" homepage="https://mixlive.net/stream/progressive-tech-house/",MixLive - Progressive & Tech-house
 https://strw3.openstream.co/939
-#EXTINF:0,Christmas FM Classics country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-192x192.png" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://christmasfm.com/",Christmas FM Classics
 https://christmasfm.cdnstream1.com/2550_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448283
-#EXTINF:0,SOLID GOLD RADIO IRELAND 1 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://az11.yesstreaming.net/api/station/solid_gold_radio_ireland_1/art/dd67ea0ed1b8a5e9822f8af8" country="Ireland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.solidgoldradioireland.com/",SOLID GOLD RADIO IRELAND 1
 https://a4.asurahosting.com:6640/listen.mp3
-#EXTINF:0,Cork's RedFM country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://www.redfm.ie/i/android-chrome-192x192.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.redfm.ie/",Cork's RedFM
 https://live-bauerie.sharp-stream.com/RED
-#EXTINF:0,Highland Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://highlandradio.com/wp-content/uploads/2022/01/cropped-highland-favicon-01-180x180.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="popular music,variety" homepage="http://www.highlandradio.com/",Highland Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO.mp3
-#EXTINF:0,South East Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/277/697b460932735.jpg" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="community radio,freeform,music,news,talk" homepage="https://www.southeastradio.ie/",South East Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO.mp3
-#EXTINF:0,Onic Hits country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eea1328caba.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" tags="hits" homepage="https://www.onic.ie/player/onic-hits/",Onic Hits
 https://live.onic.ie/stream-hits?_=408214
-#EXTINF:0,Dublin's Q102 country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/679cae225b89a.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" tags="pop" homepage="http://www.q102.ie/",Dublin's Q102
 https://onic.dublin.live.stream.broadcasting.news/stream-q102
-#EXTINF:0,Midwest Radio country="Ireland" countrycode="IE" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg" country="Ireland" codec="AAC+" bitrate="128" hls="1" stream_type="hls" homepage="https://www.midwestradio.ie/",Midwest Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.m3u8
-#EXTINF:0,Today FM 80's country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.todayfm.com/favicon.ico?v=11" country="Ireland" codec="AAC" bitrate="64" stream_type="generic" tags="80's hits" homepage="https://www.todayfm.com/",Today FM 80's
 https://edge3.audioxi.com/T80
-#EXTINF:0,BFBS Northern Ireland country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://radio.bfbs.com/icons/icon-512x512.png?v=0afec91a27aaa6d57f2b000c6fbe8cac" country="Ireland" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://radio.bfbs.com/stations/bfbs-northern-ireland",BFBS Northern Ireland
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs4.aac
-#EXTINF:0,Onic Kids country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eecf376f000.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="kids" homepage="https://www.onic.ie/player/onic-kids/",Onic Kids
 https://live.onic.ie/stream-kids?_=661229
-#EXTINF:0,Tipperary Mid West Community Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://www.tippmidwestradio.com/player/images/tmwr-logo-272x90.png" country="Ireland" codec="MP3" stream_type="mp3_direct" homepage="https://www.tippmidwestradio.com/",Tipperary Mid West Community Radio
 https://rsstreaming.com/proxy/tippmwr/stream?type=.mp3
-#EXTINF:0,Scariff Bay Community Radio country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.scariffbayradio.com/",Scariff Bay Community Radio
 https://s4.radio.co/s87ac5cf5a/listen
-#EXTINF:0,LMFM country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/616/5d5138dc14031.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" homepage="https://www.lmfm.ie/",LMFM
 https://wg.cdn.tibus.net/LMFM?aw_0_1st.playerId=wireless-website&listenerid=94d1ac3bf877b65e4e17cd7e9bfec132&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&_=284507
-#EXTINF:0,Onic Rock country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eed19d50886.png" country="Ireland" codec="AAC" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.onic.ie/player/onic-rock/",Onic Rock
 https://live.onic.ie/stream-rock?_=630901
-#EXTINF:0,Kfm 97.6 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mmo.aiircdn.com/516/607824528e9c8.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.kfmradio.com/",Kfm 97.6
 https://live-bauerie.sharp-stream.com/KFM?_=668840
-#EXTINF:0,Classic Hits America country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="hits america" homepage="https://www.classichits.ie",Classic Hits America
 http://quincy.torontocast.com:2080/stream
-#EXTINF:0,Classic Hits Europe country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="classic hits europe" homepage="https://www.classichits.ie",Classic Hits Europe
 http://quincy.torontocast.com:1580/stream
-#EXTINF:0,UCB Ireland country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="256" stream_type="aac_direct" tags="Various" homepage="http://www.ucbireland.ie",UCB Ireland
 http://stream.btsstream.com:18022/ucbireland.aac
-#EXTINF:0,Radio Cenzura country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://radiocenzura.pl/wp-content/uploads/2020/06/RC-LOGO-long-white.png" country="Ireland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radiocenzura.pl/",Radio Cenzura
 http://live.radiocenzura.pl:8000/radio.mp3
-#EXTINF:0,CLASSIC HITS anni 70 80 90 country="Ireland" countrycode="IE" codec="AAC+"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="AAC+" bitrate="192" stream_type="generic" tags="oldies" homepage="https://www.classichits.ie",CLASSIC HITS anni 70 80 90
 http://classichitsradio.streamingmedia.it:8017/play
-#EXTINF:0,BRIAN DALY country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="community radio,religion" homepage="https://www.lifefm.ie/",BRIAN DALY
 https://uksoutha.streaming.broadcast.radio:28140/lifefm
-#EXTINF:0,Classic Hits C100 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="70s 80s" homepage="https://www.classichits.ie",Classic Hits C100
 http://www1.c1hundred.co.uk:7146/C100
-#EXTINF:0,Timewarp Ireland country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/110200.v3.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://timewarpireland.com/",Timewarp Ireland
 https://broadcast.shoutstream.co.uk:8052/stream
-#EXTINF:0,Radio C Luxembourg - Alternative Music and Classic Hits country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Ireland" codec="AAC" stream_type="generic" tags="rock" homepage="https://www.radioc.eu",Radio C Luxembourg - Alternative Music and Classic Hits
 http://frontend.streamonkey.net/radioc-live/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Radio Maria Ireland - 128 kbit/s country="Ireland" countrycode="IE"
+#EXTINF:-1 tvg-country="IE" country="Ireland" tags="talk",Radio Maria Ireland - 128 kbit/s
 http://dreamsiteradiocp2.com:8014/stream/1/
-#EXTINF:0,Jazz Radio Ireland country="Ireland" countrycode="IE"
+#EXTINF:-1 tvg-country="IE" country="Ireland" tags="acid_jazz",Jazz Radio Ireland
 http://carina.streamerr.co:8116/stream
-#EXTINF:0,Onic Pride Vibes country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eed032f35db.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="pride,pride radio" homepage="https://www.onic.ie/player/onic-pride-vibes/",Onic Pride Vibes
 https://live.onic.ie/stream-pride-vibes?_=895437
-#EXTINF:0,TodayFM 80s country="Ireland" countrycode="IE" codec="AAC"
+#EXTINF:-1 tvg-country="IE" country="Ireland" codec="AAC" bitrate="64" stream_type="generic" tags="oldies",TodayFM 80s
 http://stream.audioxi.com/T80

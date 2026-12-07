@@ -1,266 +1,266 @@
 #EXTM3U
 # PACK: 丹麦电台包
-#EXTINF:0,Danmarks Radio P2 country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical,intelligent,modern rock" homepage="https://www.dr.dk/lyd/p2",Danmarks Radio P2
 https://live-icy.dr.dk/A/A27L.mp3
-#EXTINF:0,DR p4 København country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dr.dk/lyd/programmer",DR p4 København
 http://live-icy.gss.dr.dk/A/A08H.mp3
-#EXTINF:0,DR P3 country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" tags="pop,rock" homepage="http://www.dr.dk/p3",DR P3
 http://live-icy.dr.dk/A/A05H.mp3
-#EXTINF:0,Retro Radio country="Denmark" countrycode="DK" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="AAC+" bitrate="128" tags="oldies,retro" homepage="http://www.retro-radio.dk/",Retro Radio
 http://stream128.retro-radio.dk/retro
-#EXTINF:0,Radio Soft country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://listenapi.s3.amazonaws.com/img/ConfigWebListenBarLogoImageUrl/212.jpg?ver=1490197142" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="soft pop" homepage="http://www.radioplay.dk/radiosoft",Radio Soft
 http://tx-bauerdk.sharp-stream.com/http_live.php?i=radiosoft_dk_mp3
-#EXTINF:0,DR P8 Jazz country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="jazz" homepage="https://dr.dk/lyd/p8jazz",DR P8 Jazz
 http://live-icy.gss.dr.dk/A/A22H.mp3
-#EXTINF:0,Radio 100 country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/178.svg" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,romantic,music" homepage="https://radioplay.dk/radio-100/",Radio 100
 https://live-bauerdk.sharp-stream.com/radio100_dk_mp3
-#EXTINF:0,DR P4 Fyn country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional radio" homepage="http://www.dr.dk/p4fyn",DR P4 Fyn
 http://live-icy.gslb01.dr.dk/A/A07H.mp3
-#EXTINF:0,Party Fm country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.partyfm.dk/",Party Fm
 http://stream1.partyfm.dk/Party320
-#EXTINF:0,Nova FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/174.jpg?ver=1490690222" country="Denmark" codec="MP3" bitrate="128" homepage="http://www.novafm.dk/",Nova FM
 https://live-bauerdk.sharp-stream.com/nova_dk_mp3
-#EXTINF:0,DR P6 Beat country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dr.dk/lyd/programmer",DR P6 Beat
 http://live-icy.gss.dr.dk/A/A29H.mp3
-#EXTINF:0,Radio Folk country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" country="Denmark" codec="MP3" tags="cultural news,culture,danish,denmark,folk,global,heritage,nordic folk,traditional folk,world" homepage="https://radiofolk.dk/",Radio Folk
 http://stream.radiojar.com/fqt2y0ds97zuv
-#EXTINF:0,DR P4 Østjyllands Radio country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional radio" homepage="http://www.dr.dk/p4aarhus",DR P4 Østjyllands Radio
 http://live-icy.gslb01.dr.dk/A/A14H.mp3
-#EXTINF:0,Always Elvis Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://cdn6.aptoide.com/imgs/c/3/b/c3b89d33b4eda78e379811a3993c2d48_icon.png?w=128" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" tags="50s,50's,elvis presley,oldies" homepage="https://www.memphismansion.com/",Always Elvis Radio
 http://radioserver.dk/alwayselvisradio
-#EXTINF:0,Classic Rock Danmark country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="rock,punk,retro,rock fra dit liv!" homepage="https://classicrock.dk/station/dk",Classic Rock Danmark
 https://netradio.classicfm.dk/classicrock
-#EXTINF:0,POP FM DK country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000s,oldies,eighties,nineties,pop,pop rock" homepage="https://radioplay.dk/pop-fm/",POP FM DK
 http://live-bauerdk.sharp-stream.com/popfm128.mp3
-#EXTINF:0,The Voice - Danmarks Hitstation country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/173.jpg" country="Denmark" codec="MP3" bitrate="128" homepage="https://radioplay.dk/the-voice/",The Voice - Danmarks Hitstation
 https://live-bauerdk.sharp-stream.com/thevoice_dk_mp3
-#EXTINF:0,Radio ABC country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://radio.side-walk.dk/logos/KXRtPsQK5qjFmR5jvUpGRjSlQVsz7m2icSZsSfUs.png" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" tags="pop" homepage="https://radioabc.dk/",Radio ABC
 https://radioserver.dk/abc
-#EXTINF:0,Classic FM country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" tags="70s,80s,90s,classic hits" homepage="http://classicfm.dk/",Classic FM
 http://webradio.classicfm.dk/classichorsens
-#EXTINF:0,Radio Viva country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="90s,pop" homepage="https://radioviva.dk/",Radio Viva
 https://stream.probroadcast.dk/radioviva
-#EXTINF:0,Radio Alfa country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioalfa.dk/",Radio Alfa
 https://radioserver.dk/alfa
-#EXTINF:0,Skala FM country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2024/08/cropped-favicon_skala-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="hits,local radio,music" homepage="http://www.skala.fm/",Skala FM
 http://webradio.skala.fm/kolding
-#EXTINF:0,80's Hits country="Denmark" countrycode="DK" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radiostationer.dk" country="Denmark" codec="AAC+" bitrate="96" stream_type="aac_direct" homepage="https://radiostationer.dk/187-80-s-hits.html",80's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP04.aac
-#EXTINF:0,ANR country="Denmark" countrycode="DK" language="danish" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://anr.dk/img/favicon.png" country="Denmark" codec="AAC+" bitrate="256" stream_type="generic" homepage="http://anr.dk/",ANR
 http://stream.anr.dk/anr
-#EXTINF:0,World Music Radio country="Denmark" countrycode="DK" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-language="english" tvg-logo="https://cdn.onlineradiobox.com/img/logo/2/87222.v2.png" country="Denmark" codec="AAC+" bitrate="128" stream_type="generic" tags="pop,rock" homepage="http://www.wmr.radio/",World Music Radio
 http://stream.wlmm.dk:8010/wmr
-#EXTINF:0,DR P4  Midt & Vest country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="128" tags="adult contemporary" homepage="https://www.dr.dk/lyd/p4vest",DR P4  Midt & Vest
 https://live-icy.dr.dk/A/A09L.mp3
-#EXTINF:0,Tango Copenhagen country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://tangocopenhagen.radio/wp-content/uploads/2019/03/logo-square-large-2-comp.png" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tangocopenhagen.radio/",Tango Copenhagen
 https://tangocopenhagen.stream.laut.fm/tangocopenhagen?pl=m3u&t302=2026-01-15_07-29-52&uuid=2ce4484f-6ce9-4c5b-893f-fae1c3a7de8c
-#EXTINF:0,DR P4 København (MP3) country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.dr.dk/p4kbh",DR P4 København (MP3)
 http://live-icy.dr.dk/A/A08H.mp3
-#EXTINF:0,nordic lodge copenhagen country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.nordiclodgeradio.com/",nordic lodge copenhagen
 http://radio.streemlion.com:1160/stream
-#EXTINF:0,myROCK country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/apple-touch-icon.png" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioplay.dk/myrock/",myROCK
 https://live-bauerdk.sharp-stream.com/myrock_dk_mp3
-#EXTINF:0,100% Kim Larsen country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.kimlarsen.dk/favicon.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.kimlarsen.dk/",100% Kim Larsen
 http://stream2.wlmm.dk/kimlarsenmp3
-#EXTINF:0,PartyFM country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="320" stream_type="generic" tags="90s,club,deejay,house,party,party hits,remixes,techno" homepage="https://www.partyfm.dk/",PartyFM
 http://stream.partyfm.dk/Party320/
-#EXTINF:0,Alfa Gold country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://alfa.side-walk.dk/logos/kbuDQjAaWNzpjRIfEl9MXPUWj7CHYH9BJcZAIEo9.png" country="Denmark" codec="MP3" stream_type="generic" homepage="https://www.radioalfa.dk/",Alfa Gold
 https://radioserver.dk/alfaevent
-#EXTINF:0,DR P4 Nordjylland country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" tags="regional radio" homepage="http://www.dr.dk/p4nord",DR P4 Nordjylland
 http://live-icy.gslb01.dr.dk/A/A10H.mp3
-#EXTINF:0,Charlie Classical country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://charlie.nu/" country="Denmark" codec="MP3" bitrate="320" tags="classical" homepage="https://charlie.nu/",Charlie Classical
 https://ec6.yesstreaming.net:4365/stream
-#EXTINF:0,go!FM country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://www.gofm.dk/wp-content/uploads/2017/08/cropped-gofm-logo-512-32x32.png" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" tags="pop rock" homepage="https://www.gofm.dk/",go!FM
 https://radioserver.dk/gofm
-#EXTINF:0,2town Radio country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://s0.wp.com/i/blank.jpg" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.2town-radio.dk/",2town Radio
 http://streaming.radio.co/sd9d980ff0/listen
-#EXTINF:0,Music for Dreams Radio country="Denmark" countrycode="DK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="english" country="Denmark" codec="MP3" bitrate="128" tags="belaric" homepage="https://www.musicfordreams.dk/radio/",Music for Dreams Radio
 http://s2.radio.co/s0f2948883/listen
-#EXTINF:0,Radio Limfjord country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radiolimfjord.dk/",Radio Limfjord
 http://media.limfjordnetradio.dk/limfjord128
-#EXTINF:0,POP FM 80er country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/hmpru8q4znst.jpg" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="80s" homepage="https://radioplay.dk/pop-fm-80er",POP FM 80er
 https://live-bauerdk.sharp-stream.com//popfm80.mp3
-#EXTINF:0,Charlie Tourist (Sydvest) country="Denmark" countrycode="DK" language="danish,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english,german" tvg-logo="https://charlie.nu/" country="Denmark" codec="MP3" bitrate="320" tags="sprechen,tale,talk" homepage="https://charlie.nu/",Charlie Tourist (Sydvest)
 https://ec6.yesstreaming.net:4385/stream
-#EXTINF:0,Globus Guld country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="oldies" homepage="http://globusguld.dk/",Globus Guld
 http://stream.wlmm.dk/;
-#EXTINF:0,Vinyl Hits country="Denmark" countrycode="DK" language="danish" codec="AAC"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://www.radio.de/images/broadcasts/4b/fb/128106/1/c300.png" country="Denmark" codec="AAC" bitrate="128" stream_type="generic" tags="2000s" homepage="https://vinylhits.dk/",Vinyl Hits
 http://stream.vinylhits.dk/vinylaac
-#EXTINF:0,DR P4 Sjælland country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional radio" homepage="http://www.dr.dk/p4sjaelland",DR P4 Sjælland
 http://live-icy.gslb01.dr.dk/A/A11H.mp3
-#EXTINF:0,Danmarks Radio P4; Trekanten country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="public radio" homepage="https://www.dr.dk/radio",Danmarks Radio P4; Trekanten
 http://live-icy.gslb01.dr.dk/A/A13H.mp3
-#EXTINF:0,M-Jazz Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.mjazzradio.com/wp-content/uploads/2026/04/MJazzRadio-Cropped.png" country="Denmark" codec="MP3" bitrate="320" homepage="https://mjazzradio.com/",M-Jazz Radio
 https://fra-pioneer01.dedicateware.com:1465/stream
-#EXTINF:0,Plantland Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.plantlandradio.com/favicon.png" country="Denmark" codec="MP3" bitrate="192" tags="ambient,bio-sonification,experimental,plantmusic,ralaxing" homepage="https://www.plantlandradio.com/",Plantland Radio
 https://radio.plantlandradio.com/listen/plantland_radio/radio.mp3
-#EXTINF:0,Retro-Radio Millennium country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="retro" homepage="https://www.retro-radio.dk/",Retro-Radio Millennium
 http://tx-2.retro-radio.dk/TX-2
-#EXTINF:0,Radio Alfa Aarhus country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioalfa.dk/",Radio Alfa Aarhus
 https://radioserver.dk/alfaaarhus
-#EXTINF:0,Dansktop Kanalen country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://dansktopkanalen.dk/",Dansktop Kanalen
 https://netradio.classicfm.dk/dansktop
-#EXTINF:0,Radio Mælkebøtten country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" tags="jazz" homepage="http://radiomb.dk/",Radio Mælkebøtten
 http://live2.rcast.net:8722/;stream
-#EXTINF:0,Rockkanalen country="Denmark" countrycode="DK" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.kanalplus.fm/favicon.ico" country="Denmark" codec="AAC+" bitrate="128" stream_type="generic" tags="rock,pop rock" homepage="http://www.kanalplus.fm/rockkanalen",Rockkanalen
 http://stream.kanalplus.fm/kp96
-#EXTINF:0,DR P5 country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="danmarks radio,dr,public radio" homepage="http://www.dr.dk/p5",DR P5
 http://live-icy.gslb01.dr.dk/A/A25H.mp3
-#EXTINF:0,DR P5 København country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/ba/DR_P5_2017_logo.png" country="Denmark" codec="MP3" bitrate="128" tags="danmarks radio,dr,public radio" homepage="https://www.dr.dk/radio/p5",DR P5 København
 http://live-icy.dr.dk/A/A25H.mp3
-#EXTINF:0,Radio Alfa Silkeborg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioalfa.dk/",Radio Alfa Silkeborg
 https://radioserver.dk/alfasilk
-#EXTINF:0,PartyRadio.pro country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://stream.partyradio.pro/static/uploads/partyradio/album_art.1785776464.png" country="Denmark" codec="MP3" tags="va" homepage="https://partyradio.pro/",PartyRadio.pro
 https://stream.partyradio.pro/listen/partyradio/stream
-#EXTINF:0,DR P5 Trekanten country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.dr.dk/p5",DR P5 Trekanten
 http://live-icy.gslb01.dr.dk/A/A23H.mp3
-#EXTINF:0,The Lake Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://thelakeradio.com/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="art radio,independent,random" homepage="http://thelakeradio.com/",The Lake Radio
 http://hyades.shoutca.st:8627/
-#EXTINF:0,TechnoBase.FM - MP3 192k country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="electronic",TechnoBase.FM - MP3 192k
 http://listen.technobase.fm/tunein-mp3-pls
-#EXTINF:0,Vinylhits.dk country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" stream_type="generic" tags="80s,90s,hits,vinyl" homepage="https://vinylhits.dk/",Vinylhits.dk
 http://stream.vinylhits.dk/vinylmp3
-#EXTINF:0,Radio Viborg country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://radioviborg.dk/wp-content/uploads/2017/09/cropped-favicon-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="news,pop" homepage="https://radioviborg.dk/#",Radio Viborg
 https://webradio.radioviborg.dk/viborg
-#EXTINF:0,Radio VLR country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://vlr.dk/wp-content/uploads/sites/3/2024/08/cropped-favicon_vlr-1-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://vlr.dk/",Radio VLR
 https://netradio.vlr.dk/vlr8d
-#EXTINF:0,DR P4 Esbjerg country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional radio" homepage="http://www.dr.dk/p4esbjerg",DR P4 Esbjerg
 http://live-icy.gslb01.dr.dk/A/A15H.mp3
-#EXTINF:0,Danmarks Radio P6 country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="danish,music,talk" homepage="https://www.dr.dk/radio/oversigt",Danmarks Radio P6
 https://live-icy.dr.dk/A/A29H.mp3
-#EXTINF:0,Radio Koge country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.sn.dk/",Radio Koge
 http://stream.wlmm.dk/stream/53/;
-#EXTINF:0,Radio Øst FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://oestfm.dk/wp-content/themes/oestfm/images/logo.png" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" homepage="http://oestfm.dk/",Radio Øst FM
 https://stream.probroadcast.dk/oestfmmp3
-#EXTINF:0,DR P5 Esbjerg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dr.dk/lyd/programmer",DR P5 Esbjerg
 https://live-icy.dr.dk/A/A26H.mp3
-#EXTINF:0,Radio 40plus country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radio40plus.dk/images/logo_rund_150.png" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radio40plus.dk/",Radio 40plus
 http://stream.radiosolutions.dk/radio40plus
-#EXTINF:0,Radio M country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" homepage="https://radiom.dk/",Radio M
 https://radioserver.dk/radiom
-#EXTINF:0,Limfjord Plus Slager country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.limfjordplus.dk/",Limfjord Plus Slager
 http://media.limfjordnetradio.dk/plusslager128
-#EXTINF:0,DR Ramasjang/Ultra Radio country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="http://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.dr.dk/radio/live/ramasjangradio",DR Ramasjang/Ultra Radio
 http://live-icy.gss.dr.dk/A/A24H.mp3
-#EXTINF:0,DR P5 Østjylland country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dr.dk/lyd/programmer",DR P5 Østjylland
 https://live-icy.dr.dk/A/A24H.mp3
-#EXTINF:0,The Voice country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/173.svg?ver=1490628415" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radioplay.dk/the-voice/",The Voice
 http://live-bauerdk.sharp-stream.com/voice128.mp3
-#EXTINF:0,Retro-Radio Jul country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.retro-radio.dk/netradio/jul.php",Retro-Radio Jul
 http://isstream.kanalplus.fm/TX-1
-#EXTINF:0,902 FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.902fm.com/____impro/1/onewebmedia/800p%20kun902%20VT2___serialized3.png?etag=W%2F%22c3d20-633d44e5%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=440%2B440" country="Denmark" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.902fm.com/",902 FM
 http://s38.myradiostream.com:8598/.mp3
-#EXTINF:0,WMR - World Music Radio country="Denmark" countrycode="DK" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="AAC+" bitrate="96" stream_type="generic" tags="world" homepage="https://www.wmr.dk/#",WMR - World Music Radio
 https://stream.probroadcast.dk/wmr
-#EXTINF:0,DLF aktuelle Presseschau country="Denmark" countrycode="DK" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="german" country="Denmark" codec="MP3" stream_type="mp3_direct" tags="internationale presseschau,lokale presseschau,nachrichten" homepage="https://www.deutschlandfunk.de/",DLF aktuelle Presseschau
 https://ondemand-mp3.dradio.de/file/dradio/presseschau/presseschau.mp3
-#EXTINF:0,Boybands Forever country="Denmark" countrycode="DK" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://cdn.onlineradiobox.com/img/l/9/130269.v1.png" country="Denmark" codec="AAC+" bitrate="95" stream_type="aac_direct" homepage="https://radioplay.dk/",Boybands Forever
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
-#EXTINF:0,Radio Playback country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radioplayback.dk/wp-content/uploads/2020/02/RPB-logo-e1581174186741.png" country="Denmark" codec="MP3" stream_type="generic" homepage="http://www.radioplayback.dk/",Radio Playback
 https://stream02.radioplayback.dk/stream
-#EXTINF:0,Radio 7 Ravensburg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" tags="alles" homepage="https://radio7.de/",Radio 7 Ravensburg
 https://streams.radio7.de/rv/mp3-192/web/
-#EXTINF:0,Globus Guld Country country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://globusguld.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" tags="country" homepage="https://globusguld.dk/",Globus Guld Country
 https://stream.probroadcast.dk/guldcountrymp3
-#EXTINF:0,Radio Haderslev country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radiohaderslev.dk/wp-content/uploads/2018/12/RadioHaderslev_PNG.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radiohaderslev.dk/",Radio Haderslev
 http://media.wlmm.dk/radiohaderslevmp3
-#EXTINF:0,Skaga FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://skagafm.dk/skagafm/wp-content/uploads/Logo.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://skagafm.dk/",Skaga FM
 http://stream.wlmm.dk/skagafm.m3u
-#EXTINF:0,Classic FM (Fyn) country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://classicfm.dk/",Classic FM (Fyn)
 https://netradio.classicfm.dk/cla12a
-#EXTINF:0,Radio Ost FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://oestfm.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" homepage="https://oestfm.dk/",Radio Ost FM
 http://stream.wlmm.dk/oestfmmp3
-#EXTINF:0,Radio Solo country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radiosolo.dk/wp-content/uploads/2021/06/radiosolo.svg" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radiosolo.dk/",Radio Solo
 https://radioserver.dk/solo
-#EXTINF:0,Esbjerg Classic FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://classicfm.dk/",Esbjerg Classic FM
 https://webradio.classicfm.dk/classicvejle
-#EXTINF:0,Radio VLR - Classic Christmas country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://vlr.dk/wp-content/uploads/sites/3/2024/08/cropped-favicon_vlr-1-180x180.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://vlr.dk/",Radio VLR - Classic Christmas
 https://netradio.vlr.dk/popup2
-#EXTINF:0,Globus Guld Jul country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="christmas,holiday" homepage="https://globusguld.dk/globus-guld-jul/",Globus Guld Jul
 https://stream.probroadcast.dk/guldjul
-#EXTINF:0,Radio Varde country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://wlmm.dk/varde/",Radio Varde
 http://stream.wlmm.dk/radiovardemp3
-#EXTINF:0,Globus Guld Tonder country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="icecast" homepage="https://globusguld.dk/programmer/",Globus Guld Tonder
 http://media.wlmm.dk:8000/guldtoender
-#EXTINF:0,Radio Helsingør FM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://fmscan.org/favicon.ico" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://fmscan.org/net.php?sid=27452&pxf=Radio+Helsing%F8r+FM&m=s&r=f&itu=0",Radio Helsingør FM
 https://stream.radiohelsingor.dk/rh
-#EXTINF:0,Lumi Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.folketsradio.dk/",Lumi Radio
 http://stream2.wlmm.dk/syddanmark.m3u
-#EXTINF:0,Din Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://classicrock.dk/",Din Radio
 http://stream.wlmm.dk/DinRadiomp3
-#EXTINF:0,DR P5 Midt/Vest country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.dr.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dr.dk/lyd/programmer",DR P5 Midt/Vest
 https://live-icy.dr.dk/A/A17H.mp3
-#EXTINF:0,Radio Alfa Midtjylland country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://alfa.side-walk.dk/logos/xEEssAXlAQ8G3lsJEBO21sOH2bkrz0SoiG1ZroEs.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioalfa.dk/",Radio Alfa Midtjylland
 https://radioserver.dk/alfamidt
-#EXTINF:0,Limfjord Plus country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.limfjordplus.dk/",Limfjord Plus
 http://media.limfjordnetradio.dk/plus128
-#EXTINF:0,Radio Alfa Viborg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radioserver.dk/alfaviborg",Radio Alfa Viborg
 https://radioserver.dk/alfaviborg
-#EXTINF:0,Retro1 country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.retro-radio.dk/",Retro1
 http://streammp3.retro-radio.dk/retro-mp3
-#EXTINF:0,SkagaFM country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://skagafm.dk/skagafm/wp-content/uploads/2024/08/cropped-Skaermbillede-2024-08-29-kl.-14.20.49-180x180.png" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" homepage="https://skagafm.dk/radio/",SkagaFM
 https://stream.probroadcast.dk/skagafm
-#EXTINF:0,Radio Midtsjælland country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radiomidt.dk/img/radiomidt_logo.png" country="Denmark" codec="MP3" stream_type="mp3_direct" homepage="https://radiomidt.dk/",Radio Midtsjælland
 http://player.radiomidt.dk/broadwave.mp3
-#EXTINF:0,Radio FLR country="Denmark" countrycode="DK" language="Danish" codec="AAC"
+#EXTINF:-1 tvg-country="DK" tvg-language="Danish" tvg-logo="http://radioflr.dk/wp-content/uploads/2025/12/RadioFLR_Logo.png" country="Denmark" codec="AAC" bitrate="192" stream_type="generic" tags="pop" homepage="https://radioflr.dk/",Radio FLR
 https://faxe.jtw.dk/stream
-#EXTINF:0,Det Rigtige Faaborg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" homepage="https://www.detrigtigefaaborg.dk/",Det Rigtige Faaborg
 http://stream2.wlmm.dk/detrigtigefaaborg
-#EXTINF:0,Psyradio - Chillout country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://psyradio.fm/",Psyradio - Chillout
 http://komplex2.psyradio.org:8020/chillout/;
-#EXTINF:0,Vox Pop country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://midlar.fo/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://midlar.fo/",Vox Pop
 http://stream.midlar.fo/voxpop-128
-#EXTINF:0,Limfjord Slager country="Denmark" countrycode="DK" codec="AAC"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://limfjordslager.dk/____impro/1/onewebmedia/Limfjord-Slager_horisontal%20ny.png?etag=W%2F%221a02b-5a3eace3%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=300%2B77&extract=0%2B0%2B300%2B77" country="Denmark" codec="AAC" bitrate="64" stream_type="generic" homepage="http://limfjordslager.dk/index.html",Limfjord Slager
 https://media.limfjordnetradio.dk/plusslageraac
-#EXTINF:0,UMLANDO Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.umlando.dk/",UMLANDO Radio
 https://a2.asurahosting.com:6520/radio.mp3
-#EXTINF:0,Radio Ringkøbing country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://fmscan.org/net.php?sid=23590&pxf=Radio+Ringk%F8bing&m=s&r=f&itu=0",Radio Ringkøbing
 http://netradio.radioringkobing.dk:8000/;
-#EXTINF:0,TechnoBase.FM - AACplus 96k country="Denmark" countrycode="DK" codec="AAC"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="AAC" bitrate="96" stream_type="generic" tags="electronic",TechnoBase.FM - AACplus 96k
 http://listen.technobase.fm/tunein-aacplus-pls
-#EXTINF:0,Radio Boost country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioboost.dk/",Radio Boost
 http://6434.cloudrad.io:8066/;
-#EXTINF:0,r8Dio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://r8dio.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://r8dio.dk/",r8Dio
 https://s3.radio.co/s7cd1ffe2f/listen
-#EXTINF:0,Mix FM Gribskov， Retro Nord country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="160" stream_type="generic" homepage="https://www.flrnord.dk/",Mix FM Gribskov, Retro Nord
 https://netradio.mixfm.dk/stream
-#EXTINF:0,Nova country="Denmark" countrycode="DK" language="dansk/oldnordisk" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="dansk/oldnordisk" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/apple-touch-icon.png" country="Denmark" codec="MP3" bitrate="128" homepage="https://radioplay.dk/nova/",Nova
 http://live-bauerdk.sharp-stream.com/nova128.mp3
-#EXTINF:0,Radio Odsherred country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" stream_type="mp3_direct" homepage="http://www.radioodsherred.dk/",Radio Odsherred
 http://87.104.40.139:88/broadwave.mp3
-#EXTINF:0,Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.knr.dk/",Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr
 https://live-bauerdk.sharp-stream.com/radiosoft_dk_tunein_mp3
-#EXTINF:0,NMRadio country="Denmark" countrycode="DK" language="arabic,danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="arabic,danish" tvg-logo="https://nmradio.dk/wp-content/uploads/2023/07/afspiller-bg.jpg" country="Denmark" codec="MP3" bitrate="320" tags="arabic,community radio,danish,talk" homepage="https://nmradio.dk/",NMRadio
 http://5.56.158.246:8000/stream
-#EXTINF:0,Norea Radio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://webradio.norea.dk/picture/logo2020.png" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://webradio.norea.dk/",Norea Radio
 http://radio.norea.dk:8080/;
-#EXTINF:0,Radio Fasanen Frederiksberg country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://www.radiokultur.dk/favicon.ico" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiokultur.dk/",Radio Fasanen Frederiksberg
 https://c14.radioboss.fm:18228/stream
-#EXTINF:0,Radio Alfa Skive country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioalfa.dk/",Radio Alfa Skive
 https://radioserver.dk/alfaskive
-#EXTINF:0,QuranRadio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.anr.dk/",QuranRadio
 http://islamicbulletin.site:8108/stream
-#EXTINF:0,Utas-Fanradio country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="http://www.anr.dk/",Utas-Fanradio
 http://uta.tunefm.de:8600/autodj
-#EXTINF:0,Radio ALR country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.radioalr.dk/",Radio ALR
 http://streamer.radio.co/s6a9beb92e/listen
-#EXTINF:0,Radio Limfjord 107.8 country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" tvg-logo="http://media.wlmm.dk/favicon.ico" country="Denmark" tags="top_40",Radio Limfjord 107.8
 http://media.wlmm.dk/limfjordstream/1
-#EXTINF:0,Solo FM Radio country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://radioserver.dk/favicon.ico" country="Denmark" tags="folk",Solo FM Radio
 https://radioserver.dk/solohern
-#EXTINF:0,Maxximum country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://stream1.partyfm.dk/favicon.ico" country="Denmark" tags="techno",Maxximum
 https://stream1.partyfm.dk/Party256
-#EXTINF:0,Radio Jesucristo el Libertador radio country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" country="Denmark" tags="christian",Radio Jesucristo el Libertador radio
 http://radio.norea.dk:8080/
-#EXTINF:0,Radio SLR Vordingborg country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" country="Denmark" tags="80s",Radio SLR Vordingborg
 https://stream.probroadcast.dk/vordingborgmp3
-#EXTINF:0,Globus Guld - Esbjerg country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" country="Denmark" tags="90s",Globus Guld - Esbjerg
 https://stream.probroadcast.dk/guldesbjerg
-#EXTINF:0,Globus Guld Evergreens Radio country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" country="Denmark" tags="70s",Globus Guld Evergreens Radio
 https://stream.probroadcast.dk/evergreensmp3
-#EXTINF:0,Rar country="Denmark" countrycode="DK" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="DK" tvg-language="english" country="Denmark" codec="AAC+" bitrate="47" stream_type="generic" tags="tec" homepage="https://rar/",Rar
 http://techno-low.rautemusik.fm/
-#EXTINF:0,X FM K country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" homepage="https://uniradioen.dk/",X FM K
 https://uniradio.out.airtime.pro/uniradio_a
-#EXTINF:0,Free FM World - Denmark country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://rocafmadrid.radioca.st/favicon.ico" country="Denmark" tags="disco",Free FM World - Denmark
 https://rocafmadrid.radioca.st/dk

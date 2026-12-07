@@ -1,124 +1,124 @@
 #EXTM3U
 # PACK: 立陶宛电台包
-#EXTINF:0,Super FM country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="http://www.superfmradio.lt/favicon.ico" country="Lithuania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop" homepage="http://www.superfmradio.lt/",Super FM
 http://82.140.131.217:8000/superfm.mp3
-#EXTINF:0,Relax FM Senti country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://relaxfm.lt/",Relax FM Senti
 https://klausyk.radijas.lt/listen/sentimentai/live
-#EXTINF:0,Radiocentras country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://rczipbucket.s3.eu-north-1.amazonaws.com/rc/1665234650.jpg" country="Lithuania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop rock" homepage="https://rc.lt/",Radiocentras
 https://stream2.rockfm.lt/crf128.mp3
-#EXTINF:0,Neringa fm * country="Lithuania" countrycode="LT" codec="AAC+"
+#EXTINF:-1 tvg-country="LT" tvg-logo="http://185.11.24.72:8000/neringafm" country="Lithuania" codec="AAC+" bitrate="128" stream_type="icecast" tags="electronic" homepage="https://neringafm.lt/listen-neringa-fm-online/",Neringa fm *
 http://185.11.24.72:8000/neringafm
-#EXTINF:0,M-1 [AAC] country="Lithuania" countrycode="LT" language="Lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="Lithuanian" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" tags="uab m-1" homepage="http://www.m-1.fm/",M-1 [AAC]
 http://stream.m-1.fm/M-1aacp
-#EXTINF:0,TOPFM country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://topfm.lt/img/tamsus.png" country="Lithuania" codec="MP3" bitrate="320" stream_type="generic" homepage="https://topfm.lt/",TOPFM
 https://radio.topfm.lt/listen/topfm/topfm-320
-#EXTINF:0,RELAX FM Lietuva country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="https://relaxfm.lt/wp-content/uploads/2018/12/cropped-r-relax-fm-copy-1-192x192.png" country="Lithuania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="lithuania,pop" homepage="https://relaxfm.lt/",RELAX FM Lietuva
 https://stream1.relaxfm.lt/relaxfm128.mp3
-#EXTINF:0,Radijo stotis Lietus country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="http://www.radijas.fm/media/_catalog/www.radijas.fm-radijo-stotis-lietus.png" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.lietus.fm/",Radijo stotis Lietus
 https://radio.m-1.fm/LIETUS
-#EXTINF:0,ZIP FM country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="https://zipfm.lt/wp-content/uploads/2023/11/cropped-zipfm-icon-180x180.png" country="Lithuania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://www.zipfm.lt/",ZIP FM
 https://stream1.zipfm.lt/zipfm128.mp3
-#EXTINF:0,Radio R country="Lithuania" countrycode="LT" language="lithuanian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian,russian" country="Lithuania" codec="MP3" bitrate="128" tags="pop" homepage="https://radior.lt/",Radio R
 https://stream1.relaxfm.lt/rrb128.mp3
-#EXTINF:0,Puko Radijas country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" homepage="https://pukas.lt/",Puko Radijas
 http://212.95.45.82:8000/stream
-#EXTINF:0,Radio Fiesta country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://radiofiesta.lt/wp-content/uploads/2023/02/RadioFiesta-logo-1.png" country="Lithuania" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radiofiesta.lt/",Radio Fiesta
 https://stream2.radiofiesta.lt/rfs128.mp3
-#EXTINF:0,MANO FM country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="128" homepage="http://manofm.lt/new/",MANO FM
 http://klausyk.manofm.lt:8000/Icecast2
-#EXTINF:0,Easy FM country="Lithuania" countrycode="LT" language="english,lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="english,lithuanian" country="Lithuania" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="rock,jazz,lounge" homepage="https://www.ziniuradijas.lt/easy-fm/",Easy FM
 https://netradio.ziniur.lt/easyfm.mp3
-#EXTINF:0,European Hit Radio country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" tags="ehr,pop" homepage="https://europeanhitradio.lt/",European Hit Radio
 https://stream.ehr.lt:8443/ehr
-#EXTINF:0,Gold FM country="Lithuania" countrycode="LT" codec="AAC"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://goldfm.lt/wp-content/uploads/2020/12/Gold_pilnas-300x136.png" country="Lithuania" codec="AAC" bitrate="192" homepage="https://goldfm.lt/",Gold FM
 http://stream.goldfm.lt/goldfm.aac
-#EXTINF:0,Žinių radijas [64 kbps MP3] country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="http://www.ziniuradijas.lt/favicon/mstile-70x70.png" country="Lithuania" codec="MP3" bitrate="64" stream_type="mp3_direct" homepage="http://www.ziniuradijas.lt/",Žinių radijas [64 kbps MP3]
 http://netradio.ziniur.lt/ziniur_64.mp3
-#EXTINF:0,Radio stotis Laluna country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://www.laluna.lt/favicon.ico" country="Lithuania" codec="MP3" bitrate="160" stream_type="generic" homepage="https://www.laluna.lt/",Radio stotis Laluna
 https://radio.m-1.fm/laluna/mp3
-#EXTINF:0,Pūkas 2 country="Lithuania" countrycode="LT" language="lietuvių" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lietuvių" tvg-logo="https://scontent.fkun2-1.fna.fbcdn.net/v/t39.30808-1/237186583_218050030330917_8268135555047002828_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s200x200&_nc_cat=101&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=1Qs_-wA2x6sQ7kNvwHlBfGG&_nc_oc=AdrzexU-h_3-Y-imvQ8m2DllB2_b9eJMCt3dSV5DV8qBLU9yywIecELTpYtr5QJKhAc&_nc_zt=24&_nc_ht=scontent.fkun2-1.fna&_nc_gid=tKQ5737IPApATx2tflViPg&_nc_ss=7f289&oh=00_AQIPzCESU5vIsfyFsywsBdMAiAzfjtbAxvITB2Qj2BuqDg&oe=6A98A6F8" country="Lithuania" codec="MP3" bitrate="112" tags="jazz,rock" homepage="https://pukas.lt/",Pūkas 2
 http://212.95.39.164:8074/stream
-#EXTINF:0,-=PoWeR=- country="Lithuania" countrycode="LT" language="english,lithuanian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="english,lithuanian,russian" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://powerradio.webstarts.com/",-=PoWeR=-
 https://cast1.my-control-panel.com/proxy/eventas/stream
-#EXTINF:0,Laluna [AAC] country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC+"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="http://laluna.lt/favicon.ico" country="Lithuania" codec="AAC+" bitrate="192" stream_type="generic" tags="uab radijo stotis laluna" homepage="http://laluna.lt/",Laluna [AAC]
 http://radio.m-1.fm/laluna/high
-#EXTINF:0,Kapsai country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="320" stream_type="icecast" tags="pop" homepage="https://www.facebook.com/radijaskapsai/",Kapsai
 http://91.211.246.42:8000/Kapsai-HD
-#EXTINF:0,Start FM 94.2 MHz Vilnius [MP3] country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="underground" homepage="http://www.startfm.lt/",Start FM 94.2 MHz Vilnius [MP3]
 http://eteris.startfm.lt/startfm.mp3
-#EXTINF:0,pmr.lt - world music radio country="Lithuania" countrycode="LT" codec="AAC+"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://pmr.lt/favicons/favicon-144x144.png" country="Lithuania" codec="AAC+" bitrate="192" stream_type="generic" tags="world" homepage="https://pmr.lt/",pmr.lt - world music radio
 http://pmr.lt/streams/pmr-1
-#EXTINF:0,Power Gold country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/117328.v2.png" country="Lithuania" codec="AAC" homepage="https://powerhitradio.lt/",Power Gold
 https://stream.powerhitradio.lt/PHR_GOLD_AAC
-#EXTINF:0,Радио Свободынх Народов country="Lithuania" countrycode="LT" language="komi,sakha,tatar,tyvan" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="komi,sakha,tatar,tyvan" country="Lithuania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="world" homepage="https://freenations.online/",Радио Свободынх Народов
 https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250
-#EXTINF:0,Palanga Street Radio country="Lithuania" countrycode="LT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="english" tvg-logo="https://palanga.live/assets/favicons/apple-icon-120x120.png" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" tags="eclectic" homepage="https://palanga.live/",Palanga Street Radio
 https://stream.palanga.live:8443/palanga128.mp3
-#EXTINF:0,Vilnius fm country="Lithuania" countrycode="LT" codec="AAC"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://vilniusfm.lt/favicon.ico" country="Lithuania" codec="AAC" bitrate="256" stream_type="generic" homepage="https://vilniusfm.lt/",Vilnius fm
 https://stream.vilniusfm.lt/stream
-#EXTINF:0,Pulsas country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://static.wixstatic.com/media/7757d3_77841452a4234261bc90518fa7aca7c4%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/7757d3_77841452a4234261bc90518fa7aca7c4%7emv2.png" country="Lithuania" codec="MP3" bitrate="320" stream_type="generic" homepage="https://pulsas.lt/",Pulsas
 https://pulsas.lt/stream
-#EXTINF:0,Geras FM country="Lithuania" countrycode="LT" language="lithuanian" codec="AAC"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="https://www.gerasfm.lt/wp-content/uploads/2018/07/cropped-gerasfm-192x192.png" country="Lithuania" codec="AAC" bitrate="192" stream_type="aac_direct" homepage="https://www.gerasfm.lt/",Geras FM
 http://stream.goldfm.lt/gerasfm.aac
-#EXTINF:0,Fréquence Protestante country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://frequenceprotestante.com/wp-content/uploads/2022/01/icon_player.png" country="Lithuania" codec="MP3" bitrate="160" stream_type="mp3_direct" homepage="https://frequenceprotestante.com/",Fréquence Protestante
 https://freqpro.streamakaci.com/frequenceprotestante.mp3
-#EXTINF:0,ZipFM country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://zipfm.lt/wp-content/uploads/2023/11/cropped-zipfm-icon-180x180.png" country="Lithuania" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://zipfm.lt/",ZipFM
 https://stream2.zipfm.lt/zipfm128.mp3
-#EXTINF:0,M-1 Dance country="Lithuania" countrycode="LT" codec="AAC"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="AAC" bitrate="256" stream_type="generic" homepage="https://radio.m-1.fm/m-1dance/aac",M-1 Dance
 https://radio.m-1.fm/m-1dance/aac
-#EXTINF:0,X-RADIO country="Lithuania" countrycode="LT" language="язык: русский" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="язык: русский" country="Lithuania" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://185.8.60.5:8000/;",X-RADIO
 http://185.8.60.5:8000/;
-#EXTINF:0,Радио RDTK country="Lithuania" countrycode="LT" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="russian" country="Lithuania" codec="MP3" bitrate="64" tags="society,talk" homepage="https://rdtk.me/",Радио RDTK
 https://rdtk.out.airtime.pro/rdtk_a
-#EXTINF:0,Радио Сигнал country="Lithuania" countrycode="LT" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="Russian" tvg-logo="https://media-edge2.hostin.live/favicon.ico" country="Lithuania" codec="MP3" homepage="https://radiosignal.news/",Радио Сигнал
 https://media-edge2.hostin.live/radio-singnal.mp3
-#EXTINF:0,Žinių Radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="http://www.ziniuradijas.lt/favicon/mstile-70x70.png" country="Lithuania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="lietuvos zinios,lithuanian news radio,zinios,zinios is lietuvos,ziniu radijas,ziniu radijas lietuva,ziniu radijas vilnius" homepage="http://www.ziniuradijas.lt/",Žinių Radijas
 http://netradio.ziniur.lt:8000/ziniur.mp3
-#EXTINF:0,LRT Opus country="Lithuania" countrycode="LT" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://www.lrt.lt/favicon.ico" country="Lithuania" codec="UNKNOWN" bitrate="3667" hls="1" stream_type="hls" homepage="https://www.lrt.lt/mediateka/tiesiogiai/lrt-opus",LRT Opus
 https://stream-live.lrt.lt/opus/master.m3u8
-#EXTINF:0,Mazeikiai FM country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="320" stream_type="icecast" tags="pop" homepage="https://www.facebook.com/Mazeikiai.FM/",Mazeikiai FM
 http://91.211.246.42:8000/Mazeikiai
-#EXTINF:0,XFM Radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="http://xfm.lt/favicon.ico" country="Lithuania" codec="MP3" bitrate="185" stream_type="generic" tags="christian,klaipeda,uab aukstaitijos radijas,uab centro medija,uab labas" homepage="http://xfm.lt/",XFM Radijas
 http://88.119.151.74:8001/xfm
-#EXTINF:0,Kelyje Klaipėda country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radijaskelyje.lt/",Kelyje Klaipėda
 http://212.95.45.82:8024/stream
-#EXTINF:0,Zip FM is Kasetes country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://zipfm.lt/",Zip FM is Kasetes
 https://klausyk.radijas.lt/listen/is-kasetes/live
-#EXTINF:0,Geras2 FM country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.gerasfm.lt/",Geras2 FM
 https://stream.goldfm.lt/gerasfm.mp3
-#EXTINF:0,Audiomastering.lt country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" stream_type="icecast" homepage="https://radio.audiomastering.lt/",Audiomastering.lt
 http://radio.audiomastering.lt:8000/hq
-#EXTINF:0,Vaikų radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" tvg-logo="http://www.vaikuradijas.lt/favicon.ico" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" tags="uab proarsa" homepage="http://www.vaikuradijas.lt/",Vaikų radijas
 http://88.119.151.74:8001/vaikuradijas
-#EXTINF:0,LRT Klasika country="Lithuania" countrycode="LT" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="LT" tvg-logo="https://www.lrt.lt/favicon.ico" country="Lithuania" codec="UNKNOWN" bitrate="3667" hls="1" stream_type="hls" homepage="https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika",LRT Klasika
 https://stream-live.lrt.lt/klasika/master.m3u8
-#EXTINF:0,Marso Radijas country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" tags="variuos topics" homepage="https://marsas.me/",Marso Radijas
 https://radijas.marsas.me/live
-#EXTINF:0,MANO FM LT country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" homepage="http://manofm.lt/new/",MANO FM LT
 http://stream.manofm.lt/listen?
-#EXTINF:0,Power LT country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://powerradio.yourwebsitespace.com/",Power LT
 http://cast1.my-control-panel.com:8527/;
-#EXTINF:0,m-1 country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="320" stream_type="generic" homepage="http://m-1.lt/",m-1
 http://radio.m-1.fm/lietus/MP3320
-#EXTINF:0,Relax FM 100 Hitu country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://100hitu.lt/",Relax FM 100 Hitu
 https://klausyk.radijas.lt/listen/100hitu/live
-#EXTINF:0,Kelyje Kaunas country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radijaskelyje.lt/",Kelyje Kaunas
 http://212.95.45.82:8014/stream
-#EXTINF:0,Tavo Balsas LT country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tavobalsas.fm/",Tavo Balsas LT
 https://c18.radioboss.fm:8529/stream
-#EXTINF:0,Mažeikių Aidas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="160" stream_type="mp3_direct",Mažeikių Aidas
 http://maidas.kli.lt:8000/admin.mp3
-#EXTINF:0,Utenos Radijas country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://utenosradijas.lt/",Utenos Radijas
 https://gyvai.ursrv.eu/stream
-#EXTINF:0,Marijos radijas country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="75" stream_type="mp3_direct" tags="catholic,christian" homepage="http://www.marijosradijas.lt/",Marijos radijas
 http://stream.marijosradijas.lt:8001/marijosradijas.mp3
-#EXTINF:0,Play Radio country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" homepage="https://n08.radiojar.com/d9cm273ystzuv",Play Radio
 https://n08.radiojar.com/d9cm273ystzuv
-#EXTINF:0,Rock Radio country="Lithuania" countrycode="LT" codec="MP3"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="MP3" bitrate="128" tags="metal,rock" homepage="https://rockradio.lt/",Rock Radio
 http://65.21.202.84:8026/stream
-#EXTINF:0,Tau country="Lithuania" countrycode="LT" language="lithuanian" codec="MP3"
+#EXTINF:-1 tvg-country="LT" tvg-language="lithuanian" country="Lithuania" codec="MP3" bitrate="128" stream_type="icecast" tags="uab artvydas" homepage="http://www.tau.lt/",Tau
 http://radijas.tau.lt:8000/stream
-#EXTINF:0,Play Radio [Mobile] country="Lithuania" countrycode="LT" codec="AAC+"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" codec="AAC+" bitrate="64" stream_type="generic" tags="retro" homepage="http://www.playradio.lt",Play Radio [Mobile]
 http://live2.playradio.org:9090/FMmobile
-#EXTINF:0,Aukstaitijos Radijas country="Lithuania" countrycode="LT"
+#EXTINF:-1 tvg-country="LT" country="Lithuania" tags="talk",Aukstaitijos Radijas
 http://wowzaott1.penki.lt:1935/jazzfm/jazzfm.stream/chunklist_w339705617.m3u8

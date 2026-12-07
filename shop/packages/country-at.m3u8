@@ -1,546 +1,546 @@
 #EXTM3U
 # PACK: 奥地利电台包
-#EXTINF:0,ORF Hitradio Ö3 | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf,pop" homepage="http://oe3.orf.at/",ORF Hitradio Ö3 | HQ
 https://orf-live.ors-shoutcast.at/oe3-q2a
-#EXTINF:0,ORF Hitradio Ö3 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png" country="Austria" codec="MP3" bitrate="128" tags="orf,pop" homepage="http://oe3.orf.at/",ORF Hitradio Ö3
 https://ors-sn03.ors-shoutcast.at/oe3-q1a
-#EXTINF:0,halil haydar telci country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC?/" country="Austria" codec="MP3" bitrate="64" stream_type="generic" homepage="https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC?/",halil haydar telci
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC?/
-#EXTINF:0,ORF Radio Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/411/749/352/990/original/16c84635847ddad3.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://wien.orf.at/player",ORF Radio Wien
 http://orf-live.ors-shoutcast.at/wie-q1a
-#EXTINF:0,FM4 | ORF | HQ country="Austria" countrycode="AT" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone-retina.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf,alternative mainstream,electronic,pop,rock,public radio" homepage="https://fm4.orf.at/",FM4 | ORF | HQ
 https://orf-live.ors-shoutcast.at/fm4-q2a
-#EXTINF:0,Ö1 | ORF | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://oe1.orf.at/",Ö1 | ORF | HQ
 http://orf-live.ors-shoutcast.at/oe1-q2a
-#EXTINF:0,Radio Vorarlberg HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/623/444/743/699/original/3022673107e835ba.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://vorarlberg.orf.at/player/",Radio Vorarlberg HQ
 https://orf-live.ors-shoutcast.at/vbg-q2a
-#EXTINF:0,museumsradio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="256" tags="international" homepage="https://www.plattenkiste.net/",museumsradio
 https://museum.streamserver24.com:8080/stream
-#EXTINF:0,oe1 surround country="Austria" countrycode="AT" language="german" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/favicon.ico" country="Austria" codec="UNKNOWN" bitrate="406" hls="1" stream_type="hls" tags="classique" homepage="https://oe1.orf.at/artikel/583273/Oesterreich-1-neu-hoeren",oe1 surround
 https://oe1dd.mdn.ors.at/out/u/oe1dd/manifest.m3u8
-#EXTINF:0,Antenna Österreich country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://antenneoesterreich.oe24.at/apple-touch-icon.png" country="Austria" codec="AAC" tags="pop" homepage="https://antenneoesterreich.oe24.at/",Antenna Österreich
 https://edge70.streamonkey.net/antoesterreich-live
-#EXTINF:0,Kronehit country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://i.imgur.com/Z3rkNFc.png" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock pop dance" homepage="https://www.kronehit.at/",Kronehit
 http://onair.krone.at/kronehit.mp3
-#EXTINF:0,Orange 94.0 secure country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://o94.at/themes/custom/radio_orange/images/icons/apple/apple-touch-icon-120x120.png" country="Austria" codec="MP3" stream_type="mp3_direct" homepage="https://o94.at/",Orange 94.0 secure
 https://securestream.o94.at/live.mp3
-#EXTINF:0,Antenne Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/Antenne_Logo.svg" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.antenne.at/",Antenne Steiermark
 http://live.antenne.at/as
-#EXTINF:0,ORF Radio Niederösterreich | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/434/334/698/982/original/aad9486c4d8e92f2.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://noe.orf.at/player",ORF Radio Niederösterreich | HQ
 http://orf-live.ors-shoutcast.at/noe-q2a
-#EXTINF:0,FM4 | ORF country="Austria" countrycode="AT" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone-retina.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf,alternative mainstream,electronic,pop,rock,public radio" homepage="https://fm4.orf.at/",FM4 | ORF
 https://orf-live.ors-shoutcast.at/fm4-q1a
-#EXTINF:0,KroneHit Digital country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.kronehit.at/static/base/img/apple-touch-icon.f5c3420c154b.png" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.kronehit.at/",KroneHit Digital
 http://onair-ha1.krone.at/kronehit1058.mp3
-#EXTINF:0,Austrian Rock Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://austrianrockradio.at/wp-content/uploads/2023/02/liferadio-150x150.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="http://www.austrianrockradio.at/",Austrian Rock Radio
 http://live.antenne.at/arr
-#EXTINF:0,Radino - Mein Kinderradio Wien 103，2 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.meinkinderradio.at/wp-content/uploads/2021/07/favicon.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="kids,dab+" homepage="http://www.meinkinderradio.at/",Radino - Mein Kinderradio Wien 103,2
 http://stream01.zogl.net:8906/stream
-#EXTINF:0,Ö1 | ORF country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://oe1.orf.at/",Ö1 | ORF
 http://orf-live.ors-shoutcast.at/oe1-q1a
-#EXTINF:0,Antenne Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/Antenne_Logo.svg" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.antenne.at/kaernten",Antenne Kärnten
 http://live.antenne.at/ak
-#EXTINF:0,Rock Antenne Österreich (AAC) country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.rockantenne.at/logos/rock-antenne-at/apple-touch-icon.png" country="Austria" codec="AAC" stream_type="generic" tags="metal,rock" homepage="https://www.rockantenne.at/",Rock Antenne Österreich (AAC)
 https://s7-webradio.rockantenne.at/rockantenne-oesterreich/stream/aacp
-#EXTINF:0,ORF Hitradio Ö3 (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png" country="Austria" codec="AAC" bitrate="297" hls="1" stream_type="hls" tags="at_orf,pop" homepage="https://oe3.orf.at/m/",ORF Hitradio Ö3 (290k HLS)
 https://orf-live-oe3.mdn.ors.at/out/u/oe3/q4a/manifest.m3u8
-#EXTINF:0,ORF Radio Oberösterreich | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/484/561/807/260/original/04efe58e0bc4d119.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://ooe.orf.at/player/",ORF Radio Oberösterreich | HQ
 https://orf-live.ors-shoutcast.at/ooe-q2a
-#EXTINF:0,ORF Radio Steiermark | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/531/169/177/709/original/1721e6944c64b1b3.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://steiermark.orf.at/player/",ORF Radio Steiermark | HQ
 http://orf-live.ors-shoutcast.at/stm-q2a
-#EXTINF:0,ORF Radio Wien | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/411/749/352/990/original/16c84635847ddad3.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://wien.orf.at/player",ORF Radio Wien | HQ
 http://orf-live.ors-shoutcast.at/wie-q2a
-#EXTINF:0,ORF Tirol HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/561/229/082/482/original/57acca969ede8452.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf,local radio,volkstumlich" homepage="https://tirol.orf.at/player/",ORF Tirol HQ
 http://orf-live.ors-shoutcast.at/tir-q2a
-#EXTINF:0,Radio Flamingo country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" bitrate="64" stream_type="generic" tags="pop" homepage="http://radioflamingo.at/",Radio Flamingo
 http://live.antenne.at/rf
-#EXTINF:0,Eurodance-X-Press country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.eurodance.at/images/logo.png" country="Austria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="90s,dance,top 40" homepage="https://www.eurodance.at/",Eurodance-X-Press
 https://secureonair.krone.at/eurodance.aac
-#EXTINF:0,Antenne Kärnten 80er Pop country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://assets.radioplayer.org/040/04051/600/600/lopvbsjz.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="80s,80s radio" homepage="https://www.antenne.at/radioplayer/kaernten/80erpop",Antenne Kärnten 80er Pop
 https://live.antenne.at/80s
-#EXTINF:0,Life Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" stream_type="generic" homepage="http://www.liferadio.at/",Life Radio
 http://stream1.liferadio.at/
-#EXTINF:0,ORF Radio Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/531/169/177/709/original/1721e6944c64b1b3.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://steiermark.orf.at/player/",ORF Radio Steiermark
 http://orf-live.ors-shoutcast.at/stm-q1a
-#EXTINF:0,Radio Max Penny country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://cdn-radiotime-logos.tunein.com/s112691q.png" country="Austria" codec="MP3" bitrate="100" stream_type="generic" tags="instore radio" homepage="http://www.radiomax.at/",Radio Max Penny
 http://listen.radiomax.technology/penny
-#EXTINF:0,ViyanaFM country="Austria" countrycode="AT" language="türkisch" codec="AAC+"
+#EXTINF:-1 tvg-country="AT" tvg-language="türkisch" country="Austria" codec="AAC+" bitrate="128" stream_type="generic" tags="arabesk,arabesk fantazi,pop,slow,slow radio" homepage="https://www.viyanafm.at/",ViyanaFM
 https://radyo.viyanafm.at/1453/stream
-#EXTINF:0,28Radio - Rock country="Austria" countrycode="AT" language="English, German" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="English, German" tvg-logo="https://example.com/besticon.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="rac,rock,rock 'n roll" homepage="https://28radio.cc/",28Radio - Rock
 https://streaming.28radio.cc:8000/rock.mp3
-#EXTINF:0,Flash90s country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.flash90s.at/images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="90s,pop,rock" homepage="https://www.flash90s.at/",Flash90s
 https://stream.flash90s.at/flash90s/mp3-192/
-#EXTINF:0,Rockantenne Vorarlberg country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" homepage="https://www.antennevorarlberg.at/player/",Rockantenne Vorarlberg
 https://web.radio.antennevorarlberg.at/av-rock/stream/mp3
-#EXTINF:0,ORF Ö1 (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="AAC" bitrate="319" hls="1" stream_type="hls" tags="at_orf" homepage="https://oe1.orf.at/",ORF Ö1 (290k HLS)
 https://orf-live-oe1.mdn.ors.at/out/u/oe1/q4a/manifest.m3u8
-#EXTINF:0,KroneHit Radio country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.kronehit.at/static/base/img/apple-touch-icon.f5c3420c154b.png" country="Austria" codec="AAC" bitrate="163" stream_type="aac_direct" tags="adult contemporary" homepage="http://www.kronehit.at/",KroneHit Radio
 http://onair-ha1.krone.at/kronehit64.aac
-#EXTINF:0,Blechradio 1 country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://cdn.onlineradiobox.com/img/logo/5/83425.v1.png" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="brass" homepage="https://www.blechradio.at/dr/",Blechradio 1
 https://streamt.at/radio/8000/blechradio1.mp3
-#EXTINF:0,Radio Agora 105，5 country="Austria" countrycode="AT" language="English, German, Slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="English, German, Slovenian" tvg-logo="https://www.agora.at/images/favicons/apple-touch-icon.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="free radio,freies radio" homepage="https://www.agora.at/",Radio Agora 105,5
 https://livestream.agora.at/agora
-#EXTINF:0,1000 ELECTRONIC DANCE MUSIC country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dance & electronic,electronic" homepage="https://laut.fm/1000-electronic-dance-music",1000 ELECTRONIC DANCE MUSIC
 http://stream.laut.fm/1000-electronic-dance-music
-#EXTINF:0,Yves Joseph country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://tunein.com/radio/RADIO-PELERIN-FM-s260708/" country="Austria" codec="MP3" bitrate="128" homepage="https://radiotelesentinel.com/",Yves Joseph
 https://us1.streamingpulse.com/stream/trinity3
-#EXTINF:0,Rock Antenne Österreich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.rockantenne.at/",Rock Antenne Österreich
 http://s1-webradio.webradio.de/rockantenne-oesterreich
-#EXTINF:0,LoungeFM country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" homepage="https://www.lounge.fm/",LoungeFM
 http://188.138.9.183/digital.mp3
-#EXTINF:0,Antenne Vorarlberg Chillout Lounge country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antennevorarlberg.at/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="chillout,dance,electronic,pop" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Chillout Lounge
 https://web.radio.antennevorarlberg.at/av-chillout
-#EXTINF:0,Freies Radio Salzkammergut country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://freiesradio.at/wp-content/uploads/2016/11/cropped-favicon-180x180.png" country="Austria" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="freies radio salzkammergut" homepage="http://www.freiesradio.at/",Freies Radio Salzkammergut
 http://stream.xaok.org:8000/frs.mp3
-#EXTINF:0,Radio Rot Weiß Rot country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.rotweissrot.fan/favicon.ico" country="Austria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="austrian music,austrian pop music,austropop" homepage="https://www.rotweissrot.fan/",Radio Rot Weiß Rot
 https://secureonair.krone.at/rwr.aac
-#EXTINF:0,Arabella schlager country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://arabella.at/",Arabella schlager
 https://frontend.streams.arabella.at/arabella-schlager/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Radio Grün Weiß - HQ country="Austria" countrycode="AT" language="german" codec="AAC+"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.gruen-weiss.at/favicon.ico" country="Austria" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="oldies,pop,volksmusik" homepage="https://www.gruen-weiss.at/",Radio Grün Weiß - HQ
 http://live.gruen-weiss.at/rgw.aac
-#EXTINF:0,Radio Arabella Oberösterreich country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.arabella.at/static/base/img/favicon.png" country="Austria" codec="AAC" stream_type="generic" tags="2000s,80s,90s,austrian music,austropop,easy listening" homepage="https://www.arabella.at/oberoesterreich/",Radio Arabella Oberösterreich
 https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
-#EXTINF:0,AUSTRIA FIRST – Österreichs Patriotenradio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://austriafirst.at/wp-content/uploads/2026/01/favicon-256x256-1.png" country="Austria" codec="MP3" stream_type="generic" tags="conservative talk,news,patriot,pop,rock" homepage="https://austriafirst.at/",AUSTRIA FIRST – Österreichs Patriotenradio
 https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q
-#EXTINF:0,ORF Radio Salzburg HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/508/091/321/480/original/185d67318d45fbd9.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://salzburg.orf.at/player",ORF Radio Salzburg HQ
 https://orf-live.ors-shoutcast.at/sbg-q2a
-#EXTINF:0,ORF Radio Kärnten HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/600/349/621/738/original/38f30e28fae38639.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://kaernten.orf.at/player",ORF Radio Kärnten HQ
 https://orf-live.ors-shoutcast.at/ktn-q2a
-#EXTINF:0,ORF Radio Niederösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/434/334/698/982/original/aad9486c4d8e92f2.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://noe.orf.at/player",ORF Radio Niederösterreich
 https://orf-live.ors-shoutcast.at/noe-q1a
-#EXTINF:0,ORF Radio Oberösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/484/561/807/260/original/04efe58e0bc4d119.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://ooe.orf.at/player/",ORF Radio Oberösterreich
 https://orf-live.ors-shoutcast.at/ooe-q1a
-#EXTINF:0,Radio Xmas country="Austria" countrycode="AT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english" tvg-logo="http://www.radio-xmas.at/assets/img/santa.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="christmas" homepage="http://www.radio-xmas.at/",Radio Xmas
 http://www.radio-xmas.at:443/xmas?1512905036085
-#EXTINF:0,ORF Radio Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/600/349/621/738/original/38f30e28fae38639.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf,public radio,regional radio" homepage="https://kaernten.orf.at/player",ORF Radio Kärnten
 http://ors-sn02.ors-shoutcast.at/ktn-q1a
-#EXTINF:0,ORF Tirol country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/561/229/082/482/original/57acca969ede8452.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf,local radio,volkstumlich" homepage="https://tirol.orf.at/player/",ORF Tirol
 http://orf-live.ors-shoutcast.at/tir-q1a
-#EXTINF:0,City Jazz country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://cityjazz.at/wp-content/uploads/2024/04/city_jazz_x40.jpg" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="jazz" homepage="https://cityjazz.at/",City Jazz
 https://stream.radiotechnikum.at/CITYJAZZ
-#EXTINF:0,ORF Radio Burgenland country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://burgenland.orf.at/player/apple-touch-icon-180x180.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://burgenland.orf.at/player",ORF Radio Burgenland
 https://orf-live.ors-shoutcast.at/bgl-q1a
-#EXTINF:0,Radio GÖD country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.goed.at/favicon/apple-icon-72x72.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,80s,rock" homepage="https://www.goed.at/radio",Radio GÖD
 https://radiogoed.securestream.kapper.net/stream
-#EXTINF:0,Darksynth Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="80s,darkwave,electronic,electropop,metal,minimal wave,pop" homepage="https://laut.fm/darksynthradio",Darksynth Radio
 http://stream.laut.fm/darksynthradio
-#EXTINF:0,Radio886 country="Austria" countrycode="AT" language="deutsch fränkisch" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="deutsch fränkisch" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.radio886.at/",Radio886
 https://frontend.streamonkey.net/radio886-onair/stream/mp3
-#EXTINF:0,Radio Nachtvogel country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.phonostar.de/radio/radionachtvogel",Radio Nachtvogel
 https://stream.tramp-cast.ch/8012/stream
-#EXTINF:0,Pirate Radio Austria country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://pirateradio-website.konsole-labs.com/images/logo.png" country="Austria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="alternative pop,rock" homepage="https://www.pirateradio.at/",Pirate Radio Austria
 https://secureonair.krone.at/pirate.aac
-#EXTINF:0,Red Bull TV country="Austria" countrycode="AT" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="AT" tvg-language="english" tvg-logo="https://img.redbull.com/images/c_scale,w_120/favicons/www.redbull.com/favicon/apple-touch-icon-120.png" country="Austria" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.redbull.tv/",Red Bull TV
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
-#EXTINF:0,Soundportal country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://soundportal.at/fileadmin/_processed_/a/f/csm_logo_c56844a102.png" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://soundportal.at/?type=1",Soundportal
 https://rs8.stream24.net/radio-soundportal.mp3?ref=soundportal.at
-#EXTINF:0,Antenne Vorarlberg Musica Italiana country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="italian" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Musica Italiana
 https://web.radio.antennevorarlberg.at/av-italiana
-#EXTINF:0,Radio Vorarlberg country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/623/444/743/699/original/3022673107e835ba.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://vorarlberg.orf.at/player/",Radio Vorarlberg
 https://orf-live.ors-shoutcast.at/vbg-q1a
-#EXTINF:0,Sinnfunk country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://sinnfunk.b-cdn.net/fotos/SinnfunkLogo.jpg" country="Austria" codec="MP3" bitrate="192" tags="meditation,new age,spiritual,talk" homepage="https://sinnfunk.live/",Sinnfunk
 https://radio.sinnfunk.live/listen/sinnfunk/radio.mp3
-#EXTINF:0,XXXLutz Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.xxxlutz-dasradio.at/images/logo.png" country="Austria" codec="MP3" tags="adult contemporary,hits,pop" homepage="https://www.xxxlutz-dasradio.at/",XXXLutz Radio
 https://liferadio.streamabc.net/lfr_w97ylbvwcps_45m7-mp3-192-1637662?sABC=6n48o2p1%230%234s3p7qo16pq27op446q453s9s431o7q7%23jrofrvgr&1783149421175=&aw_0_1st.playerid=webseite&amsparams=playerid:webseite
-#EXTINF:0,Super80s country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.super80s.at/images/logo.png" country="Austria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="80s,pop" homepage="https://www.super80s.at/",Super80s
 https://secureonair.krone.at/super80s.aac?aggregator=konsole-hp&1755065290412
-#EXTINF:0,Arabella Relax country="Austria" countrycode="AT" language="gernan" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="gernan" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7GNifevkmpegEQspaFGFI-sV6_k3ZQczflw&usqp=CAU" country="Austria" codec="AAC" stream_type="generic" tags="ambient" homepage="https://app.arabella.at/assets/channels/image/relax-list.png",Arabella Relax
 https://frontend.streams.arabella.at/arabella-relax?aggregator=arabella-playlistfile
-#EXTINF:0,Radio Klassik Stephansdom country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radioklassik.at/",Radio Klassik Stephansdom
 http://radioklassikstephansdom.ice.infomaniak.ch/radioklassikstephansdom.mp3
-#EXTINF:0,Radio Helsinki country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.helsinki.at/img/helsinki.png" country="Austria" codec="MP3" stream_type="generic" homepage="https://helsinki.at/",Radio Helsinki
 https://live.helsinki.at:8088/live160.mp3
-#EXTINF:0,Antenne Vorarlberg Classic Rock country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="classics,rock" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Classic Rock
 https://web.radio.antennevorarlberg.at/av-classicrock/stream/mp3
-#EXTINF:0,Antenne Vorarlberg country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="ac" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg
 https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer
-#EXTINF:0,Life Radio Tirol - ITALO country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" homepage="https://webplayer.liferadio.tirol/",Life Radio Tirol - ITALO
 https://stream.liferadio.tirol/italo/mp3-192/link
-#EXTINF:0,ORF - Radio Salzburg country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/508/091/321/480/original/185d67318d45fbd9.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf" homepage="https://salzburg.orf.at/player",ORF - Radio Salzburg
 https://orf-live.ors-shoutcast.at/sbg-q1a
-#EXTINF:0,Radio Burgenland HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://burgenland.orf.at/player/apple-touch-icon-180x180.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf" homepage="https://burgenland.orf.at/player",Radio Burgenland HQ
 http://orf-live.ors-shoutcast.at/bgl-q2a
-#EXTINF:0,Radio Uno Kärnten country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://mlsb1aptnbku.i.optimole.com/w:1920/h:994/q:mauto/f:best/https://radiouno-kaernten.at/wp-content/uploads/2022/07/Radio-Uno-Logo-JPEG-scaled.jpg" country="Austria" codec="MP3" bitrate="128" homepage="https://radiouno-kaernten.at/",Radio Uno Kärnten
 https://radiouno.stream24.net/live.mp3
-#EXTINF:0,Antenne Vorarlberg 2010er Hits country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="2010er,2010s,hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg 2010er Hits
 https://web.radio.antennevorarlberg.at/av-2010er
-#EXTINF:0,Radio Balkan EU country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="balkan" homepage="http://www.radiobalkaneu.com/",Radio Balkan EU
 http://cast2.name.ba:8185/
-#EXTINF:0,Antenne Austro Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="austrian music,austrohits,austropop" homepage="https://www.antenne.at/radioplayer/austrohits/",Antenne Austro Hits
 https://live.antenne.at/auh
-#EXTINF:0,Arabella 70 r country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" country="Austria" codec="AAC" stream_type="generic" tags="70s" homepage="https://arabella.at/",Arabella 70 r
 https://frontend.streams.arabella.at/arabella-70er?aggregator=arabella-playlistfile
-#EXTINF:0,Superfly.fm country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" tags="soul,house" homepage="https://superfly.fm/",Superfly.fm
 https://edge66.stream.superfly.fm/superfly-live
-#EXTINF:0,Antenne Salzburg country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.antennesalzburg.at/",Antenne Salzburg
 https://edge69.streamonkey.net/antsalzburg-live
-#EXTINF:0,Antenne Vorarlberg Lovesongs country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://web.radio.antennevorarlberg.at/av-lovesongs",Antenne Vorarlberg Lovesongs
 https://web.radio.antennevorarlberg.at/av-lovesongs/stream/mp3
-#EXTINF:0,Radio VM1 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://static.wixstatic.com/media/548694_ab538cd3682b46c6b81c924de1b94ee0~mv2.png/v1/fill/w_248,h_111,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo_vm1_edited.png" country="Austria" codec="MP3" stream_type="mp3_direct" tags="folk,pop,volksmusik" homepage="https://www.vm1.at/",Radio VM1
 https://radiovm1.fluidstream.eu/radiovm1.mp3
-#EXTINF:0,ORF Radio Wien (290k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/411/749/352/990/original/16c84635847ddad3.png" country="Austria" codec="AAC" bitrate="297" hls="1" stream_type="hls" tags="at_orf" homepage="https://wien.orf.at/",ORF Radio Wien (290k HLS)
 https://orf-live-wie.mdn.ors.at/out/u/wie/q4a/manifest.m3u8
-#EXTINF:0,ORF Radio Wien (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/411/749/352/990/original/16c84635847ddad3.png" country="Austria" codec="AAC" bitrate="132" hls="1" stream_type="hls" tags="at_orf" homepage="https://wien.orf.at/",ORF Radio Wien (128k HLS)
 https://orf-live-wie.mdn.ors.at/out/u/wie/q3a/manifest.m3u8
-#EXTINF:0,Energy NRJ Innsbruck country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png" country="Austria" codec="MP3" bitrate="192" stream_type="icecast" tags="pop" homepage="https://energy.at/",Energy NRJ Innsbruck
 http://stream1.energy.at:8000/ibk
-#EXTINF:0,ORF Hitradio Ö3 (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png" country="Austria" codec="AAC" bitrate="132" hls="1" stream_type="hls" tags="at_orf,pop" homepage="https://oe3.orf.at/",ORF Hitradio Ö3 (128k HLS)
 https://orf-live-oe3.mdn.ors.at/out/u/oe3/q3a/manifest.m3u8
-#EXTINF:0,ENERGY ÖSTERREICH country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://cdn.brandfetch.io/idBu4-_WiS/w/2048/h/2048/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1769076313016" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="dance,hits,pop,r'n'b,top 40" homepage="https://energy.at/",ENERGY ÖSTERREICH
 https://streaming.nrjaudio.fm/ouvfydoarp52
-#EXTINF:0,CITY23 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.city23.at/wp-content/themes/city23/medias/app-icons/apple-icon-120x120.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="dab+,easy listening" homepage="http://city23.at/",CITY23
 http://live.radiomax.technology/city23
-#EXTINF:0,Radio Surprise The Live DJ Radio country="Austria" countrycode="AT" language="british english" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="british english" country="Austria" codec="MP3" bitrate="192" tags="electronic,pop,trance" homepage="https://www.calltv4u.com/",Radio Surprise The Live DJ Radio
 https://a12.asurahosting.com/listen/radio_surprise/radio.mp3
-#EXTINF:0,ERF Suedtirol 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="192" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",ERF Suedtirol 192k
 http://stream.erf.at:8000/erfplus_192
-#EXTINF:0,Arabella Tiamo country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://arabella.at/",Arabella Tiamo
 https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,NJoy Radio 88.2 Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://www.njoyradio.at/",NJoy Radio 88.2 Steiermark
 http://live.njoyradio.at/njoy
-#EXTINF:0,Radio Maria Austria country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="icecast" tags="catholic" homepage="http://www.radiomaria.at/",Radio Maria Austria
 http://live.radiomaria.at:8000/rma
-#EXTINF:0,ERF Süd country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://erfsued.com/site/templates/img/favicon-256x256.png" country="Austria" codec="MP3" bitrate="320" stream_type="generic" tags="inspiration radio,life stories,mindfulness,motivational talk,personal growth,positive news,uplifting music,wellbeing tips" homepage="https://www.erfsued.com/",ERF Süd
 https://erfradio.com/ERF_Sued
-#EXTINF:0,Technikum One country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.technikumone.at/favicon.ico" country="Austria" codec="MP3" bitrate="160" stream_type="generic" homepage="https://www.technikumone.at/",Technikum One
 https://stream.radiotechnikum.at/TECHONE
-#EXTINF:0,Radio Grün Weiß country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.gruen-weiss.at/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.gruen-weiss.at/",Radio Grün Weiß
 http://live.gruen-weiss.at/rgw.mp3
-#EXTINF:0,Peters Plattenthek country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" homepage="https://www.petersplattenthek.at/#",Peters Plattenthek
 http://server7524.streamplus.de/stream.mp3
-#EXTINF:0,Arabella Niederösterreich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.arabella.at/wnoe/",Arabella Niederösterreich
 http://frontend.streams.arabella.at/arabella-niederoesterreich/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,emap.fm country="Austria" countrycode="AT" language="english,german" codec="AAC+"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" tvg-logo="https://emap.fm/images/logo_emap.gif" country="Austria" codec="AAC+" bitrate="64" stream_type="generic" tags="world wide ethno music & reports" homepage="https://emap.fm/",emap.fm
 https://s2.stationplaylist.com:9470/listen.aac
-#EXTINF:0,Radio Helsinki 92.6 FM country="Austria" countrycode="AT" language="deutch" codec="OGG"
+#EXTINF:-1 tvg-country="AT" tvg-language="deutch" tvg-logo="https://helsinki.at/wp-content/uploads/logo.png" country="Austria" codec="OGG" stream_type="generic" tags="variety" homepage="https://helsinki.at/",Radio Helsinki 92.6 FM
 http://live.helsinki.at:8088/live160.ogg
-#EXTINF:0,Superfly webradio Easy country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" stream_type="generic" tags="funk,easy listening,soul" homepage="https://superfly.fm/player/index.php?stream=musiccast_latin_app_playlist",Superfly webradio Easy
 https://edge81.stream.superfly.fm/superfly-easy
-#EXTINF:0,Radio Studio Enns country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.studioenns.eu/",Radio Studio Enns
 https://server4.streamserver24.com:61414/
-#EXTINF:0,Lounge.FM Kanal 2 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.lounge.fm/wp-content/uploads/2014/06/loungefm_logo_colour2-300x300.jpg" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="downtempo,easy listening,lounge,jazz" homepage="https://www.lounge.fm/",Lounge.FM Kanal 2 - Wien
 https://s35.derstream.net/ukwwien.mp3
-#EXTINF:0,88.6 New Rock country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.radio886.at/img/stream_logos_2024/886_STREAM_ICON_NEWROCK.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="new rock" homepage="http://radio886.at/",88.6 New Rock
 http://radio886.at/streams/88.6_New_Rock/mp3
-#EXTINF:0,Medex ExYu Balkan country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" homepage="https://medexexyubalkan.com/",Medex ExYu Balkan
 https://a5.asurahosting.com:7350/radio.mp3
-#EXTINF:0,Antenne Vorarlberg Partymix country="Austria" countrycode="AT" language="english,german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" country="Austria" codec="AAC" stream_type="generic" tags="club,dance,electronic,partymix" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Partymix
 https://web.radio.antennevorarlberg.at/av-partymix
-#EXTINF:0,Radio MORA country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.radio-browser.info/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://app.radio-mora.at/",Radio MORA
 https://server4.streamserver24.com:26250/stream?1655820557881
-#EXTINF:0,Radio B138 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="320" homepage="https://radiob138.at/",Radio B138
 https://webstream.radiob138.at/
-#EXTINF:0,Yu Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="96" stream_type="icecast" homepage="https://www.yuradio.at/",Yu Radio
 https://stream.radiotechnikum.at:80/YURADIO
-#EXTINF:0,Radio VM1 - Steiermark country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://vm1.at/wp-content/themes/radiovm1_theme/assets/images/logo.webp" country="Austria" codec="MP3" stream_type="mp3_direct" tags="folk,pop,volksmusik" homepage="https://vm1.at/",Radio VM1 - Steiermark
 https://radiovm1.fluidstream.eu/radiovm1_a1.mp3
-#EXTINF:0,Radio Weanerisch gspielt country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" stream_type="generic" homepage="https://www.radio-weanarisch.at/",Radio Weanerisch gspielt
 https://radiovm1.fluidstream.eu/weanarisch
-#EXTINF:0,I-love-Radio-104 country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="192" stream_type="mp3_direct",I-love-Radio-104
 https://ilm.stream18.radiohost.de/ilm_ilovedeutschrapfirst_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzY4NDMzMDMzJmQ9ZTFjMThiMmUzZGRlY2YxMzc4ZTE
-#EXTINF:0,80er90er Megamix country="Austria" countrycode="AT" language="angol,nemet" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="angol,nemet" country="Austria" codec="AAC" tags="extraviel,pop.,rock und" homepage="https://www.80er90ermegamix.at/",80er90er Megamix
 https://web.radio.antennevorarlberg.at/mm-80er90ermegamix
-#EXTINF:0,ERF Plus Oesterreich 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.erf.at/favicon.ico" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="christian,contemporay christian" homepage="http://www.erf.at/radio/empfang/",ERF Plus Oesterreich 192k
 http://stream.erf.at/erfplus_192
-#EXTINF:0,SLE RADIO ONE country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://sleradio.com/station1.png" country="Austria" codec="AAC" bitrate="256" stream_type="mp3_direct" tags="rock alt rock dance pop folk" homepage="https://radio-one.at",SLE RADIO ONE
 https://sleradiogroup.com/listen/sle_radio_1/sleone.mp3
-#EXTINF:0,ORF Ö1 Campus | HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf,university radio,experimental radio,pop,world" homepage="https://oe1.orf.at/campus",ORF Ö1 Campus | HQ
 https://orf-live.ors-shoutcast.at/campus-q2a
-#EXTINF:0,Energy NRJ Österreich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://energy.at/api/streams/logos/aut.svg" country="Austria" codec="MP3" bitrate="192" stream_type="icecast" tags="charts" homepage="https://energy.at/",Energy NRJ Österreich
 http://stream1.energy.at:8000/aut
-#EXTINF:0,Radio Maria Austria (56 kbps) country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.radiomaria.at/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="icecast" tags="catholic,christian,religion" homepage="http://www.radiomaria.at/",Radio Maria Austria (56 kbps)
 http://live.radiomaria.at:8000/rma2
-#EXTINF:0,Freies Radio Freistadt country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" bitrate="192" stream_type="generic" tags="freistadt" homepage="https://www.frf.at/",Freies Radio Freistadt
 http://212.89.182.114:8008/frf
-#EXTINF:0,Radio MORA - HQ country="Austria" countrycode="AT" language="german,kroatisch,roma,ungarisch" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german,kroatisch,roma,ungarisch" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="free radio" homepage="https://www.radioop.at/",Radio MORA - HQ
 http://server4.streamserver24.com:26253/stream
-#EXTINF:0,Schwendermarkt country="Austria" countrycode="AT" language="english,german,hungarian,polish,yugoslavian" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german,hungarian,polish,yugoslavian" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://laut.fm/schwendermarkt",Schwendermarkt
 https://laut.fm/schwendermarkt
-#EXTINF:0,Now Radio 320k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="320" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",Now Radio 320k
 http://stream.erf.at:8000/nowradio_320
-#EXTINF:0,Spirit Live Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="http://www.spiritlive.at/spirit_de.htm",Spirit Live Radio
 http://server7606.streamplus.de/;
-#EXTINF:0,Arabella hot country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="hot" homepage="https://arabella.at/",Arabella hot
 https://frontend.streams.arabella.at/arabella-hot/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Radiofabrik country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radiofabrik.at/favicon.ico" country="Austria" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radiofabrik.at/",Radiofabrik
 http://stream.radiofabrik.at/rf_low.mp3
-#EXTINF:0,Dark Synth Radio country="Austria" countrycode="AT" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="metal" homepage="https://laut.fm/darksynthradio",Dark Synth Radio
 http://darksynthradio.stream.laut.fm/darksynthradio?t302=2023-11-20_08-30-31&uuid=c4e07d87-378c-4318-bb0a-00c0fd1be5aa
-#EXTINF:0,Arabella Lovesongs country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="lovesongs" homepage="https://arabella.at/",Arabella Lovesongs
 https://frontend.streams.arabella.at/arabella-lovesongs/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Antenne Kärnten Partyhitmix country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antenne.at/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dance,party" homepage="https://www.antenne.at/kaernten/partyhitmix",Antenne Kärnten Partyhitmix
 http://live.antenne.at/ost
-#EXTINF:0,Jö.Live country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.joe-club.at/" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.joe-club.at/",Jö.Live
 https://edge85.stream.maxfive.com/max5-joelive
-#EXTINF:0,Rockhuhn country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://assets.laut.fm/4a14090df7d0f20183a5a09a1529acc8?t=_640x640" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.rockhuhn.at/",Rockhuhn
 http://stream.laut.fm/rockhuhn
-#EXTINF:0,Arabella holiday country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://arabella.at/",Arabella holiday
 https://frontend.streams.arabella.at/arabella-holiday/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Technikum City country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dab+,easy listening" homepage="http://www.radiotechnikum.at/",Technikum City
 https://stream.radiotechnikum.at/TECHCITY
-#EXTINF:0,Techno Music Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.techno-livesets.com/wp-content/uploads/2021/09/Techno-Live-Sets-Technols-Logo-400px.png" country="Austria" codec="MP3" bitrate="256" homepage="https://www.techno-livesets.com/radio/",Techno Music Radio
 https://hearthis.at/technolivesets/live/stream.mp3?referer=https%3A%2F%2Fwww.techno-livesets.com%2F&s=Yjy&t=1783864478
-#EXTINF:0,Antenne Vorarlberg TOP40 country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="charts,hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg TOP40
 https://web.radio.antennevorarlberg.at/av-top40
-#EXTINF:0,Antenne Vorarlberg 80s Hits country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antennevorarlberg.at/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="80s" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg 80s Hits
 http://web.radio.antennevorarlberg.at/av-80er?aggregator=surfmusik
-#EXTINF:0,Antenne Vorarlberg 2000er Hits country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="2000er,2000s,hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg 2000er Hits
 https://web.radio.antennevorarlberg.at/av-2000er
-#EXTINF:0,Life Radio 80er country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="80s,80s radio" homepage="https://www.liferadio.at/",Life Radio 80er
 https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at/
-#EXTINF:0,Life Radio Greatest Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="60s,70s,80s,90s,greatest hits,pop,rock" homepage="https://www.liferadio.at/",Life Radio Greatest Hits
 https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at/
-#EXTINF:0,Radio Harmonie country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.radioharmonie.at/",Radio Harmonie
 http://host6.cartwall.at:9630/
-#EXTINF:0,Antenne Kärnten Sunrise country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antenne.at/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.antenne.at/kaernten/sunrise",Antenne Kärnten Sunrise
 http://live.antenne.at/sun
-#EXTINF:0,Radio Himmelberg country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://sites.google.com/view/radio-himmelberg/startseite",Radio Himmelberg
 http://stream.laut.fm/radio-himmelberg
-#EXTINF:0,Antenne Vorarlberg Chillout country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://web.radio.antennevorarlberg.at/av-chillout",Antenne Vorarlberg Chillout
 https://web.radio.antennevorarlberg.at/av-chillout/stream/mp3
-#EXTINF:0,Bluffphonica country="Austria" countrycode="AT" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="forest psytrance,rock,psytrance" homepage="https://www.bluffphonica.at/",Bluffphonica
 http://bluffphonica.stream.laut.fm/bluffphonica?pl=m3u&t302=2026-01-15_04-07-01&uuid=f4cd16a7-6754-46a4-a414-f815d67d4f76
-#EXTINF:0,Superfly Webradio Pure country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" stream_type="generic" tags="chillout,funk,soul" homepage="https://superfly.fm/player/index.php?stream=web_pure_playlist",Superfly Webradio Pure
 https://edge81.stream.superfly.fm/superfly-pure
-#EXTINF:0,AustriaKult-Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://laut.fm/austria-kultradio",AustriaKult-Radio
 http://stream.laut.fm/austria-kultradio
-#EXTINF:0,Kronehit TV country="Austria" countrycode="AT" language="german" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.kronehit.at///apple-touch-icon.png" country="Austria" codec="UNKNOWN" hls="1" stream_type="hls" tags="tv" homepage="https://www.kronehit.at/alles-ueber-kronehit/tv/",Kronehit TV
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:0,Radio Flamingo + Golden Hits country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radioflamingo.at/uploads/medium_RF_Golden_Hits_Vollfla_echig_Stream_Icon_4000x4000px_v1_5dea39f085.jpg" country="Austria" codec="MP3" stream_type="generic" homepage="https://radioflamingo.at/",Radio Flamingo + Golden Hits
 https://live.radioflamingo.at/rfplusgoldenhits
-#EXTINF:0,FREIRAD country="Austria" countrycode="AT" codec="OGG"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.freirad.at/wp-content/themes/betheme-child/images/logo-mobile.png" country="Austria" codec="OGG" homepage="https://www.freirad.at/",FREIRAD
 https://stream.freirad.at/live.mp3
-#EXTINF:0,Radio Flamingo Hoamat country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radioflamingo.at/uploads/medium_RF_Hoamat_Vollfla_echig_Stream_Icon_4000x4000px_v1_0d86fbb36b.png" country="Austria" codec="MP3" stream_type="generic" homepage="https://radioflamingo.at/",Radio Flamingo Hoamat
 https://live.radioflamingo.at/rfhoamat
-#EXTINF:0,ClassicaL Relaxation Radio Art country="Austria" countrycode="AT" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="danish" country="Austria" codec="MP3" bitrate="192" homepage="http://air.radioart.online/",ClassicaL Relaxation Radio Art
 http://air.radioart.online/hClassical_relaxation.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
-#EXTINF:0,LCR Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://static.wixstatic.com/media/fb3041_490a03e52d6f4054be2342552bc1606e%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/fb3041_490a03e52d6f4054be2342552bc1606e%7emv2.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.unternehmen1230.at/lcr-radio",LCR Radio
 https://streaming.radio.co/sba5c95896/listen
-#EXTINF:0,DrumandBass.FM country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic",DrumandBass.FM
 http://stream.laut.fm/drumandbass_fm
-#EXTINF:0,Antenne Vorarlberg 90s Hits country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="90s" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg 90s Hits
 https://web.radio.antennevorarlberg.at/av-90er
-#EXTINF:0,60er70er MEGAMIX country="Austria" countrycode="AT" language="angol,nemet" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="angol,nemet" country="Austria" codec="AAC" tags="oldies" homepage="https://www.80er90ermegamix.at/",60er70er MEGAMIX
 https://web.radio.antennevorarlberg.at/mm-60er70ermegamix
-#EXTINF:0,Radio Flamingo + Kultschlager country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radioflamingo.at/uploads/medium_RF_Kult_Schlager_Vollfla_echig_Stream_Icon_4000x4000px_v1_0c3c69c99a.jpg" country="Austria" codec="MP3" stream_type="generic" homepage="https://radioflamingo.at/",Radio Flamingo + Kultschlager
 https://live.radioflamingo.at/rfpluskultschlager
-#EXTINF:0,Infora Austria country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://orf.at/app-infos/sound/logos/infoRadio.png" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct",Infora Austria
 https://s35.derstream.net/inforadio.mp3
-#EXTINF:0,Life Radio Tirol- Alles Malle country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" stream_type="generic" homepage="https://liferadio.tirol/",Life Radio Tirol- Alles Malle
 https://stream.liferadio.tirol/malle/mp3-192/link
-#EXTINF:0,Antenne Vorarlberg Coffee Hits country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" stream_type="generic" tags="hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Coffee Hits
 https://web.radio.antennevorarlberg.at/av-coffee
-#EXTINF:0,RTV Unirea International country="Austria" countrycode="AT" language="romania" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="romania" tvg-logo="https://rtvunirea.com/wp-content/uploads/2020/06/png.png" country="Austria" codec="MP3" bitrate="320" stream_type="generic" tags="folk,oldies,pop,rock" homepage="https://rtvunirea.com/",RTV Unirea International
 https://s1.bcmsol.ro/8002/stream
-#EXTINF:0,ORF Ö1 Campus country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="orf,university radio,experimental radio,pop,world" homepage="https://oe1.orf.at/campus",ORF Ö1 Campus
 https://orf-live.ors-shoutcast.at/campus-q1a
-#EXTINF:0,Now Radio 192k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.erf.at/favicon.ico" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="christian" homepage="http://www.erf.at/radio/empfang/",Now Radio 192k
 http://stream.erf.at/nowradio_192
-#EXTINF:0,ORF Slovenski spored | HQ country="Austria" countrycode="AT" language="english,german,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german,slovenian" tvg-logo="https://orf.at/favicon.ico" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="orf,ethnic programming,minority" homepage="https://slovenci.orf.at/",ORF Slovenski spored | HQ
 http://ors-sn03.ors-shoutcast.at/slo-q2a
-#EXTINF:0,Revisited country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://assets.laut.fm/e837bb137d5e31a048d55632f3f84394?t=_120x120" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://laut.fm/revisited",Revisited
 https://revisited.stream.laut.fm/revisited
-#EXTINF:0,Welle 1 - Salzburg - HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://welle1.at/wp-content/uploads/2020/06/cropped-radiopro_theme_icon_1080x1080_2020-180x180.png" country="Austria" codec="MP3" bitrate="256" stream_type="generic" tags="at_welle1",Welle 1 - Salzburg - HQ
 https://live.welle1.at:18256/stream
-#EXTINF:0,ERF Plus Oesterreich 192k (A1) country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="192" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",ERF Plus Oesterreich 192k (A1)
 http://stream.erf.at:8000/erfplus_a1
-#EXTINF:0,radioYpsilon - Wir hör'n uns! country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://info.world4you.com/defaultpage_v2/img/favicon.ico" country="Austria" codec="MP3" bitrate="160" stream_type="icecast" tags="multicultural" homepage="https://www.radioypsilon.at/",radioYpsilon - Wir hör'n uns!
 http://mp3.radioypsilon.at:8000/mp3-160
-#EXTINF:0,ERF Plus Oesterreich 320k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="320" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",ERF Plus Oesterreich 320k
 http://stream.erf.at:8000/erfplus_320
-#EXTINF:0,Technikum Rock country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://radiotechnikum.at/img/icon_rock.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dab+,rock" homepage="https://radiotechnikum.at/",Technikum Rock
 https://stream.radiotechnikum.at/TECHROCK
-#EXTINF:0,WELLE 1 - Oberösterreich - HQ country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://welle1.at/wp-content/uploads/2020/06/cropped-radiopro_theme_icon_1080x1080_2020-180x180.png" country="Austria" codec="MP3" bitrate="256" stream_type="generic" tags="at_welle1" homepage="https://welle1.at/",WELLE 1 - Oberösterreich - HQ
 https://live.welle1.at:17256/stream
-#EXTINF:0,Radio Alpenstar country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="folk" homepage="http://www.radio-alpenstar.at/",Radio Alpenstar
 http://streamplus62.leonex.de:22674/;
-#EXTINF:0,Radio Osttirol country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://radio-osttirol.at/images/favicon/favicon_radio.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="pop,volksmusik" homepage="http://www.radio-osttirol.at/",Radio Osttirol
 http://streamplus20.leonex.de:28768/;
-#EXTINF:0,Her.st Propaganda Broadcast country="Austria" countrycode="AT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english" tvg-logo="https://her.st/favicon.ico" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="conspiracy theories,philosophy,rock" homepage="https://her.st/",Her.st Propaganda Broadcast
 https://radio.her.st/listen/listen/128.mp3
-#EXTINF:0,Welle 1 - Salzburg country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://welle1.at/wp-content/uploads/2020/06/cropped-radiopro_theme_icon_1080x1080_2020-180x180.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="at_welle1" homepage="https://live.welle1.at/",Welle 1 - Salzburg
 https://live.welle1.at:18128/stream
-#EXTINF:0,WELLE 1 - Oberöstereich country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://welle1.at/wp-content/uploads/2020/06/cropped-radiopro_theme_icon_1080x1080_2020-180x180.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="at_welle1" homepage="https://welle1.at/",WELLE 1 - Oberöstereich
 https://live.welle1.at:17128/stream
-#EXTINF:0,ORF Ö1 (128k HLS) country="Austria" countrycode="AT" language="german" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://oe1.orf.at/static/img/logo_oe1.png" country="Austria" codec="AAC" bitrate="143" hls="1" stream_type="hls" tags="at_orf" homepage="https://oe1.orf.at/",ORF Ö1 (128k HLS)
 https://orf-live-oe1.mdn.ors.at/out/u/oe1/q3a/manifest.m3u8
-#EXTINF:0,Technikum Gold country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://radiotechnikum.at/",Technikum Gold
 https://stream.radiotechnikum.at/TECHGOLD
-#EXTINF:0,Modular Station country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://modular-station.com/app/themes/modular-station/dist/images/modular-station-192_3bcbc4e6.png" country="Austria" codec="AAC" bitrate="192" stream_type="aac_direct" homepage="https://modular-station.com/",Modular Station
 https://broadcast.modular-station.com/listen/modular_station/radio.aac
-#EXTINF:0,Mountain Reggae Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,reggae" homepage="https://www.mountainreggae-radio.at/",Mountain Reggae Radio
 https://mountainreggaeradio.stream.laut.fm/mountainreggaeradio
-#EXTINF:0,ARBÖ Verkehrsradio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dab+,oldies,traffic" homepage="http://www.verkehrsradio.at/",ARBÖ Verkehrsradio
 http://live.datamatix.at:8022/
-#EXTINF:0,Replayscape (96) country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://replayscape.com/pix/logo/171206a_simpler_full_0of12_zoom_tiny_blue.jpg" country="Austria" codec="MP3" bitrate="96" stream_type="generic" homepage="https://replayscape.com/",Replayscape (96)
 http://radio.replayscape.com:8096/
-#EXTINF:0,ERF Plus Oesterreich 96k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="96" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",ERF Plus Oesterreich 96k
 http://stream.erf.at:8000/erfplus_96
-#EXTINF:0,Radio Max Bipa country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,in-store,pop" homepage="http://www.radiomax.at/",Radio Max Bipa
 http://listen.radiomax.technology/bipa
-#EXTINF:0,Radio Max Billa country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="http://www.radiomax.at/favicon.ico" country="Austria" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.radiomax.at/",Radio Max Billa
 http://listen.radiomax.technology/billa
-#EXTINF:0,ERF Plus Oesterreich 128k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",ERF Plus Oesterreich 128k
 http://stream.erf.at:8000/erfplus_128
-#EXTINF:0,Radio VM1 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://vm1.at/wp-content/themes/radiovm1_theme/assets/images/logo.webp" country="Austria" codec="MP3" stream_type="mp3_direct" tags="folk,pop,volksmusik" homepage="https://vm1.at/",Radio VM1 - Wien
 https://radiovm1.fluidstream.eu/radiovm1_a2.mp3
-#EXTINF:0,Now Radio 96k country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://www.erf.at/favicon.ico" country="Austria" codec="MP3" bitrate="96" stream_type="generic" tags="christian" homepage="http://www.erf.at/radio/empfang/",Now Radio 96k
 http://stream.erf.at/nowradio_96
-#EXTINF:0,UP THE IRONS country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock,metal" homepage="https://laut.fm/up_the_irons",UP THE IRONS
 https://uptheirons.stream.laut.fm/up_the_irons?pl=m3u&t302=2026-01-15_07-23-30&uuid=eeb3ddd4-0adf-4a11-bf6f-eac3fb8206ff
-#EXTINF:0,RES.RADIO country="Austria" countrycode="AT" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" tvg-logo="https://res.radio/android-chrome-192x192.png" country="Austria" codec="MP3" stream_type="generic" tags="culture" homepage="https://res.radio/",RES.RADIO
 https://edge.mixlr.com/channel/zwtuo
-#EXTINF:0,Radio Freequenns country="Austria" countrycode="AT" language="german" codec="AAC+"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.freequenns.at/wp-content/uploads/2020/11/fav.png" country="Austria" codec="AAC+" bitrate="56" stream_type="generic" homepage="http://www.freequenns.at/",Radio Freequenns
 http://livestream.freequenns.at/live
-#EXTINF:0,Chromatique-Sky country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="epic,soundtracks" homepage="https://laut.fm/chromatique-sky",Chromatique-Sky
 http://stream.laut.fm/chromatique-sky
-#EXTINF:0,Now Radio 128k country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="icecast" tags="christian" homepage="http://stream.erf.at:8000/",Now Radio 128k
 http://stream.erf.at:8000/nowradio_128
-#EXTINF:0,Proton - das freie Radio country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radioproton.at/",Proton - das freie Radio
 https://radioproton.at:8443/proton
-#EXTINF:0,Life Radio Chill Out Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="ambient,chill out,chillout" homepage="https://www.liferadio.at/",Life Radio Chill Out Hits
 https://stream.liferadio.at/chillout/mp3-192/stream.liferadio.at/
-#EXTINF:0,Austria-Kult-Radio country="Austria" countrycode="AT" language="gernan" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="gernan" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://austria-kultradio.at/",Austria-Kult-Radio
 http://austria-kultradio.stream.laut.fm/austria-kultradio?pl=m3u&t302=2026-01-15_08-15-17&uuid=41be93fd-05d3-41f4-9ec9-d0e02fbcf9c6
-#EXTINF:0,antennevorarlberg coffee country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.antennevorarlberg.at/",antennevorarlberg coffee
 http://web.radio.antennevorarlberg.at/av-coffee/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,AIR-Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://air-radio.at/",AIR-Radio
 https://streamsrv-airradio.kechit.eu/128
-#EXTINF:0,WEL 105，5 country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://laut.fm/wel105point5",WEL 105,5
 http://wel105point5.stream.laut.fm/wel105point5
-#EXTINF:0,ÖsterreichRadio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.xn--radio-iua.live/",ÖsterreichRadio
 https://oesterreichradio.stream.laut.fm/oesterreichradio?t302=2026-01-15_02-12-00&uuid=e1297043-bed7-49a0-9812-1be8a36b941e
-#EXTINF:0,Life Radio Sommersongs country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="hits,pop,sommerhits,summer,summer hits,summer radio,summer tunes" homepage="https://www.liferadio.at/",Life Radio Sommersongs
 https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/
-#EXTINF:0,dbFM Radio country="Austria" countrycode="AT" codec="AAC+"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.dbfmradio.org/DBFM_Logo3.jpg" country="Austria" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.dbfmradio.org/?p=home",dbFM Radio
 https://stream.dbfmradio.org:8030/stream
-#EXTINF:0,Rock Antenne (Austria) country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rockantenne.at/",Rock Antenne (Austria)
 https://s6-webradio.webradio.de/rockantenne-oesterreich
-#EXTINF:0,RRTH Austria country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.rrth.at/",RRTH Austria
 https://rrth.stream.laut.fm/rrth?pl=pls&t302=2026-01-15_03-08-56&uuid=1a4d041d-a3ec-4872-908c-a7a55a58ee15
-#EXTINF:0,Arabella gold country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="gold" homepage="https://arabella.at/",Arabella gold
 https://frontend.streams.arabella.at/arabella-gold/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Yeshua.at Radio country="Austria" countrycode="AT" language="german" codec="OGG"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="OGG" stream_type="generic" tags="christian" homepage="https://yeshua.at/server/radioArtists/index",Yeshua.at Radio
 https://yeshua.at:8443/stream
-#EXTINF:0,Freies Radio Österreich country="Austria" countrycode="AT" language="German" codec="OGG"
+#EXTINF:-1 tvg-country="AT" tvg-language="German" country="Austria" codec="OGG" bitrate="131" stream_type="mp3_direct" homepage="http://www.fro.at/",Freies Radio Österreich
 http://www.fro.at:8008/fro64.mp3
-#EXTINF:0,Antenne Vorarlberg 70er Hits country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/wp-content/uploads//2021/03/70er-1000x1000-Slogan-runde-Ecken-144x144.png" country="Austria" codec="AAC" stream_type="generic" tags="70s,classics,oldies,hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg 70er Hits
 https://web.radio.antennevorarlberg.at/av-70er
-#EXTINF:0,Life Radio Tirol - Schlagerpuls country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.tirol/wp-content/uploads/2023/02/Channels-Radioplayer-quadratisch-Schlagerpuls.png" country="Austria" codec="MP3" stream_type="generic" homepage="https://www.liferadio.tirol/",Life Radio Tirol - Schlagerpuls
 https://stream.liferadio.tirol/schlager/mp3-192/link
-#EXTINF:0,Purzelradio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.purzelradio.net/wp-content/uploads/2023/05/cropped-PurzelradioHeader.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.purzelradio.net/",Purzelradio
 https://s5.radio.co/sa760ba7af/listen
-#EXTINF:0,Radio-M1 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="http://radio-m1.com/images/m1-fx-logo.JPG" country="Austria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radio-m1.com/",Radio-M1
 https://stream.laut.fm/m1
-#EXTINF:0,Radio Flamingo Christkindl country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radioflamingo.at/uploads/medium_RF_Christkindl_Vollfla_echig_Stream_Icon_4000x4000px_v1_25557f0fa0.png" country="Austria" codec="MP3" stream_type="generic" homepage="https://radioflamingo.at/",Radio Flamingo Christkindl
 https://live.radioflamingo.at/rfchristkindl
-#EXTINF:0,Radio Flamingo Partyschlager country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://radioflamingo.at/uploads/medium_RF_Party_Schlager_Vollfla_echig_Stream_Icon_4000x4000px_v1_cff7d6fff8.png" country="Austria" codec="MP3" stream_type="generic" homepage="https://radioflamingo.at/",Radio Flamingo Partyschlager
 https://live.radioflamingo.at/rfpartyschlager
-#EXTINF:0,Antenne Vorarlberg Schlagerkult country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Schlagerkult
 https://web.radio.antennevorarlberg.at/av-schlagerkult
-#EXTINF:0,Antenne Vorarlberg Dance Radio country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="dance,hits" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Dance Radio
 https://web.radio.antennevorarlberg.at/av-dance
-#EXTINF:0,Arabella Rock country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://arabella.at/",Arabella Rock
 https://frontend.streams.arabella.at/arabella-rock/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Oldie Party country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" stream_type="generic" homepage="http://streams.norawebstreams.de/oldieparty/mp3-192/vtuner/",Oldie Party
 http://streams.norawebstreams.de/oldieparty/mp3-192/vtuner/
-#EXTINF:0,jö.live - Mein Tag. Meine Musik. country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://maxfive.com/wp-content/themes/Default/Assets/Favicons/apple-touch-icon.png" country="Austria" codec="AAC" stream_type="generic" homepage="https://maxfive.com/",jö.live - Mein Tag. Meine Musik.
 https://edge80.stream.maxfive.com/max5-joelive?aggregator=maxfive-homepage
-#EXTINF:0,Antenne Vorarlberg Rock Radio country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="rock" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Rock Radio
 https://web.radio.antennevorarlberg.at/av-rock
-#EXTINF:0,Radio Helsinki 92，6 MHz (128 kbps) country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" stream_type="mp3_direct" homepage="http://helsinki.mur.at/",Radio Helsinki 92,6 MHz (128 kbps)
 http://live.helsinki.at:8088/live128.mp3
-#EXTINF:0,Vorarlberg 80s country="Austria" countrycode="AT" language="english,german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german" country="Austria" codec="AAC" stream_type="generic" tags="oldies" homepage="http://antennevorarlberg.at/",Vorarlberg 80s
 https://edge63.radio.antennevorarlberg.at/av-live?listenerId=%5BIFA%5D&aw_0_req.userConsentV2=%5BPLAYER_TC_STRING%5D&aggregator=Webplayer
-#EXTINF:0,Life Radio 90er country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" stream_type="generic" tags="90s" homepage="http://www.liferadio.at/",Life Radio 90er
 http://stream3.liferadio.at/;
-#EXTINF:0,Life Radio ClassicRock country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" stream_type="generic" tags="rock" homepage="https://radioplayer.liferadio.at/classicrock",Life Radio ClassicRock
 https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at/
-#EXTINF:0,Antenne Vorarlberg Christkindl Radio country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="christmas" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Christkindl Radio
 https://web.radio.antennevorarlberg.at/av-christkindl
-#EXTINF:0,Arabella 90 er country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" stream_type="generic" tags="90s" homepage="https://arabella.at/",Arabella 90 er
 https://frontend.streams.arabella.at/arabella-90er?aggregator=arabella-playlistfile
-#EXTINF:0,Antenne vorarlberg Non Stop country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" homepage="https://www.antennevorarlberg.at/",Antenne vorarlberg Non Stop
 https://web.radio.antennevorarlberg.at/av-nonstop
-#EXTINF:0,Cyber Metal Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="320" stream_type="generic" tags="metal" homepage="https://www.metal-radio.at",Cyber Metal Radio
 http://ec2.yesstreaming.net:1320/stream
-#EXTINF:0,New Life Radio - Ğ Ğ°Ğ´Ñ–Ğ¾ Ğ�Ğ¾Ğ²Ğµ Ğ–Ğ¸Ñ‚Ñ‚Ñ� country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" bitrate="192" stream_type="aac_direct" tags="gng nng ng12nng2g34 g ggng3nn" homepage="http://www.newliferadio.co.uk/",New Life Radio - Ğ Ğ°Ğ´Ñ–Ğ¾ Ğ�Ğ¾Ğ²Ğµ Ğ–Ğ¸Ñ‚Ñ‚Ñ�
 http://nlradio.stream:8000/nlradio_ua-mid.aac
-#EXTINF:0,ONE Lone Radio Orlando country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" bitrate="320" stream_type="generic" tags="reggae dancehall soca gospel" homepage="https://radio-one.at",ONE Lone Radio Orlando
 http://c4.radioboss.fm:8613/autodj
-#EXTINF:0,1LIFE Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="Listening Alternative Classical Spiritual" homepage="https://www.liferadio.at",1LIFE Radio
 http://stream.radiomedia.com.au:8015/autodj
-#EXTINF:0,Luna One Radio Station country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="intrattenimento" homepage="https://radio-one.at",Luna One Radio Station
 http://nrf1.newradio.it:9548/listen.mp3
-#EXTINF:0,Radio Arabella 90er country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="90s" homepage="https://www.arabella.at",Radio Arabella 90er
 http://live.stream.radioarabella.de/radioarabella-90er/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Love of Life Radio country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="north american" homepage="https://www.liferadio.at",Love of Life Radio
 http://198.37.123.243:8012/stream
-#EXTINF:0,CITY23 - Der neue Soundtrack für Wien country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.maxfive.com/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.city23.at",CITY23 - Der neue Soundtrack für Wien
 http://live.stream.maxfive.com/max5-city23/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Energy country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="192" homepage="http://stream1.energy.at:8000/vie",Energy
 http://stream1.energy.at:8000/vie
-#EXTINF:0,Blechradio 1 - böhmisch mährisch country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" tags="instrumental",Blechradio 1 - böhmisch mährisch
 http://stream1.blechradio.at:8000/radio.mp3
-#EXTINF:0,ENERGY Hits country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="pop" homepage="https://energy.at",ENERGY Hits
 http://frontend.streamonkey.net/energy-hits/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ENERGY Pop country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://energy.at",ENERGY Pop
 http://frontend.streamonkey.net/energy-pop/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Chill Baby! country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.maxfive.com/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.city23.at",CITY23 - Der neue Soundtrack für Wien - Chill Baby!
 http://live.stream.maxfive.com/max5-chill/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ENERGY RnB country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="rnb" homepage="https://energy.at",ENERGY RnB
 http://frontend.streamonkey.net/energy-rnb/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ENERGY Dance country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="pop" homepage="https://energy.at",ENERGY Dance
 http://frontend.streamonkey.net/energy-dance/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Radio Arabella 80er country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Austria" codec="MP3" stream_type="generic" homepage="https://www.arabella.at",Radio Arabella 80er
 http://live.stream.radioarabella.de/radioarabella-80er/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Beat Baby! country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.maxfive.com/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.city23.at",CITY23 - Der neue Soundtrack für Wien - Beat Baby!
 http://live.stream.maxfive.com/max5-beat/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,TAO POR EL MUNDO country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="chillout",TAO POR EL MUNDO
 https://streamlive1.hearthis.at:8000/9277379.ogg
-#EXTINF:0,4 The Music country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="arabic",4 The Music
 https://streamlive2.hearthis.at:8000/9968224.ogg
-#EXTINF:0,Soundlarge country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.soundlarge.at/favicon.ico" country="Austria" tags="techno",Soundlarge
 https://www.soundlarge.at/wirliebenmusik/stream
-#EXTINF:0,AGORA country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://stream.agora.at/favicon.ico" country="Austria" tags="world",AGORA
 https://stream.agora.at/stream/agora/agora/
-#EXTINF:0,ROCK ANTENNE Österreich Listen live country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://s6-webradio.rockantenne.at/favicon.ico" country="Austria" tags="80s",ROCK ANTENNE Österreich Listen live
 https://s6-webradio.rockantenne.at/rockantenne-oesterreich
-#EXTINF:0,Radio Darkitalia country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="gothic",Radio Darkitalia
 https://streamlive1.hearthis.at:8000/9144352.ogg
-#EXTINF:0,Radio Arabella Golden Oldies country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="oldies" homepage="https://www.arabella.at",Radio Arabella Golden Oldies
 http://live.stream.radioarabella.de/radioarabella-goldenoldies/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,S-Live Centre France country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="90s",S-Live Centre France
 http://streamlive2.hearthis.at:8080/9909729.ogg
-#EXTINF:0,CITY23 - Der neue Soundtrack für Wien - Chill， Baby! Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge13.stream.maxfive.com/favicon.ico" country="Austria" tags="lounge",CITY23 - Der neue Soundtrack für Wien - Chill, Baby! Radio
 https://edge13.stream.maxfive.com/max5-chill
-#EXTINF:0,Antenne Vorarlberg Lounge country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge64.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="lounge",Antenne Vorarlberg Lounge
 https://edge64.radio.antennevorarlberg.at/av-nonstop
-#EXTINF:0,Raypower Abuja Listen live country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="urban",Raypower Abuja Listen live
 https://streamlive2.hearthis.at:8000/9065169.ogg
-#EXTINF:0,ENERGY Hits of the Year country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Austria" codec="MP3" stream_type="generic" tags="pop" homepage="https://energy.at",ENERGY Hits of the Year
 http://frontend.streamonkey.net/energy-hitsoftheyear/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Technikum One – Technikum Gold country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="rnb",Technikum One – Technikum Gold
 http://fc.macjingle.at:8204/
-#EXTINF:0,GreekDjsRadioPremium country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="club",GreekDjsRadioPremium
 https://streamlive2.hearthis.at:8000/8998507.ogg
-#EXTINF:0,Radio Arabella 70er country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://live.stream.radioarabella.de/favicon.ico" country="Austria" codec="AAC" stream_type="generic" tags="70s" homepage="https://www.arabella.at",Radio Arabella 70er
 http://live.stream.radioarabella.de/radioarabella-70er/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,SPLASH Lounge country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge60.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="chillout",SPLASH Lounge
 https://edge60.radio.antennevorarlberg.at/av-coffee?aggregator=radio.at
-#EXTINF:0,Arabella Schlager Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge66.streams.arabella.at/favicon.ico" country="Austria" tags="60s",Arabella Schlager Radio
 https://edge66.streams.arabella.at/arabella-schlager
-#EXTINF:0,CITY23 - Der neue Soundtrack für Wien Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge85.stream.maxfive.com/favicon.ico" country="Austria" tags="electronic",CITY23 - Der neue Soundtrack für Wien Radio
 https://edge85.stream.maxfive.com/max5-city23
-#EXTINF:0,60er70er MEGAMIX Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge82.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="60s",60er70er MEGAMIX Radio
 https://edge82.radio.antennevorarlberg.at/mm-60er70ermegamix
-#EXTINF:0,Arabella Austropop country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge05.streams.arabella.at/favicon.ico" country="Austria" tags="world",Arabella Austropop
 https://edge05.streams.arabella.at/arabella-austropop
-#EXTINF:0,Arabella 70er Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge97.streams.arabella.at/favicon.ico" country="Austria" tags="60s",Arabella 70er Radio
 https://edge97.streams.arabella.at/arabella-70er
-#EXTINF:0,Antenne Vorarlberg Nonstop Radio country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge17.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="lounge",Antenne Vorarlberg Nonstop Radio
 https://edge17.radio.antennevorarlberg.at/av-nonstop
-#EXTINF:0,Radio Antenne Vorarlberg Nonstop country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge06.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="90s",Radio Antenne Vorarlberg Nonstop
 https://edge06.radio.antennevorarlberg.at/av-nonstop?aggregator=onlineradiobox
-#EXTINF:0,Vienna Radio One country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="downtempo",Vienna Radio One
 https://s3.radio.co/sc19fd04dc/listen

@@ -15,6 +15,7 @@ master 池是离线导出的文件（寰宇听风库筛选导出的结果），�
 import argparse
 import json
 import os
+import re
 import sys
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -66,23 +67,63 @@ def station_url(s):
     return (s.get('url_resolved') or s.get('url') or '').strip()
 
 
+def _attr_val(v):
+    """属性值转义：双引号会提前闭合属性，换行会截断 EXTINF 行。"""
+    return str(v).replace('"', "'").replace('\r', ' ').replace('\n', ' ').strip()
+
+
+# 上游库里「没有值」常写成这些字符串（不是 None）
+_JUNK = {'', 'null', 'none', 'undefined', 'false', 'nan'}
+
+
+def _clean_attr(v):
+    if v is None or v is False or v == 0:
+        return None
+    s = _attr_val(v)
+    return None if s.lower() in _JUNK else s
+
+
+def _fix_url(u):
+    """上游有 `http:host/path`（少两个斜杠）的笔误，包内写成规范地址。"""
+    s = str(u or '').strip()
+    m = re.match(r'^(https?):/*', s, re.I)
+    return (m.group(1).lower() + '://' + s[m.end():]) if m else s
+
+
+# 标准 IPTV 扩展属性（VLC / Kodi 通用）→ 本库字段名
+IPTV_ATTR = [
+    ('tvg-country', 'countrycode'),
+    ('tvg-language', 'language'),
+    ('tvg-logo', 'favicon'),
+    ('country', 'country'),
+    ('codec', 'codec'),
+    ('bitrate', 'bitrate'),
+    ('hls', 'hls'),
+    ('stream_type', 'stream_type'),
+    ('tags', 'tags'),
+    ('homepage', 'homepage'),
+]
+
+
 def to_m3u8(pack, stations):
+    """标准 IPTV 写法：属性在逗号前，逗号后是纯台名（App 解析器与 VLC 都能读）。"""
     lines = ['#EXTM3U',
              '# ' + pack['title'],
              '# 电台工坊类型包 · 台目来自电台自身公开端点（非托管）']
     for s in stations:
-        name = s.get('name') or station_url(s).split('/')[-1] or '未命名'
-        # 同构属性（M3U 扩展属性 key="value"）：非空才编码，导入后落进本地 stations 表
+        name = str(s.get('name') or station_url(s).split('/')[-1] or '未命名')
+        name = name.replace('\r', ' ').replace('\n', ' ').strip()
+        if name.lower() in _JUNK or name == '未命名':
+            m = re.match(r'^https?://([^/:]+)', _fix_url(station_url(s)), re.I)
+            name = m.group(1) if m else '未命名'
         attrs = []
-        for key in ('countrycode', 'country', 'language', 'tags', 'codec',
-                    'stream_type', 'bitrate', 'hls', 'favicon', 'homepage'):
-            v = s.get(key)
-            if v not in (None, ''):
-                attrs.append('%s="%s"' % (key, str(v).replace('"', '')))
-        label = name + ((' ' + ' '.join(attrs)) if attrs else '')
-        # 标准 M3U：#EXTINF:0, name + 扩展属性（逗号必须有，App 解析器据此取台名 + 属性）
-        lines.append('#EXTINF:0, %s' % label)
-        lines.append(station_url(s))
+        for key, src in IPTV_ATTR:
+            v = _clean_attr(s.get(src))
+            if v is not None:
+                attrs.append('%s="%s"' % (key, v))
+        head = (' ' + ' '.join(attrs)) if attrs else ''
+        lines.append('#EXTINF:-1%s,%s' % (head, name))
+        lines.append(_fix_url(station_url(s)))
     return '\n'.join(lines) + '\n'
 
 

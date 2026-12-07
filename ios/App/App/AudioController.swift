@@ -4,7 +4,7 @@ import MediaPlayer
 import WebKit
 
 /**
- * RadioWorkshop · 原生音频控制器（自包含，不复用寰宇听风桥）
+ * RadioWorkshop · 原生音频控制器（自包含，不复用上游项目桥）
  *
  * 职责（最小集）：
  *   1. 配置 AVAudioSession(.playback) → Web <audio>/hls.js 在后台继续出声

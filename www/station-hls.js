@@ -11,7 +11,9 @@ async function _ensureHlsLoaded() {
     if (_hlsPromise) return _hlsPromise;
     _hlsPromise = new Promise(function(resolve, reject) {
         var script = document.createElement('script');
-        script.src = 'hls.js?v=3.2.40';
+        // 启动提速：hls.js 从首屏移到按需加载（原 index.html 同步引入 530KB）。
+        // 路径须指向 engine/ 下的实际文件（旧代码写的是根目录 hls.js?v=3.2.40 → 404）。
+        script.src = 'engine/hls.js?v=0.18.1';
         script.onload = function() { resolve(); };
         script.onerror = function() { reject(new Error('Failed to load hls.js')); };
         document.head.appendChild(script);
@@ -377,5 +379,7 @@ async function initHlsPlayback(audio, url, station, index) {
     return 'hls';
 }
 window.initHlsPlayback = initHlsPlayback;
+// 暴露给 player-core.js 降级分支按需等待 hls.js 加载
+window._ensureHlsLoaded = _ensureHlsLoaded;
 
 console.log('[station-hls.js] 已加载');

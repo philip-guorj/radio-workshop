@@ -1,100 +1,100 @@
 #EXTM3U
 # PACK: 斯里兰卡电台包
-#EXTINF:0,Sun FM country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://www.sunfm.lk/assets/images/liveradio/logo.png" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.sunfm.lk/",Sun FM
 https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden
-#EXTINF:0,YFM country="Sri Lanka" countrycode="LK" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="AAC+" bitrate="64" tags="srilanka radio,y fm,yfm" homepage="https://myy.lk/",YFM
 https://mbc.thestreamtech.com:7032/index.html
-#EXTINF:0,Tube Tamil FM Radio டியூப் தமிழ் எஃப்.எம் பண்பலை ரேடியோ country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" country="Sri Lanka" codec="MP3" bitrate="64" stream_type="generic" tags="indian music,jaffna,south indian,sri lanka,tamil,tamil fm,tamil music,tamil songs,tube tamil" homepage="https://tubetamil.fm/",Tube Tamil FM Radio டியூப் தமிழ் எஃப்.எம் பண்பலை ரேடியோ
 http://s2.voscast.com:12084/;stream1619441439791/1
-#EXTINF:0,Vasantham FM country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://www.vasanthamfm.lk/wp-content/uploads/2023/05/Vasantham-FM.svg" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="tamil melody songs,tamil music,tamil songs" homepage="https://www.vasanthamfm.lk/",Vasantham FM
 https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
-#EXTINF:0,Classic Radio country="Sri Lanka" countrycode="LK" language="sinhala" codec="AAC"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="AAC" bitrate="64" tags="classical" homepage="https://trn.lk/",Classic Radio
 https://cp11.serverse.com/proxy/classic/stream
-#EXTINF:0,The One Radio country="Sri Lanka" countrycode="LK" language="sinhala" codec="AAC"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://i.imgur.com/Tc5FMQs.jpeg" country="Sri Lanka" codec="AAC" bitrate="48" tags="entertainment,music" homepage="https://theoneradio.radio12345.com/",The One Radio
 http://uk15freenew.listen2myradio.com:6122/stream
-#EXTINF:0,SLBC Tamil National Service country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://radiosindia.com/images/favicon.ico" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiosindia.com/slbctamil.html",SLBC Tamil National Service
 https://stream-32.zeno.fm/xekhrn4zetzuv?zs=KXT1gTNYSemcxyslV6-vdA
-#EXTINF:0,Sooriyan Fm Sri Lanka country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40bvCXRsbm7s4PsgviovVSUdInoLIyvZpCQvUCLRnv0OuOAyBko_Cv4k&s=10" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="jazz,news,tamil" homepage="https://www.sooriyanfm.lk/listenlive.php",Sooriyan Fm Sri Lanka
 https://radio.lotustechnologieslk.net:8006/
-#EXTINF:0,Y FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="AAC+" bitrate="64" tags="entertainment,music,news" homepage="http://yfm.lk/",Y FM
 http://live.trusl.com:1180/;
-#EXTINF:0,SLBC Thendral FM country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://onlineradiofm.in/assets/image/radio/180/photo.webp" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.slbc.lk/",SLBC Thendral FM
 http://220.247.227.20:8000/Threndralstream
-#EXTINF:0,Ran FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="http://ranfm.lk/images/logoranFM.png" country="Sri Lanka" codec="MP3" bitrate="320" tags="entertainment,music,news" homepage="http://ranfm.lk/",Ran FM
 https://a3.asurahosting.com/listen/ranfm/radio.mp3
-#EXTINF:0,Gold FM country="Sri Lanka" countrycode="LK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="english" tvg-logo="https://www.goldfm.lk/images/lllistenlivelogo.jpg" country="Sri Lanka" codec="MP3" bitrate="96" homepage="https://www.goldfm.lk/",Gold FM
 https://radio.lotustechnologieslk.net:2020/stream/goldfmgarden
-#EXTINF:0,Sirasa FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="AAC+" bitrate="64" stream_type="generic" tags="entertainment,music,news" homepage="http://sirasa.com/",Sirasa FM
 http://live.trusl.com:1170/;
-#EXTINF:0,freefm.lk country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://freefm.lk/",freefm.lk
 https://stream-49.zeno.fm/1tcs4fbw7rquv?zs=uMl9BSttRSuqxlf3fWqc8g
-#EXTINF:0,Star FM Srilanka country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://www.starfm.lk/favicon.ico" country="Sri Lanka" codec="MP3" bitrate="320" stream_type="generic" tags="tamil songs" homepage="https://www.starfm.lk/",Star FM Srilanka
 https://stream.starfm.lk:12025/stream
-#EXTINF:0,Sitha FM country="Sri Lanka" countrycode="LK" language="Sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="Sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="entertainment,music,news" homepage="http://sithafm.lk/",Sitha FM
 http://shaincast.caster.fm:48148/listen.mp3
-#EXTINF:0,Shakthi Fm country="Sri Lanka" countrycode="LK" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://shakthifm.com/images/logo.webp" country="Sri Lanka" codec="AAC+" bitrate="64" stream_type="generic" tags="news,music,tamil music" homepage="https://shakthifm.com/",Shakthi Fm
 https://mbc.thestreamtech.com:8086/stream
-#EXTINF:0,Gee FM country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjkuQgHcKfcC9HtAeMApylq37BY9dtsOnMfLx5RL6J_O0tFbvpiTRRML8aSWNJj0R2kZf_G3hjUvmBALtqIzzwiHJf9nYVME-WWfiC4raSd2We6mWKHGrxq-fI0z-Gn6xOYKWyDy-5kQerWl65E_7Net0kgcm68NFktBtCTzU25yNwfR88GohaQTcMyLTs" country="Sri Lanka" codec="MP3" bitrate="128" homepage="https://geefmsrilanka.blogspot.com/",Gee FM
 https://stream.zeno.fm/jiylwkly3ufvv
-#EXTINF:0,V FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://www.vfm.lk/assets/logo.png" country="Sri Lanka" codec="MP3" bitrate="192" stream_type="generic" tags="entertainment,music,news" homepage="https://www.vfm.lk/",V FM
 http://dc1.serverse.com:7178/stream/1/
-#EXTINF:0,SLBC -City FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="http://www.slbc.lk/images/favicon.png" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="icecast" tags="entertainment,state" homepage="http://www.slbc.lk/",SLBC -City FM
 http://220.247.227.20:8000/citystream
-#EXTINF:0,Kiss FM Sri Lanka country="Sri Lanka" countrycode="LK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="english" tvg-logo="https://kissfm.lk/kisslogo.png" country="Sri Lanka" codec="MP3" bitrate="128" tags="english,hits,pop,sri lanka,top 40" homepage="https://kissfm.lk/",Kiss FM Sri Lanka
 https://srv02.onlineradio.voaplus.com/kissfm
-#EXTINF:0,Lankasri fm country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://assets.ibcstack.com/web/bravo/rl/img/ico/apple-touch-icon-120x120.png" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="tamil music" homepage="https://lankasri.fm/",Lankasri fm
 http://media2.lankasri.fm/;stream.mp3
-#EXTINF:0,SLBC -Radio Sri Lanka country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="icecast" tags="entertainment,state" homepage="http://www.slbc.lk/",SLBC -Radio Sri Lanka
 http://220.247.227.20:8000/RSLstream
-#EXTINF:0,Kothmale FM country="Sri Lanka" countrycode="LK" language="sinhala" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://kothmalefm.lk/images/3ee4162b8a1d0c8d68b7f4a210f0d077.png" country="Sri Lanka" codec="AAC+" bitrate="128" stream_type="generic" tags="entertainment,music,news" homepage="https://kothmalefm.lk/",Kothmale FM
 https://s11.myradiostream.com:25116/listen.mp3
-#EXTINF:0,Radioeka country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" homepage="https://radioeka.lk/",Radioeka
 https://stream.zeno.fm/n86me57rzv8uv
-#EXTINF:0,Life 87.8 Sri Lanka country="Sri Lanka" countrycode="LK" language="dutch colombo" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="dutch colombo" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="dance,hip-hop,pop,top 40" homepage="https://lite878.com/",Life 87.8 Sri Lanka
 https://srv02.onlineradio.voaplus.com/lite878
-#EXTINF:0,Radio Plus Sri Lanka country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://radioplus.lk/wp-content/uploads/2024/04/Radio-plus-Logo-2-2.png" country="Sri Lanka" codec="MP3" bitrate="320" stream_type="generic" tags="entertainment,music" homepage="https://radioplus.lk/",Radio Plus Sri Lanka
 https://altair.streamerr.co/stream/8036
-#EXTINF:0,Lakviru Radio country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://www.shraddha.lk/wp-content/uploads/2023/10/shradaha-live-logo-1-150x150.png" country="Sri Lanka" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.shraddha.lk/lakviru-radio/",Lakviru Radio
 http://cp11.serverse.com:7643/stream
-#EXTINF:0,Lakhanda country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="documentaries,entertainment,music,news" homepage="https://www.lakhandaradio.lk/",Lakhanda
 https://cp12.serverse.com/proxy/itnfm?mp=/stream
-#EXTINF:0,Real Radio Sri Lanka 97.1 country="Sri Lanka" countrycode="LK" language="colombo,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="colombo,spanish" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,spanish,top 40" homepage="http://www.realradio.lk/",Real Radio Sri Lanka 97.1
 https://srv02.onlineradio.voaplus.com/realfm
-#EXTINF:0,SLBC -Welanda Sewaya country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="icecast" tags="entertaiment,state" homepage="http://www.slbc.lk/",SLBC -Welanda Sewaya
 http://220.247.227.6:8000/Scomstream
-#EXTINF:0,Yes FM Online country="Sri Lanka" countrycode="LK" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://yesfmonline.com/",Yes FM Online
 http://live.trusl.com:1150/;
-#EXTINF:0,Rangiri Sri Lanka country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" homepage="https://rangirisrilanka.lk/radio/",Rangiri Sri Lanka
 https://rangiri.radioca.st/stream
-#EXTINF:0,Laksara country="Sri Lanka" countrycode="LK" language="sinhala" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="UNKNOWN" hls="1" stream_type="hls" tags="entertainment,music" homepage="https://www.laksara.com/",Laksara
 https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8
-#EXTINF:0,Radio Plus Hitz country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://radioplus.lk/wp-content/uploads/2024/04/Radio-plus-Logo-2-2.png" country="Sri Lanka" codec="MP3" bitrate="320" stream_type="generic" tags="entertainment,music,remixes" homepage="https://radioplus.lk/",Radio Plus Hitz
 https://altair.streamerr.co/stream/8054
-#EXTINF:0,FOX 91.4 FM country="Sri Lanka" countrycode="LK" language="colombo" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="colombo" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240707_162431630.jpg?alt=media&token=ad2dad52-2467-43d9-a13c-d97d4c840f4f" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,music,pop" homepage="https://foxon914.com/",FOX 91.4 FM
 http://142.132.250.174:7673/stream
-#EXTINF:0,SLBC -Swadeshiya Sewaya country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="http://www.slbc.lk/images/favicon.png" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="icecast" tags="entertainment,state" homepage="http://www.slbc.lk/",SLBC -Swadeshiya Sewaya
 http://220.247.227.6:8000/Snsstream
-#EXTINF:0,Yes FM country="Sri Lanka" countrycode="LK" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="english" country="Sri Lanka" codec="AAC+" bitrate="64" stream_type="generic" tags="welcome to generation yes" homepage="http://www.yesfmonline.com/",Yes FM
 http://live.trusl.com:1150/
-#EXTINF:0,bestcoast.fm country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://www.bestcoast.fm/",bestcoast.fm
 http://streams.radio.co/sea5dddd6b/listen
-#EXTINF:0,Rajarata Sewaya country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" tvg-logo="https://www.mediayou.net/logo/radio/20318.png" country="Sri Lanka" codec="MP3" stream_type="icecast" tags="entertainment,music,news" homepage="https://zeno.fm/radio/rajaratasevayalive/",Rajarata Sewaya
 http://220.247.227.20:8000/rajaratastream
-#EXTINF:0,Golden Maple Radio country="Sri Lanka" countrycode="LK" language="sinhala" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="sinhala" country="Sri Lanka" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="entertainment,music" homepage="https://mytuner-radio.com/radio/golden-maple-web-radio-477975/",Golden Maple Radio
 http://s46.myradiostream.com:11156/listen.mp3
-#EXTINF:0,NETH FM country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-logo="https://nethfm.lk/radio/NETH%20FM%20Live%20Radio_files/neth1.jpg" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.nethfm.com/",NETH FM
 https://cp11.serverse.com/proxy/nethfm/stream
-#EXTINF:0,தமிழீழ வானொலி -​ Tamil​ Eelam Radio (North​ &​ East)​ country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="classical",தமிழீழ வானொலி -​ Tamil​ Eelam Radio (North​ &​ East)​
 http://stream.zeno.fm/c6mgmtfg8e9uv
-#EXTINF:0,Legends 96.6 FM country="Sri Lanka" countrycode="LK" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="english" tvg-logo="https://legends966.com/images/legends966.png" country="Sri Lanka" codec="AAC+" bitrate="64" tags="2000s,80s,90s,oldies,english,sri lanka,throwback" homepage="https://legends966.com/",Legends 96.6 FM
 https://mbc.thestreamtech.com:8585/stream
-#EXTINF:0,Kandurata Sevaya Kandy country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" homepage="https://www.slbc.lk/world-heritage-sites/kandurata-fm",Kandurata Sevaya Kandy
 http://220.247.227.20:8000/kandystream
-#EXTINF:0,Lite 87.8 country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" stream_type="mp3_direct" homepage="https://lite878.com/",Lite 87.8
 https://lite878.com/wp-content/uploads/2020/12/spotifydown.com-Better-Place-From-TROLLS-Band-Together.mp3
-#EXTINF:0,Gold FM - 93.2 Backup country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="96" stream_type="icecast" homepage="https://www.goldfm.lk/onair.html",Gold FM - 93.2 Backup
 https://radio.lotustechnologieslk.net:8000/
-#EXTINF:0,Radio GOLD country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="g ggg12g34g" homepage="https://www.mygoldmusic.co.uk",Radio GOLD
 http://therottweiler.ru:1280/stream
-#EXTINF:0,Alt Boss Gold Radio country="Sri Lanka" countrycode="LK" codec="MP3"
+#EXTINF:-1 tvg-country="LK" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative" homepage="https://www.mygoldmusic.co.uk",Alt Boss Gold Radio
 http://ais-edge91-dal03.cdnstream.com:80/2713_128.mp3

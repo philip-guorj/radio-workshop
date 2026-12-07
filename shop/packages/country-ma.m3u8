@@ -1,96 +1,96 @@
 #EXTM3U
 # PACK: Morocco电台包
-#EXTINF:0,HIT RADIO country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://www.hitradio.ma/logo/small-logo-hitradio.webp" country="Morocco" codec="MP3" bitrate="128" homepage="https://www.hitradio.ma/",HIT RADIO
 https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3
-#EXTINF:0,Atlantic Radio Maroc country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/logos/atlantic-radio.webp" country="Morocco" codec="MP3" bitrate="64" tags="actualites,business,economie,informations" homepage="https://radiolive.ma/station/atlantic-radio",Atlantic Radio Maroc
 https://atlantic-sonic.nindohost.net:9300/stream
-#EXTINF:0,Radio MFM country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" stream_type="generic" homepage="https://www.mfmradio.ma/",Radio MFM
 https://a5.asurahosting.com:7980/radio.mp3
-#EXTINF:0,radio achkid fm راديوأشكيدإف إم country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://radiolive.ma/logos/achkid-fm.png" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="achkidfm,antinea radio,radio amazigh,radio berbere,radio maghreb,radio maroc,radio marocaine,radio plus agadir" homepage="https://www.facebook.com/achkidfm",radio achkid fm راديوأشكيدإف إم
 https://stream.zeno.fm/7nqu31p6xg0uv
-#EXTINF:0,Marrakechplus country="Morocco" countrycode="MA" language="arabic,french" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french" tvg-logo="https://static-media.streema.com/media/cache/70/e9/70e92b9ba9494bd4f8ca598ffefc7716.jpg" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="actualites,essaouira,marrakech,morocco,music,safi,youssofia" homepage="https://webradio.marrakechplus.ma/",Marrakechplus
 https://cast5.my-control-panel.com/proxy/marrakec/stream
-#EXTINF:0,Capradio country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" country="Morocco" codec="MP3" bitrate="192" stream_type="generic" tags="music" homepage="https://capradiotv.com/",Capradio
 https://listen.radioking.com/radio/710810/stream/776366
-#EXTINF:0,MEDI 1 RADIO country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/icons/MEDI%201%20RADIO.jpg" country="Morocco" codec="AAC" bitrate="192" hls="1" tags="actualites,business,news,music" homepage="https://radiolive.ma/station/medi-1-radio/",MEDI 1 RADIO
 https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8
-#EXTINF:0,Medina FM Nachat (128 kbps) country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://api.medinafm.ma/uploads/43a70411-46cc-40c7-b4bb-7fcb41ce70ea-w320.webp" country="Morocco" codec="MP3" bitrate="128" tags="chaabi,moroccan,pop" homepage="https://medinafm.ma/",Medina FM Nachat (128 kbps)
 https://medinanachat.ice.infomaniak.ch/medinanachat-128.mp3
-#EXTINF:0,Radio Plus Agadir FM 92.4 country="Morocco" countrycode="MA" language="french,moroccan arabic,standard moroccan amazigh" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="french,moroccan arabic,standard moroccan amazigh" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioplus.ma/",Radio Plus Agadir FM 92.4
 https://stream-158.zeno.fm/bqdbb6hd0neuv
-#EXTINF:0,Radio Mars country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://www.radiomars.ma/ar/wp-content/uploads/2023/10/RADIOMARS_LOGO.png" country="Morocco" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radiomars.ma/ar/",Radio Mars
 https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
-#EXTINF:0,Yabiladi Chaabi Maroc country="Morocco" countrycode="MA" language="english,francaise" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="english,francaise" tvg-logo="https://static.yabiladi.com/images_new/logo_2_yab.png?4" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.yabiladi.com/radio/",Yabiladi Chaabi Maroc
 https://radio.yabiladi.com:8102/;stream.mp3
-#EXTINF:0,Radio Adwaa FM 6 country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtMreguvYInAS9F80xUJvDuOjjQeeiH46CmBlYl8629A&s" country="Morocco" codec="MP3" bitrate="128" tags="culture,music,news" homepage="https://radio.co.ma/adwaa-fm/",Radio Adwaa FM 6
 https://stream.zeno.fm/tvxvud2kpm0uv
-#EXTINF:0,Adwaafm country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://adwaafm.com/wp-content/uploads/2023/11/cropped-fgfg-1-180x180.png" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.adwaafm.com/",Adwaafm
 http://stream.zeno.fm/5bxh2nh0x1zuv?1681882617017
-#EXTINF:0,Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR country="Morocco" countrycode="MA" language="english,french,moroccan arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="english,french,moroccan arabic" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_144x144/https://images.zeno.fm/6Ia8cwPUky2CXZukwJE-pUBZDer_E45bLRuQtQpToyc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNzY2Nzc3YTAtZjFjNy00ZGVjLTlhNWQtN2M2ZmJiNmUxNmZkL2ltYWdlLz91PTE3MzQxMTQ3NzUwMDA.webp" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="french rap,hip-hop,rap hiphop rnb" homepage="https://web.facebook.com/profile.php?id=61570758710271",Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR
 https://stream.zeno.fm/ivdufrl7q0quv
-#EXTINF:0,MA:-Hit Radio Maroc country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="https://stream.zeno.fm/une3a02mb",MA:-Hit Radio Maroc
 https://stream.zeno.fm/une3a02mb
-#EXTINF:0,MRC:-Sawt Al Amal country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="http://stream.zeno.fm/qgw73bqh5qruv.pls",MRC:-Sawt Al Amal
 http://stream.zeno.fm/qgw73bqh5qruv
-#EXTINF:0,Yabiladi Azawan Amazigh country="Morocco" countrycode="MA" language="english,francaise" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="english,francaise" tvg-logo="https://static.yabiladi.com/images_new/logo_2_yab.png?4" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.yabiladi.com/radio/",Yabiladi Azawan Amazigh
 https://radio.yabiladi.com:9002/;stream.mp3
-#EXTINF:0,Only rai country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.urbanhit.fr/#",Only rai
 http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3
-#EXTINF:0,Skyrock Casablanca country="Morocco" countrycode="MA" language="arabic,english,french" codec="AAC"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,english,french" tvg-logo="https://skyrock.fm/favicon.ico" country="Morocco" codec="AAC" bitrate="128" stream_type="generic" tags="artists,hits,moroccans,morocco,hip-hop" homepage="https://skyrock.fm/news/nouvelle-radio-skyrock-casablanca/6714",Skyrock Casablanca
 https://icecast.skyrock.net/s/casa_aac_64k
-#EXTINF:0,Radio Manarat country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" country="Morocco" codec="MP3" bitrate="192" stream_type="generic" tags="culture,education,talk" homepage="https://fm6education.ma/prestations/culture-education-et-formation/radio-manarat/",Radio Manarat
 https://listen.radioking.com/radio/252934/stream/297385
-#EXTINF:0,Fayroz country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical" homepage="https://radio.ma.co/",Fayroz
 https://stream.zeno.fm/zv3e5wykprhvv.mp3
-#EXTINF:0,MEDINA FM country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/icons/MEDINAFM.png" country="Morocco" codec="MP3" bitrate="64" tags="actualites,morocco,music,music marocaine traditionnelle" homepage="https://radiolive.ma/station/medina-fm",MEDINA FM
 https://medinafm.ice.infomaniak.ch/medinafm-64.mp3
-#EXTINF:0,Radio Atbir country="Morocco" countrycode="MA" language="tachelhite" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="tachelhite" tvg-logo="https://cdn.webrad.io/images/logos/radio-co-ma/atbir.png" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.co.ma/atbir/",Radio Atbir
 https://stream-156.zeno.fm/bqdbb6hd0neuv?zs=VGAZo-zKSX-08bLa8RiUVg
-#EXTINF:0,Chada FM country="Morocco" countrycode="MA" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://chada.ma/wp-content/uploads/2022/09/cropped-LOGO-CHADA-NEW-1.png" country="Morocco" codec="UNKNOWN" hls="1" stream_type="generic" homepage="https://chada.ma/fr/",Chada FM
 https://stream.bodkas.com/playlist?id=chadafmradio
-#EXTINF:0,Yabiladi Radio country="Morocco" countrycode="MA" language="english,francaise" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="english,francaise" tvg-logo="https://static.yabiladi.com/images_new/logo_2_yab.png?4" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.yabiladi.com/radio/",Yabiladi Radio
 https://radio.yabiladi.com:8002/;stream.mp3
-#EXTINF:0,Tarab Radio country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://non-stop-radio.blr1.cdn.digitaloceanspaces.com/new_images/radio/64429.png" country="Morocco" codec="MP3" bitrate="128" tags="oldies,tarab",Tarab Radio
 https://stream.zeno.fm/fy8achbq97zuv
-#EXTINF:0,MRC:-Radio Adwaa Music 3 country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="https://stream.zeno.fm/x4451xh0x1zuv",MRC:-Radio Adwaa Music 3
 https://stream.zeno.fm/x4451xh0x1zuv
-#EXTINF:0,ZINE BLADI country="Morocco" countrycode="MA" language="arabic,moroccan arabic" codec="AAC"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,moroccan arabic" tvg-logo="https://radiolive.ma/icons/ZINE%20BLADI.png" country="Morocco" codec="AAC" bitrate="96" homepage="https://radiolive.ma/station/zine-bladi",ZINE BLADI
 https://asmaki.ma:8000/radio.mp3
-#EXTINF:0,Medi1 Hits country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/ca/Medi_1_TV_logo.png" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.medi1.com/",Medi1 Hits
 https://cdn.live.easybroadcast.io/medi1radio/Hits
-#EXTINF:0,Medina FM Tarab (128 kbps) country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://api.medinafm.ma/uploads/f0b5829f-c5ed-4acc-a775-d921ecd2edc7-w320.webp" country="Morocco" codec="MP3" bitrate="128" tags="morocco,nostalgic,tarab music" homepage="https://medinafm.ma/",Medina FM Tarab (128 kbps)
 https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3
-#EXTINF:0,Ness Radio country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://image.spreadshirtmedia.net/image-server/v1/products/T1459A839PA4459PT28D14937484W10000H3633/views/1,width=500,height=500,appearanceId=839,backgroundColor=fff/logo-ness-typo-sticker.jpg" country="Morocco" codec="MP3" bitrate="256" stream_type="generic" tags="eclectic" homepage="https://nessradio.com/",Ness Radio
 https://radio.nessradio.net:8212/nessradio-hd
-#EXTINF:0,U RADIO country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="AAC+"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/logos/u-radio.png" country="Morocco" codec="AAC+" bitrate="128" tags="2000s,80s,90s,hits,moroccans,morocco,music,pop" homepage="https://radiolive.ma/station/u-radio/",U RADIO
 https://uradio-aac.ice.infomaniak.ch/uradio.aac
-#EXTINF:0,Medina FM Amazigh (128 kbps) country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://api.medinafm.ma/uploads/11ee4925-5901-4d5f-81f3-23db7b0a3fa6-w320.webp" country="Morocco" codec="MP3" bitrate="128" tags="berber amazigh music,folk,pop" homepage="https://medinafm.ma/",Medina FM Amazigh (128 kbps)
 https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3
-#EXTINF:0,Medina FM Andalou (128 kbps) country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://api.medinafm.ma/uploads/fbd01c81-1f43-4f10-8682-19738ca43aec-w320.webp" country="Morocco" codec="MP3" bitrate="128" tags="al-ala,malhoun,morocco" homepage="https://medinafm.ma/",Medina FM Andalou (128 kbps)
 https://medinaandalou.ice.infomaniak.ch/medinaandalou-128.mp3
-#EXTINF:0,Radio Star Maroc FM country="Morocco" countrycode="MA" language="arabic,french,moroccan arabic" codec="AAC+"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic,french,moroccan arabic" tvg-logo="https://radiolive.ma/logos/radio-star-maroc-fm.png" country="Morocco" codec="AAC+" bitrate="320" tags="moroccan,morocco,music,star" homepage="https://radiolive.ma/station/radio-star-maroc-fm",Radio Star Maroc FM
 https://a2.asurahosting.com:6100/radio.mp3
-#EXTINF:0,MRC:-Hip Hop Soul Radio 	Radio Music country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="192" stream_type="generic" tags="country" homepage="https://stream.zeno.fm/k7cdrm450s8uv",MRC:-Hip Hop Soul Radio 	Radio Music
 https://stream.zeno.fm/k7cdrm450s8uv
-#EXTINF:0,MRC:-Radio Adwaa ATFAL 4 country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="https://stream.zeno.fm/8wrs2bh0x1zuv",MRC:-Radio Adwaa ATFAL 4
 https://stream.zeno.fm/8wrs2bh0x1zuv
-#EXTINF:0,Radio Azawan (192 kbps) country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://radioazawan.ma/redio/azawan.svg" country="Morocco" codec="MP3" bitrate="192" tags="culture,music,news,regional" homepage="https://radioazawan.ma/",Radio Azawan (192 kbps)
 https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3
-#EXTINF:0,Radio Azrou Live country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1yZXms7vyn-1JoEXa_XaHhyojkcilo9qPUC8bl55upA&s=10" country="Morocco" codec="MP3" bitrate="128" tags="culture,folk,morocco,news,pop",Radio Azrou Live
 https://stream.zeno.fm/nzdw7gqc0s8uv
-#EXTINF:0,MA:-Radio Sawt Alamal country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="https://stream.zeno.fm/d4u7zbqh5qruv",MA:-Radio Sawt Alamal
 https://stream.zeno.fm/d4u7zbqh5qruv
-#EXTINF:0,Medina FM (128 kbps) country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" tvg-logo="https://api.medinafm.ma/uploads/0a75b43e-0a49-418a-9ca5-b3bcc3428d27-w320.webp" country="Morocco" codec="MP3" bitrate="128" tags="culture,music,news,regional" homepage="https://medinafm.ma/",Medina FM (128 kbps)
 https://medinafm.ice.infomaniak.ch/medinafm-128.mp3
-#EXTINF:0,MRC:-Radio plus country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="https://stream.radio.co/s8cc7a5da4/listen",MRC:-Radio plus
 https://stream.radio.co/s8cc7a5da4/listen
-#EXTINF:0,Radio Azawan country="Morocco" countrycode="MA" codec="AAC+"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://radioazawan.ma/redio/azawan.svg" country="Morocco" codec="AAC+" bitrate="63" tags="world" homepage="https://radioazawan.ma/",Radio Azawan
 https://az-maroc.ice.infomaniak.ch/az-maroc-64.aac
-#EXTINF:0,aswatalweb country="Morocco" countrycode="MA" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-language="arabic" country="Morocco" codec="MP3" bitrate="64" tags="film talk,live sport,music,music arabe,radio maroc,sports commentary" homepage="https://aswatalweb.com/",aswatalweb
 http://78.129.252.13:24460/stream
-#EXTINF:0,Suiunchu Dance country="Morocco" countrycode="MA" codec="AAC+"
+#EXTINF:-1 tvg-country="MA" country="Morocco" codec="AAC+" bitrate="32" stream_type="generic" tags="various" homepage="https://uradio.ma",Suiunchu Dance
 http://player.europa.kg:1110/stream
-#EXTINF:0,Morocco English Radio country="Morocco" countrycode="MA"
+#EXTINF:-1 tvg-country="MA" country="Morocco" tags="arabic",Morocco English Radio
 https://streamer.radio.co/s6cba51492/listen
-#EXTINF:0,MA:-Yabiladi Maroc Rap country="Morocco" countrycode="MA"
+#EXTINF:-1 tvg-country="MA" country="Morocco" tags="smooth_jazz",MA:-Yabiladi Maroc Rap
 http://media.yabiladi.com:9100/

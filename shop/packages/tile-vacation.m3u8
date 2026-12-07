@@ -1,546 +1,546 @@
 #EXTM3U
 # PACK: 假日度假电台包
-#EXTINF:0,Z 92 92.3 (Miami) - 92.3 FM - WCMQ-FM - Spanish Broadcasting System - Miami， Florida， EUA country="Mexico" countrycode="MX" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="english,spanish" tvg-logo="https://cdn-profiles.tunein.com/s27943/images/logod.png" country="Mexico" codec="AAC" bitrate="320" stream_type="generic" tags="92.3 fm,entertainment,spanish,florida,miami,music,tropical,salsa,spanish broadcasting system" homepage="https://www.lamusica.com/stations/wcmq",Z 92 92.3 (Miami) - 92.3 FM - WCMQ-FM - Spanish Broadcasting System - Miami, Florida, EUA
 https://liveaudio.lamusica.com/MIA_WCMQ_icy
-#EXTINF:0,1530 Buenisiima (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/9095cqQw/Buenisiima-1530.png" country="Mexico" codec="MP3" bitrate="64" tags="1530 am,buenisiima,entertainment,spanish,espectaculos,music,latin,tropical,salsa" homepage="https://www.audiorama.mx/radio/buenisiima",1530 Buenisiima (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México
 http://s1.audiorama.mx:6678/stream
-#EXTINF:0,REGGAE CHILL CAFE country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,reggae,relax,ambient,tropical" homepage="https://radiosuitenetwork.torontocast.stream/",REGGAE CHILL CAFE
 https://maggie.torontocast.com:2020/stream/reggaechillcafe
-#EXTINF:0,1420 XEH (MTY) - 1420 AM - XEH-AM - Grupo Radio Centro - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/7dcdd442-e119-4245-8877-09872e290fcc" country="Mexico" codec="AAC+" bitrate="128" tags="1420 am,antologia vallenata,colombia vallenata,cumbia,cumbias,entertainment,spanish,grupo radio centro,latin,mty,music,tropical,vallenata,vallenato" homepage="https://www.iheart.com/live/xeh-1420-7432/",1420 XEH (MTY) - 1420 AM - XEH-AM - Grupo Radio Centro - Monterrey, Nuevo León
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEH_AMAAC.aac
-#EXTINF:0,Perfect Deep House country="Spain" countrycode="ES" language="German, Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="German, Spanish" tvg-logo="https://perfect-radio.com/____impro/1/onewebmedia/Logo%20Perfect%20Deephouse.jpg?etag=W%2F%22847e5-619665ca%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=355%2B372&extract=0%2B0%2B354%2B372&quality=85" country="Spain" codec="MP3" stream_type="generic" tags="house,tropical" homepage="https://perfect-radio.com/perfect-deephouse.html",Perfect Deep House
 https://stream.radiojar.com/asngk2sg798uv?1659885393
-#EXTINF:0,XEU 98.1 (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s87588/images/logog.jpg" country="Mexico" codec="MP3" bitrate="48" stream_type="generic" tags="98.1 fm,boca del rio,deporte,sports,entertainment,grupo pazos,talk,news,noticias en espanol,noticieros,salsa,tropical,xeu" homepage="https://www.xeudeportes.mx/",XEU 98.1 (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, Veracruz
 http://sgaudio.centrocibernetico.com/xeu
-#EXTINF:0,LA SALSERA Solo salsa.... country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" bitrate="128" tags="latin,music,salsa,tropical" homepage="https://lasalseraradio.bluecaribu.chat/",LA SALSERA Solo salsa....
 https://stream.zeno.fm/vqnryd9b2wzuv
-#EXTINF:0,The One 98.1 FM country="Barbados" countrycode="BB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BB" tvg-language="english" country="Barbados" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="caribbean,drive time,music,youth" homepage="https://www.facebook.com/981Barbados",The One 98.1 FM
 http://108.178.16.190:8000/981fm.mp3
-#EXTINF:0,103.9 Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco， Guerrero country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/Kzbp78W8/buenisiima1039.webp" country="Mexico" codec="MP3" bitrate="128" tags="103.9 fm,acapulco,buenisiima,entertainment,spanish,guerrero,regional mexican,music,tropical,regional,regional music,traditional mexican music" homepage="https://www.audiorama.mx/",103.9 Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero
 https://ss1.audiorama.com.mx:6606/stream
-#EXTINF:0,91.1 Candela (Uruapan) - 91.1 FM - XHFN-FM - Cadena RASA - Uruapan， Michoacán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/L6Kb4wh0/candela911.png" country="Mexico" codec="MP3" bitrate="64" tags="1130 am,91.1 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,news,ranchera,regional,regional music,regional radio,traditional mexican music,tropical,uruapan" homepage="https://cadenarasa.com/michoacan/uruapan/candela",91.1 Candela (Uruapan) - 91.1 FM - XHFN-FM - Cadena RASA - Uruapan, Michoacán
 http://sp3.servidorrprivado.com:3334/stream
-#EXTINF:0,ElectroDanceWorld Radio country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,spanish" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="big room,club house,dance,house,electronic,dutch house,electro house,future house,melbourne bounce,remember,techno,trance,tropical house" homepage="https://linktr.ee/electrodanceworldradio",ElectroDanceWorld Radio
 http://stream.zeno.fm/s70bvdgqks8uv
-#EXTINF:0,Radio 2 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://radio2.com.ar/apple-icon-120x120.png" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,news,roadtrip,services,travel,traffic" homepage="https://radio2.com.ar/",Radio 2
 https://cdn.instream.audio/:9056/stream?_=1680ada412b
-#EXTINF:0,Candela (Mérida) - 95.3 FM - XHMH-FM - Cadena RASA - Mérida， Yucatán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/20-logotipo-candela.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="95.3 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,merida,tropical,regional,regional music,traditional mexican music,yucatan" homepage="https://cadenarasa.com/yucatan/merida/candela",Candela (Mérida) - 95.3 FM - XHMH-FM - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/tbnc01hc4p8uv
-#EXTINF:0,Radio La Mega country="Peru" countrycode="PE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="https://eaudioplayer.radio-grpp.io/static/dist/img/favicons/apple-touch-icon.png" country="Peru" codec="AAC" bitrate="128" stream_type="generic" tags="cumbia,folk,merengue,peruvian cumbia,sanjuanitos,tropical" homepage="https://audioplayer.pe/lamega",Radio La Mega
 https://mdstrm.com/audio/5fada56fe4e09508207a7951/icecast.audio
-#EXTINF:0,Soy FM (Veracruz) - 101.7 FM - XHPR-FM - Grupo Radio Digital - Boca del Río， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/CKGB1bbR/soyfm.png" country="Mexico" codec="AAC" stream_type="generic" tags="101.7 fm,boca del rio,entertainment,spanish,grupo radio digital,latin,latin salsa,music,tropical,salsa,salsa colombiana,soy fm,veracruz city" homepage="https://www.facebook.com/Soy101.7",Soy FM (Veracruz) - 101.7 FM - XHPR-FM - Grupo Radio Digital - Boca del Río, Veracruz
 https://stream.zeno.fm/uemgdeyam5zuv
-#EXTINF:0,105.7 La Lupe (Veracruz) - 105.7 FM - XHPUGC-FM - Multimedios Radio - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/66f1aad6225e694a7cd56a96" country="Mexico" codec="AAC" bitrate="98" hls="1" stream_type="hls" tags="105.7 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,pop,ranchera,regional,regional music,regional radio,traditional mexican music,veracruz city" homepage="https://www.iheart.com/live/la-lupe-1057-veracruz-9538/",105.7 La Lupe (Veracruz) - 105.7 FM - XHPUGC-FM - Multimedios Radio - Veracruz, Veracruz
 https://mdstrm.com/audio/67378a1158fddafa2d92caf9/live.m3u8
-#EXTINF:0,Salsa y mas Cali country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/YlhOoehrohBhfDGCefjS_yR_5GOAfXYHkcld-YID0mg/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EtdGZCaXdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtckN4bEFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MzY5NzEwMzAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="latin,music,reggaeton,salsa,tropical,vallenato" homepage="https://www.facebook.com/salsaymascali/?_rdc=1",Salsa y mas Cali
 https://stream.zeno.fm/42w3pfn7pzzuv
-#EXTINF:0,Bahamian or Nuttin country="Bahamas" countrycode="BS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BS" tvg-language="english" tvg-logo="https://img1.wsimg.com/isteam/ip/3828e59f-f1ce-4e2a-8946-b8dbdfaadc31/favicon/78d0b8fe-c6cf-4ef3-a4dc-f5284754eed2.png/:/rs=w:64,h:64,m" country="Bahamas" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,junkanoo" homepage="https://www.bahamianornuttin.com/",Bahamian or Nuttin
 https://s2.reliastream.com/proxy/rumcayme?mp=/stream
-#EXTINF:0,Candela Zamora 94.1 FM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/17-candela.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="banda,cumbia,entertainment,grupera,music,talk,regional mexican,tropical" homepage="https://cadenarasa.com/michoacan/zamora/candela",Candela Zamora 94.1 FM
 https://stream.zeno.fm/9t73skxn8k8uv
-#EXTINF:0,LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s178365/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="96.1 fm,banda,grupera,guerrero,regional mexican,regional,regional music,regional radio,star group,star radio,taxco,traditional mexican music,tropical" homepage="https://www.kebuena.com.mx/",LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco, Guerrero
 https://streaming.servicioswebmx.com/8288/stream
-#EXTINF:0,LA MORENA FM 90.1 (Coatzacoalcos) - 90.1 FM - XHPEBC-FM - Coatzacoalcos， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cCjWf28L/lamorenafm.png" country="Mexico" codec="AAC+" bitrate="72" stream_type="generic" tags="90.1 fm,coatzacoalcos,cumbia,cumbias,entertainment,spanish,la morena fm,music,regional mexican,tropical,regional,regional music" homepage="https://www.facebook.com/p/La-Morena-FM-901-61575616623262/",LA MORENA FM 90.1 (Coatzacoalcos) - 90.1 FM - XHPEBC-FM - Coatzacoalcos, Veracruz
 https://sonicpanel.totalstreaming.net/8064/stream
-#EXTINF:0,FM Esperanza 107.1 - Maquinista Savio country="Argentina" countrycode="AR" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://scontent.faep15-2.fna.fbcdn.net/v/t39.30808-1/299913669_736720541091423_7801625569225983043_n.jpg?stp=dst-jpg_tt6&cstp=mx864x864&ctp=s200x200&_nc_cat=103&ccb=1-7&_nc_sid=2d3e12&_nc_eui2=AeHbNMjtCKGLOIATJCUul4raakHKldBmtglqQcqV0Ga2CReOhkDoIAVzjArIbYIIRmo&_nc_ohc=cymPY-zuQrAQ7kNvwHlIPcR&_nc_oc=Adphcxw45Ng9y6FARWXm24HcXGGem-_c_puUWMptaWBGJjzBRUkG17dRSM2OtPsP0C8&_nc_zt=24&_nc_ht=scontent.faep15-2.fna&_nc_gid=cJjp-bBW8hRdYaNybp3skw&_nc_ss=7b2a8&oh=00_AQEujtRs8mVxcnRP-fYAApKGGEUz-QNNlrkd4v-jftUzmQ&oe=6A70E4C9" country="Argentina" codec="MP3" bitrate="128" tags="cuarteto,cumbia,popular,tropical" homepage="https://www.facebook.com/people/FM-ESPERANZA-1071/100042604526136/",FM Esperanza 107.1 - Maquinista Savio
 https://streaming01.shockmedia.com.ar:10404/stream?icy=http
-#EXTINF:0,Massive Aruba country="Aruba" countrycode="AW" language="caribbean english,dutch,english,español - latinoamerica,papiamentu" codec="AAC+"
+#EXTINF:-1 tvg-country="AW" tvg-language="caribbean english,dutch,english,español - latinoamerica,papiamentu" country="Aruba" codec="AAC+" bitrate="104" stream_type="generic" tags="calypso,caribbean,caribbean music,carnaval,reggae,gospel,rnb,r&b soul,soca" homepage="https://massivearuba.com/",Massive Aruba
 http://surilive.com:8350/
-#EXTINF:0,SIBC country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/tx1Ksdj/sibc.jpg" country="United Kingdom" codec="MP3" bitrate="192" tags="96.2fm,local emphasis,music,news,scotland,shetland islands broadcasting company" homepage="http://www.sibc.co.uk/",SIBC
 http://tx9.zetcast.net:8100/stream
-#EXTINF:0,101.3 Sol FM (Atlixco) - 101.3 FM - XHVP-FM - Cinco Radio - Atlixco， Puebla country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s8105/images/logod.png" country="Mexico" codec="MP3" bitrate="128" tags="101.3 fm,atlixco,cinco radio,cumbia,entertainment,spanish,music,tropical,salsa" homepage="https://solfmdigital.com/",101.3 Sol FM (Atlixco) - 101.3 FM - XHVP-FM - Cinco Radio - Atlixco, Puebla
 https://sg.centrocibernetico.com/solfm1013
-#EXTINF:0,HKI country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://www.hongkongitv.com/upload_pic/180423/15244546601565_750.jpg" country="China" codec="UNKNOWN" hls="1" tags="travel" homepage="https://www.hongkongitv.com/home_index",HKI
 http://player4.juyun.tv/camera/158562106.m3u8
-#EXTINF:0,LA LUPE 100.9 (Xalapa) - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa6f5ac3d9660566bd74de" country="Mexico" codec="AAC" bitrate="93" tags="100.9 fm,alto lucero,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music,xalapa" homepage="https://www.mmradio.com/",LA LUPE 100.9 (Xalapa) - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa, Veracruz
 https://mdstrm.com/audio/672cf91376b5a6eeae594b58/icecast.audio
-#EXTINF:0,Cadena Azul (Atlacomulco) - 95.7 FM - XHATF-FM - Grupo Rotativo - Atlacomulco， Estado de México country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.rotativodemexico.com/favicon.ico" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="95.7 fm,atlacomulco,cadena azul,entertainment,spanish,grupo rotativo,music,oldies,latin,regional mexican,tropical,variety,news,toluca" homepage="https://www.rotativodemexico.com/cadena-azul-radio/",Cadena Azul (Atlacomulco) - 95.7 FM - XHATF-FM - Grupo Rotativo - Atlacomulco, Estado de México
 https://01.solumedia.com.ar:10023/stream
-#EXTINF:0,92.3 Bandolera (Ciudad del Carmen) - 92.3 FM - XHPCDC-FM - Grupo Audiorama Comunicaciones - Ciudad del Carmen， Campeche country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cHgszx4Z/bandolera.webp" country="Mexico" codec="MP3" bitrate="96" tags="92.3 fm,bandolera,campeche,ciudad del carmen,cumbia,entertainment,spanish,regional mexican,music,tropical,variety,news,noticias regionales,nrm comunicaciones,local radio,regional,regional music,traditional mexican music" homepage="https://audiorama.mx/estacion/bandolera-cd-del-carmen-92-3-fm",92.3 Bandolera (Ciudad del Carmen) - 92.3 FM - XHPCDC-FM - Grupo Audiorama Comunicaciones - Ciudad del Carmen, Campeche
 https://cdn1.onstream.audio/proxy/xhpcdc/stream
-#EXTINF:0,92.7 Candela (Valladolid) - 92.7 FM - XHUM-FM - Cadena RASA - Valladolid， Yucatán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/5yz7DCX5/candela927.png" country="Mexico" codec="MP3" bitrate="128" tags="92.7 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,tropical,ranchera,regional,regional music,regional radio,salsa,traditional mexican music,valladolid,yucatan" homepage="https://cadenarasa.com/yucatan/valladolid/candela",92.7 Candela (Valladolid) - 92.7 FM - XHUM-FM - Cadena RASA - Valladolid, Yucatán
 https://stream.zeno.fm/nv2zf1kc4p8uv
-#EXTINF:0,LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/MTmjdTxL/lakebuena955.png" country="Mexico" codec="MP3" bitrate="192" tags="95.5 fm,banda,grupera,regional mexican,music,potrero del llano,regional,regional music,regional radio,star group,star radio,traditional mexican music,tropical" homepage="https://www.kebuena.com.mx/",LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano, Veracruz
 https://streaming.servicioswebmx.com/8208/stream
-#EXTINF:0,99.9 La Lupe (Torreón) - 99.9 FM - XHETOR-FM - Multimedios Radio - Torreón， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa2337b134e125b906cf6c" country="Mexico" codec="AAC" bitrate="93" tags="99.9 fm,classics,durango,entertainment,spanish,gomez palacio,la lupe,matamoros,regional mexican,multimedios,music,tropical,variety,pop,ranchera,regional,regional music,regional radio,torreon,traditional mexican music,variety hits" homepage="https://www.mmradio.com/",99.9 La Lupe (Torreón) - 99.9 FM - XHETOR-FM - Multimedios Radio - Torreón, Coahuila
 https://mdstrm.com/audio/672cf292e81d90ed336e1e86/icecast.audio
-#EXTINF:0,SALSA Y CHARANGA 24/7 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/Z8aNaCWm5HctUuwgiu5QLkvjiS3SCoTrNMhYPPV55RY/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0lsLUc4X3dzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0kxOXp4blFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTgzMjQzMjAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean music,latin,salsa" homepage="https://zeno.fm/radio/salsa-y-charanga-24-7/",SALSA Y CHARANGA 24/7
 https://stream.zeno.fm/3wxfyaqc1rhvv
-#EXTINF:0,Candela (San Luis Potosí) - 94.1 FM - XHRASA-FM - Cadena RASA - San Luis Potosí， SL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/19-candela-favicon.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="94.1,94.1 fm,cadena rasa,candela,cumbia,cumbias,entertainment,grupera,la nueva candela,regional mexican,music,latin,spanish,regional,regional music,regional radio,san luis potosi,slp,traditional mexican music,tropical" homepage="https://cadenarasa.com/san-luis-potosi/san-luis-potosi/candela?fbclid=IwAR34MNUgZAFwiuQ1nWif9o2HxoEOaNikHujI8GVo5cS6NvKjdxu8-itSdO4",Candela (San Luis Potosí) - 94.1 FM - XHRASA-FM - Cadena RASA - San Luis Potosí, SL
 https://stream-284.surfernetwork.com/q8mt825e0chvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxOG10ODI1ZTBjaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVUeGNaRWhoUkpxVF9HcE5BTGVWOFEiLCJpYXQiOjE3OTA0MjQ3NDYsImV4cCI6MTc5MDQyNDgwNn0.6f5ScRsApbBbsNtmXoTrfGoNVBlpw1_d83kgUs1BfDY
-#EXTINF:0,La Que Buena (San Buenaventura) - 99.5 FM - XHSBT-FM - Grupo BM Radio - San Buenaventura， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="99.5 fm,entertainment,spanish,grupera,grupo bm radio,music,regional mexican,tropical,variety,regional,regional music" homepage="https://sbt.gbmradio.com/",La Que Buena (San Buenaventura) - 99.5 FM - XHSBT-FM - Grupo BM Radio - San Buenaventura, Chihuahua
 https://stream.zeno.fm/nnqpaqbya84tv
-#EXTINF:0,Radio Record Summer lounge country="Russia" countrycode="RU" language="chill" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="chill" tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" country="Russia" codec="AAC" tags="summer lounge" homepage="https://www.radiorecord.ru/station/summerlounge",Radio Record Summer lounge
 http://radiorecord.hostingradio.ru/summerlounge96.aacp
-#EXTINF:0,I love the beach country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.ilovemusic.de/favicon.ico" country="Germany" codec="MP3" bitrate="192" tags="chillout,house,pool beach bar" homepage="https://www.ilovemusic.de/ilovethebeach/",I love the beach
 https://ilm.stream35.radiohost.de/ilm_ilovethebeach_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzY4NDUwODI4JmQ9YWVjYzRkNzE5MzNhN2E2Nzk0NWI
-#EXTINF:0,Radio Tambrin 92.7 - Scarborough country="Trinidad and Tobago" countrycode="TT" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" country="Trinidad and Tobago" codec="AAC" bitrate="32" stream_type="generic" tags="caribbean music,news,scarborough,talk,top 40" homepage="http://tambrintobago.com/",Radio Tambrin 92.7 - Scarborough
 http://ice42.securenetsystems.net/TAMBRIN
-#EXTINF:0,LA LUPE 88.3 (Tepic) - 88.3 FM - XHPCTN-FM - Multimedios Radio - Tepic， Nayarit country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa6dddc3d9660566bd74dc" country="Mexico" codec="AAC" bitrate="93" tags="88.3 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,nayarit,pop,ranchera,regional,regional music,regional radio,tepic,traditional mexican music" homepage="https://www.iheart.com/live/la-lupe-883-tepic-9536/",LA LUPE 88.3 (Tepic) - 88.3 FM - XHPCTN-FM - Multimedios Radio - Tepic, Nayarit
 https://mdstrm.com/audio/672cfce4fdabb2c0423a9937/icecast.audio
-#EXTINF:0,RCI Martinique country="France" countrycode="FR" language="creole,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="creole,french" tvg-logo="https://rci.fm/sites/default/files/webradio/radiomartinique.png" country="France" codec="MP3" stream_type="generic" tags="caribbean,caribbean music,konpa,news,zouk" homepage="https://rci.fm/martinique",RCI Martinique
 https://stream.rcs.revma.com/t0abpqyspwzuv
-#EXTINF:0,Viejoteca y algo más country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/yMsoy9A9GWgJn8qSiTH7rOtTyhew92zEWe1pyz_SG7M/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EwYW1SaHdnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3c3dHpZMFFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcxMzIxMjk3NTAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,latin,merengue,music,regional mexican,popular,salsa,tropical,vallenato" homepage="https://zeno.fm/radio/viejoteca-y-algo-mas/",Viejoteca y algo más
 https://stream-282.surfernetwork.com/mtfnuz2day8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdGZudXoyZGF5OHV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InBzTXJ4OHl6VEZHUUtLOWJ4OTFSZmciLCJpYXQiOjE3OTAzODUxODQsImV4cCI6MTc5MDM4NTI0NH0.RMLxh608tZb41JcB44IdnmOTkixJswmXsZZ144NghzE
-#EXTINF:0,Radio Gigante Bolivia country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,folk,music,nacional,tropical" homepage="https://radiogigantebolivia.com.bo/",Radio Gigante Bolivia
 https://cloudstream2032.conectarhosting.com:7311/;
-#EXTINF:0,Fiesta 89.1 FM country="Spain" countrycode="ES" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.fiesta891fm.com/files/streamingbylorini.png" country="Spain" codec="MP3" bitrate="128" tags="latin,salsa,tropical" homepage="https://fiesta891fm.com/",Fiesta 89.1 FM
 https://acp2.lorini.net:36050/stream
-#EXTINF:0,LA LUPE 104.9 (San Luis Potosí) - 104.9 FM - XHCZ-FM - Multimedios Radio - San Luis Potosí， San Luis Potosí country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s323168/images/logod.png" country="Mexico" codec="AAC" bitrate="93" tags="104.9 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://www.mmradio.com/",LA LUPE 104.9 (San Luis Potosí) - 104.9 FM - XHCZ-FM - Multimedios Radio - San Luis Potosí, San Luis Potosí
 https://mdstrm.com/audio/6737a424ecba1df74a06e49e/icecast.audio
-#EXTINF:0,Kringvarp Føroya (KVF) country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" country="The Faroe Islands" codec="MP3" bitrate="192" stream_type="generic" tags="faroe islands,national,news" homepage="http://kvf.fo/",Kringvarp Føroya (KVF)
 http://netvarp.kringvarp.fo:443/uvhm
-#EXTINF:0,Candela (La Barca) - 104.7 FM - XHLB-FM - Cadena RASA - Jamay， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/10-logotipo-candela.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="104.7 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,jamay,la barca,la nueva candela,regional mexican,music,tropical" homepage="https://cadenarasa.com/jalisco/la-barca/candela",Candela (La Barca) - 104.7 FM - XHLB-FM - Cadena RASA - Jamay, Jalisco
 https://stream.zeno.fm/ct6cvy2vqp8uv
-#EXTINF:0,Summer Radio country="Greece" countrycode="GR" language="English, Greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English, Greek" tvg-logo="https://www.ertecho.gr/wp-content/uploads/2023/11/Radio-Christmas-358.png" country="Greece" codec="MP3" bitrate="256" tags="caribbean vibe,chillout,lounge,mediterranean,pop,rock" homepage="https://www.ertecho.gr/radio/summer-radio/",Summer Radio
 https://radiostreaming.ert.gr/ert-seasonal
-#EXTINF:0,LA FIERA (Veracruz) - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s87815/images/logod.png" country="Mexico" codec="MP3" bitrate="48" stream_type="generic" tags="94.1 fm,banda,boca del rio,entertainment,spanish,grupera,grupo pazos,la fiera,regional mexican,tropical,regional,regional radio,traditional mexican music,veracruz city" homepage="https://www.lafiera.mx/",LA FIERA (Veracruz) - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz, Veracruz
 https://sg.centrocibernetico.com/lafiera
-#EXTINF:0,Hawaiian Rainbow Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://www.hawaiianrainbow.com/wp-content/uploads/2016/12/islandviewthumb.jpg" country="United States" codec="MP3" bitrate="128" tags="hawaiian,island,slack key,traditional,ukulele" homepage="https://www.hawaiianrainbow.com/",Hawaiian Rainbow Radio
 https://fwd.autopo.st/hawaiianrainbow/;stream.mp3
-#EXTINF:0,1.FM - Ibiza Chill Tropical country="Switzerland" countrycode="CH" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english,german" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="1.fm,chillout,ibiza,tropical" homepage="https://www.1.fm/",1.FM - Ibiza Chill Tropical
 http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
-#EXTINF:0,105.3 La Lupe (MTY) - 105.3 FM - XHLUPE-FM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62a8b41f9b797b57e725f35e" country="Mexico" codec="AAC" bitrate="93" tags="105.3 fm,classics,entertainment,spanish,la lupe,regional mexican,mty,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://www.iheart.com/live/la-lupe-1053-monterrey-9497/",105.3 La Lupe (MTY) - 105.3 FM - XHLUPE-FM - Multimedios Radio - Monterrey, Nuevo León
 https://mmradio-lb.mmlabs.mx/xhlupefm
-#EXTINF:0,The Reggae Spin with Garfield， Mikey G， & Keveon country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://reggaespin.com/wp-content/uploads/2025/01/cropped-The-Reggae-Spin-01.png" country="United States" codec="MP3" bitrate="96" tags="calypso,caribbean music,reggae,soca" homepage="https://reggaespin.com/",The Reggae Spin with Garfield, Mikey G, & Keveon
 https://104.248.200.131/listen/reggaespin/radio.mp3
-#EXTINF:0,Boom FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisorascolombianas.online/logos/boom-fm.png" country="Colombia" codec="AAC+" bitrate="64" tags="crossover,sports,tropical" homepage="https://emisorascolombianas.online/boom-fm/",Boom FM
 https://streamming.dobitsoluciones.com/livestream/1
-#EXTINF:0,Tropicanal 98.9 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.wix.com/favicon.ico" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,latin,merengue,salsa,tropical,vallenato" homepage="https://tropicanal989fm.wixsite.com/pasto",Tropicanal 98.9 FM
 http://stream.zeno.fm/kmnekh2929duv
-#EXTINF:0,Radio Jamaica 94 FM country="Jamaica" countrycode="JM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JM" tvg-language="english" tvg-logo="http://rjr94fm.com/wp-content/uploads/2021/06/radio-jamaica-94_logo.png" country="Jamaica" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean music,local music" homepage="http://www.rjr94fm.com/",Radio Jamaica 94 FM
 https://stream.zeno.fm/ebqnzkvyv9duv
-#EXTINF:0,1370 La Mas Peligrosa (Huamantla) - 1370 AM - XECCBI-AM - La Más Peligrosa Radio - Huamantla， Tlaxcala country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s325459/images/logod.png" country="Mexico" codec="MP3" bitrate="128" tags="1370 am,entertainment,spanish,la mas peligrosa,la mas peligrosa radio,latin salsa,music,tropical,salsa" homepage="https://www.peligrosa.mx/",1370 La Mas Peligrosa (Huamantla) - 1370 AM - XECCBI-AM - La Más Peligrosa Radio - Huamantla, Tlaxcala
 https://stream.zeno.fm/ktezveaxxjzvv
-#EXTINF:0,Fiesta Latina 106.1 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://fiesta106.com.ve/img/logo-radio.jpg?19116" country="Venezuela" codec="AAC" bitrate="128" stream_type="generic" tags="latin,merengue,spanish,salsa,tropical" homepage="https://fiesta106.com.ve/",Fiesta Latina 106.1 FM
 https://stream.zeno.fm/e2kzfpr34d0uv
-#EXTINF:0,Cumbre 1470 AM - 106.3 FM country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://cumbre1470am.com/wp-content/uploads/2021/12/avatar.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,latin,music,variety,salsa,tropical" homepage="https://cumbre1470am.com/",Cumbre 1470 AM - 106.3 FM
 https://sp.unoredcdn.net/8158/stream
-#EXTINF:0,EL SHOW DE PIÑA MIX country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDQ4ZnwmQsMCxIOU3RhdGlvblByb2ZpbGUYgIDQ0cSdigsMogEEemVubw/cards/ab86da83-19ff-4f0a-96c4-11514d323fcb" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,latin,music,variety,popular,salsa,tropical" homepage="https://eduardopinamix.blogspot.com/?m=1",EL SHOW DE PIÑA MIX
 https://stream-153.zeno.fm/mvu8ut5f2k0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdnU4dXQ1ZjJrMHV2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiTzlwWXc0SUJUOGVnaTRRRE5fWXk3USIsImlhdCI6MTc2ODQ1NDk3NCwiZXhwIjoxNzY4NDU1MDM0fQ.z6hvSOAjojthHD6WQ9egqVf2X-Y1SIQ6NaZrynASa-M
-#EXTINF:0,Sjey: Kristiligt Radio country="The Faroe Islands" countrycode="FO" language="faroese" codec="AAC+"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19234188.jpg" country="The Faroe Islands" codec="AAC+" bitrate="128" tags="christian,faroe islands,religion" homepage="https://sjey.fo/",Sjey: Kristiligt Radio
 https://lurta.sjey.fo/high_aac
-#EXTINF:0,Radio RTL ( curico ) country="Chile" countrycode="CL" language="español chile" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="español chile" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/643/radio-rtl.02aba817.png" country="Chile" codec="MP3" bitrate="128" tags="tropical lattina" homepage="https://radiortl.cl/",Radio RTL ( curico )
 https://radio.mediadev.cl/radio/8070/rtlcurico
-#EXTINF:0,MARACAIBERA FM 98.3 country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/JI5l7D0zp-ngu-Rb4a0aC7nUrYzWNR4p6BWj8y6tWWo/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3czNF9Lb0FnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dfN19BMGdzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4OTgyNTY5MjAwMA.webp" country="Venezuela" codec="MP3" bitrate="96" stream_type="generic" tags="cumbia,entertainment,folclor,music,salsa,tropical" homepage="https://zeno.fm/radio/maracaibera-fm/",MARACAIBERA FM 98.3
 https://stream.zeno.fm/t8g2xp8gr68uv
-#EXTINF:0,Radio Canela Pichincha 106.5 FM country="Ecuador" countrycode="EC" language="español - latinoamerica,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="EC" tvg-language="español - latinoamerica,spanish" tvg-logo="https://web.canelaradio.com/favicon.ico" country="Ecuador" codec="MP3" bitrate="96" stream_type="generic" tags="chicha,chicha ecuatoriana,cumbia ecuatoriana,entertainment,talk,mch,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela Pichincha 106.5 FM
 https://canelaradio.makrodigital.com/stream/canelaradioquito
-#EXTINF:0,106.9 La Poderosa (Veracruz) - 106.9 FM - XHQT-FM - Grupo AvanRadio Radiorama - Veracruz， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s87831d.png" country="Mexico" codec="MP3" bitrate="96" tags="106.9 fm,banda,entertainment,spanish,grupera,regional mexican,music,tropical,norteño,regional,regional music,traditional mexican music,veracruz city" homepage="https://avanradioveracruz.com/",106.9 La Poderosa (Veracruz) - 106.9 FM - XHQT-FM - Grupo AvanRadio Radiorama - Veracruz, Veracruz
 https://secure.radiorama.mx:2183/
-#EXTINF:0,La Grande de Río Grande - 97.1 FM - XHZC-FM - Río Grande， ZA country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="97.1,97.1 fm,music,latin,regional mexican,tropical,spanish,variety,regional,regional radio,rio grande,zacatecas" homepage="http://www.laradiogrande.com/",La Grande de Río Grande - 97.1 FM - XHZC-FM - Río Grande, ZA
 http://radioforte.com:8004/;
-#EXTINF:0,雅安交通旅游广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31bf54a52509118367adab444cc?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" country="China" codec="UNKNOWN" hls="1" tags="traffic,travel" homepage="https://www.yunxya.com/",雅安交通旅游广播
 https://play.yunxya.com/audiolive/whsh.m3u8
-#EXTINF:0,Dominicana FM 98.9 y 99.9 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://dominicanafmrd.com/wp-content/uploads/2022/08/cropped-DFM-32x32.png" country="Dominican Republic" codec="MP3" bitrate="256" stream_type="generic" tags="bachata,government,latin,merengue,news,talk,salsa,tropical" homepage="https://dominicanafmrd.com/",Dominicana FM 98.9 y 99.9 FM
 https://protvradiostream.com:8610/;
-#EXTINF:0,myHolidaysEtc.com country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://myholidaysetc.com/favicon.ico" country="United States" codec="MP3" bitrate="192" tags="comedy,country,halloween,holiday,jazz,movie,music,summer" homepage="https://myholidaysetc.com/",myHolidaysEtc.com
 https://ec4.yesstreaming.net/myHolidaysEtc1
-#EXTINF:0,Ecuashyri Radio 103.7 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://i.postimg.cc/sfSgY1W0/logo-ecuashyri.png" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,latin,spanish,variety,talk,tropical" homepage="https://ecuashyri.es/",Ecuashyri Radio 103.7 FM
 http://streaming.hdserver.biz:9336/;/stream
-#EXTINF:0,la costeña 91.0 montería country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="192" tags="crossover,news,tropical,vallenato" homepage="https://lacostenaradio.com/",la costeña 91.0 montería
 https://radiohd4.streaminghd.co:8015/stream
-#EXTINF:0,Cartago Stereo Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://i0.wp.com/cartagostereo.com/wp-content/uploads/2020/08/cropped-Logo-PNG-cartago-st-1.png?fit=192%2C192&ssl=1" country="Colombia" codec="MP3" bitrate="192" stream_type="generic" tags="salsa,tropical; cross over" homepage="http://cartagostereo.com/",Cartago Stereo Colombia
 http://51.15.160.78:8584/stream
-#EXTINF:0,Vibra FM country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.vibrafm.it/favicon.ico" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="caribbean rhythm,electrolatino,reggaeton" homepage="https://www.vibrafm.it/",Vibra FM
 http://ice02.fluidstream.net/playstudio.mp3
-#EXTINF:0,OXO Radio country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://oxoradio.eu/wp-content/uploads/2021/09/logo-oxo_mobile_bw.jpg" country="Romania" codec="AAC" bitrate="192" stream_type="mp3_direct" tags="beach,deep,house,organic,relax" homepage="https://oxoradio.eu/",OXO Radio
 https://s4.ssl-stream.com/listen/oxo_radio/radio.mp3
-#EXTINF:0,T-Radio旅游广播104 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://radio.666scly.com/img/logo/20160510142516401.png" country="China" codec="MP3" bitrate="96" stream_type="generic" tags="travel" homepage="http://radio.666scly.com/tradiolygb/",T-Radio旅游广播104
 https://stream.zeno.fm/4x3gkv9zsy8uv
-#EXTINF:0,WAVE RADIO 89.8 Hossegor country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://waveradio.fm/wp-content/themes/waveradio/img/favicons/apple-icon-120x120.png" country="France" codec="MP3" bitrate="140" stream_type="mp3_direct" tags="alternative,downtempo,electronic,funk,fuzz,hip-hop,punk,ragga,rock,surf,surf music,surfside beach,talk" homepage="https://waveradio.fm/",WAVE RADIO 89.8 Hossegor
 https://s34.myradiostream.com/12340/listen.mp3
-#EXTINF:0,Radio La Mexicana country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://radiolamexicana.cl/wp-content/uploads/2023/06/logomx.png" country="Chile" codec="MP3" bitrate="128" tags="ranchera,tropical" homepage="https://radiolamexicana.cl/",Radio La Mexicana
 https://audio0.tustreaming.cl/7160/aire
-#EXTINF:0,Boss FM 104.1-104.9 - Grenada country="Grenada" countrycode="GD" codec="MP3"
+#EXTINF:-1 tvg-country="GD" country="Grenada" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,reggae,talk" homepage="https://www.bossfmgrenada.net/",Boss FM 104.1-104.9 - Grenada
 https://usa8.fastcast4u.com/proxy/bossfm2?mp=/1
-#EXTINF:0,Wee FM 93.3/93.9 - Grenada country="Grenada" countrycode="GD" codec="MP3"
+#EXTINF:-1 tvg-country="GD" country="Grenada" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,reggae,talk" homepage="https://www.weefmgrenada.com/",Wee FM 93.3/93.9 - Grenada
 https://usa8.fastcast4u.com/proxy/weefm2?mp=/1
-#EXTINF:0,Caribbean Power Jam Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://www.caribbeanpowerjamradio.com/wp-content/uploads/2022/10/cropped-download-180x180.png" country="United States" codec="MP3" bitrate="128" tags="caribbean,reggae,soca" homepage="http://www.caribbeanpowerjamradio.com/",Caribbean Power Jam Radio
 http://auds1.intacs.com/caribbeanpowerjamradio
-#EXTINF:0,Hot Shotz Radio - Grenada country="Grenada" countrycode="GD" codec="MP3"
+#EXTINF:-1 tvg-country="GD" country="Grenada" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,popular,reggae" homepage="http://hotshotzradio.com/",Hot Shotz Radio - Grenada
 http://usa1.fastcast4u.com:3292/stream
-#EXTINF:0,Fiesta FM 87.6 country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://static.wixstatic.com/media/b509c5_9c41550fef434905b4853ca34e471b1b%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/b509c5_9c41550fef434905b4853ca34e471b1b%7Emv2.png" country="Spain" codec="AAC+" bitrate="128" stream_type="generic" tags="cumbia,latin,merengue,pop,salsa,tropical,vallenato" homepage="https://www.fiestamallorca.com/",Fiesta FM 87.6
 https://radio.fiestamallorca.com/fiesta?1724972882139
-#EXTINF:0,Radio Caramelo San Vicente country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="MP3" bitrate="128" tags="tropical ranchera" homepage="https://caramelofm.cl/",Radio Caramelo San Vicente
 https://cast.radioservicios.cl:8316/sanvicente
-#EXTINF:0,La Grande  (Río Grande) - 97.1 FM - XHZC-FM - Río Grande， ZA country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s91604d.png" country="Mexico" codec="MP3" bitrate="128" tags="97.1,97.1 fm,entertainment,music,latin,regional mexican,tropical,spanish,variety,regional,regional radio,rio grande,zacatecas" homepage="https://tunein.com/radio/La-Grande-de-Ro-Grande--XHZC-810-s91604/",La Grande  (Río Grande) - 97.1 FM - XHZC-FM - Río Grande, ZA
 https://radioforte.com/8004/stream
-#EXTINF:0,河北旅游文化广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2012/0703/20120703040517929.jpg" country="China" codec="UNKNOWN" hls="1" tags="culture,travel" homepage="https://www.hebtv.com/",河北旅游文化广播
 https://radio.pull.hebtv.com/live/hebly.m3u8
-#EXTINF:0,WPTY "Party 105.3" Calverton-Roanoke， NY country="United States" countrycode="US" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://party105.com/images/favicon.ico" country="United States" codec="AAC+" bitrate="32" tags="calverton-roanoke,dance,hits,long island,party,rhythmic hits" homepage="http://party105.com/",WPTY "Party 105.3" Calverton-Roanoke, NY
 http://19263.live.streamtheworld.com/WPTYFMAAC_SC
-#EXTINF:0,La Mejor FM 98.9 country="El Salvador" countrycode="SV" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="SV" tvg-language="spanish" country="El Salvador" codec="AAC+" bitrate="64" stream_type="generic" tags="latin,salsa,tropical" homepage="http://www.miradio.com.sv/",La Mejor FM 98.9
 http://158.69.219.162:8024/stream
-#EXTINF:0,Epic Lounge - COCKTAIL LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,pool beach bar,smooth lounge" homepage="https://epic-lounge.com/",Epic Lounge - COCKTAIL LOUNGE
 https://stream.epic-lounge.com/cocktail-lounge?ref=radiobrowser
-#EXTINF:0,Aloha Joe's Ukulele Island country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="24" tags="hawaiian,island,tropical,ukulele",Aloha Joe's Ukulele Island
 http://s3.voscast.com:8662/stream
-#EXTINF:0,Radio Nova peru country="Peru" countrycode="PE" language="español internacional" codec="AAC+"
+#EXTINF:-1 tvg-country="PE" tvg-language="español internacional" tvg-logo="https://i0.wp.com/radionova.pe/wp-content/uploads/2022/08/cropped-LOGO-4-2048x1365-11.png?fit=500%2C226&ssl=1" country="Peru" codec="AAC+" bitrate="32" stream_type="generic" tags="tropical" homepage="https://radionova.pe/",Radio Nova peru
 https://panel.innovatestream.pe:10990/undefined
-#EXTINF:0,La Máxima 89.1 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://lamaximaradio.com/wp-content/uploads/2018/12/cropped-logo_la_maxima_medio-4.png" country="Colombia" codec="AAC+" bitrate="48" stream_type="generic" tags="latin,music,salsa,tropical" homepage="https://lamaximaradio.com/",La Máxima 89.1 FM
 https://streamming.dobitsoluciones.com:7032/live
-#EXTINF:0,La Nueva 106.9 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://www.lanueva106.com/wp-content/uploads/2022/01/8dcc9c61-1691-4bdf-9287-2b5b25c6032e.png" country="Dominican Republic" codec="AAC+" bitrate="128" stream_type="generic" tags="bachata,merengue,news,reggaeton,salsa,tropical" homepage="https://www.lanueva106.com/",La Nueva 106.9 FM
 https://lanueva106.radioca.st/stream/1/
-#EXTINF:0,RADIO CAFE LEPA ( EEUU.)  fono +16787704169  DJ MONKEY country="United States" countrycode="US" language="bahasa indonesia,castellano. español,filipino,french" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="bahasa indonesia,castellano. español,filipino,french" country="United States" codec="MP3" bitrate="128" tags="rock,electronic,radio publique,tropical" homepage="https://onlineradiobox.com/pe/cafelepa/?cs=pe.cafelepa&played=1",RADIO CAFE LEPA ( EEUU.)  fono +16787704169  DJ MONKEY
 https://maxradio.azuracast.com.es:8000/CAFELEPA.mp3
-#EXTINF:0,Tropical 98.5FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/73383.v13.png" country="Venezuela" codec="AAC" bitrate="32" tags="anzoategui,puerto piritu,tropical,venezuela" homepage="https://zeno.fm/radio/tropical985fm/",Tropical 98.5FM
 https://stream-176.zeno.fm/urclaj57jwbtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1cmNsYWo1N2p3YnR2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InFwWjl0dXF4VHJTUzV4ZEZiV01MeWciLCJpYXQiOjE3ODA4MDI0NDMsImV4cCI6MTc4MDgwMjUwM30.j_k0YuYdW3-6kgb3KtjRBWctD-YQ_eHoKA_xcNHYAzY
-#EXTINF:0,BUENISIIMA (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.ibb.co/S3dyyV5/Buenisiima-CDMX.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="1530 am,buenisiima,entertainment,spanish,regional mexican,music,tropical,regional,regional music,traditional mexican music" homepage="https://i.ibb.co/S3dyyV5/Buenisiima-CDMX.png",BUENISIIMA (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México
 https://ss1.audiorama.com.mx:6678/stream
-#EXTINF:0,Radio Candela country="Chile" countrycode="CL" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="AAC" bitrate="128" hls="1" tags="tropical; cross over,urban" homepage="https://www.radiocandela.cl/",Radio Candela
 https://jireh-1-hls-audio-cl-isp.dps.live/hls-audio/716888c72e2079612211a7130f67a27d/candela/playlist/manifest/gotardisz/audio/now/livestream1.m3u8?dpssid=29655ee97d58fc6cbb68acea3ab0dbfc&sid=ba5t1l1xb21323264718688affc0e6864&ndvc=0
-#EXTINF:0,90s90s Sommerhits | aac 64k country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="AAC" tags="90s,summer" homepage="https://www.90s90s.de/",90s90s Sommerhits | aac 64k
 https://streams.90s90s.de/90s90s-sommerhits/aac-64/streams.90s90s.de/
-#EXTINF:0,246 Bajan Vibes Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6IFarzr1RCwno1ItvudFXto2qyHDxUDfJw&s" country="United Kingdom" codec="MP3" bitrate="320" tags="call-in,caribbean music,discussion,hits,oldies,soca,world" homepage="https://246bajanvibesradio.com/",246 Bajan Vibes Radio
 http://s32.myradiostream.com:6006/live
-#EXTINF:0,Romona France country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://flavorjamz.com/images/RadioLogo.png" country="United States" codec="MP3" bitrate="320" tags="world,amapiano,bouyon,caribbean,reggae,island music,kompa,soca,zouk" homepage="https://flavorjamz.com/radio",Romona France
 https://stream.flavorjamz.com/;stream.mp3
-#EXTINF:0,RADIO EXPRESO LATINO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://i.ibb.co/m8LHZby/Logo-Redondo-radio-expreso-2025-fw.png" country="Colombia" codec="MP3" bitrate="128" stream_type="aac_direct" tags="crossover,cumbia,hits,latin,merengue,salsa,tropical" homepage="https://www.radioexpresolatino.com/",RADIO EXPRESO LATINO
 https://stream.zenolive.com/qren9t8qd6quv.aac
-#EXTINF:0,Ujima Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://www.ujimaradio.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="world,blues,caribbean music,community radio,talk,r & b,r&b/urban,rhythm and blues,soul" homepage="https://radio.canstream.co.uk:8037/live.mp3",Ujima Radio
 https://radio.canstream.co.uk:8037/live.mp3
-#EXTINF:0,FlavorJamz Radio country="United States" countrycode="US" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,french" tvg-logo="https://flavorjamz.com/images/RadioLogo.png" country="United States" codec="MP3" bitrate="320" tags="world,amapiano,bouyon,calypso,caribbean,reggae,kompa,shatta,soca,zouk" homepage="https://flavorjamz.com/radio",FlavorJamz Radio
 https://stream.flavorjamz.com/stream.mp3
-#EXTINF:0,Criolla 106.1 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://criolla106fm.com/Criolla100.png" country="Dominican Republic" codec="AAC+" bitrate="128" stream_type="generic" tags="bachata,entertainment,merengue,tropical,variety" homepage="https://criolla106fm.com/",Criolla 106.1 FM
 https://streaming.grupomediosdelnorte.com:8002/stream
-#EXTINF:0,1.FM - Reggaeton Heat country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" tags="caribbean,hip-hop,latin,reggaeton" homepage="https://www.1.fm/",1.FM - Reggaeton Heat
 http://strm112.1.fm/reggaeton_mobile_mp3
-#EXTINF:0,MOYGID TV — audio guide radio (moygid.online/en) country="Russia" countrycode="RU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://moygid.online/icon-512.png" country="Russia" codec="MP3" bitrate="128" tags="audio guide,culture,education,english,history,talk,tourism,travel" homepage="https://moygid.online/en/tv",MOYGID TV — audio guide radio (moygid.online/en)
 https://moygid.online/en/radio.mp3
-#EXTINF:0,Star Radio country="Chile" countrycode="CL" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="english,spanish" tvg-logo="https://zeno.fm/favicon.ico" country="Chile" codec="MP3" bitrate="128" stream_type="generic" tags="chil,podcast,pop,reggae,rock alternativo,rock,suave,tropical" homepage="https://zeno.fm/radio/radio-estrella-cb6k/",Star Radio
 https://stream.zeno.fm/sowa6evoo9kvv
-#EXTINF:0,La Pachanguera FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/yHPN_XjhQzWsIw0PLq7KEK4Ve_H0d3QPUWWP1Rl4FhI/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0FnUDdLdmdvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3d5dHFBMVFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTk3NDcyNTAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="latin,music,variety,salsa,tropical,vallenato" homepage="https://zeno.fm/radio/la-pachanguera-fm/",La Pachanguera FM
 https://stream.zeno.fm/cc6vqgx4kv8uv
-#EXTINF:0,Palma 90.7 FM country="Dominican Republic" countrycode="DO" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-logo="https://empresasradiofonicas.com.do/wp-content/uploads/2016/02/palma-1.png" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="merengue 80s 90s,salsa 80s 90s,tropical" homepage="https://empresasradiofonicas.com.do/emisora/radio-palma",Palma 90.7 FM
 https://radiordomi.com/8030/stream
-#EXTINF:0,radio delfín 1060 am riohacha country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="192" tags="crossover,news,tropical,vallenato" homepage="https://radiodelfin.com.co/",radio delfín 1060 am riohacha
 https://virtualtronics.net/proxy/vcertain?mp=/;
-#EXTINF:0,Pool FM country="Brazil" countrycode="BR" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://www.poolfm.com.br/wp-content/uploads/2017/01/pool-fm_600x600.png" country="Brazil" codec="MP3" bitrate="192" tags="70s,80s,70s dance,70s disco,80s dance,80s disco,dance,funk,pool beach bar,poolside,rare groove" homepage="https://www.poolfm.com.br/",Pool FM
 https://radios.poolwebwork.com.br/8010/stream
-#EXTINF:0,Alfa Stereo 107.8 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJELTBqnDLS1YpWisD2dio12wSYi9OTPT5ksUZKcEenZBiXMrEWzqdy7vk2U4gDfY9ueXLuH_3HwaF44nDSSWgGXKtwE9vhxOqPblge67XFWnVhiRq0MKrjU0a7VBBlgpcE6MzkzHO2w8/s1600/LOGO+ALFA+FINAL+OK+para+pagina.jpg" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,latin,popular,salsa,tropical" homepage="https://alfastereoneiva.blogspot.com/",Alfa Stereo 107.8 FM
 http://stream.integracionvirtual.com:8114/autodj
-#EXTINF:0,HJ94.1 Boom FM Georgetown country="Guyana" countrycode="GY" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GY" tvg-language="english" country="Guyana" codec="MP3" bitrate="192" stream_type="generic" tags="world,caribbean music,local music" homepage="http://www.hj941.com/",HJ94.1 Boom FM Georgetown
 http://192.99.8.192:3630/stream
-#EXTINF:0,Católica Cuenca 98.1 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" tvg-logo="https://i1.wp.com/radiocatolicacuenca.com.ec/wp/wp-content/uploads/2017/02/logo-GRANDE.jpg" country="Ecuador" codec="AAC" bitrate="64" stream_type="generic" tags="catolica,christian,cumbia,news,religion,retro,tropical,variety" homepage="https://radiocatolicacuenca.com.ec/wp/",Católica Cuenca 98.1 FM
 https://radiohdstreaming.com/radio/8230/catolica
-#EXTINF:0,Jukin Oldies country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://jukinoldies.com/wp-content/uploads/elementor/thumbs/top-pg0fjzhmfiwrxyu7lq94872exqkgvfmq3ydrs3wby0.png" country="United States" codec="MP3" bitrate="64" tags="beach music,oldies" homepage="https://jukinoldies.com/",Jukin Oldies
 http://ice3.securenetsystems.net/JUKIN
-#EXTINF:0,Aloha Joe's Tiki Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="24" tags="exotica,hawaiian,lounge,tiki,tropical",Aloha Joe's Tiki Radio
 http://s2.voscast.com:9120/stream
-#EXTINF:0,Epic. Lounge - POOLSIDE LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,pool beach bar,poolside,relax" homepage="https://epic-lounge.com/",Epic. Lounge - POOLSIDE LOUNGE
 https://stream.epic-lounge.com/poolside-lounge?ref=radiobrowser
-#EXTINF:0,88.5 Rock FM country="Guyana" countrycode="GY" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GY" tvg-language="english" tvg-logo="https://images.radio.co/station_logos/s77716fe53.20250819042414.jpg" country="Guyana" codec="MP3" bitrate="192" tags="berbice,caribbean,guyana,new amsterdam,pop,reggae,rock,soca,talk" homepage="https://885rockfm.com/",88.5 Rock FM
 https://s2.radio.co/s77716fe53/listen
-#EXTINF:0,La Tropical Caliente 102.1 country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" tags="cumbia,mariachi,ranchera,salsa,tropical" homepage="https://fanatikmedia.com/tropical-caliente/",La Tropical Caliente 102.1
 https://sonic.sistemahost.es/8038/stream
-#EXTINF:0,Radio Bien Etre FM country="Haiti" countrycode="HT" language="creole,english,french" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="creole,english,french" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,contemporary music,pop" homepage="https://www.radiobienetre.com/",Radio Bien Etre FM
 https://stream.zeno.fm/zxg8t9gr3f8uv
-#EXTINF:0,iHeart Real Fun Beach Radio country="United States" countrycode="US" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://i.iheart.com/v3/surl/aHR0cHM6Ly9pLmloZWFydC5jb20vdjMvcmUvbmV3X2Fzc2V0cy84YzQ2OGM4MS1iY2FjLTRiZWItYTQzNi04NTcyMTg4NDQwYTk=?ops=maxcontain%282400%2C1260%29&sn=eGtleWJhc2UyMDIxMTExMDprLllxRrGslLaPjtcY9Y9QYvOmHzNxoezEqFGQYWxsFw%3D%3D&surrogate=1cOXl179JY-syhxYSCX6Q1ukM8fpR64K-EYmLHpSOU-LjccWMieuL17fUmb3tjq9tAadWrEKfk8C8_HJVC8FqfCQ53N6gAV-yAPgw-KI4xdws0Qgu4c1wHLsjFpdn9KpTAUNsdEj8OEcq64U-4-ZO-HLLXOHztLlM_QRr9ARPfUjRqRnPd0g2PQk0eOBNvDyiIhkKO00-pzNNMRXimmDDnhX7saBYNGl" country="United States" codec="AAC" bitrate="24" hls="1" tags="hits,summer" homepage="https://www.iheart.com/live/real-fun-beach-radio-6221/",iHeart Real Fun Beach Radio
 http://stream.revma.ihrhls.com/zc6221/hls.m3u8
-#EXTINF:0,omega stereo 105.0 saagún country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="128" tags="comunitaria,crossover,news,tropical,vallenato" homepage="https://omegastereo.com.co/",omega stereo 105.0 saagún
 https://radiohd.streaminghd.co:7369/stream
-#EXTINF:0,Radio Euforia Peruana country="United States" countrycode="US" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="Spanish" tvg-logo="https://www.euforiaperuana.com/img/logo.png" country="United States" codec="AAC+" bitrate="128" tags="cumbia,latin,salsa,tropical" homepage="https://www.euforiaperuana.com/",Radio Euforia Peruana
 https://sp.oyotunstream.com/9966/stream
-#EXTINF:0,Radiorama Stereo 103.3 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" country="Venezuela" codec="MP3" bitrate="128" tags="caracas,pop,radiorama 103.3,salsa,tropical,urban" homepage="http://www.radioramaradio.com/",Radiorama Stereo 103.3 FM
 https://acp2.lorini.net:44002/stream
-#EXTINF:0,Candela Pura 91.9 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" country="Venezuela" codec="AAC" bitrate="128" tags="candela pura,caracas,fm center,merengue,salsa,tropical" homepage="https://fmcenter.com.ve/",Candela Pura 91.9 FM
 https://acp2.lorini.net:58400/stream
-#EXTINF:0,TriniSpiceFM country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="192" tags="calypso,caribbean,soca" homepage="http://www.trinispicefm1.com/",TriniSpiceFM
 https://streamer.radio.co/s2299b6e2a/listen
-#EXTINF:0,Fiesta 106.5 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" country="Venezuela" codec="MP3" bitrate="128" tags="caracas,fiesta 106,fm center,salsa,tropical" homepage="https://fmcenter.com.ve/",Fiesta 106.5 FM
 https://acp2.lorini.net:58200/stream
-#EXTINF:0,Tropicalida country="Ecuador" countrycode="EC" language="Spanish" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="EC" tvg-language="Spanish" tvg-logo="https://alba-ec-tropicalida.cdn.mediatiquepress.com/wp-content/uploads/2022/02/22173451/circulo.png" country="Ecuador" codec="UNKNOWN" hls="1" tags="merengue,pop,reggaeton,tropical" homepage="https://www.tropicalida.com.ec/",Tropicalida
 https://d2qzj7eqicisth.cloudfront.net/medialist_14854753276708185244_hls.m3u8
-#EXTINF:0,海口旅游交通广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://zos.hkbtv.cn/hgw-static/harmonyos/ba0b7a31-f4fd-4e2e-a117-d99ccbd820f8.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260606T071832Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Credential=7NNOZ3KF7E624SU2WF7E%2F20260606%2F%2Fs3%2Faws4_request&X-Amz-Signature=8f42a49d841d54bed5853d684398c0548f3769fe3027d04349aa0be8df2b7593" country="China" codec="UNKNOWN" hls="1" tags="traffic,travel" homepage="https://www.hkbtv.cn/#/",海口旅游交通广播
 https://live2.hkbtv.cn/live/fm954.m3u8
-#EXTINF:0,Radio Sensacional Digital - 93.9 FM - XHVD-FM - Allende， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="64" tags="93.9 fm,allende,entertainment,spanish,local music,local radio,music,regional mexican,tropical,regional,regional music,regional radio" homepage="https://www.radioxevd.com/",Radio Sensacional Digital - 93.9 FM - XHVD-FM - Allende, Coahuila
 https://usa6.fastcast4u.com/proxy/xevd?mp=/stream
-#EXTINF:0,海南旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.downyi.com/upload/2018-12/2018121217113903.png" country="China" codec="MP3" stream_type="mp3_direct" tags="travel" homepage="http://www.hnntv.cn/",海南旅游广播
 https://lhttp.qtfm.cn/live/1862/64k.mp3
-#EXTINF:0,Barranquilla AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="http://cdn-profiles.tunein.com/s273221/images/logod.png?t=637267320330000000" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="bailable,champeta,cumbia,merengue,music,reggaeton,region caribe,salsa,tropical,vallenato",Barranquilla AM
 https://stream.zeno.fm/8u9dmttw0ceuv
-#EXTINF:0,CIMA RADIO 100.9 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/s1AyEm6G1Iynl7cXYcKMFTHamkOlHrMt1oOPehkt3wA/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3d2YWVKNXdzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dfZnloNmdvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcyNDYwMTM0ODAwMA.webp" country="Venezuela" codec="AAC" bitrate="128" stream_type="generic" tags="cumbia,entertainment,latin,merengue,music,reggaeton,tropical" homepage="https://zeno.fm/radio/cimaradiofm/",CIMA RADIO 100.9 FM
 https://stream.zeno.fm/8vugdnevn18uv
-#EXTINF:0,EMISORA TROPICAL DE ORO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisoratropicaldeoro.com/wp-content/uploads/2024/10/Logo-aplicado.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,music,party,salsa,tropical" homepage="https://emisoratropicaldeoro.com/",EMISORA TROPICAL DE ORO
 https://stream.zeno.fm/b7tg0hqhnkhvv
-#EXTINF:0,99.9 Festiva FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://www.festivafm.com/js/festivafm.jpg" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="latin,merengue,music,salsa,tropical" homepage="https://www.festivafm.com/",99.9 Festiva FM
 http://cp2.lorini.net:28018/stream
-#EXTINF:0,Gloria Estefan country="United Arab Emirates" countrycode="AE" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/f044a098-02a6-4253-9380-63d0a4fe7184.jpg" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="dance,latin,tropical" homepage="https://play.you.radio/station/307",Gloria Estefan
 http://2.mystreaming.net/er/gloriaestefan/icecast.audio
-#EXTINF:0,Caribbean Hot FM 105.3 - Castries country="Saint Lucia" countrycode="LC" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LC" tvg-language="english" country="Saint Lucia" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean music,castries,adult contemporary" homepage="http://www.caribbeanhotfm.com/",Caribbean Hot FM 105.3 - Castries
 http://auds2.intacs.com/caribbeanhotfm
-#EXTINF:0,Jamz 403 country="Canada" countrycode="CA" language="american english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="american english" tvg-logo="https://www.jamz403.com/uploads/1/1/9/3/119384173/jamz403-draft-1-01-01_6.png" country="Canada" codec="MP3" bitrate="192" stream_type="generic" tags="caribbean music,raggae" homepage="https://www.jamz403.com/",Jamz 403
 https://streams.radio.co/s6e4a1311e/listen
-#EXTINF:0,Columbia FM 88.5 country="Uruguay" countrycode="UY" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="UY" tvg-language="spanish" tvg-logo="https://fmcolumbia.com/wp-content/uploads/2020/02/columbia-1024x576.png" country="Uruguay" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,entertainment,latin,variety,tropical" homepage="https://fmcolumbia.com/",Columbia FM 88.5
 https://stm.gmpro.top:7008/;
-#EXTINF:0,OUi Radio Rodrigues country="Mauritius" countrycode="MU" language="english,french,mauritian creole" codec="MP3"
+#EXTINF:-1 tvg-country="MU" tvg-language="english,french,mauritian creole" tvg-logo="https://rod.ouiradio.com/images/OUi-Radio-Rodrigues-Logo.png" country="Mauritius" codec="MP3" bitrate="128" stream_type="generic" tags="christian,christian talk,christian-gospel,gospel,island,mauritius,rodrigues" homepage="https://rod.ouiradio.com/",OUi Radio Rodrigues
 https://mu1stream.mushost.com:8554/
-#EXTINF:0,Bandolera 92.3 FM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.audiorama.mx/contenidos/logos/9-logo-bandolera-cd-del-carmen-20230523155242.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="cumbia,entertainment,grupera,tropical,variety" homepage="https://www.audiorama.mx/estacion/bandolera/cd-del-carmen/92.3FM",Bandolera 92.3 FM
 https://ss1.audiorama.com.mx:6570/stream
-#EXTINF:0,Radio Canela Imbabura 92.7 FM country="Ecuador" countrycode="EC" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" tvg-logo="https://web.canelaradio.com/favicon.ico" country="Ecuador" codec="MP3" bitrate="128" stream_type="generic" tags="chicha,cumbia,entertainment,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela Imbabura 92.7 FM
 https://canelaradio.makrodigital.com/stream/canelaradioibarra
-#EXTINF:0,Espectaculo 100.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://circuitoradialrmt.com/wp-content/uploads/2024/02/Espectaculo-100.7-FM-768x531.png" country="Venezuela" codec="MP3" bitrate="96" stream_type="generic" tags="latin,merengue,music,salsa,tropical" homepage="https://circuitoradialrmt.com/",Espectaculo 100.7 FM
 https://laradiossl.online:10583/;?_=2#.mp3
-#EXTINF:0,Balboa Stereo 88.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/56382.v13.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,entertainment,local radio,news,popular,talk,tropical,vallenato" homepage="https://www.facebook.com/fanpagebalboastereo",Balboa Stereo 88.4 FM
 http://stream.integracionvirtual.com:8010/live
-#EXTINF:0,Nesian FM country="Australia" countrycode="AU" language="english,samoan" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,samoan" tvg-logo="http://nesianfm.com/wp-content/uploads/2026/04/NESIAN-FM-LOGO-512-x-512-px.png" country="Australia" codec="AAC" bitrate="192" stream_type="generic" tags="island reggae,pacific,world" homepage="https://nesianfm.com/",Nesian FM
 https://s88.radiolize.com:8040/radio.mp3
-#EXTINF:0,Música Tropical... RDC Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/E5TfS-DftYePR2cO6-1CScA-MN4_pjkph4KuX20a7g4/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNzlhMGViN2YtYjlhMi00M2NkLWIxODMtZjMxZTE5MTU4ODdkL2ltYWdlLz91PTE3NDM3MzQwMDQwMDA.webp" country="Colombia" codec="AAC" bitrate="112" stream_type="generic" tags="hits,music,popular,salsa,tropical,vallenato" homepage="https://zeno.fm/radio/musica-tropical-rdc-radio/",Música Tropical... RDC Radio
 https://stream-288.surfernetwork.com/4fcavsowcdvvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0ZmNhdnNvd2NkdnZ2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im0tXzltTFpMVEJtNXl5M3JIWUc4a0EiLCJpYXQiOjE3OTAzNjY3MzAsImV4cCI6MTc5MDM2Njc5MH0.xRD3AdkRVJne0bDyWB_IeC4_ICwk3Y6Ssy_akI3ZFqI
-#EXTINF:0,La Troja Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s231247/images/logod.jpg?t=637200653880000000" country="Colombia" codec="AAC+" bitrate="64" stream_type="generic" tags="actualidad,barranquilla,colombiana,culture,patrimonio,salsa,son,tropical,verbena" homepage="https://www.latroja.org/",La Troja Radio
 https://streaming01.shockmedia.com.ar:8034/stream
-#EXTINF:0,Nicecream.fm RED country="Romania" countrycode="RO" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english" country="Romania" codec="AAC" bitrate="192" tags="downtempo,laidback summer breeze,poolside swing,slice of funk" homepage="https://nicecream.fm/",Nicecream.fm RED
 https://play.nicecream.fm/red.aac
-#EXTINF:0,Metrópolis Stereo country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://play-lh.googleusercontent.com/J_iNQrgaymhzOaLUVDcwKEPX3392dvkYwXnrZvlAsz4_phadxHFAniyx_ok_LRDPs7I=s360-rw" country="Colombia" codec="AAC+" bitrate="48" stream_type="generic" tags="champeta,merengue,reggaeton,salsa,tropical,vallenato" homepage="https://metropolisfm.co/",Metrópolis Stereo
 https://streaming.radiosenlinea.com.ar:10898/stream
-#EXTINF:0,Your Latin Radio country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" tvg-logo="https://usercontent.one/wp/www.yourlatinradio.com/wp-content/uploads/2020/06/cropped-Mockup-AppIcon-512px-192x192.png" country="Netherlands" codec="MP3" bitrate="192" tags="bachata,latin,merengue,reggaeton,salsa,tropical" homepage="https://www.yourlatinradio.com/",Your Latin Radio
 https://radio.yourlatinradio.com/listen/ylr/radio.mp3
-#EXTINF:0,Electrik 97.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://circuitoelectrikfm.com.ve/images/logo-electrik-web.png?crc=3868536483" country="Venezuela" codec="AAC+" bitrate="48" stream_type="generic" tags="bachata,cumbia,latin,merengue,reggaeton,salsa,tropical" homepage="https://circuitoelectrikfm.com.ve/electrikg.html",Electrik 97.7 FM
 https://streamingned.com:7044/stream
-#EXTINF:0,Girasol Stereo 102.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://girasolradiotvhn.com/wp-content/uploads/2020/10/radio-girasolfm-logo.png" country="Honduras" codec="AAC" bitrate="128" stream_type="generic" tags="bachata,banda,cumbia,grupera,latin,music,regional mexican,tropical" homepage="https://radiogirasolfm.girasolradiotvhn.com/",Girasol Stereo 102.3 FM
 https://stream.playerlive.info:8037/live.aac
-#EXTINF:0,FM 97.3 La Super Estación country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://grupobadui.com/wp-content/uploads/2020/10/Logo-Super-Estacion-cortado-600x400-1-300x200.png" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="bachata,merengue,salsa,tropical" homepage="https://grupobadui.com/",FM 97.3 La Super Estación
 https://cast4.my-control-panel.com/proxy/atlantica97/;
-#EXTINF:0,The Wave 94.5 & 93.7 Castries country="Saint Lucia" countrycode="LC" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="LC" tvg-language="english" tvg-logo="https://static.wixstatic.com/media/7d4435_7b92a4f288274c54a86dd8ea48b985a6~mv2.png/v1/fill/w_208,h_92,al_c,usm_0.66_1.00_0.01/7d4435_7b92a4f288274c54a86dd8ea48b985a6~mv2.png" country="Saint Lucia" codec="AAC" bitrate="32" stream_type="generic" tags="adult contemporary,calypso,caribbean music,castries,reggae" homepage="http://www.thewavestlucia.com/",The Wave 94.5 & 93.7 Castries
 http://ice66.securenetsystems.net/THEWAVE
-#EXTINF:0,BANANRADION country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" tvg-logo="https://lyssna.bananradion.se/static/uploads/bananradion/background.1740701637.png" country="Sweden" codec="AAC" bitrate="128" tags="caribbean,kids,tropical" homepage="https://www.bananradion.se/",BANANRADION
 https://lyssna.bananradion.se/listen/bananradion/128aac
-#EXTINF:0,Reggae country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="reggae,island,ska" homepage="https://madmix.se/",Reggae
 https://mml1.prostream.se/listen/reggae/radio.mp3
-#EXTINF:0,Star FM 98.3 & 104.7 Kingstown country="Saint Vincent and the Grenadines" countrycode="VC" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="VC" tvg-language="english" country="Saint Vincent and the Grenadines" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean music,kingstown,pop,united labour party" homepage="http://www.star983fm.com/",Star FM 98.3 & 104.7 Kingstown
 http://starradio.serverroom.net:6688/
-#EXTINF:0,Buenisima Stereo - Barranquilla country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s282344/images/logod.jpg?t=637553924160000000" country="Colombia" codec="AAC+" bitrate="128" stream_type="generic" tags="actualidad,barranquilla,cumbia,latina,local,merengue,news,salsa,tropical,vallenato" homepage="https://buenisimastereo.com/",Buenisima Stereo - Barranquilla
 https://centova.hostingelectrica.net/proxy/buenisim?mp=/stream
-#EXTINF:0,Frecuencia Tropical FM country="Chile" countrycode="CL" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="AAC+" bitrate="72" tags="tropical" homepage="https://www.radios-chilenas.com/frecuencia-tropical-949-fm",Frecuencia Tropical FM
 https://sonic.portalfoxmix.cl/8236/stream
-#EXTINF:0,河北旅游广播Hopei Travel Radio country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="travel" homepage="http://www.hebtv.com/",河北旅游广播Hopei Travel Radio
 http://ls.qingting.fm/live/1651.m3u8
-#EXTINF:0,江西旅游广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://ww2.sinaimg.cn/mw2000/706456f4gw1dsy7ag6oglj.jpg" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="travel" homepage="https://weibo.com/u/1885624052?tabtype=album",江西旅游广播
 https://fm-live-pull.jxtvcn.com.cn/live-jxrtv/fm974.m3u8
-#EXTINF:0,大连长海之声FM91.7 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://q5.itc.cn/q_70/images03/20240702/cd41d5d5ebd34c6595c5b07ef400d59c.jpeg" country="China" codec="UNKNOWN" hls="1" tags="culture,news,travel" homepage="http://dlch.gov.cn/",大连长海之声FM91.7
 https://live.ximalaya.com/radio-first-page-app/live/2882/64.m3u8?transcode=ts
-#EXTINF:0,Radio Tourist country="Russia" countrycode="RU" language="english,fge spain,german,russian,turkish,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,fge spain,german,russian,turkish,ukrainian" country="Russia" codec="MP3" tags="dance,hot hits,pop,r&b/urban,travel" homepage="https://fmtourist.com/",Radio Tourist
 http://stream.radiojar.com/av2rrf6547zuv
-#EXTINF:0,广元旅游广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/2015/0824/20150824145313387.jpg!200" country="China" codec="UNKNOWN" hls="1" tags="travel" homepage="http://www.dzsm.com/",广元旅游广播
 https://m3u8.channel.dzsm.com/nmip-media/audiolive/audio101760/playlist.m3u8
-#EXTINF:0,FM Eclipse 90.5 country="Argentina" countrycode="AR" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://streaminglocucionar.com/portal/images/logos/fmeclipse905.png" country="Argentina" codec="AAC" bitrate="32" stream_type="generic" tags="cumbia,music,tropical" homepage="https://fmeclipse905.com.ar/",FM Eclipse 90.5
 https://streaming2.locucionar.com/proxy/fmeclipse905?mp=/stream
-#EXTINF:0,Радио Монте Карло - Summertime country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" country="Russia" codec="AAC+" bitrate="96" tags="music,summer" homepage="https://montecarlo.ru/online/summertime",Радио Монте Карло - Summertime
 https://mc-summertime.hostingradio.ru/summertime96.aacp
-#EXTINF:0,临沂交通旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://www.ilinyi.net/favicon.ico" country="China" codec="MP3" tags="traffic,travel" homepage="https://www.ilinyi.net/",临沂交通旅游广播
 https://lhttp.qtfm.cn/live/3993/64k.mp3
-#EXTINF:0,Comunion 97.5 Fm country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FBiCEJknpx6vSnS9NUti3lzdnvXhUa9TaKvWyb5SwKJk%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnNWZfSzJnb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURndFpXRmlBc01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2NjE4NzUxODEwMDA.webp&w=1920&q=70" country="Venezuela" codec="AAC" bitrate="320" stream_type="generic" tags="cumbia,entertainment,popular,talk,religion,salsa,tropical" homepage="https://zeno.fm/radio/comunion-fm-97-5/",Comunion 97.5 Fm
 https://stream.zeno.fm/cy3ef0frwmzuv
-#EXTINF:0,Planeta Radio 101.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://planetaradio.com.ve/planeta.png" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,entertainment,latin,music,salsa,tropical" homepage="https://planetaradio.com.ve/",Planeta Radio 101.7 FM
 https://stream.zeno.fm/8y6m9g81c48uv
-#EXTINF:0,LA MEGA 106.1 (Agua Dulce) - 106.1 FM - XHSCID-FM - Comunicación Hidromila - Agua Dulce， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/Dw3CJh9W/La-Mega-106-1.jpg" country="Mexico" codec="MP3" bitrate="128" tags="106.1 fm,agua dulce,community radio,concesion comunitaria,entertainment,spanish,la mega,local,news,local music,local radio,music,regional mexican,tropical,variety" homepage="https://www.facebook.com/LaMega106.1fm",LA MEGA 106.1 (Agua Dulce) - 106.1 FM - XHSCID-FM - Comunicación Hidromila - Agua Dulce, Veracruz
 https://stream.zeno.fm/mxi4pryyw4pvv
-#EXTINF:0,Coral FM Stereo 107.4 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-sBtbNa9YsuSmF2uhN9veR8kUubcZdpvxt3lWJdMpotRf79uhgd8r9eYuBxLotjHMoiM&usqp=CAU&opt=big" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,variety,popular,community radio,talk,tropical,vallenato" homepage="https://coralfmstereo.com/",Coral FM Stereo 107.4
 https://stream.zeno.fm/9ouribnm9cjvv
-#EXTINF:0,La Salsera FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://editor.zenomedia.com/resources/zs_station/585276/CardWebsite/18064877-2b06-427e-b0cb-3329e8e704ee.webp" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="latin,salsa,tropical" homepage="https://lasalserafm2.webnode.page/",La Salsera FM
 https://stream.zeno.fm/4qbzbrvdmy8uv
-#EXTINF:0,Emisora nueva época country="Colombia" countrycode="CO" language="español colombia" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="español colombia" tvg-logo="https://emisoranuevaepoca.com.co/wp-content/uploads/2024/12/cropped-1000074395-removebg-preview-1-180x180.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="salsa,tropical" homepage="https://emisoranuevaepoca.com.co/emisora-nueva-epoca/",Emisora nueva época
 https://stream-152.zeno.fm/c1knbfegny8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjMWtuYmZlZ255OHV2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoicEI0QVdyUldSVnVxQ2k5T1hMUkdHUSIsImlhdCI6MTc2ODQ1MDk4MywiZXhwIjoxNzY4NDUxMDQzfQ.wJR99gAaiNhV6dvwkWIC8RCnRb4y7CPqnru2zKRV77c
-#EXTINF:0,Clasic Radio_SummerHits -București country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://www.clasicradio.ro/logo/summer.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,summer hits" homepage="https://www.clasicradio.ro/",Clasic Radio_SummerHits -București
 https://live.radioclasic.com/listen/radio_clasic_summerhits/live.mp3
-#EXTINF:0,Barroso Radio country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/jcjsIJ7eCjYShlbDzb5jvWshTxwaoznK967oJjzBAdM/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRGdwNUNoNlFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRGcyOVRmcUFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcyMTMxMTExOTAwMA.webp" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,music,spanish,variety,tropical" homepage="https://radio-barroso.blogspot.com/",Barroso Radio
 https://stream.zeno.fm/zrh0rnwuarzuv
-#EXTINF:0,Australian Digital Radio Network - The Beach Boys (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="the beach boys" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - The Beach Boys (MP3)
 http://abm22.com.au:8000/CONTAINER89
-#EXTINF:0,Cascada Stereo 107.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cascadacomunicaciones.com/wp-content/uploads/2019/04/cropped-cropped-pagina-cascada-estereo-logo-png-1-180x180.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,entertainment,local radio,popular,talk,reggaeton,regional mexican,tropical,vallenato" homepage="https://cascadacomunicaciones.com/",Cascada Stereo 107.4 FM
 https://play8.tikast.com/proxy/cascada?mp=/stream
-#EXTINF:0,Canela Estereo 99.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.canelaestereo.com/wp-content/uploads/2022/03/canela-660x330-2-110x75.jpg" country="Colombia" codec="AAC" bitrate="80" stream_type="generic" tags="boleros,colombian music,crossover,cumbia,entertainment,popular,ranchera,regional mexican,salsa,tropical,vallenato" homepage="https://www.canelaestereo.com/",Canela Estereo 99.4 FM
 https://sv2.globalhostlive.com/proxy/canela/stream
-#EXTINF:0,Radio Canela Morona Santiago 91.7 FM country="Ecuador" countrycode="EC" language="quechua,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="quechua,spanish" tvg-logo="https://web.canelaradio.com/favicon.ico" country="Ecuador" codec="AAC" bitrate="112" stream_type="generic" tags="chicha,cumbia,cumbia ecuatoriana,entertainment,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela Morona Santiago 91.7 FM
 https://canelaradio.makrodigital.com/stream/canelaradiomacas
-#EXTINF:0,Cacica Stereo 89.7 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cacicastereo.com/img/decor_1.png" country="Colombia" codec="AAC+" bitrate="64" stream_type="generic" tags="crossover,entertainment,music,tropical,vallenato" homepage="https://cacicastereo.com/",Cacica Stereo 89.7 FM
 http://sonic.paulatina.co:7062/;
-#EXTINF:0,La Más Kaliente country="Chile" countrycode="CL" language="castellano. español,español chile,español internacional" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="castellano. español,español chile,español internacional" tvg-logo="https://lamaskaliente.com/assets/favicon.ico" country="Chile" codec="MP3" bitrate="128" stream_type="generic" tags="tropical" homepage="https://lamaskaliente.com/",La Más Kaliente
 https://audio1stream.com/8002/stream
-#EXTINF:0,Candela Radio country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://eltoquefm.com/CANDELA%201.png" country="Mexico" codec="MP3" bitrate="320" stream_type="generic" tags="cumbia,grupera,latin,music,tropical" homepage="https://eltoquefm.com/candela.htm",Candela Radio
 https://us10a.serverse.com/proxy/72fitnmvk?mp=/stream
-#EXTINF:0,FM CRISTAL 97.7 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://fmcristal.net/img/fmcristal.png" country="Argentina" codec="MP3" bitrate="256" stream_type="generic" tags="cumbia,music,popular,tropical,variety" homepage="https://fmcristal.net/",FM CRISTAL 97.7
 https://streaming.radiosenlinea.com.ar/8520/stream
-#EXTINF:0,FM Barrancas 98.7 country="Argentina" countrycode="AR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://fmbarrancas.com.ar/img/logo-fmbarrancas.png" country="Argentina" codec="AAC+" bitrate="72" stream_type="generic" tags="cuarteto,cumbia,entertainment,popular,tropical" homepage="https://fmbarrancas.com.ar/",FM Barrancas 98.7
 https://server.radiostreaming.com.ar/8152/stream
-#EXTINF:0,bani fm 97.5 country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F30d6sKSehUF7UwmEic7tGvBY884Iys0UdLGYiZnCb7I%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnbi1qSG1RZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJeHZmaGxBa01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2NjE1MjY4MjQwMDA.webp&w=1920&q=70" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="bachata,latin,merengue,tropical" homepage="https://zeno.fm/radio/bani-fm-97-5/",bani fm 97.5
 https://stream.zeno.fm/3fdfdb8g0hhvv
-#EXTINF:0,Colosal FM 88.3 country="Costa Rica" countrycode="CR" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://colosalstereo.com/IMG/BotonRadio.png" country="Costa Rica" codec="AAC" bitrate="5310" hls="1" stream_type="hls" tags="entertainment,latin,variety,pop en espanol e ingles,salsa,tropical" homepage="https://colosalstereo.com/#",Colosal FM 88.3
 https://5eac7b031d945.streamlock.net/canal3/canal3/playlist.m3u8
-#EXTINF:0,Beach Booster Radio - Wasaga Beach， ON country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="http://beachbooster.com/uploads/favicon.png" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,wasaga beach" homepage="http://beachbooster.com/Radio",Beach Booster Radio - Wasaga Beach, ON
 http://us3.streamingpulse.com:8082/stream
-#EXTINF:0,Eco Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.ecostereo.com/wp-content/uploads/2023/05/eco-stereo-300x300.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="latina,popular,tropical" homepage="https://www.ecostereo.com/",Eco Stereo
 http://149.56.22.27:8022/stream
-#EXTINF:0,Mi%Vallenatísima country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://play-lh.googleusercontent.com/occPjKzfar8zpBBY5gz1SiZh55fVdL56fpyVQCWOoBYBF8xlE_JFP3o7YzdKkD3m2g=s360-rw" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="tropical,vallenato" homepage="https://mivallenatisima.com/",Mi%Vallenatísima
 https://streaming.radiosenlinea.com.ar:10865/stream
-#EXTINF:0,elbaulsalsero country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/s_160x160/https://images.zeno.fm/-4MbIaP6mGWrs1xkzU4IXRK6ZrdxINOylFWaqCFa6nQ/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EtZDJDblFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1E1ZFRfclFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTU0ODM1MjAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="latin,music,salsa,tropical" homepage="https://zeno.fm/radio/elbaulsalsero/",elbaulsalsero
 https://stream.zeno.fm/tpsecnamx4zuv
-#EXTINF:0,La Ranchera de Cuauhtémoc - 89.7 FM - XHDP-FM - Grupo BM Radio - Cuauhtémoc， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="89.7 fm,cuauhtemoc,entertainment,spanish,grupo bm radio,la ranchera,la ranchera de cuauhtemoc,music,regional mexican,ranchera,regional,regional music,tropical" homepage="https://dp.gbmradio.com/",La Ranchera de Cuauhtémoc - 89.7 FM - XHDP-FM - Grupo BM Radio - Cuauhtémoc, Chihuahua
 https://stream.zeno.fm/u1q3a220974tv
-#EXTINF:0,Edward Ortega Radio - Mas + Popular country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://edwardortegaradio.com/radio/m14/assets/img/logo.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="boleros,hits,popular,ranchera,regional mexican,retro,tango,tropical" homepage="https://www.edwardortegaradio.com/",Edward Ortega Radio - Mas + Popular
 https://cloud11.vsgtech.co/proxy/maspopular/stream
-#EXTINF:0,Bravas 99.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://www.radiobravas.com/favicon.png" country="Venezuela" codec="AAC" bitrate="128" stream_type="generic" tags="cumbia,entertainment,merengue,music,talk,tropical" homepage="https://www.radiobravas.com/",Bravas 99.7 FM
 https://stream.zeno.fm/nnzbefxo8cjvv
-#EXTINF:0,Australian Digital Radio Network - Tropical House (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="tropical house" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Tropical House (MP3)
 http://abm22.com.au:8000/CONTAINER66
-#EXTINF:0,FIESTA ESTEREO DIGITAL country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/rlUOcsyjmpTtpaIrscJwnCFuFuMSK4qlJZLC0xjvF5Q/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ2c2cFRhcHdvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ2d1cXVzcFFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTEwMTY2NzAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,latin,merengue,salsa,tropical,vallenato" homepage="https://fiestaestereo.es.tl/",FIESTA ESTEREO DIGITAL
 https://stream.zeno.fm/exccakv632quv
-#EXTINF:0,Fuego y Sabor Radio Online country="Colombia" countrycode="CO" language="castellano. español" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="castellano. español" tvg-logo="https://i.postimg.cc/YqSqdFXv/1748919627801.png" country="Colombia" codec="AAC" bitrate="96" stream_type="generic" tags="culture,retro,merengue,tropical,news,salsa,vallenato" homepage="https://fuegosabor.blogspot.com/",Fuego y Sabor Radio Online
 https://stream.zeno.fm/zjufeg9fhgptv
-#EXTINF:0,DooBeeSummer country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="summer" homepage="http://stream.noordzee105.be:8000/",DooBeeSummer
 http://stream.noordzee105.be:8000/zomer
-#EXTINF:0,Escandalo 102.5 country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://escandalofm.com/img/logo-radio.png" country="Dominican Republic" codec="MP3" bitrate="128" tags="bachata,caribbean,merengue,salsa" homepage="https://escandalofm.com/",Escandalo 102.5
 https://stream-291.zeno.fm/iwqlyzpyry1uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpd3FseXpweXJ5MXV2IiwiaG9zdCI6InN0cmVhbS0yOTEuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ikl5N0ZoYlJSU0d1UFdLbFhtRjZEUHciLCJpYXQiOjE3Nzk0NjA3NDAsImV4cCI6MTc3OTQ2MDgwMH0.X9jLonVgmfxbXfLYWcMrM3Ybvfve6OE2cLmt-0wKQ4s
-#EXTINF:0,La Patrona 102.9 FM country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://lapatronafm.es/wp-content/uploads/2023/02/cropped-LA-PATRONA-LOGO-APP.png" country="Spain" codec="AAC+" bitrate="64" stream_type="generic" tags="cumbia,latin,variety,regional mexican,salsa,tropical" homepage="https://lapatronafm.es/",La Patrona 102.9 FM
 https://lapatrona-zikoxweb2.radioca.st/stream
-#EXTINF:0,La Radio de Tabasco 1230 AM country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" country="Mexico" codec="MP3" bitrate="128" tags="boleros,tropical,news,regional mexican" homepage="https://corat.mx/radio-tabasco-mega-ponle-play/#titulo_radio_tabasco",La Radio de Tabasco 1230 AM
 http://streamingcwsradio30.com:8264/
-#EXTINF:0,Australian Digital Radio Network - Donna Summer (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="donna summer" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Donna Summer (MP3)
 http://abm22.com.au:8000/CONTAINER126
-#EXTINF:0,Radio Planeta Cali country="Colombia" countrycode="CO" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-logo="https://www.radioplaneta.com.co/" country="Colombia" codec="AAC" bitrate="320" stream_type="generic" tags="electronic,latin,pop,reggaeton,salsa,tropical,vallenato" homepage="https://www.radioplaneta.com.co/page-popup.html",Radio Planeta Cali
 https://sp4.colombiatelecom.com.co/8098/stream
-#EXTINF:0,Fiesta Stereo 88.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" country="Colombia" codec="MP3" bitrate="64" stream_type="generic" tags="world,crossover,entertainment,latin,news,tropical" homepage="https://www.fiestastereo881.com/",Fiesta Stereo 88.1 FM
 https://streaming.radiosenlinea.com.ar/8800/stream
-#EXTINF:0,滁州旅游交通广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2020/0107/20200107031320.png" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="traffic,travel" homepage="http://www.chuzhou.cn/",滁州旅游交通广播
 https://live.ximalaya.com/radio-first-page-app/live/174/64.m3u8?transcode=ts
-#EXTINF:0,auténtica radio 97.1 el copey cesar country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,news,romantic,tropical,vallenato" homepage="https://www.autentica.com.co/",auténtica radio 97.1 el copey cesar
 https://radio35.virtualtronics.com/proxy/autenticaradio?mp=/stream
-#EXTINF:0,Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC" bitrate="80" tags="98.3 fm,banda,entertainment,spanish,grupera,regional mexican,music,tropical,norteño,radio mexicana,regional,regional music,regional radio,tabasco,traditional mexican music,villahermosa" homepage="https://radiomexicana.com.mx/villahermosa/",Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa, Tabasco
 https://stream.zeno.fm/gq6g1vp3gd0uv
-#EXTINF:0,Radio Canela Napo 106.1 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" tvg-logo="https://web.canelaradio.com/favicon.ico" country="Ecuador" codec="AAC+" bitrate="64" stream_type="generic" tags="chicha,cumbia,cumbia ecuatoriana,entertainment,tropical" homepage="https://web.canelaradio.com/",Radio Canela Napo 106.1 FM
 https://canelaradio.makrodigital.com/stream/canelaradionapo
-#EXTINF:0,Allzic Radio Brazil country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="bossa nova,bossanova,brasil,brazil,tropical" homepage="http://www.allzicradio.com/",Allzic Radio Brazil
 http://allzic19.ice.infomaniak.ch/allzic19.mp3
-#EXTINF:0,Platino Radio country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="bachata,merengue,merengue bachata,tropical,salsa,tecnomerengue" homepage="https://platinoradio.com/",Platino Radio
 https://platinoradio-henrsosa.radioca.st/stream
-#EXTINF:0,Buturama Stereo 101.7 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://static.wixstatic.com/media/2df902_cfb23bb2424c4689a4fd3ea557256370~mv2.png/v1/crop/x_0,y_0,w_2889,h_972/fill/w_440,h_148,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Buturama%20BLANCO.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="champeta,entertainment,latin,salsa,tropical" homepage="https://www.buturamastereo.com/",Buturama Stereo 101.7 FM
 https://tupanel.info:2000/stream/ButuramaStereo
-#EXTINF:0,Cisneros Stereo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,entertainment,popular,community radio,talk,tropical,vallenato" homepage="https://la105fm.com/",Cisneros Stereo 105.4 FM
 https://server2.ejeserver.com:8430/live
-#EXTINF:0,la cordobesa 96.0 saagún country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="128" tags="crossover,latin,news,tropical,vallenato" homepage="https://streaminghd.co/user/lacordobesa",la cordobesa 96.0 saagún
 https://radiohd4.streaminghd.co:8187/stream
-#EXTINF:0,Guanareña 98.3 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://circuitoradialrmt.com/wp-content/uploads/2020/10/GUANARE%C3%91A.jpg" country="Venezuela" codec="AAC+" bitrate="32" stream_type="generic" tags="latin,merengue,music,tropical,variety" homepage="https://circuitoradialrmt.com/",Guanareña 98.3 FM
 https://laradiossl.online:10175/;?_=1#.mp3
-#EXTINF:0,Radio Canela Chimborazo 94.5 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC+" bitrate="128" stream_type="generic" tags="cumbia,cumbia ecuatoriana,entertainment,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela Chimborazo 94.5 FM
 https://canelaradio.makrodigital.com/stream/canelaradiochimborazo
-#EXTINF:0,Estrella 92.3 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://www.ccvdigital.com/assets/01_la_estrella.png" country="Dominican Republic" codec="AAC" bitrate="64" stream_type="generic" tags="bachata,entertainment,latin,merengue,salsa,tropical" homepage="https://www.ccvdigital.com/",Estrella 92.3 FM
 https://c13.radioboss.fm:18187/stream
-#EXTINF:0,Epic Lounge - SUMMER LOUNGE country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,relax,relaxation music,summer" homepage="https://epic-lounge.com/",Epic Lounge - SUMMER LOUNGE
 https://stream.epic-lounge.com/summer-lounge
-#EXTINF:0,CHT FM 107.7 country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://www.cht1077.com/images/bg.jpg" country="Panama" codec="MP3" bitrate="96" stream_type="generic" tags="entertainment,music,tropical,vallenato" homepage="https://www.cht1077.com/",CHT FM 107.7
 https://radios.host-pa.com:8046/;
-#EXTINF:0,浙江旅游之声 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/sso/198/1631606706374_5N7WkixsO.jpeg" country="China" codec="UNKNOWN" hls="1" tags="travel" homepage="http://www.cztv.com/",浙江旅游之声
 http://ali-m-l.cztv.com/channels/lantian/fm1045/128k.m3u8
-#EXTINF:0,Estrella FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://rimixradio.com/audio/img/LogoEstrellaFm.png" country="Colombia" codec="AAC+" bitrate="28" stream_type="generic" tags="latin,salsa,tropical" homepage="https://rimixradio.com/audio/estrella.html",Estrella FM
 http://radiolatina.info:7084/;
-#EXTINF:0,Radio Tropical 990 AM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://radiotropical990.com/wp-content/uploads/2023/10/LOGOTROPICAL2.png" country="Venezuela" codec="AAC" bitrate="48" stream_type="generic" tags="2000s,2010s,80s,90s,spanish,retro,tropical" homepage="https://radiotropical990.com/",Radio Tropical 990 AM
 https://stream.zeno.fm/ykvgcdko19btv
-#EXTINF:0,FM 98.1 Perez Millan country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://laradiodelpueblo.com.ar/wp-content/uploads/2023/04/cropped-989cbea4-1246-443d-9e78-d1dfc483fb56.jpeg" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,entertainment,tropical" homepage="https://laradiodelpueblo.com.ar/",FM 98.1 Perez Millan
 https://server.radiostreaming.com.ar/8470/stream
-#EXTINF:0,Exitosa Stereo 107.8 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjz_uqpUraZmBxCPrGFwC6Tky8AaLwrchCiqi5ahLOAraDDU5P_7LPrgeH70n4MzA8F0iZ7INSAGIO04Fale1Svm1NQTxGvDBjGROrwS9mjX5W-tcfPjF2XwpEaZBOOVFdTKUK3-dMX2lR-tPWRPhuHhQ7PIGuUOD1kKs-iX1C63Vy8ArGeuytK82hfbhY=s1600" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,cumbia,latin,merengue,salsa,tropical,vallenato" homepage="https://www.exitosastereo.com/",Exitosa Stereo 107.8 FM
 https://stream.zeno.fm/zx3zzt5vvjdtv
-#EXTINF:0,Radio Canela 106.5 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC+" bitrate="64" stream_type="generic" tags="chicha,cumbia,entertainment,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela 106.5 FM
 https://canelaradio.makrodigital.com/stream/canelaradiotungurahua
-#EXTINF:0,La Sabrosita (Cuauhtémoc) - 104.1 FM - XHCDH-FM - Grupo BM Radio - Cuauhtémoc， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="112" tags="104.1 fm,cuauhtemoc,entertainment,spanish,grupo bm radio,la sabrosita,music,regional mexican,tropical,variety,regional,regional music" homepage="https://cdh.gbmradio.com/",La Sabrosita (Cuauhtémoc) - 104.1 FM - XHCDH-FM - Grupo BM Radio - Cuauhtémoc, Chihuahua
 https://stream.zeno.fm/w46mr2z0974tv
-#EXTINF:0,BELEN STEREO 95.3 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://lh3.googleusercontent.com/blogger_img_proxy/AJ0KDdWz4hieddwrA7_viSiLuR9R4tAFemmhDoIQAzZAYv3altP0wugLR7fH1mKazFCulIPs5EJXZhRag3x0k74Aec06S4YkKb_ra3UvrYuM1O5acWQoS7DYSm0yOIeGcygoVlrDvyOnIWFdg_XKGsOubEpyyhjm=s0" country="Colombia" codec="AAC" bitrate="64" stream_type="generic" tags="crossover,cumbia,community radio,salsa,tropical" homepage="https://redcomunitariaejecafetero.blogspot.com/2012/07/belen-estereo.html",BELEN STEREO 95.3 FM
 https://server2.ejeserver.com:9976/stream
-#EXTINF:0,Rás 2 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" country="The Faroe Islands" codec="MP3" stream_type="generic" tags="faroe islands,ras 2,tonleikur" homepage="http://www.midlar.fo/",Rás 2
 http://stream.midlar.fo/ras2
-#EXTINF:0,FM Atlantic 105.9 country="Argentina" countrycode="AR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="http://www.fmatlanticselva.com.ar/web/img/1100x200.png" country="Argentina" codec="AAC+" bitrate="48" stream_type="generic" tags="cumbia,entertainment,popular,tropical" homepage="http://www.fmatlanticselva.com.ar/web/",FM Atlantic 105.9
 http://server1.veemesoft.com.ar:26511/;
-#EXTINF:0,Radio Canela El Oro 100.7 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC+" bitrate="64" stream_type="generic" tags="chicha,cumbia,cumbia ecuatoriana,entertainment,music,tropical" homepage="https://web.canelaradio.com/",Radio Canela El Oro 100.7 FM
 https://canelaradio.makrodigital.com/stream/canelaradiomachala
-#EXTINF:0,Venus Mykonos country="Greece" countrycode="GR" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/8a7e1e59-930d-47dc-add0-ab0654f71087.png" country="Greece" codec="AAC" bitrate="160" stream_type="generic" tags="beach music,house" homepage="https://streamee.com/radio/venus/",Venus Mykonos
 https://politismedia-sec.live24.gr/streameemykonos
-#EXTINF:0,秦皇岛旅游经济广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="economy,business,travel" homepage="http://www.qhdcm.com/",秦皇岛旅游经济广播
 https://ls.qingting.fm/live/20859/64k.m3u8
-#EXTINF:0,吉林旅游广播(2) country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="travel" homepage="https://fm1033.jlradio.cn/",吉林旅游广播(2)
 https://ls.qingting.fm/live/20487/64k.m3u8
-#EXTINF:0,广西旅游广播 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://radio.666scly.com/img/logo/20160510142516401.png" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="travel" homepage="https://www.gxbtv.com/",广西旅游广播
 http://ls.qingting.fm/live/1753.m3u8
-#EXTINF:0,Radio Armonía 100.1 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC" bitrate="64" stream_type="generic" tags="cumbia,entertainment,community radio,tropical" homepage="https://armoniasuperfm.com/",Radio Armonía 100.1 FM
 https://radiohdstreaming.com/radio/8040/armonia
-#EXTINF:0,Life Radio Sommersongs country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="hits,pop,sommerhits,summer,summer hits,summer radio,summer tunes" homepage="https://www.liferadio.at/",Life Radio Sommersongs
 https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/
-#EXTINF:0,Radio 1040 (1040 AM) country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://radio1040am.com/wp-content/uploads/2023/04/cropped-Recurso-2@4x.png" country="Colombia" codec="AAC+" bitrate="48" stream_type="generic" tags="2000s,50s,60s,70s,80s,90s,cumbia,news,music,oldies,popular,tropical,vallenato" homepage="https://radio1040am.com/",Radio 1040 (1040 AM)
 https://streamming.dobitsoluciones.com:7036/live
-#EXTINF:0,遂宁交通旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="traffic,travel" homepage="http://www.snxw.com/",遂宁交通旅游广播
 https://ls.qingting.fm/live/20180/64k.m3u8
-#EXTINF:0,海南国际旅游岛之声 country="China" countrycode="CN" codec="MP3"
+#EXTINF:-1 tvg-country="CN" country="China" codec="MP3" stream_type="hls" tags="golden music,music,travel" homepage="http://www.hnntv.cn/",海南国际旅游岛之声
 https://ls.qingting.fm/live/1862/64k.m3u8
-#EXTINF:0,三亚旅游之声103.8 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="travel" homepage="http://www.zaity.tv/",三亚旅游之声103.8
 https://ls.qingting.fm/live/15318203/64k.m3u8
-#EXTINF:0,台山五邑旅游频道 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="travel" homepage="http://www.tsbtv.tv/",台山五邑旅游频道
 https://ls.qingting.fm/live/5022062/64k.m3u8
-#EXTINF:0,DiscoRumba 95.4 FM country="Colombia" countrycode="CO" language="espaňol" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="espaňol" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="cumbias,electronic,latin,merengue,salsa,tropical,vallenato" homepage="http://www.discorumba.tk/",DiscoRumba 95.4 FM
 https://virtual1.emisorasvirtuales.com:8050/live
-#EXTINF:0,昭通交通旅游广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://v.qq.com/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="traffic,travel" homepage="https://v.qq.com/s/videoplus/112693392",昭通交通旅游广播
 https://ls.qingting.fm/live/21247/64k.m3u8
-#EXTINF:0,焦作交通旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="traffic,travel" homepage="http://www.jzrt.com/Category_37/Index.aspx",焦作交通旅游广播
 https://ls.qingting.fm/live/20805/64k.m3u8
-#EXTINF:0,国际旅游岛之声 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="travel" homepage="http://www.hnntv.cn/",国际旅游岛之声
 http://ls.qingting.fm/live/1862.m3u8
-#EXTINF:0,Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco， GR country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="103.9,103.9 fm,acapulco,buenisiima,entertainment,guerrero,popular,tropical,regional mexican" homepage="http://www.audioramaguerrero.mx/buenisima/",Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco, GR
 https://ss1.audiorama.com.mx:6606/
-#EXTINF:0,Expresiun FM 102.9 country="Ecuador" countrycode="EC" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" tvg-logo="https://radioexpresionfm.com/wp-content/uploads/2023/06/logo-grande.jpeg" country="Ecuador" codec="AAC" bitrate="64" stream_type="generic" tags="cumbia,entertainment,latin,music,tropical" homepage="https://radioexpresionfm.com/",Expresiun FM 102.9
 https://usa3.lhdserver.es:8031/stream
-#EXTINF:0,河南旅游广播 country="China" countrycode="CN" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="AAC" bitrate="64" hls="1" tags="travel" homepage="http://www.hndt.com/",河南旅游广播
 https://stream.hndt.com/live/sijiache/playlist.m3u8
-#EXTINF:0,Radio Exitosa country="Chile" countrycode="CL" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="AAC" bitrate="64" tags="musica tropical" homepage="http://radioexitosa.cl/",Radio Exitosa
 https://audio3.tustreaming.cl/7330/stream
-#EXTINF:0,河源旅游广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" hls="1" tags="travel" homepage="https://www.hyrtv.cn/",河源旅游广播
 http://tmpstream.hyrtv.cn/lygb/sd/live.m3u8
-#EXTINF:0,宝鸡交通旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2019/0722/20190722123955.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="traffic,travel" homepage="http://www.baojinews.com/",宝鸡交通旅游广播
 https://lhttp-hw.qtfm.cn/live/15318128/64k.mp3
-#EXTINF:0,RITMOS DE LUJO en Radio Felicidad: Tropical， mambo， sonora y son country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/664fdc66d654e5b9dff60cca" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="bailable,entertainment,spanish,mambo,music,tropical,orquesta,radio felicidad,son" homepage="https://www.iheart.com/live/ritmos-de-lujo-en-felicidad-8057/",RITMOS DE LUJO en Radio Felicidad: Tropical, mambo, sonora y son
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR16_s01AAC.aac
-#EXTINF:0,reliable radio 89.9 country="Saint Lucia" countrycode="LC" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LC" tvg-language="english" country="Saint Lucia" codec="MP3" bitrate="192" stream_type="generic" tags="caribbean rhythm,soca" homepage="https://boomstationslu.com/",reliable radio 89.9
 https://s2.radio.co/s5fb28a34d/listen
-#EXTINF:0,La FM- Barranquilla country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s7116/images/logod.png?t=1754947948000" country="Colombia" codec="AAC" bitrate="93" stream_type="generic" tags="actualidad,barranquilla,culture,talk,local,news,rcn,region caribe,salsa,tropical" homepage="https://www.lafm.com.co/noticias/barranquilla",La FM- Barranquilla
 https://cl-a3-p-e-av11-audio.cdn.mdstrm.com/live-audio-aw/632cbdb5202d6801a31785b0
-#EXTINF:0,CJRW 102.1 "Spud FM" Summerside， PE country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="64" tags="adult contemporary,summerside",CJRW 102.1 "Spud FM" Summerside, PE
 https://mbsradio.leanstream.co/CJRWFM-MP3
-#EXTINF:0,广安交通旅游广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2016/0329/2016032916315790.png" country="China" codec="UNKNOWN" hls="1" tags="traffic,travel" homepage="https://gatv.com.cn/",广安交通旅游广播
 https://live1.gatv.com.cn:90/live/LYJT.m3u8
-#EXTINF:0,Australian Digital Radio Network - Islands Music (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="islands music" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Islands Music (MP3)
 http://abm21.com.au:8000/CONTAINER109
-#EXTINF:0,郑州文体旅游广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2016/0322/20160322180737316.png" country="China" codec="MP3" stream_type="mp3_direct" tags="travel" homepage="http://www.zzradio.cn/",郑州文体旅游广播
 https://lhttp.qtfm.cn/live/1222/64k.mp3
-#EXTINF:0,自贡文化旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="culture,travel" homepage="http://www.zgbctv.com/fccommon/home/index",自贡文化旅游广播
 https://lhttp.qtfm.cn/live/20529/64k.mp3
-#EXTINF:0,黄山旅游广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2012/0817/20120817043121225.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="travel" homepage="http://www.hsnewsnet.com/",黄山旅游广播
 https://lhttp-hw.qtfm.cn/live/1969/64k.mp3
-#EXTINF:0,巴中交通旅游广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2022/0221/20220221032216.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="traffic,travel" homepage="http://www.bzgd.com/",巴中交通旅游广播
 https://lhttp.qtfm.cn/live/20209340/64k.mp3
-#EXTINF:0,安徽旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qtfm.cn/device/7ba7d897a22341dfbe0f6133f14aadbb/1627542848397_Jf_NIqGIB.png!200" country="China" codec="MP3" stream_type="hls" tags="travel" homepage="https://www.ahrtv.cn/",安徽旅游广播
 https://satellitepull.cnr.cn/live/wxahlygb/playlist.m3u8
-#EXTINF:0,黔西南旅游广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2016/0105/20160105162323155.jpg" country="China" codec="MP3" tags="travel" homepage="http://www.qxndt.com/",黔西南旅游广播
 https://lhttp-hw.qtfm.cn/live/5046/64k.mp3
-#EXTINF:0,CANUTAL ESTEREO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/cd/d0/cdd0a71a4224e4bbb98f84d6a4fd85bd.jpg" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,music,salsa,tropical,vallenato" homepage="https://zeno.fm/radio/canutal-estereo-fm/",CANUTAL ESTEREO
 https://stream.zeno.fm/ajgwsujd9eatv
-#EXTINF:0,KLAPPERS countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="vivez la vie a  fond avec ekila tropical",KLAPPERS
 http://mnlvmradio1.pro-fhi.net:1050/stream
-#EXTINF:0,Gocho Radio countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://cast5.prosandoval.com/favicon.ico" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="variado balada pop tropical popular salsa vallenato dj",Gocho Radio
 https://cast5.prosandoval.com/listen/gocho_radio/radio.mp3
-#EXTINF:0,MEGA RADIO 95.3 FM country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="tropical" homepage="https://www.atvbl.rs/radio",MEGA RADIO 95.3 FM
 http://c18.radioboss.fm:8191/autodj
-#EXTINF:0,STERLING B WORLDWIDE RADIO country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean gospel" homepage="https://itswide.com/en/",STERLING B WORLDWIDE RADIO
 http://c20.radioboss.fm:8180/autodj
-#EXTINF:0,La voz del Norte 1040 AM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://lavozdelnorte.com.co/wp-content/uploads/2020/06/logo-Metal-la-voz-claro.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,entertainment,latin,merengue,news,salsa,tropical" homepage="https://lavozdelnorte.com.co/",La voz del Norte 1040 AM
 https://play10.tikast.com:20021/stream
-#EXTINF:0,Radio Wanderlust country="Turkey" countrycode="TR" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="TR" tvg-language="english" country="Turkey" codec="AAC+" bitrate="192" stream_type="generic" tags="journey,travel,traveler,wanderlust" homepage="https://www.radiowanderlust.com/",Radio Wanderlust
 http://radyo.yayin.com.tr:5898/
-#EXTINF:0,Color Estéreo 103.7 FM country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="cumbia,entertainment,latin,variety,salsa,tropical,vallenato" homepage="https://colorestereo.com/",Color Estéreo 103.7 FM
 https://azura5.emisiononline.es/listen/colorestereo/radio.mp3
-#EXTINF:0,CHGB 97.7 "The Beach" Wasaga Beach， ON country="Canada" countrycode="CA" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="AAC" bitrate="64" stream_type="generic" tags="adult contemporary,georgian bay,wasaga beach" homepage="http://www.977thebeach.ca/",CHGB 97.7 "The Beach" Wasaga Beach, ON
 http://bayshore.leanstream.co/CHGBFM
-#EXTINF:0,Latina 104 - La Bonita de Santo Domingo country="Dominican Republic" countrycode="DO" codec="MP3"
+#EXTINF:-1 tvg-country="DO" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="tropical" homepage="http://latina104.com",Latina 104 - La Bonita de Santo Domingo
 http://c13.radioboss.fm:8412/autodj
-#EXTINF:0,Emanuel Jireh country="Argentina" countrycode="AR" language="español argentina" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina" country="Argentina" codec="MP3" bitrate="96" tags="balada en español,baladas,classic rock,folklore,indie rock,pop rock,tropical lattina" homepage="https://emanueljireh.wixsite.com/my-site-1",Emanuel Jireh
 https://stream.zeno.fm/x5stvr70338uv
-#EXTINF:0,Radio fm103 (RD) country="Dominican Republic" countrycode="DO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://www.fm103.com.do/wp-content/themes/fm103/images/favicon.ico" country="Dominican Republic" codec="AAC+" bitrate="32" stream_type="mp3_direct" tags="tropical" homepage="https://www.fm103.com.do/",Radio fm103 (RD)
 https://radio.radiord.net/8008/;stream.mp3
-#EXTINF:0,Andina Stereo 102.3 countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://cast2.prosandoval.com/favicon.ico" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="tropical clasicos popular salsa vallenato colombia",Andina Stereo 102.3
 https://cast2.prosandoval.com/listen/andina_stereo_102.3/radio.mp3

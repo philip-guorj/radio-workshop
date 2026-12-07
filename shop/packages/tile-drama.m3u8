@@ -1,782 +1,782 @@
 #EXTM3U
 # PACK: 戏韵电台包
-#EXTINF:0,BBC Radio 4 (128k) country="United Kingdom" countrycode="GB" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://cdn-radiotime-logos.tunein.com/s25419q.png" country="United Kingdom" codec="UNKNOWN" hls="1" stream_type="hls" tags="comedy,drama,news,talk" homepage="https://www.bbc.co.uk/radio4",BBC Radio 4 (128k)
 http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
-#EXTINF:0,Old Time Radio KSA 720 AM country="Saudi Arabia" countrycode="SA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SA" tvg-language="english" tvg-logo="https://www.wotrradionetwork.com/favicon" country="Saudi Arabia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classic radio drama" homepage="https://www.wotrradionetwork.com/",Old Time Radio KSA 720 AM
 https://ais-sa3.cdnstream1.com/2607_128.mp3
-#EXTINF:0,BANDA 93.3 (MTY) - 93.3 FM - XHQQ-FM - Grupo Radio Centro - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-banda-93-3-fm-mexico.webp" country="Mexico" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="93.3 fm,banda,entertainment,spanish,grupera,grupo radio centro,regional mexican,music,regional,traditional mexican music" homepage="https://www.iheart.com/live/banda-933-6522/",BANDA 93.3 (MTY) - 93.3 FM - XHQQ-FM - Grupo Radio Centro - Monterrey, Nuevo León
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHQQ_FMAAC.aac
-#EXTINF:0,德云社相声合集 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" bitrate="128" stream_type="generic" tags="comedy,crosstalk" homepage="https://zeno.fm/radio/de-yun-she-xiang-sheng-he-ji/",德云社相声合集
 https://stream.zeno.fm/yqawwmweq8mtv
-#EXTINF:0,107.3 La Z (CDMX) - 107.3 FM - XEQR-FM - Grupo Radio Centro - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5ef0ca937ec97a064f3322cd" country="Mexico" codec="AAC+" bitrate="128" tags="107.3 fm,banda,entertainment,spanish,grupera,grupo radio centro,la z,regional mexican,music,regional,salsa,traditional mexican music" homepage="https://www.laz.mx/",107.3 La Z (CDMX) - 107.3 FM - XEQR-FM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac
-#EXTINF:0,AIR Delhi FM Gold country="India" countrycode="IN" language="English, Hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="English, Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/fm-gold-delhi.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls" tags="drama,music,news,songs,talk" homepage="https://prasarbharati.gov.in/",AIR Delhi FM Gold
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio005_Auto.m3u8
-#EXTINF:0,All India Radio News 24X7 country="India" countrycode="IN" language="hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/air-radio-news-24-7.jpg" country="India" codec="AAC+" bitrate="32" hls="1" tags="infotainment,news,radio drama",All India Radio News 24X7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8
-#EXTINF:0,LA COMADRE - 1260 AM - XEL-AM - Grupo ACIR - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/La_Comadre_Logo.jpg" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="1260 am,banda,entertainment,spanish,grupera,la comadre,regional mexican,puros exitos!!!,regional,regional music,regional radio,traditional mexican music" homepage="https://www.iheart.com/live/la-comadre-1260-6535/",LA COMADRE - 1260 AM - XEL-AM - Grupo ACIR - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XELAMAAC.aac
-#EXTINF:0,89.3 La Grupera (Puebla) - 89.3 FM - XHNP-FM - Cinco Radio - Puebla， Puebla country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/rst698zD/lagrupera.jpg" country="Mexico" codec="MP3" tags="89.3 fm,banda,cinco radio,entertainment,spanish,grupera,la grupera,regional mexican,music,puebla city,regional,regional music,regional radio,traditional mexican music" homepage="https://www.lagrupera.mx/",89.3 La Grupera (Puebla) - 89.3 FM - XHNP-FM - Cinco Radio - Puebla, Puebla
 https://stream.zeno.fm/zpd5he3sz7zuv
-#EXTINF:0,Chinese Classical Music (Mp3 stream) country="China" countrycode="CN" language="chinese,english" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese,english" tvg-logo="https://mytunein.com/images/logos/chineseclassicalmusiconlineradio.jpg" country="China" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical,instrumental,traditional" homepage="https://chinesemusicworld.com/",Chinese Classical Music (Mp3 stream)
 https://radio.chinesemusicworld.com/chinesemusic.mp3
-#EXTINF:0,# 100 GREATEST CLASSICAL MUSIC country="Canada" countrycode="CA" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="English" tvg-logo="https://static.wixstatic.com/media/f361b3_f977feb1ff14484cb53e8bf0fbff1801~mv2.jpg" country="Canada" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="baroque,chamber,chamber music,classical,classical baroque,classical piano,community radio,entertainment,news,music,opera,public radio,symphonic,traditional opera" homepage="https://100-greatest-network.torontocast.stream/",# 100 GREATEST CLASSICAL MUSIC
 https://az1.mediacp.eu/listen/100greatestclassicalmusic/radio.mp3
-#EXTINF:0,SciFi Old Time Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://scifi-otr.weebly.com/uploads/1/4/2/0/14202201/3040862_orig.jpg" country="United States" codec="MP3" bitrate="64" stream_type="generic" tags="oldies,radio drama,sci-fi" homepage="http://scifi-otr.weebly.com/",SciFi Old Time Radio
 http://s1.voscast.com:8652/stream
-#EXTINF:0,Conyers Old Time Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="64" stream_type="generic" tags="christmas,d-day,halloween,oldies,radio drama" homepage="http://www.conyersradio.net/",Conyers Old Time Radio
 https://s8.yesstreaming.net:17011/stream
-#EXTINF:0,BBC Radio 3 country="United Kingdom" countrycode="GB" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_three/colour_default.svg" country="United Kingdom" codec="UNKNOWN" hls="1" stream_type="hls" tags="arts,classical,culture,drama,jazz,opera,world" homepage="https://www.bbc.co.uk/sounds/play/live:bbc_radio_three",BBC Radio 3
 http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=320000.norewind.m3u8
-#EXTINF:0,ΕΡΤ Δεύτερο Παραδοσιακά country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="256" stream_type="generic" tags="greek traditional" homepage="https://www.ertecho.gr/radio/deytero-paradosiaka/",ΕΡΤ Δεύτερο Παραδοσιακά
 https://radiostreaming.ert.gr/ert-defteroparadosiaka
-#EXTINF:0,1.FM - Otto's Opera House country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="opera" homepage="https://www.1.fm/stations",1.FM - Otto's Opera House
 http://strm112.1.fm/opera_mobile_mp3
-#EXTINF:0,Arab Mix Drama country="Egypt" countrycode="EG" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="EG" tvg-language="arabic" tvg-logo="https://mixmix.neocities.org/img/drama.png" country="Egypt" codec="MP3" bitrate="128" stream_type="generic" tags="radio drama,radiodrama" homepage="https://mixmix.neocities.org/fm/drama",Arab Mix Drama
 https://stream.zeno.fm/egynebf171zuv.acc
-#EXTINF:0,RADIO MEXICANA Nuestras Noticias 1300 (Ciudad Juárez) - 1300 AM - XEP-AM - Radiorama - Ciudad Juárez， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-mexicana-nuestras-noticias-1300-am-chihuahua-mexico.webp" country="Mexico" codec="MP3" bitrate="128" tags="1300 am,ciudad juarez,el paso,entertainment,spanish,news,regional mexican,music,oldies,noticias en espanol,nuestras noticias,radio mexicana,texas,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=122",RADIO MEXICANA Nuestras Noticias 1300 (Ciudad Juárez) - 1300 AM - XEP-AM - Radiorama - Ciudad Juárez, Chihuahua
 https://stream.zeno.fm/9b3xff05dkhvv
-#EXTINF:0,Llegó El Mariachi (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.iheart.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" tags="ciudad mexico,mariachi,regional mexican,music,spanish,ranchera,traditional mexican music" homepage="https://www.iheart.com/live/mariachi-llego-el-mariachi-8278/",Llegó El Mariachi (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://22963.live.streamtheworld.com:443/ACIR34_S01AAC.aac
-#EXTINF:0,LA MEXICANA 91.3 (Aguascalientes) - 91.3 FM - XHPLA-FM - Radio Universal - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s88037d.png" country="Mexico" codec="AAC+" bitrate="32" tags="91.3 fm,aguascalientes city,entertainment,spanish,la mexicana,regional mexican,music,news,noticias en espanol,noticieros,radio universal,regional,regional music,regional radio,traditional mexican music" homepage="https://www.radiouniversal.mx/la-mexicana.html",LA MEXICANA 91.3 (Aguascalientes) - 91.3 FM - XHPLA-FM - Radio Universal - Aguascalientes, Aguascalientes
 http://tunein.gvstream.net:9040/;
-#EXTINF:0,EL PATRÓN 104.9 (Xalapa) - 104.9 FM - XHBD-FM - Oliva Radio - Xalapa， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-el-patron-104-9-fm-mexico.webp" country="Mexico" codec="MP3" bitrate="96" tags="104.9 fm,banda,el patron,entertainment,spanish,grupera,regional mexican,popular,oliva radio,regional,regional music,regional radio,traditional mexican music,xalapa" homepage="https://www.elpatronfm.mx/",EL PATRÓN 104.9 (Xalapa) - 104.9 FM - XHBD-FM - Oliva Radio - Xalapa, Veracruz
 http://ssc.cnwks.ws:8365/;
-#EXTINF:0,LA KEBUENA 101.3 (Mexicali) - 101.3 FM - XHABCA-FM - Grupo Radio Cañón - Mexicali， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s324385/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="101.3 fm,820 am,banda,calexico,entertainment,spanish,grupera,regional mexican,regional,regional music,regional radio,star group,star radio,traditional mexican music" homepage="https://www.kebuena.com.mx/",LA KEBUENA 101.3 (Mexicali) - 101.3 FM - XHABCA-FM - Grupo Radio Cañón - Mexicali, Baja California
 http://streaming.servicioswebmx.com/8286/stream
-#EXTINF:0,La Ranchera de Monterrey - 1050 AM - XEG-AM - Núcleo Radio Monterrey - Monterrey， NL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s24506g.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="1050,1050 am,grupera,regional mexican,nucleo radio monterrey,ranchera,regional,regional radio,traditional mexican music" homepage="http://www.larancherademonterrey.com.mx/",La Ranchera de Monterrey - 1050 AM - XEG-AM - Núcleo Radio Monterrey - Monterrey, NL
 http://streamingcwsradio20.com:9410/stream
-#EXTINF:0,BBC Radio 4 Extra (128k) country="United Kingdom" countrycode="GB" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://cdn-radiotime-logos.tunein.com/s6839q.png" country="United Kingdom" codec="UNKNOWN" hls="1" stream_type="hls" tags="comedy,drama,entertainment" homepage="https://www.bbc.co.uk/radio4extra",BBC Radio 4 Extra (128k)
 http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8
-#EXTINF:0,LA LUPE 95.3 (Chetumal) - 95.3 FM - XHROO-FM - Multimedios Radio / Grupo SIPSE Radio - Chetumal， Quintana Roo country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s91474/images/logod.png" country="Mexico" codec="AAC" bitrate="128" tags="95.3 fm,belice,chetumal,classics,entertainment,spanish,grupo sipse,grupo sipse radio,la lupe,regional mexican,multimedios,music,quintana roo,regional,regional music,regional radio,traditional mexican music" homepage="https://www.mmradio.com/estaciones/la-lupe-953-fm-chetumal",LA LUPE 95.3 (Chetumal) - 95.3 FM - XHROO-FM - Multimedios Radio / Grupo SIPSE Radio - Chetumal, Quintana Roo
 https://cast4.asurahosting.com/proxy/radiocan/stream
-#EXTINF:0,France Musique Opera country="France" countrycode="FR" language="French" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" tvg-logo="https://www.radiofrance.fr/dist/favicons/logo-120.png" country="France" codec="AAC" bitrate="192" tags="opera,public radio" homepage="https://www.radiofrance.fr/francemusique/radio-opera",France Musique Opera
 https://icecast.radiofrance.fr/francemusiqueopera-hifi.aac
-#EXTINF:0,La Ranchera (Aguascalientes) - 106.1 FM - XHLTZ-FM - Grupo Radiofónico ZER - Aguascalientes， AG country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="64" tags="106.1,106.1 fm,entertainment,spanish,grupera,grupo radiofonico zer,grupo zer,la ranchera,latino america,regional mexican,latin,music,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://grupozer.mx/portada.php?id=103",La Ranchera (Aguascalientes) - 106.1 FM - XHLTZ-FM - Grupo Radiofónico ZER - Aguascalientes, AG
 https://cast.zuperdns.net/8022/stream/
-#EXTINF:0,WBCQ The Planet country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="96" tags="call-in,independent news,radio drama,religion,shortwave,talk" homepage="http://www.wbcq.com/",WBCQ The Planet
 http://splatterbox.us/wbcq1
-#EXTINF:0,Highway 61 Internet Radio - Hobart (MP3 320k) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/VYpbgtF/image-jpg.jpg" country="Australia" codec="MP3" bitrate="320" stream_type="generic" tags="entertainment,news,music,talk shows" homepage="https://www.highway61internetradio.com/",Highway 61 Internet Radio - Hobart (MP3 320k)
 http://usa19.fastcast4u.com:4610/;
-#EXTINF:0,103.9 Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco， Guerrero country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/Kzbp78W8/buenisiima1039.webp" country="Mexico" codec="MP3" bitrate="128" tags="103.9 fm,acapulco,buenisiima,entertainment,spanish,guerrero,regional mexican,music,tropical,regional,regional music,traditional mexican music" homepage="https://www.audiorama.mx/",103.9 Buenisiima (Acapulco) - 103.9 FM - XHPO-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero
 https://ss1.audiorama.com.mx:6606/stream
-#EXTINF:0,97.7 La Mejor (CDMX) - 97.7 FM - XERC-FM - MVS Radio - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s309348/images/logod.png" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="97.7 fm,banda,entertainment,spanish,grupera,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.lamejor.com.mx/",97.7 La Mejor (CDMX) - 97.7 FM - XERC-FM - MVS Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFMAAC.aac
-#EXTINF:0,RADIO RANCHITO 99.7 (Calvillo) - 99.7 FM - XHPLVI-FM - Grupo ULTRA México - Calvillo， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-ranchito-99-7-fm-aguascalientes-mexico.webp" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="99.7 fm,calvillo,entertainment,spanish,grupo ultra,regional mexican,music,radio ranchito,ranchera,regional,regional music,traditional mexican music" homepage="https://radioranchito.com.mx/",RADIO RANCHITO 99.7 (Calvillo) - 99.7 FM - XHPLVI-FM - Grupo ULTRA México - Calvillo, Aguascalientes
 https://streamingcwsradio30.com:7006/stream.mp3
-#EXTINF:0,91.1 Candela (Uruapan) - 91.1 FM - XHFN-FM - Cadena RASA - Uruapan， Michoacán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/L6Kb4wh0/candela911.png" country="Mexico" codec="MP3" bitrate="64" tags="1130 am,91.1 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,news,ranchera,regional,regional music,regional radio,traditional mexican music,tropical,uruapan" homepage="https://cadenarasa.com/michoacan/uruapan/candela",91.1 Candela (Uruapan) - 91.1 FM - XHFN-FM - Cadena RASA - Uruapan, Michoacán
 http://sp3.servidorrprivado.com:3334/stream
-#EXTINF:0,Candela (Mérida) - 95.3 FM - XHMH-FM - Cadena RASA - Mérida， Yucatán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/20-logotipo-candela.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="95.3 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,merida,tropical,regional,regional music,traditional mexican music,yucatan" homepage="https://cadenarasa.com/yucatan/merida/candela",Candela (Mérida) - 95.3 FM - XHMH-FM - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/tbnc01hc4p8uv
-#EXTINF:0,Radio Fórmula - 104.1 FM - XERFR-FM - Grupo Fórmula - Ciudad de México country="Mexico" countrycode="MX" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.radioformula.com.mx/favicon.ico" country="Mexico" codec="AAC" bitrate="130" hls="1" tags="104.1,104.1 fm,acustic,cdmx,ciudad de mexico,ciudad de méxico,ciudad mexico,entretenimiento,estación,fm,hablada,mex,mexico,mexico city,music,musica,mx,música,música y noticias,news talk,radio,radio fórmula,radio fórmula segunda cadena,radio hablada,sports talk,talk,talk & speech,talk radio,talk show" homepage="https://www.radioformula.com.mx/p/en-vivo/1041-fm.html",Radio Fórmula - 104.1 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
 https://mdstrm.com/audio/61e1dfd2658baf082814e25d/live.m3u8
-#EXTINF:0,Irish Pub Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,celtic,irish folk,irish music,irish traditional" homepage="https://www.irishpubradio.com/index.php",Irish Pub Radio
 http://solid24.streamupsolutions.com:8026/stream
-#EXTINF:0,107.7 El Sol (Tijuana) - 107.7 FM - XHRST-FM - MLC Media - Tijuana， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/FHJ64fkG/elsol.png" country="Mexico" codec="MP3" bitrate="96" tags="107.7 fm,classics,el sol,entertainment,spanish,gruperas del recuerdo,regional mexican,mlc media,music,ranchera,regional,regional music,san diego,tijuana,traditional mexican music" homepage="https://elsol1077fm.com/",107.7 El Sol (Tijuana) - 107.7 FM - XHRST-FM - MLC Media - Tijuana, Baja California
 https://vsstreaming.com/8026/stream
-#EXTINF:0,105.7 La Lupe (Veracruz) - 105.7 FM - XHPUGC-FM - Multimedios Radio - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/66f1aad6225e694a7cd56a96" country="Mexico" codec="AAC" bitrate="98" hls="1" stream_type="hls" tags="105.7 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,pop,ranchera,regional,regional music,regional radio,traditional mexican music,veracruz city" homepage="https://www.iheart.com/live/la-lupe-1057-veracruz-9538/",105.7 La Lupe (Veracruz) - 105.7 FM - XHPUGC-FM - Multimedios Radio - Veracruz, Veracruz
 https://mdstrm.com/audio/67378a1158fddafa2d92caf9/live.m3u8
-#EXTINF:0,Mexicanísima (Mérida) - 98.9 FM - XHYW-FM - Grupo Radio Digital - Mérida， Yucatán country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/4xD8BQpG/radiomexicana989.png" country="Mexico" codec="AAC" tags="98.9 fm,entertainment,grupo radio digital,regional mexican,mexicanisima,music,latin,merida,spanish,variety,traditional mexican music,yucatan" homepage="https://www.facebook.com/mexicanisima98.9",Mexicanísima (Mérida) - 98.9 FM - XHYW-FM - Grupo Radio Digital - Mérida, Yucatán
 http://stream-156.zeno.fm/4xwhyk6xr98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0eHdoeWs2eHI5OHV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiMzBtUG9XWlJSRktDM3pIbHNsbXhOQSIsImlhdCI6MTc2ODQ2NTI2NSwiZXhwIjoxNzY4NDY1MzI1fQ.jwVyQ9QeUe9eyPbafKEwzdTgtVv-IpL_Me58Eh-Pibs
-#EXTINF:0,RADIO CHAPULTEPEC: UNA RADIO MEXICANA country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/CL2stsxj/radiochapultepec.png" country="Mexico" codec="AAC+" bitrate="48" tags="560 am,entertainment,spanish,grupo radio digital,regional mexican,radio mexicana,regional,regional music,traditional mexican music,valanci media group" homepage="https://radiochapultepec.mx/",RADIO CHAPULTEPEC: UNA RADIO MEXICANA
 https://cast6.asurahosting.com/proxy/radchap0mx/stream
-#EXTINF:0,TRT3 country="Turkey" countrycode="TR" language="turkish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" tvg-logo="https://cdn-i.pr.trt.com.tr/trtdinle//w360/q70/12467462.jpeg" country="Turkey" codec="AAC" bitrate="140" hls="1" stream_type="hls" tags="classical,culture,independent,jazz,oldies,opera,pop,turkish music" homepage="https://www.trt.net.tr/",TRT3
 http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
-#EXTINF:0,La Ke Buena Mérida - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida， Yucatán country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/3-logotipo-kebuena.png" country="Mexico" codec="MP3" stream_type="generic" tags="90.9 fm,banda,cadena rasa,entertainment,grupera,regional mexican,popular,merida,regional,regional radio,traditional mexican music,yucatan" homepage="https://cadenarasa.com/yucatan/merida/kebuena",La Ke Buena Mérida - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/2pz1hwmc4p8uv
-#EXTINF:0,TKR 1480 (MTY) - 1480 AM - XETKR-AM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-la-tkr-1480-am-mexico.webp" country="Mexico" codec="AAC" bitrate="93" tags="entertainment,spanish,regional mexican,mty,music,norteño,ranchera,regional,regional music,traditional mexican music" homepage="https://www.mmradio.com/estaciones/la-tkr-1480-am-monterrey",TKR 1480 (MTY) - 1480 AM - XETKR-AM - Multimedios Radio - Monterrey, Nuevo León
 https://mdstrm.com/audio/672a61c2bef01359b6913aea/icecast.audio
-#EXTINF:0,AIR Kolhapur country="India" countrycode="IN" language="english,hindi,marathi" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi,marathi" country="India" codec="AAC" bitrate="93" hls="1" stream_type="hls" tags="infotainment,news,radio drama" homepage="https://prasarbharati.gov.in/",AIR Kolhapur
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8
-#EXTINF:0,La Poderosa (Aguascalientes) - 107.7 FM - XHYZ-FM - Radiogrupo - Aguascalientes， AG country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://radiogrupo.com/wp-content/uploads/2020/06/cropped-iso_radiogrupo-1-180x180.png" country="Mexico" codec="MP3" stream_type="generic" tags="107.7,107.7 fm,grupera,la poderosa,regional mexican,radiogrupo,regional,regional music,regional radio,traditional mexican music" homepage="https://radiogrupo.com/lapoderosa107-7/",La Poderosa (Aguascalientes) - 107.7 FM - XHYZ-FM - Radiogrupo - Aguascalientes, AG
 https://secure.radiorama.mx:2001/
-#EXTINF:0,SRo8 Rádio Litera country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+#EXTINF:-1 tvg-country="SK" tvg-language="slovak" country="Slovakia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="culture,drama,literature,public radio,readings,rtvs,citanie" homepage="https://litera.rtvs.sk/",SRo8 Rádio Litera
 http://icecast.stv.livebox.sk/litera_128.mp3
-#EXTINF:0,La Z Atotonilco - 105.5 FM - XHHE-FM - Atotonilco， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/543/la-zeta-1055-fm-atotonilco-el-alto.113bcd01.jpg" country="Mexico" codec="AAC" bitrate="40" stream_type="generic" tags="105.5 fm,atotonilco,banda,entertainment,spanish,grupera,grupo radio centro,la z,regional mexican,music,ranchera,regional,regional music,traditional mexican music" homepage="https://www.facebook.com/LaZetaAtoto/",La Z Atotonilco - 105.5 FM - XHHE-FM - Atotonilco, Jalisco
 https://stream.zeno.fm/0q28d4beczctv
-#EXTINF:0,Panda Show Radio - Online - El Panda Zambrano - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s96692d.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="banda,ciudad mexico,el panda zambrano,grupera,regional mexican,music,panda show,panda zambrano,regional,regional music,regional radio,traditional mexican music" homepage="http://elpandazambrano.com/",Panda Show Radio - Online - El Panda Zambrano - Ciudad de México
 http://65.21.202.84:8062/
-#EXTINF:0,FIESTA MEXICANA 92.3 (GDL) - 92.3 FM - XHBIO-FM  - Grupo Promomedios - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s2996/images/logod.jpg" country="Mexico" codec="AAC+" bitrate="56" stream_type="generic" tags="92.3 fm,entertainment,spanish,fiesta mexicana,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.fiestamexicanafm.com/",FIESTA MEXICANA 92.3 (GDL) - 92.3 FM - XHBIO-FM  - Grupo Promomedios - Guadalajara, Jalisco
 https://stream.promomedios.com:8002/stream
-#EXTINF:0,LA TAPATIA 103.5 (GDL) - 103.5 FM - XHRX-FM - Radiorama de Occidente - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-la-tapatia-103-5-fm-mexico.webp" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="103.5 fm,entertainment,spanish,la tapatia,local,local radio,regional mexican,music,radiorama de occidente,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://latapatia1035.fm/",LA TAPATIA 103.5 (GDL) - 103.5 FM - XHRX-FM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream-143.zeno.fm/urxmpmn1qa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1cnhtcG1uMXFhMHV2IiwiaG9zdCI6InN0cmVhbS0xNDMuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoickhyWEdpamFRbjY3YzZ1a2lpdTVjZyIsImlhdCI6MTc2ODQ0MTcwMiwiZXhwIjoxNzY4NDQxNzYyfQ.LgRjJ22jGLwI-fj5pqgUjxkmdsXh-VfHwyXzgfo_JNs
-#EXTINF:0,LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s178365/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="96.1 fm,banda,grupera,guerrero,regional mexican,regional,regional music,regional radio,star group,star radio,taxco,traditional mexican music,tropical" homepage="https://www.kebuena.com.mx/",LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco, Guerrero
 https://streaming.servicioswebmx.com/8288/stream
-#EXTINF:0,630 La FU (Cosamaloapan) - 630 AM - XEFU-AM - Grupo Radio Sotavento - Cosamaloapan， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s90769/images/logod.jpg" country="Mexico" codec="MP3" bitrate="128" tags="cosamaloapan,grupo radio sotavento,la fu,local,news,local radio,regional mexican,music,spanish,noticias regionales,regional,regional music,regional radio,traditional mexican music" homepage="https://www.furadio.com.mx/",630 La FU (Cosamaloapan) - 630 AM - XEFU-AM - Grupo Radio Sotavento - Cosamaloapan, Veracruz
 https://servidor27.brlogic.com:7008/live
-#EXTINF:0,AudioBook Radio Audio Book Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://audiobookradio.out.airtime.pro/favicon.ico" country="United States" codec="MP3" bitrate="64" tags="audio book,audio books,drama,play,plays,podcast,podcasts,poetry,short stories,short story" homepage="https://audiobookradio.net/listen/",AudioBook Radio Audio Book Radio
 https://audiobookradio.out.airtime.pro/audiobookradio_a
-#EXTINF:0,Radio Folk country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" country="Denmark" codec="MP3" tags="cultural news,culture,danish,denmark,folk,global,heritage,nordic folk,traditional folk,world" homepage="https://radiofolk.dk/",Radio Folk
 http://stream.radiojar.com/fqt2y0ds97zuv
-#EXTINF:0,102.5 La Neta (Xalapa) - 102.5 FM - XHJA-FM - AvanRadio - Xalapa， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/8CBhb8H7/laneta.png" country="Mexico" codec="MP3" bitrate="320" tags="102.5 fm,avanradio,banda,entertainment,spanish,la neta,regional mexican,music,regional,regional music,traditional mexican music,xalapa" homepage="https://laneta1025.com/",102.5 La Neta (Xalapa) - 102.5 FM - XHJA-FM - AvanRadio - Xalapa, Veracruz
 https://cast3.my-control-panel.com/proxy/xeja?mp=/stream
-#EXTINF:0,RRI Pro 2 92.1 FM Tanjungpinang country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e9/RRI_Pro_2_Tanjung_Pinang.png" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="news,local music,local radio,talk,local weather,talk show radio" homepage="https://rri.co.id/tanjungpinang",RRI Pro 2 92.1 FM Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro2.mp3
-#EXTINF:0,105.5 La HZ (La Paz) - 105.5 FM - XHHZ-FM - Promomedios California - La Paz， Baja California country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/X7pJRnjJ/lahz.jpg" country="Mexico" codec="AAC" tags="105.5 fm,baja california sur,banda,entertainment,spanish,grupera,la hz,la paz,local,news,local radio,mariachi,regional mexican,music,norteño,promomedios california,radio hz,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://www.xehz.com/",105.5 La HZ (La Paz) - 105.5 FM - XHHZ-FM - Promomedios California - La Paz, Baja California
 https://stream.zeno.fm/y8uxwx3je0nvv
-#EXTINF:0,La Comadre Pa Que Duela (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.iheart.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="banda,regional mexican,music,music only,norteño,only music,regional,regional music,regional radio,traditional mexican music" homepage="https://www.iheart.com/live/la-comadre-pa-que-duela-8046/",La Comadre Pa Que Duela (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR05_s01AAC.aac
-#EXTINF:0,102.5 Coahuila Hoy Radio (Saltillo) - 102.5 FM - XHSHT-FM - Grupo M Radio - Saltillo， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/1z35HV18/coahuilahoyradio1025.png" country="Mexico" codec="MP3" bitrate="96" tags="102.5 fm,coahuila hoy radio,entertainment,spanish,grupera,grupo m radio,local,news,local radio,regional mexican,music,oldies,variety,noticias regionales,noticieros,regional,regional music,regional radio,saltillo,traditional mexican music" homepage="https://grupomradio.mx/",102.5 Coahuila Hoy Radio (Saltillo) - 102.5 FM - XHSHT-FM - Grupo M Radio - Saltillo, Coahuila
 https://cast1.asurahosting.com/proxy/coahuilasaltillo/stream
-#EXTINF:0,106.3 Coahuila Hoy Radio (Piedras Negras) - 106.3 FM - XHPSP-FM - Grupo M Radio - Piedras Negras， Coahuila country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/DZLk8PRW/coahuilahoyradio1063.png" country="Mexico" codec="MP3" bitrate="64" tags="106.3 fm,coahuila hoy radio,entertainment,spanish,grupera,grupo m radio,local,news,local radio,regional mexican,music,oldies,pop,variety,noticias regionales,noticieros,piedras negras,regional,regional music,regional radio,traditional mexican music" homepage="https://grupomradio.mx/",106.3 Coahuila Hoy Radio (Piedras Negras) - 106.3 FM - XHPSP-FM - Grupo M Radio - Piedras Negras, Coahuila
 https://cast1.asurahosting.com/proxy/coahuilapiedras/stream
-#EXTINF:0,LA KALIENTE 102.9 (Aguascalientes) - 102.9 FM - XHEY-FM - Grupo Radiofónico ZER - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s91721/images/logod.png" country="Mexico" codec="MP3" bitrate="64" tags="102.9 fm,banda,entertainment,spanish,grupera,grupo radiofonico zer,grupo zer,la kaliente,regional mexican,norteño,regional,regional music,regional radio,traditional mexican music" homepage="https://grupozer.mx/portada.php?id=102",LA KALIENTE 102.9 (Aguascalientes) - 102.9 FM - XHEY-FM - Grupo Radiofónico ZER - Aguascalientes, Aguascalientes
 https://cast.zuperdns.net/8024/stream/
-#EXTINF:0,100.5 Radio Activa (Yuriria) - 100.5 FM - XHSCBW-FM - Yuririapundaro 104.7， A.C. - Yuriria， Guanajuato country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/6pSFj4dT/radioactiva.png" country="Mexico" codec="MP3" stream_type="generic" tags="100.5 fm,entertainment,spanish,grupera,local,local music,local radio,regional mexican,music,regional,regional music,social,traditional mexican music,yuriria" homepage="http://radioactiva.mx/",100.5 Radio Activa (Yuriria) - 100.5 FM - XHSCBW-FM - Yuririapundaro 104.7, A.C. - Yuriria, Guanajuato
 https://stream.zeno.fm/76au7xvuvxhvv
-#EXTINF:0,Старое радио - Old Radio 64 country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://www.staroeradio.ru/i/bg7-ap-arrow.jpg" country="Russia" codec="MP3" bitrate="128" tags="radiodrama,retro,russian,soviet" homepage="http://www.staroeradio.ru/",Старое радио - Old Radio 64
 http://195.91.237.50:8000/ices64
-#EXTINF:0,GanGan Radio country="Nigeria" countrycode="NG" language="africa,english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="africa,english" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/100965.v3.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="world,traditional" homepage="https://liveonlineradio.net/gangan-radio",GanGan Radio
 https://stream.zeno.fm/9reuhyz8up8uv
-#EXTINF:0,LA MAGNÍFICA 99.9 (Atlixco) - 99.9 FM - XHEV-FM - Tribuna Comunicación - Atlixco， Puebla country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/Qt5tVDhn/lamagnifica.jpg" country="Mexico" codec="AAC" bitrate="32" tags="99.9 fm,atlixco,banda,entertainment,spanish,grupera,izucar de matamoros,la magnifica,regional mexican,music,news,regional,regional music,traditional mexican music,tribuna comunicacion" homepage="https://lamagnificafm.com/",LA MAGNÍFICA 99.9 (Atlixco) - 99.9 FM - XHEV-FM - Tribuna Comunicación - Atlixco, Puebla
 https://stream-161.zeno.fm/u2vpn3hh5pkvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1MnZwbjNoaDVwa3Z2IiwiaG9zdCI6InN0cmVhbS0xNjEuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiVzBkMEpRTS1RS3FyTTd1aHpBVFdCZyIsImlhdCI6MTc3MzY5OTY5MiwiZXhwIjoxNzczNjk5NzUyfQ.LQLV9xFxrQMwXWzkS7bMXSMLcCSahnBK4fcp79UHGRo
-#EXTINF:0,Raidió Fáilte country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/89/Raidió_Fáilte.png" country="United Kingdom" codec="MP3" bitrate="128" tags="alternative,rock,talk,traditional irish,world" homepage="https://raidiofailte.com/",Raidió Fáilte
 http://icecast.commedia.org.uk:8000/raidiofailte.mp3?_=1
-#EXTINF:0,97.5 Coahuila Hoy Radio (Torreón) - 97.5 FM - XHCSBB-FM - Grupo M Radio - Torreón， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/NjsT2Qxw/coahuilahoyradio975.png" country="Mexico" codec="MP3" bitrate="64" tags="97.5 fm,coahuila hoy radio,durango,entertainment,spanish,grupera,grupo m radio,gomez palacio,local,news,local radio,regional mexican,oldies,variety,regional,regional music,regional radio,social,torreon,traditional mexican music" homepage="https://www.grupomradio.mx/",97.5 Coahuila Hoy Radio (Torreón) - 97.5 FM - XHCSBB-FM - Grupo M Radio - Torreón, Coahuila
 https://cast1.my-control-panel.com/proxy/coahuilahoy/stream
-#EXTINF:0,Audio Noir country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="48" tags="audio drama,oldies" homepage="http://audionoir.com/",Audio Noir
 http://streams.audionoir.com:8000/noir
-#EXTINF:0,LA LUPE 100.9 (Xalapa) - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa6f5ac3d9660566bd74de" country="Mexico" codec="AAC" bitrate="93" tags="100.9 fm,alto lucero,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music,xalapa" homepage="https://www.mmradio.com/",LA LUPE 100.9 (Xalapa) - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa, Veracruz
 https://mdstrm.com/audio/672cf91376b5a6eeae594b58/icecast.audio
-#EXTINF:0,99.9 La Caliente (Cuauhtémoc) - 99.9 FM - XHCTC-FM - Multimedios Radio - Cuauhtémoc， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa65eec3d9660566bd74d8" country="Mexico" codec="AAC" bitrate="93" tags="99.9 fm,banda,banda sinaloense,cuauhtemoc,entertainment,spanish,la caliente,regional mexican,multimedios,music,regional,regional music,regional radio,traditional mexican music" homepage="https://www.mmradio.com/",99.9 La Caliente (Cuauhtémoc) - 99.9 FM - XHCTC-FM - Multimedios Radio - Cuauhtémoc, Chihuahua
 https://mdstrm.com/audio/672cff32326325ee49585c36/icecast.audio
-#EXTINF:0,LA RANCHERA DE MONTERREY 90.1 (MTY) - 90.1 FM - XHCHL-FM - Núcleo Radio Monterrey - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/SKngXx8H/larancherademonterrey.png" country="Mexico" codec="MP3" bitrate="128" tags="90.1 fm,corridos,entertainment,spanish,grupera,la ranchera,la ranchera de monterrey,regional mexican,mty,music,norteño,nucleo radio monterrey,ranchera,regional,regional radio,traditional mexican music" homepage="https://laranchera901fm.com/",LA RANCHERA DE MONTERREY 90.1 (MTY) - 90.1 FM - XHCHL-FM - Núcleo Radio Monterrey - Monterrey, Nuevo León
 https://streamingcwsradio30.com/8236/stream
-#EXTINF:0,BUENISIIMA 88.5 (Cuernavaca) - 88.5 FM - XHCM-FM - Grupo Audiorama Comunicaciones - Cuernavaca， Morelos country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s87735/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="88.5 fm,banda,buenisiima,cuernavaca,entertainment,spanish,grupera,regional mexican,morelos,music,norteño,regional,regional music,traditional mexican music" homepage="https://audiorama.mx/estacion/buenisima-cuernavaca-88-5-fm",BUENISIIMA 88.5 (Cuernavaca) - 88.5 FM - XHCM-FM - Grupo Audiorama Comunicaciones - Cuernavaca, Morelos
 http://s1.audiorama.mx:6628/stream
-#EXTINF:0,Toutes les couleurs du trad country="France" countrycode="FR" codec="AAC"
+#EXTINF:-1 tvg-country="FR" country="France" codec="AAC" bitrate="96" tags="celtic,chansons francaises,european music,folk,medieval,traditional" homepage="http://couleursdutrad.dx.am/",Toutes les couleurs du trad
 https://my2.radiolize.com/radio/8100/radio.mp3
-#EXTINF:0,92.3 Bandolera (Ciudad del Carmen) - 92.3 FM - XHPCDC-FM - Grupo Audiorama Comunicaciones - Ciudad del Carmen， Campeche country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cHgszx4Z/bandolera.webp" country="Mexico" codec="MP3" bitrate="96" tags="92.3 fm,bandolera,campeche,ciudad del carmen,cumbia,entertainment,spanish,regional mexican,music,tropical,variety,news,noticias regionales,nrm comunicaciones,local radio,regional,regional music,traditional mexican music" homepage="https://audiorama.mx/estacion/bandolera-cd-del-carmen-92-3-fm",92.3 Bandolera (Ciudad del Carmen) - 92.3 FM - XHPCDC-FM - Grupo Audiorama Comunicaciones - Ciudad del Carmen, Campeche
 https://cdn1.onstream.audio/proxy/xhpcdc/stream
-#EXTINF:0,BBC Radio 4 Extra country="United Kingdom" countrycode="GB" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_four_extra/colour_default.svg" country="United Kingdom" codec="UNKNOWN" hls="1" stream_type="hls" tags="comedy,drama,entertainment" homepage="https://www.bbc.co.uk/sounds/play/live:bbc_radio_four_extra",BBC Radio 4 Extra
 http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=320000.norewind.m3u8
-#EXTINF:0,LA RANCHERITA 99.1 (Villahermosa) - 99.1 FM - XHVHT-FM - Grupo AS Comunicación - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/FRzyjp8B/larancherita.png" country="Mexico" codec="MP3" bitrate="96" tags="99.1 fm,entertainment,spanish,grupo as,la rancherita,regional mexican,music,oldies,news,ranchera,regional,regional music,tabasco,traditional mexican music,villahermosa" homepage="https://www.grupoasradio.com/estacion?sigla=XHVHT",LA RANCHERITA 99.1 (Villahermosa) - 99.1 FM - XHVHT-FM - Grupo AS Comunicación - Villahermosa, Tabasco
 https://stream-150.zeno.fm/hhorff0ftxguv
-#EXTINF:0,ROKit Radio Science Fiction country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://rokitradio.com/images/channels/scifi.jpg" country="United Kingdom" codec="MP3" bitrate="48" stream_type="generic" tags="action,drama,oldies,radio shows,science fiction,scifi" homepage="https://rokitradio.com/",ROKit Radio Science Fiction
 https://streaming05.liveboxstream.uk/proxy/roksta12/stream
-#EXTINF:0,LA ACERERA 88.1 (Monclova) - 88.1 FM - XHGIK-FM - Grupo Kamar - Monclova， Coahuila country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s242744/images/logod.png" country="Mexico" codec="MP3" bitrate="128" tags="560 am,88.1 fm,entertainment,spanish,grupera,regional mexican,monclova,music,regional,regional music,regional radio,traditional mexican music" homepage="http://laacerera.mx/",LA ACERERA 88.1 (Monclova) - 88.1 FM - XHGIK-FM - Grupo Kamar - Monclova, Coahuila
 https://tv.radiohosting.online:8480/stream
-#EXTINF:0,Classic Radio NSW - 1900s to 1950s country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/sy6S99B/image.jpg" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="advertising,music,radio drama" homepage="http://www.classicradionsw.com.au/",Classic Radio NSW - 1900s to 1950s
 http://stream.zeno.fm/wbb1hramzd0uv
-#EXTINF:0,92.7 Candela (Valladolid) - 92.7 FM - XHUM-FM - Cadena RASA - Valladolid， Yucatán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/5yz7DCX5/candela927.png" country="Mexico" codec="MP3" bitrate="128" tags="92.7 fm,cadena rasa,candela,cumbia,entertainment,spanish,grupera,la nueva candela,regional mexican,music,tropical,ranchera,regional,regional music,regional radio,salsa,traditional mexican music,valladolid,yucatan" homepage="https://cadenarasa.com/yucatan/valladolid/candela",92.7 Candela (Valladolid) - 92.7 FM - XHUM-FM - Cadena RASA - Valladolid, Yucatán
 https://stream.zeno.fm/nv2zf1kc4p8uv
-#EXTINF:0,LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/MTmjdTxL/lakebuena955.png" country="Mexico" codec="MP3" bitrate="192" tags="95.5 fm,banda,grupera,regional mexican,music,potrero del llano,regional,regional music,regional radio,star group,star radio,traditional mexican music,tropical" homepage="https://www.kebuena.com.mx/",LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano, Veracruz
 https://streaming.servicioswebmx.com/8208/stream
-#EXTINF:0,101.7 La Mejor (Oaxaca) - 101.7 FM - XHZB-FM - Organización Radiofónica de Oaxaca (ORO) - Oaxaca， Oaxaca country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/x17jdzYf/lamejor1017.jpg" country="Mexico" codec="MP3" bitrate="64" tags="101.7 fm,banda,entertainment,spanish,grupera,regional mexican,music,news,noticias regionales,oaxaca,organizacion radiofonica de oaxaca,oro,regional,regional music,regional radio,traditional mexican music" homepage="https://lamejor.com.mx/plaza/oaxaca/",101.7 La Mejor (Oaxaca) - 101.7 FM - XHZB-FM - Organización Radiofónica de Oaxaca (ORO) - Oaxaca, Oaxaca
 http://ororadio.serverroom.us:9142/stream
-#EXTINF:0,RRI Pro 1 Tanjungpinang country="Indonesia" countrycode="ID" language="bahasa indonesia" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia" country="Indonesia" codec="AAC+" bitrate="64" tags="local music,news,local weather,music,pop,talk show radio" homepage="https://rri.co.id/tanjungpinang",RRI Pro 1 Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3
-#EXTINF:0,Icebox Radio Theater country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://images.squarespace-cdn.com/content/v1/55779d5be4b0ef0d0f3c6efb/1621446734260-Q9LRA8NULW8EXCLL0OGP/ke17ZwdGBToddI8pDm48kL1JskOfCAWzsz2n9srxq9J7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0mhydAgiKdIfeAoxVgE7c7pKrBF4dUolu_9oetKtpKrom3wq0E29XB4uUNZUDJsvAg/jonatan-pie-EOoa3D1N0xc-unsplash.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="drama,theatre" homepage="https://www.iceboxradio.org/",Icebox Radio Theater
 http://janus.shoutca.st:9245/stream
-#EXTINF:0,LA INVASORA 98.9 (Aguascalientes) - 98.9 FM - XHERO-FM - Radiogrupo - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s141431/images/logod.png" country="Mexico" codec="MP3" stream_type="generic" tags="98.9 fm,aguascalientes city,entertainment,spanish,la invasora,regional mexican,music,radiogrupo,regional,regional music,regional radio,traditional mexican music" homepage="https://radiogrupo.com/lainvasora98-9/",LA INVASORA 98.9 (Aguascalientes) - 98.9 FM - XHERO-FM - Radiogrupo - Aguascalientes, Aguascalientes
 http://201.159.48.105:8080/
-#EXTINF:0,1240 Crystal (Ciudad Juárez) - 1240 AM - XEWG-AM - Grupo Siete - Ciudad Juárez， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/wvSZyjkS/crystal1240.png" country="Mexico" codec="AAC+" bitrate="64" tags="1240 am,ciudad juarez,el paso,entertainment,spanish,grupo siete,regional mexican,music,oldies,radio crystal,ranchera,regional,regional music,texas,traditional mexican music" homepage="https://radiocrystal.mx/",1240 Crystal (Ciudad Juárez) - 1240 AM - XEWG-AM - Grupo Siete - Ciudad Juárez, Chihuahua
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEWGAMAAC.aac
-#EXTINF:0,LA MEJOR FM 100.5 (Veracruz) - 100.5 FM - XHVE-FM - MVS Radio - Boca del Río， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s87635/images/logod.png" country="Mexico" codec="AAC+" bitrate="48" tags="100.5 fm,banda,boca del rio,entertainment,spanish,grupera,regional mexican,music,regional,regional music,traditional mexican music,veracruz city" homepage="https://www.lamejor.com.mx/",LA MEJOR FM 100.5 (Veracruz) - 100.5 FM - XHVE-FM - MVS Radio - Boca del Río, Veracruz
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHVEFMAAC.aac
-#EXTINF:0,99.9 La Lupe (Torreón) - 99.9 FM - XHETOR-FM - Multimedios Radio - Torreón， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa2337b134e125b906cf6c" country="Mexico" codec="AAC" bitrate="93" tags="99.9 fm,classics,durango,entertainment,spanish,gomez palacio,la lupe,matamoros,regional mexican,multimedios,music,tropical,variety,pop,ranchera,regional,regional music,regional radio,torreon,traditional mexican music,variety hits" homepage="https://www.mmradio.com/",99.9 La Lupe (Torreón) - 99.9 FM - XHETOR-FM - Multimedios Radio - Torreón, Coahuila
 https://mdstrm.com/audio/672cf292e81d90ed336e1e86/icecast.audio
-#EXTINF:0,Radio Ranchito (Morelia) - 102.5 FM - XHRPA-FM - Grupo ULTRA - Morelia， MI country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="102.5,102.5 fm,estación,fm,grupo ultra,local music,mex,mexican music,mexico,music,musica,musica latina,musica latinoamericana,musica mexicana,musica regional,musica regional mexicana,musica tradicional mexicana,mx,méxico,música,música del recuerdo,música en español,música popular mexicana,música regional,radio,radio ranchito,ranchera,rancheras,regional,regional mexican,regional mexicana,regional music,regional radio,traditional mexican music" homepage="http://radioranchito.com.mx/",Radio Ranchito (Morelia) - 102.5 FM - XHRPA-FM - Grupo ULTRA - Morelia, MI
 https://streamingcwsradio30.com:7005/stream.mp3
-#EXTINF:0,Candela (San Luis Potosí) - 94.1 FM - XHRASA-FM - Cadena RASA - San Luis Potosí， SL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cadenarasa.com/uploads/estaciones/19-candela-favicon.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="94.1,94.1 fm,cadena rasa,candela,cumbia,cumbias,entertainment,grupera,la nueva candela,regional mexican,music,latin,spanish,regional,regional music,regional radio,san luis potosi,slp,traditional mexican music,tropical" homepage="https://cadenarasa.com/san-luis-potosi/san-luis-potosi/candela?fbclid=IwAR34MNUgZAFwiuQ1nWif9o2HxoEOaNikHujI8GVo5cS6NvKjdxu8-itSdO4",Candela (San Luis Potosí) - 94.1 FM - XHRASA-FM - Cadena RASA - San Luis Potosí, SL
 https://stream-284.surfernetwork.com/q8mt825e0chvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxOG10ODI1ZTBjaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVUeGNaRWhoUkpxVF9HcE5BTGVWOFEiLCJpYXQiOjE3OTA0MjQ3NDYsImV4cCI6MTc5MDQyNDgwNn0.6f5ScRsApbBbsNtmXoTrfGoNVBlpw1_d83kgUs1BfDY
-#EXTINF:0,La Invasora (Perote) - 88.9 FM - XHBE-FM - Molina Comunicaciones - Perote， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s218380/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="88.9 fm,banda,entertainment,grupera,la invasora,regional mexican,molina comunicaciones,latin,music,spanish,perote,regional,regional music,regional radio,traditional mexican music" homepage="https://www.lainvasora889.com/",La Invasora (Perote) - 88.9 FM - XHBE-FM - Molina Comunicaciones - Perote, Veracruz
 https://sp2.servidorrprivado.com/8244/stream;
-#EXTINF:0,FIESTA MEXICANA (Autlán) - 90.9 FM - XHANV-FM - Promosat de México - Autlán， Jalisco country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/108/fiesta-mexicana-909-fm.7a88d4cb.jpg" country="Mexico" codec="MP3" tags="90.9 fm,autlan,banda,entertainment,grupera,regional mexican,regional,regional music,traditional mexican music" homepage="https://www.promosat.com/emisoras-de-radio/fiesta-mexicana-90.9",FIESTA MEXICANA (Autlán) - 90.9 FM - XHANV-FM - Promosat de México - Autlán, Jalisco
 https://stream.zeno.fm/2r1xxtznq68uv
-#EXTINF:0,LA LUPE 88.3 (Tepic) - 88.3 FM - XHPCTN-FM - Multimedios Radio - Tepic， Nayarit country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62aa6dddc3d9660566bd74dc" country="Mexico" codec="AAC" bitrate="93" tags="88.3 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,nayarit,pop,ranchera,regional,regional music,regional radio,tepic,traditional mexican music" homepage="https://www.iheart.com/live/la-lupe-883-tepic-9536/",LA LUPE 88.3 (Tepic) - 88.3 FM - XHPCTN-FM - Multimedios Radio - Tepic, Nayarit
 https://mdstrm.com/audio/672cfce4fdabb2c0423a9937/icecast.audio
-#EXTINF:0,LA COMADRE 98.5 (Culiacán) - 98.5 FM - XHCLI-FM - Grupo ACIR - Culiacán， Sinaloa country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5bce05ab9803f27603c24980" country="Mexico" codec="AAC+" bitrate="48" tags="98.5 fm,banda,culiacan,entertainment,spanish,grupera,la comadre,regional mexican,music,oldies,norteño,puros exitos!!!,regional,regional music,traditional mexican music" homepage="https://lacomadre.mx/",LA COMADRE 98.5 (Culiacán) - 98.5 FM - XHCLI-FM - Grupo ACIR - Culiacán, Sinaloa
 https://14623.live.streamtheworld.com:443/XHCLIFMAAC.aac
-#EXTINF:0,91.1 La Patrona (Guachochi) - 91.1 FM - XHPGUA-FM - Grupo Bustillos Radio - Guachochi， Chihuahua country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/5NgbtCL3/lapatrona911.png" country="Mexico" codec="MP3" bitrate="128" tags="91.1 fm,entertainment,spanish,grupera,guachochi,la patrona,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.lapatronaradio.com.mx/",91.1 La Patrona (Guachochi) - 91.1 FM - XHPGUA-FM - Grupo Bustillos Radio - Guachochi, Chihuahua
 https://streamingcwsradio30.com/8132/stream
-#EXTINF:0,105.1 La Raza (Hermosillo) - 105.1 FM - XHMMO-FM - Grupo Radio SA - Hermosillo， Sonora country="Mexico" countrycode="MX" language="Spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s88334/images/logod.png" country="Mexico" codec="AAC" bitrate="130" hls="1" tags="105.1 fm,entertainment,spanish,grupo radiosa,hermosillo,la raza,regional mexican,music,radio sa,regional,regional music,traditional mexican music" homepage="https://maxplay.com.mx/",105.1 La Raza (Hermosillo) - 105.1 FM - XHMMO-FM - Grupo Radio SA - Hermosillo, Sonora
 https://mdstrm.com/audio/6715e0cc481f5a0e45ede939/live.m3u8
-#EXTINF:0,88.1 Oro FM (Tepezalá) - 88.1 FM - XHSCJS-FM - Voces de Tepezalá， Cultura de mi Pueblo， A.C. - Tepezalá， Aguascalientes country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s335519/images/logod.png" country="Mexico" codec="MP3" tags="88.1 fm,entertainment,spanish,local,news,local music,local radio,regional mexican,music,regional,regional music,regional radio,servicio social,social,tepezala,traditional mexican music" homepage="https://emisoras.com.mx/oro-fm-88-1-tepezala/",88.1 Oro FM (Tepezalá) - 88.1 FM - XHSCJS-FM - Voces de Tepezalá, Cultura de mi Pueblo, A.C. - Tepezalá, Aguascalientes
 https://stream.zeno.fm/fr1m9xwfp4guv
-#EXTINF:0,LA LUPE 104.9 (San Luis Potosí) - 104.9 FM - XHCZ-FM - Multimedios Radio - San Luis Potosí， San Luis Potosí country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s323168/images/logod.png" country="Mexico" codec="AAC" bitrate="93" tags="104.9 fm,classics,entertainment,spanish,la lupe,regional mexican,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://www.mmradio.com/",LA LUPE 104.9 (San Luis Potosí) - 104.9 FM - XHCZ-FM - Multimedios Radio - San Luis Potosí, San Luis Potosí
 https://mdstrm.com/audio/6737a424ecba1df74a06e49e/icecast.audio
-#EXTINF:0,97.7 La Máquina (Xalapa) - 97.7 FM - XHOT-FM - AvanRadio - Xalapa， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s349278/images/logod.jpg" country="Mexico" codec="MP3" bitrate="320" tags="97.7 fm,avanradio,entertainment,spanish,grupera,la maquina,regional mexican,popular,regional,regional music,regional radio,traditional mexican music,xalapa" homepage="https://maquina977.com/",97.7 La Máquina (Xalapa) - 97.7 FM - XHOT-FM - AvanRadio - Xalapa, Veracruz
 https://cast3.my-control-panel.com/proxy/xhot
-#EXTINF:0,Svensk Folkmusik - AkkA radio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="folk,folkmusik,svensk,svensk folkmusik,swedish,traditional" homepage="http://www.svenskfolkmusik.nu/",Svensk Folkmusik - AkkA radio
 http://mediaserv38.live-streams.nl:8107/stream
-#EXTINF:0,La Magnífica (Puebla) - 95.5 FM - XHZT-FM - Tribuna Comunicación - Puebla， Puebla country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC" bitrate="128" tags="1250 am,95.5 fm,banda,entertainment,spanish,grupera,la magnifica,regional mexican,music,news,puebla city,regional,regional music,traditional mexican music,tribuna comunicacion" homepage="https://lamagnificafm.com/",La Magnífica (Puebla) - 95.5 FM - XHZT-FM - Tribuna Comunicación - Puebla, Puebla
 https://stream.zeno.fm/zskjbd7n200tv
-#EXTINF:0,La Mejor Oaxaca - 101.7 FM - XHZB-FM - ORO (Organización Radiofónica de Oaxaca) - Oaxaca， OA country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://lamejor.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="101.7,101.7 fm,banda,entertainment,spanish,grupera,regional mexican,music,oaxaca,organizacion radiofonica de oaxaca,oro,regional,regional music,regional radio,traditional mexican music" homepage="https://lamejor.com.mx/oaxaca",La Mejor Oaxaca - 101.7 FM - XHZB-FM - ORO (Organización Radiofónica de Oaxaca) - Oaxaca, OA
 http://ororadio.serverroom.us:9142/;stream.mp3
-#EXTINF:0,ROKit Radio : Classic Old Time Radio Shows country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://rokitradio.com/images/channels/old_time_gold.jpg" country="United Kingdom" codec="MP3" bitrate="48" stream_type="generic" tags="comedy,drama,oldies,radio shows,sitcom" homepage="https://rokitradio.com/",ROKit Radio : Classic Old Time Radio Shows
 https://streaming04.liveboxstream.uk/proxy/roksta18/stream
-#EXTINF:0,La Mejor Orlando - 96.1 FM / 1340 AM - WWFL - OMR Group - Orlando， Florida country="United States" countrycode="US" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="Spanish" tvg-logo="https://lamejor.com.mx/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="1340 am,96.1 fm,banda,entertainment,spanish,florida,grupera,regional mexican,music,omr group,orlando,regional,regional music,traditional mexican music" homepage="https://lamejor.com.mx/orlando/",La Mejor Orlando - 96.1 FM / 1340 AM - WWFL - OMR Group - Orlando, Florida
 https://cast3.asurahosting.com/proxy/omrgroup/stream
-#EXTINF:0,LA BESTIA GRUPERA 90.3 (León) - 90.3 FM - XHML-FM - Grupo Audiorama Comunicaciones - León， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/0QDZTtHk/labestiagrupera903.png" country="Mexico" codec="MP3" bitrate="96" tags="90.3 fm,banda,entertainment,spanish,grupera,la bestia grupera,leon,regional mexican,music,regional,regional music,regional radio,traditional mexican music" homepage="https://www.audiorama.mx/",LA BESTIA GRUPERA 90.3 (León) - 90.3 FM - XHML-FM - Grupo Audiorama Comunicaciones - León, Guanajuato
 https://cdn1.onstream.audio/proxy/xhml/stream
-#EXTINF:0,LA KEBUENA 94.3 (Apatzingán) - 94.3 FM - XHCJ-FM - Cadena RASA - Apatzingán， Michoacán country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s91096/images/logod.png" country="Mexico" codec="MP3" stream_type="generic" tags="94.3 fm,apatzingan,banda,cadena rasa,entertainment,spanish,grupera,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.kebuena.com.mx/",LA KEBUENA 94.3 (Apatzingán) - 94.3 FM - XHCJ-FM - Cadena RASA - Apatzingán, Michoacán
 https://stream-157.zeno.fm/s1ay1szrzv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzMWF5MXN6cnp2OHV2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiZG9USjdoQk9TLWFMN2VJSFI5LVJ6USIsImlhdCI6MTc3NDE0MjI5MiwiZXhwIjoxNzc0MTQyMzUyfQ.BgANQtbgewrhOvtWsMcJwFEh2QUqxCiCt573wDmgusA
-#EXTINF:0,LA RANCHERITA DEL AIRE 580 (Piedras Negras) - 580 AM - XELRDA-AM - Piedras Negras， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.medios.gt/galeriausuarios/mexico/imagenesmessage/imagem030301150614791.jpg" country="Mexico" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="103.7 fm,580 am,entertainment,spanish,la rancherita del aire,regional mexican,music,piedras negras,ranchera,regional,regional music,traditional mexican music" homepage="https://rancherita.com.mx/",LA RANCHERITA DEL AIRE 580 (Piedras Negras) - 580 AM - XELRDA-AM - Piedras Negras, Coahuila
 https://enlinea-r1.rancherita.com.mx/listen/rancherita_del_aire/radio.mp3
-#EXTINF:0,CCTV-11戏曲伴音 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="opera" homepage="https://www.cctv.com/",CCTV-11戏曲伴音
 https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
-#EXTINF:0,RADIO JEREZ 89.1 (Jerez) - 89.1 FM - XHXM-FM - Grupo Radiofónico ZER - Jerez， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90232/images/logod.png" country="Mexico" codec="MP3" bitrate="48" tags="89.1 fm,entertainment,spanish,grupera,grupo radiofonico zer,grupo zer,jerez,local radio,regional mexican,regional,regional music,regional radio,traditional mexican music,zacatecas" homepage="https://grupozer.mx/",RADIO JEREZ 89.1 (Jerez) - 89.1 FM - XHXM-FM - Grupo Radiofónico ZER - Jerez, Zacatecas
 https://cast.zuperdns.net/8016/stream/
-#EXTINF:0,La Ke Buena Comitán - 92.5 FM - XHFRT-FM - Radio Cañón / NTR Medios de Comunicación - Comitán， Chiapas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="112" stream_type="generic" tags="92.5 fm,banda,chiapas,comitan,entertainment,spanish,grupera,regional mexican,music,regional,regional music,regional radio,star radio,traditional mexican music" homepage="https://www.kebuena.com.mx/",La Ke Buena Comitán - 92.5 FM - XHFRT-FM - Radio Cañón / NTR Medios de Comunicación - Comitán, Chiapas
 https://streaming.servicioswebmx.com/8240/stream
-#EXTINF:0,Radio Lobo (San José Iturbide) - 88.3 FM - XHSJI-FM - Corporación Bajío Comunicaciones - San José Iturbide， GT country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.radiolobobajio.mx/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" stream_type="generic" tags="88.3,88.3 fm,banda,corporacion bajio comunicaciones,grupera,local music,regional mexican,music,latin,spanish,radio lobo,regional,regional music,regional radio,san jose iturbide,traditional mexican music" homepage="https://www.radiolobobajio.mx/",Radio Lobo (San José Iturbide) - 88.3 FM - XHSJI-FM - Corporación Bajío Comunicaciones - San José Iturbide, GT
 https://radios.radiohd.com.mx/8270/;
-#EXTINF:0,LA FIERA (Veracruz) - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s87815/images/logod.png" country="Mexico" codec="MP3" bitrate="48" stream_type="generic" tags="94.1 fm,banda,boca del rio,entertainment,spanish,grupera,grupo pazos,la fiera,regional mexican,tropical,regional,regional radio,traditional mexican music,veracruz city" homepage="https://www.lafiera.mx/",LA FIERA (Veracruz) - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz, Veracruz
 https://sg.centrocibernetico.com/lafiera
-#EXTINF:0,KE (Navojoa) - 104.5 FM - XHKE-FM - Uniradio - Navojoa， Sonora country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/XHKE_ke1045_logo.png" country="Mexico" codec="MP3" bitrate="128" tags="104.5 fm,entertainment,spanish,grupera,regional mexican,music,navojoa,ranchera,regional,regional music,regional radio,traditional mexican music,uniradio" homepage="https://www.uniradio.com/radio/navojoa/ke1045",KE (Navojoa) - 104.5 FM - XHKE-FM - Uniradio - Navojoa, Sonora
 https://streamingcwsradio30.com:7031/stream
-#EXTINF:0,100.1 La Poderosa (Oaxaca) - 100.1 FM - XHOQ-FM - Grupo AS Comunicación - Oaxaca， Oaxaca country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s91306/images/logod.png" country="Mexico" codec="MP3" bitrate="192" stream_type="generic" tags="100.1 fm,entertainment,spanish,grupo as,la poderosa,regional mexican,music,oaxaca,oaxaca city,regional,regional music,traditional mexican music" homepage="https://lapoderosalaquetegusta.com/",100.1 La Poderosa (Oaxaca) - 100.1 FM - XHOQ-FM - Grupo AS Comunicación - Oaxaca, Oaxaca
 https://stream.zeno.fm/yg63h9ekvjhvv
-#EXTINF:0,Hawaiian Rainbow Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://www.hawaiianrainbow.com/wp-content/uploads/2016/12/islandviewthumb.jpg" country="United States" codec="MP3" bitrate="128" tags="hawaiian,island,slack key,traditional,ukulele" homepage="https://www.hawaiianrainbow.com/",Hawaiian Rainbow Radio
 https://fwd.autopo.st/hawaiianrainbow/;stream.mp3
-#EXTINF:0,LA COMADRE 100.3 (Orizaba) - 100.3 FM - XHPP-FM - Valanci Media Group - Orizaba， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s91343/images/logod.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="100.3 fm,cordoba,entertainment,spanish,fortin de las flores,grupera,grupo radio digital,ixhuatlancillo,la comadre,latin,regional mexican,music,orizaba,regional,regional radio,san rafael,traditional mexican music,valanci media group" homepage="https://www.valancimediagroup.com/",LA COMADRE 100.3 (Orizaba) - 100.3 FM - XHPP-FM - Valanci Media Group - Orizaba, Veracruz
 http://hd.digitalradio.mx:6121/lacomadreorizaba
-#EXTINF:0,Radio Saranda country="Albania" countrycode="AL" language="albanian,english,greek" codec="AAC"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,english,greek" tvg-logo="https://radio.saranda.love/wp-content/uploads/2024/12/cropped-radiosaranda-icon-192x192.png" country="Albania" codec="AAC" bitrate="192" stream_type="mp3_direct" tags="electronic,pop,traditional" homepage="https://radio.saranda.love/",Radio Saranda
 https://s64.radiolize.com/radio/8050/radio.mp3
-#EXTINF:0,潮州戏曲广播 country="China" countrycode="CN" language="chaoshan dialect" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chaoshan dialect" tvg-logo="https://mmbiz.qpic.cn/sz_mmbiz_png/qhsR0H1R6v6ASR75pf4icTucDES8xLic9ZaQRIJB7Vc0BebjKOJCzlb3OaicBpnF8oiaqoSWQiarCBmaL5e0dGRtpVQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="opera" homepage="http://www.czbtv.com/",潮州戏曲广播
 http://ls.qingting.fm/live/4595.m3u8
-#EXTINF:0,ARANDAS FM 107.3 (Arandas) - 107.3 FM - XHARDJ-FM - Grupo Radiofónico ZER - Arandas， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s220534/images/logod.png" country="Mexico" codec="MP3" bitrate="40" stream_type="generic" tags="107.3 fm,arandas,entertainment,spanish,grupo radiofonico zer,grupo zer,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://grupozer.mx/portada.php?id=407",ARANDAS FM 107.3 (Arandas) - 107.3 FM - XHARDJ-FM - Grupo Radiofónico ZER - Arandas, Jalisco
 https://live.zuperdns.net/1073/stream
-#EXTINF:0,105.3 La Lupe (MTY) - 105.3 FM - XHLUPE-FM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62a8b41f9b797b57e725f35e" country="Mexico" codec="AAC" bitrate="93" tags="105.3 fm,classics,entertainment,spanish,la lupe,regional mexican,mty,multimedios,music,tropical,variety,norteño,pop,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://www.iheart.com/live/la-lupe-1053-monterrey-9497/",105.3 La Lupe (MTY) - 105.3 FM - XHLUPE-FM - Multimedios Radio - Monterrey, Nuevo León
 https://mmradio-lb.mmlabs.mx/xhlupefm
-#EXTINF:0,LA T GRANDE 990 (MTY) - 990 AM - XET-AM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62a8c99cfe9a2dcd3a8fb928" country="Mexico" codec="AAC" bitrate="93" tags="990 am,entertainment,spanish,gruperas del recuerdo,la t grande,regional mexican,mty,multimedios,music,oldies,norteño,ranchera,regional,regional music,traditional mexican music" homepage="https://www.mmradio.com/estaciones/la-t-grande-xet-990-am-monterrey",LA T GRANDE 990 (MTY) - 990 AM - XET-AM - Multimedios Radio - Monterrey, Nuevo León
 https://mdstrm.com/audio/672a602bce5982a130a01a1d/icecast.audio
-#EXTINF:0,LUPE 93.3 (Zacatecas) - 93.3 FM - XHEXZ-FM - Grupo Radiofónico ZER - Guadalupe， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://grupozer.mx/images/portada/logos/803.png" country="Mexico" codec="MP3" bitrate="48" tags="93.3 fm,banda,entertainment,spanish,grupo radiofonico zer,guadalupe,regional mexican,music,traditional mexican music,zacatecas" homepage="https://grupozer.mx/portada.php?id=803",LUPE 93.3 (Zacatecas) - 93.3 FM - XHEXZ-FM - Grupo Radiofónico ZER - Guadalupe, Zacatecas
 https://cast.zuperdns.net/8010/stream/
-#EXTINF:0,RADIO BOB - Blues [mp3 | 192 kbps] country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="1920s,60s,70s,blues,classics,dance,gospel,jazz,jazz funk,pop jazz,pop rock,rhythm and blues,rock,singer-songwriter,easy listening,soul,traditional" homepage="https://www.radiobob.de/bobs-blues-stream",RADIO BOB - Blues [mp3 | 192 kbps]
 https://streams.radiobob.de/blues/mp3-192/streams.radiobob.de/
-#EXTINF:0,RADIO LOBO 88.1 (Bajío) - 88.1 FM - XHRE-FM - Grupo Radar - Celaya， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/65c43259e0d5b6bdb0583cf8" country="Mexico" codec="AAC+" bitrate="64" stream_type="generic" tags="88.1 fm,920 am,bajio,banda,celaya,corporacion bajio comunicaciones,entertainment,spanish,grupera,grupo radar,local,local music,local radio,regional mexican,music,radio lobo,regional,regional music,regional radio,traditional mexican music" homepage="https://radiolobobajio.mx/",RADIO LOBO 88.1 (Bajío) - 88.1 FM - XHRE-FM - Grupo Radar - Celaya, Guanajuato
 https://radios.radiohd.com.mx:8188/stream
-#EXTINF:0,Klassik Radio - Opera country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25028q.png" country="Germany" codec="MP3" tags="classical,opera" homepage="http://www.klassikradio.de/",Klassik Radio - Opera
 http://stream.klassikradio.de/opera/mp3-128/www.klassikradio.de/
-#EXTINF:0,Radio England - Pumpkin FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="1940s,50s,40s,british comedy,comedy,drama,radio drama,radio plays" homepage="https://pumpkinfm.com/",Radio England - Pumpkin FM
 https://cast2.asurahosting.com/proxy/radioengland/stream
-#EXTINF:0,LA MEJOR FM 100.1 (Acapulco) - 100.1 FM - XHSE-FM - MVS Radio - Acapulco， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s91957/images/logod.png" country="Mexico" codec="AAC+" bitrate="48" tags="100.1 fm,acapulco,banda,entertainment,spanish,grupera,guerrero,regional mexican,music,regional,regional music,regional radio,traditional mexican music" homepage="https://www.lamejor.com.mx/",LA MEJOR FM 100.1 (Acapulco) - 100.1 FM - XHSE-FM - MVS Radio - Acapulco, Guerrero
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHSEAAC.aac
-#EXTINF:0,RADIO COSTA 780 (Autlán) - 780 AM - XELD-AM - Autlán， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/1Rf2fVPZ/radiocosta.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="103.9 fm,780 am,autlan,entertainment,spanish,local,news,local music,local radio,regional mexican,music,radio costa,regional,regional music,traditional mexican music" homepage="https://www.radiocosta.com.mx/",RADIO COSTA 780 (Autlán) - 780 AM - XELD-AM - Autlán, Jalisco
 https://streaming.shoutcast.com/xhld-radio-costa
-#EXTINF:0,Celtic Music Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.celticmusicradio.net/wp-content/uploads/2021/03/cropped-CMR-Logo-New-Ross-New-again-morse-correct.jpg" country="United Kingdom" codec="MP3" stream_type="generic" tags="country,celtic,community,contemporary folk,listener supported,roots,scottish,traditional folk,world" homepage="https://www.celticmusicradio.net/",Celtic Music Radio
 https://uksoutha.streaming.broadcast.radio/celtic
-#EXTINF:0,Traditional Radio 95.0 country="Bahrain" countrycode="BH" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BH" country="Bahrain" codec="UNKNOWN" hls="1" stream_type="hls" tags="bahrain,traditional radio 95.0" homepage="https://www.mia.gov.bh/media-center/traditional-radio-95-0/?lang=en",Traditional Radio 95.0
 https://5c7b683162943.streamlock.net/live/ngrp:radio-95-0_all/chunklist_w1641860732_b981072.m3u8
-#EXTINF:0,Radio Thiossane country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" tags="world,music,traditional" homepage="https://radiothiossane.net/",Radio Thiossane
 https://listen.senemultimedia.net:8112/stream
-#EXTINF:0,Highway 61 Internet Radio - Hobart (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/VYpbgtF/image-jpg.jpg" country="Australia" codec="MP3" bitrate="320" tags="entertainment,news,music,talk shows" homepage="https://www.highway61internetradio.com/",Highway 61 Internet Radio - Hobart (MP3)
 http://stream.zeno.fm/qvikbhhla39uv
-#EXTINF:0,Classical Radio - Verdi country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://cdn.audioaddict.com/classicalradio.com/assets/apple-touch-icon-120x120-7922555f3bb73e6e492c46abda410434ea8ca2dd3349ce116a1511dde6f4f584.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="opera" homepage="https://www.classicalradio.com/",Classical Radio - Verdi
 https://drive.uber.radio/uber/crverdi/icecast.audio
-#EXTINF:0,LA KEBUENA 98.5 (Acapulco) - 98.5 FM - XHMAR-FM - Grupo Radio Cañón - Acapulco， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/nrtJQFYq/lakebuenaacapulco.png" country="Mexico" codec="MP3" bitrate="128" tags="710 am,98.5 fm,acapulco,banda,grupera,guerrero,regional mexican,regional,regional music,regional radio,star group,star radio,traditional mexican music" homepage="https://grupo-rc.mx/",LA KEBUENA 98.5 (Acapulco) - 98.5 FM - XHMAR-FM - Grupo Radio Cañón - Acapulco, Guerrero
 https://streaming.servicioswebmx.com/8252/stream
-#EXTINF:0,Exclusively Johnny Cash country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="country,country folk,country gospel,country pop,cowboy,gospel,rock n roll,rockabilly,traditional country" homepage="https://play.exclusive.radio/",Exclusively Johnny Cash
 https://streaming.exclusive.radio/er/johnnycash/icecast.audio
-#EXTINF:0,Exclusively Barbra Streisand country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,adult standards,am pop,cast recordings,musicals,pop,pop rock,show musical,show tunes,rock,traditional pop,vocal" homepage="https://play.exclusive.radio/",Exclusively Barbra Streisand
 https://streaming.exclusive.radio/er/streisand/icecast.audio
-#EXTINF:0,Gugak FM country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="classical,korean,korean music,traditional,world" homepage="https://www.igbf.kr/gugak_web/main/",Gugak FM
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
-#EXTINF:0,106.9 La Poderosa (Veracruz) - 106.9 FM - XHQT-FM - Grupo AvanRadio Radiorama - Veracruz， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s87831d.png" country="Mexico" codec="MP3" bitrate="96" tags="106.9 fm,banda,entertainment,spanish,grupera,regional mexican,music,tropical,norteño,regional,regional music,traditional mexican music,veracruz city" homepage="https://avanradioveracruz.com/",106.9 La Poderosa (Veracruz) - 106.9 FM - XHQT-FM - Grupo AvanRadio Radiorama - Veracruz, Veracruz
 https://secure.radiorama.mx:2183/
-#EXTINF:0,Insomnia Theater country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://images.squarespace-cdn.com/content/v1/5b20207cf93fd43d362de762/1538069293334-P194H67966QDGJT9OB8R/jean+shepard+1.jpg" country="United States" codec="MP3" bitrate="48" stream_type="icecast" tags="comedy,humorist,humourist,monologues,observation,oldies,raconteur,stories,story,storyteller,storytelling,talk" homepage="https://lf.org/insomnia/",Insomnia Theater
 http://streams.audionoir.com:8000/insomnia
-#EXTINF:0,LA MEXICANA 570 (Oaxaca) - 570 AM - XHEOA-FM - Grupo AS Comunicación - Oaxaca， Oaxaca country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90511/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="570 am,94.9 fm,entertainment,spanish,grupo as,la mexicana,regional mexican,music,oaxaca,oaxaca city,regional,regional music,traditional mexican music" homepage="https://grupoasradio.com/estacion?sigla=XHOA",LA MEXICANA 570 (Oaxaca) - 570 AM - XHEOA-FM - Grupo AS Comunicación - Oaxaca, Oaxaca
 https://stream.zeno.fm/0foxzyrupdutv
-#EXTINF:0,EL VIEJÓN 99.5 (Torreón) - 99.5 FM - XHGZ-FM - GPS Media - Torreón， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-el-viejon-99-5-fm-torreon-mexico.webp" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="99.5 fm,entertainment,spanish,gps media,music,oldies,regional mexican,regional,regional music,traditional mexican music" homepage="https://gpsmedia.com.mx/viejon/",EL VIEJÓN 99.5 (Torreón) - 99.5 FM - XHGZ-FM - GPS Media - Torreón, Coahuila
 http://stream.zeno.fm/lhvgzgkoofstv
-#EXTINF:0,historyradio.org country="Norway" countrycode="NO" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NO" tvg-language="english" tvg-logo="https://historyradio.org/wp-content/uploads/2020/08/cropped-favicon-hist-180x180.png" country="Norway" codec="MP3" stream_type="generic" tags="education,history,literature,oldies,radio drama,talk" homepage="https://historyradio.org/",historyradio.org
 http://stream.radiojar.com/6bmecgg3wd5tv
-#EXTINF:0,La Jefa (Querétaro) - 98.7 FM - XHMQ-FM - Respuesta Radiofónica - Querétaro， QR country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/64/XHMQ_lajefa98.7_logo.jpg" country="Mexico" codec="AAC+" bitrate="64" tags="98.7,98.7 fm,grupera,regional mexican,queretaro,regional,regional music,regional programs,regional radio,respuesta radiofonica,traditional mexican music" homepage="http://www.lajefarr.mx/",La Jefa (Querétaro) - 98.7 FM - XHMQ-FM - Respuesta Radiofónica - Querétaro, QR
 http://stream.radiorama.mx/xhmq.mp3
-#EXTINF:0,WKSU HD4 News & More country="United States" countrycode="US" language="english,hungarian,polish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,hungarian,polish" tvg-logo="https://live.ideastream.org/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="chopin,classical,news,opera,polish" homepage="https://www.ideastream.org/",WKSU HD4 News & More
 https://live.ideastream.org/wksu4.128.mp3
-#EXTINF:0,La Mejor Torreón (Estéreo Gallito) - 97.1 FM - XHPE-FM - Grupo Radio Estéreo Mayran - Torreón， CO country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="97.1,97.1 fm,banda,entertainment,spanish,estereo gallito,grupera,grupo radio estereo mayran,regional mexican,music,regional,regional music,regional radio,torreon,traditional mexican music" homepage="http://www.lamejor.gremradio.com.mx/",La Mejor Torreón (Estéreo Gallito) - 97.1 FM - XHPE-FM - Grupo Radio Estéreo Mayran - Torreón, CO
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHPE_SC
-#EXTINF:0,RADIO LOBO 106.3 (Irapuato) - 106.3 FM - XHITO-FM - Grupo Radar - Irapuato， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/69794e990dfe61e77da2a20f" country="Mexico" codec="AAC+" bitrate="64" tags="106.3 fm,bajio,banda,corporacion bajio comunicaciones,entertainment,spanish,grupera,grupo radar,irapuato,local,local music,local radio,regional mexican,music,radio lobo,regional,regional music,regional radio,traditional mexican music" homepage="https://www.iheart.com/live/radio-lobo-1063-irapauto-11418/",RADIO LOBO 106.3 (Irapuato) - 106.3 FM - XHITO-FM - Grupo Radar - Irapuato, Guanajuato
 https://radios.radiohd.com.mx/8140/stream
-#EXTINF:0,BOOM FM 101.5 (Comitán) - 101.5 FM - XHPCOM-FM - Boom FM - Comitán， Chiapas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-boom-fm-101-5-fm-comitan-mexico.webp" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="101.5 fm,boom fm,chiapas,comitan,entertainment,spanish,regional mexican,music,variety,regional,regional music,traditional mexican music" homepage="https://boomfm.com.mx/comitan-chiapas-101-5-fm/",BOOM FM 101.5 (Comitán) - 101.5 FM - XHPCOM-FM - Boom FM - Comitán, Chiapas
 https://stream.freepi.io:8200/stream
-#EXTINF:0,Νησιώτικα 24/7 country="Greece" countrycode="GR" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://www.nisiotika.gr/nitsiotikagr.png" country="Greece" codec="AAC" stream_type="generic" tags="greek traditional" homepage="https://www.nisiotika.gr/",Νησιώτικα 24/7
 https://n0f.radiojar.com/f4uubny2uexb?1709758100=&rj-tok=AAABjhWQEEQAcVrb65vN3wqd0A&rj-ttl=5
-#EXTINF:0,760 Radio Gallito (GDL) - 760 AM - XEZZ-AM - Radiópolis - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/tg8hxrjL/radiogallito.jpg" country="Mexico" codec="AAC+" bitrate="56" tags="760 am,entertainment,spanish,local,local music,local radio,regional mexican,music,ranchera,regional,regional music,traditional mexican music" homepage="https://radiogallito.com.mx/",760 Radio Gallito (GDL) - 760 AM - XEZZ-AM - Radiópolis - Guadalajara, Jalisco
 https://playerservices.streamtheworld.com/api/livestream-redirect/GALLITO_GDLAAC.aac
-#EXTINF:0,LA PATRONA 94.5 (Santiago) - 94.5 FM - XHSI-FM - Alica Medios - Santiago Ixcuintla， Nayarit country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s331224/images/logod.png" country="Mexico" codec="MP3" bitrate="64" tags="94.5 fm,alica medios,entertainment,spanish,grupera,la patrona,regional mexican,music,popular,nayarit,regional,regional music,regional radio,santiago ixcuintla,traditional mexican music" homepage="https://lapatrona.fm/santiago/",LA PATRONA 94.5 (Santiago) - 94.5 FM - XHSI-FM - Alica Medios - Santiago Ixcuintla, Nayarit
 https://tv.radiohosting.online:8140/stream
-#EXTINF:0,FIESTA MEXICANA 94.5 (Delicias) - 94.5 FM - XHCDS-FM - Promosat Chihuahua - Delicias， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s91968d.png" country="Mexico" codec="MP3" bitrate="128" tags="94.5 fm,delicias,entertainment,spanish,fiesta mexicana,regional mexican,music,news,promosat,promosat chihuahua,ranchera,regional,regional music,traditional mexican music" homepage="https://fiestamexicana945.mx/",FIESTA MEXICANA 94.5 (Delicias) - 94.5 FM - XHCDS-FM - Promosat Chihuahua - Delicias, Chihuahua
 https://strcdn.klm99.com/8132/stream
-#EXTINF:0,Radio Orthodox Chants country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://www.orthodox-chants.ru/2.png" country="Russia" codec="MP3" bitrate="128" stream_type="icecast" tags="chants,choral,christian,orthodox,russian,traditional" homepage="http://www.orthodox-chants.ru/",Radio Orthodox Chants
 http://orthodox-chants.ru:8000/128kb
-#EXTINF:0,Volksmusikwelle country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.volksmusikwelle.de/favicon.ico" country="Germany" codec="MP3" bitrate="128" tags="traditional,volksmusik" homepage="https://www.volksmusikwelle.de/",Volksmusikwelle
 http://stream.laut.fm/volksmusikwelle
-#EXTINF:0,CAXCÁN FM 95.1 (Jalpa) - 95.1 FM - XHJRS-FM - Grupo Radiofónico ZER - Jalpa， Zacatecas country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s220532/images/logod.png" country="Mexico" codec="AAC+" bitrate="80" tags="95.1 fm,caxcan fm,entertainment,spanish,grupo radiofonico zer,grupo zer,jalpa,regional mexican,music,oldies,regional,regional music,regional radio,traditional mexican music,zacatecas" homepage="https://grupozer.mx/portada.php?id=808",CAXCÁN FM 95.1 (Jalpa) - 95.1 FM - XHJRS-FM - Grupo Radiofónico ZER - Jalpa, Zacatecas
 https://cast.zuperdns.net/8008/stream/;stream.mp3?nochache=0.3141970676706438
-#EXTINF:0,Classic Old Time Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="comedy,drama,mystery,oldies,scifi,suspense" homepage="http://classicoldtimeradio.blogspot.com/",Classic Old Time Radio
 https://stream.zeno.fm/b6v6nu8uhnruv
-#EXTINF:0,Tango Berlin country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://assets.laut.fm/0b99c828b64a9160d9a51463ffc09e1a?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="milonga,tango,traditional" homepage="https://tango-radio-berlin.de/",Tango Berlin
 https://tango.stream.laut.fm/tango?pl=m3u&t302=2026-01-14_23-52-14&uuid=c524b053-f88b-4e37-a732-f6248baa637f
-#EXTINF:0,Ràdio País country="France" countrycode="FR" language="bearnese,gascon,occitan" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="bearnese,gascon,occitan" tvg-logo="https://www.radiopais.fr/favicon.ico" country="France" codec="MP3" bitrate="128" tags="bearn,folk,gascony,music,news,occitania,regional,talk,traditional" homepage="https://www.radiopais.fr/",Ràdio País
 https://stunnel2.cyber-streaming.com:9272/stream
-#EXTINF:0,TITÁN 106.3 (Villahermosa) - 106.3 FM - XHRVI-FM - PUBLILUM (PubliLu Medios) - Villahermosa， Tabasco country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://cdn-profiles.tunein.com/s337003/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="icecast" tags="106.3 fm,banda,entertainment,spanish,grupera,regional mexican,music,norteño,regional,regional music,traditional mexican music" homepage="https://www.titanfm.com.mx/",TITÁN 106.3 (Villahermosa) - 106.3 FM - XHRVI-FM - PUBLILUM (PubliLu Medios) - Villahermosa, Tabasco
 http://master.shoutcast.com:8000/titan-fm-106-3
-#EXTINF:0,La Mejor Mexicali - 103.3 FM - XHVG-FM - MVS Radio - Mexicali， BC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f985e238c6781b794265f84" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="103.3,103.3 fm,banda,entertainment,spanish,grupera,mexicali,regional mexican,music,regional,regional music,regional radio,traditional mexican music" homepage="https://lamejor.com.mx/mexicali/",La Mejor Mexicali - 103.3 FM - XHVG-FM - MVS Radio - Mexicali, BC
 http://playerservices.streamtheworld.com/api/livestream-redirect/XHVGFM_SC
-#EXTINF:0,Старое радио - Old Radio country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="128" stream_type="icecast" tags="radiodrama,retro,spoken" homepage="http://www.staroeradio.ru/program",Старое радио - Old Radio
 http://195.91.237.50:8000/ices128
-#EXTINF:0,MAGIA DIGITAL 88.9 (Mazatlán) - 88.9 FM - XHFIL-FM - MegaRadio - Mazatlán， Sinaloa country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s143350/images/logod.jpg" country="Mexico" codec="MP3" tags="88.9 fm,grupera,magia digital,mazatlan,megaradio,regional mexican,music,spanish,variety,regional,regional music,traditional mexican music" homepage="https://megaradio.mx/",MAGIA DIGITAL 88.9 (Mazatlán) - 88.9 FM - XHFIL-FM - MegaRadio - Mazatlán, Sinaloa
 https://stream.zeno.fm/bqerr3t91rhvv
-#EXTINF:0,LA MORRITA 95.3 (El Fuerte) - 95.3 FM - XHPFRT-FM - Luz Network - El Fuerte， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/fbNrF6cF/lamorrita953.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="95.3 fm,banda,el fuerte,entertainment,spanish,la morrita,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.luznoticias.mx/",LA MORRITA 95.3 (El Fuerte) - 95.3 FM - XHPFRT-FM - Luz Network - El Fuerte, Sinaloa
 https://audiostreaming.luz.network/stream/5/
-#EXTINF:0,La Poderosa (Ciudad Juárez) - 107.5 FM - XHNZ-FM - Radiorama - Ciudad Juárez， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="107.5 fm,banda,ciudad juarez,el paso,entertainment,spanish,grupera,la poderosa,regional mexican,norteño,regional,regional radio,texas,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=120",La Poderosa (Ciudad Juárez) - 107.5 FM - XHNZ-FM - Radiorama - Ciudad Juárez, Chihuahua
 https://stream.zeno.fm/96vgk4yv538uv
-#EXTINF:0,WQXR New York Public Radio "Operavore" Stream country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="classical,new york public radio,opera" homepage="http://www.wqxr.org/#!/blogs/operavore/",WQXR New York Public Radio "Operavore" Stream
 http://opera-stream.wqxr.org/operavore-tunein
-#EXTINF:0,LA COMADRE 105.5 (Puebla) - 105.5 FM - XHHIT-FM - Grupo ACIR - Puebla， Puebla country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f777a29e3907725cbd10a62" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="105.5 fm,banda,entertainment,spanish,grupera,la comadre,regional mexican,music,oldies,norteño,puebla city,puros exitos!!!,regional,regional music,traditional mexican music" homepage="https://lacomadre.mx/",LA COMADRE 105.5 (Puebla) - 105.5 FM - XHHIT-FM - Grupo ACIR - Puebla, Puebla
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEHITAAC.aac
-#EXTINF:0,La Mejor Cuernavaca - 97.3 FM - XHVZ-FM - MVS Radio - Cuernavaca， MO country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f985ab48c6781b794265f7e" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="97.3,97.3 fm,banda,cuernavaca,grupera,regional mexican,morelos,regional,regional radio,traditional mexican music" homepage="https://www.lamejor.com.mx/cuernavaca/",La Mejor Cuernavaca - 97.3 FM - XHVZ-FM - MVS Radio - Cuernavaca, MO
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHVZ_SC
-#EXTINF:0,DrGnu - Classic Rock country="Germany" countrycode="DE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english" country="Germany" codec="MP3" tags="ac/dc,aerosmith,alice cooper,blues,bruce springsteen,classics,rock,cream,creedence clearwater revival,deep purple,dire straits,drgnu,eagles,foreigner,glam rock,heavy rock,hendrix,iron maiden,journey,kiss,led zeppelin,livestream,lynyrd skynyrd,metal,pop-rock,punk,queen,retro,rhythm,rolling stones,sex pistols,slow rock,the who,traditional rock and roll,van halen,whitesnake,zz top" homepage="https://www.radiobob.de/",DrGnu - Classic Rock
 http://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer
-#EXTINF:0,R.SA LIVE Dresden country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="MP3" tags="50s,60s,70s,80s,90s,2000s,2010s,21st century,alternative,aor / slow rock / soft rock,art rock,classic/dance/pop-rock,folk,glam rock,rock,heavy rock,metal,new age,new wave,oldies,pop,pop-rock,prog / symphonic rock,punk,seasonal/holiday,singer/songwriter,traditional rock and roll" homepage="https://www.rsa-sachsen.de/",R.SA LIVE Dresden
 http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=69687037%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1768452151
-#EXTINF:0,RADIO BOB - Blues [aac | 64 kbps] country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="AAC" tags="1920s,60s,70s,blues,classics,dance,gospel,jazz,jazz funk,pop jazz,pop rock,rhythm and blues,rock,singer-songwriter,easy listening,soul,traditional" homepage="https://www.radiobob.de/bobs-blues-stream",RADIO BOB - Blues [aac | 64 kbps]
 https://streams.radiobob.de/blues/aac-64/streams.radiobob.de/
-#EXTINF:0,BUENISIIMA (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.ibb.co/S3dyyV5/Buenisiima-CDMX.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="1530 am,buenisiima,entertainment,spanish,regional mexican,music,tropical,regional,regional music,traditional mexican music" homepage="https://i.ibb.co/S3dyyV5/Buenisiima-CDMX.png",BUENISIIMA (CDMX) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México
 https://ss1.audiorama.com.mx:6678/stream
-#EXTINF:0,LA MEJOR FM 99.9 (Puerto Vallarta) - 99.9 FM - XHCJX-FM - MVS Radio - Puerto Vallarta， Jalisco country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s91973/images/logod.png" country="Mexico" codec="AAC+" bitrate="48" tags="99.9 fm,bahia de banderas,banda,entertainment,spanish,grupera,regional mexican,music,nayarit,puerto vallarta,regional,regional music,traditional mexican music" homepage="https://lamejor.com.mx/",LA MEJOR FM 99.9 (Puerto Vallarta) - 99.9 FM - XHCJX-FM - MVS Radio - Puerto Vallarta, Jalisco
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCJXAAC.aac
-#EXTINF:0,泊头市广播电视台广播节目 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1667288468586_M8ugnFjLw.png" country="China" codec="MP3" tags="94.4,crosstalk,entertainment,news,literature" homepage="https://www.botou114.com/news-catid-1.html",泊头市广播电视台广播节目
 https://lhttp.qtfm.cn/live/20500164/64k.mp3
-#EXTINF:0,MANIATICARADIO country="Ecuador" countrycode="EC" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="english,spanish" tvg-logo="https://maniaticaradio.com/logo.png" country="Ecuador" codec="AAC" bitrate="192" tags="electronic,house,music,podcast,techno,traditional,trance" homepage="https://maniaticaradio.com/",MANIATICARADIO
 https://a7.asurahosting.com/listen/maniaticaradio/radio.mp3
-#EXTINF:0,LA COMADRE 98.5 (Mérida) - 98.5 FM - XHMT-FM - Grupo SIPSE Radio - Mérida， Yucatán country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6449a081208140d9b995fce4" country="Mexico" codec="AAC" bitrate="128" stream_type="generic" tags="98.5 fm,entretenimie,spanish,grupera,grupo sipse,grupo sipse radio,la comadre,regional mexican,music,merida,regional,regional music,traditional mexican music,yucatan" homepage="https://sipseplay.com/la-comadre-merida-98-5/",LA COMADRE 98.5 (Mérida) - 98.5 FM - XHMT-FM - Grupo SIPSE Radio - Mérida, Yucatán
 https://cast4.my-control-panel.com/proxy/televiso/comadremid
-#EXTINF:0,Hostal Azul Radio country="Cuba" countrycode="CU" language="english,francés,italian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CU" tvg-language="english,francés,italian,spanish" country="Cuba" codec="MP3" bitrate="128" stream_type="generic" tags="jazz,pop,suave,traditional" homepage="https://hostalazulradio.blogspot.com/",Hostal Azul Radio
 https://stream.zeno.fm/b4m2tic2ibbtv
-#EXTINF:0,RTR | 32k AAC+ country="Switzerland" countrycode="CH" language="romansh" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="romansh" tvg-logo="https://download-media.srf.ch/world/image/audio/2020/07/45780e322f604be8973867ee03cf88e6.png" country="Switzerland" codec="AAC" bitrate="96" stream_type="generic" tags="alpine traditional music,commercial free,culture,graubunden regional folk music,mixed programming,romansh-language pop,swiss folk music" homepage="https://www.rtr.ch/audio",RTR | 32k AAC+
 https://stream.srg-ssr.ch/m/rr/aacp_32
-#EXTINF:0,La Ke Buena Culiacán - 91.9 FM - XHBL-FM - Radio TV México - Culiacán， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="91.9 fm,banda,culiacan,entertainment,spanish,grupera,regional mexican,music,radio tv mexico,regional,regional music,traditional mexican music" homepage="https://www.facebook.com/kebuena91.9/",La Ke Buena Culiacán - 91.9 FM - XHBL-FM - Radio TV México - Culiacán, Sinaloa
 http://stream-160.zeno.fm/0a9m8eb29nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwYTltOGViMjluaHZ2IiwiaG9zdCI6InN0cmVhbS0xNjAuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiVmluZ0U3aEZRRnVjTjF2MVpiM2hoZyIsImlhdCI6MTc2ODQ0MTMzNywiZXhwIjoxNzY4NDQxMzk3fQ.PL2ZJIFNV8NouVEwbLgpdm_yiyQ5aL1sOzSpNXlA0TE
-#EXTINF:0,上海戏剧曲艺广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://www.smg.cn/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="literature,opera,traditional opera" homepage="https://www.smg.cn/review/channel/channel_26/index.html",上海戏剧曲艺广播
 https://ls.qingting.fm/live/269/64k.m3u8
-#EXTINF:0,Radio Lobo MX (Hermosillo) - Online - www.radiolobo.mx - Hermosillo， Sonora country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="192" stream_type="generic" tags="grupera,hermosillo,internet station,internet-radio,regional mexican,radio lobo mx,regional,regional music,regional radio,traditional mexican music" homepage="https://www.radiolobo.mx/",Radio Lobo MX (Hermosillo) - Online - www.radiolobo.mx - Hermosillo, Sonora
 https://sp2.servidorrprivado.com/9302/stream
-#EXTINF:0,classic nl mind radio country="Netherlands" countrycode="NL" language="flammish" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="flammish" tvg-logo="https://www.classic.nl/images/logo-footer.png" country="Netherlands" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="oldies,classical,opera,opera mind" homepage="https://www.classic.nl/",classic nl mind radio
 https://stream.classic.nl/classicnl-mindradio.mp3
-#EXTINF:0,AdagioRadio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="clasica,opera,symphony" homepage="http://www.adagioradio.com/",AdagioRadio
 https://stream.tunerplay.com/radio/8010/adagioradio.mp3
-#EXTINF:0,安徽戏曲广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="folk,music,opera" homepage="http://www.ahrtv.cn/",安徽戏曲广播
 https://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
-#EXTINF:0,Classical Catholic Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://classicalliberalarts.com/wp-content/uploads/classical-catholic-radio.png" country="United States" codec="MP3" bitrate="128" tags="catholic,choral,classical,liturgical,religion,sacred,traditional christian" homepage="https://classicalliberalarts.com/category/classical-catholic-radio/",Classical Catholic Radio
 https://streaming.live365.com/a64105
-#EXTINF:0,IAradio Opéra country="France" countrycode="FR" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" country="France" codec="MP3" bitrate="128" tags="opera" homepage="https://iaradio.eu/",IAradio Opéra
 https://iaradioopera.ice.infomaniak.ch/iaradioopera-128.mp3
-#EXTINF:0,Eri-TV country="Eritrea" countrycode="ER" language="tigrinya" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ER" tvg-language="tigrinya" country="Eritrea" codec="UNKNOWN" bitrate="2500" hls="1" stream_type="hls" tags="drama,news" homepage="https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",Eri-TV
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
-#EXTINF:0,WRCW presents Dragnet country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="radio drama" homepage="https://live365.com/station/WRCW-Presents---DRAGNET---a48993",WRCW presents Dragnet
 http://das-edge12-live365-dal02.cdnstream.com/a48993
-#EXTINF:0,LA MEJOR FM 93.7 (Aguascalientes) - 93.7 FM - XHAGT-FM - Radio Universal - Aguascalienteas， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s87620/images/logod.jpg" country="Mexico" codec="AAC+" bitrate="64" tags="93.7 fm,aguascalientes city,banda,entertainment,spanish,grupera,regional mexican,music,radio universal,regional,regional music,traditional mexican music" homepage="https://www.radiouniversal.mx/la-mejor.html",LA MEJOR FM 93.7 (Aguascalientes) - 93.7 FM - XHAGT-FM - Radio Universal - Aguascalienteas, Aguascalientes
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHAGTAAC.aac
-#EXTINF:0,La Raza (Los Reyes) - 92.5 FM - XHGQ-FM - Los Reyes， MI country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="80" stream_type="generic" tags="92.5,92.5 fm,banda,grupera,grupo tremor radio,la raza,los reyes,regional mexican,regional,regional radio,traditional mexican music" homepage="https://www.facebook.com/La-Raza-925-FM-Los-Reyes-Michoac%C3%A1n-456634701159253/",La Raza (Los Reyes) - 92.5 FM - XHGQ-FM - Los Reyes, MI
 http://radiohosting.online:8574/stream
-#EXTINF:0,LA PODEROSA 100.7 (Tonalá) - 100.7 FM - XHCCAJ-FM - Grupo Radio Comunicación - Tonalá， Chiapas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/3xpqfz1D/lapoderosa1007.webp" country="Mexico" codec="MP3" bitrate="80" tags="100.7 fm,chiapas,entertainment,spanish,grupo radio comunicacion,la poderosa,regional mexican,music,regional,regional music,tonala,traditional mexican music" homepage="https://gruporadiocomunicacion.com/",LA PODEROSA 100.7 (Tonalá) - 100.7 FM - XHCCAJ-FM - Grupo Radio Comunicación - Tonalá, Chiapas
 https://stream.freepi.io:8100/stream
-#EXTINF:0,Ràdio Cap a cap country="France" countrycode="FR" language="gascon,occitan" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="gascon,occitan" country="France" codec="MP3" tags="traditional" homepage="https://www.radiocapacap.fr/",Ràdio Cap a cap
 https://listen.radioking.com/radio/361189/stream/410758
-#EXTINF:0,Classical California KDFC AAC country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="96" tags="classical,opera" homepage="https://www.kdfc.com/",Classical California KDFC AAC
 https://14923.live.streamtheworld.com/KDFCFMAAC96_SC
-#EXTINF:0,听·越剧 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1680485022212_lNhTeE2C0.jpeg" country="China" codec="MP3" tags="opera,traditional opera" homepage="http://www.ajmide.com/home/contact.html",听·越剧
 https://lhttp.qtfm.cn/live/20500178/64k.mp3
-#EXTINF:0,无锡新闻综合广播AM1161 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2014/0909/20140909051527129.jpg" country="China" codec="MP3" tags="am1161,health,news,old age,opera,public radio" homepage="http://btv.thmz.com/",无锡新闻综合广播AM1161
 https://lhttp.qtfm.cn/live/2776/64k.mp3
-#EXTINF:0,Klassik Radio - Pure Verdi country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.klassikradio.de/img/ms-mediumtile.png" country="Germany" codec="MP3" tags="classical,opera" homepage="http://www.klassikradio.de/",Klassik Radio - Pure Verdi
 http://stream.klassikradio.de/verdi/mp3-128/
-#EXTINF:0,Radio Caprice - European/Western Folk country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/favicon.ico" country="Russia" codec="AAC+" bitrate="320" tags="europe,european music,folk,radio caprice; radcap,traditional" homepage="http://radcap.ru/europeanfolk.html",Radio Caprice - European/Western Folk
 http://213.141.131.10:8000/europeanfolk
-#EXTINF:0,Morias country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://www.radiomorias.gr/image/favicon.ico" country="Greece" codec="MP3" bitrate="192" tags="folk,greek,traditional" homepage="http://www.radiomorias.gr/",Morias
 http://live.e-streaming.eu:8120/;
-#EXTINF:0,Strouga country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://radiostrouga.eu/wp-content/uploads/2021/07/STROUGA-Fb-post.jpg" country="Greece" codec="MP3" bitrate="192" tags="folk,greek traditional" homepage="https://radiostrouga.eu/",Strouga
 https://neos.win:48350/stream
-#EXTINF:0,Θάλασσα και Παράδοση country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/c05ceeba-43d8-4e84-b609-9f43447ca4f2.jpg" country="Greece" codec="MP3" bitrate="320" tags="greek traditional" homepage="https://website.com.gr/thalassakaiparadosi/",Θάλασσα και Παράδοση
 http://i.streams.ovh:9391/stream
-#EXTINF:0,Radio Caprice - Opera country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/favicon.ico" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="classical,opera,radio caprice; radcap,traditional opera" homepage="http://radcap.ru/opera.html",Radio Caprice - Opera
 http://79.120.39.202:8000/opera
-#EXTINF:0,Merakia country="Greece" countrycode="GR" language="greek" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://zeno.fm/favicon.ico" country="Greece" codec="AAC" bitrate="128" tags="folk,greek traditional" homepage="https://zeno.fm/radio/Merakia/",Merakia
 https://stream-57.zeno.fm/r4k1wdsshkhvv?zs=1oZXErYwSLei_qvBzZxyag&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:0,Marios Blackman country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://resources.live24.gr/resources/images/stations/6998638f-3c87-47a9-80b8-daefa3c43d84.png" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="folk,traditional" homepage="https://www.mariosblackman.gr/",Marios Blackman
 https://cloud.123hosting.gr:2200/radio/black9326?mp=/stream
-#EXTINF:0,Πιερία 104.2 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/d822e18f-8cb0-405c-9591-ef78af20ce8e.png" country="Greece" codec="MP3" bitrate="320" stream_type="generic" tags="greek folk music,greek traditional" homepage="https://radiopieria.com/",Πιερία 104.2
 https://rpieria.radioca.st/;
-#EXTINF:0,Радио Орфей - Хоры из опер 256kbps country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://orpheusradio.ru/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="256" tags="choir,choral,classical,culture,opera" homepage="https://orpheusradio.ru/",Радио Орфей - Хоры из опер 256kbps
 https://channels.fonotron.ru:8000/Chan_62_256.mp3
-#EXTINF:0,Acropol 1242 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="256" tags="greek traditional" homepage="https://www.radioacropol.net/",Acropol 1242
 https://webinternetradio.eu:59373/
-#EXTINF:0,La Mejor Puerto Vallarta - 99.9 FM - XHCJX-FM - MVS Radio - Puerto Vallarta， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f988467cde5eff19e6eabb0" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="99.9,99.9 fm,banda,entertainment,spanish,grupera,regional mexican,music,puerto vallarta,regional,regional music,regional radio,traditional mexican music" homepage="http://lamejor.com.mx/puertovallarta",La Mejor Puerto Vallarta - 99.9 FM - XHCJX-FM - MVS Radio - Puerto Vallarta, JC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCJX_SC
-#EXTINF:0,LA CAMPERA 92.9 (Jiménez) - 92.9 FM - XHJZ-FM - VMedia Comunicaciones - Jiménez， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/321/la-campera-929.aef70a35.jpg" country="Mexico" codec="MP3" bitrate="128" tags="banda,entertainment,spanish,jimenez,la campera,regional mexican,music,traditional mexican music" homepage="https://www.vmediacomunicaciones.com/",LA CAMPERA 92.9 (Jiménez) - 92.9 FM - XHJZ-FM - VMedia Comunicaciones - Jiménez, Chihuahua
 https://stream.zeno.fm/4nmspyoqrjdvv
-#EXTINF:0,Exclusively Dolly Parton country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="country folk,country pop,honky tonk,traditional country,urban cowboy" homepage="https://play.exclusive.radio/",Exclusively Dolly Parton
 https://streaming.exclusive.radio/er/dollyparton/icecast.audio
-#EXTINF:0,Exclusively Nat King Cole country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="30s-60s,early r&b,jazz,rnb,traditional pop,vocal,vocal pop" homepage="https://play.exclusive.radio/",Exclusively Nat King Cole
 https://streaming.exclusive.radio/er/natkingcole/icecast.audio
-#EXTINF:0,La Ke Buena Puebla - 89.7 FM - XHEPA-FM - Puebla， Puebla country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://kebuena1010.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="89.7 fm,banda,entertainment,spanish,grupera,regional mexican,music,puebla city,regional,regional music,traditional mexican music" homepage="https://kebuena1010.com.mx/",La Ke Buena Puebla - 89.7 FM - XHEPA-FM - Puebla, Puebla
 http://kebuena1010.com.mx:8001/live
-#EXTINF:0,Exclusively Queen - HITS country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" tags="opera rock,pop" homepage="https://you.radio/",Exclusively Queen - HITS
 https://streaming.exclusive.radio/er-app/queenhits/icecast.audio
-#EXTINF:0,LA PERRONA 92.5 (Irapuato) - 92.5 FM - XHSAG-FM - Grupo El Salmantino - Irapuato， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/964/la-perrona.fa0fb94c.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="92.5 fm,entertainment,spanish,irapuato,la perrona,local radio,regional mexican,music,regional,regional music,regional radio,salamanca,traditional mexican music" homepage="https://www.salmantino.mx/radio/",LA PERRONA 92.5 (Irapuato) - 92.5 FM - XHSAG-FM - Grupo El Salmantino - Irapuato, Guanajuato
 https://streaming.shoutcast.com/laperrona
-#EXTINF:0,Melody 96.7 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://melodylimnosnews.gr/wp-content/uploads/2019/03/cropped-favicon-180x180.png" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="folk,greek,pop,traditional" homepage="https://melodylimnosnews.gr/",Melody 96.7
 https://eu4.fastcast4u.com/proxy/jlwmwogj?mp=/1
-#EXTINF:0,LA KAÑONA 94.3 (Escuinapa) - 94.3 FM - XHQE-FM - Megamedios Sur - Escuinapa， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/k55qz6FY/lakanona.jpg" country="Mexico" codec="AAC+" bitrate="64" tags="94.3 fm,banda,cumbias,entertainment,escuinapa,spanish,grupera,la kanona,megamedios sur,regional mexican,music,popular,regional,regional music,regional radio,traditional mexican music" homepage="https://xn--lakaona-7za.com/",LA KAÑONA 94.3 (Escuinapa) - 94.3 FM - XHQE-FM - Megamedios Sur - Escuinapa, Sinaloa
 https://radios.blumhost.es/8120/;
-#EXTINF:0,Radio Art - Traditional country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn.radioart.com/images/channels/164_traditional-600x400.jpg" country="Greece" codec="MP3" bitrate="96" tags="celtic,classical,dance,traditional" homepage="https://www.radioart.com/",Radio Art - Traditional
 https://air.radioart.online/fTraditional.mp3
-#EXTINF:0,La Q (Villahermosa) - 90.1 FM - XHSAT-FM - Grupo Radio Cañón - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.ibb.co/j6xm6NS/La-Q-Villahermosa.png" country="Mexico" codec="MP3" bitrate="128" tags="90.1 fm,entertainment,spanish,grupera,la q,regional mexican,music,oldies,regional,regional music,regional radio,tabasco,traditional mexican music,villahermosa" homepage="https://laq940.com.mx/",La Q (Villahermosa) - 90.1 FM - XHSAT-FM - Grupo Radio Cañón - Villahermosa, Tabasco
 https://streaming.servicioswebmx.com/8296/stream
-#EXTINF:0,OperaRadio-MRG.Fm country="Italy" countrycode="IT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english" tvg-logo="http://www.mrg.fm/favicon.ico" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="opera" homepage="http://www.mrg.fm/operaradio.html",OperaRadio-MRG.Fm
 http://listen.mrg.fm:8110/;
-#EXTINF:0,Ακρίτες country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="greek,pontos,traditional" homepage="http://www.akritestoupontou.gr/",Ακρίτες
 http://akritespontou.live24.gr/akritespontou
-#EXTINF:0,La Ke Buena Mérida - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida， YU country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="aac_direct" tags="90.9,90.9 fm,banda,grupera,merida,regional mexican,popular,regional,regional radio,traditional mexican music,yucatan" homepage="https://www.cadenarasa.com/kebuena",La Ke Buena Mérida - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida, YU
 https://stream.zeno.fm/2pz1hwmc4p8uv.aac
-#EXTINF:0,LA MÁS PICUDA 104.7 (Parral) - 104.7 FM - XHEHB-FM - Radiorama Parral - Hidalgo del Parral， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/de/53/de5362728a4c73f5b6fbaf2c807971e5.png" country="Mexico" codec="MP3" bitrate="64" tags="94.9 fm,entertainment,spanish,hidalgo del parral,la mas picuda,regional mexican,music,parral,radiorama parral,regional,regional music,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=114",LA MÁS PICUDA 104.7 (Parral) - 104.7 FM - XHEHB-FM - Radiorama Parral - Hidalgo del Parral, Chihuahua
 https://stream-156.zeno.fm/p45k5uz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwNDVrNXV6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiZmh5QmlqUmVRX2FYQUVpb0Z0dEI1QSIsImlhdCI6MTc2ODQ0MjM4MywiZXhwIjoxNzY4NDQyNDQzfQ.-L0fU4Jz7xB-0QtNXvMOQpj_IiEVaGrwB5sEinNLwYU
-#EXTINF:0,Alltime Oldies - Theater Channel country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="drama,theatre" homepage="https://alltimeoldies.com/streams/",Alltime Oldies - Theater Channel
 https://kea.cdnstream.com/1295_128
-#EXTINF:0,Cosmos 99.5 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" tags="greek,traditional" homepage="https://www.cosmos995.gr/",Cosmos 99.5
 http://solid2.streamupsolutions.com:24896/stream
-#EXTINF:0,La Ke Buena Puerto Vallarta - 95.9 FM - XHCJU-FM - GlobalMedia - Puerto Vallarta， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.globalmedia.mx/assets/favicon/apple-touch-icon-50627671093a9a6a58f7c7bd48806e059ac4b9f9be478b837d62d46fdba7f405.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="95.9,95.9 fm,banda,globalmedia,grupera,regional mexican,regional,regional radio,san luis potosi,slp,traditional mexican music" homepage="https://www.globalmedia.mx/stations/KeBuenaVallarta",La Ke Buena Puerto Vallarta - 95.9 FM - XHCJU-FM - GlobalMedia - Puerto Vallarta, JC
 https://kebuenavalla.b-cdn.net/stream
-#EXTINF:0,Adictiva Radio (Tijuana) - 98.9 FM - XHMORE-FM - Esquina 32 - Tijuana， Baja California country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" country="Mexico" codec="MP3" bitrate="128" tags="98.9 fm,adictiva radio,banda,entertainment,spanish,esquina 32,regional mexican,music,regional,regional music,san diego,tijuana,traditional mexican music" homepage="https://i.ibb.co/mzRdDCT/Adictiva-Radio-Tijuana.png",Adictiva Radio (Tijuana) - 98.9 FM - XHMORE-FM - Esquina 32 - Tijuana, Baja California
 https://cast6.asurahosting.com/proxy/luisf/adictivafmtijuana
-#EXTINF:0,欢乐调频107.1 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="crosstalk,entertainment,literature" homepage="http://m.hdbs.cn/",欢乐调频107.1
 https://ls.qingting.fm/live/15318317/64k.m3u8
-#EXTINF:0,AIR Alwar country="India" countrycode="IN" language="english,hindi" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" tvg-logo="https://prasarbharati.gov.in/wp-content/uploads/2020/04/cropped-pblogo-180x180.png" country="India" codec="MP3" bitrate="126" hls="1" stream_type="hls" tags="drama,infotainment,music,news" homepage="https://prasarbharati.gov.in/",AIR Alwar
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8
-#EXTINF:0,WNYC Operavore country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://media.wnyc.org/i/300/300/c/80/1/wnyc_square_logo.png" country="United States" codec="AAC+" bitrate="48" tags="operavore" homepage="https://www.wnyc.org/",WNYC Operavore
 http://opera-stream.wqxr.org/operavore.aac
-#EXTINF:0,Clasic Radio_Opera -București country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://www.clasicradio.ro/logo/opera.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical,opera" homepage="https://www.clasicradio.ro/",Clasic Radio_Opera -București
 https://live.radioclasic.com/listen/radio_clasic_opera/live.mp3
-#EXTINF:0,Radio Waton Muni country="Indonesia" countrycode="ID" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTbOkd5egtMKT9wpYtf1424k76bZ1GYU6e9xVYdR_Owpl8CMfCxXO-Cr3JQirPsKywQQlprU4CKI3sp4Rhm92PvrtgpxmbfRUnlbGsI6XT6dVfvwQFdarVRnoo_2M_Jxb6WjI_ZnnyRAGtdznpkmy3IdX3mOHS8QXmeelQEuVTgLobknNiIHbLxhTy1tSf/w320-h180-rw/radio-streaming-waton-muni.webp" country="Indonesia" codec="MP3" bitrate="40" tags="culture,folk,indonesian,music,traditional" homepage="https://radiostream.novawap.com/",Radio Waton Muni
 https://stream.zeno.fm/z2y9glm5bi7uv
-#EXTINF:0,Serra country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" tags="greek,pontos,traditional" homepage="http://www.serraradio.com/",Serra
 https://cast2.radiohost.ovh/serraradio?mp=/stream
-#EXTINF:0,La Comadre (Orizaba) - 100.3 FM - XHPP-FM - Grupo Radio Digital - Orizaba， VE country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="100.3,100.3 fm,grupera,grupo radio digital,la comadre,latin,latino america,regional mexican,music,spanish,orizaba,radios latinoamericanas,regional,regional radio,traditional mexican music" homepage="http://www.lacomadreorizaba.com/",La Comadre (Orizaba) - 100.3 FM - XHPP-FM - Grupo Radio Digital - Orizaba, VE
 http://hd.digitalradio.mx:6121/;
-#EXTINF:0,Radio Art - Classical Crossover country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="classical,opera" homepage="https://www.radioart.com/",Radio Art - Classical Crossover
 https://live.radioart.com/fClassical_crossover.mp3
-#EXTINF:0,La Mejor Tampico - 100.1 FM - XHJT-FM - MVS Radio - Tampico， TM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.lamejor.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="128" tags="100.1,100.1 fm,banda,grupera,regional mexican,regional,regional radio,tampico,traditional mexican music" homepage="https://www.lamejor.com.mx/tampico/",La Mejor Tampico - 100.1 FM - XHJT-FM - MVS Radio - Tampico, TM
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHJT_SC
-#EXTINF:0,La Ke Buena Campeche - 102.7 FM - XHAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche， CM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/La_Ke_Buena_102.7.jpg" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="102.7,102.7 fm,banda,campeche,grupera,regional mexican,ncs,nucleo comunicacion del sureste,regional,regional radio,traditional mexican music" homepage="http://www.ncscampeche.com/kebuena-campeche.html",La Ke Buena Campeche - 102.7 FM - XHAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, CM
 https://sp2.servidorrprivado.com:10887/
-#EXTINF:0,CFMZ 96.3 "The New Classical FM" country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://classicalfm.ca/favicon.ico" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="baroque,classical,easy listening,opera,orchestral,romantic" homepage="https://classicalfm.ca/",CFMZ 96.3 "The New Classical FM"
 https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2
-#EXTINF:0,La Líder Stereo ZER (Zacatecas) - 96.5 FM - XHZER-FM - Grupo Radiofónico ZER - Zacatecas， ZA country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="96.5,96.5 fm,grupo radiofonico zer,la lider,la lider stereo zer,regional mexican,regional,regional music,regional radio,traditional mexican music,zacatecas" homepage="https://grupozer.mx/portada.php?id=800",La Líder Stereo ZER (Zacatecas) - 96.5 FM - XHZER-FM - Grupo Radiofónico ZER - Zacatecas, ZA
 https://cast.zuperdns.net/8006/stream
-#EXTINF:0,苏州戏曲广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="opera" homepage="http://www.csztv.cn/",苏州戏曲广播
 https://ls.qingting.fm/live/20211622/64k.m3u8
-#EXTINF:0,La Mejor Guadalajara - 95.5 FM - XHRO-FM - MVS Radio - Guadalajara， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f9895d4debd729d19d20457" country="Mexico" codec="MP3" bitrate="128" tags="95.5,95.5 fm,banda,grupera,regional mexican,regional,regional radio,traditional mexican music" homepage="https://www.lamejor.com.mx/guadalajara/",La Mejor Guadalajara - 95.5 FM - XHRO-FM - MVS Radio - Guadalajara, JC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHRO_SC
-#EXTINF:0,101.ru opéra country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" country="Russia" codec="AAC+" bitrate="64" tags="opera" homepage="https://101.ru/radio/channel/96",101.ru opéra
 https://srv01.gpmradio.ru/stream/pro/aac/64/96
-#EXTINF:0,LA TREMENDA 560 (Santiago Papasquiaro) - 560 AM - XESRD-AM - Grupo Garza Limón - Santiago Papasquiaro， Durango country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s91471g.png" country="Mexico" codec="MP3" bitrate="185" tags="560 am,89.3 fm,durango,entertainment,spanish,la tremenda,regional mexican,music,news,regional,regional music,santiago papasquiaro,traditional mexican music" homepage="https://santiago.latremenda.com.mx/",LA TREMENDA 560 (Santiago Papasquiaro) - 560 AM - XESRD-AM - Grupo Garza Limón - Santiago Papasquiaro, Durango
 https://radio.latremenda.com.mx/Santiago
-#EXTINF:0,La Lupe (Reynosa) - 89.1 FM - XHCAO-FM - Radio United - Reynosa， Tamaulipas country="Mexico" countrycode="MX" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://i.ibb.co/smTH8h9/La-Lupe-Reynosa.png" country="Mexico" codec="AAC+" bitrate="64" hls="1" tags="89.1 fm,entertainment,spanish,la lupe,mcallen,regional mexican,music,oldies,variety,radio united,regional,regional music,reynosa,texas,traditional mexican music" homepage="https://www.lalupe891.com/",La Lupe (Reynosa) - 89.1 FM - XHCAO-FM - Radio United - Reynosa, Tamaulipas
 https://live.amperwave.net/manifest/rcomm-xhcaofmaac-hlsc4.m3u8
-#EXTINF:0,La Mejor Ciudad Acuña - 100.7 FM - XHHAC-FM - RCG Media - Ciudad Acuña， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://lamejor.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="128" tags="100.7 fm,banda,ciudad acuna,del rio,entertainment,spanish,grupera,regional mexican,music,rcg,regional,regional music,texas,traditional mexican music" homepage="https://lamejor.com.mx/acuna/",La Mejor Ciudad Acuña - 100.7 FM - XHHAC-FM - RCG Media - Ciudad Acuña, Coahuila
 https://radio.rcg.com.mx:7008/
-#EXTINF:0,BOOM FM 91.5 (Cintalapa) - 91.5 FM - XHCCAG-FM - Cadena Boom FM - Cintalapa， Chiapas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://boomfm.com.mx/wp-content/uploads/2024/11/cintalapa-chiapas.webp" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="91.5 fm,boom fm,chiapas,cintalapa,entertainment,spanish,regional mexican,music,variety,regional,regional music,traditional mexican music" homepage="https://boomfm.com.mx/",BOOM FM 91.5 (Cintalapa) - 91.5 FM - XHCCAG-FM - Cadena Boom FM - Cintalapa, Chiapas
 https://stream.freepi.io:8202/stream
-#EXTINF:0,La Ke Buena Hidalgo - 106.7 FM - XHQH-FM - Ixmiquilpan， Hidalgo country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="48" stream_type="generic" tags="106.7 fm,banda,entertainment,spanish,grupera,hidalgo,ixmiquilpan,regional mexican,music,regional,regional music,regional radio,traditional mexican music" homepage="http://kebuenahidalgo.com.mx/",La Ke Buena Hidalgo - 106.7 FM - XHQH-FM - Ixmiquilpan, Hidalgo
 http://cdn.instream.audio:9221/stream
-#EXTINF:0,Stereo 100， Quetzaltenango country="Guatemala" countrycode="GT" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="AAC" bitrate="64" stream_type="generic" tags="latin,news,traditional music" homepage="https://stereo100.com.gt/",Stereo 100, Quetzaltenango
 https://sh1.radioonlinehd.com:8056/stream?type=.mp3
-#EXTINF:0,上海戏剧曲艺广播 AM1197 FM97.2 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/sso/48/1641437758835_67As1roa7.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="culture,opera" homepage="https://www.smg.cn/review/index.html",上海戏剧曲艺广播 AM1197 FM97.2
 https://lhttp-hw.qtfm.cn/live/269/64k.mp3
-#EXTINF:0,LA BESTIA GRUPERA 95.3 (Acapulco) - 95.3 FM - XHEVP-FM - Grupo Audiorama Comunicaciones - Acapulco， Guerrero country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s90519d.png" country="Mexico" codec="AAC+" bitrate="24" tags="95.3 fm,acapulco,entertainment,spanish,grupera,guerrero,la bestia grupera,regional mexican,music,regional,regional radio,traditional mexican music" homepage="https://www.audiorama.mx/",LA BESTIA GRUPERA 95.3 (Acapulco) - 95.3 FM - XHEVP-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero
 https://sg.centrocibernetico.com/audiorama-xhevp
-#EXTINF:0,La Fiera Veracruz - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz， VE country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="48" tags="94.1,94.1 fm,boca del rio,grupera,grupo pazos,la fiera,regional mexican,regional,regional radio,traditional mexican music" homepage="https://www.lafiera.mx/",La Fiera Veracruz - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz, VE
 https://fiera.centrocibernetico.com/
-#EXTINF:0,La Que Manda (Caborca) - 89.9 FM - XHIB-FM - Radiovisa - Caborca， Sonora country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.radiovisa.tv/logo_caborca.png" country="Mexico" codec="MP3" bitrate="256" stream_type="icecast" tags="89.9 fm,banda,caborca,entertainment,spanish,grupera,la que manda,regional mexican,music,radiovisa,regional,regional music,regional radio,traditional mexican music" homepage="https://www.radiovisa.tv/",La Que Manda (Caborca) - 89.9 FM - XHIB-FM - Radiovisa - Caborca, Sonora
 http://s1.vvtelecom.net:8000/rvisac
-#EXTINF:0,Studio Ρέθυμνο 980 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/f1702cbe-938c-42b5-91e8-28ec40d53c43.png" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="folk,greek,traditional" homepage="https://studio980.gr/",Studio Ρέθυμνο 980
 http://sc2.streamwithq.com:8120/;
-#EXTINF:0,Exclusively Tony Bennett country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="cast recordings,pop,show tunes,traditional pop,vocal,jazz,vocal pop" homepage="https://play.exclusive.radio/",Exclusively Tony Bennett
 https://streaming.exclusive.radio/er/tonybennett/icecast.audio
-#EXTINF:0,Ήπειρος 94.5 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/c689f912-ad9e-4513-9d2a-db9418d70018.png" country="Greece" codec="MP3" bitrate="320" stream_type="generic" tags="greek,traditional" homepage="https://www.facebook.com/radioepirus945/",Ήπειρος 94.5
 https://rdst.win:59450/stream
-#EXTINF:0,Μεγαλόνησος 89.8 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="320" stream_type="generic" tags="greek,traditional" homepage="https://www.radiomegalonisos.gr/",Μεγαλόνησος 89.8
 http://s3.onweb.gr:8540/stream
-#EXTINF:0,Exclusively Andrea Bocelli country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="italian opera singers" homepage="https://exclusive.radio/",Exclusively Andrea Bocelli
 https://streaming.exclusive.radio/er/andreabocelli/icecast.audio
-#EXTINF:0,Exclusively Garth Brooks country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="contemporary country,country,country pop,new traditionalist,pop" homepage="https://play.exclusive.radio/",Exclusively Garth Brooks
 https://streaming.exclusive.radio/er/garthbrooks/icecast.audio
-#EXTINF:0,Cyberspazio Radio country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="192" stream_type="generic" tags="baroque,chamber,classical,opera,vercelli" homepage="http://www.cyberspazio.tv/",Cyberspazio Radio
 http://37.156.244.223:8000/stream
-#EXTINF:0,Antena 2 Ópera country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-opera.png" country="Portugal" codec="AAC" bitrate="165" hls="1" stream_type="hls" tags="antena 2,classics,opera,rdp,rtp" homepage="https://www.rtp.pt/play/direto/antena2opera",Antena 2 Ópera
 https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
-#EXTINF:0,LA COMADRE 101.7 (Cuautla) - 101.7 FM - XHCUT-FM - Grupo Diario de Morelos - Cuautla， Morelos country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s87737/images/logod.jpg" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="101.7 fm,cuautla,entertainment,spanish,grupera,grupo diario de morelos,regional mexican,morelos,regional,regional music,traditional mexican music" homepage="https://www.lacomadre1017.com/",LA COMADRE 101.7 (Cuautla) - 101.7 FM - XHCUT-FM - Grupo Diario de Morelos - Cuautla, Morelos
 https://cdn4.onstream.audio/proxy/lacomadre/stream
-#EXTINF:0,La Tremenda (Durango) - 96.5 FM - XHDNG-FM - Grupo Garza Limón - Durango， DG country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://durango.latremenda.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="160" stream_type="generic" tags="96.5,96.5 fm,durango,grupera,grupo garza limon,la tremenda,regional mexican,popular,popular music,regional,regional music,regional radio,traditional mexican music" homepage="https://durango.latremenda.com.mx/",La Tremenda (Durango) - 96.5 FM - XHDNG-FM - Grupo Garza Limón - Durango, DG
 https://radio.latremenda.com.mx/Durango
-#EXTINF:0,88.9 La Invasora (Perote) - 88.9 FM - XHBE-FM - Molina Comunicaciones - Perote， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s218380/images/logod.png" country="Mexico" codec="MP3" bitrate="128" tags="88.9 fm,banda,entertainment,spanish,grupera,la invasora,regional mexican,molina comunicaciones,music,perote,regional,regional music,regional radio,traditional mexican music" homepage="https://www.lainvasora889.com/",88.9 La Invasora (Perote) - 88.9 FM - XHBE-FM - Molina Comunicaciones - Perote, Veracruz
 https://sp2.servidorrprivado.com/8244/stream
-#EXTINF:0,RRI Pro 1 98.3 FM Tanjungpinang country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/de/RRI_Pro_1_Tanjung_Pinang.png" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="local government,news,local music,local radio,talk,talk show radio" homepage="https://rri.co.id/tanjungpinang",RRI Pro 1 98.3 FM Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3
-#EXTINF:0,Φάρος 91.8 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://radiofaros918.gr/favicon.ico" country="Greece" codec="MP3" bitrate="128" tags="greek,traditional" homepage="https://radiofaros918.gr/",Φάρος 91.8
 http://s3.onweb.gr:8012/;
-#EXTINF:0,FIESTA MEXICANA 92.9 (Salvatierra) - 92.9 FM - XHFAC-FM - Radiorama Bajío - Salvatierra， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/56/98/569848244c1d0b6c609faa188d1d14a8.jpg" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="92.9 fm,entertainment,spanish,fiesta mexicana,regional mexican,music,radiorama bajio,regional,regional music,traditional mexican music" homepage="https://www.bienydefiesta.com/",FIESTA MEXICANA 92.9 (Salvatierra) - 92.9 FM - XHFAC-FM - Radiorama Bajío - Salvatierra, Guanajuato
 https://stream.zeno.fm/ys3uakk6dkhvv
-#EXTINF:0,Κρητικόραμα 93.8 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/79db467f-4902-4ce2-8d44-4fba476f1296.jpg" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="greek traditional" homepage="https://kritikorama.com/",Κρητικόραμα 93.8
 http://prech.kritikorama.eu:9382/prech
-#EXTINF:0,radio-rizitis country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://www.radiorizites.gr/head10_03.png" country="Greece" codec="MP3" bitrate="128" tags="cretan,folk,traditional mexican music" homepage="http://www.radiorizites.gr/",radio-rizitis
 https://sh.onweb.gr/8040/stream
-#EXTINF:0,Australian Digital Radio Network - Opera (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="classical,opera" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Opera (MP3)
 http://abm21.com.au:8000/CONTAINER9
-#EXTINF:0,Studio FM 94.4 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="320" tags="folk,greek,traditional" homepage="https://studiofm.xat.gr/",Studio FM 94.4
 http://i3.streams.ovh:13145/live
-#EXTINF:0,FM en Transito country="Argentina" countrycode="AR" language="español argentina" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina" tvg-logo="https://comunicacionsocial.org.ar/wp-content/themes/comunicacionsocial-theme/assets/images/logo-fm-en-transito.png.webp" country="Argentina" codec="AAC" bitrate="128" stream_type="generic" tags="comunitaria cooperativa" homepage="https://comunicacionsocial.org.ar/",FM en Transito
 https://cdn.instream.audio/:9110/stream
-#EXTINF:0,LA COMADRE 95.5 (Ciudad del Carmen) - 95.5 FM - XHPCAR-FM - Grupo SIPSE Radio - Ciudad del Carmen， Campeche country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/64499f90208140d9b995fce1" country="Mexico" codec="AAC" bitrate="128" tags="95.5 fm,campeche,ciudad del carmen,entretenimie,spanish,grupera,grupo sipse,grupo sipse radio,la comadre,regional mexican,music,regional,regional music,traditional mexican music" homepage="https://www.iheart.com/live/la-comadre-955-cd-del-carmen-8721/",LA COMADRE 95.5 (Ciudad del Carmen) - 95.5 FM - XHPCAR-FM - Grupo SIPSE Radio - Ciudad del Carmen, Campeche
 https://cast4.my-control-panel.com/proxy/televis1/comadrecarmen
-#EXTINF:0,Αλμωπία 97.1 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/f61cbfef-e8bc-43c0-a5f1-c497f21ab657.png" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="greek,traditional" homepage="https://aridaia-gegonota.blogspot.com/",Αλμωπία 97.1
 http://s2.free-shoutcast.com:18132/;stream.mp3
-#EXTINF:0,Viva El Mariachi Radio country="Mexico" countrycode="MX" language="español mexico,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico,spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_144x144/https://images.zeno.fm/hcRV8CEGaG8Vk2Shiuxw5Jm7b76n90K6teDAzQz0QXA/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0FrT3Z6M3drTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtYWJINHdrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY3MTgzMTYyMTAwMA.webp" country="Mexico" codec="MP3" bitrate="96" tags="latin,traditional mexican music" homepage="https://zeno.fm/radio/viva-el-mariachi-radionpfax64zs4zuv/",Viva El Mariachi Radio
 https://stream.zenolive.com/sy87dubz5f5tv
-#EXTINF:0,Australian Digital Radio Network - Country - Traditional (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="country,traditional" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Country - Traditional (MP3)
 http://abm21.com.au:8000/CONTAINER133
-#EXTINF:0,La Caliente (Delicias) - 90.5 FM - XHHM-FM - GRD Multimedia - Delicias， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="90.5 fm,delicias,entertainment,spanish,grd multimedia,la caliente,regional mexican,music,regional,regional music,regional radio,traditional mexican music" homepage="http://www.lacalientefm.com.mx/",La Caliente (Delicias) - 90.5 FM - XHHM-FM - GRD Multimedia - Delicias, Chihuahua
 https://streamingcwsradio30.com:7077/;
-#EXTINF:0,95.1 Caxcán FM (Jalpa) - 95.1 FM - XHJRS-FM - Grupo Radiofónico ZER - Jalpa， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s220532/images/logod.png" country="Mexico" codec="MP3" bitrate="64" tags="95.1 fm,caxcan fm,entertainment,spanish,grupo radiofonico zer,grupo zer,jalpa,regional mexican,music,oldies,regional,regional music,regional radio,traditional mexican music,zacatecas" homepage="https://grupozer.mx/portada.php?id=808",95.1 Caxcán FM (Jalpa) - 95.1 FM - XHJRS-FM - Grupo Radiofónico ZER - Jalpa, Zacatecas
 https://cast.zuperdns.net/8008/stream
-#EXTINF:0,Κρήτη 98.9 country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/81b7d9c6-a4d4-44b4-a40f-545501ca6cc9.jpg" country="Greece" codec="MP3" bitrate="128" tags="greek traditional" homepage="https://kritifm.gr/",Κρήτη 98.9
 https://i9.streams.ovh:2200/sc/kritifm989/stream
-#EXTINF:0,Türkiyem FM country="Turkey" countrycode="TR" language="turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" tvg-logo="https://turkiyemfm.com" country="Turkey" codec="MP3" bitrate="128" stream_type="generic" tags="traditional music" homepage="https://turkiyemfm.com/",Türkiyem FM
 https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream
-#EXTINF:0,BS Radio Classical -Cluj Napoca country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical,opera" homepage="https://ebsradio.ro/",BS Radio Classical -Cluj Napoca
 https://azura.ebsmedia.ro/listen/classical/classical128.mp3?refresh=1779029566606
-#EXTINF:0,Radio Semilla FM 106.5 - IMPA country="Argentina" countrycode="AR" language="español argentina" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="radio cooperativa" homepage="https://radiosemilla.com.ar/",Radio Semilla FM 106.5 - IMPA
 https://sslstream.online:7091/;
-#EXTINF:0,Πήγασος 106 country="Greece" countrycode="GR" codec="AAC+"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/38a7747d-0a4e-4250-af10-0c0177cfb04c.jpg" country="Greece" codec="AAC+" bitrate="128" tags="greek traditional" homepage="https://radiopigasosarta.blogspot.com/",Πήγασος 106
 https://rdst.win:59412/
-#EXTINF:0,Άμφισσα country="Greece" countrycode="GR" language="greek" codec="AAC+"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://radioamfissa.gr/wp-content/uploads/2017/12/cropped-favicon-90x90.png" country="Greece" codec="AAC+" bitrate="128" tags="folk,greek,news,pop,talk,traditional" homepage="https://radioamfissa.gr/",Άμφισσα
 http://stream3.468.gr:8104/;listen.pls
-#EXTINF:0,La Poderosa (Villahermosa) - 92.5 FM - XHTR-FM - Grupo AS Comunicación - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" tags="92.5 fm,banda,entertainment,spanish,grupera,grupo as,la poderosa,regional mexican,music,norteño,ranchera,regional,regional music,regional radio,traditional mexican music" homepage="https://lapoderosalaquetegusta.com/",La Poderosa (Villahermosa) - 92.5 FM - XHTR-FM - Grupo AS Comunicación - Villahermosa, Tabasco
 https://stream.zeno.fm/bfxo2ayqmqdvv
-#EXTINF:0,Ελληνικό Παραδοσιακό Ραδιόφωνο country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="112" tags="folk,greek,traditional" homepage="https://www.elpar.gr/",Ελληνικό Παραδοσιακό Ραδιόφωνο
 http://i2.streams.ovh:7058/stream1
-#EXTINF:0,Τύρναβος 103.8 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" tags="folk,greek,pop,traditional" homepage="http://www.radiotirnavos.gr/",Τύρναβος 103.8
 http://s3.onweb.gr:8528/;
-#EXTINF:0,Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC" bitrate="80" tags="98.3 fm,banda,entertainment,spanish,grupera,regional mexican,music,tropical,norteño,radio mexicana,regional,regional music,regional radio,tabasco,traditional mexican music,villahermosa" homepage="https://radiomexicana.com.mx/villahermosa/",Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa, Tabasco
 https://stream.zeno.fm/gq6g1vp3gd0uv
-#EXTINF:0,Δίστομο 106.1 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" tags="folk,greek,traditional" homepage="http://www.radiodistomo.gr/",Δίστομο 106.1
 http://radio.icehosting.com:8091/live.mp3
-#EXTINF:0,La Poderosa (Chihuahua) - 89.3 FM - XHFA-FM - Radiorama - Chihuahua， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="89.3 fm,banda,chihuahua city,entertainment,spanish,grupera,la poderosa,regional mexican,norteño,regional,regional radio,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=125",La Poderosa (Chihuahua) - 89.3 FM - XHFA-FM - Radiorama - Chihuahua, Chihuahua
 https://stream.zeno.fm/uza8mzt5dkhvv
-#EXTINF:0,Κρητικός 88.7 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="greek,traditional" homepage="https://www.kritikosfm.gr/",Κρητικός 88.7
 http://dione.shoutca.st:8443/;
-#EXTINF:0,La Ke Buena (Ciudad Serdán) - 93.5 FM - XHLU-FM - Ciudad Serdán， Puebla country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="93.5 fm,ciudad serdan,entertainment,spanish,grupera,regional mexican,regional,regional music,traditional mexican music" homepage="http://lakebuena935fm.com.mx/",La Ke Buena (Ciudad Serdán) - 93.5 FM - XHLU-FM - Ciudad Serdán, Puebla
 https://stream.zeno.fm/f7rmwpnakuhvv
-#EXTINF:0,Malvern Radio International - Pumpkin FM country="United Kingdom" countrycode="GB" language="british english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="british english" country="United Kingdom" codec="MP3" bitrate="128" tags="classical baroque,classical,opera,symphony" homepage="https://pumpkinfm.com/",Malvern Radio International - Pumpkin FM
 https://cast2.asurahosting.com/proxy/radiomalvernint/stream
-#EXTINF:0,LA GRAN D 1050 (Mexicali) - 1050 AM - XED-AM - Radio Cadena Enciso - Mexicali， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s44068/images/logod.png" country="Mexico" codec="MP3" stream_type="generic" tags="1050 am,entertainment,spanish,la gran d,mexicali,regional mexican,music,oldies,radio cadena enciso,regional,regional music,traditional mexican music" homepage="https://www.rceradio.com/grand.html",LA GRAN D 1050 (Mexicali) - 1050 AM - XED-AM - Radio Cadena Enciso - Mexicali, Baja California
 https://edge.mixlr.com/channel/lcezl
-#EXTINF:0,Radio Nostalgia country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="192" tags="folk,greek,greek traditional,nostalgia" homepage="http://www.radio-nostalgia.gr/",Radio Nostalgia
 http://radionostalgiagr.dyndns.org:2314/
-#EXTINF:0,Pathos Radio country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="greek traditional,laika,traditional" homepage="https://pathosfm.blogspot.com/",Pathos Radio
 http://dione.shoutca.st:8628/stream/;
-#EXTINF:0,La Bestia Grupera (Nogales) - 103.5 FM - XHRZ-FM - Grupo Audiorama Comunicaciones - Nogales， Sonora country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.audiorama.mx/wp-content/uploads/2023/03/cropped-favicon-180x180.png" country="Mexico" codec="MP3" bitrate="96" tags="103.5 fm,banda,entertainment,spanish,grupera,la bestia grupera,regional mexican,nogales,norteño,regional,regional music,regional radio,traditional mexican music" homepage="http://www.audioramasonora.mx/labestiagruperanogales/",La Bestia Grupera (Nogales) - 103.5 FM - XHRZ-FM - Grupo Audiorama Comunicaciones - Nogales, Sonora
 https://ss1.audiorama.com.mx:6638/stream
-#EXTINF:0,La Mejor Ciudad Obregón - 103.3 FM - XHVJS-FM - Radio Grupo García de León - Ciudad Obregón， SO country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s87873/images/logog.jpg" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="103.3,103.3 fm,banda,ciudad obregon,grupera,regional mexican,radio universal,regional,regional radio,traditional mexican music" homepage="https://www.lamejor.com.mx/cdobregon/",La Mejor Ciudad Obregón - 103.3 FM - XHVJS-FM - Radio Grupo García de León - Ciudad Obregón, SO
 https://streamingcwsradio30.com:7058/;
-#EXTINF:0,Luciano Pavarotti country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/images/channels/169_pavarotti-600x400.jpg" country="Greece" codec="MP3" bitrate="96" tags="opera" homepage="https://www.radioart.com/",Luciano Pavarotti
 http://air.radioart.com/fLuciano_pavarotti.mp3
-#EXTINF:0,Radio Art - Luciano Pavarotti country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="opera" homepage="https://www.radioart.com/",Radio Art - Luciano Pavarotti
 https://live.radioart.com/fLuciano_pavarotti.mp3
-#EXTINF:0,绍兴戏曲广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/sso/48/1689237604713_KblxSErAD.png!200" country="China" codec="MP3" stream_type="hls" tags="opera" homepage="http://www.shaoxing.com.cn/",绍兴戏曲广播
 https://ls.qingting.fm/live/5054/64k.m3u8
-#EXTINF:0,Nationa FM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="64" stream_type="generic" tags="national,romania,traditional" homepage="https://www.nationalfm.ro/",Nationa FM
 http://live2.nationalfm.ro:8001/
-#EXTINF:0,Antenna 2 Opera country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" country="Portugal" codec="MP3" stream_type="mp3_direct" tags="opera" homepage="https://www.rtp.pt/play/direto/antena2opera",Antenna 2 Opera
 http://radiocast.rtp.pt/antena2opera80a.mp3
-#EXTINF:0,Radio Los Compadres - 107.5 FM - XHSCBC-FM - Témoris， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="107.5 fm,banda,campirano,community radio,comunitaria,comunitario,spanish,guazapares,mariachi,regional mexican,music,radio los compadres,radios comunitarias,ranchera,regional,regional music,regional radio,norteño,social,traditional mexican music,temoris" homepage="https://i.ibb.co/SRcqFQs/Los-Compadres.webp",Radio Los Compadres - 107.5 FM - XHSCBC-FM - Témoris, Chihuahua
 https://stream.zeno.fm/25f0rqngk5zuv
-#EXTINF:0,Radio del Hogar de la Brisa country="Spain" countrycode="ES" language="basque,english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="basque,english,spanish" country="Spain" codec="MP3" bitrate="40" tags="arabic,celtic,classical,folk,new wave,rock,traditional,world" homepage="https://txus.nom.es/hogar_brisa",Radio del Hogar de la Brisa
 http://stream.zeno.fm/4vwgvyq82k8uv
-#EXTINF:0,El Patrón (Córdoba) - 94.5 FM - XHYV-FM - Oliva Radio - Córdoba， VE country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/El_Patr%C3%B3n_94.5.png" country="Mexico" codec="MP3" bitrate="192" stream_type="generic" tags="94.5,94.5 fm,cordoba,el patron,grupera,regional mexican,popular,spanish,oliva radio,popular music,regional,regional music,regional radio,traditional mexican music" homepage="https://www.elpatronfm.mx/",El Patrón (Córdoba) - 94.5 FM - XHYV-FM - Oliva Radio - Córdoba, VE
 http://scc.cnwks.ws:8688/
-#EXTINF:0,LA KEBUENA 94.9 (Durango) - 94.9 FM - XHCCAV-FM - GPM Grupo Promomedios - Durango， Durango country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/DzBDJJPg/lakebuena949.jpg" country="Mexico" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="94.9 fm,banda,durango,durango city,entertainment,spanish,gpm,grupera,grupo promomedios,regional mexican,regional,regional music,regional radio,traditional mexican music" homepage="https://lakebuenadurango.com/",LA KEBUENA 94.9 (Durango) - 94.9 FM - XHCCAV-FM - GPM Grupo Promomedios - Durango, Durango
 https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio
-#EXTINF:0,Κρήτη 100.3 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://i2.wp.com/kritifm.gr/wp-content/uploads/2016/02/cropped-favicon.png?fit=192%2c192&#038;ssl=1" country="Greece" codec="MP3" bitrate="96" stream_type="generic" tags="greek traditional,talk" homepage="https://kritifm.gr/",Κρήτη 100.3
 https://i9.streams.ovh:2200/sc/kritifm1003/stream
-#EXTINF:0,La Mejor Mérida - 90.1 FM - XHQW-FM - MVS Radio - Mérida， YU country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5f989d5bdebd729d19d20459" country="Mexico" codec="MP3" bitrate="128" tags="90.1,90.1 fm,grupera,merida,regional mexican,regional,regional radio,traditional mexican music,yucatan" homepage="https://www.lamejor.com.mx/merida/",La Mejor Mérida - 90.1 FM - XHQW-FM - MVS Radio - Mérida, YU
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHQW_SC
-#EXTINF:0,廊坊戏曲广播·飞扬105 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="opera" homepage="http://www.lfnrtv.com/",廊坊戏曲广播·飞扬105
 https://ls.qingting.fm/live/20211678/64k.m3u8
-#EXTINF:0,La Mejor Nogales - 96.7 FM - XHNGS-FM - MVS Radio - Nogales， SO country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://lamejor.com.mx/favicon.ico" country="Mexico" codec="MP3" bitrate="128" tags="96.7,96.7 fm,banda,entertainment,spanish,grupera,regional mexican,music,nogales,regional,regional music,regional radio,traditional mexican music" homepage="https://lamejor.com.mx/nogales/",La Mejor Nogales - 96.7 FM - XHNGS-FM - MVS Radio - Nogales, SO
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHNGS_SC
-#EXTINF:0,LUPE 560 (Manzanillo) - 560 AM - XEMZA-AM - Grupo Radiofónico ZER - Manzanillo， Colima country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://grupozer.mx/images/portada/logos/301.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="100.1 fm,banda,cihuatlan,colima,entertainment,spanish,grupo radiofonico zer,manzanillo,regional mexican,music,traditional mexican music" homepage="https://grupozer.mx/portada.php?id=301",LUPE 560 (Manzanillo) - 560 AM - XEMZA-AM - Grupo Radiofónico ZER - Manzanillo, Colima
 https://live.zuperdns.net/1895/stream/
-#EXTINF:0,La Bestia Grupera (Tecomán) - 90.5 FM - XHECO-FM - Radiorama / Grupo Audiorama Comunicaciones - Tecomán， Colima country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" tags="90.5 fm,banda,colima,entertainment,spanish,grupera,la bestia grupera,regional mexican,music,norteño,regional,regional music,regional radio,tecoman,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=92",La Bestia Grupera (Tecomán) - 90.5 FM - XHECO-FM - Radiorama / Grupo Audiorama Comunicaciones - Tecomán, Colima
 https://ss1.audiorama.com.mx:6578/stream
-#EXTINF:0,La Que Manda (Guaymas) - 90.1 FM - XHGYS-FM - Radiovisa - Guaymas， Sonora country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="90.1 fm,banda,entertainment,spanish,grupera,guaymas,la que manda,regional mexican,music,radiovisa,regional,regional music,regional radio,traditional mexican music" homepage="https://www.radiovisa.tv/",La Que Manda (Guaymas) - 90.1 FM - XHGYS-FM - Radiovisa - Guaymas, Sonora
 http://s1.vvtelecom.net:8000/rvisag
-#EXTINF:0,Klassik Radio - Opera - 0 - Germany - classical - opera country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",Klassik Radio - Opera - 0 - Germany - classical - opera
 http://klassikr.streamabc.net/klr-opera-mp3-128-2609490?sABC=6n78993n%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23jjj.xynffvxenqvb.qr&aw_0_1st.playerid=www.klassikradio.de&amsparams=playerid:www.klassikradio.de;skey:1786288442
-#EXTINF:0,Άξενος country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="192" tags="greek,pontos,traditional" homepage="https://axenospontos.blogspot.com/",Άξενος
 https://s14.myradiostream.com/29172/listen.mp3
-#EXTINF:0,Radio Art - Today’s Sopranos country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="classical,opera" homepage="https://www.radioart.com/",Radio Art - Today’s Sopranos
 https://live.radioart.com/fTodays_Sopranos.mp3
-#EXTINF:0,Πίνδος 107.7 country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/4a4736e9-f50b-4c17-80bc-f3c0d271281c.jpg" country="Greece" codec="MP3" bitrate="128" tags="greek traditional" homepage="http://www.pindosfm.gr/",Πίνδος 107.7
 https://netradio.live24.gr/radiopindos1077
-#EXTINF:0,LA KEBUENA 92.3 (Cadereyta) - 92.3 FM - XHPCMQ-FM - Grupo Edikam - Cadereyta， Querétaro country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/J4ytxwrG/la-kebuena-cadereyta.jpg" country="Mexico" codec="AAC+" bitrate="32" tags="92.3 fm,banda,cadereyta,entertainment,spanish,grupera,grupo edikam,regional mexican,music,queretaro,regional,regional music,traditional mexican music" homepage="https://www.kebuena.com.mx/",LA KEBUENA 92.3 (Cadereyta) - 92.3 FM - XHPCMQ-FM - Grupo Edikam - Cadereyta, Querétaro
 https://laradiossl.online:10567/;
-#EXTINF:0,La Mejor Hermosillo - 98.5 FM - XHBH-FM - MVS Radio - Hermosillo， SO country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="98.5,98.5 fm,banda,grupera,hermosillo,regional mexican,regional,regional radio,traditional mexican music" homepage="https://www.lamejor.com.mx/hermosillo/",La Mejor Hermosillo - 98.5 FM - XHBH-FM - MVS Radio - Hermosillo, SO
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHBH_SC
-#EXTINF:0,La Bonita del Norte (Río Grande) - 92.7 FM - XHPRGZ-FM - Comunicaciones JFJ - Río Grande， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="92.7 fm,comunicaciones jfj,la bonita del norte,local music,news,local radio,regional mexican,norteño,regional,regional music,rio grande,traditional mexican music,zacatecas" homepage="https://www.comunicacionesjfj.com/",La Bonita del Norte (Río Grande) - 92.7 FM - XHPRGZ-FM - Comunicaciones JFJ - Río Grande, Zacatecas
 https://stream3.mexiserver.com:10131/;
-#EXTINF:0,EL VIEJÓN 98.3 (San Pedro) - 98.3 FM - XHBF-FM - GPS Media - San Pedro， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/746/la-poderosa-983-fm.1b5f0b73.png" country="Mexico" codec="MP3" bitrate="64" tags="98.3 fm,entertainment,spanish,gps media,regional mexican,music,oldies,regional,regional music,san pedro coahuila,traditional mexican music" homepage="https://gpsmedia.com.mx/viejonsp/",EL VIEJÓN 98.3 (San Pedro) - 98.3 FM - XHBF-FM - GPS Media - San Pedro, Coahuila
 https://stream.zeno.fm/pwezjsgefu9tv
-#EXTINF:0,La Bestia Grupera (Córdoba) - 96.1 FM - XHSIC-FM - Radiorama - Córdoba， VE country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="96.1,96.1 fm,banda,cordoba,spanish,grupera,la bestia grupera,latino america,regional mexican,music,norteño,regional,regional radio,traditional mexican music" homepage="https://www.radiorama.mx/aradios.php?id=249",La Bestia Grupera (Córdoba) - 96.1 FM - XHSIC-FM - Radiorama - Córdoba, VE
 https://ss1.audiorama.com.mx:6656/
-#EXTINF:0,Ράδιο Παμβώτις 105.7 country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/2e468f00-749f-413f-bbd9-608b2a816d26.jpeg" country="Greece" codec="MP3" bitrate="128" tags="greek traditional" homepage="http://el-gr.facebook.com/RadioPambotis1057FmSereoIoannina/",Ράδιο Παμβώτις 105.7
 https://netradio.live24.gr/pamvotis1057ioannina
-#EXTINF:0,Sol FM (Manzanillo) - 89.7 FM / 560 AM - XHMZA-FM / XEMZA-AM - Grupo Radiofónico ZER - Cihuatlán， JC / Manzanillo， CL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="560,560 am,89.7,89.7 fm,cihuatlan,colima,entertainment,grupo radiofonico zer,grupo zer,manzanillo,regional mexican,regional,regional music,regional radio,sol fm,traditional mexican music" homepage="https://grupozer.mx/portada.php?id=301",Sol FM (Manzanillo) - 89.7 FM / 560 AM - XHMZA-FM / XEMZA-AM - Grupo Radiofónico ZER - Cihuatlán, JC / Manzanillo, CL
 https://live.zuperdns.net/1895/stream/;stream.mp3
-#EXTINF:0,XEL-AM 1260 "La Comadre" Mexico City， DF country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="48" tags="ciudad mexico,grupera,traditional mexican music" homepage="https://lacomadre.mx/la-comadre-1260-am-cdmx/",XEL-AM 1260 "La Comadre" Mexico City, DF
 http://19273.live.streamtheworld.com/XELAMAAC_SC
-#EXTINF:0,La Bestia Grupera (Chilpancingo) - 99.7 FM - XHEPI-FM - Grupo Audiorama Comunicaciones - Chilpancingo， GR country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" country="Mexico" codec="MP3" bitrate="64" tags="99.7,99.7 fm,banda,chilpancingo,grupera,guerrero,la bestia grupera,regional mexican,norteño,regional,regional radio,traditional mexican music" homepage="http://www.audioramaguerrero.mx/labestiagrupera997/",La Bestia Grupera (Chilpancingo) - 99.7 FM - XHEPI-FM - Grupo Audiorama Comunicaciones - Chilpancingo, GR
 https://ss1.audiorama.com.mx:6614/
-#EXTINF:0,Παμβώτις 105.7 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="greek,traditional" homepage="https://el-gr.facebook.com/RadioPambotis1057FmSereoIoannina/?ref=page_internal",Παμβώτις 105.7
 http://iphone.live24.gr/pamvotis1057ioannina
-#EXTINF:0,Rádio Tradição Católica country="Brazil" countrycode="BR" language="português (brasil)" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="português (brasil)" tvg-logo="https://public-rf-upload.minhawebradio.net/249876/logo/1a5a8ea6dccf097ac45790fd89678ca7.png" country="Brazil" codec="MP3" bitrate="96" tags="catolica,crista,traditional" homepage="https://radiotradicaocatolica.com.br/",Rádio Tradição Católica
 https://servidor17-1.brlogic.com:7126/live
-#EXTINF:0,Super Estelar (Ciudad Acuña) - 92.9 FM - XHCDU-FM - Grupo Zócalo - Ciudad Acuña， CO country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="32" tags="92.9,92.9 fm,ciudad acuna,grupera,grupo zocalo,regional mexican,regional,regional music,regional radio,super estelar,traditional mexican music" homepage="http://player.listenlive.co/29701/",Super Estelar (Ciudad Acuña) - 92.9 FM - XHCDU-FM - Grupo Zócalo - Ciudad Acuña, CO
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCDUFMAAC.aac
-#EXTINF:0,LA BESTIA GRUPERA 99.7 (Chilpancingo) - 99.7 FM - XHEPI-FM - Grupo Audiorama Comunicaciones - Chilpancingo， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/055/la-bestia-grupera-chilpancingo.1933a103.png" country="Mexico" codec="AAC+" bitrate="23" tags="99.7 fm,banda,chilpancingo,entertainment,spanish,grupera,guerrero,la bestia grupera,regional mexican,regional,regional music,traditional mexican music" homepage="https://audiorama.mx/estacion/la-bestia-grupera-chilpancingo-99-7-fm",LA BESTIA GRUPERA 99.7 (Chilpancingo) - 99.7 FM - XHEPI-FM - Grupo Audiorama Comunicaciones - Chilpancingo, Guerrero
 https://sg.centrocibernetico.com/audiorama-xhepi
-#EXTINF:0,Μελωδία 101.1 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://4.bp.blogspot.com/-MCsmKQlky3M/WS2zmQ-dm2I/AAAAAAAAK94/Wz86Zj_wiDYiUgudXEi3J8SMORIDA28agCLcB/s1600/%25CE%259C%25CE%25B5%25CE%25BB%25CF%2589%25CE%25B4%25CE%25AF%25CE%25B1.png" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="folk,greek,pop,traditional" homepage="https://melodiaartas.blogspot.com/",Μελωδία 101.1
 http://s14.myradiostream.com:11840/;listen.pls
-#EXTINF:0,Radio Domeldo Live -Cluj Napoca country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://radiodomeldo.ro/wp-content/uploads/2017/03/radiodomeldo_textinner_nourl_forheader.jpg" country="Romania" codec="MP3" bitrate="256" tags="classical,opera" homepage="https://radiodomeldo.ro/",Radio Domeldo Live -Cluj Napoca
 https://www.radiodomeldo.ro/live
-#EXTINF:0,Gospel Music Motifs Online Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="Contemporary Traditional Gospel / Inspirational" homepage="http://www.radioe.net",Gospel Music Motifs Online Radio
 http://usa19.fastcast4u.com:4620/stream
-#EXTINF:0,Henan Opera Radio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="opera",Henan Opera Radio
 https://media2.hndt.com/data_02/1/2/2026/01/05/d7dbac25ee8a7c02af2073e4ec8e30e9.mp3
-#EXTINF:0,Classical Music countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" bitrate="128" stream_type="icecast" tags="Classical Baroque Romantic Symphony Instrumental Opera",Classical Music
 http://wirelesspt.net:8000/classical
-#EXTINF:0,Cadena AM 1470 country="Argentina" countrycode="AR" language="espanish,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="espanish,spanish" tvg-logo="https://cadenaam1470.com/favicon.ico" country="Argentina" codec="AAC+" bitrate="64" stream_type="generic" tags="traditional" homepage="https://cadenaam1470.com/",Cadena AM 1470
 https://sonicpanel.hostradios.com/8060/stream%22%20streamType=%22mp3%22%20radioId=%22ar.cadena1470%22
-#EXTINF:0,Алексей Рыбников
+#EXTINF:-1 tvg-logo="https://stream04.pcradio.app/favicon.ico" tags="opera",Алексей Рыбников
 https://stream04.pcradio.app/alexey_rybnikov-hi
-#EXTINF:0,Rádio Grande Amor
+#EXTINF:-1 tvg-logo="https://painel.radiograndeamor.com/favicon.ico" tags="opera",Rádio Grande Amor
 http://painel.radiograndeamor.com/listen/radio_grande_amor/radio
-#EXTINF:0,Анна Герман
+#EXTINF:-1 tvg-logo="https://stream04.pcradio.app/favicon.ico" tags="opera",Анна Герман
 https://stream04.pcradio.app/Anna_German-hi
-#EXTINF:0,Magyar Rádió Zrt. - Dankó Rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" tags="opera",Magyar Rádió Zrt. - Dankó Rádió
 http://mr-stream.mediaconnect.hu/4748/mr7.mp3
-#EXTINF:0,Radio La Vida - Musica Classica
+#EXTINF:-1 tags="opera",Radio La Vida - Musica Classica
 http://195.154.79.204:8650/stream
-#EXTINF:0,889fmkultur country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",889fmkultur
 http://889fmkultur.stream.laut.fm/889fmkultur
-#EXTINF:0,SBTST country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",SBTST
 http://sbtst.stream.laut.fm/sbtst?t302=2026-08-09_15-13-01&uuid=ab3eb971-0be3-4e6e-b25e-a0adf6078497
-#EXTINF:0,Radio France Musique Classique Easy country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" country="France" codec="MP3" tags="opera",Radio France Musique Classique Easy
 http://icecast.radiofrance.fr/francemusiqueeasyclassique-midfi.mp3?ID=76zqey582k
-#EXTINF:0,RauteMusik Klassik country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream48.radiohost.de/favicon.ico" country="Germany" tags="opera",RauteMusik Klassik
 https://rautemusik.stream48.radiohost.de/klassik?upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg4NzIwJmQ9NTU5MWIxNzU2ZmMyNjg5ZDMyZWE
-#EXTINF:0,1.FM - Otto&#039;s Opera House Music Radio
+#EXTINF:-1 tags="opera",1.FM - Otto&#039;s Opera House Music Radio
 https://strmreg.1.fm/opera_mobile_mp3
-#EXTINF:0,Klassik Radio - Chor country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",Klassik Radio - Chor
 https://klassikr.streamabc.net/klassikr-chor-aac-128-9512571
-#EXTINF:0,Calm Radio Oratorios
+#EXTINF:-1 tags="opera",Calm Radio Oratorios
 https://streams.calmradio.com:16828/stream
-#EXTINF:0,ABC Classic FM country="Australia" countrycode="AU"
+#EXTINF:-1 tvg-country="AU" country="Australia" tags="opera",ABC Classic FM
 https://streaming.abc-cdn.net.au/audio/hls/classicwa.m3u8
-#EXTINF:0,RTBF - Musiq3 Romantique country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",RTBF - Musiq3 Romantique
 https://redbeemedia.streamabc.net/redbm-m3rom-mp3-192-5816543?sABC=6n789917%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1786288407
-#EXTINF:0,Радио Музком
+#EXTINF:-1 tags="opera",Радио Музком
 http://s02.radio-tochka.com:5000/stream
-#EXTINF:0,Opera Klassik Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",Opera Klassik Radio
 https://klassikr.streamabc.net/klassikr-opera-aac-128-3470802
-#EXTINF:0,WQXR country="United States" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="United States" tags="opera",WQXR
 https://stream.wqxr.org/wqxr-web
-#EXTINF:0,Radio Cooperativa - 48 kbit/s
+#EXTINF:-1 tags="opera",Radio Cooperativa - 48 kbit/s
 http://unlimited5-us.dps.live/cooperativafm/mp3/icecast.audio
-#EXTINF:0,101.ru - Классическая Музыка country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="opera",101.ru - Классическая Музыка
 https://pub0101.101.ru/stream/pro/aac/64/98?
-#EXTINF:0,France Musique – Webradio Classique Easy country="France" countrycode="FR"
+#EXTINF:-1 tvg-country="FR" country="France" tags="opera",France Musique – Webradio Classique Easy
 https://stream.radiofrance.fr/francemusiqueeasyclassique/francemusiqueeasyclassique_hifi.m3u8
-#EXTINF:0,Radio Domeldo Live radio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="opera",Radio Domeldo Live radio
 http://185.105.4.53:3000/stream.mp3
-#EXTINF:0,musicaltime country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",musicaltime
 http://musicaltime.stream.laut.fm/musicaltime
-#EXTINF:0,RTBF - Musiq3 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",RTBF - Musiq3
 https://redbeemedia.streamabc.net/redbm-musiq3-mp3-320-9308179?sABC=6n789940%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1786288448
-#EXTINF:0,Soul-Allnighter country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",Soul-Allnighter
 http://soulallnighter.stream.laut.fm/soulallnighter?pl=m3u&ampt302=2023-04-14_16-42-04&ampuuid=95c9c118-2f71-482f-b816-44135ef5a908
-#EXTINF:0,Radio Operavore
+#EXTINF:-1 tags="opera",Radio Operavore
 http://opera-stream.wqxr.org/operavore-tunein.aac?source=TuneIn
-#EXTINF:0,Classic 107 - CFEQ country="Canada" countrycode="CA"
+#EXTINF:-1 tvg-country="CA" country="Canada" tags="opera",Classic 107 - CFEQ
 http://goldenwest.leanstream.co/CKCLFM-MP3
-#EXTINF:0,OperaRadio (MRG.fm) - 128 kbit/s
+#EXTINF:-1 tags="opera",OperaRadio (MRG.fm) - 128 kbit/s
 http://62.149.196.16:8110/stream/1/
-#EXTINF:0,LUCIANO PAVAROTTI WALLYradio
+#EXTINF:-1 tags="opera",LUCIANO PAVAROTTI WALLYradio
 http://65.21.202.84:9013/stream
-#EXTINF:0,Radio Kansas - KHCC-FM country="United States" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="United States" tags="opera",Radio Kansas - KHCC-FM
 http://audio-edge-n9hx8.yul.o.radiomast.io/5567306a-66f6-4d8f-a399-520e2936e3a0
-#EXTINF:0,MRG.fm - OperaRadio
+#EXTINF:-1 tags="classical-opera",MRG.fm - OperaRadio
 http://listen.mrg.fm:8110/,
-#EXTINF:0,La Propia Valencia country="Spain" countrycode="ES"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://ofivlc.com.es/favicon.ico" country="Spain" tags="opera",La Propia Valencia
 https://ofivlc.com.es/listen/propia/lapropiaapp
-#EXTINF:0,Afrocentric Sounds country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="opera",Afrocentric Sounds
 https://das-edge15-live365-dal02.cdnstream.com/a96259
-#EXTINF:0,Toksyna FM Classic Music - 128 kbit/s
+#EXTINF:-1 tags="opera",Toksyna FM Classic Music - 128 kbit/s
 http://s01.toksyna.fm:8060/stream/1/
-#EXTINF:0,La Numero Uno - XHLNC
+#EXTINF:-1 tags="opera",La Numero Uno - XHLNC
 http://13806.cloudrad.io:9260/live/
-#EXTINF:0,101.ru - Pop Classical Music country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="opera",101.ru - Pop Classical Music
 https://pub0101.101.ru/stream/pro/aac/64/97
-#EXTINF:0,Opera Radio Budapest country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="opera",Opera Radio Budapest
 https://oxygenmusic.hu:8443/oxygenclassicrock_128
-#EXTINF:0,RTÉ Lyric fm country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="opera",RTÉ Lyric fm
 https://27873.live.streamtheworld.com/RTE_LYRIC_FM.mp3?tdsdk=rte
-#EXTINF:0,Clásica 88.5 codec="MP3"
+#EXTINF:-1 codec="MP3" tags="opera",Clásica 88.5
 https://s6.myradiostream.com:49926/listen.mp3
-#EXTINF:0,esRadio Castilla y Leon codec="MP3"
+#EXTINF:-1 codec="MP3" tags="opera",esRadio Castilla y Leon
 https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-low.mp3
-#EXTINF:0,superpotencialatina
+#EXTINF:-1 tvg-logo="https://superpotencialatina.out.airtime.pro/favicon.ico" tags="opera",superpotencialatina
 https://superpotencialatina.out.airtime.pro/superpotencialatina_b?_ga=2.125698762.1162036043.1556474958-704118741.1556474958
-#EXTINF:0,Emma Shapplin
+#EXTINF:-1 tvg-logo="https://stream04.pcradio.app/favicon.ico" tags="opera",Emma Shapplin
 https://stream04.pcradio.app/Emma_Shapplin-hi
-#EXTINF:0,Vilassar Ràdio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="opera",Vilassar Ràdio
 https://relay.stream.enacast-cloud.com:40226/radiovilassardemarHD.mp3
-#EXTINF:0,Operavore - 128 kbit/s
+#EXTINF:-1 tags="opera",Operavore - 128 kbit/s
 http://opera-stream.wqxr.org/operavore
-#EXTINF:0,Николай Басков
+#EXTINF:-1 tvg-logo="https://stream04.pcradio.app/favicon.ico" tags="opera",Николай Басков
 https://stream04.pcradio.app/Nikolaj_Baskov-hi
-#EXTINF:0,Opera Radio
+#EXTINF:-1 tvg-logo="https://stream04.pcradio.app/favicon.ico" tags="opera",Opera Radio
 https://stream04.pcradio.app/Opera_radio-hi
-#EXTINF:0,WMNR country="United States" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://wmnr.streamguys1.com/favicon.ico" country="United States" tags="classical-opera",WMNR
 https://wmnr.streamguys1.com/live
-#EXTINF:0,Classic
+#EXTINF:-1 tags="opera",Classic
 https://goldenwest.leanstream.co/goldenwest/CKCLFM.stream/playlist.m3u8
-#EXTINF:0,WSMR Classical - WSMR country="United States" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="United States" tags="opera",WSMR Classical - WSMR
 https://wusf.streamguys1.com/wsmr
-#EXTINF:0,Classical California country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="classical-opera",Classical California
 https://14103.live.streamtheworld.com/KUSCAAC96.aac
-#EXTINF:0,Classic Bests country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="opera",Classic Bests
 https://classicbests.stream.laut.fm/classic_bests?t302=2026-08-09_15-13-55&uuid=1228b660-31d6-4559-89b0-41ec3c9fce29
-#EXTINF:0,1001 Classic Collection country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="opera",1001 Classic Collection
 https://strw3.openstream.co/2447?aw_0_1st.collectionid%3D6390%26stationId%3D6390%26publisherId%3D2471%26k%3D1786288384
-#EXTINF:0,France Musique Opéra Radio country="France" countrycode="FR"
+#EXTINF:-1 tvg-country="FR" country="France" tags="opera",France Musique Opéra Radio
 https://stream.radiofrance.fr/francemusiqueopera/francemusiqueopera_hifi.m3u8?id=radiofrance
-#EXTINF:0,Yimago Classical (Classic Composers Radio) country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="opera",Yimago Classical (Classic Composers Radio)
 https://strw3.openstream.co/868?aw_0_1st.collectionid%3D3662%26stationId%3D3662%26publisherId%3D892%26k%3D1786288392
-#EXTINF:0,Радио Душевный восторг
+#EXTINF:-1 tags="opera",Радио Душевный восторг
 https://listen6.myradio24.com/74127
-#EXTINF:0,Радио Орфей - Классика без границ country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="MP3" tags="opera",Радио Орфей - Классика без границ
 https://orfeyfm.hostingradio.ru:8034/orpheuscwb128.mp3
-#EXTINF:0,Calafell Radio 107.9 codec="MP3"
+#EXTINF:-1 tvg-logo="https://streaming.enacast.com/favicon.ico" codec="MP3" tags="opera",Calafell Radio 107.9
 https://streaming.enacast.com/calafellradio128.mp3?_=1
-#EXTINF:0,Rock a La 2
+#EXTINF:-1 tags="opera",Rock a La 2
 https://streaming.radio.co/s0ebd65fd5/listen
-#EXTINF:0,1.FM - Otto&#039;s Opera House Music Radio - 192 kbit/s
+#EXTINF:-1 tags="opera",1.FM - Otto&#039;s Opera House Music Radio - 192 kbit/s
 https://strm112.1.fm/opera_128

@@ -586,107 +586,111 @@ var API_BASE_URL = 'https://breezeradio.com.cn';  // API 基础 URL
         const searchInput = document.getElementById('searchInput');
         if (searchInput) searchInput.value = '';
         
-        // 加载策略：启动时直接显示内置电台（BUILTIN_STATIONS，200个），8分钟后尝试从服务器更新
+        // 电台工坊：没有任何内置电台（BUILTIN_STATIONS 仅作历史兼容，绝不显示/入库）。
+        // 唯一数据源 = 用户导入的本地库 LocalDB；空库时显示「等待导入」空状态，不 seed、不回退示意台。
+        //
+        // 首屏策略（真机 4.7 万台场景）：先 count + 取第一页（150 条 × 26 投影列）立刻出内容，
+        // 全量读取放后台；到齐后原地扩充渲染队列（不重建已渲染卡片、不跳滚动位置）。
+        // 原来等 SELECT * 全量过桥（69 列 × 4.7 万行）才渲染，首屏要空等好几秒。
         try {
-            // 电台工坊：本地库优先。启动先同步展示内置示意台（≤50，快），
-            // 再异步读 LocalDB（你导入/清空的库）覆盖；本地库有数据用本地，否则回退示意台。
-            var RW_BUILTIN_CAP = 50;
-            var _lpFiltered = [];
-            if (typeof BUILTIN_STATIONS !== 'undefined' && BUILTIN_STATIONS.length > 0) {
-                // 只取前 50 台示意（200 台太慢且无意义）；播听语言偏好过滤（language-prefs.js）
-                var _bPool = BUILTIN_STATIONS.slice(0, RW_BUILTIN_CAP);
-                var _lp = (typeof window.LanguagePrefs !== 'undefined') ? window.LanguagePrefs : null;
-                try { window._lpBasicRaw = _bPool.slice(); } catch (e) {}
-                _lpFiltered = _lp ? _lp.filterList(_bPool) : _bPool;
-                if (window.SafeSources) _lpFiltered = window.SafeSources.filterList(_lpFiltered);
-                BRState.setStations(_lpFiltered);
-                displayStations(stations, false);
-                updateHeaderPlaceholder();
-                console.log('已显示内置示意电台（' + _lpFiltered.length + '个，上限' + RW_BUILTIN_CAP + '），正在读本地库...');
-            } else {
-                // 降级：使用备份的5个电台
-                BRState.setStations(getBackupStations());
-                displayStations(stations, true, true);
-                updateHeaderPlaceholder();
-                console.log('内置示意电台数据缺失，已显示备用电台');
-            }
-            // 异步：读本地电台库（导入的台），有则覆盖示意台；清空后回退示意台
             if (window.LocalDB && window.LocalDB.getAll) {
-                window.LocalDB.getAll().then(function (rows) {
-                    rows = rows || [];
-                    window._rwLocalLibraryCount = rows.length;
-                    if (rows.length > 0) {
-                        BRState.setStations(rows);
-                        displayStations(stations, true);
-                        if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
-                        if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
-                        console.log('[rw] 本地电台库 ' + rows.length + ' 台已覆盖主页');
-                    } else {
-                        // 空库（首次安装或用户清空后）：把 200 台内置电台全量 seed 进本地库，
-                        // bulkImport 会 setMeta(ready)；清空后下次启动 getAll 仍空 → 自动重新 seed，
-                        // 保证「永远有备用电台可用」。seed 完读回本地库作为唯一数据源。
-                        if (typeof BUILTIN_STATIONS !== 'undefined' && BUILTIN_STATIONS.length > 0) {
-                            window.LocalDB.bulkImport(BUILTIN_STATIONS.slice()).then(function () {
-                                return window.LocalDB.getAll();
-                            }).then(function (seedRows) {
-                                seedRows = seedRows || [];
-                                if (seedRows.length > 0) {
-                                    window._rwLocalLibraryCount = seedRows.length;
-                                    BRState.setStations(seedRows);
-                                    displayStations(stations, true);
-                                    if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
-                                    if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
-                                    console.log('[rw] 空库已 seed ' + seedRows.length + ' 台内置电台进本地库');
-                                } else {
-                                    console.log('[rw] 本地库为空且 seed 后仍空，主页保留 ' + _lpFiltered.length + ' 台示意台');
-                                }
-                            }).catch(function (e) {
-                                console.warn('[rw] 空库 seed 失败，保留示意台:', e);
-                            });
-                        } else {
-                            console.log('[rw] 本地库为空且无内置数据，主页保留 ' + _lpFiltered.length + ' 台示意台');
-                        }
+                var _showEmptyLibrary = function () {
+                    BRState.setStations([]);
+                    listEl.innerHTML = '<div class="rw-empty-import">' +
+                        '<div class="rw-empty-import-ico">📥</div>' +
+                        '<div class="rw-empty-import-title">还没有电台</div>' +
+                        '<div class="rw-empty-import-desc">导入电台清单后即可开始收听<br>M3U / M3U8 / JSON / CSV</div>' +
+                        '<button type="button" class="rw-empty-import-btn" onclick="if(window.__rwTapImport)window.__rwTapImport();else if(window.rwPickImportFile)window.rwPickImportFile()">选择清单文件</button>' +
+                        '</div>';
+                    updateHeaderPlaceholder();
+                    console.log('[rw] 本地库为空，显示导入引导（无内置电台）');
+                };
+                var _firstPage = (typeof window.LocalDB.page === 'function')
+                    ? window.LocalDB.page(0, 150)
+                    : window.LocalDB.getAll().then(function (r) { return (r || []).slice(0, 150); });
+                Promise.all([window.LocalDB.count(), _firstPage]).then(function (res) {
+                    var total = res[0] || 0;
+                    var first = res[1] || [];
+                    // count 与分页不一致时以「分页有数据」为准：count 取不到列别名会给 0，
+                    // 若据此判空就会把已有的库当成空库（真机首页整块空白的直接原因）。
+                    if (!total && first.length) {
+                        total = first.length;
+                        try { window.RW_diag && window.RW_diag('i', 'count-fallback ' + total + ' (count 返回 0，按首屏分页兜底)'); } catch (e1) {}
                     }
-                }).catch(function (e) { console.warn('[rw] 本地库读取失败:', e); });
+                    window._rwLocalLibraryCount = total;
+                    try { window.RW_diag && window.RW_diag('boot', 'count=' + total + ' page=' + first.length + ' keys=' + (first[0] ? Object.keys(first[0]).length : 0)); } catch (e0) {}
+                    if (!total) { _showEmptyLibrary(); return; }
+
+                    // ① 首屏：先渲染第一页（主列表 + 首页/推荐区块）
+                    // 哨兵里的总数用库里真实台数，用户不会误以为库只有这一页
+                    window.__rwListTotalHint = total;
+                    BRState.setStations(first);
+                    displayStations(stations, true);
+                    if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
+                    if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
+
+                    // ② 后台补全：等首屏这一帧真正画完再读全量。
+                    // 4.7 万行的 normalize/建索引在主线程要几百 ms，立刻发起会把首屏顶住。
+                    var _loadRest = function () {
+                        window.LocalDB.getAll().then(function (rows) {
+                            rows = rows || [];
+                            window._rwLocalLibraryCount = rows.length;
+                            BRState.setStations(rows);
+                            var expanded = false;
+                            try { expanded = !!(window.__rwLocalListExpand && window.__rwLocalListExpand(rows)); } catch (e) {}
+                            window.__rwListTotalHint = 0;
+                            if (!expanded) {
+                                // 用户已切走/列表被重建 → 按全量重渲染一次（当前不在收藏/排行页时）
+                                try {
+                                    if (_currentPage !== 'favorites' && _currentPage !== 'ranking' && _currentPage !== 'recommend') {
+                                        displayStations(stations, true);
+                                    }
+                                } catch (e) {}
+                            }
+                            if (typeof _recalcDelayStats === 'function') _recalcDelayStats();
+                            if (typeof _refreshCategoryPages === 'function') _refreshCategoryPages();
+                            // 本地库变化后重建探索页筛选选项（国家/语言/类型）
+                            if (typeof window._refreshExploreFilterOptions === 'function') window._refreshExploreFilterOptions();
+                            console.log('[rw] 本地电台库 ' + rows.length + ' 台已加载（首屏先出 ' + first.length + ' 条）');
+                        }).catch(function (e) {
+                            console.warn('[rw] 本地库全量读取失败（首屏 ' + first.length + ' 条已显示）:', e);
+                            try { window.RW_diag && window.RW_diag('err', 'all-load :: ' + ((e && e.message) || e)); } catch (e1) {}
+                        });
+                    };
+                    if (window.requestAnimationFrame) {
+                        requestAnimationFrame(function () { setTimeout(_loadRest, 30); });
+                    } else {
+                        setTimeout(_loadRest, 30);
+                    }
+                }).catch(function (e) {
+                    console.warn('[rw] 本地库读取失败:', e);
+                    try { window.RW_diag && window.RW_diag('err', 'boot-fail :: ' + ((e && e.message) || e)); } catch (e2) {}
+                    BRState.setStations([]);
+                });
+            } else {
+                BRState.setStations([]);
             }
         } catch (e) {
             console.error('加载电台列表失败:', e);
         }
 
         // 电台工坊走本地库，br-api 的 8 分钟后台刷新不适用；_scheduleBuiltinStationsUpdate
-        // 在工坊未定义（寰宇听风遗留调用），原样调用会抛 ReferenceError 中断后续，故加存在判断。
+        // 在工坊未定义（上游项目遗留调用），原样调用会抛 ReferenceError 中断后续，故加存在判断。
         if (typeof _scheduleBuiltinStationsUpdate === 'function') _scheduleBuiltinStationsUpdate();
 
-        // 启动后第 10 秒，提前拉取用户语言对应的电台数据（所有语言都拉，包括英文）
-        setTimeout(function() {
-            console.log('[loadStations] 🔄 按语言加载:', currentLanguage);
-            // 从缓存恢复，缓存不存在才从 API 拉取
-            if (!_loadCachedLanguageStations(currentLanguage)) {
-                loadStationsFromAPI(false).catch(function(err) {
-                    console.warn('[loadStations] 语言数据预加载失败:', err.message);
-                });
-            } else {
-                console.log('[loadStations] ✅ 从缓存恢复 ' + currentLanguage + ' 电台');
-                displayStations(stations, true);
-                _recalcDelayStats();
-                _refreshCategoryPages();
-                // 后台静默刷新缓存
-                setTimeout(function() {
-                    loadStationsFromAPI(false).catch(function(err) {
-                        console.warn('[loadStations] 后台刷新失败:', err.message);
-                    });
-                }, 30000);
-            }
-        }, 10000);
+        // 电台工坊本地版：无服务端 API，不做语言预加载（原上游项目逻辑会打 /__local__ 静默失败）。
         
         // 检查 URL 参数（分享链接打开时自动播放）
         _checkShareUrlParams();
 
-        // 首页默认显示推荐分类
+        // 首页默认显示推荐分类。
+        // 必须走微任务而不是 setTimeout：iOS WKWebView 在启动/窗口未激活时会节流
+        // 定时器（实测 50ms 的回调可以长期不执行），首页推荐页就一直不渲染，
+        // 首屏只剩空白背景。Promise.then 属微任务，不受定时器节流影响。
         if (typeof window.switchCategory === 'function') {
-            setTimeout(function() {
+            Promise.resolve().then(function () {
                 window.switchCategory('recommend', document.querySelector('.category-tab[data-category="recommend"]'));
-            }, 50);
+            });
         }
     }
     

@@ -1,52 +1,52 @@
 #EXTM3U
 # PACK: 巴拿马电台包
-#EXTINF:0,Super Q Panama country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" country="Panama" codec="MP3" bitrate="96" tags="variety" homepage="https://superqpanama.net/",Super Q Panama
 https://sqserver.superqpanama.net:8005/superqpanama
-#EXTINF:0,RPC Radio country="Panama" countrycode="PA" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://www.rpcradio.com/site/assets/files/others/2018/02/28/MEDGEN/1034/dummylogo.768x461.jpg" country="Panama" codec="AAC" bitrate="66" hls="1" stream_type="hls" homepage="https://rpcradio.com/",RPC Radio
 https://s9.stweb.tv/thinkindot-fast-3/live/playlist.m3u8
-#EXTINF:0,Dinamix fm country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" country="Panama" codec="MP3" bitrate="128" homepage="https://www.dinamixfm.com/",Dinamix fm
 https://jcbroadcast.org:8000/dinamixfm
-#EXTINF:0,Stereo Vida Panama country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://stereovida.org/mt-content/uploads/2023/05/stereo-vida.jpg" country="Panama" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://stereovida.org/",Stereo Vida Panama
 https://stream.zeno.fm/fz1rcfd1x1zuv
-#EXTINF:0,AM Original 1180 Veraguas country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://amoriginal.net/wp-content/uploads/2024/03/cropped-logo_am_original_v2_512x512-180x180.png" country="Panama" codec="MP3" bitrate="96" stream_type="generic" tags="folkloric" homepage="http://www.amoriginal.net/",AM Original 1180 Veraguas
 http://rosetta.shoutca.st:9264/stream
-#EXTINF:0,Radio Ancon country="Panama" countrycode="PA" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://platform-upload.cdn-brlogic.com/253166/logo-horizontal/c58e9bf5473040817b5c350cd0f8561d.png" country="Panama" codec="AAC+" bitrate="192" homepage="https://radioanconpanama.webradiosite.com/",Radio Ancon
 https://servidor40-3.brlogic.com:7074/live?source=website
-#EXTINF:0,la mega country="Panama" countrycode="PA" codec="AAC"
+#EXTINF:-1 tvg-country="PA" country="Panama" codec="AAC" bitrate="112" homepage="https://lamegapanama.com/",la mega
 https://usest-sp1.golivestream.net/8022/stream
-#EXTINF:0,Ultra Stereo 98.9 FM country="Panama" countrycode="PA" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://www.fmultrastereo.com/assets/images/logo-ultrastereo.png" country="Panama" codec="AAC" bitrate="32" stream_type="generic" homepage="https://www.fmultrastereo.com/",Ultra Stereo 98.9 FM
 https://www.streaming507.net:8134/stream
-#EXTINF:0,Telemetro Radio country="Panama" countrycode="PA" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/103/telemetro-radio.d78fb02c.png" country="Panama" codec="AAC" bitrate="98" hls="1" stream_type="hls" homepage="https://www.telemetro.com/radio",Telemetro Radio
 https://s9.stweb.tv/thinkindot-fast-1/live/playlist.m3u8
-#EXTINF:0,Rumba FM country="Panama" countrycode="PA" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" country="Panama" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://radioparallevar.com/",Rumba FM
 https://laradiossl.online:10355/;stream.nsv
-#EXTINF:0,Omega Stereo country="Panama" countrycode="PA" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://pbs.twimg.com/profile_images/1246331679/Twiter_400x400.jpg" country="Panama" codec="AAC" bitrate="96" stream_type="generic" tags="rock,talk" homepage="https://www.omegastereo.com/",Omega Stereo
 https://www.streaming507.net:8048/stream
-#EXTINF:0,Festival 1540 AM country="Panama" countrycode="PA" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://festival1540am.com/wp-content/uploads/2016/01/LOGO-NUEVO-transparente1.png" country="Panama" codec="AAC" bitrate="128" stream_type="generic" tags="talk,folk,music,nacional,news,popular" homepage="https://festival1540am.com/",Festival 1540 AM
 http://streaming507.net:8128/stream
-#EXTINF:0,Beat Life Panama country="Panama" countrycode="PA" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/MypDp5LTEv.png" country="Panama" codec="AAC+" bitrate="64" stream_type="generic" tags="80s,90s,pop" homepage="https://beatlifepanama.com/",Beat Life Panama
 https://cast4.asurahosting.com/proxy/ondabra2/stream
-#EXTINF:0,TVN Radio country="Panama" countrycode="PA" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://cdn-profiles.tunein.com/s186597/images/logod.png" country="Panama" codec="AAC" bitrate="214" hls="1" stream_type="hls" homepage="https://www.tvn-2.com/",TVN Radio
 https://mdstrm.com/audio/654a5c9f40fd924d7ba3cd41/live.m3u8?_=1742584558819&dnt=true&player=6652918b0895f378e25e2728&uid=bd4OLrAP9gIxbw92y28cJBSUgVhCxWFY&sid=XbHbf3SdW8OPynroe95JSyz2nfB3iN5C&pid=coEcFUo064cTG0feq0zr1KKM5touhYMQ&an=tvn-pass-app-web&at=web-app&av=v1.0.18&sc=0&ref=tvn-especiales-editorial-comercial.s3.us-east-2.amazonaws.com&res=1536x864
-#EXTINF:0,CHT FM 107.7 country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://www.cht1077.com/images/bg.jpg" country="Panama" codec="MP3" bitrate="96" stream_type="generic" tags="entertainment,music,tropical,vallenato" homepage="https://www.cht1077.com/",CHT FM 107.7
 https://radios.host-pa.com:8046/;
-#EXTINF:0,LA TIPIK country="Panama" countrycode="PA" codec="AAC"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://pbs.twimg.com/profile_images/1233402500671250437/lEGH0-Yd_400x400.jpg" country="Panama" codec="AAC" bitrate="50" stream_type="generic" homepage="https://x.com/latipikradio",LA TIPIK
 https://stream.mixesurbanospty.com:8090/tipik.mp3
-#EXTINF:0,Okey 96.3 FM country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://assets.clrd.net/uploads/logos/autodj/019d92d3-969b-7071-a2df-da5a5b3fc6b1/b1b5469d-3920-4f6b-a07d-2edc8faae2bf.webp" country="Panama" codec="MP3" bitrate="128" stream_type="generic" homepage="https://okey963fm.com/",Okey 96.3 FM
 https://icy.cloudrad.io/5b3fc6b1
-#EXTINF:0,TropiQ country="Panama" countrycode="PA" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://www.tropiq.com/wp-content/uploads/2018/06/Logo-Tropi-Q.png" country="Panama" codec="AAC+" bitrate="192" stream_type="generic" homepage="https://tropiq.com/",TropiQ
 https://www.streaming507.net:8140/stream
-#EXTINF:0,Brava Radio 507 country="Panama" countrycode="PA" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://i.imgur.com/xAIF7eX.jpeg" country="Panama" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.facebook.com/Brava-Radio-507-104005031609202/",Brava Radio 507
 https://laradiossl.online:10660/
-#EXTINF:0,FM Corazón 102.5 country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://fmcorazonellenguajedelamor.com/wp-content/uploads/2024/04/fmcorazon-150x150.jpeg" country="Panama" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,music,romantic" homepage="https://fmcorazonellenguajedelamor.com/",FM Corazón 102.5
 https://sp4.colombiatelecom.com.co/8006/stream
-#EXTINF:0,YXY country="Panama" countrycode="PA" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://grupojapradiotv.com/wp-content/themes/yootheme/cache/47/yxy-4721fd1e.webp" country="Panama" codec="MP3" bitrate="128" stream_type="generic" homepage="https://grupojapradiotv.com/",YXY
 https://sp4.colombiatelecom.com.co:8006/stream
-#EXTINF:0,Fabulosa Estéreo 100.5 FM country="Panama" countrycode="PA" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" country="Panama" codec="AAC+" bitrate="128" stream_type="generic" tags="bachata,latin,reggae,reggaeton,salsa,urban" homepage="https://fabulosaestereo.com/",Fabulosa Estéreo 100.5 FM
 https://www.streaming507.net:8130/stream
-#EXTINF:0,Magic FM country="Panama" countrycode="PA" codec="AAC+"
+#EXTINF:-1 tvg-country="PA" tvg-logo="https://radioparallevar.com/wp-content/uploads/2020/08/magic_hd-e1695935759999.png" country="Panama" codec="AAC+" bitrate="64" homepage="https://radioparallevar.com/magicfm/",Magic FM
 https://laradio.stream/proxy/magicfm/stream
-#EXTINF:0,RADIO MARIA PANAMA - 64 kbit/s country="Panama" countrycode="PA"
+#EXTINF:-1 tvg-country="PA" country="Panama" tags="talk",RADIO MARIA PANAMA - 64 kbit/s
 http://dreamsiteradiocp.com:8082/stream/1/
-#EXTINF:0,Panama En Vivo country="Panama" countrycode="PA"
+#EXTINF:-1 tvg-country="PA" country="Panama" tags="hip_hop",Panama En Vivo
 http://i6.streams.ovh:16040/stream

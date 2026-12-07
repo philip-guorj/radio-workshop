@@ -1,11 +1,11 @@
 /**
- * subtitle-client.js — 电台工坊实时字幕（继承寰宇听风同源实现）
+ * subtitle-client.js — 电台工坊实时字幕（继承上游项目同源实现）
  *
  * 链路：本机 hls.js 正在播的 HLS 台 → 每 800ms 把「当前分片序号 sn」发给字幕 Worker
  *       → Worker 只转写/翻译 sn 前方最多 4 段 → 返回带 sn 的字幕
  *       → 前端等播放进度真的走到该 sn 才上屏（音字对齐的关键）
  *
- * 与寰宇听风的唯一差异：权益闸门从 VIP 账号改为「字幕高级功能」（window.RWLicense）。
+ * 与上游项目的唯一差异：权益闸门从 VIP 账号改为「字幕高级功能」（window.RWLicense）。
  *   iOS 原生：StoreKit IAP（月卡 / 1 小时体验），无激活码、无官网引导；
  *   Web/PWA：官网激活码（radioworkshop.ccbreeze.cloud）。
  * 字幕服务本身仍是同一个 Worker（subtitle.breezeradio.com.cn），不连 br-api。

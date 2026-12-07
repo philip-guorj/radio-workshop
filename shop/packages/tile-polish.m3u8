@@ -1,1040 +1,1040 @@
 #EXTM3U
 # PACK: 波兰语电台包
-#EXTINF:0,RMF FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" tags="pop" homepage="http://www.rmf.fm/",RMF FM
 http://195.150.20.9/RMFFM48
-#EXTINF:0,Zloteprzeboje country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://zloteprzeboje.pl/wp-content/uploads/2022/06/zp-logo-normal-color.png" country="Poland" codec="MP3" bitrate="128" tags="oldies,rock,pop" homepage="https://zloteprzeboje.pl/",Zloteprzeboje
 https://radiostream.pl/tuba8904-1.mp3
-#EXTINF:0,Radio Nowy Świat country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://dl.memuplay.com/new_market/img/com.thehouseofcode.radio_nowy_swiat.icon.2021-03-20-18-25-39.png" country="Poland" codec="MP3" stream_type="generic" tags="adult contemporary" homepage="https://nowyswiat.online/",Radio Nowy Świat
 https://go-audio.toya.net.pl/63214
-#EXTINF:0,Radio Plus country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radioplus.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="oldies" homepage="https://www.radioplus.pl/",Radio Plus
 http://waw.ic.smcdn.pl/4990-1.aac
-#EXTINF:0,Radio 357 country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="adult contemporary" homepage="https://radio357.pl/",Radio 357
 https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
-#EXTINF:0,Polskie Radio 24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://yt3.ggpht.com/a/AATXAJyFlzKJAEMeWhP6xmsC3EHQ9MkIldwATEmAQA=s900-c-k-c0xffffffff-no-rj-mo" country="Poland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="news,talk" homepage="https://polskieradio24.pl/",Polskie Radio 24
 http://stream3.polskieradio.pl:8080/;.mp3
-#EXTINF:0,Radio Dwójka (MP3) country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="polskieradio" homepage="http://www.polskieradio.pl/8,Dwojka",Radio Dwójka (MP3)
 http://mp3.polskieradio.pl:8902/
-#EXTINF:0,WIELKOPOLSKA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiowielkopolska.pl/favicon.ico" country="Poland" codec="MP3" stream_type="icecast" tags="news" homepage="https://radiowielkopolska.pl/category/wielkopolska//",WIELKOPOLSKA
 http://217.182.76.63:8000/webstream
-#EXTINF:0,Radio Disco Party - Club country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,techno,trance" homepage="https://discoparty.pl/",Radio Disco Party - Club
 https://s3.slotex.pl/shoutcast/7354/stream
-#EXTINF:0,Radio Disco Party - Disco Polo country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,disco polo" homepage="https://discoparty.pl/",Radio Disco Party - Disco Polo
 https://s1.slotex.pl/shoutcast/7432/stream
-#EXTINF:0,AH.FM: Electronic Dance Music | Trance country="Netherlands" countrycode="NL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english,polish" tvg-logo="https://forums.ah.fm/data/assets/logo/favicon.png" country="Netherlands" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,trance" homepage="https://ah.fm/",AH.FM: Electronic Dance Music | Trance
 https://eu.ah.fm/live
-#EXTINF:0,Polskie Radio Program 1 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="polskieradio,public radio" homepage="http://www.polskieradio.pl/jedynka/",Polskie Radio Program 1
 http://mp3.polskieradio.pl:8900/
-#EXTINF:0,PR TRÓJKA country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250314_080616667.jpg?alt=media&token=4738543a-4391-4727-9d9d-89741871db70" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="public" homepage="https://trojka.polskieradio.pl/?RadioPoland",PR TRÓJKA
 https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
-#EXTINF:0,Radio Fest 100.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="hits,pop" homepage="http://www.radiofest.pl/",Radio Fest 100.2 FM
 https://play.radiofest.pl:8443/fest
-#EXTINF:0,ESKA - Gorąca 20 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.eska.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,pop,rock" homepage="https://www.eska.pl/goraca20/",ESKA - Gorąca 20
 https://waw.ic.smcdn.pl/6130-1.mp3
-#EXTINF:0,TOK FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://static.im-g.pl/im/6/7455/m7455556.gif" country="Poland" codec="MP3" bitrate="128" tags="news" homepage="https://www.tokfm.pl/Tokfm/0,0.html",TOK FM
 https://radiostream.pl/tuba10-1.mp3#TOK_FM
-#EXTINF:0,ESKA GORĄCA 100 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://eska.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="trance" homepage="http://eska.pl/",ESKA GORĄCA 100
 http://ic1.smcdn.pl/6120-1.mp3
-#EXTINF:0,Radio Szczecin (128K MP3) country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioszczecin.pl/assets/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="szczecin" homepage="http://radioszczecin.pl/",Radio Szczecin (128K MP3)
 http://stream4.nadaje.com:11986/prs
-#EXTINF:0,Polskie Radio 24 (NEW STREAM) country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://yt3.ggpht.com/a/AATXAJyFlzKJAEMeWhP6xmsC3EHQ9MkIldwATEmAQA=s900-c-k-c0xffffffff-no-rj-mo" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="news,polskie radio,public radio" homepage="https://polskieradio24.pl/",Polskie Radio 24 (NEW STREAM)
 https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
-#EXTINF:0,Radio Silesia FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="regionalna muzyka" homepage="https://silesia.fm/",Radio Silesia FM
 https://s1.slotex.pl/shoutcast/7926/stream?sid=1
-#EXTINF:0,Radio Republika country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiotvrepublika.pl/favicon-96x96.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="news,politics,talk" homepage="https://radiotvrepublika.pl/",Radio Republika
 https://ssl-1.radiotvrepublika.pl:12698/stream
-#EXTINF:0,Polskie Radio Jedynka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="polskieradio,public radio" homepage="http://www.polskieradio.pl/jedynka/",Polskie Radio Jedynka
 http://mp3.polskieradio.pl:8900/;.mp3
-#EXTINF:0,Italo4you country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" tags="80s,italo dance,dance",Italo4you
 https://ssl-1.radiohost.pl:8018/stream
-#EXTINF:0,Radio Italo4you 256kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioitalo4you.net/images/favicons/apple-touch-icon-120x120.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radioitalo4you.net/",Radio Italo4you 256kbps
 http://s0.radiohost.pl:8018/stream
-#EXTINF:0,Radio Party - Kanał Główny country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioparty.pl/assets/img/logo.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,party,hip-hop" homepage="https://radioparty.pl/ramowka/glowny",Radio Party - Kanał Główny
 https://s2.radioparty.pl:8015/stream?nocache=4171
-#EXTINF:0,Radioparty.pl Dj Mixes Party country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioparty.pl//favicon.ico" country="Poland" codec="AAC" bitrate="64" stream_type="generic" tags="mixes" homepage="http://www.radioparty.pl/kanaldjmixes.html",Radioparty.pl Dj Mixes Party
 http://djmixes.radioparty.pl:8035/
-#EXTINF:0,Radio RMF Hard and Heavy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock,metal" homepage="https://www.rmfon.pl/play,32#p",Radio RMF Hard and Heavy
 https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY?listenerid=22faa5bd029362874d207dd68f5e4954&awparams=companionAds%3Atrue&aw_0_1st.version=1.1.4%3Ahtml5&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.skey=1649088434&aw_0_req.gdpr=false&aw_0_req.userConsentV2=CPW7rKhPW7rKhFKACAPLCHCgAAAAAEPAAB5YAAARTAJMNS8gC7EscGRaNKoUQIwrCQqgUAFFAMLREYAODgp2VgEuoAWACAVARgRAgxBRgwCAAQCAJCIgJACwQCIAiAAAAgARgIQAETAILACwMAgAFANCxACgAECQgyOCo5TAgIkWiglsrEEoK9hTCAMssAKBRGRUACJAgAWBkJCwcxwBICXCyQJMELxACMAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
-#EXTINF:0,Hitradio Polska country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="eurodisco & italo disco new generation italo disco spacesynth pop 80's" homepage="https://www.hitradio.pl/",Hitradio Polska
 http://51.255.8.139:9090/stream
-#EXTINF:0,Radio Kolor country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiokolor.pl/wp-content/uploads/2023/11/Logo_poziom-kolor-e1700132634498-1024x438.png" country="Poland" codec="AAC" stream_type="generic" homepage="https://radiokolor.pl/",Radio Kolor
 https://stream.rcs.revma.com/zbq79057xd3vv
-#EXTINF:0,Katolickie Radio Rzeszow - VIA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="christian" homepage="http://www.radiovia.com.pl/",Katolickie Radio Rzeszow - VIA
 http://62.133.128.18:8040/
-#EXTINF:0,Radio RAM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://play-lh.googleusercontent.com/_MXuB2xh6iYn9K-taAqo7vWYukplVJR2rih0kccf4DDezJ6ahiiK2jLOyx9LaBjNqw=w240-h480-rw" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,jazz,local radio" homepage="https://www.radioram.pl/",Radio RAM
 http://stream4.nadaje.com:9220/ram
-#EXTINF:0,SUPER NOWA RZESZÓW country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://supernowa.pl/",SUPER NOWA RZESZÓW
 http://ic1.smcdn.pl/1240-1.mp3
-#EXTINF:0,PR PRZEBOJE PRL country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" tags="music" homepage="https://moje.polskieradio.pl/Default.aspx?all=1",PR PRZEBOJE PRL
 https://mpantusa-danidi01.radioca.st/id1
-#EXTINF:0,Antyradio Classic Rock country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.antyradio.pl/design/player_antyradio/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Classic-Rock",Antyradio Classic Rock
 https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01
-#EXTINF:0,ESKA - Do Pracy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,pop,rock" homepage="https://www.eska.tv/",ESKA - Do Pracy
 https://waw.ic.smcdn.pl/6140-1.mp3
-#EXTINF:0,WCPY 92.7 Chicago country="United States" countrycode="US" language="English, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English, Polish" tvg-logo="https://polski.fm/wp-content/uploads/2018/06/polski-fm-logo.png" country="United States" codec="MP3" bitrate="128" homepage="https://polski.fm/",WCPY 92.7 Chicago
 https://usa8.fastcast4u.com/proxy/live?mp=/1
-#EXTINF:0,msRADIO 90s OK country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" tags="90s" homepage="https://audio.msradio.pl/public/msradio",msRADIO 90s OK
 http://audio.msradio.pl/listen/msradio/radio.mp3
-#EXTINF:0,ESKA - Summer City country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,pop" homepage="https://www.eska.tv/",ESKA - Summer City
 https://waw.ic.smcdn.pl/6120-1.mp3
-#EXTINF:0,Radioparty.pl Energy2000 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radioparty.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="party" homepage="http://www.radioparty.pl/kanalenergy2000.html",Radioparty.pl Energy2000
 http://energy2000.radioparty.pl:8005/
-#EXTINF:0,Polskie Radio RDC - Radio Dla Ciebie country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rdc.pl/favicon.ico" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="polskieradio,public radio" homepage="http://www.rdc.pl/",Polskie Radio RDC - Radio Dla Ciebie
 http://stream2.nadaje.com:11140/rdc
-#EXTINF:0,Radio Gdansk country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiogdansk.pl/wp-content/uploads/2020/12/cropped-favicon-180x180.png" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="http://radiogdansk.pl/",Radio Gdansk
 http://stream.task.gda.pl:8000/rg1
-#EXTINF:0,JEDYNKA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240209_103039189.jpg?alt=media&token=6aa71f56-8a3e-42d2-a0d8-5e5293766afd" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="public" homepage="https://jedynka.polskieradio.pl/",JEDYNKA
 http://stream3.polskieradio.pl:8900/;
-#EXTINF:0,Antyradio Hard country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-antyradio/kanaly-muzyczne/antyradio-hard/710016-10-pol-PL/Antyradio-Hard_size-228x228.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Hard",Antyradio Hard
 https://an05.cdn.eurozet.pl/ANTHAR.mp3
-#EXTINF:0,Radio Park FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://www.radiopark.com.pl/",Radio Park FM
 http://sluchaj.radiopark.com.pl:8048/
-#EXTINF:0,Radio Pogoda Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx.radiopogoda.pl/extension/radiopogoda/design/standard/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news,oldies" homepage="https://radiopogoda.pl/",Radio Pogoda Poznań
 http://stream30.radiostream.pl/tuba138-1.mp3
-#EXTINF:0,Radio ZW country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="https://www.radiozw.com.pl/wp-content/uploads/2025/01/RZW-logo-www-darkmode_109.jpg" country="Poland" codec="AAC+" bitrate="64" tags="dance,local radio" homepage="https://www.radiozw.com.pl/",Radio ZW
 http://stream2.nadaje.com:8022/;stream
-#EXTINF:0,Złote Przeboje Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://static.fm.tuba.pl/stations/_img/zlote-przeboje_512.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="adult contemporary,oldies" homepage="http://zloteprzeboje.tuba.pl/",Złote Przeboje Poznań
 http://radiostream.pl/tuba8926-1.mp3
-#EXTINF:0,Meloradio FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop" homepage="https://www.meloradio.pl/",Meloradio FM
 https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5
-#EXTINF:0,Polskie Radio Katowice country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radio.katowice.pl/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="polskieradio,public radio" homepage="http://www.radio.katowice.pl/",Polskie Radio Katowice
 http://stream4.nadaje.com:9212/radiokatowice
-#EXTINF:0,radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://teoriachaosu.info/wp-content/plugins/under-construction-page/themes/images/favicon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://teoriachaosu.info/",radio
 https://c16.radioboss.fm:18014/stream
-#EXTINF:0,Radio Disco Party - Disco Impreza country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="90s,dance" homepage="https://discoparty.pl/",Radio Disco Party - Disco Impreza
 https://s3.slotex.pl/shoutcast/7046/stream
-#EXTINF:0,Radio JARD country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" homepage="https://radio.jard.pl/",Radio JARD
 http://online.jard.pl:8744/jard1
-#EXTINF:0,ESKA 2 KONIN country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240111_125518184.jpg?alt=media&token=b27ab716-a727-4bea-ad7a-31db9f6bb74c" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://dwa.eska.pl/rozrywka/radio-eska-2-online-gdzie-sluchac-radia-w-internecie-czestotliwosc-aa-tj7N-ebxA-NdWK.html",ESKA 2 KONIN
 http://ic1.smcdn.pl/1530-1.mp3
-#EXTINF:0,Antyradio (Katowice) country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="https://www.antyradio.pl/",Antyradio (Katowice)
 http://an01.cdn.eurozet.pl/ant-kat.mp3
-#EXTINF:0,Rockserwis.fm country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rockserwis.fm/favicon.ico" country="Poland" codec="MP3" stream_type="generic" tags="avant-garde,rock" homepage="http://www.rockserwis.fm/",Rockserwis.fm
 http://stream9.nadaje.com:8002/live
-#EXTINF:0,Polskie Radio Czwórka country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/79/Czwórka_Polskie_Radio.jpg" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="polish,public radio",Polskie Radio Czwórka
 https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8
-#EXTINF:0,Radio Jasna Gora country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="icecast" tags="religion" homepage="http://www.radiojasnagora.pl/",Radio Jasna Gora
 http://online.radiojasnagora.pl:8000/rjg
-#EXTINF:0,Radioparty.pl House Party country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioparty.pl/images/radioparty2017.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="house" homepage="https://radioparty.pl/kanalhouse.html",Radioparty.pl House Party
 http://house.radioparty.pl:8010/
-#EXTINF:0,Radio Silesia country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="catholic" homepage="http://www.silesia.fm/",Radio Silesia
 http://s1.slotex.pl:7926/
-#EXTINF:0,ESKA POZNAŃ country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240110_150439740.jpg?alt=media&token=879bb2b7-8416-4957-b2dd-4bcdc67e6898" country="Poland" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://www.eska.pl/poznan/",ESKA POZNAŃ
 https://ic2.smcdn.pl/2140-1.aac
-#EXTINF:0,Radio Kampus country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiokampus.waw.pl/logo192.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radiokampus.waw.pl/",Radio Kampus
 http://193.0.98.66:8005/
-#EXTINF:0,Radio RMF MAXX country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfmaxx.pl/assets-22/images/logo-pink.png" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" tags="pop" homepage="https://www.rmfmaxx.pl/",Radio RMF MAXX
 http://rs202-krk.rmfstream.pl/RMFMAXXX48
-#EXTINF:0,Off Radio Krakow country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://off.radiokrakow.pl/img/icons/apple-touch-icon-152x152.png" country="Poland" codec="MP3" stream_type="generic" tags="underground" homepage="http://off.radiokrakow.pl/",Off Radio Krakow
 http://stream4.nadaje.com:13332/offradiokrakow
-#EXTINF:0,PR KIEROWCÓW country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="info music" homepage="https://radiokierowcow.pl/",PR KIEROWCÓW
 https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
-#EXTINF:0,Red7.pl - Kanał Główny country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://red7.pl/img/clubdj-app.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="club,dance,electronic,house,muzyka do pracy,muzyka klubowa,polskie radio,radio internetowe,techno" homepage="https://red7.pl/",Red7.pl - Kanał Główny
 https://s.red7.pl/stream256
-#EXTINF:0,VOX FM DISCO PARTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://supernowa.pl/",VOX FM DISCO PARTY
 http://ic1.smcdn.pl/6180-1.mp3
-#EXTINF:0,RMF Polskie przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="polish pop music" homepage="http://www.rmfon.pl/play,9",RMF Polskie przeboje
 http://195.150.20.8/PPRZEBOJE
-#EXTINF:0,RMF Classic Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rock,metal" homepage="https://www.rmfon.pl/play,2#p",RMF Classic Rock
 https://rs201-krk.rmfstream.pl/rmf_classic_rock
-#EXTINF:0,Radio Alesia country="Belarus" countrycode="BY" language="belarusian,moldovian,polish,russian,ukrainian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,moldovian,polish,russian,ukrainian" country="Belarus" codec="UNKNOWN" hls="1" tags="folk,folk rock" homepage="https://alesia.live/",Radio Alesia
 https://hls.alesia.live/alesia/aac_hifi.m3u8
-#EXTINF:0,ESKA - Impreska country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://ecsmedia.pl/c/impreska-volume-4-w-iext120267303.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,pop rock" homepage="https://www.eska.tv/",ESKA - Impreska
 https://waw.ic.smcdn.pl/6030-1.mp3
-#EXTINF:0,Radio Glos country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radioglos.pl/images/portal/favicon.ico" country="Poland" codec="MP3" bitrate="320" stream_type="icecast" tags="christian" homepage="http://www.radioglos.pl/",Radio Glos
 http://87.204.92.180:8000/
-#EXTINF:0,Polskie Radio - Czwórka (Program 4) (AAC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="192" stream_type="generic" tags="alternative" homepage="https://www.polskieradio.pl/10,Czworka",Polskie Radio - Czwórka (Program 4) (AAC+)
 http://stream3.polskieradio.pl:8956/;
-#EXTINF:0,CKWR 98.5  "Real Community Radio" Kitchener， ON country="Canada" countrycode="CA" language="chinese,croatian,english,polish" codec="AAC+"
+#EXTINF:-1 tvg-country="CA" tvg-language="chinese,croatian,english,polish" tvg-logo="https://media.socastsrm.com/uploads/station/1859/site_header_logo-5df3ffce8edd3.png" country="Canada" codec="AAC+" bitrate="96" stream_type="generic" tags="community radio,multingual" homepage="https://ckwr.com/",CKWR 98.5  "Real Community Radio" Kitchener, ON
 https://stream2.statsradio.com:8150/stream
-#EXTINF:0,RADIO CLUB DJ country="Poland" countrycode="PL" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" tvg-logo="https://radioclubdj.prv.pl/rcd.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance" homepage="https://radioclubdj.prv.pl/",RADIO CLUB DJ
 http://4stream.pl:18272/stream
-#EXTINF:0,Radio Dwójka (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="320" stream_type="generic" tags="polskieradio" homepage="http://www.polskieradio.pl/8,Dwojka",Radio Dwójka (AAC)
 http://mp3.polskieradio.pl:8952/
-#EXTINF:0,Radio Mbox - Disco Polo country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiombox.pl/MboxKwadr120x120.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="dance,disco polo" homepage="https://radiombox.pl/",Radio Mbox - Disco Polo
 http://s3.slotex.pl:7222/stream
-#EXTINF:0,Meloradio Wrocław country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-meloradio/kanaly-muzyczne/meloradio-wroclaw/1728818-6-pol-PL/Meloradio-Wroclaw_size-140x140.webp" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,pop" homepage="https://www.meloradio.pl/",Meloradio Wrocław
 https://ml02.cdn.eurozet.pl/mel-wro.mp3
-#EXTINF:0,Bonton Chełm country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional radio" homepage="https://www.radiobonton.pl/",Bonton Chełm
 http://streaming.inten.pl:8022/bonton.mp3
-#EXTINF:0,Radio Złote Przeboje Białystok country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/be/dd/13784/1/c300.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://zloteprzeboje.tuba.pl/zloteprzeboje/0,102048.html?tag=bia%B3ystok",Radio Złote Przeboje Białystok
 https://radiostream.pl/tuba8900-1.mp3?cache=1647512038
-#EXTINF:0,Radio DOXA country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" tags="misc" homepage="http://www.doxa.fm/",Radio DOXA
 http://shot.inten.pl:10000/
-#EXTINF:0,Melo Radio Śląsk (Katowice) country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic,pop" homepage="https://player.meloradio.pl/",Melo Radio Śląsk (Katowice)
 https://ml01.cdn.eurozet.pl/mel-ktw.mp3
-#EXTINF:0,Disco Party - Lata 90. country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop" homepage="https://discoparty.pl/",Disco Party - Lata 90.
 https://s3.slotex.pl:7170/stream
-#EXTINF:0,Radio Olsztyn country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="https://www.radioolsztyn.pl/",Radio Olsztyn
 https://rostr1.radioolsztyn.pl:8443/RO
-#EXTINF:0,RMF PRL country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,38",RMF PRL
 http://195.150.20.8/PRL
-#EXTINF:0,Nasz Hajmat country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://naszhajmat.eu/images/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="folk,silesia" homepage="https://naszhajmat.eu/",Nasz Hajmat
 https://s3.slotex.pl:7126/stream
-#EXTINF:0,RMF 80s Disco country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="dance" homepage="http://www.rmfon.pl/play,109",RMF 80s Disco
 http://195.150.20.9/80SDISCO
-#EXTINF:0,MC Radio country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://cdn-profiles.tunein.com/s103210/images/logoq.png" country="Poland" codec="AAC+" bitrate="88" stream_type="generic" tags="pop" homepage="http://mcradio.pl/",MC Radio
 http://stream4.nadaje.com:8624/mcradio
-#EXTINF:0,Radio 5 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radio5.com.pl/favicon.ico" country="Poland" codec="MP3" bitrate="256" stream_type="generic" homepage="https://radio5.com.pl/",Radio 5
 https://streaming.radio5.com.pl:8888/radio5suwalki
-#EXTINF:0,Paranormalium {very low bitrate) country="Poland" countrycode="PL" language="polish" codec="OGG"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="OGG" homepage="http://paranormalium.pl/",Paranormalium {very low bitrate)
 https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8
-#EXTINF:0,24Dubstep.pl || DropZone Radio country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://24dubstep.pl/wp-content/uploads/2020/10/xcropped-logo_po_kompresji.png.pagespeed.ic.YxsjiF_JYL.webp" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="electronic,drill,riddim,hip-hop" homepage="https://24dubstep.pl/",24Dubstep.pl || DropZone Radio
 https://stream.24dubstep.pl/radio/8000/mp3_normal
-#EXTINF:0,PLANETA FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.planetafm.pl/wp-content/uploads/2018/08/planeta-ikona.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic" homepage="https://planetafm.pl/",PLANETA FM
 http://pl01.cdn.eurozet.pl/pla-net.mp3
-#EXTINF:0,Radio Warszawa 106.2 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiowarszawa.com.pl/favicon.ico" country="Poland" codec="MP3" bitrate="256" stream_type="mp3_direct" homepage="http://www.radiowarszawa.com.pl/",Radio Warszawa 106.2
 http://streaming01.technologicznie.net:8765/radio_warszawa.mp3
-#EXTINF:0,RMF 70s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.rmfon.pl/play,45#p",RMF 70s
 http://31.192.216.7/70S
-#EXTINF:0,VOX FM 128kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.voxfm.pl/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.voxfm.pl/",VOX FM 128kbps
 https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm
-#EXTINF:0,Polskie Radio - Chopin (Radio Chopin) (AAC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://chopin.polskieradio.pl/images/favicon-32x32.png" country="Poland" codec="AAC+" bitrate="320" stream_type="generic" tags="chopin,classical" homepage="http://chopin.polskieradio.pl/",Polskie Radio - Chopin (Radio Chopin) (AAC+)
 http://stream3.polskieradio.pl:8960/;
-#EXTINF:0,SHMU FM country="United Kingdom" countrycode="GB" language="English, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English, Polish" tvg-logo="https://www.shmu.org.uk/sites/all/themes/shmu/images/logo2.png" country="United Kingdom" codec="MP3" bitrate="128" tags="community radio" homepage="https://www.shmu.org.uk/",SHMU FM
 http://stream.shmu.org.uk:8000/shmufm_high.mp3
-#EXTINF:0,Antyradio Made In Poland country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.antyradio.pl/design/player_antyradio/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="polish rock,rock" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Made-In-Poland",Antyradio Made In Poland
 https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04
-#EXTINF:0,Radio Dzwiek country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="240" hls="1" stream_type="hls" tags="adult alternative,alternative,alternative indie rock,alternative pop,rock,pop rock" homepage="https://radiodzwiek.slask.pl/",Radio Dzwiek
 https://streamhls.radiodzwiek.slask.pl/dzwiek/hls.m3u8
-#EXTINF:0,Radioparty.pl Vocal Trance country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioparty.pl/favicon.ico" country="Poland" codec="AAC" bitrate="64" stream_type="generic" tags="party,vocal trance" homepage="https://radioparty.pl/kanalvtrance.html",Radioparty.pl Vocal Trance
 http://s2.radioparty.pl:8025/vocaltrance
-#EXTINF:0,Radio Anime24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="anime,soundtracks" homepage="http://www.radioanime24.com/",Radio Anime24
 http://91.232.4.33:7028/;
-#EXTINF:0,BEZPIECZNA PODRÓŻ country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="info music" homepage="https://bezpiecznapodroz.org/",BEZPIECZNA PODRÓŻ
 https://ssl-1.radiohost.pl:9162/stream
-#EXTINF:0,Radio Muzyka Dwoch Serc country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="disco polo,folk,romantic" homepage="https://www.radiomuzykadwochserc.com/",Radio Muzyka Dwoch Serc
 http://s3.slotex.pl:7272/stream
-#EXTINF:0,RMF Gamemusic country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gamemusic.pl/wp-content/uploads/fbrfg/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="gamemusic,games,soundtrack,videogames" homepage="https://gamemusic.pl/",RMF Gamemusic
 http://195.150.20.243:8000/rmf_gamemusic
-#EXTINF:0,RMF Hip Hop country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="hip-hop" homepage="http://www.rmfon.pl/play,37",RMF Hip Hop
 http://195.150.20.8/HIPHOP
-#EXTINF:0,RMF Celtic country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="celtic" homepage="http://www.rmfon.pl/play,67",RMF Celtic
 http://31.192.216.7/CELTIC
-#EXTINF:0,Radio Śpioch country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="96" stream_type="generic" tags="dance,electronic,house,impreza,polska,polski rock,polskie radio,pop,rock,trance" homepage="https://radiospioch.pl/",Radio Śpioch
 http://s1.slotex.pl:7138/
-#EXTINF:0,Radio Baobab country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.radiobaobab.pl/radiobaobab/",Radio Baobab
 http://stream.radiobaobab.pl:8000/radiobaobab.mp3
-#EXTINF:0,Chilli ZET Salon polski country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.chillizet.pl/design/player_chillizet/images/logo--white.svg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://player.chillizet.pl/",Chilli ZET Salon polski
 https://ch03.cdn.eurozet.pl/CHIPOL.mp3
-#EXTINF:0,RMF 4 DANCE & RNB country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,rnb" homepage="https://www.rmfon.pl/play,96",RMF 4 DANCE & RNB
 https://rs6-krk2.rmfstream.pl/rmf_4
-#EXTINF:0,4Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://4music4l.panelradiowy.pl/images/logos/67022-48.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="game,news,pop" homepage="https://mta4life.pl/",4Music
 https://s1.slotex.pl/shoutcast/7102/stream
-#EXTINF:0,House of Funk country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="MP3" stream_type="generic" tags="house,electronic,funky house" homepage="https://houseoffunk.eu/",House of Funk
 https://houseoffunk.eu:8443/live
-#EXTINF:0,Kicks Fm country="United Kingdom" countrycode="GB" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Polish" country="United Kingdom" codec="MP3" bitrate="160" stream_type="generic" tags="general" homepage="https://www.kicks.fm/",Kicks Fm
 https://s6.citrus3.com:8452/stream
-#EXTINF:0,Public Health Radio Polish country="France" countrycode="FR" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="polish" country="France" codec="MP3" bitrate="128" tags="health,health programming,news" homepage="https://www/",Public Health Radio Polish
 https://publichealthradiopl.ice.infomaniak.ch/publichealthradiopl-128.mp3
-#EXTINF:0,Radio Pogoda Gdańsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiopogoda.pl/wp-content/uploads/sites/2/fbrfg/apple-touch-icon.png?v=2" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news,oldies" homepage="https://radiopogoda.pl/",Radio Pogoda Gdańsk
 http://radiostream.pl/tuba145-1.mp3
-#EXTINF:0,Radio Złote Przeboje - Bieszczady country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx.zloteprzeboje.pl/extension/radiozet-header-2/design/zloteprzeboje/images/logo.svg" country="Poland" codec="MP3" bitrate="128" tags="bieszczady,pop,sanok,solina,ustrzyki,wetlina" homepage="https://zloteprzeboje.pl/",Radio Złote Przeboje - Bieszczady
 https://radiostream.pl/tuba8946-1.mp3
-#EXTINF:0,Tail FM Poland country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://tail.5v.pl/kita.jpg" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="#90s,00's,2000s,alternative,poland,pop rock" homepage="https://tail.5v.pl/",Tail FM Poland
 http://play.ogon.ovh:8810/tail-fm
-#EXTINF:0,Radio Chrystusa Króla country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="catolic tradition" homepage="http://radiochrystusakrola.pl/",Radio Chrystusa Króla
 http://radiochrystusakrola.pl:8080/;stream.mp3
-#EXTINF:0,Radio Borowiaczek country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="disco polo,folk" homepage="https://radioborowiaczek.panelradiowy.pl/",Radio Borowiaczek
 http://s3.slotex.pl:7228/stream
-#EXTINF:0,Radio ZET 128 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.postimg.cc/BQmzGmPR/radio-zet-8fe59cd4.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://www.radiozet.pl/",Radio ZET 128
 https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
-#EXTINF:0,Eska - Rzeszów country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.eska.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.eska.pl/rzeszow/",Eska - Rzeszów
 http://ic1.smcdn.pl/2240-1.mp3
-#EXTINF:0,RMF Blues country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="blues" homepage="http://www.rmfon.pl/play,39",RMF Blues
 http://31.192.216.10/BLUES
-#EXTINF:0,Rock Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="polish,polish rock,rock" homepage="https://rockradio.tuba.pl/RockRadio/0,0.html",Rock Radio
 https://radiostream.pl/tuba8-1.mp3?cache=1650763965
-#EXTINF:0,RMF 80s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="80s" homepage="http://www.rmfon.pl/play,25",RMF 80s
 http://195.150.20.9/80S
-#EXTINF:0,RMF 90s country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="90s" homepage="http://www.rmfon.pl/play,46",RMF 90s
 http://31.192.216.7/90S
-#EXTINF:0,Radio Krakow country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" stream_type="generic" tags="news" homepage="http://www.radiokrakow.pl/",Radio Krakow
 http://stream3.nadaje.com:9116/radiokrakow
-#EXTINF:0,WKSU HD4 News & More country="United States" countrycode="US" language="english,hungarian,polish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,hungarian,polish" tvg-logo="https://live.ideastream.org/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="chopin,classical,news,opera,polish" homepage="https://www.ideastream.org/",WKSU HD4 News & More
 https://live.ideastream.org/wksu4.128.mp3
-#EXTINF:0,RMF Szanty country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.rmfon.pl/play,49#p",RMF Szanty
 http://217.74.72.11/SZANTY
-#EXTINF:0,Lem FM country="Poland" countrycode="PL" language="carpatho-rusyn,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="carpatho-rusyn,polish" tvg-logo="https://www.lem.fm/wp-content/uploads/2018/05/cropped-logo-stina-1-180x180.png" country="Poland" codec="MP3" stream_type="generic" tags="lemko,polish,polski,rusinski,rusyn,emko" homepage="https://www.lem.fm/",Lem FM
 https://n0c.radiojar.com/2fa0gbhr9bhvv?rj-ttl=5&rj-tok=AAABh7kj8tYAECMngkiX78DmuA
-#EXTINF:0,Żak - Studenckie Radio Politechniki Łódzkiej country="Poland" countrycode="PL" language="polish" codec="OGG"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.zak.lodz.pl/favicon.ico" country="Poland" codec="OGG" stream_type="icecast" tags="alternative,student,university radio,university" homepage="https://www.zak.lodz.pl/",Żak - Studenckie Radio Politechniki Łódzkiej
 http://lodz.radio.pionier.net.pl:8000/radiozak.ogg
-#EXTINF:0,RMF24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmf24.pl/i/2022/favicon/apple-icon-120x120.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rmf24.pl/radio",RMF24
 http://rmfstream1.interia.pl/rmf_24
-#EXTINF:0,Radio RMF24.pl country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock,news,pop,pop rock" homepage="https://radio.rmf24.pl/",Radio RMF24.pl
 https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
-#EXTINF:0,Proradio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.proradio.pl/templates/it_blackwhite2/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="alternative,rock,polish rock,progressive,stoner rock" homepage="https://www.proradio.pl/",Proradio
 http://radiointernetowe.net:7802/
-#EXTINF:0,Polskie Radio Dzieciom country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl7cjFZEQL8Ap_j7lrlhjKvVWrUxrEAXdPlQ&s" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="kids" homepage="https://www.polskieradio.pl/18,radio-dzieciom",Polskie Radio Dzieciom
 https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
-#EXTINF:0,ZET DANCE country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx.radiozet.pl/extension/radiozet/design/standard/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="http://radiozet.pl/",ZET DANCE
 http://pl01.cdn.eurozet.pl/ZETDAN.mp3
-#EXTINF:0,Cmp3 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://cmp3.eu/img/cmp3-av.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="electronic" homepage="http://cmp3.eu/",Cmp3
 http://s.radiocmp3.eu/edm256
-#EXTINF:0,CoSTa's Ambient Radio country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://pc.costa-server.info.pl:11020/static/uploads/costas_ambient_radio/album_art.1745752871.jpg" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,electronic,psybient" homepage="https://pc.costa-server.info.pl:11020/public/costas_ambient_radio",CoSTa's Ambient Radio
 https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3
-#EXTINF:0,Radio DHT (kanał drugi) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="192" tags="dance,handsup,electronic,italodance,trance" homepage="https://radiodht.com/stream_second/",Radio DHT (kanał drugi)
 http://maggie.torontocast.com:8100/stream/3/
-#EXTINF:0,Polka Jammer Station country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="polka" homepage="http://polishpolka.org/",Polka Jammer Station
 http://199.58.161.66/
-#EXTINF:0,Radioparty.pl country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioparty.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://radioparty.pl/",Radioparty.pl
 http://s7.radioparty.pl:8000/
-#EXTINF:0,Trendy Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.trendyradio.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://www.trendyradio.pl/",Trendy Radio
 http://stream.trendyradio.pl:8000/h
-#EXTINF:0,RMF Gold country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="oldies" homepage="http://www.rmfon.pl/play,15",RMF Gold
 http://195.150.20.9/GOLD
-#EXTINF:0,RMF Ballady country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ballads,nostalgia" homepage="http://www.rmfon.pl/play,93",RMF Ballady
 http://195.150.20.7/NOSTALGIA
-#EXTINF:0,Polskie Radio Poznań country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiopoznan.fm/v3/img/logo.png" country="Poland" codec="MP3" bitrate="96" stream_type="generic" homepage="http://radiopoznan.fm/",Polskie Radio Poznań
 http://stream4.nadaje.com:8578/poznan
-#EXTINF:0,ESKA GO country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://supernowa.pl/",ESKA GO
 http://ic1.smcdn.pl/6200-1.mp3
-#EXTINF:0,RMF Party country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="party" homepage="http://www.rmfon.pl/play,23",RMF Party
 http://195.150.20.7/PARTY
-#EXTINF:0,Antyradio Unplugged country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.antyradio.pl/design/player_antyradio/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Unplugged",Antyradio Unplugged
 https://an05.cdn.eurozet.pl/ANTUNP.mp3
-#EXTINF:0,Radio Lipsko country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="48" tags="oldies,pop" homepage="https://www.facebook.com/radiolipsko",Radio Lipsko
 http://s1.slotex.pl:7298/;
-#EXTINF:0,RMF Polski Hip Hop country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf polski hip hop" homepage="https://www.rmfon.pl/",RMF Polski Hip Hop
 http://217.74.72.10/rmf_trend_sounds
-#EXTINF:0,Radio Bielsko country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiobielsko.pl/wp-content/uploads/2024/01/cropped-favicon-1-192x192.png" country="Poland" codec="MP3" stream_type="generic" tags="dance,news,local radio,polish,polish rock,pop,rock" homepage="https://www.radiobielsko.pl/",Radio Bielsko
 https://stream.rcs.revma.com/062uq3z3kwzuv
-#EXTINF:0,Rmf Fm Polska country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.gruparmf.pl/_files/Upload/Files/Presspack/GRUPA_RMF.png" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.rmfon.pl/play,5#p",Rmf Fm Polska
 https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48
-#EXTINF:0,EL-Stacja HQ country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://el-stacja.pl/assets/img/favicon.ico" country="Poland" codec="MP3" bitrate="320" stream_type="icecast" tags="chillout,electronic" homepage="https://el-stacja.pl/",EL-Stacja HQ
 http://radio.el-stacja.pl:8000/elstacja320mp3
-#EXTINF:0,Polmax Kolędy country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://polmaxfm.github.io/images/logo-zima.png" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="christmas" homepage="https://polmaxfm.github.io/polmax-koledy.html",Polmax Kolędy
 https://stream.zeno.fm/vorzdeodup8uv
-#EXTINF:0,Radio Jedynka country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="192" stream_type="generic" tags="polskieradio" homepage="http://www.polskieradio.pl/7,Jedynka",Radio Jedynka
 http://mp3.polskieradio.pl:8950/
-#EXTINF:0,Radio Sto country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Rcf6SKNfxtELLaV2TemctJ8hKtZvb5H_L0AaNvlY6SakNngAT2Yo_nOYbJpCjFYnKhhp46_MION6-dobNEIhUcEUZ78akYtxvns9VTHJRovf6-U2Yh-seemGxhwzoBq7YJ4WLwW7Lb0zHSwQ9noF5WsiisxZIdEtMvQKUGU2xYJ1q7fdYGuzgE4TcUU/s16000/r100logo.jpeg" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="classic hip hop,dance,electronic,house,pop,trance" homepage="https://radiosto.blogspot.com/",Radio Sto
 http://s3.slotex.pl:7278/stream
-#EXTINF:0,Radio Fara country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="icecast" tags="christian" homepage="http://www.przemyska.pl/radiofara",Radio Fara
 http://62.133.128.22:8000/
-#EXTINF:0,Radio Rekord FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiorekord.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.radiorekord.pl/",Radio Rekord FM
 http://stream2.nadaje.com:8108/
-#EXTINF:0,Radio Zet na Rower -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-radio-zet/kanaly-muzyczne/radio-zet-na-rower/2014099-20-pol-PL/Radio-ZET-na-Rower_social_share.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,hits,pop,top 40" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-na-Rower",Radio Zet na Rower -om
 https://zt06.cdn.eurozet.pl/ZETNAR.mp3?t=1709720397160?redirected=06
-#EXTINF:0,Radio Pielgrzym - pieśni po polsku country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="http://www.radiopielgrzym.pl/",Radio Pielgrzym - pieśni po polsku
 http://shoutcast.com.pl:9444/
-#EXTINF:0,Meloradio Kielce country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx.meloradio.pl/design/meloradio/images/favicons/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" tags="contemporary hit radio,dance" homepage="https://www.meloradio.pl/",Meloradio Kielce
 https://ml03.cdn.eurozet.pl/mel-klc.mp3
-#EXTINF:0,Radio Mbox country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="twoja muzyczna paczka" homepage="https://radiombox.pl/",Radio Mbox
 http://panel.radiombox.pl/radio/8000/RadioMbox128
-#EXTINF:0,Disco Radio country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="MP3" bitrate="320" tags="dance,dj mix,eurodance" homepage="https://discoradio.pl/",Disco Radio
 http://kiyi.radioca.st:8108/stream
-#EXTINF:0,Kiss FM Poland country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="dance,hits,oldies" homepage="https://kissfm.radioo.eu/",Kiss FM Poland
 https://streaming.g-news.pl:8090/kissfm
-#EXTINF:0,Radio Polska NL country="Netherlands" countrycode="NL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="polish" country="Netherlands" codec="MP3" bitrate="192" tags="polish,pop,rock" homepage="https://radiopolskanl.nl/",Radio Polska NL
 https://stream.radiopolskanl.nl/listen/radiopolskanl/radio.mp3
-#EXTINF:0,Radioparty.pl Trance Party country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioparty.pl//favicon.ico" country="Poland" codec="AAC" bitrate="64" stream_type="generic" tags="trance" homepage="http://www.radioparty.pl/kanaltrance.html",Radioparty.pl Trance Party
 http://trance.radioparty.pl:8015/
-#EXTINF:0,Radioparty.pl ACC+ country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioparty.pl/favicon.ico" country="Poland" codec="AAC" bitrate="64" stream_type="generic" tags="dance,vixa" homepage="https://radioparty.pl/",Radioparty.pl ACC+
 http://s2.radioparty.pl:7000/stream64aac
-#EXTINF:0,Radio Q 100，7FM - Lokalne radio z Kutna country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radioq.fm/images/favicon-radioQ.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radioq.fm/",Radio Q 100,7FM - Lokalne radio z Kutna
 http://79.188.161.82:8020/;stream.mp3
-#EXTINF:0,Radio Palotti FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://pallotti.fm/wp-content/uploads/2019/05/cropped-21317872_1524090340970838_3030353127568884450_n-192x192.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="christian,education,prayers,talk" homepage="https://pallotti.fm/",Radio Palotti FM
 https://s1.slotex.pl:7074/stream
-#EXTINF:0,Polskie Radio 1030 Chicago WNVR country="United States" countrycode="US" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,polish" tvg-logo="https://polskieradio.com/wp-content/uploads/2019/11/polskie-radio-logo.png" country="United States" codec="MP3" bitrate="128" tags="community,entertainment,news,polish,talk" homepage="https://polskieradio.com/",Polskie Radio 1030 Chicago WNVR
 https://s1.reliastream.com/proxy/polskieradio?mp=/stream
-#EXTINF:0,RMF 5 Lagodne Przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="soft pop" homepage="http://www.rmfon.pl/play,97",RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
-#EXTINF:0,bounce country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://d3npyywa6qnolf.cloudfront.net/prod/user/1044844/eyJ1cmwiOiJodHRwczpcL1wvcGF0cm9uaXRlLnBsXC91cGxvYWRcL3VzZXJcLzEwNDQ4NDRcL2ZpbGUtYnJvd3NlclwvaW1hZ2VzXC8xNzUwMjAzMTQzXzY4NTFmYjA3ZDZjZDQucG5nIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJwbmcifX0%3D/d%2BuxO4ADmC3iAXP1u1JSH85q8q66v0gVRTLbFRgJbio%3D" country="Poland" codec="AAC+" bitrate="256" homepage="https://bounce.radio/",bounce
 https://streaming.bounce.radio/streamhd
-#EXTINF:0,DJ Tekness country="Germany" countrycode="DE" language="Dutch, English, German, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="Dutch, English, German, Polish" tvg-logo="https://images.zeno.fm/fCS9fWGewb82lLTkE3SysLabZf5XxM7VSNt3NGvwA-g/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUN3Z0tIRi1Rb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJcExUZTZnc01vZ0VFZW1WdWJ3L2ltYWdlLw.webp?u=Fri%20Aug%2026%2021:11:44%20UTC+0000%202022" country="Germany" codec="MP3" tags="house,techno" homepage="https://youtube.com/user/youness666b?sub_confirmation=1",DJ Tekness
 http://stream.zeno.fm/xcmv558wquhvv
-#EXTINF:0,Program 3 (Trójka) language="polish" codec="MP3"
+#EXTINF:-1 tvg-language="polish" codec="MP3" bitrate="192" tags="alternative,jazz,rock",Program 3 (Trójka)
 http://mp3.polskieradio.pl:8904/;.mp3
-#EXTINF:0,Mazurske Radijo country="Poland" countrycode="PL" language="masurian,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="masurian,polish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FosH77pgcbFOLv3p9n5qf4IX8PM5K2D7_ee2-uLCO5P4%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJeFpMSjl3Z01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJLWZyNnZ3Z01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE3MDI2MzU0NDYwMDA.webp&w=1920&q=100" country="Poland" codec="MP3" bitrate="128" tags="talk" homepage="https://zeno.fm/radio/mazurske-radijo/",Mazurske Radijo
 https://stream-172.zeno.fm/h6af85mhunhvv
-#EXTINF:0,Radio Emaus country="Poland" countrycode="PL" language="polish" codec="OGG"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioemaus.pl/app/uploads/2019/11/cropped-avatar-180x180.png" country="Poland" codec="OGG" bitrate="128" stream_type="icecast" tags="christian" homepage="http://www.radioemaus.pl/",Radio Emaus
 http://stream.radioemaus.pl:8000/oggstream
-#EXTINF:0,RMF DANCE FAKTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://rmfon.pl/",RMF DANCE FAKTY
 http://195.150.20.7/rmf_dance_f
-#EXTINF:0,RMF Polski Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="polish rock,polski rock,rock" homepage="https://www.rmfon.pl/play,36#p",RMF Polski Rock
 http://195.150.20.9/rmf_polski_rock
-#EXTINF:0,Radio Mirage - Italo Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.radiomirage.net/kanal-italodance/",Radio Mirage - Italo Dance
 https://ssl-1.radiohost.pl:9569/stream
-#EXTINF:0,I Love Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://s3.slotex.pl:7150/",I Love Music
 https://s3.slotex.pl:7150/stream
-#EXTINF:0,Norda FM country="Poland" countrycode="PL" language="cassubian,polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="cassubian,polish" tvg-logo="https://norda.fm/wp-content/uploads/2023/07/fav.png" country="Poland" codec="AAC" bitrate="130" hls="1" stream_type="hls" homepage="https://www.nordafm.pl/",Norda FM
 http://ls.tkchopin.pl:1935/norda/nordafm_aac_128/playlist.m3u8
-#EXTINF:0,RMF Relaks country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ambient" homepage="http://www.rmfon.pl/play,116",RMF Relaks
 http://31.192.216.8/RELAKS
-#EXTINF:0,RMF Dla dzieci country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="kids" homepage="http://www.rmfon.pl/play,43",RMF Dla dzieci
 http://195.150.20.8/BABY
-#EXTINF:0,RMF Sloneczne Przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="pop" homepage="http://www.rmfon.pl/play,10",RMF Sloneczne Przeboje
 http://195.150.20.8/SPRZEBOJE
-#EXTINF:0,RMF Rock country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock" homepage="http://www.rmfon.pl/play,1",RMF Rock
 http://195.150.20.7/ROCK
-#EXTINF:0,Radio Italo4you 64kbps country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s98663q.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radioitalo4you.net/",Radio Italo4you 64kbps
 http://s0.radiohost.pl:8018/Italo4you
-#EXTINF:0,RMF Top 30 dance country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="https://www.rmfon.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf top 30 dance" homepage="https://www.rmfon.pl/play,119#p",RMF Top 30 dance
 https://rs102-krk-cyfronet.rmfstream.pl/rmf_top_5_dance
-#EXTINF:0,Meloradio Opole country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-meloradio/kanaly-muzyczne/meloradio-kluczbork/1863821-8-pol-PL/Meloradio-Kluczbork_size-140x140.webp" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://meloradio.pl/",Meloradio Opole
 https://ml02.cdn.eurozet.pl/mel-opl.mp3
-#EXTINF:0,RMF Cuba country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="cuban music" homepage="http://www.rmfon.pl/play,53",RMF Cuba
 http://31.192.216.8/CUBA
-#EXTINF:0,Radio Podlasie 2 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiopodlasie2019.panelradiowy.pl/images/logos/71481-58.png" country="Poland" codec="MP3" bitrate="64" tags="dance,local radio" homepage="https://radiopodlasie2019.panelradiowy.pl/radio",Radio Podlasie 2
 https://s3.slotex.pl:7438/stream/1/
-#EXTINF:0,Radio FAMA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiofama.com.pl/",Radio FAMA
 http://stream2.nadaje.com:8076/
-#EXTINF:0,Radio Start country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radio-start.panelradiowy.pl/images/logos/33085-66.png" country="Poland" codec="MP3" bitrate="128" tags="pop" homepage="https://radio-start.panelradiowy.pl/radio",Radio Start
 https://s1.slotex.pl/shoutcast/7644/stream
-#EXTINF:0,Radio Gra Wroclaw country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="https://radiogra.pl/",Radio Gra Wroclaw
 http://rmfstream2.interia.pl:8000/radio_gra
-#EXTINF:0,Katolickie Radio Podlasie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="96" stream_type="generic" tags="christian" homepage="http://www.radiopodlasie.pl/",Katolickie Radio Podlasie
 http://s1.slotex.pl:7038/
-#EXTINF:0,Radio Warmii i Mazur country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" homepage="https://radioolsztyn.pl/",Radio Warmii i Mazur
 https://rostr1.radioolsztyn.pl:8843/RWiM
-#EXTINF:0,Radio Chrzescijanin Muzyka instrumentalna country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiochrzescijanin.pl//favicon.ico" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://radiochrzescijanin.pl/",Radio Chrzescijanin Muzyka instrumentalna
 http://s1.slotex.pl:7172/
-#EXTINF:0,RMF PRL + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,38",RMF PRL + FAKTY
 http://195.150.20.8/PRLF
-#EXTINF:0,RMF Niezapomniane melodie + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,111",RMF Niezapomniane melodie + FAKTY
 http://31.192.216.10/NIEZAPOMNIANEMELODIEF
-#EXTINF:0,Radio RSC country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiorsc.pl/wp-content/uploads/2023/10/icon-radio-rsc-skierniewice.png" country="Poland" codec="MP3" tags="news,music,pop,skierniewice" homepage="https://radiorsc.pl/",Radio RSC
 https://stream.rcs.revma.com/94fud6a6z72vv
-#EXTINF:0,Radio RMF Classic country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfclassic.pl/dist-v2021/images/logo-ua.png?a" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rmfclassic.pl/",Radio RMF Classic
 https://rs103-krk-cyfronet.rmfstream.pl/rmf_classic
-#EXTINF:0,RMF FM 48 Kbps country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.postimg.cc/9FVktSTL/rmf-fm-cc5c0df7.png" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" tags="hits" homepage="https://www.rmf.fm/",RMF FM 48 Kbps
 https://rs101-krk.rmfstream.pl/RMFFM48
-#EXTINF:0,Radio Żuławy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" stream_type="generic" tags="elblag,zuawy" homepage="https://radiozulawy.pl/",Radio Żuławy
 https://stream.radiojar.com/q87xmtvrrg8uv
-#EXTINF:0,Radio Odzew country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://odzew.fm/wp-content/uploads/2022/06/cropped-Radio-ODZEW-logo-onred-1.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="alternative" homepage="https://odzew.fm/",Radio Odzew
 https://stream12.hosterion.pl/stream/odzew
-#EXTINF:0,MELORADIO POZNAŃ country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240110_153924874.jpg?alt=media&token=304f776c-906e-4d37-ba55-21b9831d3de6" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.meloradio.pl/",MELORADIO POZNAŃ
 http://ml03.cdn.eurozet.pl/mel-poz.mp3
-#EXTINF:0,Radio Wroclaw Kultura country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiowroclawkultura.pl/images/favicon/apple-touch-icon-144x144.png" country="Poland" codec="MP3" bitrate="128" tags="culture" homepage="http://www.radiowroclawkultura.pl/",Radio Wroclaw Kultura
 http://stream4.nadaje.com:9230/rwkultura
-#EXTINF:0,Radio Strefa Muzy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="culture,pop,science,talk" homepage="https://radiostrefamuzy.pl/",Radio Strefa Muzy
 https://radiosm.pl:8000/radio.mp3
-#EXTINF:0,Radio Sfera country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.sfera.umk.pl/wp-content/uploads/2025/01/cropped-favic_bright1_nobg-192x192.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,rock" homepage="https://www.sfera.umk.pl/",Radio Sfera
 http://158.75.34.231:8000/sfera.mp3
-#EXTINF:0,Radio Mrągowo country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiomragowo.pl/wp-content/uploads/2026/01/logo.webp" country="Poland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="country" homepage="https://radiomragowo.pl/",Radio Mrągowo
 https://stream.radiomragowo.pl/listen/radio_mragowo/radio.mp3?t=1773333890924
-#EXTINF:0,Fiorda.fm country="Poland" countrycode="PL" language="polish,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish,ukrainian" country="Poland" codec="MP3" bitrate="320" tags="dance,italodisco" homepage="https://radiofiorda.pl/",Fiorda.fm
 http://cast1.torontocast.com:2280/;?type=http&nocache=42
-#EXTINF:0,Radio Max Hit Polska country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiomaxhitpolska1.pl/wp-content/uploads/2024/09/cropped-323258144_1141304933418870_7733996194456816937_n.jpg" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="disco polo,pop" homepage="https://radiomaxhitpolska1.pl/",Radio Max Hit Polska
 http://s3.slotex.pl:7370/stream
-#EXTINF:0,Radio Mbox - Gold Hits country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="70s,80s,90s,pop" homepage="https://radiombox.pl/",Radio Mbox - Gold Hits
 http://s3.slotex.pl:7276/stream
-#EXTINF:0,Red7 - Kanał EDM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://red7.pl/img/edmdj-app.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="house,muzyka klubowa,polskie radio,techno,trance" homepage="https://red7.pl/",Red7 - Kanał EDM
 https://s.red7.pl/edm256
-#EXTINF:0,coloRadio+Zett country="Germany" countrycode="DE" language="czech,german,polish" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="czech,german,polish" tvg-logo="https://coloradio.org/wp-content/uploads/2023/06/coloRadioZett-Geraet.jpg" country="Germany" codec="MP3" bitrate="320" tags="coloradio,dab+,dreilandereck,dresden,emilautist,ostsachsen,radio zett,ronnyantenne,zittau" homepage="https://programm.coloradio.org/",coloRadio+Zett
 http://studio.coloradio.org:8000/coloradio-a.mp3
-#EXTINF:0,Radio Magic Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://panelradiowy.pl/images/playfacebook.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://radiomagicdance.panelradiowy.pl/radio",Radio Magic Dance
 http://s1.slotex.pl:7686/stream
-#EXTINF:0,Radio Łódź country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiolodz.pl/favicon.ico" country="Poland" codec="AAC" bitrate="160" stream_type="aac_direct" homepage="https://www.radiolodz.pl/",Radio Łódź
 http://217.113.224.171/RadioLodz-1-HQ.aac
-#EXTINF:0,Radio Afera country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.afera.com.pl/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative,rock" homepage="http://www.afera.com.pl/",Radio Afera
 http://radio.afera.com.pl/afera128.mp3
-#EXTINF:0,Radio DHT (kanał główny) country="Poland" countrycode="PL" language="english,polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="AAC+" bitrate="192" stream_type="generic" tags="aaa,alternative,oldies,pop,rock" homepage="https://www.radiodht.com/",Radio DHT (kanał główny)
 https://radiodht.com/stream_main/
-#EXTINF:0,Radio Mirage - Euro Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="euro disco,dance" homepage="https://radiomirage.net/radiochannel/euro-dance/",Radio Mirage - Euro Dance
 http://s0.radiohost.pl:9569/;
-#EXTINF:0,Spinacz country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="192" stream_type="generic" tags="dance" homepage="https://cinemamovies.pl/",Spinacz
 http://cinemamovies.pl:8563/
-#EXTINF:0,Schwendermarkt country="Austria" countrycode="AT" language="english,german,hungarian,polish,yugoslavian" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english,german,hungarian,polish,yugoslavian" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://laut.fm/schwendermarkt",Schwendermarkt
 https://laut.fm/schwendermarkt
-#EXTINF:0,DzikieRadio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://dzikieradio.pl/favicon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://dzikieradio.pl/",DzikieRadio
 https://ssl-1.radiohost.pl:11250/stream
-#EXTINF:0,NOTE.radio country="United Kingdom" countrycode="GB" language="English, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English, Polish" country="United Kingdom" codec="MP3" bitrate="128" tags="pop" homepage="https://www.note.radio/",NOTE.radio
 http://s5.citrus3.com:8028/stream
-#EXTINF:0,Radio Pasja Warszawa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,hits,pop,top 40" homepage="http://www.radiopasja.pl/",Radio Pasja Warszawa
 http://91.232.4.33:8049/stream2
-#EXTINF:0,RADIO ZAWIERCIE country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://radiozawiercie.pl/",RADIO ZAWIERCIE
 https://ssl-1.radiohost.pl:9078/live
-#EXTINF:0,Tyflo radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="icecast" tags="blindness" homepage="https://.tyflopodcast.net/",Tyflo radio
 http://radio.tyflopodcast.net/
-#EXTINF:0,Radio Chrześcijanin (Jakość dźwięku (MP3)) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiochrzescijanin.pl/obrazki/2015/11/radio113.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christian,jesus" homepage="https://radiochrzescijanin.pl/",Radio Chrześcijanin (Jakość dźwięku (MP3))
 http://s1.slotex.pl:7002/mountpoint
-#EXTINF:0,Radio Super FM 97，5 FM - Szczecin country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="adult contemporary,variety" homepage="https://super.fm/",Radio Super FM 97,5 FM - Szczecin
 https://stream.super.fm:8443/superfm.mp3?1703660705890
-#EXTINF:0,Radio Chrzescijanin - 2 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiochrzescijanin.pl/obrazki/2015/11/radio113.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christian,jesus" homepage="https://radiochrzescijanin.pl/",Radio Chrzescijanin - 2
 http://s1.slotex.pl:7002/;
-#EXTINF:0,Radio ZET 128 Kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.postimg.cc/G35rjL2K/radio-zet-8fe59cd4.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="95.6,hits" homepage="https://www.radiozet.pl/",Radio ZET 128 Kbps
 https://zt02.cdn.eurozet.pl/zet-old.mp3
-#EXTINF:0,Radio Kaszëbë country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiokaszebe.pl/wp-content/uploads/2022/12/cropped-favicon-32x32.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="regional radio,variety" homepage="https://radiokaszebe.pl/",Radio Kaszëbë
 http://x.radiokaszebe.pl:9000/
-#EXTINF:0,Radio Tango Uno country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://radiotangouno.pl/wp-content/uploads/2021/12/Radio-Tango-Uno.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="tango,tangos" homepage="https://radiotangouno.pl/",Radio Tango Uno
 https://radiotangouno-online.pl/radio/8000/radio.mp3
-#EXTINF:0,RMF 90s Dance country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="dance" homepage="http://www.rmfon.pl/play,130",RMF 90s Dance
 http://195.150.20.7/90SDANCE
-#EXTINF:0,Radio Kolobrzeg country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiokolobrzeg.pl/wp-content/uploads/2021/02/cropped-fav-copy-180x180.png" country="Poland" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://www.radiokolobrzeg.pl/",Radio Kolobrzeg
 http://graj.radiokolobrzeg.pl:8000/
-#EXTINF:0,Radio Misiek country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="biesiada,dance,folk,szlagry" homepage="http://polmaxfm.ga/misiek.html",Radio Misiek
 http://stream.zeno.fm/5hfdntgf8yzuv
-#EXTINF:0,Polmax FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="dance,discopolo,pop" homepage="http://polmaxfm.ga/",Polmax FM
 http://stream.zeno.fm/1gg3kbnzbceuv
-#EXTINF:0,MELORADIO FAST SONGS country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="https://meloradio.pl/",MELORADIO FAST SONGS
 http://ml02.cdn.eurozet.pl/MELFST.mp3
-#EXTINF:0,Katolickie Radio Diecezji Plockiej country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="160" stream_type="generic" tags="pop" homepage="http://www.krdp.fm/",Katolickie Radio Diecezji Plockiej
 http://s1.slotex.pl:7760/
-#EXTINF:0,Radio Mirage Prywatka country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="MP3" bitrate="256" tags="oldies,hits,pop,top 40" homepage="https://radiomirage.net/",Radio Mirage Prywatka
 http://91.232.4.33:7214/
-#EXTINF:0,U-RADIO TRANCE country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://uradio-staticfiles.s3.amazonaws.com/radioapp/images/apple-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="trance" homepage="http://uradio.com/",U-RADIO TRANCE
 http://stream.zeno.fm/n8yr1d9g9whvv
-#EXTINF:0,Konin FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="dance,disco polo,news,local radio,pop" homepage="http://konin.fm/",Konin FM
 http://stream2.technologicznie.net/konin.fm
-#EXTINF:0,Radio Pasja - Relaks country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="ambient" homepage="http://www.radiopasja.pl/",Radio Pasja - Relaks
 http://91.232.4.33:8102/
-#EXTINF:0,Supernova Party country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="https://uradio.pl/1374-radio-supernova-party.html",Supernova Party
 https://ic2.smcdn.pl/6160-1.mp3#Supernova_Party
-#EXTINF:0,Muzyczna Oaza country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://muzyczna-oaza.pl/",Muzyczna Oaza
 https://s3.slotex.pl:7100/stream
-#EXTINF:0,Radio Szczecin Extra country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="szczecin" homepage="http://radioszczecinextra.pl/",Radio Szczecin Extra
 http://stream3.nadaje.com:8200/szczecinfm
-#EXTINF:0,Antyradio Covers country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="covers,rock" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Covers",Antyradio Covers
 http://an.cdn.eurozet.pl/ANTCOV.mp3
-#EXTINF:0,ZET Pop Rock country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="zet pop rock" homepage="https://www.radiozet.pl/",ZET Pop Rock
 https://zt.cdn.eurozet.pl/ZETPRK.mp3
-#EXTINF:0,Radio Bunt country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgn05C7AHZIJxbF-4QmVxxsKiqAH32hayUcZyo3yHLd5wTvWkvFou52vRvDW8BjMjvv0Z8aXxKKW5KmkhtlM7HyGIsWXupCfHoPaQKiad2_pSbQMAm5vmEP5czFa0FSRm_rlUbzyjbaHktr/s878-r/RadioBunt+-+logo+poziome+28dayslater_czerwony.PNG" country="Poland" codec="MP3" bitrate="160" tags="alternative" homepage="https://www.radiobunt.com/",Radio Bunt
 https://cast6.asurahosting.com/proxy/radiobun/status-json.xsl
-#EXTINF:0,Radio Gra Torun country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="https://gra.fm/",Radio Gra Torun
 http://31.192.216.7:8000/radio_gra
-#EXTINF:0,RMF FITNESS FAKTY country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://rmfon.pl/",RMF FITNESS FAKTY
 http://195.150.20.7/rmf_fitness_f
-#EXTINF:0,Radio Chrzescijanin Dzieci country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiochrzescijanin.pl/obrazki/2015/11/radio113.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://radiochrzescijanin.pl/",Radio Chrzescijanin Dzieci
 http://s1.slotex.pl:7410/;
-#EXTINF:0,Radio Płońsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://static2.radioplonsk.pl/data/wysiwig/favicon.png" country="Poland" codec="MP3" bitrate="160" homepage="https://radioplonsk.pl/",Radio Płońsk
 http://stream.radioplonsk.pl:9360/
-#EXTINF:0,Radio Malbork country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://static2.radiomalbork.fm/data/wysiwig/532169_492610320769907_254398773_n.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiomalbork.fm/",Radio Malbork
 http://stream3.nadaje.com:9022/
-#EXTINF:0,Polskie Radio Program 2 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="320" stream_type="mp3_direct" tags="polskieradio,public radio" homepage="https://www.polskieradio.pl/8,Dwojka",Polskie Radio Program 2
 http://stream3.polskieradio.pl:8952/;.mp3
-#EXTINF:0,RMF Ballady + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ballads,nostalgia" homepage="http://www.rmfon.pl/play,93",RMF Ballady + FAKTY
 http://195.150.20.7/NOSTALGIAF
-#EXTINF:0,Wasze Radio FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.waszeradiofm.pl/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.waszeradiofm.pl/",Wasze Radio FM
 https://sluchaj.link:5443/wasze
-#EXTINF:0,Wesoła 43 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://panelradiowy.pl/images/playfacebook.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="folk" homepage="https://wesola43.panelradiowy.pl/radio",Wesoła 43
 http://s1.slotex.pl:7650/stream
-#EXTINF:0,RMF Reggae country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="reggae" homepage="http://www.rmfon.pl/play,40",RMF Reggae
 http://195.150.20.7/REGGAE
-#EXTINF:0,Radio pejpal country="Poland" countrycode="PL" language="English, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="English, Polish" tvg-logo="https://cdn.pejpal.cloud/psHost-2048.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,dance,djpatrys,party hits,partymix" homepage="https://radio.pejpal.cloud/",Radio pejpal
 https://radio.pejpal.cloud/stream
-#EXTINF:0,Radio Radom country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioradom.pl/radiodns/logo_600.png" country="Poland" codec="MP3" tags="adult contemporary / mix hits,hits,jazz,poland,pop,radom,rock" homepage="https://radioradom.pl/",Radio Radom
 http://stream6.nadaje.com:15292/radioradompl
-#EXTINF:0,Chillizet Ladies -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.chillizet.pl/var/player/storage/images/player-chillizet/kanaly-muzyczne/chillizet-ladies/710371-2-pol-PL/Chillizet-Ladies_social_share.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,hits,relax,singer-songwriter,jazz" homepage="https://player.chillizet.pl/Kanaly-muzyczne/Chillizet-Ladies",Chillizet Ladies -om
 https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01
-#EXTINF:0,Radio Rodzina country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.radiorodzina.pl/",Radio Rodzina
 http://sluchaj.radiorodzina.pl/RadioRodzinaWroclawLIVE.mp3
-#EXTINF:0,RMF Smooth Jazz country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="jazz" homepage="http://www.rmfon.pl/play,16",RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
-#EXTINF:0,RMF3 Pop Rock country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop rock" homepage="https://www.rmfon.pl/play,95",RMF3 Pop Rock
 http://195.150.20.8/RMF3
-#EXTINF:0,RMF Sloneczne Przeboje + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,10",RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
-#EXTINF:0,RMF Bravo + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,12",RMF Bravo + FAKTY
 http://31.192.216.8/BRAVOF
-#EXTINF:0,RMF Polska Alternatywa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="alternative" homepage="https://www.rmfon.pl/stacja/polskaalternartwa",RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
-#EXTINF:0,RMF MAXXX Hop bec country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,22",RMF MAXXX Hop bec
 http://31.192.216.10/HOPBEC
-#EXTINF:0,Leliwa country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://leliwa.pl/",Leliwa
 https://streaming.g-news.pl/radio/8050/leliwa
-#EXTINF:0,RMF Chillout + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.rmfon.pl/play,11",RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
-#EXTINF:0,RMF Chillout country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.rmfon.pl/play,11",RMF Chillout
 http://31.192.216.8/CHILLOUT
-#EXTINF:0,RMF PIOSENKA FILMOWA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf piosenka filmowa" homepage="https://www.rmfon.pl/",RMF PIOSENKA FILMOWA
 http://217.74.72.10/rmf_piosenka_filmowa
-#EXTINF:0,MDK Space Radio country="Mexico" countrycode="MX" language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" country="Mexico" codec="MP3" bitrate="160" tags="ambient,drone,electronic,experimental,experimental electronic music,glitch,idm,noise" homepage="http://mdkband.com/",MDK Space Radio
 https://radio.mdkband.com/stream.mp3
-#EXTINF:0,Supernova Super 13 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies" homepage="https://uradio.pl/1371-radio-supernova-super-13.html",Supernova Super 13
 https://ic2.smcdn.pl/6230-1.mp3#Supernova_Party
-#EXTINF:0,Radio Ocean Dusz country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiooceandusz.panelradiowy.pl//images/appleicon72.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiooceandusz.panelradiowy.pl/radio",Radio Ocean Dusz
 http://s1.slotex.pl:7022/
-#EXTINF:0,Zet 90s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.radiozet.pl/design/player_radiozet/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-90",Zet 90s
 https://zt02.cdn.eurozet.pl/ZET090.mp3
-#EXTINF:0,Slonskie Radio Hitmix country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.slonskieradiohitmix.eu/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.slonskieradiohitmix.eu/",Slonskie Radio Hitmix
 http://s1.slotex.pl:7294/
-#EXTINF:0,RMF LADY PANK country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="lady pank,rock" homepage="http://www.rmfon.pl/play,30",RMF LADY PANK
 http://195.150.20.9/LADYPANK
-#EXTINF:0,RMF Michael Jackson country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="jackson" homepage="http://www.rmfon.pl/play,73",RMF Michael Jackson
 http://195.150.20.9/MICHALEJACKSON
-#EXTINF:0,RMF Beatlemania country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="beatles" homepage="http://www.rmfon.pl/play,77",RMF Beatlemania
 http://195.150.20.8/BEATLEMANIA
-#EXTINF:0,Radio Centrum Rzeszow country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiocentrum.pl/wp-content/uploads/2015/08/cropped-ico1-192x192.png" country="Poland" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://radiocentrum.pl/",Radio Centrum Rzeszow
 http://62.93.41.27:8000/;stream/1
-#EXTINF:0,Radio Asymetria country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioasymetria.net/wp-content/uploads/2024/11/cropped-asy_icon-192x192.webp" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="alternative,alternative indie rock,alternative pop,rock,classic rock; alternative rock indie" homepage="https://radioasymetria.net/",Radio Asymetria
 https://evcast.mediacp.eu:1290/
-#EXTINF:0,RMF MAXX Hop bęc" country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf hop bec" homepage="https://www.rmfon.pl/",RMF MAXX Hop bęc"
 http://195.150.20.244/rmf_hop_bec
-#EXTINF:0,RMF POPLISTA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="muzic" homepage="https://www.rmf.fm/",RMF POPLISTA
 http://195.150.20.242:8000/rmf_poplista
-#EXTINF:0,RMF HOT NEW country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf hot new" homepage="http://rmfon.pl/",RMF HOT NEW
 http://195.150.20.245/rmf_hot_new
-#EXTINF:0,Radio Fiorda country="Poland" countrycode="PL" language="polish,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish,ukrainian" country="Poland" codec="MP3" bitrate="320" tags="80s,90s,dance,pop" homepage="https://radiofiorda.pl/",Radio Fiorda
 https://radiofiorda.pl/stream/
-#EXTINF:0,Damismania Dj Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://damisdjs.forumgreek.com/images/icons-120.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://damisdjs.forumgreek.com/",Damismania Dj Radio
 http://s1.slotex.pl:7512/
-#EXTINF:0,WPNA 103，1 FM country="United States" countrycode="US" language="English, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English, Polish" country="United States" codec="MP3" bitrate="128" homepage="https://wpna.fm/",WPNA 103,1 FM
 https://mercury.reliastream.com/proxy/wpnafmad?mp=/stream
-#EXTINF:0,RaveFM country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="AAC" stream_type="generic" tags="rave,techno,trance" homepage="https://facebook.com/RaveFM/",RaveFM
 http://ravefm.org:9850/ravefm
-#EXTINF:0,RMF 80s + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="80s" homepage="http://www.rmfon.pl/play,25",RMF 80s + FAKTY
 http://195.150.20.9/80SF
-#EXTINF:0,Radio Puzzle country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiopuzzle.vgh.pl/news.php",Radio Puzzle
 http://s1.slotex.pl:7572/
-#EXTINF:0,Radio Eska Starachowice country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://eska.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hits,pop" homepage="https://starachowice.eska.pl/",Radio Eska Starachowice
 https://ic1.smcdn.pl/2400-1.mp3
-#EXTINF:0,Radio Guardian country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioguardian.panelradiowy.pl/images/logos/70355-91.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="poetry,pop,rock" homepage="https://radioguardian.panelradiowy.pl/radio",Radio Guardian
 https://s1.slotex.pl/shoutcast/7508/stream
-#EXTINF:0,Radio Disco-Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="70,70s,80,80s,90,90s,dance,disco polo" homepage="https://radiodd.eu/",Radio Disco-Dance
 https://radiodd.cloud/radio/8000/radio.mp3
-#EXTINF:0,RMF Grunge + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="AAC+" bitrate="64" tags="rock" homepage="http://www.rmfon.pl/play,68",RMF Grunge + FAKTY
 http://195.150.20.7/GRUNGEF
-#EXTINF:0,Radio Orbit country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,rock,pop" homepage="https://radio-orbit.pl/",Radio Orbit
 https://s1.slotex.pl/shoutcast/7390/stream
-#EXTINF:0,Radio Kujawy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.kujawy.info/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="kujawy,wocawek" homepage="http://www.kujawy.info/",Radio Kujawy
 http://radio.kujawy.info:9940/
-#EXTINF:0,rockserwis.fm (ACC+) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" stream_type="aac_direct" homepage="https://rockserwis.fm/",rockserwis.fm (ACC+)
 http://stream9.nadaje.com:8002/live.aac
-#EXTINF:0,Radio ZET Kids country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiozet.pl/" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="kids,polish" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-Dla-Dzieci",Radio ZET Kids
 http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
-#EXTINF:0,Radio Starogard country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiostarogard.fm/landingpage.png" country="Poland" codec="MP3" homepage="http://www.radiostarogard.fm/",Radio Starogard
 http://stream.rcs.revma.com/5wegfyrra2zuv
-#EXTINF:0,Radio Moni Raj country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://panelradiowy.pl/images/playfacebook.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="folk,silesia" homepage="https://radio-moniraj.panelradiowy.pl/radio",Radio Moni Raj
 https://s1.slotex.pl/shoutcast/7646/stream
-#EXTINF:0,Radio Gorzów country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://radiogorzow.pl/",Radio Gorzów
 http://stream02.radiogorzow.pl:10115/
-#EXTINF:0,Radio Paweł country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="modular synthesis,remixes,retro electronica,synthwave" homepage="https://radiopawel.eu/",Radio Paweł
 https://s3.slotex.pl/shoutcast/7024/stream
-#EXTINF:0,RMF w pracy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,115",RMF w pracy
 http://31.192.216.10/WPRACY
-#EXTINF:0,RadioBEST.pl country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiobest.pl/images/max_400_400/langs/pl/logo/logo_www-1.png" country="Poland" codec="AAC" tags="country" homepage="https://radiobest.pl/",RadioBEST.pl
 https://stream.rcs.revma.com/k7z0hu129s3vv
-#EXTINF:0,Radio RMF MAXXX OLESNICA country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="48" homepage="https://www.rmfon.pl/stacja/rmf_maxxx_ole",Radio RMF MAXXX OLESNICA
 https://rs103-krk-cyfronet.rmfstream.pl/MAXXXOLE
-#EXTINF:0,Radio Chopin country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://moje.polskieradio.pl/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="classical" homepage="http://moje.polskieradio.pl/OtherChannels/Chopin.aspx",Radio Chopin
 http://stream3.polskieradio.pl:8910/
-#EXTINF:0,Radio SAR - Studencka Agencja Radiowa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://stream.radiosar.pl/logo.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="blues,gdansk,jazz,metal,poland,polish,politechnika gdanska,pop,rock,student,university radio,world" homepage="https://radiosar.pl/",Radio SAR - Studencka Agencja Radiowa
 https://stream.radiosar.pl/hdmain.mp3
-#EXTINF:0,ModFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://modules.pl/gfx/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="amiga,c64,chiptune,retro games,tracked" homepage="http://modules.pl/",ModFM
 http://radio.modules.pl:8500/;
-#EXTINF:0,AWANGARDA.FM country="Poland" countrycode="PL" language="english,french,german,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,french,german,polish" tvg-logo="https://zeno.fm/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="kzmrz" homepage="https://zeno.fm/radio/awangarda-fm/",AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
-#EXTINF:0,Red7 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://red7.pl/" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="electronic,house" homepage="https://red7.pl/",Red7
 http://s.red7.pl:8005/stream256
-#EXTINF:0,Radio Szczecin (64K AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioszczecin.pl/css/logo.svg" country="Poland" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="variety" homepage="http://www.radio.szczecin.pl/",Radio Szczecin (64K AAC)
 http://stream4.nadaje.com:11986/prs.aac
-#EXTINF:0,KChT country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.kcht.eu/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="audycje pukownika piotra wronskiego,piotr wronski,radio dla ludzi rozsadnych,radio kcht,wieczorna audycja z komentarzem" homepage="https://www.kcht.eu/",KChT
 https://listen.radioking.com/radio/274180/stream/320404
-#EXTINF:0,Nasze Nowe Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://nnradio.pl/wp-content/uploads/2024/03/cropped-cropped-logo-radio-cc-192x192.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="dance,pop,rock" homepage="https://nnradio.pl/",Nasze Nowe Radio
 https://s3.slotex.pl:7388/stream
-#EXTINF:0,Radio Centrum Lublin country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i1.wp.com/centrum.fm/wp-content/uploads/2012/12/radio_centrum_logo_czarne_01.jpg?fit=1121%2C771&ssl=1" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="poland,polish,rock" homepage="https://centrum.fm/",Radio Centrum Lublin
 https://stream12.hosterion.pl/stream/akademickieradiocentrum
-#EXTINF:0,RADIO WARTA country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://uradio-staticfiles.s3.amazonaws.com/radioapp/images/apple-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="http://uradio.com/",RADIO WARTA
 http://s1.slotex.pl:7446/;
-#EXTINF:0,radio 7 mlawa country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radio7.pl/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="lokalne" homepage="https://radio7.pl/",radio 7 mlawa
 http://137.74.5.240:443/;
-#EXTINF:0,Radio Wroclaw country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.prw.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="http://www.prw.pl/",Radio Wroclaw
 http://stream4.nadaje.com:9240/prw
-#EXTINF:0,Radio Warszawa 106.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiowarszawa.com.pl/favicon.ico" country="Poland" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="catholic radio" homepage="https://www.radiowarszawa.com.pl/",Radio Warszawa 106.2 FM
 https://stream2.technologicznie.net/radio_warszawa.mp3
-#EXTINF:0,Radio Ostrowiec 95.2 FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioostrowiec.pl/wp-content/uploads/2017/05/cropped-ikona-180x180.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radioostrowiec.pl/",Radio Ostrowiec 95.2 FM
 http://s1.slotex.pl:7050/stream/1/;?type=http
-#EXTINF:0,Radio Stargard 90，3 FM - Twoje pierwsze radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://twojeradio.fm/twojeradio2018/pliki/2020/02/twojeradio-logo.png" country="Poland" codec="MP3" bitrate="128" tags="pop" homepage="https://twojeradio.fm/",Radio Stargard 90,3 FM - Twoje pierwsze radio
 http://51.77.59.65:8100/stream.mp3
-#EXTINF:0,Jazzkultura country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="jazz" homepage="https://jazzkultura.pl/",Jazzkultura
 http://stream.radio.co/s1136b59f3/listen
-#EXTINF:0,RADIO BEZPIECZNA PODRÓŻ country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://uradio-staticfiles.s3.amazonaws.com/radioapp/images/apple-icon.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="dance" homepage="http://uradio.com/",RADIO BEZPIECZNA PODRÓŻ
 https://ssl-1.radiohost.pl:9344/live
-#EXTINF:0,Radio Zet Love -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-radio-zet/kanaly-muzyczne/radio-zet-love/684881-14-pol-PL/Radio-ZET-Love_social_share.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="lovesongs" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-Love",Radio Zet Love -om
 https://zt06.cdn.eurozet.pl/ZETLOV.mp3?t=1709719922445?redirected=06
-#EXTINF:0,Radio Gdańsk REGIONY DAB2 country="Poland" countrycode="PL" language="kashubian,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="kashubian,polish" tvg-logo="https://radiogdansk.pl/wp-content/uploads/2020/12/radio-gdansk-logo.svg" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary" homepage="https://radiogdansk.pl/",Radio Gdańsk REGIONY DAB2
 https://stream.task.gda.pl:8443/rg4
-#EXTINF:0,Radio Fraszka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://files.catbox.moe/u8jz0y.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="university radio" homepage="https://fraszka.ujk.edu.pl/",Radio Fraszka
 https://s3.slotex.pl:7132/;
-#EXTINF:0,Radio Mbox - Polska Muzyka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiombox.pl/MboxKwadr120x120.png" country="Poland" codec="MP3" bitrate="320" tags="polish,pop" homepage="https://www.radiombox.pl/",Radio Mbox - Polska Muzyka
 https://s3.slotex.pl:7072/stream
-#EXTINF:0,MojePolskieRadio - Radio Dzieciom country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://moje.polskieradio.pl/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" homepage="http://moje.polskieradio.pl/OtherChannels/Radio_Dzieciom.aspx",MojePolskieRadio - Radio Dzieciom
 http://stream3.polskieradio.pl:8916/
-#EXTINF:0,MojePolskieRadio - PolskieRadio24 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://moje.polskieradio.pl/favicon.ico" country="Poland" codec="MP3" bitrate="192" stream_type="generic" homepage="http://moje.polskieradio.pl/OtherChannels/News.aspx",MojePolskieRadio - PolskieRadio24
 http://stream3.polskieradio.pl:8080/
-#EXTINF:0,Antyradio Makak country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://gfx-player.antyradio.pl/design/player_antyradio/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Makak",Antyradio Makak
 http://an05.cdn.eurozet.pl/ANTMAK.mp3?redirected=05
-#EXTINF:0,Radio Fama Slupsk country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="news,music,world" homepage="https://radiofama.com.pl/",Radio Fama Slupsk
 http://stream3.nadaje.com:9024/;
-#EXTINF:0,Radio I country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioi.pl/img/ico/apple-icon-120x120.png" country="Poland" codec="MP3" bitrate="320" homepage="https://radioi.pl/",Radio I
 https://ice2.radioi.pl:8443/stream
-#EXTINF:0,Radio FAMA Tomaszów country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" tags="music,news" homepage="https://radiofama.com.pl/",Radio FAMA Tomaszów
 http://stream2.nadaje.com:8078/;
-#EXTINF:0,Katolickie Radio Via country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://www.radiovia.com.pl/",Katolickie Radio Via
 http://stream.dar.fm/31199
-#EXTINF:0,MojePolskieRadio - РАДИО ПОЛЬША country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://moje.polskieradio.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://moje.polskieradio.pl/OtherChannels/Radio_Poland_East.aspx",MojePolskieRadio - РАДИО ПОЛЬША
 http://stream3.polskieradio.pl:8914/
-#EXTINF:0,Radio Mbox - Club country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiombox.pl/MboxKwadr120x120.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="club,house" homepage="https://radiombox.pl/",Radio Mbox - Club
 https://s3.slotex.pl:7204/stream
-#EXTINF:0,Radio Sierpc country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radio.sierpc.pl/wp-content/uploads/2024/02/cropped-logo-1-180x180.png" country="Poland" codec="MP3" bitrate="128" homepage="https://radio.sierpc.pl/",Radio Sierpc
 https://ssl-1.radiohost.pl:10700/stream
-#EXTINF:0,Radio SOK Sulecin country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiosok.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" tags="music,muzyka,radio sok,sulecin,sulecinski osrodek kultury" homepage="https://www.radiosok.pl/",Radio SOK Sulecin
 https://s3.slotex.pl:7230/stream/1/?sid=1
-#EXTINF:0,Radio Pasja - Dance 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance",Radio Pasja - Dance 128kb/s
 http://91.232.4.33:9466/stream2
-#EXTINF:0,Radio Spin country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://radiospin.pl/",Radio Spin
 http://s01.radiospin.pl:8080/stream
-#EXTINF:0,RADIO SUPER EXPRESS country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://superexpress.pl/",RADIO SUPER EXPRESS
 http://ic1.smcdn.pl/6260-1.mp3
-#EXTINF:0,Głos Nadziei country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="christian praise&worship,praise and worship,religia,religion,christian" homepage="http://glosnadziei.pl/",Głos Nadziei
 https://ssl-1.radiohost.pl:9548/index
-#EXTINF:0,Radio Pasja - Pop 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Radio Pasja - Pop 128kb/s
 http://91.232.4.33:8084/stream2
-#EXTINF:0,Polskie Radio Dla Zagranicy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="polskieradio,public radio" homepage="https://www.polskieradio.pl/11,PR-dla-Zagranicy",Polskie Radio Dla Zagranicy
 http://stream3.polskieradio.pl:8908/
-#EXTINF:0,Radio UAP country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" tags="experimental" homepage="http://radio.uap.edu.pl/",Radio UAP
 https://radiouap.radiocult.fm/stream
-#EXTINF:0,RMC - RADIO MUZYKA CZLOWIEK country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="dance,electronic,house" homepage="https://www.facebook.com/people/RMC-RADIO/100030309953036/",RMC - RADIO MUZYKA CZLOWIEK
 http://s1.slotex.pl:7030/stream/
-#EXTINF:0,RADIO TON PL country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioton.com.pl/images/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioton.com.pl/",RADIO TON PL
 http://s1.slotex.pl:7310/;
-#EXTINF:0,Radio RM80 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="dance,pop" homepage="http://www.rm80.pl/",Radio RM80
 http://91.232.4.33:9011/stream
-#EXTINF:0,Radio Pielgrzym Kazania country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiopielgrzym.pl/templates/yoo_beyond/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiopielgrzym.pl/",Radio Pielgrzym Kazania
 http://radiointernetowe.net:9450/
-#EXTINF:0,Radio Melody Express country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiomelodyexpress.com/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="disco polo,pop" homepage="https://www.radiomelodyexpress.com/",Radio Melody Express
 https://s1.slotex.pl/shoutcast/7588/stream
-#EXTINF:0,RMF Party + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="party" homepage="http://www.rmfon.pl/play,23",RMF Party + FAKTY
 http://195.150.20.7/PARTYF
-#EXTINF:0,RMF Alternatywa + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="alternatywa" homepage="http://www.rmfon.pl/play,28",RMF Alternatywa + FAKTY
 http://195.150.20.7/ALTERNATYWAF
-#EXTINF:0,RMF Blues + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="blues" homepage="http://www.rmfon.pl/play,39",RMF Blues + FAKTY
 http://31.192.216.10/BLUESF
-#EXTINF:0,Radio Nowej Generacji country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.skladanki.net.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="mixed" homepage="http://www.skladanki.net.pl/",Radio Nowej Generacji
 https://s1.slotex.pl/shoutcast/7488/stream
-#EXTINF:0,RMF 90s + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="90s" homepage="http://www.rmfon.pl/play,46",RMF 90s + FAKTY
 http://31.192.216.7/90SF
-#EXTINF:0,Radio FTM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radioftm.pl/images/logo.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop,top 40" homepage="http://www.radioftm.pl/",Radio FTM
 https://s1.slotex.pl:7792/stream
-#EXTINF:0,Niepokalana.FM country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="https://player.niepokalana.fm/static/uploads/album_art.1764693097.png" country="Poland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christian,church,jezus,katolik,koscio,maria,maryja,niepokalana" homepage="https://player.niepokalana.fm/public/niepokalana_fm",Niepokalana.FM
 http://stream2.technologicznie.net/niepokalana_fm.mp3
-#EXTINF:0,Radio Victoria country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" homepage="http://www.radiovictoria.pl/",Radio Victoria
 http://stream.v4.radiovictoria.pl:8176/;
-#EXTINF:0,Radio Danielka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="aktorska,cabaret,folk,kabaret,poetry,poezja,polish,szanty" homepage="http://radiodanielka.pl/",Radio Danielka
 http://s3.slotex.pl:7088/
-#EXTINF:0,MaxPlay FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://panelradiowy.pl/images/playfacebook.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="pop" homepage="https://maxplay-fm.panelradiowy.pl/radio",MaxPlay FM
 https://s1.slotex.pl/shoutcast/8880/stream
-#EXTINF:0,Margaretka FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="disco polo,folk,oldies,pop" homepage="https://margaretkafm8.wixsite.com/",Margaretka FM
 http://s3.slotex.pl:7260/stream
-#EXTINF:0,Radio Pasja - Chillout country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.radiopasja.pl/",Radio Pasja - Chillout
 http://91.232.4.33:8108/
-#EXTINF:0,Radio PiK country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.radiopik.bydgoszcz.pl/assets/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiopik.bydgoszcz.pl/",Radio PiK
 http://stream.radiopik.pl:9004/
-#EXTINF:0,Radio Pasja - Pop country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.radiopasja.pl/",Radio Pasja - Pop
 http://91.232.4.33:8084/
-#EXTINF:0,Radio Elbląg country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radioolsztyn.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" homepage="https://radioolsztyn.pl/",Radio Elbląg
 https://rostr1.radioolsztyn.pl:8543/ELBLAG
-#EXTINF:0,Radio Muzyczny Zakątek country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="disco polo,pop" homepage="http://s3.slotex.pl:7336/",Radio Muzyczny Zakątek
 http://s3.slotex.pl:7336/stream
-#EXTINF:0,SoundFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://panelradiowy.pl/favicon.ico" country="Poland" codec="MP3" bitrate="256" stream_type="generic" homepage="http://panelradiowy.pl/stacja/58704",SoundFM
 http://s1.slotex.pl:7494/
-#EXTINF:0,RMF Depeche Mode + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="depeche mode" homepage="http://www.rmfon.pl/play,31",RMF Depeche Mode + FAKTY
 http://31.192.216.7/DEPECHEMODEF
-#EXTINF:0,Radio Znin FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="http://www.radioznin.fm/",Radio Znin FM
 http://stream4.nadaje.com:8052/
-#EXTINF:0,RMF Depeche Mode country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="depeche mode" homepage="http://www.rmfon.pl/play,31",RMF Depeche Mode
 http://31.192.216.7/DEPECHEMODE
-#EXTINF:0,Radio Pasja - Relaks 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="relax",Radio Pasja - Relaks 128kb/s
 http://91.232.4.33:8102/stream2
-#EXTINF:0,Radio Pasja - Klubowa 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="clubbing",Radio Pasja - Klubowa 128kb/s
 http://91.232.4.33:9460/stream2
-#EXTINF:0,VOX FM HIT 22 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://supernowa.pl/",VOX FM HIT 22
 http://ic1.smcdn.pl/6020-1.mp3
-#EXTINF:0,Radio Pasja - Chillout 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="chillout",Radio Pasja - Chillout 128kb/s
 http://91.232.4.33:8108/stream2
-#EXTINF:0,Bohema Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rock,pop" homepage="https://bohemaradio.pl/",Bohema Radio
 http://s3.slotex.pl:7262/stream
-#EXTINF:0,ESKA NEWS WROCŁAW country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://eska.pl/",ESKA NEWS WROCŁAW
 http://ic1.smcdn.pl/6250-1.mp3
-#EXTINF:0,Muzyczny Beat FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,house,pop" homepage="https://www.muzycznybeatfm.pl/",Muzyczny Beat FM
 http://s3.slotex.pl:7034/stream
-#EXTINF:0,Radio Karolinka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="szlagry" homepage="http://radiokarolinka.pl/",Radio Karolinka
 http://91.232.4.33:8358/stream
-#EXTINF:0,RMF Francais + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="french music" homepage="http://www.rmfon.pl/play,54",RMF Francais + FAKTY
 http://195.150.20.7/FRANCAISF
-#EXTINF:0,Radio MagMa country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="poetry" homepage="https://s3.slotex.pl:7180/",Radio MagMa
 https://s3.slotex.pl:7180/stream
-#EXTINF:0,RMF MAXXX KROSNO country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfmaxxx.pl/assets-16/favicons/apple-touch-icon.png?v=lbgkbkbbmq" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.rmfmaxxx.pl/",RMF MAXXX KROSNO
 http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
-#EXTINF:0,Radio Pielgrzym English country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s102336q.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiopielgrzym.pl/",Radio Pielgrzym English
 http://shoutcast.com.pl:9448/
-#EXTINF:0,Polmax 2 country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="dance,discopolo,pop" homepage="http://polmaxfm.ga/polmax2.html",Polmax 2
 http://stream.zeno.fm/szxcunxzbceuv
-#EXTINF:0,Eska zamość 128 country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://eska.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://eska.pl/",Eska zamość 128
 https://ic2.smcdn.pl/2230-1.mp3
-#EXTINF:0,Radio Chrzescijanin Biblia country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiochrzescijanin.pl/obrazki/2015/11/radio113.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://radiochrzescijanin.pl/",Radio Chrzescijanin Biblia
 http://s1.slotex.pl:7116/;
-#EXTINF:0,RMF Club country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="club" homepage="http://www.rmfon.pl/play,29",RMF Club
 http://31.192.216.7/CLUB
-#EXTINF:0,RMF 2 Pop country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,94",RMF 2 Pop
 http://195.150.20.8/RMF2
-#EXTINF:0,RMF Rock Progresywny + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock" homepage="http://www.rmfon.pl/play,84",RMF Rock Progresywny + FAKTY
 http://195.150.20.8/ROCKPROGRESYWNYF
-#EXTINF:0,RMF 80s Disco + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="dance" homepage="http://www.rmfon.pl/play,109",RMF 80s Disco + FAKTY
 http://195.150.20.9/80SDISCOF
-#EXTINF:0,RMF Rock + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="rock" homepage="http://www.rmfon.pl/play,1",RMF Rock + FAKTY
 http://195.150.20.7/ROCKF
-#EXTINF:0,RMF Styl + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,79",RMF Styl + FAKTY
 http://31.192.216.7/STYLF
-#EXTINF:0,Radio Light Motiv country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" tags="pop" homepage="http://radiolm.totalh.net/",Radio Light Motiv
 http://s3.slotex.pl:7226/stream
-#EXTINF:0,Radio LagoonFm country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.lagoonfm.eu/images/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.lagoonfm.eu/news.php",Radio LagoonFm
 http://s1.slotex.pl:7828/
-#EXTINF:0,Radio Slask country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioslask.pl/templates/img/rs-icona.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radioslask.pl/",Radio Slask
 https://s1.slotex.pl:7022/stream
-#EXTINF:0,UJOT FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="news,rock" homepage="https://ujot.fm/",UJOT FM
 https://stream.ujot.fm/
-#EXTINF:0,RMF TOP 30 PL country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="https://www.rmfon.pl/img/favicon/favicon120.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf top 30 pl" homepage="https://www.rmfon.pl/",RMF TOP 30 PL
 http://195.150.20.244/rmf_top_5_pl
-#EXTINF:0,RMF Reggae + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="reggae" homepage="http://www.rmfon.pl/play,40",RMF Reggae + FAKTY
 http://195.150.20.7/REGGAEF
-#EXTINF:0,Radio RAM (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="alternative,lounge,pop,jazz,smothjazz" homepage="https://www.radioram.pl/",Radio RAM (AAC)
 http://stream2.nadaje.com:9228/ram.aac
-#EXTINF:0,RMF Queen + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="queen" homepage="http://www.rmfon.pl/play,61",RMF Queen + FAKTY
 http://195.150.20.8/QUEENF
-#EXTINF:0,MojePolskieRadio - Jedynka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" homepage="http://moje.polskieradio.pl/OtherChannels/Jedynka.aspx",MojePolskieRadio - Jedynka
 http://stream3.polskieradio.pl:8900/
-#EXTINF:0,Radio Mirage - Space country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.radiomirage.net/kanal-space/",Radio Mirage - Space
 https://ssl-1.radiohost.pl:9563/stream?ver=987766
-#EXTINF:0,Radio Gold Live country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,handsup,techno" homepage="http://radiogoldlive.cba.pl/",Radio Gold Live
 http://s1.slotex.pl:7062/;
-#EXTINF:0,Radio SUD country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://www.radiosud.pl/",Radio SUD
 http://stream2.nadaje.com:8012/
-#EXTINF:0,Radio Krupski Młyn country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,disco polo" homepage="https://radiokrupski.eu/",Radio Krupski Młyn
 http://s3.slotex.pl:7346/stream
-#EXTINF:0,nadzieja.FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://nadzieja.fm/wp-content/uploads/2023/07/cropped-NADZIEJA-TV-icon-SKY-01-192x192.png" country="Poland" codec="AAC" bitrate="192" stream_type="generic" tags="christian,christian talk,instrumental,vocal" homepage="https://nadzieja.fm/",nadzieja.FM
 https://s5.radio.co/s34fca8455/listen
-#EXTINF:0,Radio Pasja - Dance country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="dance" homepage="http://www.radiopasja.pl/",Radio Pasja - Dance
 http://91.232.4.33:9466/
-#EXTINF:0,Twoje Radio Szczecin country="Poland" countrycode="PL" language="polish" codec="OGG"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://twojeradio.fm/twojeradio2018/pliki/2020/02/twojeradio-logo.png" country="Poland" codec="OGG" bitrate="128" stream_type="icecast" homepage="https://twojeradio.fm/",Twoje Radio Szczecin
 http://51.77.59.65:8000/stream.ogg
-#EXTINF:0,Radio Vaticana Polska country="The Holy See" countrycode="VA" language="latin,polish" codec="MP3"
+#EXTINF:-1 tvg-country="VA" tvg-language="latin,polish" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" country="The Holy See" codec="MP3" bitrate="128" stream_type="generic" tags="catholic,christian" homepage="https://www.vaticannews.va/pl.html",Radio Vaticana Polska
 https://radio.vaticannews.va/stream-pl
-#EXTINF:0,Radio Styl FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="dance,pop" homepage="http://radiosfm.totalh.net/",Radio Styl FM
 https://s3.slotex.pl:7196/stream
-#EXTINF:0,Radio Pasja - Klubowa country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="clubbing" homepage="http://www.radiopasja.pl/",Radio Pasja - Klubowa
 http://91.232.4.33:9460/
-#EXTINF:0,MojePolskieRadio - Czworka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" homepage="http://moje.polskieradio.pl/OtherChannels/Czworka.aspx",MojePolskieRadio - Czworka
 http://stream3.polskieradio.pl:8906/
-#EXTINF:0,RadioCmp3.eu - Kanał EDM - Electronic Dance Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiocmp3.eu/img/av-app.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiocmp3.eu/",RadioCmp3.eu - Kanał EDM - Electronic Dance Music
 https://s1.cmp3.eu/edm
-#EXTINF:0,Lagoon FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="electronic" homepage="https://www.lagoonfm.eu/",Lagoon FM
 https://s1.slotex.pl/shoutcast/7828/stream
-#EXTINF:0,RMF 2 Pop + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,94",RMF 2 Pop + FAKTY
 http://195.150.20.8/RMF2F
-#EXTINF:0,RMF Gold + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="oldies" homepage="http://www.rmfon.pl/play,15",RMF Gold + FAKTY
 http://195.150.20.9/GOLDF
-#EXTINF:0,RMF 90s Dance + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="dance" homepage="http://www.rmfon.pl/play,130",RMF 90s Dance + FAKTY
 http://195.150.20.7/90SDANCEF
-#EXTINF:0,RMF 5 Lagodne Przeboje + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="soft pop" homepage="http://www.rmfon.pl/play,97",RMF 5 Lagodne Przeboje + FAKTY
 http://31.192.216.8/RMF5F
-#EXTINF:0,RMF Fitness country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="fitness" homepage="http://www.rmfon.pl/play,117",RMF Fitness
 http://31.192.216.7/FITNESS
-#EXTINF:0,Radio Horyzont country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="chillout,downtempo,lounge,nu-jazz" homepage="http://radiohoryzont.pl/",Radio Horyzont
 http://s1.slotex.pl:7328/
-#EXTINF:0,Radio Cyganeczka country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" tags="pop" homepage="https://cyganeczka-janeczka.pl/",Radio Cyganeczka
 https://s1.slotex.pl/shoutcast/7474/stream
-#EXTINF:0,RMF Swieta country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,17",RMF Swieta
 http://195.150.20.7/SWIETA
-#EXTINF:0,Radio Kącik Rodzinny country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="disco polo,folk" homepage="https://koncikrodzinny.ddv.pl/",Radio Kącik Rodzinny
 https://s3.slotex.pl:7374/stream
-#EXTINF:0,RMF Koledy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="christmas" homepage="http://www.rmfon.pl/play,80",RMF Koledy
 http://31.192.216.7/KOLEDY
-#EXTINF:0,RMF MAXXX Hop bec + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="pop" homepage="http://www.rmfon.pl/play,22",RMF MAXXX Hop bec + FAKTY
 http://31.192.216.10/HOPBECF
-#EXTINF:0,RMF Smooth Jazz + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="jazz" homepage="http://www.rmfon.pl/play,16",RMF Smooth Jazz + FAKTY
 http://31.192.216.8/SJAZZF
-#EXTINF:0,RMF Bravo country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="pop" homepage="http://www.rmfon.pl/play,12",RMF Bravo
 http://31.192.216.8/BRAVO
-#EXTINF:0,RMF Relaks + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ambient" homepage="http://www.rmfon.pl/play,116",RMF Relaks + FAKTY
 http://31.192.216.8/RELAKSF
-#EXTINF:0,Gra Wrocław country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="https://radiogra.pl/",Gra Wrocław
 http://rmfstream2.interia.pl:8000/radio_gra_wroc
-#EXTINF:0,Radio Gniezno country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="news,local radio,poland,polish,pop,rock,top 40" homepage="http://radio.gniezno.pl/",Radio Gniezno
 http://stream3.nadaje.com:8012/;
-#EXTINF:0,RMF Swieta + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,17",RMF Swieta + FAKTY
 http://195.150.20.7/SWIETAF
-#EXTINF:0,RMF Dla dzieci + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="kids" homepage="http://www.rmfon.pl/play,43",RMF Dla dzieci + FAKTY
 http://195.150.20.8/BABYF
-#EXTINF:0,RMF Koledy + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,80",RMF Koledy + FAKTY
 http://31.192.216.7/KOLEDYF
-#EXTINF:0,Fitness Music country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop" homepage="https://s3.slotex.pl:7414/",Fitness Music
 https://s3.slotex.pl:7414/stream
-#EXTINF:0,Toksyna FM Chillout & More country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://toksyna.fm/",Toksyna FM Chillout & More
 http://s01.toksyna.fm:8050/
-#EXTINF:0,Radio UWM FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://www.uwmfm.pl/",Radio UWM FM
 http://213.184.18.156:8000/
-#EXTINF:0,Radio Fama Zyrardow country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://www.radiofama.com.pl/",Radio Fama Zyrardow
 http://stream4.nadaje.com:13770/
-#EXTINF:0,R357 country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" bitrate="96" hls="1" stream_type="hls" homepage="https://radio357.pl/",R357
 https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8
-#EXTINF:0,RMF Trend sounds + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,158",RMF Trend sounds + FAKTY
 http://195.150.20.7/TRENDSOUNDSF
-#EXTINF:0,RMF Maxx Włocławek country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfmaxx.pl/assets-22/images/logo-pink.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rmfmaxx.pl/",RMF Maxx Włocławek
 https://rs102-krk-cyfronet.rmfstream.pl/rmf_maxxx_wlc
-#EXTINF:0,RMF 60s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.rmf.fm/",RMF 60s
 http://195.150.20.242:8000/rmf_60s
-#EXTINF:0,Radio Parada 96.00 fm country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://static.wixstatic.com/media/351d06_e154aaf707444cd3b87c0d39494db49e~mv2_d_3486_2480_s_4_2.jpg/v1/fill/w_112,h_80,al_c,q_80,usm_0.66_1.00_0.01/351d06_e154aaf707444cd3b87c0d39494db49e~mv2_d_3486_2480_s_4_2.webp" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.parada.fm/randkowanie",Radio Parada 96.00 fm
 http://stream4.nadaje.com:15274/live
-#EXTINF:0,RMF LADY PANK + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="lady pank,rock" homepage="http://www.rmfon.pl/play,30",RMF LADY PANK + FAKTY
 http://195.150.20.9/LADYPANKF
-#EXTINF:0,Radio Racja country="Poland" countrycode="PL" language="belarusian,polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="belarusian,polish" country="Poland" codec="AAC+" bitrate="160" stream_type="icecast" homepage="https://www.racyja.com/",Radio Racja
 http://air.racyja.com:8000/aacp128
-#EXTINF:0,RMF Grunge country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock" homepage="http://www.rmfon.pl/play,68",RMF Grunge
 http://195.150.20.7/GRUNGE
-#EXTINF:0,RMF Cuba + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="cuban music" homepage="http://www.rmfon.pl/play,53",RMF Cuba + FAKTY
 http://31.192.216.8/CUBAF
-#EXTINF:0,RMF Beatlemania + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="beatles" homepage="http://www.rmfon.pl/play,77",RMF Beatlemania + FAKTY
 http://195.150.20.8/BEATLEMANIAF
-#EXTINF:0,RMF Michael Jackson + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="jackson" homepage="http://www.rmfon.pl/play,73",RMF Michael Jackson + FAKTY
 http://195.150.20.9/MICHALEJACKSONF
-#EXTINF:0,Radio Osjaków country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="320" tags="pop" homepage="https://radioosjakow.pl/",Radio Osjaków
 https://stream20.hosterion.pl:7095/stream
-#EXTINF:0,Złote Przeboje Bydgoszcz country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" homepage="https://zloteprzeboje.pl/",Złote Przeboje Bydgoszcz
 https://radiostream.pl/tuba8902-1.mp3
-#EXTINF:0,Toksyna FM DJ Channel country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://toksyna.fm/",Toksyna FM DJ Channel
 http://s01.toksyna.fm:8040/
-#EXTINF:0,Paranormalium country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://ilustracje.paranormalium.pl/favicon-apple-touch-icon.png" country="Poland" codec="AAC" bitrate="24" stream_type="icecast" tags="talk" homepage="https://www.paranormalium.pl/",Paranormalium
 http://shoutcast.paranormalium.pl:8000/5
-#EXTINF:0,Radio TCZEW country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://www.radiotczew.pl/",Radio TCZEW
 http://195.191.180.5:8000/live
-#EXTINF:0,Radio ESKA Braniewo country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://braniewo.eska.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="pop" homepage="https://braniewo.eska.pl/",Radio ESKA Braniewo
 http://waw.ic.smcdn.pl/2520-2.aac
-#EXTINF:0,Radio Na Tak country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radionatak.com/",Radio Na Tak
 https://c30.radioboss.fm:8615/stream
-#EXTINF:0,Woods Hit Radio AC country="Trinidad and Tobago" countrycode="TT" language="arabic,english,french,german,italian,polish,portuguese,russian,spanish,swiss" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="arabic,english,french,german,italian,polish,portuguese,russian,spanish,swiss" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="70 80 hits,adult contemporary,oldies,rock,classic rock oldies,music 70s 80s 90s" homepage="https://whrfm.webnode.page/",Woods Hit Radio AC
 https://cast4.asurahosting.com/proxy/nigel/stream
-#EXTINF:0,RMF MAXXX Szczecin country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.rmfmaxx.pl/",RMF MAXXX Szczecin
 http://217.74.72.10/rmf_maxxx_szc
-#EXTINF:0,RMF Hip Hop + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="hip-hop" homepage="http://www.rmfon.pl/play,37",RMF Hip Hop + FAKTY
 http://195.150.20.8/HIPHOPF
-#EXTINF:0,Music Family country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://darek79-musicfamily.panelradiowy.pl/radio",Music Family
 https://s3.slotex.pl:7216/stream
-#EXTINF:0,Gdynia Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" homepage="http://gdyniaradio.com/",Gdynia Radio
 http://51.255.8.139:8064/stream
-#EXTINF:0,Radio Eska 2 Kultowe Polskie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="disco polo,polish" homepage="https://player2.eska.pl/",Radio Eska 2 Kultowe Polskie
 https://waw.ic.smcdn.pl/6040-1.aac
-#EXTINF:0,Radio Kraków - Sport country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiokrakow.pl/application/site/web/images/favicon.png?v=20240221044741" country="Poland" codec="MP3" stream_type="generic" homepage="http://www.radiokrakow.pl/",Radio Kraków - Sport
 http://stream3.nadaje.com:9128/radiokrakow
-#EXTINF:0,Chillout Radio country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.rmfon.pl/play,11",Chillout Radio
 http://panel.nadaje.com:9004/
-#EXTINF:0,RMF Queen country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="queen" homepage="http://www.rmfon.pl/play,61",RMF Queen
 http://195.150.20.8/QUEEN
-#EXTINF:0,RMF MAXX SUNRISE country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20231127_192138563.png?alt=media&token=4f1adf1e-9e8d-46ac-96d2-ff553803f46a" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="dance" homepage="https://rmfon.pl/",RMF MAXX SUNRISE
 http://195.150.20.7/MAXXSUNF
-#EXTINF:0,Radio Wiatraczek country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="disco polo,folk" homepage="https://wiatraczek.panelradiowy.pl/radio",Radio Wiatraczek
 https://s3.slotex.pl:7082/stream
-#EXTINF:0,Toksyna FM New Romantic country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://toksyna.fm/",Toksyna FM New Romantic
 http://s01.toksyna.fm:8020/
-#EXTINF:0,Radio Opatów country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,disco polo,poland,polish,pop,regional,regional radio" homepage="https://www.facebook.com/people/Radio-Opat%C3%B3w-937-FM/100076209129912/",Radio Opatów
 http://stream2.nadaje.com:11144/;stream
-#EXTINF:0,Toksyna FM Elektronica country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://toksyna.fm/",Toksyna FM Elektronica
 http://s01.toksyna.fm:8010/
-#EXTINF:0,Rock FM Bydgoszcz country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://rockfm.pl/",Rock FM Bydgoszcz
 http://217.182.76.63:8000/rfmweb
-#EXTINF:0,Radio Zachód (AAC) country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://www.zachod.pl/",Radio Zachód (AAC)
 http://stream02.zachod.pl:10113/
-#EXTINF:0,RMF Rock Progresywny country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="rock" homepage="http://www.rmfon.pl/play,84",RMF Rock Progresywny
 http://195.150.20.8/ROCKPROGRESYWNY
-#EXTINF:0,Radio Akord country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radioakord.cba.pl///templates/dd_wildlion_37/favicon.ico" country="Poland" codec="MP3" bitrate="64" stream_type="generic" homepage="http://radioakord.cba.pl/",Radio Akord
 http://s1.slotex.pl:7122/
-#EXTINF:0,RMF Alternatywa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="alternatywa" homepage="http://www.rmfon.pl/play,28",RMF Alternatywa
 http://195.150.20.7/ALTERNATYWA
-#EXTINF:0,Radio Pasja country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" homepage="http://www.radiopasja.pl/",Radio Pasja
 http://91.232.4.33:8049/
-#EXTINF:0,RMF TOP 30 POP country="Poland" countrycode="PL" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="rmf top 30 pop" homepage="https://www.rmfon.pl/",RMF TOP 30 POP
 http://195.150.20.245/rmf_top_5_pop
-#EXTINF:0,RMF Trend sounds country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="64" homepage="http://www.rmfon.pl/play,158",RMF Trend sounds
 http://195.150.20.7/TRENDSOUNDS
-#EXTINF:0,RMF Piosenka literacka + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/favicon.ico" country="Poland" codec="AAC+" bitrate="64" homepage="http://www.rmfon.pl/play,65",RMF Piosenka literacka + FAKTY
 http://31.192.216.7/PIOSENKALITERACKAF
-#EXTINF:0,RMF Przeboj roku + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,19",RMF Przeboj roku + FAKTY
 http://31.192.216.10/PRZEBOJROKUF
-#EXTINF:0,RMF 20 lat + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,82",RMF 20 lat + FAKTY
 http://31.192.216.7/20LATF
-#EXTINF:0,RMF Niezapomniane melodie country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,111",RMF Niezapomniane melodie
 http://31.192.216.10/NIEZAPOMNIANEMELODIE
-#EXTINF:0,RMF Przeboj roku country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,19",RMF Przeboj roku
 http://31.192.216.10/PRZEBOJROKU
-#EXTINF:0,RMF w pracy + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,115",RMF w pracy + FAKTY
 http://31.192.216.10/WPRACYF
-#EXTINF:0,RMF 2000 country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,81",RMF 2000
 http://31.192.216.7/2000
-#EXTINF:0,RMF 20 lat country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,82",RMF 20 lat
 http://31.192.216.7/20LAT
-#EXTINF:0,Radio Jutrzenka country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiojutrzenka.waw.pl/",Radio Jutrzenka
 http://sluchaj.radiojutrzenka.waw.pl:12854/test
-#EXTINF:0,ZET Po Polsku country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="zet po polsku" homepage="https://www.radiozet.pl/",ZET Po Polsku
 https://zt.cdn.eurozet.pl/ZETPL1.mp3
-#EXTINF:0,ZET Latino country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="zet latino" homepage="https://www.radiozet.pl/",ZET Latino
 https://ch.cdn.eurozet.pl/ZETLTN.mp3
-#EXTINF:0,ZET Impreza country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="zet impreza" homepage="https://www.radiozet.pl/",ZET Impreza
 https://zt.cdn.eurozet.pl/ZETPAR.mp3
-#EXTINF:0,Radiospin country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="288" stream_type="generic" homepage="https://radiospin.pl/",Radiospin
 http://s01.toksyna.fm:8100/
-#EXTINF:0,Radio Savana country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.imgur.com/jZD19Ir.jpg" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="rock,pop" homepage="http://radio-savana.pl/",Radio Savana
 https://s1.slotex.pl/shoutcast/7434/stream
-#EXTINF:0,RMF 2000 + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" homepage="http://www.rmfon.pl/play,81",RMF 2000 + FAKTY
 http://31.192.216.7/2000F
-#EXTINF:0,mittendrin.pl country="Poland" countrycode="PL" language="german,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="german,polish" country="Poland" codec="MP3" bitrate="128" homepage="https://mittendrin.pl/",mittendrin.pl
 https://s1.slotex.pl:7592/;type=mp3
-#EXTINF:0,Radio Plus Gdansk country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" tags="oldies" homepage="https://www.radioplus.pl/",Radio Plus Gdansk
 https://pl05.cdn.eurozet.pl/plu-gdn.mp3
-#EXTINF:0,REPLAY NEWS - Polski country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-PL.png" country="Poland" codec="MP3" bitrate="128" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Polski
 https://replaynewspl.ice.infomaniak.ch/replaynewspl-128.mp3
-#EXTINF:0,RMF Celtic + FAKTY country="Poland" countrycode="PL" language="Polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="Polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="celtic" homepage="http://www.rmfon.pl/play,67",RMF Celtic + FAKTY
 http://31.192.216.7/CELTICF
-#EXTINF:0,RMF FM 128 Kbps country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.postimg.cc/9FVktSTL/rmf-fm-cc5c0df7.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://www.rmf.fm/",RMF FM 128 Kbps
 https://rs101-krk.rmfstream.pl/rmf_fm
-#EXTINF:0,Radio TPI country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://radiotpi.pl/wp-content/uploads/2020/04/logo_radio_tpi_rgb_small.jpg" country="Poland" codec="MP3" bitrate="128" tags="classical,jazz,pop" homepage="https://radiotpi.pl/",Radio TPI
 https://s1.slotex.pl/shoutcast/7632/stream
-#EXTINF:0,Radio Polfan country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://polfan.pl/",Radio Polfan
 https://s3.slotex.pl:7194/
-#EXTINF:0,Happy Station country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="club,eurodance,oldies,rock" homepage="https://happy-station.riversedge.pl/",Happy Station
 https://s3.slotex.pl/shoutcast/7496/stream
-#EXTINF:0,RMF MAXX Podlasie country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://i.ytimg.com/vi/Jr7C7LQYssM/maxresdefault.jpg" country="Poland" codec="MP3" bitrate="128" tags="pop" homepage="https://www.rmfon.pl/play,203",RMF MAXX Podlasie
 https://rs101-krk.rmfstream.pl/rmf_maxxx_lom
-#EXTINF:0,RMF Hot new + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rmfon.pl/play,27",RMF Hot new + FAKTY
 http://195.150.20.9/HOTNEWF
-#EXTINF:0,Radio Forever country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.radioforever.vg1.pl/news.php",Radio Forever
 http://s1.slotex.pl:7134/
-#EXTINF:0,TobiFM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://panelradiowy.pl/images/playfacebook.png" country="Poland" codec="MP3" bitrate="64" tags="pop" homepage="https://tobifm.panelradiowy.pl/radio",TobiFM
 https://s1.slotex.pl/shoutcast/7822/stream
-#EXTINF:0,ZET Na Swieta country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="zet na swieta" homepage="https://www.radiozet.pl/",ZET Na Swieta
 https://zt.cdn.eurozet.pl/ZETSWI.mp3
-#EXTINF:0,RMF Club + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="club" homepage="http://www.rmfon.pl/play,29",RMF Club + FAKTY
 http://31.192.216.7/CLUBF
-#EXTINF:0,Radio Plus 106.1 Kraków country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.google.com/imgres?imgurl=https%3A%2F%2Fmyradioonline.pl%2Fpublic%2Fuploads%2Fradio_img%2Fradio-plus%2Ffb_cover.jpg&imgrefurl=https%3A%2F%2Fmyradioonline.pl%2Fradio-plus&tbnid=t01lPa3fSdA3fM&vet=12ahUKEwjmuPu018zxAhUS_CoKHfw8Dj4QMygBegUIARCdAQ..i&docid=ewI89N863ZxEUM&w=720&h=374&q=radio%20plus%20krak%C3%B3w&client=opera&ved=2ahUKEwjmuPu018zxAhUS_CoKHfw8Dj4QMygBegUIARCdAQ" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.radioplus.pl/",Radio Plus 106.1 Kraków
 https://waw.ic.smcdn.pl/4070-1.mp3
-#EXTINF:0,Toksyna FM country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="192" stream_type="icecast" homepage="http://www.toksyna.fm/",Toksyna FM
 http://s01.toksyna.fm:8000/
-#EXTINF:0,Radio Sekret country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="disco polo,folk,pop" homepage="https://radiosekret.com/",Radio Sekret
 https://s1.slotex.pl/shoutcast/7556/stream
-#EXTINF:0,DanisMania DJ Radio country="Poland" countrycode="PL" language="german,greek,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="german,greek,polish" country="Poland" codec="MP3" bitrate="128" tags="electronic" homepage="https://www.facebook.com/Damismaniadjradio/",DanisMania DJ Radio
 https://s1.slotex.pl/shoutcast/7512/stream
-#EXTINF:0,Radio Bahary country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="folk,poetry" homepage="http://www.radiobahary.com/",Radio Bahary
 https://s1.slotex.pl/shoutcast/7838/stream
-#EXTINF:0,RMF Muzyka_Filmowa country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rmfon.pl/play,33#p",RMF Muzyka_Filmowa
 https://rs203-krk-cyfronet.rmfstream.pl/rmf_muzyka_filmowa
-#EXTINF:0,Radio Nestolatki country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="96" stream_type="generic" tags="folk,oldies,pop,rock" homepage="https://nestolatki.pl/",Radio Nestolatki
 https://s1.slotex.pl/shoutcast/7306/stream
-#EXTINF:0,Radio Eska Przemyśl country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" homepage="https://przemysl.eska.pl/",Radio Eska Przemyśl
 https://waw.ic.smcdn.pl/2320-1.mp3
-#EXTINF:0,RMF Maxx Bydgoszcz country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rmfmaxx.pl/",RMF Maxx Bydgoszcz
 http://rmfstream1.interia.pl/rmf_maxxx_byd
-#EXTINF:0,Kujawy TV country="Poland" countrycode="PL" language="polish" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.kujawy.info/",Kujawy TV
 http://stream.kujawy.info:8080/live/broadcast.m3u8
-#EXTINF:0,PLUS country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" stream_type="generic",PLUS
 http://plus-gdansk-01.eurozet.pl:8500/
-#EXTINF:0,RMF MAXXX KRAKÓW country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.rmfon.pl/play,201",RMF MAXXX KRAKÓW
 https://rs102-krk.rmfstream.pl/MAXXXKRA
-#EXTINF:0,Radio RMF MAXX Warszawa country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" tags="pop" homepage="https://www.rmfon.pl/play,213",Radio RMF MAXX Warszawa
 http://rs202-krk.rmfstream.pl/MAXXXWAW
-#EXTINF:0,RMF MAXX POZNAŃ country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240110_152251024.jpg?alt=media&token=3087442d-f402-477c-adc5-febbc1b05499" country="Poland" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.rmfmaxx.pl/",RMF MAXX POZNAŃ
 https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
-#EXTINF:0,Super FM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.super.fm/storage/app/uploads/public/5f8/6f3/983/5f86f3983122e636480233.png" country="Poland" codec="MP3" bitrate="192" tags="pop" homepage="http://www.super.fm/",Super FM
 http://stream.super.fm:8000/superfm.mp3
-#EXTINF:0,Radio Forte country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radioforte.com.pl/",Radio Forte
 http://s1.slotex.pl:7856/
-#EXTINF:0,Weekend FM country="Poland" countrycode="PL" language="polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="AAC" stream_type="generic" homepage="https://weekendfm.pl/",Weekend FM
 http://stream.rcs.revma.com/vw8w2zwpsy3vv

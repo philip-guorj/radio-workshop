@@ -694,7 +694,7 @@
 
             var _t = window.t || function(k) { return k; };
             var checking = false;
-            var _apkUrl = '/breezeradio.apk?v=' + (window.CURRENT_APP_VER || '4.4.17');
+            var _apkUrl = '/radioworkshop-release.apk?v=' + (window.CURRENT_APP_VER || '0.18.0');
 
             // —— 网页访客分支（无 Capacitor 原生容器 = 普通浏览器访问网站）——
             // 网页用户没有"已安装 App"概念，这张「版本更新」卡对它们语义应为
@@ -851,7 +851,7 @@
                 var _vn = (_u && _u.versionName) ? _u.versionName : (window.CURRENT_APP_VER || '');
                 // 文件名保持纯 ASCII（DownloadManager 对非 ASCII subPath 的
                 // percent-encode 行为跨 ROM 不一致，且失败静默不可观测）
-                var _fname = 'breezeradio' + (_vn ? '-' + _vn : '') + '.apk';
+                var _fname = 'radioworkshop' + (_vn ? '-' + _vn : '') + '.apk';
                 if (window.RadioPlayer && typeof window.RadioPlayer.download === 'function') {
                     try {
                         window.RadioPlayer.download(_fullUrl, _fname);
@@ -1449,14 +1449,11 @@
         var HELP_SECTIONS = [
             { sec: 'helpSec1', qs: [1, 2] },
             { sec: 'helpSec2', qs: [3, 4, 5, 6, 7, 8, 9] },
-            { sec: 'helpSec3', qs: [10, 11, 12, 13, 14, 15, 16] },
-            { sec: 'helpSec4', qs: [17, 18, 19] },
-            { sec: 'helpSec5', qs: [20, 21, 22, 23, 28] },
-            { sec: 'helpSec6', qs: [24, 25, 26, 27, 34] },
-            { sec: 'helpSec7', qs: [29, 35, 36, 37] },
-            { sec: 'helpSec8', qs: [30, 31, 32, 33] },
-            { sec: 'helpSec9', qs: [38, 39, 40, 41, 42] },
-            { sec: 'helpSec10', qs: [43, 44, 45, 46, 47, 48, 49] }
+            { sec: 'helpSec3', qs: [10, 11, 12, 13] },
+            { sec: 'helpSec4', qs: [14, 15, 16] },
+            { sec: 'helpSec5', qs: [17, 18, 19] },
+            { sec: 'helpSec6', qs: [20, 21, 22, 23, 24] },
+            { sec: 'helpSec7', qs: [25, 26, 27, 28, 29, 30] }
         ];
         // 1596：开通方式随平台不同，必须按平台选答案键——
         // iOS 走 App Store 订阅；Play 版走 Google Play 订阅；Android（非 Play）/Web 走微信扫码。
@@ -1994,7 +1991,7 @@
             if (!page || !account || document.getElementById('mineHubLanguage')) return;
             var defs = [
                 { id: 'mineHubLanguage', title: 'mineHubLanguage', sub: 'mineHubLanguageSub', cards: ['mineAudibleLangCard', 'mineLanguageCard'] },
-                { id: 'mineHubAppearance', title: 'mineHubAppearance', sub: 'mineHubAppearanceSub', cards: ['mineThemeCard', 'mineFontSizeCard', 'mineCompactCard', 'mineFoldAxisCard', 'mineAddWidgetCard'] },
+                { id: 'mineHubAppearance', title: 'mineHubAppearance', sub: 'mineHubAppearanceSub', cards: ['mineThemeCard', 'mineFontSizeCard', 'mineCompactCard', 'mineAddWidgetCard'] },
                 { id: 'mineHubListen', title: 'mineHubListen', sub: 'mineHubListenSub', cards: ['mineListenModeCard', 'mineGroupPlayCard', 'mineListeningCard'] },
                 { id: 'mineHubData', title: 'mineHubData', sub: 'mineHubDataSub', cards: ['mineGroupDataCard', 'mineRegisterCard', 'mineUpdateCard', 'mineGroupAboutCard'] }
             ];
@@ -2094,7 +2091,7 @@
         // TypeError 阻断本 IIFE，导致下方 handler（新台登记/检查更新）全部未注册。
         // 改为点击时才解析；桥不可用时回退生产域（与 settings.js 逻辑一致）。
         function _UPD_HOST() {
-            return (typeof window.getUpdateHost === 'function') ? window.getUpdateHost() : 'https://breezeradio.com.cn';
+            return (typeof window.getUpdateHost === 'function') ? window.getUpdateHost() : 'https://radioworkshop.ccbreeze.cloud';
         }
 
         function _btn() { return document.getElementById('mineAboutUpdateBtn'); }
@@ -2132,13 +2129,13 @@
             var _now = Date.now();
             if (_now - _apkBusyTs < 60000) return false;
             _apkBusyTs = _now;
-            var _url = (data && data.apkUrl) ? (_UPD_HOST() + data.apkUrl) : (_UPD_HOST() + '/breezeradio.apk?v=' + (window.CURRENT_APP_VER || ''));
+            var _url = (data && data.apkUrl) ? (_UPD_HOST() + data.apkUrl) : (_UPD_HOST() + '/radioworkshop-release.apk?v=' + (window.CURRENT_APP_VER || ''));
             if (!_url) return;
             var _vn = (data && data.versionName) ? data.versionName : (window.CURRENT_APP_VER || '');
             if (window.RadioPlayer && typeof window.RadioPlayer.download === 'function') {
                 try {
                     // 文件名保持纯 ASCII（DownloadManager 对非 ASCII subPath 编码跨 ROM 不一致）
-                    window.RadioPlayer.download(_url, 'breezeradio' + (_vn ? '-' + _vn : '') + '.apk');
+                    window.RadioPlayer.download(_url, 'radioworkshop' + (_vn ? '-' + _vn : '') + '.apk');
                     return;
                 } catch (e) { /* 桥异常 → 降级 <a> */ }
             }

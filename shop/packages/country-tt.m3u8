@@ -1,42 +1,42 @@
 #EXTM3U
 # PACK: Trinidad and Tobago电台包
-#EXTINF:0,Sangeet Fm country="Trinidad and Tobago" countrycode="TT" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="hindi" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809",Sangeet Fm
 https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809
-#EXTINF:0,Scorch Radio 101.1FM country="Trinidad and Tobago" countrycode="TT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="soca" homepage="https://www.thescorch.com/",Scorch Radio 101.1FM
 https://stream.velalabs.co/scorch
-#EXTINF:0,Radio Tambrin 92.7 - Scarborough country="Trinidad and Tobago" countrycode="TT" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" country="Trinidad and Tobago" codec="AAC" bitrate="32" stream_type="generic" tags="caribbean music,news,scarborough,talk,top 40" homepage="http://tambrintobago.com/",Radio Tambrin 92.7 - Scarborough
 http://ice42.securenetsystems.net/TAMBRIN
-#EXTINF:0,BOOM 94FM country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://i0.wp.com/boomchampionstt.com/wp-content/uploads/2022/01/cropped-94fav.jpg" country="Trinidad and Tobago" codec="MP3" bitrate="320" stream_type="generic" homepage="https://boomchampionstt.com/",BOOM 94FM
 https://s8.yesstreaming.net:17103/stream
-#EXTINF:0,BurningSoca: country="Trinidad and Tobago" countrycode="TT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" tvg-logo="http://www.burningrockers.com/images/LOGO_TOP.jpg" country="Trinidad and Tobago" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://www.burningrockers.com/",BurningSoca:
 http://176.9.121.230:8000/soca
-#EXTINF:0,95 the ultimate one country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://tbcradionetwork.co.tt/95theultimateone/wp-content/uploads/sites/3/2022/03/cropped-951-Logo-Color-Glow-80x53.png" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tbcradionetwork.co.tt/95theultimateone/",95 the ultimate one
 https://www.radiomast.io/stream/aae72a18-3fa0-4b9a-a4c4-5a19655e1c68/listen
-#EXTINF:0,JO Radio HD country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://app-c02qmnhobp4x.appmedo.com" country="Trinidad and Tobago" codec="MP3" tags="adult contemporary,gospel,rnb,reggae" homepage="https://app-c02qmnhobp4x.appmedo.com/",JO Radio HD
 https://medncxfardtsdpzezzsb.supabase.co/functions/v1/stream
-#EXTINF:0,Bacchanal Radio country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://bacchanal-radio.com/wp-content/uploads/2021/04/cropped-IMG-1504.JPG-150x150.png" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" homepage="https://bacchanal-radio.com/",Bacchanal Radio
 https://c13.radioboss.fm:18470/stream
-#EXTINF:0,95.1 Remix live country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.radio-trinidad.com/951-remix",95.1 Remix live
 https://audio-edge-vqwx4.yyz.g.radiomast.io/68540e88-54b8-4924-b098-5a668f7da7b6
-#EXTINF:0,Fully Catholic Radio country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://www.fullycatholic.com/wp-content/uploads/Fully-Catholic-Radio-Logo-NEW-w-Headset-1.png" country="Trinidad and Tobago" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.fullycatholic.com/",Fully Catholic Radio
 https://usa10.fastcast4u.com/fullycat2?x=1740578197868
-#EXTINF:0,Woods Hit Radio country="Trinidad and Tobago" countrycode="TT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" tvg-logo="https://whrfm.webnode.page/favicon.ico" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="music,rock pop trinidad 80s 70s 90s" homepage="https://whrfm.webnode.page/",Woods Hit Radio
 https://stream.zeno.fm/2f33725t4mzuv
-#EXTINF:0,Hot 93 - 93.5 - Port of Spain country="Trinidad and Tobago" countrycode="TT" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="TT" tvg-language="english" country="Trinidad and Tobago" codec="AAC" bitrate="32" stream_type="generic" tags="hits,port of spain,top 40" homepage="http://www.hott93.com/",Hot 93 - 93.5 - Port of Spain
 http://ice41.securenetsystems.net/HOTT93
-#EXTINF:0,Vibe CT (Port of Spain) country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tbcradionetwork.co.tt/vibect105fm/",Vibe CT (Port of Spain)
 https://streams.radiomast.io/c35d311e-cc60-41b9-b0c5-339e62c14dee
-#EXTINF:0,Woods Hit Radio AC country="Trinidad and Tobago" countrycode="TT" language="arabic,english,french,german,italian,polish,portuguese,russian,spanish,swiss" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="arabic,english,french,german,italian,polish,portuguese,russian,spanish,swiss" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="70 80 hits,adult contemporary,oldies,rock,classic rock oldies,music 70s 80s 90s" homepage="https://whrfm.webnode.page/",Woods Hit Radio AC
 https://cast4.asurahosting.com/proxy/nigel/stream
-#EXTINF:0,Vibe CT 105 country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tbcradionetwork.co.tt/vibect105fm/",Vibe CT 105
 https://audio-edge-vqwx4.yyz.g.radiomast.io/c35d311e-cc60-41b9-b0c5-339e62c14dee
-#EXTINF:0,Talk City 91.1 FM country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.talkcity91fm.com/",Talk City 91.1 FM
 https://media.streambrothers.com:8450/stream
-#EXTINF:0,Music Radio 97.1 FM country="Trinidad and Tobago" countrycode="TT" codec="AAC+"
+#EXTINF:-1 tvg-country="TT" tvg-logo="https://www.musicradio97.com/favicon.ico" country="Trinidad and Tobago" codec="AAC+" bitrate="32" stream_type="generic" homepage="https://www.musicradio97.com/",Music Radio 97.1 FM
 https://ice42.securenetsystems.net/MR97?playSessionID=C3852F04-F653-4223-80E2177BC1CE1988
-#EXTINF:0,Slam 100.5 FM country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="urban pop club dancehall soca" homepage="http://www.slam1005.com/",Slam 100.5 FM
 http://streams.radiomast.io/68540e88-54b8-4924-b098-5a668f7da7b6
-#EXTINF:0,Freedom 106.5 FM country="Trinidad and Tobago" countrycode="TT" codec="MP3"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="talk station" homepage="https://tbcradionetwork.co.tt/tbcradio/?station=freedom",Freedom 106.5 FM
 http://streams.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae
-#EXTINF:0,Power 102fm Trinidad and Tobago country="Trinidad and Tobago" countrycode="TT"
+#EXTINF:-1 tvg-country="TT" country="Trinidad and Tobago" tags="world",Power 102fm Trinidad and Tobago
 http://s8.yesstreaming.net:7169/stream

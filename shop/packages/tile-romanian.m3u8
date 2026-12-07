@@ -1,480 +1,480 @@
 #EXTM3U
 # PACK: 罗马尼亚语电台包
-#EXTINF:0,Magic Fm country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="80" stream_type="aac_direct" tags="70s,80s,90s,easy listening,oldies,soft,soft music" homepage="https://www.magicfm.ro/",Magic Fm
 https://live.magicfm.ro/magicfm.aacp
-#EXTINF:0,Radio Cafe RO country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiocafe.ro/wp-content/uploads/2018/12/logo-fara-90fm-resize-e1546368131330.png" country="Romania" codec="AAC+" bitrate="56" stream_type="aac_direct" tags="muzica de poveste" homepage="https://radiocafe.ro/",Radio Cafe RO
 http://live.radiocafe.ro:8048/live.aac
-#EXTINF:0,Kiss Fm country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.kissfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="80" stream_type="aac_direct" tags="dance,pop,house,top 40" homepage="https://www.kissfm.ro/",Kiss Fm
 https://live.kissfm.ro/kissfm.aacp
-#EXTINF:0,Dance FM 89.5 Bucharest country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.profm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20220913-06-3" country="Romania" codec="MP3" tags="dance" homepage="http://www.profm.ro/radio/dancefm",Dance FM 89.5 Bucharest
 http://edge126.rdsnet.ro:84/profm/dancefm.mp3
-#EXTINF:0,Europa FM Romania country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.europafm.ro/favicon.ico" country="Romania" codec="AAC" bitrate="64" stream_type="generic" tags="music,news" homepage="http://www.europafm.ro/",Europa FM Romania
 https://astreaming.edi.ro:8443/EuropaFM_aac
-#EXTINF:0,Radio Zu country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiozu.ro/favicon-96x96.png" country="Romania" codec="AAC+" bitrate="96" stream_type="generic" tags="top 40" homepage="https://radiozu.ro/",Radio Zu
 http://zuicast.digitalag.ro:9420/zu
-#EXTINF:0,Dance FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.dancefm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20221003-07-3" country="Romania" codec="MP3" homepage="https://www.dancefm.ro/",Dance FM
 https://edge126.rcs-rds.ro/profm/dancefm.mp3
-#EXTINF:0,RADIO MANELE PETRECERE country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://fmradiomanele.ro/favicon.ico" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,petrecere" homepage="https://fmradiomanele.ro/",RADIO MANELE PETRECERE
 https://ssl.servereradio.ro/8123/stream
-#EXTINF:0,Radio Transilvania - Cluj country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-transilvania/play_250_250.jpg" country="Romania" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,electronic,pop rock,hits" homepage="https://radiotransilvania.ro/helyseg/3/cluj-napoca",Radio Transilvania - Cluj
 https://stream2.radiotransilvania.ro/Cluj
-#EXTINF:0,RockFM country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.rockfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="80" tags="rock,romanian" homepage="https://www.rockfm.ro/",RockFM
 https://live.rockfm.ro/rockfm.aacp
-#EXTINF:0,Radio Romania Actualități country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="128" stream_type="generic" tags="folk,news,pop,talk" homepage="http://www.romania-actualitati.ro/",Radio Romania Actualități
 http://89.238.227.6:8006/;
-#EXTINF:0,DIGI FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.digi-fm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rls-2021111100-v9" country="Romania" codec="MP3" stream_type="mp3_direct" tags="music,news" homepage="http://www.digi-fm.ro/",DIGI FM
 http://edge76.rdsnet.ro:84/digifm/digifm.mp3
-#EXTINF:0,Pro FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.profm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rel-20240507-11-22" country="Romania" codec="MP3" stream_type="mp3_direct" tags="pop,top 40" homepage="http://www.profm.ro/",Pro FM
 http://edge126.rdsnet.ro:84/profm/profm.mp3
-#EXTINF:0,ProB Radio country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" tags="clubbing,dance,downtempo,house" homepage="https://www.radioprob.ro/",ProB Radio
 http://live.radioprob.ro:8888/stream
-#EXTINF:0,Megapolis Fm country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian,russian" country="Moldova" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,electronic,house,new music" homepage="https://megapolisfm.md/",Megapolis Fm
 https://megapolisfm.md:8443/886
-#EXTINF:0,Play 90's country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://is3-ssl.mzstatic.com/image/thumb/Music/v4/b7/89/4a/b7894a1a-07c8-d9ae-fc50-5fcc33c59173/source/280x280.jpg" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="90s,dance,euro hits" homepage="https://www.playradio.org/",Play 90's
 http://live.playradio.org:9090/90HD
-#EXTINF:0,Radio Impuls Romania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://w7.pngwing.com/pngs/843/39/png-transparent-cluj-napoca-radio-impuls-paprika-radio-fm-broadcasting-radio-electronics-text-logo.png" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="top 40" homepage="https://www.radioimpuls.ro/",Radio Impuls Romania
 https://live.radio-impuls.ro/stream
-#EXTINF:0,Moinesti FM country="Romania" countrycode="RO" language="english,romanian,româna" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian,româna" tvg-logo="https://moinestifm.ro/images/logo_color.png" country="Romania" codec="MP3" bitrate="128" tags="dance,pop" homepage="https://moinestifm.ro/",Moinesti FM
 https://listen.moinestifm.ro/radio.mp3
-#EXTINF:0,Radio Damblagii country="United Kingdom" countrycode="GB" language="Romanian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="Romanian" tvg-logo="https://radiodamblagii.com/logo-white.png" country="United Kingdom" codec="AAC" bitrate="52" hls="1" tags="damblagii,world,romania,united kingdom" homepage="https://radiodamblagii.com/",Radio Damblagii
 https://radio.rodnuk.com/hls/radio_damblagii/Radio-Damblagii.m3u8
-#EXTINF:0,Virgin Radio Romania country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="hip-hop,hip hop romanian,pop,rnb,romanian,romanian pop" homepage="https://virginradio.ro/",Virgin Radio Romania
 https://astreaming.edi.ro:8443/VirginRadio_aac
-#EXTINF:0,Magic Party Mix country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606492636/brand_manager/stations/agepcxvlmp6fbmslx6tt.jpg" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="80s,90s,dance,gold,oldies,party" homepage="https://www.magicfm.ro/",Magic Party Mix
 https://live.magicfm.ro/magic.party.mix
-#EXTINF:0,Radio Manele FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://fmradiomanele.ro/favicon.ico" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://fmradiomanele.ro/",Radio Manele FM
 http://a.fmradiomanele.ro:8054/;
-#EXTINF:0,Rock Fm Hard Rock country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606737505/brand_manager/stations/qyxv7nnrvwnnokjxrxgi.jpg" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="rock" homepage="https://www.rockfm.ro/",Rock Fm Hard Rock
 https://live.rockfm.ro/hard.rock
-#EXTINF:0,Tequila România -Radio Hip-Hop country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://play-lh.googleusercontent.com/rW1UDPKMMmZBFU4Hp2MCRmsfkTqcsD3kGZoy87LI_MFYsvM22lsGEyeNMHApTA7iQKY" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop" homepage="https://www.radiotequila.ro/",Tequila România -Radio Hip-Hop
 http://necenzurat.radiotequila.ro:7000/;
-#EXTINF:0,Europa FM country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.europafm.ro/favicon.ico" country="Romania" codec="AAC" bitrate="64" stream_type="icecast" tags="music,news,talkshow" homepage="http://www.europafm.ro/",Europa FM
 http://astreaming.europafm.ro:8000/europafm_aacp48k
-#EXTINF:0,Rock Fm Ballads country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="ballads,rock" homepage="https://www.rockfm.ro/",Rock Fm Ballads
 https://live.rockfm.ro/ballads.rock
-#EXTINF:0,Reintregirea country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" stream_type="generic" tags="religion" homepage="https://reintregirea.ro/",Reintregirea
 https://live.reintregirea.ro/
-#EXTINF:0,Pescobar Radio country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://image.radioking.io/radios/701141/logo/6451afd2-e9e2-4738-a826-eea1b1ba0585.jpeg" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="afro house,chillout,dance,deep,house,electronic,relax" homepage="https://pescobar.radio/",Pescobar Radio
 https://listen.radioking.com/radio/701141/stream/766385
-#EXTINF:0,Bistrița FM 92.6 country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" tags="dance,dance pop,local,news,pop,romanian,talks" homepage="https://bistritafmradio.ro/",Bistrița FM 92.6
 https://audio-edge-cmc51.fra.h.radiomast.io/66f238bb-8b61-4196-a8c3-28aea07235e8
-#EXTINF:0,EBS | Movie Soundtracks country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://ebsradio.ro/stream/img/stream-movies-soundtrack.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="movie scores,movie soundtracks,soundtracks" homepage="https://www.ebsradio.ro/",EBS | Movie Soundtracks
 https://azura.ebsmedia.ro/listen/movies/movies128.mp3
-#EXTINF:0,Romantic Radio country="Romania" countrycode="RO" language="english,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian,spanish" tvg-logo="https://radio-romantic.ro/www.radio-romantic.ro.jpg" country="Romania" codec="MP3" stream_type="generic" tags="oldies,music,pop,pop rock,retro,romantic" homepage="https://radio-romantic.ro/",Romantic Radio
 https://radio-romantic.ro/stream
-#EXTINF:0,Smart FM country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/apple-icon-120x120.png" country="Romania" codec="AAC" bitrate="64" stream_type="generic" tags="oldies" homepage="https://www.smartradio.ro/",Smart FM
 http://live.smartradio.ro:9128/live
-#EXTINF:0,EuropaFM country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.europafm.ro/icons/favicon-16x16.png" country="Romania" codec="AAC" bitrate="64" stream_type="icecast" tags="news,pop" homepage="https://www.europafm.ro/",EuropaFM
 http://astreaming.edi.ro:8000/EuropaFM_aac
-#EXTINF:0,Radio Renasterea country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiorenasterea.ro/wp-content/uploads/2020/07/RR-rotund-Recovered-480x482.png" country="Romania" codec="MP3" stream_type="generic" tags="info,religion" homepage="https://radiorenasterea.ro/radio-renasterea-live/",Radio Renasterea
 https://cast1.asurahosting.com/proxy/arhiepis/stream
-#EXTINF:0,RADIO CLUB DJ country="Poland" countrycode="PL" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" tvg-logo="https://radioclubdj.prv.pl/rcd.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance" homepage="https://radioclubdj.prv.pl/",RADIO CLUB DJ
 http://4stream.pl:18272/stream
-#EXTINF:0,GoldFM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.radiogoldfm.ro/favicon.ico" country="Romania" codec="AAC+" bitrate="96" stream_type="generic" tags="oldies" homepage="http://www.radiogoldfm.ro/",GoldFM
 http://80.86.106.110:8002/
-#EXTINF:0,Radio Record Moldova country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian,russian" country="Moldova" codec="AAC" bitrate="128" stream_type="icecast" tags="dance,pop,electronic,house,new music" homepage="https://radiorecord.md/",Radio Record Moldova
 http://212.56.220.74:8000/RecordMD
-#EXTINF:0,Play Radio 91.6 country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.playradio.ro/wp-content/uploads/2023/02/Logo-PNG.png" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="80s,90s,adult contemporary,dance,hot ac,news,pop,talks" homepage="https://www.playradio.org/",Play Radio 91.6
 http://live.playradio.org:9090/FMHD
-#EXTINF:0,Radio Romantic country="Romania" countrycode="RO" language="english,french,german,italian,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,french,german,italian,romanian,spanish" country="Romania" codec="MP3" bitrate="320" tags="romantic,retro" homepage="http://www.radio-romantic.ro/",Radio Romantic
 http://stream.zeno.fm/72k4a597rs8uv
-#EXTINF:0,ERCIS FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://ercisfm.ro/favicon.ico" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="catholic,christian" homepage="https://ercisfm.ro/",ERCIS FM
 https://stream.zeno.fm/ehbuv5erws8uv
-#EXTINF:0,Radio Noise Hits country="Romania" countrycode="RO" language="English, Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="English, Romanian" tvg-logo="https://www.radionoise.ro/wp-content/uploads/2022/07/faviconnew.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,10s,20s,dance,hits,pop" homepage="https://www.radionoise.ro/",Radio Noise Hits
 https://radio.sonicpanel.ro:9140/
-#EXTINF:0,Urban FM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://urbanfm.ro/logo_drept.png" country="Romania" codec="AAC+" bitrate="64" stream_type="generic" tags="hip-hop,r'n'b,rnb" homepage="https://urbanfm.ro/",Urban FM
 https://urbanfm.ro:8777/live
-#EXTINF:0,DJ Radio Romania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,pop,house,romanian pop" homepage="https://djradio.ro/",DJ Radio Romania
 https://stream.djradio.ro/radio/8000/stream.mp3
-#EXTINF:0,Magic Gold Hits country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606494213/brand_manager/stations/x6xeyevggfagng9eahwl.jpg" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="oldies,gold,greatest hits,soft music" homepage="https://www.magicfm.ro/",Magic Gold Hits
 https://live.magicfm.ro/magic.gold.hits
-#EXTINF:0,Radio 3Net country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" stream_type="icecast" tags="rock,folk" homepage="http://www.radio3net.ro/",Radio 3Net
 http://media.3netmedia.ro:8000/Live128
-#EXTINF:0,Magic FM Love country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2025/02/02/magic-love-941500_47c3934c256efc85b54b9442adaf0cb3.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="classics,love,love radio,romantic,magic fm" homepage="https://www.magicfm.ro/magic-love",Magic FM Love
 https://dc.digi.live.kissfm.ro/magiclove
-#EXTINF:0,Retro FM Moldova country="Moldova" countrycode="MD" language="romanian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian,russian" tvg-logo="https://static.tildacdn.one/tild6364-6361-4237-a239-306236386565/180.png" country="Moldova" codec="MP3" bitrate="128" stream_type="icecast" tags="retro" homepage="https://retrofm.md/",Retro FM Moldova
 https://efir.retrofm.md:8000/retro
-#EXTINF:0,Radio Folclor Muntenia country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" tags="folclor,folk,muzica de petrecere,muzica populara,petrecere,populara,romanian,romanian music" homepage="https://www.radiofolclormuntenia.ro/",Radio Folclor Muntenia
 https://live.radiofolclormuntenia.ro:8008/stream
-#EXTINF:0,Radio Petrecăretzu country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="etno,muzica de petrecere,muzica populara,petrecere,romanian,romanian folk" homepage="https://www.radiopetrecaretzu.ro/",Radio Petrecăretzu
 http://live.radiopetrecaretzu.ro:8383/;
-#EXTINF:0,Antena satelor country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="news,muzica,viata satului" homepage="http://www.antenasatelor.ro/",Antena satelor
 http://89.238.227.6:8042/
-#EXTINF:0,Magic FM 90s Hits country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2024/04/19/magic-90s-hits-ec1e24_64b16503f88c07789df5c1977f73fd36.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="90s" homepage="https://www.magicfm.ro/magic-90s-hits",Magic FM 90s Hits
 https://live.kissfm.ro/Magic-90s
-#EXTINF:0,Radio M Plus - Targu Neamt country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="128" homepage="https://www.radiomplusfm.ro/",Radio M Plus - Targu Neamt
 https://s4.ssl-stream.com:7880/live
-#EXTINF:0,Dance Fm Moldova country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian,russian" tvg-logo="http://dancefmmoldova.md/images/96x96/10648733/dancefmlogosmall.png" country="Moldova" codec="AAC" bitrate="128" stream_type="icecast" tags="dance,pop,electronic,house,new music" homepage="http://dancefmmoldova.md/",Dance Fm Moldova
 http://37.233.41.76:8000/dancefm
-#EXTINF:0,Radio Hot Style country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiohot.ro/wp-content/uploads/2022/04/cropped-cropped-cropped-RadioHot250.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="icecast" tags="dance,pop,romanian pop" homepage="https://www.radiohot.ro/",Radio Hot Style
 http://mp3.radiohot.ro:8000/stream
-#EXTINF:0,Magic FM Movie Hits country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2025/02/27/movie-hits_1c56def70ed725889d50759f277cff2d.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="movie,movie music,movie soundtracks,movies" homepage="https://www.magicfm.ro/magic-movie-hits",Magic FM Movie Hits
 https://dc.digi.live.kissfm.ro/magic-movies
-#EXTINF:0,Capital FM - Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele si petrecere,petrecere" homepage="https://capitalfm.ro/",Capital FM - Manele
 http://manele.capitalfm.ro:8020/;
-#EXTINF:0,Magic FM Party Mix country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2024/04/19/magic-party-mix-970ce8_12fcac544902ec61f67c046643468ec2.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="magic fm,party,party hits,partymix" homepage="https://www.magicfm.ro/magic-party-mix",Magic FM Party Mix
 https://live.kissfm.ro/magic.party.mix
-#EXTINF:0,Favorit FM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://radiofavoritfm.ro/ffm.ico" country="Romania" codec="AAC+" bitrate="56" stream_type="generic" tags="muzica de petrecere,petrecere,romanian,romanian folk" homepage="http://www.radiofavoritfm.ro/",Favorit FM
 http://91.250.252.251:8001/;
-#EXTINF:0,Adjud FM country="Romania" countrycode="RO" language="english,romania,romanian,română" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romania,romanian,română" tvg-logo="https://adjudfm.ro/assets/logo.png" country="Romania" codec="AAC" bitrate="192" tags="90s,dance,folk,metal,pop,rock" homepage="https://adjudfm.ro/",Adjud FM
 https://live.adjudfm.ro:8000/adjudfm.aac
-#EXTINF:0,Radio 1 Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/65075.v6.png" country="Romania" codec="MP3" bitrate="128" stream_type="icecast" tags="world,manele si petrecere,muzica de petrecere" homepage="https://radiounumanele.ro/",Radio 1 Manele
 http://radio1manele.no-ip.org:8000/;
-#EXTINF:0,Jurnal Fm country="Moldova" countrycode="MD" language="moldovian,romanian,russian" codec="AAC+"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian,russian" tvg-logo="https://jurnalfm.md/wp-content/uploads/2020/08/JFM-LOGO.png" country="Moldova" codec="AAC+" bitrate="96" stream_type="generic" tags="hits,music,new music,news,pop,talk" homepage="https://jurnalfm.md/",Jurnal Fm
 https://audio.jurnalfm.md/hq
-#EXTINF:0,EBS Radio Jazz -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="jazz" homepage="https://ebsradio.ro/",EBS Radio Jazz -Cluj Napoca
 https://azura.ebsmedia.ro/listen/jazz/jazz128.mp3?refresh=1779028391978
-#EXTINF:0,Radio Oldies Romania country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://www.radiooldies.ro/wp-content/uploads/2018/02/radiooldies-logo.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="80s,90s,oldies" homepage="https://www.radiooldies.ro/",Radio Oldies Romania
 http://listen.radiooldies.ro:9200/;
-#EXTINF:0,RTV - Radio Novi Sad 3 country="Serbia" countrycode="RS" language="bulgarian,carpatho-rusyn,croatian,czech,german,macedonian,romani,romanian,slovak,ukrainian" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="bulgarian,carpatho-rusyn,croatian,czech,german,macedonian,romani,romanian,slovak,ukrainian" country="Serbia" codec="MP3" bitrate="96" hls="1" stream_type="hls" tags="ethnic programming,minority,multilingual,public radio" homepage="https://www.rtv.rs/sr_ci/program/program-na-jezicima-nacionalnih-zajednica",RTV - Radio Novi Sad 3
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
-#EXTINF:0,Radio Ai Noștri country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://www.ainostri.com/favicon.ico" country="Moldova" codec="AAC" bitrate="192" stream_type="generic" tags="pop,talk" homepage="https://www.ainostri.com/",Radio Ai Noștri
 https://s5.radio.co/sfd9f42d1d/listen
-#EXTINF:0,Radio Any Beauty Style country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://anybeautystyle.ro/wp-content/uploads/2020/11/cropped-FLOARE-LOTUS.png" country="Romania" codec="MP3" bitrate="192" tags="chillout,dance,hip-hop,pop" homepage="https://anybeautystyle.ro/",Radio Any Beauty Style
 https://radio.anybeautystyle.ro/listen/anybeautystyle/radio.mp3
-#EXTINF:0,OXO Radio country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://oxoradio.eu/wp-content/uploads/2021/09/logo-oxo_mobile_bw.jpg" country="Romania" codec="AAC" bitrate="192" stream_type="mp3_direct" tags="beach,deep,house,organic,relax" homepage="https://oxoradio.eu/",OXO Radio
 https://s4.ssl-stream.com/listen/oxo_radio/radio.mp3
-#EXTINF:0,EBS | Electro country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://ebsradio.ro/stream/img/stream-electro.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic" homepage="https://ebsradio.ro/",EBS | Electro
 https://azura.ebsmedia.ro/listen/electro/electro128.mp3
-#EXTINF:0,Kiss Millenium Hits country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.kissfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="2000s" homepage="https://www.kissfm.ro/",Kiss Millenium Hits
 https://live.kissfm.ro/milleniumhits
-#EXTINF:0,Club Radio country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/132460.v3.png" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="club,dance,electronic,house" homepage="https://clubradio.ro/",Club Radio
 https://live.clubradio.ro/listen/clubradio/live
-#EXTINF:0,London Romanian Radio country="United Kingdom" countrycode="GB" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english,romanian" tvg-logo="https://lrradio.uk/img/logo.png" country="United Kingdom" codec="AAC" bitrate="64" tags="hot ac,pop,top 40" homepage="https://lrradio.uk/",London Romanian Radio
 https://play.lrradio.uk/
-#EXTINF:0,Radio Voces Campi country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://vocescampi.ro/img/favicon/apple-icon-120x120.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hits,world,pop,romanian pop" homepage="https://vocescampi.ro/",Radio Voces Campi
 http://vocescampi.ro:8001/;
-#EXTINF:0,Schitul Buna Vestire - Muntele Athos country="Greece" countrycode="GR" language="greek,romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek,romanian" country="Greece" codec="AAC+" bitrate="96" tags="athos,chtistian,orthodox" homepage="https://bunavestire.mountathos.info/",Schitul Buna Vestire - Muntele Athos
 https://bunavestire.mountathos.info/live
-#EXTINF:0,Hit FM Chișinău 101.7 fm country="Moldova" countrycode="MD" language="romanian,russian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian,russian" country="Moldova" codec="AAC" bitrate="128" tags="pop,top 40" homepage="https://hitfm.md/",Hit FM Chișinău 101.7 fm
 https://stream.dixi.md:9443/HitFM
-#EXTINF:0,Național FM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="64" stream_type="generic" tags="romanian,romanian folk,romanian pop,talk" homepage="https://www.nationalfm.ro/",Național FM
 http://live2.nationalfm.ro:8001/;
-#EXTINF:0,Radio RFM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiorfm.ro/wp-content/uploads/2023/05/favicon.png" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="hits,news,pop,talk" homepage="https://radiorfm.ro/",Radio RFM
 https://shout.realitatea.net:8001/mixt
-#EXTINF:0,Radio Greu De Difuzat country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://greudedifuzat.ro/assets/radio/icons/android-chrome-192x192.png?v=1.4" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,romanian,romanian hip-hop,romanian rap,urban" homepage="https://greudedifuzat.ro/",Radio Greu De Difuzat
 https://greudedifuzat.ro/stream/
-#EXTINF:0,Radio Lăutaru country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiotaraf.ro/wp-content/uploads/2020/04/cropped-1-2-radio-png-file-180x180.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="etno,muzica de petrecere,muzica populara,petrecere,populara,romanian folk" homepage="https://radiolautaru.ro/",Radio Lăutaru
 http://live.radiolautaru.ro:9000/;
-#EXTINF:0,Play Urban country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/103533.v6.png" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="explicit,hip-hop,hip hop romanian,rap hiphop rnb" homepage="https://www.playradio.org/",Play Urban
 http://live.playradio.org:9090/UrbanHD
-#EXTINF:0,Magic De Pahar country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.magicfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="128" tags="easy listening,folk,romanian folk" homepage="https://www.magicfm.ro/playlist/297/magic-de-pahar",Magic De Pahar
 https://dc.digi.live.kissfm.ro/magicdepahar
-#EXTINF:0,Radio Folclor country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://cdn-radiotime-logos.tunein.com/s152191g.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folclor,folk,muzica de petrecere,muzica populara,muzica romaneasca,petrecere,populara,romanian,romanian music" homepage="https://radiofolclor.ro/",Radio Folclor
 https://ssl.omegahost.ro/8092/stream
-#EXTINF:0,Radio Oldies country="Romania" countrycode="RO" language="English, Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="English, Romanian" tvg-logo="https://www.radiooldies.ro/wp-content/uploads/2018/02/cropped-radiooldies-logo-180x180.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://radiooldies.ro/",Radio Oldies
 http://live.radiooldies.ro:9200/stream
-#EXTINF:0,Radio Veselia Folclor country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folk,muzica de petrecere,muzica populara,petrecere,populara" homepage="https://www.radioveseliafolclor.com/",Radio Veselia Folclor
 http://asculta.radioveseliafolclor.com:8232/;
-#EXTINF:0,Radio 7 Bucuresti Romania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="http://radio-seven.ro/",Radio 7 Bucuresti Romania
 http://80.86.106.32:8000/radio7.mp3
-#EXTINF:0,Radio ROKS Moldova country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://gitlab.com/alexby306/host-images/-/raw/c423ddd4e04814d37b020222f2ff4fca04aef928/radio-roks.jpg" country="Moldova" codec="AAC" bitrate="128" stream_type="generic" tags="moldova,radio roks,radio roks moldova,rock" homepage="https://www.radioroks.md/",Radio ROKS Moldova
 https://stream.dixi.md:9443/Roks
-#EXTINF:0,Radio Manele Vechi country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiomanelevechi.com/logo2.png" country="Romania" codec="MP3" bitrate="128" tags="world,manele si petrecere,manele vechi" homepage="https://radiomanelevechi.com/",Radio Manele Vechi
 https://mars.streamerr.co/radiomanelevechi
-#EXTINF:0,Radio Romania International country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folk,pop" homepage="http://www.rri.ro/",Radio Romania International
 http://stream2.srr.ro:8052/;
-#EXTINF:0,Radio Deep country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiodeep.ro/wp-content/uploads/2015/08/logoRed.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="deep,house" homepage="https://www.radiodeep.ro/",Radio Deep
 http://live.radiodeep.ro:7500/;
-#EXTINF:0,Eco FM country="Moldova" countrycode="MD" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://ecofm.md/wp-content/uploads/2017/10/cropped-customcolor_icon_transparent_background-180x180.png" country="Moldova" codec="MP3" bitrate="128" stream_type="generic" homepage="http://ecofm.md/",Eco FM
 http://188.138.204.98:8080/ecoFM
-#EXTINF:0,Radio Filadelfia Romania country="Romania" countrycode="RO" language="english,german,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,german,romanian" tvg-logo="https://radiofiladelfia.ro/wp-content/uploads/2020/03/Radio-Filadelfia_logo_500px.jpg" country="Romania" codec="AAC" bitrate="128" tags="christian",Radio Filadelfia Romania
 https://live.radiofiladelfia.ro/filadelfia_128.aac
-#EXTINF:0,Eveniment FM Sibiu 103.2 country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,house,news,pop,populara,romanian" homepage="https://evenimentfm.ro/",Eveniment FM Sibiu 103.2
 https://live.gofm.ro:2000/stream/eveniment
-#EXTINF:0,Radio Vacanta country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiovacanta.ro/wp-content/themes/radiovacanta/images/favicons/favicon-96x96.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiovacanta.ro/",Radio Vacanta
 http://89.238.227.6:8330/
-#EXTINF:0,HIT FM Tricolor de Hituri country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://hitfm.md/favicon.png?v=2" country="Moldova" codec="AAC" bitrate="128" tags="dance,hits,pop" homepage="https://hitfm.md/",HIT FM Tricolor de Hituri
 https://radio3.dixi.md/listen/hit_fm_tricolour/hitfmtricolor128.aac
-#EXTINF:0,EBS | Alternative country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://ebsradio.ro/stream/img/stream-alternative.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative" homepage="https://ebsradio.ro/",EBS | Alternative
 https://azura.ebsmedia.ro/listen/alternative/alternative128.mp3
-#EXTINF:0,EBS Radio Fresco -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="italo" homepage="https://ebsradio.ro/",EBS Radio Fresco -Cluj Napoca
 https://azura.ebsmedia.ro/listen/fresco/fresco128.mp3?refresh=1779028960370
-#EXTINF:0,RFI Romania country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="news,oldies,pop,rock" homepage="https://www.rfi.ro/",RFI Romania
 http://asculta.rfi.ro:9128/live.aac
-#EXTINF:0,EBS Radio Country -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="country" homepage="https://ebsradio.ro/",EBS Radio Country -Cluj Napoca
 https://azura.ebsmedia.ro/listen/country/country128.mp3?refresh=1779028238559
-#EXTINF:0,Radio Noise country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://www.radionoise.ro/wp-content/uploads/2022/07/faviconnew.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://www.radionoise.ro/",Radio Noise
 http://live.radionoise.ro:9100/;
-#EXTINF:0,Radio Etno Mania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folk,muzica populara,petrecere,populara" homepage="https://radioetnomania.com/",Radio Etno Mania
 https://radio.sonicpanel.ro:9300/
-#EXTINF:0,Squad Radio Cluj-Napoca country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" bitrate="192" tags="alternative,pop rock" homepage="https://squadradio.online/",Squad Radio Cluj-Napoca
 https://a7.asurahosting.com/listen/squad_radio_floresti_/radio.mp3
-#EXTINF:0,Radio Iubire country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioiubire.ro/",Radio Iubire
 http://ssl.radios.show:8026/;
-#EXTINF:0,SHAMANU country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" tags="deep techno,microhouse,minimal,minimal techno,rominimal" homepage="https://shamanu.live/",SHAMANU
 https://shamanu.live/stream
-#EXTINF:0,Space Fm Dance country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://spacefm.ro/wp-content/uploads/2022/04/Logo-alb.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,house" homepage="https://spacefm.ro/",Space Fm Dance
 https://spacefm.live/radio/8000/spacefm128
-#EXTINF:0,Radio Goldies country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://static.wixstatic.com/media/2bbd78_a51b1b16db544c5a8c15c35f3aa814dd~mv2.png/v1/fill/w_386,h_304,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/PicsArt_05-19-04_25_59.png" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="80s,90s,dance,oldies,pop,retro" homepage="https://www.radiogoldies.org/",Radio Goldies
 https://s10.streamingcloud.online/stream/13664
-#EXTINF:0,Radio Coresi country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://coresibrasov.ro/media/logo_coresi_v.png" country="Romania" codec="MP3" bitrate="320" stream_type="icecast" tags="various" homepage="https://coresibrasov.ro/",Radio Coresi
 http://master.shoutcast.com:8000/radio-coresi
-#EXTINF:0,FUN Radio Romania country="Romania" countrycode="RO" language="english,french,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,french,romanian" tvg-logo="http://funradio.ro/favicon.png" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="2000s,90s,oldies,classic hits 60s 70a 80s" homepage="http://www.funradio.ro/",FUN Radio Romania
 http://online.webcastradio.ro/fun
-#EXTINF:0,Radio Bucuresti FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="top 40" homepage="http://www.bucurestifm.ro/",Radio Bucuresti FM
 http://89.238.227.6:8032/;stream/1
-#EXTINF:0,Gherla FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" stream_type="icecast" tags="90s,dance" homepage="http://www.gherlafm.ro/",Gherla FM
 http://89.39.189.52:8000/;
-#EXTINF:0,Radio Iasi Fm country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radioiasi.ro/wp-content/uploads/2024/11/favicon-150x150.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="music,news,talk" homepage="https://radioiasi.ro/",Radio Iasi Fm
 http://stream2.srr.ro:8202/
-#EXTINF:0,Radio FX Net country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiofxnet.ro/wp-content/uploads/2021/03/cropped-cropped-Radio_FX_Net_logo-1-1.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,house,pop,romanian pop" homepage="https://radiofxnet.ro/",Radio FX Net
 http://asculta.radiofxnet.ro:8458/;
-#EXTINF:0,Roman FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.romanfm.ro/site/wp-content/uploads/2019/10/cropped-rfm-favicon-1-180x180.png" country="Romania" codec="MP3" bitrate="192" stream_type="icecast" tags="dance,pop,top 40" homepage="https://www.romanfm.ro/",Roman FM
 https://live.romanfm.ro:8000/;rfm
-#EXTINF:0,Buzz FM -Buzău 87.9 FM country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="http://radio.tvbuzau.ro/wp-content/uploads/2019/01/sigla-buzz-copy.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="http://radio.tvbuzau.ro/",Buzz FM -Buzău 87.9 FM
 https://radio.sonicpanel.ro/8034/stream
-#EXTINF:0,Radio Sky FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="alternative,electronic,oldies,pop,rock" homepage="http://www.radiosky.ro/",Radio Sky FM
 http://89.43.138.116:8000/radiosky.mp3
-#EXTINF:0,Radio ZUM4 country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://res.cloudinary.com/super7/image/upload/v1698337048/rz-api-prod/images/radio_zum_4_study_work.jpg" country="Moldova" codec="AAC" bitrate="128" stream_type="generic" tags="chillout,lo-fi,lounge,relax" homepage="https://www.radiozum.md/",Radio ZUM4
 https://streams.radiozum.md/listen/zum4/ZUM4
-#EXTINF:0,Radio Cluj country="Romania" countrycode="RO" language="hungarian,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="hungarian,romanian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDKT6QXBbau3qiTgvAJ2MCgYhe4GVoj9JfXNO9d2GGc3A3ltmAewVe6nDmP_y2FJLbbRfMC-GsoopwpVMXIj6AGxqT9nqk1kYTi1YB9CmC&s=10" country="Romania" codec="MP3" bitrate="128" tags="culture,ethnic,music" homepage="https://www.radiocluj.ro/",Radio Cluj
 http://stream4.srr.ro:8008/radio-cluj
-#EXTINF:0,Radio Vacanța - Gold country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiovacanta.ro/wp-content/themes/radiovacanta/images/favicons/favicon-96x96.png" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="80s,90s,gold,nostalgia,oldies" homepage="https://www.radiovacanta.ro/",Radio Vacanța - Gold
 https://stream4.srr.ro:8443/gold_rv
-#EXTINF:0,Radio Boom House Music country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://stream.radioboom.ro/static/uploads/boom_house_music/album_art.1711440856.jpg" country="Romania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="club,dance,house" homepage="https://radioboom.ro/",Radio Boom House Music
 https://stream.radioboom.ro/listen/boom_house_music/radio.mp3
-#EXTINF:0,West City Radio country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.westcityradio.ro/favicon.ico" country="Romania" codec="MP3" bitrate="192" stream_type="icecast" tags="oldies,pop" homepage="http://www.westcityradio.ro/",West City Radio
 http://live.westcityradio.ro:8000/mp3
-#EXTINF:0,FM Radio Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://fmradiomanele.ro/favicon.ico" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele noi,manele si petrecere" homepage="https://fmradiomanele.ro/",FM Radio Manele
 http://a.fmradiomanele.ro:8054/stream
-#EXTINF:0,Radio Plai country="Moldova" countrycode="MD" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://www.radioplai.md/logo-radio-plai.png" country="Moldova" codec="MP3" bitrate="128" stream_type="generic" tags="folk,pop" homepage="https://www.radioplai.md/",Radio Plai
 https://stream.radioplai.md/live
-#EXTINF:0,Radio Crazy country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://img.onesignal.com/permanent/dfcd248a-b4ae-4048-9cef-e9f4b1e8e2f5" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,hit music,hits" homepage="https://crazyradio.ro/",Radio Crazy
 http://live.crazyradio.ro:8024/stream
-#EXTINF:0,Radio7ABC country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radio7abc.ro/wp-content/uploads/2026/08/radio7abc-pwa-icon-512-fixed.png" country="Romania" codec="MP3" bitrate="128" tags="talk" homepage="https://radio7abc.ro/",Radio7ABC
 https://desktop-jcf8pp6.taila8446a.ts.net/live
-#EXTINF:0,Radio Noise Party country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://www.radionoise.ro/wp-content/uploads/2023/05/radionoiseparty.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele vechi,petrecere" homepage="https://www.radionoise.ro/",Radio Noise Party
 https://partylive.radionoise.ro:9160/
-#EXTINF:0,Radio Prahova country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" tags="dance,pop rock" homepage="https://radioprahova.ro/",Radio Prahova
 https://r2.mediastreaming.ro/listen/rph/radio.mp3
-#EXTINF:0,Magic Șlagăre country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.magicfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="128" tags="live playlist,oldies" homepage="https://www.magicfm.ro/playlist/283/magic-slagare",Magic Șlagăre
 https://dc.digi.live.kissfm.ro/slagare
-#EXTINF:0,EBS | Romanian Gold country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://ebsradio.ro/stream/img/stream-romanian-gold.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="romanian goldies,romanian retro" homepage="https://ebsradio.ro/",EBS | Romanian Gold
 https://azura.ebsmedia.ro/listen/romaniangold/romaniangold128.mp3
-#EXTINF:0,EBS Radio Blues -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="blues" homepage="https://ebsradio.ro/",EBS Radio Blues -Cluj Napoca
 https://azura.ebsmedia.ro/listen/blues/blues128.mp3?refresh=1779028682377
-#EXTINF:0,Radio Noise Retro country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radionoise.ro/wp-content/uploads/2022/07/faviconnew.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,90s,retro,romanian,romanian music" homepage="https://www.radionoise.ro/",Radio Noise Retro
 https://radio.sonicpanel.ro:9120/
-#EXTINF:0,Drive FM country="Moldova" countrycode="MD" language="english,romanian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="english,romanian,russian" country="Moldova" codec="MP3" bitrate="320" stream_type="icecast" tags="hits" homepage="http://drivefm.md/",Drive FM
 http://109.185.236.241:8000/DriveFM
-#EXTINF:0,HIT FM Eurovision Hits country="Moldova" countrycode="MD" language="english,moldovian,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="english,moldovian,romanian" tvg-logo="https://hitfm.md/img/channel/qbDkiVaF9GmGwBLA7Za2MGtZAOVhs7h2.png" country="Moldova" codec="AAC" bitrate="128" tags="dance,europe,european,european music,eurovision,eurovision song contest,hits,pop" homepage="https://hitfm.md/",HIT FM Eurovision Hits
 https://radio7.dixi.md/listen/hit_fm_eurovision_hits/eurovisionhits.aac
-#EXTINF:0,Aquarelle FM country="Moldova" countrycode="MD" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="http://www.frocus.net/images/logotv/aquarelle-fm.jpg" country="Moldova" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://aquarellefm.md/",Aquarelle FM
 http://93.115.137.75:8000/aquarellefm.mp3
-#EXTINF:0,Play Radio Cafe country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="ambiental si lounge,chillout,muzica de bun gust,jazz,straina si romaneasca" homepage="https://www.playradio.org/",Play Radio Cafe
 http://live.playradio.org:9090/CafeHD
-#EXTINF:0,Radio Brașov country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.radiobrasov.ro/",Radio Brașov
 https://live.radiobrasov.ro/stream.mp3?nocache=${Math.random()}
-#EXTINF:0,Los Bandoleros Radio country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" tags="dance,deep house,dj,electronic,house,tech house" homepage="https://losbandoleros.ro/radio",Los Bandoleros Radio
 https://radio.losbandoleros.ro/listen/losbandoleros/radio.mp3
-#EXTINF:0,Getarum Radio country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="AAC" bitrate="64" stream_type="generic" tags="90s,90s trance,electronic,goa trance,trance" homepage="https://www.getarum.com/",Getarum Radio
 https://stream.clever-host.ro/8010/stream
-#EXTINF:0,Lounge Avenue country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="128" stream_type="icecast" tags="ambient,chillout,lounge" homepage="https://lounge-avenue.com/",Lounge Avenue
 http://arlandria.go.ro:8000/lounge
-#EXTINF:0,Magic FM Jazz country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2024/10/31/magic-jazz-35548b_13bf03c5de52c5b3eb8bab7683f4262d.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="jazz,magic fm" homepage="https://www.magicfm.ro/magic-jazz",Magic FM Jazz
 https://dc.digi.live.kissfm.ro/magic-jazz
-#EXTINF:0,Radio Relax - Tricolor country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://radiorelax.md/front-assets/favicon/apple-touch-icon.png" country="Moldova" codec="AAC" bitrate="128" tags="pop" homepage="https://radiorelax.md/",Radio Relax - Tricolor
 https://radio1.dixi.md/listen/relax_tricolor/relaxtricolor128.aac
-#EXTINF:0,Free FM Rock București country="Romania" countrycode="RO" language="british english,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="british english,romanian,spanish" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="#" homepage="http://freefmrock.com/",Free FM Rock București
 https://freefmrock.radioca.st/stream
-#EXTINF:0,EBS Radio Romanian Folk -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://ebsradio.ro/",EBS Radio Romanian Folk -Cluj Napoca
 https://azura.ebsmedia.ro/listen/romanianfolk/romanianfolk128.mp3?refresh=1779029257664
-#EXTINF:0,Creștin Total Radio -Beclean BN country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/nmq5mH24m1b295ULonHY1JzVajZg7zddpjguFBYzxsU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvODdhNDJmZjktYzA3Zi00NDQ0LTk5MzEtNTQ4MmU0NGRhY2YxL2ltYWdlLz91PTE3MzIyMjA1NjMwMDA.webp" country="Romania" codec="MP3" stream_type="generic" tags="cristian,religios" homepage="https://zeno.fm/radio/crestin-total-radio/",Creștin Total Radio -Beclean BN
 https://stream.zeno.fm/k7zvbfd7insuv
-#EXTINF:0,Radio Cartier Romania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="explicit,gangsta rap,hip-hop,romanian,romanian hip-hop,romanian rap" homepage="https://radiocartier.eu/",Radio Cartier Romania
 https://live.radiocartier.eu:8048/stream
-#EXTINF:0,Radio Tequila Petrecere country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="etno,muzica de petrecere,muzica populara,petrecere,populara" homepage="https://www.radiotequila.ro/",Radio Tequila Petrecere
 http://petrecere.radiotequila.ro:7000/;
-#EXTINF:0,Radio Vaticana România country="The Holy See" countrycode="VA" language="latin,romanian,românä" codec="MP3"
+#EXTINF:-1 tvg-country="VA" tvg-language="latin,romanian,românä" tvg-logo="https://www.vaticannews.va/favicon.ico" country="The Holy See" codec="MP3" bitrate="128" stream_type="generic" tags="catholic,christian" homepage="https://www.vaticannews.va/ro.html",Radio Vaticana România
 https://radio.vaticannews.va/stream-ro
-#EXTINF:0,Love Radio Moldova country="Moldova" countrycode="MD" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="english,romanian" country="Moldova" codec="AAC" bitrate="128" stream_type="icecast" homepage="http://loveradio.md/",Love Radio Moldova
 http://37.233.41.76:8000/lovefm
-#EXTINF:0,Cross One Radio country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="christian,christian talks,church,talk" homepage="https://www.crossone.ro/",Cross One Radio
 https://lb01.bpstream.com:8630/;
-#EXTINF:0,Radio Killer Câmpia Turzii country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://scontent.fomr1-1.fna.fbcdn.net/v/t39.30808-6/423194686_966152755062131_755612300964353990_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=efb6e6&_nc_ohc=cuvKpCpeTwAAX-k0lEm&_nc_ht=scontent.fomr1-1.fna&oh=00_AfANrLW0pkv0B5b-_KoP91g3PyM4U_COGQmSPnvtA7AKPA&oe=65C8E42B" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="dance,hits,oldies,pop" homepage="https://radio-killer.ro/",Radio Killer Câmpia Turzii
 https://s12.myradiostream.com/17492/listen.mp3
-#EXTINF:0,Radio Dobrogea country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" stream_type="generic" tags="christian,christian talks,church,news,talks" homepage="https://www.radiodobrogea.ro/",Radio Dobrogea
 http://stream.arhivaradiodobrogea.ro:7000/dobrogea
-#EXTINF:0,Extravaganza Radio country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="dance,house,electronic" homepage="https://extravaganzaradio.com/",Extravaganza Radio
 https://s3.radio.co/s1492c0564/listen
-#EXTINF:0,ascultă-Radio Levi country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="cristian" homepage="https://radiolevi.ro/",ascultă-Radio Levi
 http://audio.radioleviro.bisericilive.com/radioleviro.mp3
-#EXTINF:0,Radio Romania Targu Mures country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://www.romaniaregional.ro/wp-content/uploads/2014/04/logo-romania-regional.png" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="news" homepage="http://www.romaniaregional.ro/asculta-reteaua-radio-romania-regional/",Radio Romania Targu Mures
 http://streaming.radiomures.ro:8302/listen.pls;/stream
-#EXTINF:0,Biblia Audio - Radio Calea Spre Cer country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiocaleasprecer.com/wp-content/uploads/2020/06/fav-radio.png" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christian,biblie" homepage="https://radiocaleasprecer.com/",Biblia Audio - Radio Calea Spre Cer
 https://panel.radiocaleasprecer.com/radio/8010/radio.mp3
-#EXTINF:0,Radio Timișoara 630 AM country="Romania" countrycode="RO" language="bulgarian,czech,german,hungarian,romani,romanian,serbian,slovak,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="bulgarian,czech,german,hungarian,romani,romanian,serbian,slovak,ukrainian" tvg-logo="https://www.radiotimisoara.ro/wp-content/themes/radiotimisoara/images/favicons/favicon-96x96.png" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="radio romania,regional radio" homepage="http://www.radiotimisoara.ro/",Radio Timișoara 630 AM
 http://89.238.227.6:8352/
-#EXTINF:0,Magic FM Ckassic Music country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2024/10/31/magic-classic-music-1608a0_29fa31a3135933ffb32ec44f9550269b.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="classics,classical,magic fm" homepage="https://www.magicfm.ro/magic-classic-music",Magic FM Ckassic Music
 https://dc.digi.live.kissfm.ro/magic-classic
-#EXTINF:0,Radio România Iași country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://radioiasi.ro/favicon.ico" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="http://radioiasi.ro/",Radio România Iași
 http://89.238.227.6:8202/
-#EXTINF:0,Radio Boom Gold country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://stream.radioboom.ro/static/uploads/boom_gold/album_art.1711440856.jpg" country="Romania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="gold,hits,oldies,pop,retro" homepage="https://radioboom.ro/",Radio Boom Gold
 https://stream.radioboom.ro/listen/boom_gold/radio.mp3
-#EXTINF:0,Radio Romania Targu Mures AM country="Romania" countrycode="RO" language="german,hungarian,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="german,hungarian,romanian" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="news,regional radio" homepage="https://www.radiomures.ro/",Radio Romania Targu Mures AM
 http://streaming.radiomures.ro:8322/
-#EXTINF:0,Radio Vacanța - Fresh country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiovacanta.ro/wp-content/themes/radiovacanta/images/favicons/favicon-96x96.png" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="fresh,hits,pop,top 40" homepage="https://www.radiovacanta.ro/",Radio Vacanța - Fresh
 https://stream4.srr.ro:8443/fresh_rv
-#EXTINF:0,DejaVuMusic -Radio DejaVu country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/117093.v7.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,house,world,petrecere,populara" homepage="https://xat.com/dejavumusic",DejaVuMusic -Radio DejaVu
 https://radio.sonicpanel.ro/8042/stream
-#EXTINF:0,Radio Vocea Speranței RVS country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://rvs.ro/imgs/logo.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://rvs.ro/",Radio Vocea Speranței RVS
 https://live.rvs.ro/play
-#EXTINF:0,Radio România Brașov country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiobrasovfm.ro/templates/favicon/apple-touch-icon.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="news,music,talk" homepage="https://www.radiobrasovfm.ro/",Radio România Brașov
 http://stream2.srr.ro:8210/;
-#EXTINF:0,Radio Tequila Oldies country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="80s,90s,dance,oldies,pop" homepage="https://www.radiotequila.ro/",Radio Tequila Oldies
 https://stream.zeno.fm/5a1utt11fkhvv
-#EXTINF:0,LOVE PRO Dj Radio Chisinau country="Moldova" countrycode="MD" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" country="Moldova" codec="MP3" bitrate="320" stream_type="icecast" tags="pop,top 40" homepage="http://www.prodjradio.net/",LOVE PRO Dj Radio Chisinau
 http://live.prodjradio.net:8000/;
-#EXTINF:0,Cozy FM country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://www.cozyfm.ro/wordpress/wp-content/uploads/2020/05/cozy_square.jpg" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="chillout,pop,relax,unwimd" homepage="https://www.cozyfm.ro/",Cozy FM
 https://live.cozyfm.ro:8010/live
-#EXTINF:0,Stil Mix -Radio Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://app.radio.com.ro/v5/images/17365_radio.webp" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://radiostilromania107.blogspot.com/",Stil Mix -Radio Manele
 https://stream.zeno.fm/87sktrysmuqtv
-#EXTINF:0,Rockstar Radio country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://tanase.tapinarii.ro/wp-content/cropped-SIgla-Rockstar-Radio212-1.png" country="Romania" codec="MP3" bitrate="128" tags="alternative,alternative rock,hard rock,heavy metal,rock" homepage="https://tanase.tapinarii.ro/",Rockstar Radio
 https://a5.asurahosting.com:7120/radio.mp3
-#EXTINF:0,Radio Moldova Muzical country="Moldova" countrycode="MD" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="english,romanian" tvg-logo="https://radiomoldova.md/images/RM_muzical_logo.svg" country="Moldova" codec="MP3" bitrate="256" stream_type="icecast" tags="folk,jazz,pop,rock" homepage="https://trm.md/en/radio-moldova-music",Radio Moldova Muzical
 http://radiolive.trm.md:8000/RM-muzical-256
-#EXTINF:0,Radio Mynele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="icecast" tags="mamele si petrecere,world,muzica de petrecere,petrecere" homepage="https://radiomynele.ro/",Radio Mynele
 http://live.radiomynele.ro:8000/;
-#EXTINF:0,Radio A-Tentat country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://atentat.ro/wp-content/uploads/2021/03/radio240-150x150.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele si petrecere" homepage="https://atentat.ro/",Radio A-Tentat
 https://ssl.omegahost.ro/8066/stream
-#EXTINF:0,Radio Elim Español country="Romania" countrycode="RO" language="espanish,portuguese,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="espanish,portuguese,romanian,spanish" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="christian" homepage="https://radioelim.ro/",Radio Elim Español
 http://91.213.11.102:8023/stream_high
-#EXTINF:0,Alien Club Fantasy country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" stream_type="icecast" tags="dance,muzica romaneasca,pop,romanian" homepage="http://club-fantasy-hub.ro/",Alien Club Fantasy
 http://radio.club-fantasy-hub.ro:8000/;
-#EXTINF:0,RADIO MARIA ROMANIA country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radiomaria.ro/wp-content/uploads/2017/06/favicon.ico" country="Romania" codec="MP3" bitrate="64" stream_type="generic" tags="catholic,christian,religion,talk" homepage="https://www.radiomaria.ro/",RADIO MARIA ROMANIA
 http://dreamsiteradiocp2.com:8002/stream
-#EXTINF:0,Radio ZUM 1 country="Moldova" countrycode="MD" language="moldovian,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian" tvg-logo="https://res.cloudinary.com/super7/image/upload/v1637683737/rz-api-prod/images/pqthijlqa2bx6kmlajt6.png" country="Moldova" codec="AAC" bitrate="192" stream_type="generic" tags="dance,hits,new,new music,pop" homepage="https://radiozum.md/",Radio ZUM 1
 https://streams.radiozum.md/listen/zum1/ZUM1
-#EXTINF:0,Rockradio.ro country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://rockradio.ro/wp-content/uploads/2024/04/logo-personalizare.png" country="Romania" codec="AAC" bitrate="64" stream_type="aac_direct" tags="metal,rock,rock hits" homepage="https://rockradio.ro/",Rockradio.ro
 https://online.webcastradio.ro/rock-u.aac
-#EXTINF:0,Wave Radio country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://waveradio.ro/wp-content/uploads/2024/12/logo-70.png.webp" country="Romania" codec="AAC" bitrate="128" stream_type="mp3_direct" tags="chr,dance,pop,top 40" homepage="https://waveradio.ro/",Wave Radio
 https://s2.ssl-stream.com/listen/wave_radio/radio.mp3
-#EXTINF:0,Radio Oltenia Craiova country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="folk,romanian folk" homepage="https://srr.ro/",Radio Oltenia Craiova
 http://stream2.srr.ro:8370/
-#EXTINF:0,Radio Manele Premium country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele si petrecere" homepage="https://radiomanelepremium.ro/",Radio Manele Premium
 http://88.198.70.25:8894/;
-#EXTINF:0,Radio România Târgu Mureș - Marosvásárhelyi Rádió Románia country="Romania" countrycode="RO" language="hungarian,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="hungarian,romanian" country="Romania" codec="MP3" bitrate="256" stream_type="generic" homepage="http://www.marosvasarhelyiradio.ro/",Radio România Târgu Mureș - Marosvásárhelyi Rádió Románia
 http://streaming.radiomures.ro:8312/
-#EXTINF:0,Radio Vestea Buna country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" tags="christian" homepage="https://radiovesteabuna.ro/",Radio Vestea Buna
 http://c34.radioboss.fm:8175/autodj
-#EXTINF:0,Radio Elim Plus country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="christian" homepage="https://radioelim.ro/",Radio Elim Plus
 http://91.213.11.102:8003/stream3
-#EXTINF:0,goFM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://play.gofm.ro/static/media/assets_logo.8f383baf77a0cce348c8.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://play.gofm.ro/",goFM
 https://live.gofm.ro:2000/stream/goFMro
-#EXTINF:0,Radio Armonia Romania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radioarmonia.ro/wp-content/uploads/2022/04/cropped-ratv-favicon-1-180x180.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="catholic,catholic talk" homepage="http://radioarmonia.ro/",Radio Armonia Romania
 http://a1.bisericilive.com/mainradioarmoniaro.mp3
-#EXTINF:0,Radio Party București country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://radiopartybucuresti.ro/wp-content/uploads/2019/04/logoborder.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele si petrecere,petrecere si manele" homepage="https://radiopartybucuresti.ro/",Radio Party București
 http://asculta.radiopartybucuresti.ro:8050/;
-#EXTINF:0,EBS Radio Nostalgie -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="nostalgie" homepage="https://ebsradio.ro/",EBS Radio Nostalgie -Cluj Napoca
 https://azura.ebsmedia.ro/listen/nostalgie/nostalgie128.mp3?refresh=1779028768364
-#EXTINF:0,Radio Greenstone country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="community,dance,gaming,gaming community,gta,house,world,petrecere,pop,sa:mp" homepage="https://radio.g-stone.ro/",Radio Greenstone
 https://stream.clever-host.ro/8018/stream
-#EXTINF:0,Radio ZUM 2 country="Moldova" countrycode="MD" language="moldovian,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="moldovian,romanian" tvg-logo="https://res.cloudinary.com/super7/image/upload/v1637683703/rz-api-prod/images/agnni2vhfudmfoun8vpg.png" country="Moldova" codec="AAC" bitrate="128" stream_type="generic" tags="2000s,10s,2010s,hits,pop" homepage="https://radiozum.md/",Radio ZUM 2
 https://streams.radiozum.md/listen/zum2/ZUM2
-#EXTINF:0,Radio ROKS (Moldova) - Rock Tricolor country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://radioroks.md/front-assets/favicons/favicon-96x96.png" country="Moldova" codec="AAC" bitrate="128" tags="rock" homepage="https://radioroks.md/",Radio ROKS (Moldova) - Rock Tricolor
 https://radio5.dixi.md/listen/roks_tricolor/roks_tricolor128.aac
-#EXTINF:0,Radio Elim Air country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="320" stream_type="generic" tags="christian,christian lounge,christian lounge music,lounge,relax" homepage="https://radioelim.ro/",Radio Elim Air
 http://91.213.11.102:8011/stream_high
-#EXTINF:0,Radio Sud Craiova 97，4 FM country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://www.radiosud.ro/" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news,pop,rock,top 40" homepage="https://www.radiosud.ro/",Radio Sud Craiova 97,4 FM
 http://media.gds.ro:8500/128.mp3
-#EXTINF:0,Radio Bandit country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="80s,90s,dance,house,oldies,pop" homepage="https://radiobandit.ro/",Radio Bandit
 http://live.radiobandit.ro:8000/320.mp3
-#EXTINF:0,Radio Nova22 country="Romania" countrycode="RO" language="Romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" country="Romania" codec="AAC+" bitrate="224" stream_type="generic" tags="dance,jazz,latin,oldies,pop,relax,rock" homepage="http://s2.myradiostream.com:4520/listen.m4a",Radio Nova22
 http://s2.myradiostream.com:4520/listen.m4a
-#EXTINF:0,Kiss Hits From The 10s country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.kissfm.ro/resized/streams/homepage/2025/01/10/cover-kiss-hits-from-the-10s_6210a8bb4e6b58d8b6d2c0342721cdb9.png" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="2010s,2010s music,2010 s,hits,kiss,kiss fm,radio romania,romania" homepage="https://www.kissfm.ro/hitsfromthe10s",Kiss Hits From The 10s
 https://live.kissfm.ro/kiss.hits.from.the.10s
-#EXTINF:0,Magic FM Gold country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2024/04/19/magic-gold-cb9500_6b701baf938b5df854657e31cf496780.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="gold,golden,golden music,oldies" homepage="https://www.magicfm.ro/magic-gold",Magic FM Gold
 https://live.kissfm.ro/magic.gold.hits
-#EXTINF:0,Radio Tequila Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele si petrecere,petrecere" homepage="https://www.radiotequila.ro/",Radio Tequila Manele
 http://live.radiotequila.ro:7000/;
-#EXTINF:0,Radio VIP country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" tags="manele,manele și petrecere,muzică de petrecere,petrecere" homepage="https://radiovip.ro/",Radio VIP
 http://live1.radiovip.ro:8969/;
-#EXTINF:0,Iehova-Ire -Beclean BN country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/rrUZV89mrteGV7hFoC7hoAwgygL2xmVMZuyb1cbfs0c/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNGY1ZDRkYmYtZTc0OC00NWZhLTlmZTYtMWFmNTExYjJmODY2L2ltYWdlLz91PTE2ODAzOTc0MTgwMDA.webp" country="Romania" codec="MP3" stream_type="generic" tags="cristian,religios" homepage="https://zeno.fm/radio/iehova-ire-wn2m/",Iehova-Ire -Beclean BN
 https://stream.zeno.fm/oirflygdheauv
-#EXTINF:0,Radio Xtream country="Romania" countrycode="RO" language="romanian,româna" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian,româna" tvg-logo="https://www.radioexpert.net/apple-touch-icon.png" country="Romania" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.radioexpert.net/radio-xtream-online-radio-br%C4%83ila/",Radio Xtream
 https://ssl.radios.show:7008/;
-#EXTINF:0,UrbanUP TV country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://urbanup.tv/wp-content/uploads/2023/09/logo-oficial-urbanup-tv-scaled.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://urbanup.tv/",UrbanUP TV
 https://s7.everestcast.com:6805/stream
-#EXTINF:0,Radio Doza Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radioexpert.net/radio-logo/romania/radio-doza-manele-245-bucure%C8%99ti-romania-320.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiodoza.eu/",Radio Doza Manele
 http://manele.radiodoza.eu:8100/stream
-#EXTINF:0,Kiss FM Chișinău country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://api.rockfm.ro/resized/streams/2024/09/23/kissfm-chisinau-4696b7_37baa944d8b6449a3bd03549a72356cb.jpg?w=120&h=120&c=1" country="Moldova" codec="AAC" bitrate="80" stream_type="generic" tags="hits,moldova,romanian" homepage="https://www.kissfm.md/",Kiss FM Chișinău
 https://dc.digi.live.kissfm.ro/kissfm.chisinau
-#EXTINF:0,Radio Romania International 3 country="Romania" countrycode="RO" language="english,french,italian,romanian,russian,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,french,italian,romanian,russian,spanish" tvg-logo="http://player.rri.ro/images/custom/logo-international3.svg" country="Romania" codec="AAC+" bitrate="96" stream_type="generic" tags="international" homepage="https://www.rri.ro/",Radio Romania International 3
 https://stream4.srr.ro:8443/romania-rri3
-#EXTINF:0,EBS Radio Local -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="local radio,music" homepage="https://ebsradio.ro/",EBS Radio Local -Cluj Napoca
 https://azura.ebsmedia.ro/listen/local/local128.mp3?refresh=1779027957839
-#EXTINF:0,EBS Radio Cântece de petrecere -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="etno,petrecere,populara" homepage="https://ebsradio.ro/",EBS Radio Cântece de petrecere -Cluj Napoca
 https://azura.ebsmedia.ro/listen/petrecere/petrecere128.mp3?refresh=1779029453833
-#EXTINF:0,EBS Radio Dolce Vitta -Cluj Napoca country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/424699851_900411308760121_5814278330535517772_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4bHHNtcga1oQ7kNvwE1LkAM&_nc_oc=AdqXoNNkiAPFMKZSs5EHuUvph5XfMuD3gmn9mPLn8Fb3XjP02Bn9ztVhFni3M4WQt7rcvvW5xX69vTCFBtdzr45N&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=sp4e4LyJ74z3g8DC8ddc8A&_nc_ss=7b289&oh=00_Af7AMVbsN7B5Zf5Q6jGH_r7pf4dXsR3B_jUAyuB7Ektoeg&oe=6A0FBE16" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="italo,latin" homepage="https://ebsradio.ro/",EBS Radio Dolce Vitta -Cluj Napoca
 https://azura.ebsmedia.ro/listen/dolcevita/dolcevita128.mp3?refresh=1779028860218
-#EXTINF:0,Radio Noise Hip-Hop country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://www.radionoise.ro/wp-content/uploads/2022/07/faviconnew.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="explicit,hip-hop,r'n'b,rnb" homepage="https://www.radionoise.ro/",Radio Noise Hip-Hop
 https://radio.sonicpanel.ro:9110/stream
-#EXTINF:0,Radio Super Manele country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="world,manele noi,manele si petrecere" homepage="http://radiosuper.ro/",Radio Super Manele
 http://manele.capitalfm.ro:8020/stream
-#EXTINF:0,Radio Noise Rock country="Romania" countrycode="RO" language="English, Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="English, Romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.radionoise.ro/",Radio Noise Rock
 https://radio.sonicpanel.ro:9130/
-#EXTINF:0,Radio Timișoara country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="radio romania,timisoara" homepage="http://radiotimisoara.ro/",Radio Timișoara
 http://89.238.227.6:8354/
-#EXTINF:0,Radio Noise Gold country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,70s,80s,90s,hits,pop,romanian,romanian music" homepage="https://www.radionoise.ro/",Radio Noise Gold
 https://radio.sonicpanel.ro:9170/
-#EXTINF:0,Eurodisco80 Radio country="Romania" countrycode="RO" language="english,hungarian,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,hungarian,romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="disco hits" homepage="https://https//eurodisco80.neocities.org",Eurodisco80 Radio
 https://stream.zeno.fm/rc1aaftwtuavv
-#EXTINF:0,Radio Bucovina country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="manele si petrecere" homepage="http://radiobucovina.ro/",Radio Bucovina
 http://mp3.radiohot.ro:8000/
-#EXTINF:0,Radio Trinitas 88.5 country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="32" stream_type="generic" tags="religion" homepage="https://www.radiotrinitas.ro/",Radio Trinitas 88.5
 https://live.radiotrinitas.ro:8003/;stream.nsv
-#EXTINF:0,Radio Aquila country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" tags="80s,90s,dance,pop,new music,oldies" homepage="https://radio-aquila.ro/",Radio Aquila
 https://s10.webradio-hosting.com/proxy/schrteam/stream
-#EXTINF:0,Nationa FM country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="64" stream_type="generic" tags="national,romania,traditional" homepage="https://www.nationalfm.ro/",Nationa FM
 http://live2.nationalfm.ro:8001/
-#EXTINF:0,Radio Moldova Tineret country="Moldova" countrycode="MD" language="romanian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://radiomoldova.md/apple-touch-icon.png" country="Moldova" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,pop" homepage="https://radiomoldova.md/tineret",Radio Moldova Tineret
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
-#EXTINF:0,Capital FM - Dance country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="dance,fresh,hits,pop,top 40" homepage="https://capitalfm.ro/",Capital FM - Dance
 https://ssl.omegahost.ro:8020/stream
-#EXTINF:0,Rock Fm Blues country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.rockfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="blues" homepage="https://www.rockfm.ro/",Rock Fm Blues
 https://live.rockfm.ro/blues
-#EXTINF:0,Vibe FM country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://vibefm.ro/wp-content/uploads/2025/01/Logo-Vibe-FM-cu-slogan.png" country="Romania" codec="AAC" bitrate="64" stream_type="generic" tags="pop,romanian,romanian pop" homepage="https://vibefm.ro/",Vibe FM
 https://astreaming.vibefm.ro:8443/vibe_ro64
-#EXTINF:0,gofm.ro country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="chansons francaises,rock,romantic,news,oldies,romania,pop" homepage="http://www.gofm.ro/",gofm.ro
 http://live.gofm.ro:9128/
-#EXTINF:0,Aripi Spre Cer Popular country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="christian" homepage="https://www.aripisprecer.ro/popular/",Aripi Spre Cer Popular
 https://popular.stream.aripisprecer.ro/radio.mp3
-#EXTINF:0,Radio DA country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="http://site.radioda.ro/wp-content/uploads/2020/11/Artboard-2.png" country="Romania" codec="MP3" stream_type="generic" tags="dance,pop,muzica populara,news,populara,romanian folk,talks" homepage="https://radioda.ro/",Radio DA
 http://n01.radiojar.com/du8khw2d2wzuv
-#EXTINF:0,MDI FM country="Romania" countrycode="RO" language="Romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" country="Romania" codec="AAC+" bitrate="192" stream_type="generic" tags="pop,targoviste" homepage="http://mdifm.ro/",MDI FM
 http://stream.mdifm.ro:8000/
-#EXTINF:0,EnJOY Radio country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,fresh,hits,pop,romanian music" homepage="https://enjoyradio.ro/",EnJOY Radio
 https://live.enjoyradio.ro/radio/8000/enjoylive.mp3
-#EXTINF:0,Radio RFI Moldova country="Moldova" countrycode="MD" language="english,french,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="MD" tvg-language="english,french,romanian" country="Moldova" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.rfi.ro/r-moldova",Radio RFI Moldova
 https://asculta.radiorfi.ro/live.mp3
-#EXTINF:0,Radio Arad country="Romania" countrycode="RO" language="english,romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="AAC+" bitrate="36" stream_type="icecast" tags="oldies,hits,news" homepage="http://radio-arad.ro/",Radio Arad
 http://85.120.220.205:8000/radio-arad
-#EXTINF:0,Radio Alpin country="Romania" countrycode="RO" language="English, Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="English, Romanian" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="hits" homepage="https://radioalpin.ro/",Radio Alpin
 http://live.radiodeejay.hr:7002/;
-#EXTINF:0,Radio Chișinău country="Moldova" countrycode="MD" language="romanian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://radiochisinau.md/static/images/v1.logo.png" country="Moldova" codec="UNKNOWN" hls="1" tags="culture,news,talk" homepage="https://radiochisinau.md/",Radio Chișinău
 https://radiochisinau.md/hls/RChisinau.m3u8
-#EXTINF:0,Radio Etno Vest Timisoara country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://radioetnovest.ro/",Radio Etno Vest Timisoara
 http://ssl.radios.show:8020/;
-#EXTINF:0,Radio Marketescu Travel country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://static.wixstatic.com/media/f12f63_ac20107a8c5d4bf5b07d3acb79350b48~mv2.png/v1/fill/w_504,h_512,al_c,lg_1,q_85,enc_auto/Travel.png" country="Romania" codec="AAC" bitrate="64" stream_type="generic" tags="oldies,pop,rock" homepage="https://marketescu.ro/",Radio Marketescu Travel
 https://s103.radiolize.com:8020/radio.mp3
-#EXTINF:0,Radio Vocea Evangheliei Suceava - RVE country="Romania" countrycode="RO" language="Romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="Romanian" tvg-logo="https://www.rvesv.ro/favicon.ico" country="Romania" codec="MP3" bitrate="48" stream_type="generic" tags="religous" homepage="https://www.rvesv.ro/",Radio Vocea Evangheliei Suceava - RVE
 http://s9.yesstreaming.net:7014/stream
-#EXTINF:0,Black Rhino Radio country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="ambient,electronic,experimental,hip-hop,house,alternative,jazz,reggae,soul,techno" homepage="https://blackrhinoradio.com/",Black Rhino Radio
 https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a
-#EXTINF:0,REPLAY NEWS - Română country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-RO.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Română
 https://replaynewsro.ice.infomaniak.ch/replaynewsro-128.mp3
-#EXTINF:0,Radio Antena Braşovului country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="256" stream_type="generic" tags="antena brasovului,brasov,romania" homepage="http://www.radioantenabv.ro/",Radio Antena Braşovului
 http://streaming.radiomures.ro:8302/
-#EXTINF:0,Radio Doza Urban country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.radioexpert.net/radio-logo/romania/radio-doza-urban-254-bucure%C8%99ti-romania-320.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop" homepage="https://www.radiodoza.eu/",Radio Doza Urban
 https://stream.zeno.fm/cezx5b1nw98uv
-#EXTINF:0,Radio Calea Spre Cer LIVE 24/7 country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://radiocaleasprecer.com/wp-content/uploads/2020/06/fav-radio.png" country="Romania" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christian" homepage="https://radiocaleasprecer.com/",Radio Calea Spre Cer LIVE 24/7
 https://panel.radiocaleasprecer.com/radio/8000/radio.mp3
-#EXTINF:0,Focus FM country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" tags="regional" homepage="http://www.focusfm.ro/",Focus FM
 http://live.focusfm.ro:8000/focusfmhigh.ogg.m3u
-#EXTINF:0,Radio Bella Eomania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="romantic" homepage="https://radiobella.ro/",Radio Bella Eomania
 https://ssl.asculta.live/radiobella/stream
-#EXTINF:0,Radio Maria country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="64" homepage="http://www.radiomaria.ro/index_ro.php",Radio Maria
 http://dreamsiteradiocp2.com:8002/
-#EXTINF:0,Radio Dada country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="64" stream_type="generic" tags="fusion,jazz,rock" homepage="https://www.radiodada.ro/",Radio Dada
 https://live.laris.ro:8004/radiodada128.mp3

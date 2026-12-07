@@ -1,56 +1,56 @@
 #EXTM3U
 # PACK: Senegal电台包
-#EXTINF:0,Radio Fulbe FM 102.6 Dakar country="Senegal" countrycode="SN" language="fulani" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="fulani" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world,talk" homepage="https://zeno.fm/radio/radiofulbefm/",Radio Fulbe FM 102.6 Dakar
 https://stream.zeno.fm/e0grbn8e3rquv
-#EXTINF:0,Sud FM Sen Radio country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="64" stream_type="generic" tags="world" homepage="https://sudfmsenradio.com/",Sud FM Sen Radio
 http://stream.zenolive.com/rq40edfn3reuv
-#EXTINF:0,Dakar Musique country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://dakarmusique.com/wp-content/uploads/2022/11/cropped-486-486-max-180x180.png" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world,music,senegal" homepage="https://dakarmusique.com/",Dakar Musique
 http://listen.senemultimedia.net:8090/stream
-#EXTINF:0,Timtimol FM 91.9 Ourossogui country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="community radio" homepage="https://zeno.fm/radio/timtimol-fm/",Timtimol FM 91.9 Ourossogui
 https://stream.zeno.fm/4yx608hnu1duv
-#EXTINF:0,Or FM 89.6 Orkadiéré country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://zeno.fm/favicon.ico" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="community radio" homepage="https://zeno.fm/radio/orfmsenegal/",Or FM 89.6 Orkadiéré
 https://stream.zeno.fm/gy7fpc2am1duv
-#EXTINF:0,RTS Matam 89.1 country="Senegal" countrycode="SN" language="french,fulani" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french,fulani" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="regional" homepage="https://www.rts.sn/",RTS Matam 89.1
 https://stream.zeno.fm/kxud8vhqt1duv
-#EXTINF:0,Radio Al Fayda 90.1 Kaolack country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="112" stream_type="generic" tags="music,talk" homepage="https://radioalfayda.net/",Radio Al Fayda 90.1 Kaolack
 https://usa5.fastcast4u.com/proxy/lyartech?mp=/stream/1/
-#EXTINF:0,RTS 92.5 RSI country="Senegal" countrycode="SN" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://www.rts.sn/favicon.ico" country="Senegal" codec="AAC" stream_type="icecast" homepage="https://www.rts.sn/",RTS 92.5 RSI
 https://10gb1.acangroup.org:8000/rsi
-#EXTINF:0,Radio Thiossane country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" tags="world,music,traditional" homepage="https://radiothiossane.net/",Radio Thiossane
 https://listen.senemultimedia.net:8112/stream
-#EXTINF:0,RTS Tambacounda 92.0 country="Senegal" countrycode="SN" language="french,fulani" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french,fulani" tvg-logo="https://images.zeno.fm/zmX1WsGEbTqQdM_MgWuJCUgsJiv6GFaoy8TUJgorpjo/rs:fit:1500:600/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBeE5hNXhRc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNBd0w3SG1Rb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2NjExNjE0NTgwMDA.webp" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="regional,tamba" homepage="https://www.rts.sn/",RTS Tambacounda 92.0
 https://stream.zeno.fm/nqxg7p8pt1duv
-#EXTINF:0,FM Sénégal 103.1 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.facebook.com/profile.php?id=100063864529826",FM Sénégal 103.1 Dakar
 https://stream-154.zeno.fm/t8gcyq6ts0quv
-#EXTINF:0,Radio AI country="Senegal" countrycode="SN" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-logo="https://r.mobirisesite.com/2031852/assets/images/logo2-h_mmujsr7l.png" country="Senegal" codec="MP3" bitrate="192" homepage="https://radioai.mobirisesite.com/index.html#top",Radio AI
 https://a13.asurahosting.com/listen/radio_ai/radio.mp3
-#EXTINF:0,Zig FM 100.3 Kolda country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.facebook.com/profile.php?id=100079715877304",Zig FM 100.3 Kolda
 https://stream.zeno.fm/akh0t25nc18uv
-#EXTINF:0,Diassing FM 93.9 Marsassoum country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="community radio" homepage="https://www.facebook.com/Diassing.fm93.9/",Diassing FM 93.9 Marsassoum
 https://stream.zeno.fm/veaguaqvvk8uv
-#EXTINF:0,Waar Fi FM 104.9 Sébikhotane country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.facebook.com/waarwifm104.9/",Waar Fi FM 104.9 Sébikhotane
 https://stream.zeno.fm/rmg4rfewweruv
-#EXTINF:0,Rewmi FM 97.5 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="general" homepage="https://www.rewmi.com/",Rewmi FM 97.5 Dakar
 https://stream-61.zeno.fm/nkzsqg16t8quv
-#EXTINF:0,Central FM 107.1 Thiés country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F8I51IAfy-nt_TCaCPQWVjrnGccefLK96dH7nSvo4Bjc%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRc0oyazVBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJcGFIZmpnc01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2OTgwODAwMDA.webp&w=1920&q=100" country="Senegal" codec="MP3" bitrate="112" stream_type="generic" tags="music,talk" homepage="https://www.facebook.com/fmcentrale/",Central FM 107.1 Thiés
 https://stream.zeno.fm/t2e45xqkunhvv
-#EXTINF:0,GMS FM 89.3 Ziguinchor country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://i0.wp.com/www.gms.sn/wp-content/uploads/2023/02/cropped-cropped-logo-set.png?fit=180%2c180&#038;ssl=1" country="Senegal" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="world" homepage="https://www.gms.sn/",GMS FM 89.3 Ziguinchor
 https://myfm.acan.group/radio/8140/radio.mp3?1690707378
-#EXTINF:0,Metraf FM 103.7 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="culture" homepage="https://www.facebook.com/Metraf.fm/",Metraf FM 103.7 Dakar
 https://stream.zeno.fm/66yrv69ffv8uv
-#EXTINF:0,Love FM 107.3 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://www.facebook.com/Lovefmdakar/",Love FM 107.3 Dakar
 https://stream.zeno.fm/7cru7g7rcwzuv
-#EXTINF:0,RTS Kaolack 103 country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" tvg-logo="https://static-media.streema.com/media/cache/09/25/09258dddae8ecd2312c57ccbc497a103.jpg" country="Senegal" codec="MP3" bitrate="32" stream_type="generic" tags="regional" homepage="https://zeno.fm/",RTS Kaolack 103
 https://stream.zeno.fm/2fkd4h0ts1duv.m4a
-#EXTINF:0,Bamtaare FM 103.4 Dodel country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="community radio" homepage="https://bamtaarefm.com/",Bamtaare FM 103.4 Dodel
 https://stream.zeno.fm/n1mugn1am1duv
-#EXTINF:0,Manooré FM 89.4 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="women" homepage="http://manoorefm.net/",Manooré FM 89.4 Dakar
 https://stream.zeno.fm/sad0xwh0mg8uv
-#EXTINF:0,Zig FM 100.8 Ziguinchor country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://www.facebook.com/profile.php?id=100079715877304",Zig FM 100.8 Ziguinchor
 https://stream.zeno.fm/zfdk0c69d3quv
-#EXTINF:0,H24 country="Senegal" countrycode="SN" codec="MP3"
+#EXTINF:-1 tvg-country="SN" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" homepage="https://h24.sn/",H24
 http://listen.senemultimedia.net:8070/stream
-#EXTINF:0,Radio Keur Massar country="Senegal" countrycode="SN" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-logo="https://radio.keurmassar.info/wp-content/uploads/2024/01/kminfos200.png" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.keurmassar.info/",Radio Keur Massar
 https://stream.keurmassar.info/
-#EXTINF:0,H24 Senegal country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="music,senegal,talk" homepage="https://www.h24.sn/",H24 Senegal
 https://listen.senemultimedia.net:8072/stream

@@ -3,7 +3,7 @@
  *
  * iOS 原生：StoreKit IAP（月卡 / 1 小时体验 / 恢复购买），无激活码、无官网引导。
  * Web/PWA：官网激活码输入（保留既有链路）。
- * 字幕服务仍是寰宇听风同源 Worker，见 subtitle-client.js。
+ * 字幕服务仍是上游项目同源 Worker，见 subtitle-client.js。
  *
  * 总闸：window.RWFeature('subtitlePremium')（rw-config.js）。关闭时整张卡从 DOM 移除，
  * 页面不出现任何字幕/价格/购买/激活码文案（首次提审形态）。

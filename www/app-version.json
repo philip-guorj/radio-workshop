@@ -1,5 +1,9 @@
 {
-  "version": 13,
-  "note": "v13: 修复附近电台筛选：设备语言取地区码对应国家（zh-CN→中国），语言→主要国家映射兜底，不再误用语言码匹配国家码；App 0.12.0",
-  "updatedAt": "2026-12-03T15:33:24Z"
+  "version": 47,
+  "versionCode": 45,
+  "versionName": "0.18.26",
+  "apkCode": 27,
+  "apkUrl": "/radioworkshop-release.apk?v=27",
+  "note": "v47: 方案A——电台卡片对齐 BR 内容字段：_buildStationCard 的 meta 区新增 热度🔥(点击量) 与 语言🌐，均无数据不渲染、全显。不动网格布局与长按交互。",
+  "updatedAt": "2026-12-07T06:20:00Z"
 }

@@ -1,1000 +1,1000 @@
 #EXTM3U
 # PACK: 轻松慢调电台包
-#EXTINF:0,Nightride FM Chillsynth country="Australia" countrycode="AU" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-logo="https://f4.bcbits.com/img/0021204033_20.jpg" country="Australia" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="chillsynth,chillwave,instrumental" homepage="https://nightride.fm/?station=chillsynth",Nightride FM Chillsynth
 https://stream.nightride.fm/chillsynth.mp3
-#EXTINF:0,Kis 95.1 FM Jakarta country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="chillout,relax music" homepage="https://kis951fm.com/streaming",Kis 95.1 FM Jakarta
 http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist.m3u8
-#EXTINF:0,Café del Mar country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://cafedelmar.com/apple-touch-icon.png" country="Spain" codec="MP3" bitrate="192" stream_type="generic" tags="chillout,ibiza,lounge" homepage="https://cafedelmar.com/radio/",Café del Mar
 https://streams.radio.co/se1a320b47/listen
-#EXTINF:0,Absolute Chillout country="Spain" countrycode="ES" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="English" tvg-logo="http://www.absolutechillout.com/favicon.ico" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="chillout" homepage="http://www.absolutechillout.com/",Absolute Chillout
 http://edge4.peta.live365.net/b05055_128mp3
-#EXTINF:0,Slow Turk country="Turkey" countrycode="TR" language="turkish" codec="AAC"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" tvg-logo="https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fassets.blupoint.io%2Fimg%2F85%2F330x175%2F6410d8c4310c17000763c62b&w=256&q=75" country="Turkey" codec="AAC" stream_type="generic" tags="ambient, chill, turkish" homepage="https://www.slowturk.com.tr/",Slow Turk
 https://radyo.duhnet.tv/ak_dtvh_slowturk
-#EXTINF:0,Chillout Ibiza FM country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="http://www.chilloutibizafm.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" tags="chillout,ambient" homepage="http://www.chilloutibizafm.com/",Chillout Ibiza FM
 https://edge3.peta.live365.net/b05055_128mp3
-#EXTINF:0,SomaFM Groove Salad (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (128k MP3)
 https://ice5.somafm.com/groovesalad-128-mp3
-#EXTINF:0,Café del Mar CALM country="Spain" countrycode="ES" language="castellano. español,catalan,english" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="castellano. español,catalan,english" tvg-logo="https://cafedelmar.com/apple-touch-icon.png" country="Spain" codec="AAC" bitrate="192" stream_type="generic" tags="ambient,chillout,electronic,ibiza" homepage="https://cafedelmar.com/radio",Café del Mar CALM
 https://streamer.radio.co/sb748f24ad/listen
-#EXTINF:0,Nigthwave plaza country="Brazil" countrycode="BR" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://plaza.one/icons/apple-touch-icon.png?v=7knqx0ar5k" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="jazz,lofi,sigthwave,vaporwave" homepage="https://plaza.one/",Nigthwave plaza
 http://radio.plaza.one/mp3
-#EXTINF:0,dinamo.fm sleep country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" tags="ambient,chillout,lullaby,sleep,zen" homepage="http://www.dinamo.fm/",dinamo.fm sleep
 http://channels.dinamo.fm/sleep-mp3
-#EXTINF:0,Ambient Modern country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" country="United States" codec="MP3" bitrate="256" stream_type="generic" tags="ambient,chillout,relaxation music" homepage="https://ambientmodern.com/",Ambient Modern
 http://radio.stereoscenic.com/mod-h
-#EXTINF:0,1.FM - Chillout Lounge Radio country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="chillout,lounge" homepage="https://www.1.fm/",1.FM - Chillout Lounge Radio
 http://strm112.1.fm/chilloutlounge_mobile_mp3
-#EXTINF:0,Antenne Bayern - Chillout country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="chillout" homepage="http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",Antenne Bayern - Chillout
 http://mp3channels.webradio.antenne.de/chillout
-#EXTINF:0,Chillax FM country="Latvia" countrycode="LV" language="latvian" codec="AAC+"
+#EXTINF:-1 tvg-country="LV" tvg-language="latvian" tvg-logo="https://skontotev.lv/uploads/LOGO/Saraksta%20skata%20kart%C4%ABte/straumes_1a_kartite_chillax%20FM.png" country="Latvia" codec="AAC+" bitrate="192" stream_type="generic" tags="chill & relax" homepage="https://chillaxfm.lv/",Chillax FM
 https://streams.chillaxfm.lv/chillaxfm
-#EXTINF:0,REGGAE CHILL CAFE country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,reggae,relax,ambient,tropical" homepage="https://radiosuitenetwork.torontocast.stream/",REGGAE CHILL CAFE
 https://maggie.torontocast.com:2020/stream/reggaechillcafe
-#EXTINF:0,Free FM Chill country="Spain" countrycode="ES" language="Spanish, English" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="Spanish, English" tvg-logo="https://lh3.googleusercontent.com/9u-dekaPrK3ofEaKOK0dUp5aQQnRCBnR2bAOYFBLRYjQHLLnTaneDm7NY7qtiuHYnEMo6KOheQ7eyCdvcDiZZjL3e60Lzd38yXpxwSSFEcqR5eVd95T7as-SybDgi5BW0g=w1280" country="Spain" codec="MP3" bitrate="320" stream_type="generic" tags="#80s,#chill,#freefm" homepage="http://www.freefmworld.com/",Free FM Chill
 https://freefmchill.radioca.st/
-#EXTINF:0,Kaaos Radio 24h Chill country="Finland" countrycode="FI" language="finish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finish" tvg-logo="https://kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" tags="chillout" homepage="https://kaaosradio.fi/",Kaaos Radio 24h Chill
 http://stream.kaaosradio.fi:8000/chill
-#EXTINF:0,Luxury Lounge - Late night， Deep sleep & Meditation country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png?1" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,lounge,meditation" homepage="https://lounge.luxury/",Luxury Lounge - Late night, Deep sleep & Meditation
 http://188.40.109.122:8000/ices3
-#EXTINF:0,Lofi 24/7 country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,lofi" homepage="https://lofi247.com/",Lofi 24/7
 http://usa9.fastcast4u.com/proxy/jamz?mp=/1
-#EXTINF:0,Chilltrax country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout" homepage="https://www.chilltrax.com/",Chilltrax
 http://server1.chilltrax.com:9000/
-#EXTINF:0,Costa Del Mar - Chillout (AAC 96kbps) country="Spain" countrycode="ES" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="Spanish" tvg-logo="http://www.costadelmar-radio.com/favicon.ico" country="Spain" codec="AAC" bitrate="96" stream_type="generic" tags="chillout" homepage="http://www.costadelmar-radio.com/chillout/",Costa Del Mar - Chillout (AAC 96kbps)
 http://stream.cdm-chillout.com:8020/stream-AAC-Chill
-#EXTINF:0,Radio Nature country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://www.radio.pl/300/radionature.png" country="Spain" codec="MP3" bitrate="128" stream_type="aac_direct" tags="ambient,chillout,meditation,nature,relax,zen" homepage="http://radionature.weebly.com/",Radio Nature
 https://stream.zeno.fm/3ac97ysh6f0uv.aac
-#EXTINF:0,Chilltrax (USA) HQ 128k AAC+ country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.chilltrax.com/images/apple-icon-120x120.png" country="United States" codec="AAC+" bitrate="128" stream_type="generic" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) HQ 128k AAC+
 http://streams.electronicmusicradiogroup.org:9050/
-#EXTINF:0,RADIO DIMENSIONE RELAX country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://favicon-generator.org/favicon-generator/htdocs/favicons/2025-01-13/a46c8e118c24923aa862f46d62f93152.ico.png" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambient lounge,ambiental,chillout,lounge,deep ambient,italian music,jazz,relax,soft music" homepage="https://rdastation.it/",RADIO DIMENSIONE RELAX
 https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3
-#EXTINF:0,EROTICA LOUNGE country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,lounge,jazz fusion,nu jazz" homepage="https://tunein.com/radio/EROTICA-LOUNGE-s260655/",EROTICA LOUNGE
 https://stream.zeno.fm/89asra0sfa0uv
-#EXTINF:0,Sovietwave country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://station.waveradio.org/favicon.ico" country="Russia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,electronic,lounge,retro electronica,retrowave,soviet" homepage="https://sovietwave.su/",Sovietwave
 http://station.waveradio.org/soviet.mp3
-#EXTINF:0,Enigmatic Station country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="256" stream_type="generic" tags="alternative,ambient,chillout" homepage="https://enigmatic.su/enigmatic-station-1/",Enigmatic Station
 https://listen2.myradio24.com/8226
-#EXTINF:0,AGENDA CULTURAL RELAX & CHILL country="Brazil" countrycode="BR" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://www.reymod.com/img/radios/radio_118208.png" country="Brazil" codec="MP3" bitrate="128" tags="chillout,ambient" homepage="https://radioagendacultural.com.br/",AGENDA CULTURAL RELAX & CHILL
 https://stream-159.zeno.fm/zanz4xbdtg8uv
-#EXTINF:0,- 1 A - Relax von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.1aradio.com/logos/1a-relax_600x600.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,chillout,easy listening,electronic" homepage="http://www.1aradio.com/",- 1 A - Relax von 1A Radio
 https://1a-relax.radionetz.de/1a-relax.mp3
-#EXTINF:0,🕷️ Radio Picados - Online - Música 24/7 country="Chile" countrycode="CL" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://azura.picados.beer/static/uploads/radio/album_art.1745611419.webp" country="Chile" codec="AAC" bitrate="128" tags="80s,chile,chillout,latam,pop,rock latino" homepage="https://radio.cervezapicados.cl/public/radio",🕷️ Radio Picados - Online - Música 24/7
 https://a10.asurahosting.com:7630/radio.mp3
-#EXTINF:0,Sunset Chillout Lounge country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://sunsetchilloutlounge.com/wp-content/uploads/2023/04/sunrise_sunset_captions_puns_quotes_instagram-7-300x225.jpg" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="chillout,lounge,sunset" homepage="https://sunsetchilloutlounge.com/",Sunset Chillout Lounge
 https://listen.radioking.com/radio/571682/stream/631712
-#EXTINF:0,SomaFM Drone Zone (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/dronezone-400.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,atmospheric,chillout,drone" homepage="https://somafm.com/dronezone/",SomaFM Drone Zone (128k MP3)
 https://ice4.somafm.com/dronezone-128-mp3
-#EXTINF:0,DEEP IN SPACE country="Russia" countrycode="RU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg" country="Russia" codec="MP3" bitrate="128" stream_type="generic" tags="ambi,ambient,chillout,deep space,space music" homepage="https://deepinspace.ru/",DEEP IN SPACE
 https://stream.drugradio.ru:8020/stream128
-#EXTINF:0,Kamchatka Live Chillout country="Russia" countrycode="RU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://kamchatkalive.ru/img/chillout.jpg" country="Russia" codec="AAC" bitrate="144" stream_type="generic" tags="chillout" homepage="https://kamchatkalive.ru/",Kamchatka Live Chillout
 https://radio.kamchatkalive.ru:8103/chillout
-#EXTINF:0,SENSUAL LOUNGE RADIO country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-02-16/253ad4a8eaed27bf80efa9d428914089.ico.png" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="ambient,ambient lounge,canada,chillout,lounge,deep ambient,easy listening,erotic,jazz,jazz lounge,lounge radio,sensual,sensuale,smooth lounge,soft music,toronto,vocal lounge" homepage="https://radiosuitenetwork.torontocast.stream/sensual-lounge",SENSUAL LOUNGE RADIO
 https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
-#EXTINF:0,Radio Digital Malayali country="India" countrycode="IN" language="malayalam" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="malayalam" tvg-logo="https://radio.digitalmalayali.in/static/uploads/album_art.1688135987.jpg" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="world,hindi,indian,kollywood,lo-fi,lofi,malayalam,mollywood,tamil" homepage="https://radio.digitalmalayali.in/",Radio Digital Malayali
 https://radio.digitalmalayali.in/listen/stream/radio.mp3
-#EXTINF:0,Radio Caprice - Lo-Fi [2] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="electronic,lo-fi,lofi" homepage="http://radcap.ru/lo-fi.html",Radio Caprice - Lo-Fi [2]
 http://79.111.14.76:8004/lo-fi
-#EXTINF:0,0R - HOTEL LOUNGE || Chill， Jazz， Smooth， Relax， Soft Music， Acoustic， Background， Dinner， Romantic， Evening， Calm， Cafe， Instrumental， Soft Pop country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" country="Germany" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,ambiental,background,calm,chamber,chillout,lounge,easy listening,easy music,instrumental,lounge radio,romantic,smooth lounge,soft pop" homepage="https://plus.rm.fm/",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
 https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
-#EXTINF:0,SomaFM Groove Salad (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="128" stream_type="generic" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (128k AAC)
 https://ice5.somafm.com/groovesalad-128-aac
-#EXTINF:0,SBS Chill country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png" country="Australia" codec="AAC+" bitrate="97" stream_type="generic" tags="chillout" homepage="https://www.sbs.com.au/radio/chill",SBS Chill
 http://sbs-ice.streamguys1.com/sbschill
-#EXTINF:0,Radio Record - Reggae country="Russia" countrycode="RU" language="Russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" country="Russia" codec="AAC" tags="chillout,reggae" homepage="https://www.radiorecord.ru/",Radio Record - Reggae
 http://radiorecord.hostingradio.ru/reggae96.aacp
-#EXTINF:0,Радио Атмосфера country="Russia" countrycode="RU" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" country="Russia" codec="MP3" bitrate="128" stream_type="icecast" tags="chillout" homepage="https://atmoradio.ru/",Радио Атмосфера
 http://185.64.76.49:8000/128
-#EXTINF:0,Downtempo.Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://scontent.fmad16-1.fna.fbcdn.net/v/t39.30808-6/720293003_1465983065546849_639163258992427538_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s2000x2000&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cMlWdRfL9u0Q7kNvwH0kEgj&_nc_oc=Ado13PWZsEwQ9T8siNMIjv7o8PmJWT6dV5jIWLQg4PhUmeA8_TsLHzyfABIKVHx3uqU&_nc_zt=23&_nc_ht=scontent.fmad16-1.fna&_nc_gid=GAUhhOSSR0z7fcGelLX1Dg&_nc_ss=7b2a8&oh=00_Af9Rde6dZ5_vuwVWGKdeVKIDRWFTzLTdUzvL-4MFFMXmcw&oe=6A2DA53E" country="United States" codec="MP3" bitrate="128" tags="chillout,downtempo,easy listening" homepage="https://downtempo.radio/",Downtempo.Radio
 https://listen.downtempo.radio/
-#EXTINF:0,Box Lofi Radio country="Ghana" countrycode="GH" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/iAxt21RULW18xMxbT74dT1wVoefziySqQ_UKAI7asFk/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZTFkYTZkZDUtZDA2ZS00ODA5LWJjMDQtNGNlODEzOGEwMzYyL2ltYWdlLz91PTE3MjU3MjAxODEwMDA.webp" country="Ghana" codec="MP3" bitrate="128" stream_type="generic" tags="lofi study beats" homepage="https://zeno.fm/radio/box-lofi-radio-utqz/",Box Lofi Radio
 https://stream.zeno.fm/tabzverz0fctv
-#EXTINF:0,Chillofi Radio: relax & study beats country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://chillofi-radio.dez.ovh/img/clofi-logo.jpg" country="France" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="chillout,chillhop,lo-fi,music for study,relax,ambient" homepage="https://chillofi-radio.dez.ovh/",Chillofi Radio: relax & study beats
 http://rdstream-0625.dez.ovh:8000/radio.mp3
-#EXTINF:0,Radio Paradise Serenity - FLAC country="United States" countrycode="US" codec="FLAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://radioparadise.com/rpassets/images/logo/logo_2022_nav_244x64.svg" country="United States" codec="FLAC" tags="ambiant,concentration,electroacoustic,electronic,experimental" homepage="https://radioparadise.com/home",Radio Paradise Serenity - FLAC
 https://audio-geo.radioparadise.com/chan/42/x/4254/4/b/4254-0.flac?ngsw-bypass=true
-#EXTINF:0,1st Greek New Age FLAC Radio AAC+ 320kbps country="Greece" countrycode="GR" language="english,greek" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="english,greek" tvg-logo="https://newageradio.gr/Greek_New_Age_1200x1200.png" country="Greece" codec="AAC" bitrate="320" stream_type="aac_direct" tags="ambient,audiophile radio,chillout,downtempo,electronic,flac radio,greek internet radio,healing music,instrumental,lounge,meditation,new age,relax,space music,yoga" homepage="https://newageradio.gr/",1st Greek New Age FLAC Radio AAC+ 320kbps
 https://stream.newageradio.gr/listen/hq/radio.aac
-#EXTINF:0,SomaFM Groove Salad (HLS FLAC) country="United States" countrycode="US" language="english" hls="1" codec="MP4"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="MP4" hls="1" stream_type="hls" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (HLS FLAC)
 https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
-#EXTINF:0,TORi Live Radio country="India" countrycode="IN" language="telugu" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="telugu" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="chillout,country,hyderabad,romantic,top 40,worldbeat" homepage="http://www.teluguoneradio.com/",TORi Live Radio
 http://173.203.133.187:9700/;
-#EXTINF:0,Radio Art - Chillout country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/25_Chillout.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="#chillout,chillout,electronic" homepage="https://www.radioart.com/",Radio Art - Chillout
 http://air.radioart.com/fChillout.mp3
-#EXTINF:0,- 0 N - Lounge on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,chillout,easy listening,lounge" homepage="http://www.0nradio.com/",- 0 N - Lounge on Radio
 https://0n-lounge.radionetz.de/0n-lounge.mp3
-#EXTINF:0,Smooth Radio (Suffolk) country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="adult contemporary,chillout,oldies,easy listening" homepage="https://www.smoothradio.com/suffolk/",Smooth Radio (Suffolk)
 https://media-ssl.musicradio.com/SmoothSuffolk
-#EXTINF:0,Ibiza Radio - Chill country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="MP3" bitrate="128" tags="chillout,lounge" homepage="https://ibiza-radios.com/",Ibiza Radio - Chill
 https://radio2.vip-radios.fm:18018/stream-128kmp3-IbizaChill
-#EXTINF:0,Premier Praise country="United Kingdom" countrycode="GB" language="English" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" country="United Kingdom" codec="AAC" bitrate="56" tags="chillout,christian,peace" homepage="https://www.premier.plus/stations/premier-peace",Premier Praise
 https://pcr.streamguys1.com/ppeace-96k.aac
-#EXTINF:0,a.m. ambient country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://d3rt1990lpmkn.cloudfront.net/640/0634887695e4eae902001f7a0043fabf315ca85137b2bc48b0f7bc471027db292203d32bf423475d5d684fa192549c8167a024502282748d7082779ba7e53d4d6ea32ef5b8b2ab1dccd5c8d6b75db291" country="United States" codec="MP3" bitrate="256" stream_type="generic" tags="ambient,chillout,relax" homepage="https://amambient.com/",a.m. ambient
 http://radio.stereoscenic.com/ama-h
-#EXTINF:0,Chill FM GR country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FNIaZb6Abd5aX8bVFB-F7PouqC6x_e2tPDxStauSRC_M%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnZ2FQcW9nc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRMXR5U3BBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9MjQweDI0MCZ1cGRhdGVkPTE2NjE1ODEzNDUwMDA.webp&w=1920&q=75" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="downtempo,electronic chill-out,lounge,trip-hop" homepage="https://zeno.fm/radio/chill-fm/",Chill FM GR
 https://stream-61.zeno.fm/p2rk6a1pfg0uv?zs=vzCFMjdPQzq1cC0zehM5Aw&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:0,Groove Salad 2 (256k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/logos/400/groovesalad2400.png" country="United States" codec="MP3" bitrate="256" tags="ambient,chillout,downtempo,lounge" homepage="https://somafm.com/groovesalad2/",Groove Salad 2 (256k MP3)
 https://ice3.somafm.com/groovesalad2-256-mp3
-#EXTINF:0,Costa del Mar - Smooth Sax codec="MP3"
+#EXTINF:-1 tvg-logo="http://www.costadelmar-radio.com/favicon.ico" codec="MP3" bitrate="96" tags="chillout,instrumental,jazz,relax" homepage="http://www.costadelmar-radio.com/",Costa del Mar - Smooth Sax
 http://stream.cdm-smoothsax.com:8024/stream-mp3-Smooth
-#EXTINF:0,Radio Caprice - New Age country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" tags="ambient,chillout,lounge,meditation,new age,relax" homepage="http://radcap.ru/newage.html",Radio Caprice - New Age
 http://79.120.77.11:8000/newage
-#EXTINF:0,dinamo.fm caffe country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-caffe-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,lounge,ambient" homepage="http://www.dinamo.fm/",dinamo.fm caffe
 http://channels.dinamo.fm/caffe-mp3
-#EXTINF:0,Luxury Lounge Radio - Breezy Lounge and Soft Tempo country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" tags="chillout,chillwave,lounge" homepage="https://lounge.luxury/",Luxury Lounge Radio - Breezy Lounge and Soft Tempo
 http://188.40.109.114:8000/ices4
-#EXTINF:0,SomaFM DEF CON Radio (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/defcon400.png" country="United States" codec="AAC" bitrate="128" stream_type="generic" tags="ambient,chillout,defcon,electronic,hacker" homepage="https://somafm.com/defcon/",SomaFM DEF CON Radio (128k AAC)
 https://ice6.somafm.com/defcon-128-aac
-#EXTINF:0,Enigmatic 3 - Magnetic Chillout country="Russia" countrycode="RU" codec="AAC"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC" bitrate="64" stream_type="generic" tags="ambient,atmospheric,chillout,easy listening,lounge,new age" homepage="http://enigmatic.su/radio-station/enigmatic-3",Enigmatic 3 - Magnetic Chillout
 http://radio.enigmatic.su:8050/radio
-#EXTINF:0,ГУСЬ-Релакс country="Russia" countrycode="RU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://radiogoose.ru/res/logo/relax.png" country="Russia" codec="AAC" bitrate="128" tags="chillout,easy listening,new age,relax,sleepingpill" homepage="https://radiogoose.ru/relax",ГУСЬ-Релакс
 https://stream4.radiogoose.ru/listen/relax/play
-#EXTINF:0,Chillofi radio country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://chillofi-radio.dez.ovh/img/clofi-logo.jpg" country="France" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="chillout,chillhop,lo-fi" homepage="https://chillofi-radio.dez.ovh/",Chillofi radio
 http://streams.dez.ovh:8000/radio.mp3
-#EXTINF:0,STR - Space Travel Radio country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://www.spacetravelradio.de/images/str_header_logo.png" country="Germany" codec="MP3" bitrate="96" stream_type="generic" tags="chillout,space" homepage="https://www.spacetravelradio.de/",STR - Space Travel Radio
 http://spacetravelradio.de:1701/stream/1/
-#EXTINF:0,24/7 Cafe Radio country="Romania" countrycode="RO" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://www.247caferadio.com/wp-content/uploads/2020/11/cropped-247-Cafe-Radio.jpg" country="Romania" codec="MP3" bitrate="64" stream_type="generic" tags="lounge jazz chillout" homepage="https://radiocafe.ro",24/7 Cafe Radio
 http://ec6.yesstreaming.net:1550/stream
-#EXTINF:0,Ibiza Sonica country="Spain" countrycode="ES" language="english,spain" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,spain" tvg-logo="https://ibizasonica.com/favicon.ico" country="Spain" codec="MP3" bitrate="128" stream_type="icecast" tags="chillout,electronic" homepage="https://ibizasonica.com/",Ibiza Sonica
 https://ibizasonica.streaming-pro.com:8000/ibizasonica
-#EXTINF:0,Frisky Chill country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" country="United States" codec="MP3" bitrate="96" stream_type="generic" tags="chillout,electronic,new york city" homepage="https://www.friskyradio.com/",Frisky Chill
 http://chill.friskyradio.com/friskychill_mp3_high
-#EXTINF:0,7 Rays Radio country="Ukraine" countrycode="UA" language="ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" tvg-logo="https://7promeniv.com.ua/images/Seven_Rays_Mix/7RaysRadioLogoNew.jpg" country="Ukraine" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,deep space,healing,meditation,new age,relax" homepage="https://7promeniv.com.ua/radio",7 Rays Radio
 https://7rays.stream.laut.fm/7rays
-#EXTINF:0,#1 Splash Lounge country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,ibiza,lounge,lounge radio,relax,smooth lounge,splash,vocal lounge" homepage="https://www.splashradio.eu/",#1 Splash Lounge
 https://ais-sa2.cdnstream1.com/2209_128.mp3
-#EXTINF:0,Sunshine Live - Chillout country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" stream_type="generic" tags="chillout,ambient,vocal deep" homepage="http://www.sunshine-live.de/",Sunshine Live - Chillout
 http://stream.sunshine-live.de/sp8/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,Vanilla country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/vanilla.png" country="Bulgaria" codec="AAC" bitrate="160" stream_type="aac_direct" tags="chill out" homepage="https://radioplay.bg/",Vanilla
 https://play.global.audio/vanillahi.aac
-#EXTINF:0,Bristol Sound Webradio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://64.media.tumblr.com/8d23b78c8346101f620e06d5ce5e7165/tumblr_pmqf9sPig21uq8z6lo1_r2_400.jpg" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="bristol,chillout,downtempo,trip-hop,triphop" homepage="https://bristol-sound-webradio.tumblr.com/LISTEN",Bristol Sound Webradio
 https://thebristolsoundwebradio.stream.laut.fm/thebristolsoundwebradio
-#EXTINF:0,Luxury Lounge Radio - Lounge Level 2 country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" tags="chillout,lounge" homepage="https://lounge.luxury/",Luxury Lounge Radio - Lounge Level 2
 http://188.40.109.114:8000/ices
-#EXTINF:0,181.FM - Chilled Out country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="chillout" homepage="http://www.181.fm/",181.FM - Chilled Out
 http://listen.181fm.com/181-chilled_128k.mp3
-#EXTINF:0,RMC Marine country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="http://www.radiomontecarlo.net/favicon_1.ico?v=1722509813463" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,latin jazz,lounge,soul" homepage="http://www.radiomontecarlo.net/",RMC Marine
 http://edge.radiomontecarlo.net/rmcweb010
-#EXTINF:0,Radio Mediterranea country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.radiomediterranea.it/img/poster-piccolo.png" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="lounge chillout relax smoothjazz ambient" homepage="https://www.radiomediterranea.com/",Radio Mediterranea
 https://stream.radiomediterranea.com:8160/lounge.mp3
-#EXTINF:0,Chill FM Romania country="Romania" countrycode="RO" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://www.chillfm.ro/favicon.ico" country="Romania" codec="MP3" stream_type="mp3_direct" tags="chillout" homepage="https://www.chillfm.ro/",Chill FM Romania
 http://edge126.rdsnet.ro:84/profm/chillfm.mp3
-#EXTINF:0,Chill Lounge Florida (USA) 128k mp3 country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,lounge" homepage="https://vip2.fastcast4u.com/proxy/chillfla?mp=/1",Chill Lounge Florida (USA) 128k mp3
 https://vip2.fastcast4u.com/proxy/chillfla?mp=/1
-#EXTINF:0,Classic Country Legends Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://classiccountrylegendsradio.neocities.org/android-chrome-192x192.png" country="United States" codec="MP3" bitrate="128" tags="christmas,classic country,classics,country,golden,legends,music for study,music radio,oldies,retro,roots" homepage="https://classiccountrylegendsradio.neocities.org/",Classic Country Legends Radio
 https://stream-178.surfernetwork.com/wf3w5y2rjdhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3ZjN3NXkycmpkaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJFM1FWVGQ4eVNmdXBlbWRuSllHa2pnIiwiaWF0IjoxNzg1MTczMjEzLCJleHAiOjE3ODUxNzMyNzN9.dPM3C02OEnU6dj4DHGiC4_0QK07CO86tjQlDOYWARj8
-#EXTINF:0,- 1 A - Entspannt von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.1aradio.com/logos/1a-entspannt_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="chillout,easy listening,jazz" homepage="http://www.1aradio.com/",- 1 A - Entspannt von 1A Radio
 https://1a-entspannt.radionetz.de/1a-entspannt.mp3
-#EXTINF:0,Summer Radio country="Greece" countrycode="GR" language="English, Greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English, Greek" tvg-logo="https://www.ertecho.gr/wp-content/uploads/2023/11/Radio-Christmas-358.png" country="Greece" codec="MP3" bitrate="256" tags="caribbean vibe,chillout,lounge,mediterranean,pop,rock" homepage="https://www.ertecho.gr/radio/summer-radio/",Summer Radio
 https://radiostreaming.ert.gr/ert-seasonal
-#EXTINF:0,Radio Record Lo-Fi country="Russia" countrycode="RU" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://cdn-profiles.tunein.com/s255374/images/logog.png?t=152330" country="Russia" codec="AAC" stream_type="aac_direct" tags="chillout,chill beats,chillhop,jazzhop,lo-fi" homepage="https://www.radiorecord.ru/station/lofi",Radio Record Lo-Fi
 https://radiorecord.hostingradio.ru/lofi96.aacp
-#EXTINF:0,Radio Paradise Serenity (fixed) - FLAC country="United States" countrycode="US" codec="OGG"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://radioparadise.com/rpassets/images/logo/logo_2022_nav_244x64.svg" country="United States" codec="OGG" bitrate="1441" tags="airy,ambiant,concentration,electronic,experimental,hi-res,low-energy,mood musik" homepage="http://stream.radioparadise.com/",Radio Paradise Serenity (fixed) - FLAC
 http://stream.radioparadise.com/serenity-flac
-#EXTINF:0,Radio Caprice - Chill Out country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="chillout" homepage="https://radcap.ru/chillout.html",Radio Caprice - Chill Out
 http://79.111.14.76:9067/
-#EXTINF:0,Jazz Crusader country="Spain" countrycode="ES" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="german" tvg-logo="https://scontent-mty2-1.xx.fbcdn.net/v/t39.30808-6/475450305_594017990055290_4591500008743388319_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=Mu6SJyDo4t0Q7kNvgHfBg_v&_nc_oc=Adj9R7tSc5BBPlH57UC62f-Cnh86xgf2TC6UTQ0HAy3M6wn8uV-mZHL8kf1JEWZYuGc&_nc_zt=23&_nc_ht=scontent-mty2-1.xx&_nc_gid=AnMUs15mvAfbM0p04F0wfae&oh=00_AYE0WOGyxLt7E42lVR-Qhx_Bu3GZi9uvSA5m13PRKBmw_g&oe=67D3CA98" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="acid jazz,chillout,funk,rnb,jazz,soul" homepage="https://laut.fm/jazzcrusader",Jazz Crusader
 https://jazzcrusader.stream.laut.fm/jazzcrusader
-#EXTINF:0,Allzic Radio - Lounge country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,downtempo,lounge,relax" homepage="https://www.allzicradio.com/",Allzic Radio - Lounge
 http://allzic21.ice.infomaniak.ch/allzic21.mp3
-#EXTINF:0,1.FM - Ibiza Chill Tropical country="Switzerland" countrycode="CH" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english,german" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="1.fm,chillout,ibiza,tropical" homepage="https://www.1.fm/",1.FM - Ibiza Chill Tropical
 http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
-#EXTINF:0,SomaFM Drone Zone (32k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/dronezone-400.jpg" country="United States" codec="AAC" bitrate="32" tags="ambient,atmospheric,chillout,drone" homepage="https://somafm.com/dronezone/",SomaFM Drone Zone (32k AAC)
 https://ice6.somafm.com/dronezone-32-aac
-#EXTINF:0,france info (lofi) country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://www.francetvinfo.fr/skin/dist/mobile/img/pwa/launcher-76x76-832d6cb324.png" country="France" codec="MP3" bitrate="32" stream_type="mp3_direct" tags="info,lofi" homepage="http://direct.franceinfo.fr/",france info (lofi)
 http://direct.franceinfo.fr/live/franceinfo-lofi.mp3
-#EXTINF:0,Klassik Radio - Healing country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25028q.png" country="Germany" codec="MP3" stream_type="generic" tags="chillout,meditation" homepage="http://www.klassikradio.de/",Klassik Radio - Healing
 http://stream.klassikradio.de/healing/mp3-128/
-#EXTINF:0,sunshine live - Peaceful Beats country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="chillout,winter" homepage="https://www.sunshine-live.de/music/streams/winterchill",sunshine live - Peaceful Beats
 http://stream.sunshine-live.de/winterchill/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,REYFM -#LOFI country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="http://reyfm.de/_nuxt/icons/icon_64x64.88ab9f.png" country="Germany" codec="MP3" bitrate="320" tags="chillout,lofi" homepage="http://reyfm.de/",REYFM -#LOFI
 https://listen.reyfm.de/lofi_320kbps.mp3
-#EXTINF:0,MixFM Cyprus country="Cyprus" countrycode="CY" language="english,greek" codec="MP3"
+#EXTINF:-1 tvg-country="CY" tvg-language="english,greek" tvg-logo="https://www.mixfmradio.com/upload/design/5d79f253b101f9.01147538.png" country="Cyprus" codec="MP3" stream_type="generic" tags="chillout,pop,pop rock,rock" homepage="https://www.mixfmradio.com/",MixFM Cyprus
 https://link.radiojar.com/c27wx6pdh8vtv
-#EXTINF:0,Luxury Lounge Radio - Late Night， Deep Sleep and Meditation country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,deep sleep,late night,lounge,meditation" homepage="https://lounge.luxury/",Luxury Lounge Radio - Late Night, Deep Sleep and Meditation
 http://188.40.109.114:8000/ices3
-#EXTINF:0,Luxury Lounge - level 2 country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,lounge" homepage="https://lounge.luxury/",Luxury Lounge - level 2
 http://188.40.109.122:8000/ices
-#EXTINF:0,Luxury Lounge - Chillwave & Retrowave country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,lounge" homepage="https://lounge.luxury/",Luxury Lounge - Chillwave & Retrowave
 http://188.40.109.122:8000/ices2
-#EXTINF:0,SomaFM Drone Zone (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/dronezone-400.jpg" country="United States" codec="AAC" bitrate="64" stream_type="generic" tags="ambient,atmospheric,chillout,drone" homepage="https://somafm.com/dronezone/",SomaFM Drone Zone (64k AAC)
 https://ice6.somafm.com/dronezone-64-aac
-#EXTINF:0,Gajahmada FM Semarang country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/CpvRgznUmJ.jpg" country="Indonesia" codec="AAC" bitrate="64" tags="chillout,local,local radio,news,pop,semarang" homepage="http://www.gajahmadafm.co.id/",Gajahmada FM Semarang
 https://server.radioimeldafm.co.id/radio/8040/gajahmadafm
-#EXTINF:0,Deluxe Radio Bulgaria | HQ country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/deluxe.png" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,chillout,lounge" homepage="https://radiomaxxfm.com/",Deluxe Radio Bulgaria | HQ
 https://play.radiomaxxfm.com/deluxe-high
-#EXTINF:0,Soundstorm – Relax Radio country="Germany" countrycode="DE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english" country="Germany" codec="MP3" bitrate="128" tags="chillout,easy listening,electronic" homepage="https://soundstorm-radio.com/",Soundstorm – Relax Radio
 http://stream.soundstorm-radio.com/listen/soundstorm/radio.mp3
-#EXTINF:0,Retro Rave Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://stream.ramine.net/logo.png" country="United States" codec="MP3" bitrate="192" tags="ambient,chillwave,chiptune,electronic,generative,instrumental,video game music" homepage="https://radio.ramine.net/",Retro Rave Radio
 https://stream.ramine.net/
-#EXTINF:0,Russian Lounge country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" country="Russia" codec="MP3" bitrate="192" tags="chillout,downtempo,jazz,jazz easy listening,lounge radio,russian" homepage="https://muzdolet.com/",Russian Lounge
 https://muzdolet.com/radio.mp3
-#EXTINF:0,FSJ Radio - XRN Australia country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://xrn.com.au/favicon.ico" country="Australia" codec="AAC+" bitrate="64" stream_type="generic" tags="acid jazz,chillout,funk,jazz,soul" homepage="https://xrn.com.au/",FSJ Radio - XRN Australia
 https://us01.xrn.com.au/listen/fsj/FsjSd
-#EXTINF:0,EPIC CLASSICAL - Classical Relax country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="+,ambient,chillout,classics,classical,klassik,relax" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Relax
 https://stream.epic-classical.com/classical-relax
-#EXTINF:0,98.6 charivari chillout country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://assets.radioplayer.org/276/2762076/600/600/kyafooeg.png" country="Germany" codec="MP3" bitrate="128" tags="chillout,nurnberg" homepage="https://www.986charivari.de/",98.6 charivari chillout
 https://frontend.streamonkey.net/fhn-986charivarichillout/stream/mp3
-#EXTINF:0,Chillout Archiv country="Germany" countrycode="DE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English" tvg-logo="https://laut.fm/assets/touch-icons/apple-touch-icon.png?9e172e15" country="Germany" codec="MP3" bitrate="128" tags="chillout,lounge" homepage="https://laut.fm/",Chillout Archiv
 https://stream.laut.fm/chillout-archiv
-#EXTINF:0,ANTENNEBAYERN Chillout (64 kbps AAC) country="Germany" countrycode="DE" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png" country="Germany" codec="AAC" tags="chillout" homepage="https://www.antenne.de/",ANTENNEBAYERN Chillout (64 kbps AAC)
 http://mp3channels.webradio.antenne.de/chillout.aac
-#EXTINF:0,ARA FM country="South Korea" countrycode="KR" language="chinese,english,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="chinese,english,japanese,korean" country="South Korea" codec="MP3" bitrate="192" tags="ambient,pop,k-pop,lofi" homepage="http://141.164.38.238/public/ara_fm",ARA FM
 http://141.164.38.238/listen/ara_fm/radio.mp3
-#EXTINF:0,1st Greek New Age FLAC Radio (FLAC stream) country="Greece" countrycode="GR" language="english,greek" codec="OGG"
+#EXTINF:-1 tvg-country="GR" tvg-language="english,greek" tvg-logo="https://newageradio.gr/Greek_New_Age_1200x1200.png" country="Greece" codec="OGG" bitrate="128" stream_type="generic" tags="ambient,audiophile radio,chillout,downtempo,electronic,flac radio,greek internet radio,healing music,instrumental,lounge,meditation,new age,relax,space music,yoga" homepage="https://newageradio.gr/",1st Greek New Age FLAC Radio (FLAC stream)
 https://stream.newageradio.gr/listen/hq/radio.flac
-#EXTINF:0,SomaFM - Groove Salad Classic country="United States" countrycode="US" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://somafm.com/logos/400/gsclassic400.jpg" country="United States" codec="AAC" bitrate="128" tags="ambient,chillout,downtempo" homepage="https://somafm.com/gsclassic/",SomaFM - Groove Salad Classic
 https://ice6.somafm.com/gsclassic-128-aac
-#EXTINF:0,Buddha Beach country="France" countrycode="FR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English" tvg-logo="https://www.vip-radios.fm/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="chill out,lounge" homepage="https://www.vip-radios.fm/station/buddha-beach/",Buddha Beach
 https://radio4.vip-radios.fm:18054/stream-128kmp3-BuddhaBeach
-#EXTINF:0,1LIVE Chillout country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www1.wdr.de/radio/1live/resources-v5.143.2/img/favicon/apple-touch-icon.png" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout" homepage="https://www1.wdr.de/radio/1live/musik/1live-streams/loopstream-1live-chillout-100.html",1LIVE Chillout
 https://wdr-1live-chillout.icecast.wdr.de/wdr/1live/chillout/mp3/128/stream.mp3
-#EXTINF:0,OFFradio (320) country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://www.offradio.gr/wp-content/uploads/2020/09/cropped-site-icon-180x180.png" country="Greece" codec="MP3" bitrate="160" stream_type="generic" tags="alternative,ambient,chillout,lounge,trip-hop,world" homepage="http://offradio.gr/",OFFradio (320)
 https://s7.yesstreaming.net/stream/8000
-#EXTINF:0,The Lounge Hour country="France" countrycode="FR" language="english,french" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" country="France" codec="AAC" bitrate="128" tags="calm,chillout,instrumental music,jazz,lounge" homepage="https://theloungehour.netlify.app/",The Lounge Hour
 https://listen2.streamaudio.co/stream/8056
-#EXTINF:0,1.FM - Afterbeat Electronica Radio country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="chillout" homepage="http://www.1.fm/",1.FM - Afterbeat Electronica Radio
 http://strm112.1.fm/electronica_mobile_mp3
-#EXTINF:0,neverland country="Argentina" countrycode="AR" language="#spanish,español argentina,japanese,japones" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="#spanish,español argentina,japanese,japones" tvg-logo="https://discord.do/wp-content/uploads/2023/08/Neverland-Fandub.jpg" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="anime,anime radio,jazz,lofi" homepage="https://www.facebook.com/NeverlandFandub/",neverland
 https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY
-#EXTINF:0,psyradio * fm - chillout country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://lh6.ggpht.com/dU5W-XpgWgEgtIt3Ho990I9bre5IZTq7AK2ffSt_bXTDTNQ6eUkTG-WqERh6c_EHPb8=w300" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout" homepage="http://psyradio.fm/",psyradio * fm - chillout
 http://streamer.psyradio.org:8020/;listen.mp3
-#EXTINF:0,EPIC CLASSICAL - Classical Romance country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="chillout,classical,classical piano,jazz,klassik,piano,romance,romantic" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Romance
 https://stream.epic-classical.com/classical-romance
-#EXTINF:0,SomaFM Groove Salad (16k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="16" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (16k AAC)
 https://ice1.somafm.com/groovesalad-16-aac
-#EXTINF:0,Play Emotions country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout",Play Emotions
 http://91.121.38.216:8054/
-#EXTINF:0,Australian Digital Radio Network - Chill and Ambient (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="ambient,chillout" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Chill and Ambient (MP3)
 http://abm22.com.au:8000/CONTAINER2
-#EXTINF:0,Night Drive Radio – Synthwave & Retrowave country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" tags="chillwave,electronic,night drive,retrowave,synthwave" homepage="https://a5.asurahosting.com/public/pixelnaturewave",Night Drive Radio – Synthwave & Retrowave
 https://a5.asurahosting.com:7920/radio.mp3
-#EXTINF:0,Sunshine Live Blue country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://images.sunshine-live.de/files/2023-08/blue.jpg" country="Germany" codec="MP3" tags="chillout,electronic" homepage="https://www.sunshine-live.de/",Sunshine Live Blue
 https://stream.sunshine-live.de/Blue/mp3-192
-#EXTINF:0,Sunshine Live - Relax country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="MP3" stream_type="generic" tags="chillout,electronic" homepage="http://stream.sunshine-live.de/",Sunshine Live - Relax
 http://stream.sunshine-live.de/relax/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,Kafka Chill country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://kafka.icu/icon-256.png" country="United Kingdom" codec="MP3" bitrate="256" tags="chillout,downtempo,lofi,lofi beats,lounge,mellow,relax,easy listening" homepage="https://kafka.icu/",Kafka Chill
 http://kafka.icu:8181/stream
-#EXTINF:0,Radio Caprice - CHILLWAVE / HYPNAGOGIC POP / GLO-FI / VAPORWAVE country="Russia" countrycode="RU" language="english,russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" tags="chillwave,glo-fi,hypnagogic pop,vaporwave" homepage="http://radcap.ru/chillwave.html",Radio Caprice - CHILLWAVE / HYPNAGOGIC POP / GLO-FI / VAPORWAVE
 http://79.111.119.111:8000/chillwave
-#EXTINF:0,Time 2 Chill Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://static.wixstatic.com/media/55ed4f_f43016b1c5784b71b344cd4504914340~mv2.png/v1/crop/x_0,y_342,w_1920,h_1376/fill/w_548,h_396,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/hammock-icon_edited.png" country="United Kingdom" codec="MP3" bitrate="320" tags="chillout,downtempo,lounge,new age" homepage="https://www.time2chill.co.uk/radio",Time 2 Chill Radio
 https://ec6.yesstreaming.net:3615/stream
-#EXTINF:0,freeCodeCamp Code Radio country="Canada" countrycode="CA" language="english,only music" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,only music" tvg-logo="https://cdn.freecodecamp.org/universal/favicons/android-chrome-384x384.png" country="Canada" codec="MP3" bitrate="128" tags="downtempo,focus radio,instrumental,ambient" homepage="https://coderadio.freecodecamp.org/",freeCodeCamp Code Radio
 https://coderadio-admin-v2.freecodecamp.org/listen/coderadio/radio.mp3
-#EXTINF:0,Journeyscapes Radio country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,chillout" homepage="https://www.journeyscapesradio.com/",Journeyscapes Radio
 http://eagle.streemlion.com:4580/stream
-#EXTINF:0,Radio Zaï Zaï country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://zaizai-radio.org/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="rock,chillout,electronic,reggae" homepage="https://zaizai-radio.org/",Radio Zaï Zaï
 https://listen.radioking.com/radio/204667/stream/247420
-#EXTINF:0,Special-Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="alternative,cafe,cafe lounge,chill-out,chillout,classics,easy listening,entspannung,filmmusik,focustime,home office,jazz,jazzbar,klassik,lo-fi,lofi,lounge,love,lovemusic,lovesongs,meditation,movie,movies,night,nightbar,orchestral,relax,series,soundtracks" homepage="https://www.anmacha.de/special-radio",Special-Radio
 https://special-radio.stream.laut.fm/special-radio?t302=2026-03-24_22-09-25&uuid=bbf6c4db-2005-4024-9674-9ccb3a4d3d90
-#EXTINF:0,PAX LO-FI country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://image.live365.com/download/cb22e857-3ee0-49f0-90c8-3f9c3e3012f1.png/400/image.webp" country="United States" codec="MP3" bitrate="128" tags="christian,lofi,religion" homepage="https://live365.com/station/PAX-LO-FI-a24494",PAX LO-FI
 https://das-edge16-live365-dal02.cdnstream.com/a24494
-#EXTINF:0,CLIAMP NCS Chill country="Norway" countrycode="NO" codec="MP3"
+#EXTINF:-1 tvg-country="NO" tvg-logo="https://www.cliamp.stream/favicon.svg" country="Norway" codec="MP3" bitrate="128" tags="chillout,ncs,ncs radio,no copyright sounds" homepage="https://www.cliamp.stream/",CLIAMP NCS Chill
 http://radio.cliamp.stream/ncs-chill/stream
-#EXTINF:0,laut.fm - Soft Lounge Cinema country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://assets.laut.fm/bf340417915e8c2b40e5eeccc1969e53" country="Germany" codec="MP3" bitrate="128" tags="bebop,bossa nova,chillout,feel good,film music,jazz,lounge,soft jazz" homepage="https://laut.fm/soft-lounge-cinema",laut.fm - Soft Lounge Cinema
 https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?t302=2026-06-27_02-30-14&uuid=f7e06c62-b025-4b81-aabe-d618bd867484
-#EXTINF:0,Smooth Chill (UK) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,soul" homepage="https://www.smoothradio.com/chill/",Smooth Chill (UK)
 http://icecast.thisisdax.com/SmoothChillMP3
-#EXTINF:0,Plush Recordings - 24/7 Deep， Atmospheric DnB via @plushrecs country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://dnbradio.com/apple-touch-icon.png" country="United States" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="bass music,chill,drum & bass" homepage="https://plushrecs.com/",Plush Recordings - 24/7 Deep, Atmospheric DnB via @plushrecs
 https://azura.drmnbss.org/listen/plushrecs/radio.mp3
-#EXTINF:0,2000 FM - Chillin country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://2000fm.net/images/logo.png" country="United States" codec="MP3" bitrate="128" tags="chillout" homepage="http://www.2000fm.net/",2000 FM - Chillin
 http://bigrradio.cdnstream1.com/5102_128
-#EXTINF:0,PerfectMoods – 24/7 Quality Lounge country="Netherlands" countrycode="NL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://perfectmoods.nl/favicon.ico" country="Netherlands" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,lounge,jazz" homepage="https://perfectmoods.nl/",PerfectMoods – 24/7 Quality Lounge
 https://www.radioking.com/play/perfectmoods/104227
-#EXTINF:0,RMNrelax country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="192" tags="chillout" homepage="http://www.rmnrelax.de/",RMNrelax
 http://stream.rmnrelax.de:8023/
-#EXTINF:0,1.FM - Costa Del Mar country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="chillout" homepage="http://www.1.fm/",1.FM - Costa Del Mar
 http://strm112.1.fm/costadelmarchillout_mobile_mp3
-#EXTINF:0,Lounge King country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://loungekingradio.com/_assets/media/6e288db4899a4b2c2c99398f59416a05.png" country="Mexico" codec="MP3" bitrate="96" tags="chillout,lounge,easy listening,jazz" homepage="https://loungekingradio.com/",Lounge King
 https://cento02.mipanelradio.com/proxy/loungeki?mp=/stream
-#EXTINF:0,Enigmatic Immersion country="Russia" countrycode="RU" codec="AAC"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC" bitrate="64" tags="ambient,deep,meditation,new age,psychill" homepage="http://enigmatic.su/radio-station/immersion",Enigmatic Immersion
 http://radio.enigmatic.su:8040/radio
-#EXTINF:0,#1 Splash Spa country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="american english,english" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambiental,chillout,downtempo,easy listening,zen ambient" homepage="https://www.splashradio.eu/",#1 Splash Spa
 https://ais-sa2.cdnstream1.com/2347_128.mp3
-#EXTINF:0,0nlineradio CHILLOUT country="Germany" countrycode="DE" language="English, German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English, German" country="Germany" codec="MP3" bitrate="192" tags="chillout,downtempo,easy listening,relax,ambient,rnb,slow" homepage="https://0nlineradio.com/",0nlineradio CHILLOUT
 https://stream.0nlineradio.com/chillout?ref=radiobrowser
-#EXTINF:0,EPIC CLASSICAL - Classical Restaurant Music country="Germany" countrycode="DE" language="british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="#,chillout,classics,classical,instrumental,jazz,klassik,piano,relax,violin" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Restaurant Music
 https://stream.epic-classical.com/classical-restaurant-music
-#EXTINF:0,Hirschmilch Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,relax" homepage="https://hirschmilch.de:7001/chillout.mp3",Hirschmilch Radio
 https://hirschmilch.de:7001/chillout.mp3
-#EXTINF:0,Big R Radio - Erin's Chill country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" country="United States" codec="MP3" bitrate="128" tags="chillout" homepage="http://www.bigrradio.com/",Big R Radio - Erin's Chill
 http://bigrradio.cdnstream1.com/5197_128
-#EXTINF:0,Calm N Chill Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://cloud-4shg5daq1-hack-club-bot.vercel.app/0calm_n_chill_radio_logo.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="calm,chillout,sleep,relax" homepage="https://theresmarty.pages.dev/",Calm N Chill Radio
 https://stream.zeno.fm/yvcddifycietv
-#EXTINF:0,PsyRadio Chillout country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,rock" homepage="http://psyradio.fm/",PsyRadio Chillout
 http://streamer.psyradio.org:8020/stream
-#EXTINF:0,MAGICBLUE Radio 1 country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="128" tags="chillout,news,smooth jazz" homepage="https://www.magicblue.de/",MAGICBLUE Radio 1
 http://stream.laut.fm/magicblue
-#EXTINF:0,LiSTNR - Chill Electronic (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/S4n65Pmm/Li-STNR-Square-Tile-3000x3000-CHILL-ELECTRONIC.jpg" country="Australia" codec="AAC+" bitrate="64" hls="1" stream_type="hls" tags="chillout,electronic" homepage="https://play.listnr.com/station/chill-electronic",LiSTNR - Chill Electronic (HLS)
 http://sa46.scastream.com.au/live/chill-electronic.stream/playlist.m3u8
-#EXTINF:0,Epic Lounge - COCKTAIL LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,pool beach bar,smooth lounge" homepage="https://epic-lounge.com/",Epic Lounge - COCKTAIL LOUNGE
 https://stream.epic-lounge.com/cocktail-lounge?ref=radiobrowser
-#EXTINF:0,EPIC CLASSICAL - Classical Lounge country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,ambiental,chillout,lounge,classical,klassik,relax" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Lounge
 https://stream.epic-classical.com/classical-lounge
-#EXTINF:0,The River Of Calm country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://play-lh.googleusercontent.com/HT2ucrf6Yvsfvt1yHz0TxD7JlMcj7-RhF4k6mkDISMesN0_rWv26av2NdURuakftH2U" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,lounge,piano,easy listening" homepage="https://www.theriverofcalm.com/",The River Of Calm
 https://listen.radioking.com/radio/49831/stream/86743
-#EXTINF:0,Flux Electronic Chillout country="Germany" countrycode="DE" language="deutsch fränkisch,german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="deutsch fränkisch,german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/5d37d59f-ee04-41ef-b0ca-9b5b16810197_1705489427.webp.90" country="Germany" codec="AAC" tags="beat,chillout,electronic" homepage="https://www.fluxfm.de/",Flux Electronic Chillout
 https://sfn.edge-ovh-gra5.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/aa1a53ce-7743-444d-a0b9-115ba01c7321/stream.aac?quality=4&quality=4&source=fluxmusic.api.radiosphere.io&companionAds=true&aw_0_req.userConsentV2=CQLQfCgQLQfCgAfLoBDEBYFsAP_AAEPAAAigF7QFQACAAVAAuAB4AEEAJwAoABkADQAI4AXwAwgBuAGrAO4A7wB-gF1AOAAfsBFQC3gF7AH7AJAAqABcADwAIAAZAA0ACPAO4A7wB-gAAA
-#EXTINF:0,Lounge FM country="Ukraine" countrycode="UA" language="ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" tvg-logo="https://loungefm.com.ua/img/icon-144x144.png" country="Ukraine" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,lounge" homepage="https://loungefm.com.ua/",Lounge FM
 https://cast.mediaonline.net.ua/loungefm320
-#EXTINF:0,Chilltrax (USA) 128k AAC+ country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="128" stream_type="generic" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) 128k AAC+
 http://server1.chilltrax.com:9050/;
-#EXTINF:0,Maretimo Chill Radio country="Germany" countrycode="DE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english" tvg-logo="https://www.maretimo-records.com/wp-content/uploads/2022/09/favicon.png" country="Germany" codec="MP3" bitrate="128" tags="chill out" homepage="https://www.maretimo-records.com/",Maretimo Chill Radio
 https://s35.derstream.net/chillradio.mp3?
-#EXTINF:0,1A Good Life country="Germany" countrycode="DE" codec="AAC"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="AAC" tags="chillout,easy listening" homepage="http://www.1a-webradio.de/",1A Good Life
 http://stream.1a-webradio.de/saw-goodlife/aac-48/radiosure-1a/stream.mp3
-#EXTINF:0,Strat.ai country="Germany" countrycode="DE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English" country="Germany" codec="MP3" tags="ai,electronic,lo-fi" homepage="https://radio.stratinator.com/",Strat.ai
 https://stream.stratinator.com/stream.mp3
-#EXTINF:0,Радио Рекорд Christmas Chill country="Russia" countrycode="RU" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" country="Russia" codec="AAC" tags="chillout,christmas" homepage="https://radiorecord.ru/",Радио Рекорд Christmas Chill
 http://radiorecord.hostingradio.ru/christmaschill96.aacp
-#EXTINF:0,Buddha country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://dbs.radioline.fr/pictures/radio_4367c1a121aef5cb0dae701812759a28/logo200.jpg" country="Australia" codec="AAC+" bitrate="33" stream_type="generic" tags="2000s,chillout" homepage="https://www.listnr.com/stations/buddha",Buddha
 https://legacy.scahw.com.au/2buddha_32
-#EXTINF:0,Antenne Bayern - CoffeeMusic country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,pop" homepage="https://www.webradio.de/antenne-bayern/coffeemusic",Antenne Bayern - CoffeeMusic
 https://mp3channels.webradio.de/coffee
-#EXTINF:0,Nordic Chillout Radio country="Latvia" countrycode="LV" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="LV" tvg-language="english" tvg-logo="https://nordichilloutradio.com/wp-content/themes/nordichillout/media/apple-touch-icon.png" country="Latvia" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout,downtempo,electronic" homepage="http://www.nordichilloutradio.com/",Nordic Chillout Radio
 https://play.radioking.io/nordic-chillout-radio/736489
-#EXTINF:0,Radio Regenbogen Soft & Lazy country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://cdn.regenbogen.de/sites/default/files/scald/image/SoftAndLazy_AG_600x600.jpg" country="Germany" codec="MP3" stream_type="generic" tags="ambient,chillout,entspannung,lounge,soft pop" homepage="https://www.regenbogen.de/",Radio Regenbogen Soft & Lazy
 https://stream.regenbogen.de/softlazy/mp3-128/radiobrowser
-#EXTINF:0,MC2 country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.rmc2.net/wp-content/uploads/2020/08/01_MC2_1200px.jpg" country="Italy" codec="MP3" stream_type="generic" tags="chill-out,lounge,nu-jazz,nu-soul" homepage="https://www.rmc2.net/webradio/rmc2/",MC2
 https://stream.rcs.revma.com/fxp289cp81uvv.xspf
-#EXTINF:0,All Watching Eye - Focus country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://hls.aweradio.app/stations/listen/avatar-256.png" country="Sweden" codec="MP3" bitrate="128" tags="ambient,electronic,focus,study" homepage="https://aweradio.app/@listen",All Watching Eye - Focus
 http://icy.aweradio.app/listen/focus
-#EXTINF:0,MSFS Radio country="Portugal" countrycode="PT" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-logo="https://msfsradio.com/favicon-32.png" country="Portugal" codec="MP3" bitrate="192" tags="ambient lounge,chillout,downtempo,eletronic,alternative,world" homepage="https://msfsradio.com/",MSFS Radio
 https://radio.msfsradio.com/listen/msfs/radio.mp3
-#EXTINF:0,EL-Stacja HQ country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://el-stacja.pl/assets/img/favicon.ico" country="Poland" codec="MP3" bitrate="320" stream_type="icecast" tags="chillout,electronic" homepage="https://el-stacja.pl/",EL-Stacja HQ
 http://radio.el-stacja.pl:8000/elstacja320mp3
-#EXTINF:0,SomaFM Christmas Lounge 256k country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/christmas-400.jpg" country="United States" codec="MP3" bitrate="256" tags="chillout,christmas" homepage="https://somafm.com/christmas/",SomaFM Christmas Lounge 256k
 https://ice2.somafm.com/christmas-256-mp3
-#EXTINF:0,Auralis Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://auralis-radio.com/favicon.svg" country="Sweden" codec="MP3" bitrate="320" tags="ambient,chillout,downtempo,electronic,idm,lounge,relax,jazz" homepage="https://auralis-radio.com/",Auralis Radio
 https://auralis-radio.com/radio.mp3
-#EXTINF:0,Monkey Radio Archive country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://monkeyrad.io/favicon.ico" country="United States" codec="MP3" bitrate="192" tags="chill out,chillout,downtempo,jazz,trip hop,trip-hop" homepage="https://monkeyrad.io/",Monkey Radio Archive
 https://streaming.live365.com/a52904
-#EXTINF:0,VIP-Radios - Time To Relax country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.vip-radios.fm/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,lounge,relax" homepage="http://www.vip-radios.fm/station/time-to-relax/",VIP-Radios - Time To Relax
 http://178.32.111.41:8048/stream-128kmp3-TimeToRelax
-#EXTINF:0,Magic City Radio WATA-DB country="United States" countrycode="US" language="american english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english" tvg-logo="https://magiccity.radio/wp-content/uploads/2025/01/1.png" country="United States" codec="MP3" bitrate="320" tags="80s,chillsynth,spacesynth,synth-pop,synthwave" homepage="https://www.magiccity.radio/",Magic City Radio WATA-DB
 https://cast6.my-control-panel.com/proxy/magiccityradio/stream
-#EXTINF:0,Радио «Luxury Lounge» country="Russia" countrycode="RU" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="http://luxuryloungeradio.com/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" tags="chillout" homepage="http://luxuryloungeradio.com/",Радио «Luxury Lounge»
 http://188.40.109.122:8000/ices1
-#EXTINF:0,Radio Caprice - Erotic country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="chillout,deep,downtempo,jazz,sensual,easy listening" homepage="http://radcap.ru/erotic.html",Radio Caprice - Erotic
 http://79.120.39.202:8000/erotic
-#EXTINF:0,Groove Salad 2 (256 kbps) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="256" tags="ambient,chillout,downtempo" homepage="https://somafm.com/player24/station/groovesalad2",Groove Salad 2 (256 kbps)
 https://ice6.somafm.com/groovesalad2-256-mp3
-#EXTINF:0,Calm Smooth country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/106317201.jpg" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,easy listening" homepage="https://radioly.app/radio/calm-smooth/",Calm Smooth
 https://nl4.mystreaming.net/uber/calmsmooth/icecast.audio
-#EXTINF:0,Traxx FM - Ambient country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,chillout,relax,relaxation music" homepage="http://www.traxx.fm/",Traxx FM - Ambient
 http://traxx011.ice.infomaniak.ch/traxx011-low.mp3
-#EXTINF:0,Paradisehunter country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://paradisehunter.de/phunter07_512.png" country="Germany" codec="MP3" bitrate="192" tags="192kbps,chill,chillout,downtempo,psybient,psychill" homepage="https://paradisehunter.de/",Paradisehunter
 https://radio.paradisehunter.de/listen/chillout/radio.mp3
-#EXTINF:0,irvess country="Turkey" countrycode="TR" language="dansk/oldnordisk,english,español chile,français - lëtzebuergesch,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="dansk/oldnordisk,english,español chile,français - lëtzebuergesch,turkish" tvg-logo="https://irvess.com/assets/img/icon-512.png" country="Turkey" codec="MP3" bitrate="192" tags="aura,electronic,lofi,night,phonk" homepage="https://irvess.com/",irvess
 https://irvess.com/stream/irvess
-#EXTINF:0,Chill HITS4U country="Netherlands" countrycode="NL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" country="Netherlands" codec="MP3" bitrate="320" tags="chill,hits" homepage="https://hits4uradio.com/",Chill HITS4U
 https://cast1.torontocast.com/1200
-#EXTINF:0,Nicecream.fm BLUE country="Romania" countrycode="RO" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english" country="Romania" codec="AAC" bitrate="192" tags="ambient,chillout,lofi" homepage="https://nicecream.fm/",Nicecream.fm BLUE
 https://play.nicecream.fm/blue.aac
-#EXTINF:0,Radio S Lounge country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Lounge1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout,domaca,lounge,soft electronic,strana" homepage="https://www.radios.rs/digitalni-radio/63/lounge",Radio S Lounge
 https://stream.radios.rs:9062/stream
-#EXTINF:0,Radio S Chill country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Chill1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="ambient,chillout,domaca,pop,relax,rock,strana" homepage="https://www.radios.rs/digitalni-radio/15/chill",Radio S Chill
 https://stream.radios.rs:9066/stream
-#EXTINF:0,Chris TDL Radio - ASMR country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://cdn.onlineradiobox.com/img/l/7/102307.v1.png" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="asmr,chillout,music,relax,easy listening" homepage="https://onlineradiobox.com/ca/christdlasmr/",Chris TDL Radio - ASMR
 https://stream.zeno.fm/mwpb4ea6qs8uv
-#EXTINF:0,Chilltrax (USA) HQ 64k AAC+ country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.chilltrax.com/images/apple-icon-120x120.png" country="United States" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) HQ 64k AAC+
 http://streams.electronicmusicradiogroup.org:9010/
-#EXTINF:0,LiSTNR - Work From Home: 9am Coffee (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/fzvjX0j1/Li-STNR-Square-Tile-3000x3000-WFH-9-AM-COFFEE.jpg" country="Australia" codec="AAC+" bitrate="64" hls="1" tags="chillout,upbeat" homepage="https://play.listnr.com/station/wfh-9am",LiSTNR - Work From Home: 9am Coffee (HLS)
 http://sa47.scastream.com.au/live/wfh-9am.stream/playlist.m3u8
-#EXTINF:0,Radio Relax - lo-fi country="Moldova" countrycode="MD" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-logo="https://radiorelax.md/front-assets/favicon/apple-touch-icon.png" country="Moldova" codec="AAC" bitrate="128" tags="chillout,lo-fi" homepage="https://radiorelax.md/",Radio Relax - lo-fi
 https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac
-#EXTINF:0,Radio InfoWeb Deep Space Chill country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://radioinfoweb.net/favicon.ico" country="United States" codec="MP3" bitrate="96" tags="chillout,deep space" homepage="http://radioinfoweb.net/wordpress/?page_id=96",Radio InfoWeb Deep Space Chill
 http://stream.radioinfoweb.net:8000/chill
-#EXTINF:0,BGMVibes country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://radio.sutekihost.com/static/uploads/album_art.1743805787.jpg" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic,electric,jazz,lofi" homepage="https://discord.gg/fdrYr2nQGY",BGMVibes
 https://radio.sutekihost.com/listen/bgmvibes/radio.mp3
-#EXTINF:0,Epic Lounge - SPA LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="#,ambient,chillout,lounge,relax" homepage="https://epic-lounge.com/",Epic Lounge - SPA LOUNGE
 https://stream.epic-lounge.com/spa-lounge?ref=radiobrowser
-#EXTINF:0,Fun Radio  Chill country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+#EXTINF:-1 tvg-country="SK" tvg-language="slovak" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOIP.E65vroGDtTyTMl18lUuGuwHaHa%26pid%3DApi&f=1&ipt=8e1260db0157c0b572b4326122c7511e15bc8c6afb4e0423cd1b9bb620cf57f2&ipo=images" country="Slovakia" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,jazz" homepage="http://www.funradio.sk/",Fun Radio  Chill
 https://stream.funradio.sk:8000/chill128.mp3
-#EXTINF:0,Bott Radio Network country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" tags="christian,bible study,bible teaching,christian preaching,faith,family,hope,preaching,talk" homepage="https://bottradionetwork.com/station/103-3-fm-sioux-city-ia/",Bott Radio Network
 https://das-edge16-live365-dal02.cdnstream.com/a71179
-#EXTINF:0,Chill Mode Radio (USA) 128k mp3 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.liveradio.ie/files/images/120326/resized/180x172c/cayman_chill_lounge.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,electronic,lounge" homepage="http://chillmode.fastcast4u.com/",Chill Mode Radio (USA) 128k mp3
 https://usa14.fastcast4u.com/proxy/chillmode?mp=/1
-#EXTINF:0,LITT Live - Lofi - Chill & Instrumental Jazz Beats country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://dashradio-files.s3.amazonaws.com/development/icon_logos/57/logos/6b67891f-ca25-461d-868f-664944bffac0.png" country="United States" codec="MP3" bitrate="128" tags="lo-fi,lofi,lofi beats" homepage="https://littlive.com/",LITT Live - Lofi - Chill & Instrumental Jazz Beats
 https://das-sa39.cdnstream1.com/5582_128
-#EXTINF:0,Zaycev.FM Relax country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://pcradio.ru/images/stations/61b09c6e8cebd.jpg" country="Russia" codec="MP3" stream_type="generic" tags="chillout,lounge,relax" homepage="https://www.zaycev.fm/relax",Zaycev.FM Relax
 https://abs.zaycev.fm/relax128k
-#EXTINF:0,Epic. Lounge - POOLSIDE LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,pool beach bar,poolside,relax" homepage="https://epic-lounge.com/",Epic. Lounge - POOLSIDE LOUNGE
 https://stream.epic-lounge.com/poolside-lounge?ref=radiobrowser
-#EXTINF:0,Salt:30 Radio country="United States" countrycode="US" language="english,hebrew" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,hebrew" tvg-logo="https://live365.com/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="apocrypha,bible study,christian rock,rock,encouragement,genesis to revelation,news clips,old time radio clips,praise,prophecy,scripture reading,christian" homepage="https://live365.com/station/Beholder-s-Emporium-Salt-30-Radio-a95708",Salt:30 Radio
 https://streaming.live365.com/a95708
-#EXTINF:0,Retro Lofi Chiptune Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" tags="16-bit,8-bit,background music,chiptune,jrpg,lofi,pixel music,ambient,retro game music,video game music" homepage="https://a5.asurahosting.com/public/pixelnaturewave__chiptune_adventures_radio",Retro Lofi Chiptune Radio
 https://a5.asurahosting.com:8150/radio.mp3
-#EXTINF:0,Mixadance FM Relax country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC+" bitrate="80" stream_type="generic" tags="chillout,music,relax,ambient" homepage="http://www.mixadance.fm/",Mixadance FM Relax
 https://stream.mixadance.fm/relax#.m4a
-#EXTINF:0,Food and Lounge country="Netherlands" countrycode="NL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://laut.fm/assets/touch-icons/favicon-16x16.png?21f4f2f5" country="Netherlands" codec="MP3" bitrate="128" stream_type="generic" tags="bossanova,chillout,jazz,lo-fi,lounge" homepage="https://laut.fm/",Food and Lounge
 https://stream.laut.fm/food-and-lounge
-#EXTINF:0,Sonic Stream country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,electronic,jazz,soul" homepage="http://www.sonicstreamradio.net/",Sonic Stream
 http://2319.cloudrad.io/;audio.mp3
-#EXTINF:0,Radio Mirror Park country="France" countrycode="FR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English" country="France" codec="MP3" tags="alternative,chillout,pop,rock" homepage="https://mirror-park-radio.vercel.app/",Radio Mirror Park
 https://radiomirrorpark.duckdns.org/stream
-#EXTINF:0,Ethereal Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://pbs.twimg.com/profile_images/1461828969821581325/I9NhigQp_400x400.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,downtempo,triphop" homepage="https://www.etherealradio.com/",Ethereal Radio
 https://s5.radio.co/saac615442/listen
-#EXTINF:0,KRKQ - Mountain Chill 95.5 FM country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://mountainchill.com/favicon.ico" country="United States" codec="MP3" tags="chillout,downtempo,electronic,world" homepage="http://mountainchill.com/",KRKQ - Mountain Chill 95.5 FM
 http://ss.redmountainradio.com/GrayHead
-#EXTINF:0,Allzic Radio Electro Chill country="France" countrycode="FR" codec="AAC+"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://super-radio-global.devhub.top/logo/default.png" country="France" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="chillout,electronic,music" homepage="https://global.superradio.cc/",Allzic Radio Electro Chill
 https://allzic57.ice.infomaniak.ch/allzic57.aac
-#EXTINF:0,Sunshine Live - Calm Flow by Karmaloft country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://upload.sunshine-live.de/production/static/1784899758370/icons/icon_512.fmRwc30M41g.png" country="Germany" codec="MP3" tags="cafe lounge,chillout,lounge" homepage="https://www.sunshine-live.de/",Sunshine Live - Calm Flow by Karmaloft
 https://stream.sunshine-live.de/calmflow/mp3-192
-#EXTINF:0,FluxFM Chillout Radio | 64k AAC country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/dd0ef982-be00-4eab-bd45-922c00f39deb?type=medium" country="Germany" codec="AAC" tags="chillout,downtempo,music only,ambient,relaxed,study" homepage="https://www.fluxfm.de/channels/b8b39c8a-6c7f-4525-b0d0-39a00286d7b2",FluxFM Chillout Radio | 64k AAC
 https://fluxmusic.api.radiosphere.io/channels/chillout-radio/stream.aac?quality=1
-#EXTINF:0,Chillsynth FM country="United States" countrycode="US" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://rekt.network/icon.svg" country="United States" codec="OGG" tags="chillsynth" homepage="https://rekt.network/",Chillsynth FM
 https://stream.rekt.network/chillsynth.ogg
-#EXTINF:0,Radio Bob! chillout-unplugged country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="AAC" tags="chillout,pop/rock,unplugged" homepage="https://www.radiobob.de/",Radio Bob! chillout-unplugged
 http://streams.radiobob.de/bob-chillout/aac-64/
-#EXTINF:0,MixLive.net - Psybient Sunset country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" tags="darkpsy,psybient,psychill" homepage="https://mixlive.ie/stream/psybient-sunset/",MixLive.net - Psybient Sunset
 https://listen.openstream.co/6517/audio
-#EXTINF:0,LiSTNR - Chill Pop Hits (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/8LmFB4sn/Li-STNR-Square-Tile-3000x3000-CHILL-POP-HITS.jpg" country="Australia" codec="AAC" bitrate="130" hls="1" stream_type="hls" tags="chillout,hits,pop" homepage="https://play.listnr.com/station/chill-pop-hits",LiSTNR - Chill Pop Hits (HLS)
 http://sa46.scastream.com.au/live/7chillpophits_128.stream/playlist.m3u8
-#EXTINF:0,Luxury Lounge Radio - Chillwave， Retrowave， Synthwave country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,chillwave,lounge,retrowave,synthwave" homepage="https://lounge.luxury/",Luxury Lounge Radio - Chillwave, Retrowave, Synthwave
 http://188.40.109.114:8000/ices2
-#EXTINF:0,BALATONICA RADIO country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://www.balatonica.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="160" stream_type="icecast" tags="chillout,lounge" homepage="http://www.balatonica.hu/",BALATONICA RADIO
 http://balatonica.hu:8000/stream_high
-#EXTINF:0,24Dubstep.pl || CalmFlow country="Poland" countrycode="PL" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-logo="https://24dubstep.pl/wp-content/uploads/2020/10/xcropped-logo_po_kompresji.png.pagespeed.ic.YxsjiF_JYL.webp" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="ambient,chillout,chillstep,lo-fi" homepage="https://24dubstep.pl/",24Dubstep.pl || CalmFlow
 https://stream.24dubstep.pl/listen/chillstep/mp3_normal
-#EXTINF:0,Luxury Lounge Radio - Lounge Level 1 country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" tags="chillout,lounge" homepage="https://lounge.luxury/",Luxury Lounge Radio - Lounge Level 1
 http://188.40.109.114:8000/ices1
-#EXTINF:0,Osage Orange Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://broadcaster.live365.com/static/assets/logos/default.jpg" country="United States" codec="MP3" bitrate="192" tags="college,electric blues,electronic,international,lofi" homepage="https://live365.com/station/Osage-Orange-Radio-a08442",Osage Orange Radio
 https://das-edge62-live365-dal03.cdnstream.com/a08442
-#EXTINF:0,Psychedelik Ambient Chill by Yuman country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" country="France" codec="MP3" bitrate="192" tags="ambient psychedelic,downtempo,psychill" homepage="http://www.psychedelik.com/ambient.html",Psychedelik Ambient Chill by Yuman
 http://163.172.98.143:8002/relay.mp3
-#EXTINF:0,Eldo Radio Chill country="Luxembourg" countrycode="LU" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="LU" country="Luxembourg" codec="AAC" bitrate="256" hls="1" stream_type="generic" tags="chillout" homepage="https://www.eldo.lu/radio/livestream/chill",Eldo Radio Chill
 https://stream.rtl.lu/live/hls/radio/eldochill
-#EXTINF:0,Radio ZUM4 country="Moldova" countrycode="MD" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-language="romanian" tvg-logo="https://res.cloudinary.com/super7/image/upload/v1698337048/rz-api-prod/images/radio_zum_4_study_work.jpg" country="Moldova" codec="AAC" bitrate="128" stream_type="generic" tags="chillout,lo-fi,lounge,relax" homepage="https://www.radiozum.md/",Radio ZUM4
 https://streams.radiozum.md/listen/zum4/ZUM4
-#EXTINF:0,24/7 Online Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://usercontent.one/wp/www.247onlineradio.com/wp-content/uploads/2020/02/247-Online-Radio-Station-Logo.jpg" country="United Kingdom" codec="MP3" bitrate="64" tags="chillout,easy listening,independent artists,lounge" homepage="https://www.247onlineradio.com/24-7-online-radio/",24/7 Online Radio
 https://ec3.yesstreaming.net:3585/stream
-#EXTINF:0,Hotmix Focus country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://cdn.hotmixradio.com/hotmix-working-en-mp3.jpg" country="France" codec="MP3" bitrate="128" tags="focus,focustime,reading,study,working" homepage="https://hotmixradio.com/",Hotmix Focus
 https://streaming.hotmixradio.com/hotmix-focus-en-mp3?provider=radiobrowser
-#EXTINF:0,VIP-Radios - Relax Zone country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,relax,ambient" homepage="http://www.vip-radios.fm/station/relax-zone-2/",VIP-Radios - Relax Zone
 http://178.32.111.41:8045/stream-128kmp3-RelaxZone
-#EXTINF:0,ABradio Chillout country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://radia.cz/static/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,electronic,trip hop" homepage="http://www.abradio.cz/",ABradio Chillout
 http://mp3stream4.abradio.cz/chillout128.mp3
-#EXTINF:0,Positively Focus -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/4d88d6aa-ca72-46dd-bf10-db06c83a43c7.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,focus radio" homepage="https://play.you.radio/station/1189",Positively Focus -om
 https://streaming.positivity.radio/pr/posisuccessful/icecast.audio
-#EXTINF:0,ChillHop радио country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,chillhop" homepage="https://bestradio.fm/electronic_music/546-chill-hop-radio.html",ChillHop радио
 http://media-the.musicradio.com/ChillMP3
-#EXTINF:0,JAZZ & CHILL country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="jazz & chill" homepage="http://salalondon.ddns.net:8002/;.m3u",JAZZ & CHILL
 http://salalondon.ddns.net:8002/;.m3u
-#EXTINF:0,Radio Caprice - Lo-Fi [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="electronic,lo-fi,lofi" homepage="http://radcap.ru/lo-fi.html",Radio Caprice - Lo-Fi [1]
 http://79.111.14.76:8002/lo-fi
-#EXTINF:0,Smooth Chill (UK) 48k AAC+ country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://assets.smoothradio.com/2020/16/smooth-chill-1587657338-editorial-mid-form-0.jpg" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,easy listening,limited commercials,mobile" homepage="https://www.smoothradio.com/chill/",Smooth Chill (UK) 48k AAC+
 http://icecast.thisisdax.com/SmoothChill
-#EXTINF:0,RadioGora - Groove Cafe country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="320" tags="chillout,lounge" homepage="http://radiogora.ru/",RadioGora - Groove Cafe
 http://listen.radiogora.ru:8000/groovecafe320
-#EXTINF:0,Play Radio Cafe country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="ambiental si lounge,chillout,muzica de bun gust,jazz,straina si romaneasca" homepage="https://www.playradio.org/",Play Radio Cafe
 http://live.playradio.org:9090/CafeHD
-#EXTINF:0,Radio San Pancho country="Mexico" countrycode="MX" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="english,spanish" country="Mexico" codec="MP3" bitrate="128" tags="latin,chillout,folk,interviews,jazz,local music,lofi,meditation music,regional mexican,salsa" homepage="https://radiosanpancho.org/",Radio San Pancho
 https://listen.radioking.com/radio/680182/stream/744577
-#EXTINF:0,EcoBeat GR country="Greece" countrycode="GR" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://zeno.fm/favicon.ico" country="Greece" codec="AAC" bitrate="128" stream_type="generic" tags="chillout,downtempo,electronic,lounge" homepage="https://zeno.fm/radio/ecobeat/",EcoBeat GR
 https://stream.zeno.fm/quy1b86vgkhvv?acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:0,EPIC CLASSICAL - Classical Sunrise country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,classics,classical,klassik,relax,sunshine" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Sunrise
 https://stream.epic-classical.com/classical-sunrise
-#EXTINF:0,РАДИО КАФЕ - Radio CAFE country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="128" tags="amg,chillout,easy,gold,instrumental,pop,relax" homepage="https://radiocafe.volna.top/",РАДИО КАФЕ - Radio CAFE
 http://cafe.volna.top/Cafe
-#EXTINF:0,#1 Splash Coffee country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="american english,english" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambiental,chillout,easy listening,slow,splash" homepage="https://www.splashradio.eu/",#1 Splash Coffee
 https://ais-sa2.cdnstream1.com/2345_128.mp3
-#EXTINF:0,Lounge Avenue country="Romania" countrycode="RO" language="romanian" codec="AAC+"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC+" bitrate="128" stream_type="icecast" tags="ambient,chillout,lounge" homepage="https://lounge-avenue.com/",Lounge Avenue
 http://arlandria.go.ro:8000/lounge
-#EXTINF:0,EPIC CLASSICAL - Classical Coffee Bar country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,ambiental,chillout,classics,classical,klassik,relax" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Coffee Bar
 https://stream.epic-classical.com/classical-coffee-bar
-#EXTINF:0,Epic Lounge - WORKDAY LOUNGE country="Germany" countrycode="DE" language="american english,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,lo-fi,lofi,relax,relaxation music,smooth lounge,working" homepage="https://epic-lounge.com/",Epic Lounge - WORKDAY LOUNGE
 https://stream.epic-lounge.com/workday-lounge?ref=radiobrowser
-#EXTINF:0,Smooth Chill - Music to chill to country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/au.png" country="Australia" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,easy listening" homepage="https://www.radio-australia.org/gb/chill",Smooth Chill - Music to chill to
 https://media-ssl.musicradio.com/SmoothChill
-#EXTINF:0,Chilltrax (USA) HQ 80k AAC+ country="United States" countrycode="US" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="AAC+" bitrate="80" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) HQ 80k AAC+
 http://streams.electronicmusicradiogroup.org:9020/
-#EXTINF:0,Chillizet Ladies -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.chillizet.pl/var/player/storage/images/player-chillizet/kanaly-muzyczne/chillizet-ladies/710371-2-pol-PL/Chillizet-Ladies_social_share.jpg" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,hits,relax,singer-songwriter,jazz" homepage="https://player.chillizet.pl/Kanaly-muzyczne/Chillizet-Ladies",Chillizet Ladies -om
 https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01
-#EXTINF:0,Costa del Mar - Chillout country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="MP3" bitrate="96" stream_type="generic" tags="chillout" homepage="https://www.costadelmar-radio.com/chillout/",Costa del Mar - Chillout
 https://radio4.cdm-radio.com:18020/stream-mp3-Chill
-#EXTINF:0,RMF Chillout + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.rmfon.pl/play,11",RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
-#EXTINF:0,RMF Chillout country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.rmfon.pl/play,11",RMF Chillout
 http://31.192.216.8/CHILLOUT
-#EXTINF:0,Il Camillofono country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" tags="ambient,chillout,lofi,relax" homepage="https://radio.celodex.com/",Il Camillofono
 https://radio.celodex.com/stream/camillofono.mp3
-#EXTINF:0,Hunter.fm O Canal Lo-Fi (High) country="Brazil" countrycode="BR" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://hunter.fm/favicon.ico" country="Brazil" codec="MP3" stream_type="generic" tags="lo-fi,lofi" homepage="https://hunter.fm/lofi/",Hunter.fm O Canal Lo-Fi (High)
 https://live.hunter.fm/lofi_high
-#EXTINF:0,Like Radio - CHILL (AAC+) country="United Kingdom" countrycode="GB" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/sJrSjYY/chill.png" country="United Kingdom" codec="AAC+" bitrate="48" tags="chillout,pop" homepage="https://like.radio/likechill/",Like Radio - CHILL (AAC+)
 http://likeradiostream.com/likechillaac
-#EXTINF:0,Superfly Webradio Pure country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="AAC" stream_type="generic" tags="chillout,funk,soul" homepage="https://superfly.fm/player/index.php?stream=web_pure_playlist",Superfly Webradio Pure
 https://edge81.stream.superfly.fm/superfly-pure
-#EXTINF:0,Signal City — ElderGut Dawn Hour country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://signalcity.tv/icons/icon-192.png" country="United States" codec="MP3" tags="ai,ai radio,denver,jazz,lo-fi,signal city,talk" homepage="https://signalcity.tv/",Signal City — ElderGut Dawn Hour
 https://signalcity.tv/eldergut.mp3
-#EXTINF:0,Chilltrax (USA) 64k AAC+ country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="64" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) 64k AAC+
 http://server1.chilltrax.com:9010/;
-#EXTINF:0,Waiting Room country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" tvg-logo="https://streaming.coolmusicradio.com/static/uploads/waiting-room/album_art.1710176611.png" country="Spain" codec="MP3" stream_type="generic" tags="chill out,lounge" homepage="https://www.thewaitingroom.com/",Waiting Room
 https://streaming.coolmusicradio.com/listen/waiting-room/radio
-#EXTINF:0,Chilltrax (USA) 80k aac+ country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="80" tags="chillout,downtempo,electronic" homepage="https://www.chilltrax.com/",Chilltrax (USA) 80k aac+
 http://server1.chilltrax.com:9020/;
-#EXTINF:0,GIN Radio 24 country="Switzerland" countrycode="CH" language="english,german,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english,german,spanish" country="Switzerland" codec="MP3" tags="chillout,country,electronic,investigative reports,news,pop,rock" homepage="https://surf.aloncast.com/s/gin-radio-24",GIN Radio 24
 https://app.aloncast.com/api/stream/gin-radio-24-a7f910
-#EXTINF:0,DFM - Chill country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://dfm.ru/uploads/favicon.ico" country="Russia" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="ambient,chillout,relax,relaxation music" homepage="https://dfm.ru/",DFM - Chill
 https://dfm-dfmchill.hostingradio.ru/dfmchill96.aacp
-#EXTINF:0,r2chill country="Estonia" countrycode="EE" language="estonian" codec="OGG"
+#EXTINF:-1 tvg-country="EE" tvg-language="estonian" country="Estonia" codec="OGG" stream_type="ogg" tags="chillout" homepage="https://r2extra.err.ee/r2chill",r2chill
 http://icecast.err.ee/r2chill.opus
-#EXTINF:0,Chillout Tree Pines country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" stream_type="mp3_direct" tags="chillout,downtempo,lounge" homepage="https://www.chillouttreepines.com/",Chillout Tree Pines
 http://n0f.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABeKi_TokAUTY4EzBEHHiJzQ
-#EXTINF:0,FluxFM Yoga Sounds | 64k AAC country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/1de23b18-eaf1-40d2-888d-de2b894ad2c6?type=medium" country="Germany" codec="AAC" tags="ambient,calm,chillout,meditative,music only,yoga" homepage="https://www.fluxfm.de/channels/223b7965-85fe-449b-bf8c-991cc511f893",FluxFM Yoga Sounds | 64k AAC
 https://fluxmusic.api.radiosphere.io/channels/yoga-sounds/stream.aac?quality=1
-#EXTINF:0,iLounge 24x7 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="lounge downtempo chillout ambient easy listening" homepage="https://ilounge.hgoor.duckdns.org/",iLounge 24x7
 https://ilounge.hgoor.duckdns.org/listen/ilounge24x7/radio.mp3
-#EXTINF:0,Rainwave Chill country="United States" countrycode="US" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="OGG" tags="chillout,videogame music" homepage="https://rainwave.cc/chill/",Rainwave Chill
 https://relay.rainwave.cc/chill.ogg
-#EXTINF:0,LiSTNR - RnB Chill (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7JCf7xvB/Li-STNR-Square-Tile-1200x1200-RNB-CHILL.jpg" country="Australia" codec="AAC+" bitrate="65" hls="1" tags="chillout,rnb" homepage="https://play.listnr.com/station/rnb-chill",LiSTNR - RnB Chill (HLS)
 http://sa47.scastream.com.au/live/rnb-chill.stream/playlist.m3u8
-#EXTINF:0,Cozy FM country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://www.cozyfm.ro/wordpress/wp-content/uploads/2020/05/cozy_square.jpg" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="chillout,pop,relax,unwimd" homepage="https://www.cozyfm.ro/",Cozy FM
 https://live.cozyfm.ro:8010/live
-#EXTINF:0,FMV FIT Radio Focus country="Romania" countrycode="RO" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english" tvg-logo="https://fmvfitradio.webicdp.com/favicon.png" country="Romania" codec="MP3" bitrate="192" tags="ambient electronic,chillhop,focus,lofi,productivity,study" homepage="https://fmvfitradio.webicdp.com/",FMV FIT Radio Focus
 https://radio.webicdp.com/listen/fmvfitradiofocus/radio.mp3
-#EXTINF:0,Palmera Blanca radio - Daystream country="Kazakhstan" countrycode="KZ" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="KZ" tvg-language="english,russian" tvg-logo="https://palmerablanca.com/cover.png" country="Kazakhstan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,downtempo,lo-fi,lounge,retrowave,synthwave" homepage="https://palmerablanca.com/",Palmera Blanca radio - Daystream
 https://daystream.palmerablanca.com/daystream-128.mp3
-#EXTINF:0,Oxygen Lounge country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,easy listening,lounge" homepage="https://oxygenmusic.hu/",Oxygen Lounge
 https://oxygenmusic.hu:8443/oxygenlounge
-#EXTINF:0,Люкс ФМ – Chill and Relax country="Ukraine" countrycode="UA" language="ukrainian" codec="AAC"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" tvg-logo="https://slukhay.com/uploads/2026/2/3/0fc2953e-4564-4e15-8368-4600ac738071.png" country="Ukraine" codec="AAC" bitrate="128" stream_type="generic" tags="chillout,relax,ukraine" homepage="https://lux.fm/",Люкс ФМ – Chill and Relax
 https://lux.radio.tvstitch.com/chill-sd
-#EXTINF:0,Enigmatic 3 Magnetic Chill out (256 kbps) country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="192" stream_type="generic" tags="chill out" homepage="http://enigmatic.su/radio-station/enigmatic-3",Enigmatic 3 Magnetic Chill out (256 kbps)
 https://radio.enigmatic.su:8005/radio?x=1738166302438
-#EXTINF:0,SomaFM Groove Salad (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="64" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (64k AAC)
 https://ice2.somafm.com/groovesalad-64-aac
-#EXTINF:0,Kiss & Chill country="Romania" countrycode="RO" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://www.kissfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="128" tags="chillout" homepage="https://www.kissfm.ro/kiss-and-chill",Kiss & Chill
 https://dc.digi.live.kissfm.ro/kissnchill
-#EXTINF:0,Epic Lounge - RESTAURANT LOUNGE country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,relax,smooth lounge" homepage="https://epic-lounge.com/",Epic Lounge - RESTAURANT LOUNGE
 https://stream.epic-lounge.com/restaurant-lounge?ref=radiobrowser
-#EXTINF:0,Radio Pasja - Chillout country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://radiopasja.pl/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Poland" codec="MP3" bitrate="64" stream_type="generic" tags="chillout" homepage="http://www.radiopasja.pl/",Radio Pasja - Chillout
 http://91.232.4.33:8108/
-#EXTINF:0,Radio Pasja - Chillout 128kb/s country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="chillout",Radio Pasja - Chillout 128kb/s
 http://91.232.4.33:8108/stream2
-#EXTINF:0,Chill-Radio country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="New Zealand" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,relax,easy listening" homepage="https://www.smoothradio.com/chill/",Chill-Radio
 https://media-sov.musicradio.com/Chill
-#EXTINF:0,Nightwave Plaza OPUS 96 country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="OGG" bitrate="64" stream_type="generic" tags="aesthetic,chillwave,futurefunk,lofi,vaporwave" homepage="http://radio.plaza.one/",Nightwave Plaza OPUS 96
 http://radio.plaza.one/opus
-#EXTINF:0,SomaFM Christmas Lounge 64k country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/christmas-400.jpg" country="United States" codec="AAC" bitrate="64" tags="chillout,christmas" homepage="https://somafm.com/christmas/",SomaFM Christmas Lounge 64k
 https://ice6.somafm.com/christmas-64-aac
-#EXTINF:0,Epic Lounge - SUMMER LOUNGE country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,chillout,lounge,relax,relaxation music,summer" homepage="https://epic-lounge.com/",Epic Lounge - SUMMER LOUNGE
 https://stream.epic-lounge.com/summer-lounge
-#EXTINF:0,Radio Gaia country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="chillout" homepage="https://www.1.fm/station/radiogaia",Radio Gaia
 https://strm112.1.fm/radiogaia_128
-#EXTINF:0,I Love Radio - Chillout Beats country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="192" tags="world,chillout,electronic,lounge,mashup,remixes" homepage="https://www.iloveradio.de/",I Love Radio - Chillout Beats
 https://ilm.stream35.radiohost.de/ilm-ichillout_beats_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzY4NDUxNDA3JmQ9ZmUyMzQ0YmFjMjg5MTE2YTM3OGY
-#EXTINF:0,Magic Sunset country="Romania" countrycode="RO" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1623402487/brand_manager/stations/wrguw4x7rpom6vkdyd5a.jpg" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="ambient,chillout,cover,oldies,relax,sunset" homepage="https://www.magicfm.ro/",Magic Sunset
 https://live.magicfm.ro/magic.lite
-#EXTINF:0,Radio Horyzont country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" tags="chillout,downtempo,lounge,nu-jazz" homepage="http://radiohoryzont.pl/",Radio Horyzont
 http://s1.slotex.pl:7328/
-#EXTINF:0,delicious.beach - formentera lounge radio country="Spain" countrycode="ES" language="english,german,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,german,spanish" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="bossa nova,chillout,jazz,lounge" homepage="https://www.instagram.com/delicious.beach/",delicious.beach - formentera lounge radio
 https://server31435.streamplus.de/;stream.mp3
-#EXTINF:0,Like Radio - CHILL (MP3) country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://i.ibb.co/sJrSjYY/chill.png" country="United Kingdom" codec="MP3" bitrate="128" tags="chillout,pop" homepage="https://like.radio/likechill/",Like Radio - CHILL (MP3)
 http://likeradiostream.com/likechill
-#EXTINF:0,Life Radio Chill Out Hits country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.liferadio.at/typo3conf/ext/chili_prjliferadio/Resources/Public/Images/logo.png" country="Austria" codec="MP3" stream_type="generic" tags="ambient,chill out,chillout" homepage="https://www.liferadio.at/",Life Radio Chill Out Hits
 https://stream.liferadio.at/chillout/mp3-192/stream.liferadio.at/
-#EXTINF:0,Samadhi HiFI country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="128" tags="ambient chill,future garage" homepage="https://ww.samadhihifi.net/",Samadhi HiFI
 https://studio19.radiolize.com/radio/8030/radio.mp3
-#EXTINF:0,RadioSpinner - Atmospheric Breaks country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC" stream_type="generic" tags="atmospheric,breakbeat,chillout" homepage="https://radiospinner.com/stations/atmospheric-breaks-102756/",RadioSpinner - Atmospheric Breaks
 https://tower.hayva.ru/5jwuo-96
-#EXTINF:0,my105 - Chill country="Switzerland" countrycode="CH" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" country="Switzerland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="chillout,relax" homepage="http://www.my105.ch/chill",my105 - Chill
 http://stream01.my105.ch/my105chill.mp3
-#EXTINF:0,Radio Art - Work country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="classical,instrumental,music for study" homepage="https://www.radioart.com/",Radio Art - Work
 http://air.radioart.com/fFor_work.mp3
-#EXTINF:0,Taliferro Music Radio country="United States" countrycode="US" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://music.taliferro.com/img/favicon.ico" country="United States" codec="UNKNOWN" hls="1" tags="lounge downtempo chillout ambient easy listening" homepage="https://music.taliferro.com/",Taliferro Music Radio
 https://radio.taliferro.com/hls/downtempo/index.m3u8
-#EXTINF:0,Focus Radio (Reynosa) - 1670 AM - XEFCR-AM - Reynosa， TM country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://image.jimcdn.com/app/cms/image/transf/dimension=70x1024:format=png/path/scb1d39e31aee88cf/image/i9f0366b379849656/version/1645767183/image.png" country="Mexico" codec="MP3" bitrate="128" tags="1670,1670 am,entertainment,focus radio,latino america,mcallen,music,oldies,spanish,variety,news,reynosa,social,texas" homepage="https://www.focusradio.mx/",Focus Radio (Reynosa) - 1670 AM - XEFCR-AM - Reynosa, TM
 https://stream9.mexiserver.com/8214/stream
-#EXTINF:0,FluxFM Yoga Sounds | 64k MP3 country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/1de23b18-eaf1-40d2-888d-de2b894ad2c6?type=medium" country="Germany" codec="MP3" tags="ambient,calm,chillout,meditative,music only,yoga" homepage="https://www.fluxfm.de/channels/223b7965-85fe-449b-bf8c-991cc511f893",FluxFM Yoga Sounds | 64k MP3
 https://fluxmusic.api.radiosphere.io/channels/yoga-sounds/stream.mp3?quality=1
-#EXTINF:0,MoyChay country="Russia" countrycode="RU" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="UNKNOWN" hls="1" tags="ambient,chillstep,easy listening,electronic,ethnic,soul,minimal wave,psychill,relax" homepage="https://moychay.ru/",MoyChay
 https://r.moychay.ru/radio.m3u8
-#EXTINF:0,Sublime Sunday Chill country="Netherlands" countrycode="NL" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" country="Netherlands" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="chillout" homepage="https://sublime.nl/",Sublime Sunday Chill
 https://playerservices.streamtheworld.com/api/livestream-redirect/WEB23_AAC.aac
-#EXTINF:0,Easy Chill country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://api.soundis.gr/resized/streams/2024/01/09/4easy-chill_a2bc639a880f6723980b9d5090b6ae60.jpg?w=120&h=120&c=1" country="Greece" codec="MP3" stream_type="generic" tags="chillout" homepage="https://www.soundis.gr/",Easy Chill
 https://n23a-eu.rcs.revma.com/qzzyq25r4a0uv?rj-ttl=5&rj-tok=AAABnSFlqbcAYnB2Hy7gBDYntg
-#EXTINF:0,omaneo Genussreise country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://omaneo.de/assets/omaneo-radio-logo-600.png" country="Germany" codec="MP3" bitrate="192" tags="bossa,chillout,coffee,eclectic,lounge,omaneo,world" homepage="https://radio.omaneo.de/public/genussreise",omaneo Genussreise
 https://radio.omaneo.de/listen/genussreise/radio.mp3
-#EXTINF:0,ctuMellow countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="chill out and lounge music",ctuMellow
 http://ams-pioneer02.dedicateware.com:1550/stream
-#EXTINF:0,ULTIMATE CHILL countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="chillout",ULTIMATE CHILL
 http://ec1.yesstreaming.net:3290/stream
-#EXTINF:0,98.6 Charivari 98.6 Chillout country="Germany" countrycode="DE" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Germany" codec="AAC" stream_type="generic" tags="chillout" homepage="https://www.986charivari.de",98.6 Charivari 98.6 Chillout
 http://frontend.streamonkey.net/fhn-986charivarichillout/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Tracksaudio - Chill Out Lounge Music codec="MP3"
+#EXTINF:-1 tvg-logo="https://radiospromo.com/favicon.ico" codec="MP3" tags="chillout",Tracksaudio - Chill Out Lounge Music
 https://radiospromo.com/listen/tracksaudio.com_-_chill_out_lounge_music/radio.mp3
-#EXTINF:0,Must Cafe countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="icecast" tags="pop downtempo chillout",Must Cafe
 http://stream.radiomustathens.com:80/must-cafe-mpeg
-#EXTINF:0,Vip-Radios.FM - Buddha Beach countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="64" stream_type="generic" tags="ambient chillout",Vip-Radios.FM - Buddha Beach
 http://radio4.vip-radios.fm:8054/stream-64kmp3-BuddhaBeach_autodj
-#EXTINF:0,AStream countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="lo-fi downtempo chillout electronic nu-jazz trip-hop",AStream
 http://astream.enia.net:9000/astream
-#EXTINF:0,Moss Garden codec="MP3"
+#EXTINF:-1 tvg-logo="https://radio.moss.garden/favicon.ico" codec="MP3" tags="ambient-lo-fi-chill",Moss Garden
 https://radio.moss.garden/listen/moss_garden/radio.mp3
-#EXTINF:0,Groove Salad 32k AAC
+#EXTINF:-1 tvg-logo="https://ice2.somafm.com/favicon.ico" tags="chillout",Groove Salad 32k AAC
 http://ice2.somafm.com/groovesalad-32-aac
-#EXTINF:0,SomaFM - Deep Space One
+#EXTINF:-1 tvg-logo="https://ice2.somafm.com/favicon.ico" tags="chillout",SomaFM - Deep Space One
 http://ice2.somafm.com/deepspaceone-128-mp3
-#EXTINF:0,Subsonic Radio - WEDWay PeopleMover codec="MP3"
+#EXTINF:-1 codec="MP3" tags="ambient-lo-fi-chill",Subsonic Radio - WEDWay PeopleMover
 https://www.subsonicradio.com:8443/wedway.mp3
-#EXTINF:0,Ibiza-Radios.com - Chill countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="64" stream_type="generic" tags="chillout lounge ambient",Ibiza-Radios.com - Chill
 http://radio2.vip-radios.fm:8018/stream-64kmp3-IbizaChill_autodj
-#EXTINF:0,Beat Blender
+#EXTINF:-1 tvg-logo="https://ice1.somafm.com/favicon.ico" tags="chillout",Beat Blender
 https://ice1.somafm.com/beatblender-128-mp3
-#EXTINF:0,Soma FM Lush
+#EXTINF:-1 tvg-logo="https://ice3.somafm.com/favicon.ico" tags="chillout",Soma FM Lush
 https://ice3.somafm.com/lush-128-mp3
-#EXTINF:0,Subsonic Radio - SR One codec="MP3"
+#EXTINF:-1 codec="MP3" tags="ambient-lo-fi-chill",Subsonic Radio - SR One
 https://www.subsonicradio.com:8443/requests.mp3
-#EXTINF:0,BOX : Spirit
+#EXTINF:-1 tvg-logo="https://boxradio-edge-00.streamafrica.net/favicon.ico" tags="chillout",BOX : Spirit
 https://boxradio-edge-00.streamafrica.net/spirit
-#EXTINF:0,Radio Play Emotions radio country="Romania" countrycode="RO"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://radio.sonicpanel.ro/favicon.ico" country="Romania" tags="chillout",Radio Play Emotions radio
 https://radio.sonicpanel.ro/8028/stream
-#EXTINF:0,beach country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",beach
 http://beach.stream.laut.fm/beach
-#EXTINF:0,Azimouthio Yachting Radio
+#EXTINF:-1 tags="chillout",Azimouthio Yachting Radio
 http://s41.myradiostream.com:27586/stream/1/
-#EXTINF:0,gaming country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",gaming
 http://gaming.stream.laut.fm/gaming
-#EXTINF:0,NIA Europe
+#EXTINF:-1 tvg-logo="https://radio.nia.nc/favicon.ico" tags="chillout",NIA Europe
 https://radio.nia.nc/radio/8010/europe-hq-stream.aac
-#EXTINF:0,smash country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",smash
 http://smash.stream.laut.fm/smash
-#EXTINF:0,#Musik.Study country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream17.radiohost.de/favicon.ico" country="Germany" tags="chillout",#Musik.Study
 https://rautemusik.stream17.radiohost.de/study?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODQzJmQ9MzkyOTYzNjdhNDRjZTA2MGJiZWI
-#EXTINF:0,Lofi Radio
+#EXTINF:-1 tvg-logo="https://boxradio-edge-00.streamafrica.net/favicon.ico" tags="ambient-lo-fi-chill",Lofi Radio
 https://boxradio-edge-00.streamafrica.net/lofi
-#EXTINF:0,Radio K.W. - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream34.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio K.W. - Dein Lounge Radio
 https://rnrw.stream34.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=01c1&kombi=Westfunk&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0ODAxJmQ9NTRjYWIyZTA2ODZjNWZhMTIzMjg
-#EXTINF:0,Radio Euskirchen - Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream43.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio Euskirchen - Lounge Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0e3&sid=0162&kombi=RKK&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzg2Mjg0NzU1JmQ9NzJjN2VmZGEyMDJjNThkYzczZGY
-#EXTINF:0,radiorelaxandchillradiograzfm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radiorelaxandchillradiograzfm
 http://radiorelaxandchillradiograzfm.stream.laut.fm/radiorelaxandchillradiograzfm
-#EXTINF:0,Antenne Unna - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream16.radiohost.de/favicon.ico" country="Germany" tags="chillout",Antenne Unna - Dein Lounge Radio
 https://rnrw.stream16.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=01ba&kombi=Unna&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0NzUwJmQ9YzI2ZDNiZTExNjk1NDVhZGQ2NmQ
-#EXTINF:0,SomaFM - The Christmas Lounge
+#EXTINF:-1 tvg-logo="https://ice2.somafm.com/favicon.ico" tags="chillout",SomaFM - The Christmas Lounge
 https://ice2.somafm.com/christmas-128-mp3
-#EXTINF:0,Radio Space Station Soma
+#EXTINF:-1 tvg-logo="https://ice4.somafm.com/favicon.ico" tags="chillout",Radio Space Station Soma
 https://ice4.somafm.com/spacestation-128-mp3
-#EXTINF:0,Antenne AC - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream34.radiohost.de/favicon.ico" country="Germany" tags="chillout",Antenne AC - Dein Lounge Radio
 https://rnrw.stream34.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=0172&kombi=FunkkombiWest&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0ODAxJmQ9NTRjYWIyZTA2ODZjNWZhMTIzMjg
-#EXTINF:0,Camokakis Smooth Jazz country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="chillout",Camokakis Smooth Jazz
 https://22283.live.streamtheworld.com/SMOOTHJAZZ_S01.mp3
-#EXTINF:0,Epic Lounge - Dinner Lounge codec="MP3"
+#EXTINF:-1 tvg-logo="https://a12.asurahosting.com/favicon.ico" codec="MP3" tags="chillout",Epic Lounge - Dinner Lounge
 https://a12.asurahosting.com/listen/delicious_love/radio.mp3
-#EXTINF:0,Addict Radio - Lounge codec="MP3"
+#EXTINF:-1 codec="MP3" tags="chillout",Addict Radio - Lounge
 http://stream1.addictradio.net/addictlounge.mp3
-#EXTINF:0,TAO POR EL MUNDO country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" country="Austria" tags="chillout",TAO POR EL MUNDO
 https://streamlive1.hearthis.at:8000/9277379.ogg
-#EXTINF:0,barriolatinoradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",barriolatinoradio
 http://barriolatinoradio.stream.laut.fm/barriolatinoradio
-#EXTINF:0,stressfreiezone country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",stressfreiezone
 http://stressfreiezone.stream.laut.fm/stressfreiezone
-#EXTINF:0,radio magic firebird country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radio magic firebird
 http://radio-magic-firebird.stream.laut.fm/radio-magic-firebird
-#EXTINF:0,radio adenau country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radio adenau
 http://radio-adenau.stream.laut.fm/radio-adenau
-#EXTINF:0,Sleepbot Environmental Broadcast
+#EXTINF:-1 tags="ambient-lo-fi-chill",Sleepbot Environmental Broadcast
 http://primarystream.sleepbot.com:8218/seb
-#EXTINF:0,teenifm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",teenifm
 http://teenifm.stream.laut.fm/teenifm
-#EXTINF:0,mrmrs android country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",mrmrs android
 http://mrmrs-android.stream.laut.fm/mrmrs-android
-#EXTINF:0,Papageno Radio
+#EXTINF:-1 tags="chillout",Papageno Radio
 http://onair7.xdevel.com:7102/stream/1/
-#EXTINF:0,absolute_pitch74 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",absolute_pitch74
 http://absolutepitch74.stream.laut.fm/absolute_pitch74?t302=2026-08-09_14-07-08&uuid=70fe169a-2f02-4df5-8de4-43b25012c354
-#EXTINF:0,deutschrap-deluxe country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",deutschrap-deluxe
 http://deutschrap-deluxe.stream.laut.fm/deutschrap-deluxe?t302=2026-08-09_14-08-33&uuid=3c9fda65-b384-42dd-afbe-30a85dff0948
-#EXTINF:0,grafplaiz country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",grafplaiz
 http://grafplaiz.stream.laut.fm/grafplaiz
-#EXTINF:0,Zero Beat Ambient Zone (MRG.fm)
+#EXTINF:-1 tags="chillout",Zero Beat Ambient Zone (MRG.fm)
 http://62.149.196.16:8800/stream2
-#EXTINF:0,Vagalume.FM - Chillout Music
+#EXTINF:-1 tvg-logo="https://img.vagalume.fm/img/apple-touch-icon.png" tags="chillout",Vagalume.FM - Chillout Music
 https://stream.vagalume.fm/hls/1527177966837363/aac.m3u8
-#EXTINF:0,K.W. - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream48.radiohost.de/favicon.ico" country="Germany" tags="chillout",K.W. - Dein Lounge Radio
 https://rnrw.stream48.radiohost.de/rnrw-deinlounge_mp3-192?addradio&sid=01c1&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODU1JmQ9MmRjMmNlMDg5NjExOGQ4ZTRkOGU
-#EXTINF:0,REYFM #CHILLOUT country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://reyfm.stream17.radiohost.de/favicon.ico" country="Germany" tags="chillout",REYFM #CHILLOUT
 https://reyfm.stream17.radiohost.de/reyfm-original_mp3-320?upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODE4JmQ9NGI1OGNiMTkyM2U0NGMxZGNkNmE
-#EXTINF:0,Radio Gong 963 Munchen Relaxed country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://radio-gong.stream36.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio Gong 963 Munchen Relaxed
 http://radio-gong.stream36.radiohost.de/radio-gong-channel02_mp3-192?addradio&upd-meta&upd-scheme=http&_art=dD0xNzg2Mjg0ODM0JmQ9N2FjNjFhNzI3OWJjOWVmOTNhYjQ
-#EXTINF:0,KISS FM CHILL OUT BEATS country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://topradio.stream05.radiohost.de/favicon.ico" country="Germany" tags="chillout",KISS FM CHILL OUT BEATS
 https://topradio.stream05.radiohost.de/kissfm-street-soul_mp3-192?ref=radiode&agend=true&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0Nzc3JmQ9MmViYTc4ZjZmZGM2MzQxZTI3YmE
-#EXTINF:0,SomaFM - Doomed
+#EXTINF:-1 tvg-logo="https://ice5.somafm.com/favicon.ico" tags="ambient-lo-fi-chill",SomaFM - Doomed
 https://ice5.somafm.com/doomed-256-mp3
-#EXTINF:0,ChillTraxx
+#EXTINF:-1 tvg-logo="https://streamssleu.chilltrax.com/favicon.ico" tags="ambient-lo-fi-chill",ChillTraxx
 https://streamssleu.chilltrax.com/stream
-#EXTINF:0,living mainstream country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",living mainstream
 http://livingmainstream.stream.laut.fm/living_mainstream?t302=2026-08-09_16-07-05&uuid=d6efe6e4-06ad-3c70-ea3c-c0f04ae5945a
-#EXTINF:0,SATzentrale Nature country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",SATzentrale Nature
 https://satzentrale-nature.stream.laut.fm/satzentrale-nature?ref=radiode&t302=2026-08-09_14-09-11&uuid=7d611120-e0df-43c5-8e82-cecd3c5234fa
-#EXTINF:0,rockclassics Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",rockclassics Listen live
 https://rockclassics.stream.laut.fm/rockclassics?ref=radiode&t302=2026-08-09_14-07-45&uuid=8ccea239-1575-474a-bf95-d79622fbcd33
-#EXTINF:0,charts fm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",charts fm
 http://charts-fm.stream.laut.fm/charts-fm
-#EXTINF:0,Relax FM - Jazz country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="chillout",Relax FM - Jazz
 https://pub0101.101.ru/stream/trust/mp3/128/264
-#EXTINF:0,trauerradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",trauerradio
 http://trauerradio.stream.laut.fm/trauerradio
-#EXTINF:0,42 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",42
 https://42.stream.laut.fm/42?ref=radiode&t302=2026-08-09_14-07-00&uuid=c1b8dbd2-b347-48d3-a837-ff73a3c87c33
-#EXTINF:0,laut.fm - Shamanic Tunes - 128 -  - alternative - chillout - doom metal - groove - hard rock - psychedelic - rock - stoner rock - trip-hop country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",laut.fm - Shamanic Tunes - 128 -  - alternative - chillout - doom metal - groove - hard rock - psychedelic - rock - stoner rock - trip-hop
 http://chilloutradio.stream.laut.fm/chilloutradio?t302=2026-08-09_14-09-11&uuid=5ae95e37-a718-4784-b831-6b6261733c47
-#EXTINF:0,eifellounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",eifellounge
 https://eifellounge.stream.laut.fm/eifellounge?ref=radiode&t302=2026-08-09_14-06-54&uuid=0f6c81a6-920c-44aa-ba08-56f0604de834
-#EXTINF:0,LFM Latitude country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",LFM Latitude
 https://best-time-fm.stream.laut.fm/best-time-fm?t302=2023-04-25_20-10-40&uuid=30c0bd58-8f86-4373-96ff-a1baea8780cb
-#EXTINF:0,timelounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",timelounge
 http://timelounge.stream.laut.fm/timelounge
-#EXTINF:0,JAM FM Chill country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",JAM FM Chill
 https://rtlberlin.streamabc.net/rtlb-jamfmchill-mp3-128-6575824?sABC=6n788982%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23enqvbQR&aw_0_1st.playerid=radioDE&amsparams=playerid:radioDE;skey:1786284418
-#EXTINF:0,Subsonic Radio - SR Two - Extended Plays codec="MP3"
+#EXTINF:-1 codec="MP3" tags="ambient-lo-fi-chill",Subsonic Radio - SR Two - Extended Plays
 https://www.subsonicradio.com:8443/longbois.mp3
-#EXTINF:0,Albtimes Radio Listen live country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="chillout",Albtimes Radio Listen live
 https://29103.live.streamtheworld.com/VIRGIN_RADIO.mp3
-#EXTINF:0,Epicsounds FM - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Epicsounds FM - 128 kbit/s
 http://epicsoundsfm.stream.laut.fm/epicsoundsfm?t302=2025-10-29_11-28-41&uuid=80fe45b6-1032-4626-9154-f5b624824362
-#EXTINF:0,Noise - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Noise - 128 kbit/s
 http://noise.stream.laut.fm/noise?t302=2025-10-29_11-28-39&uuid=9e782b29-08eb-4999-95d5-05f6d4ea3f1f
-#EXTINF:0,The Fashion Radio
+#EXTINF:-1 tags="chillout",The Fashion Radio
 http://servidor18.brlogic.com:7682/live
-#EXTINF:0,hit-radio-nr1 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",hit-radio-nr1
 http://hit-radio-nr1.stream.laut.fm/hit-radio-nr1?t302=2026-08-09_14-07-42&uuid=7a2b6be6-8427-4c90-8a01-eccbf8a6589f
-#EXTINF:0,Radio Talsi .:: Lounge Chillout Mix ::. - 320 kbit/s country="Latvia" countrycode="LV"
+#EXTINF:-1 tvg-country="LV" country="Latvia" tags="chillout",Radio Talsi .:: Lounge Chillout Mix ::. - 320 kbit/s
 http://radio.kuums.lv:5555/stream/1/
-#EXTINF:0,radiof2 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radiof2
 http://radiof2.stream.laut.fm/radiof2
-#EXTINF:0,antenneww country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",antenneww
 http://antenneww.stream.laut.fm/antenneww
-#EXTINF:0,Chillout - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Chillout - 128 kbit/s
 http://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-128-9408491?sABC=6901sn6p%230%232734r319n1331sp86602p728p4o3qq8p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1761737324
-#EXTINF:0,oneworld country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",oneworld
 http://oneworld.stream.laut.fm/oneworld
-#EXTINF:0,viennalounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",viennalounge
 http://viennalounge.stream.laut.fm/viennalounge
-#EXTINF:0,Indiesoko country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Indiesoko
 http://indiesoko.stream.laut.fm/indiesoko?t302=2026-08-09_14-06-47&uuid=9971f102-3a2b-4462-bdca-74bf55512e3e
-#EXTINF:0,Radio Bob! chillout-unplugged - 0 - Germany - chillout - pop/rock - unplugged country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio Bob! chillout-unplugged - 0 - Germany - chillout - pop/rock - unplugged
 http://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-192-5567718?sABC=6n7889qs%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786284511
-#EXTINF:0,zonenetwork country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",zonenetwork
 http://zonenetwork.stream.laut.fm/zonenetwork
-#EXTINF:0,RPR1. Chillout - 0 - Germany - chillout - lounge - relax - soft pop country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RPR1. Chillout - 0 - Germany - chillout - lounge - relax - soft pop
 https://audiotainment-sw.streamabc.net/atsw-chillout-mp3-128-3286581?sABC=6n78899p%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1786284444
-#EXTINF:0,Radio-olbernhau country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio-olbernhau
 http://radio-olbernhau.stream.laut.fm/radio-olbernhau?t302=2026-08-09_14-08-27&uuid=940180dd-3e4c-4b4b-b8dc-46f5e056adac
-#EXTINF:0,Midnight Sunset country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",Midnight Sunset
 http://26343.live.streamtheworld.com/SAM06AAC247
-#EXTINF:0,djgiorgio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",djgiorgio
 http://djgiorgio.stream.laut.fm/djgiorgio
-#EXTINF:0,loungeradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",loungeradio
 http://loungeradio.stream.laut.fm/loungeradio
-#EXTINF:0,i love radio -  chill country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://ilm.stream12.radiohost.de/favicon.ico" country="Germany" tags="chillout",i love radio -  chill
 http://ilm.stream12.radiohost.de/ilm_ilovemusicandchill_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzg2Mjg0NzI4JmQ9OTk5YmI5MTJmNGEwYTllZmMzZGE
-#EXTINF:0,Echoes of Bluemars - Voices From Within
+#EXTINF:-1 tags="ambient-lo-fi-chill",Echoes of Bluemars - Voices From Within
 http://streams.echoesofbluemars.org:8000/voicesfromwithin
-#EXTINF:0,beatzarea chill country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",beatzarea chill
 http://beatzarea-chill.stream.laut.fm/beatzarea-chill
-#EXTINF:0,kekfm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",kekfm
 http://kekfm.stream.laut.fm/kekfm?t302=2026-08-09_14-06-58&uuid=c8b353b5-6386-4ccb-8061-1159adc5435f
-#EXTINF:0,Epic Lounge - Jazzhop Lounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Epic Lounge - Jazzhop Lounge
 https://0nlineradio.stream13.radiohost.de/lounge-jazzhop-lounge?upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0Nzc2JmQ9ZGFjODhiNTc0ZTBiYmE0OTE0MGI
-#EXTINF:0,CALM RADIO - Balance
+#EXTINF:-1 tags="chillout",CALM RADIO - Balance
 https://streams.calmradio.com:10728/stream
-#EXTINF:0,Pxnguxn country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Pxnguxn
 https://pxnguxn.stream.laut.fm/pxnguxn?ref=radiode&t302=2026-08-09_14-07-15&uuid=f4638828-c3d1-4f96-aa40-e702dde4098b
-#EXTINF:0,Radio 95.5 Charivari – Charivari Relax country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio 95.5 Charivari – Charivari Relax
 http://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4459bcy&upd-meta&upd-scheme=http&_art=dD0xNzg2Mjg0NzczJmQ9NDk1Y2ZjYTc5YTMyNGI2OThkMDE
-#EXTINF:0,Best Time FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Best Time FM
 http://best-time-fm.stream.laut.fm/best-time-fm?t302=2026-08-09_14-06-59&uuid=4555c2dd-4c01-4bac-9bb4-b19d22fb4684
-#EXTINF:0,bloxmusic country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",bloxmusic
 https://bloxmusic.stream.laut.fm/bloxmusic?ref=radiode&t302=2026-08-09_14-06-47&uuid=0786b2b9-7e01-4092-9d1d-7deda02957dc
-#EXTINF:0,shalimar country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",shalimar
 https://shalimar.stream.laut.fm/shalimar?ref=radiode&t302=2026-08-09_14-07-57&uuid=75953e4d-054e-4755-9963-4c0eaaac8e5f
-#EXTINF:0,pandalounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",pandalounge
 http://pandalounge.stream.laut.fm/pandalounge
-#EXTINF:0,Epic Lounge - SLEEP && MEDITATION country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Epic Lounge - SLEEP && MEDITATION
 https://0nlineradio.stream13.radiohost.de/lounge-sleep-meditation?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODA1JmQ9YzZhZTJjN2MzNzI2NGZlZTk2ZTQ
-#EXTINF:0,Lunarhorse country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Lunarhorse
 https://lunarhorse.stream.laut.fm/lunarhorse?t302=2026-08-09_14-08-10&uuid=f438c7a3-04b1-462d-8577-41b90142fd2e
-#EXTINF:0,hasifromhell Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",hasifromhell Listen live
 https://hasifromhell.stream.laut.fm/hasifromhell?ref=radiode&t302=2026-08-09_14-07-19&uuid=23fde0b7-cc3b-4183-a1fb-73f85e7bbd90
-#EXTINF:0,Viperfm radio
+#EXTINF:-1 tvg-logo="https://viperfm-gecko.radioca.st/favicon.ico" tags="chillout",Viperfm radio
 https://viperfm-gecko.radioca.st/viperfmlive
-#EXTINF:0,n2asoul Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",n2asoul Listen live
 https://n2asoul.stream.laut.fm/n2asoul?ref=radiode&t302=2026-08-09_14-09-03&uuid=cd9340fe-3f92-46f3-b824-c8773d4cce3f
-#EXTINF:0,radium Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radium Listen live
 https://radium.stream.laut.fm/radium
-#EXTINF:0,Jazzradio Schwarzenstein country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Jazzradio Schwarzenstein
 https://fluxfm.streamabc.net/flx-jazzradio-mp3-128-4986317?sABC=6n78898o%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1786284427
-#EXTINF:0,Hirschmilch Chillout - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Hirschmilch Chillout - 128 kbit/s
 http://hirschmilch.de:7000/stream/4/
-#EXTINF:0,Sensual Lounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Sensual Lounge
 http://chilloutzone.stream.laut.fm/chilloutzone?t302=2023-04-25_19-48-41&uuid=6669b9f4-3de9-47ee-b005-ef1e370a8c65
-#EXTINF:0,Radio Horyzont - Leniwe non stop !
+#EXTINF:-1 tags="chillout",Radio Horyzont - Leniwe non stop !
 http://145.239.26.146:7328/
-#EXTINF:0,baden.fm Chillout country="Romania" countrycode="RO" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://frontend.streams.baden.fm/favicon.ico" country="Romania" codec="MP3" stream_type="generic" tags="chillout" homepage="https://www.chillfm.ro",baden.fm Chillout
 http://frontend.streams.baden.fm/badenfm-chillout/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Sky Radio Lounge Listen live country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="chillout",Sky Radio Lounge Listen live
 https://22603.live.streamtheworld.com/SRGSTR07.mp3
-#EXTINF:0,RPR1. Chilloutzone country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RPR1. Chilloutzone
 http://audiotainment-sw.streamabc.net/atsw-chillout-mp3-128-3286581?sABC=6n7889q2%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23gjy30&aw_0_1st.playerid=twl30&amsparams=playerid:twl30;skey:1786284498
-#EXTINF:0,houze arrest country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",houze arrest
 http://houze-arrest.stream.laut.fm/houze-arrest
-#EXTINF:0,djlion country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",djlion
 http://djlion.stream.laut.fm/djlion
-#EXTINF:0,Deepinradio radio
+#EXTINF:-1 tags="chillout",Deepinradio radio
 http://s3.viastreaming.net:8525/stream
-#EXTINF:0,FluxFM Chillout country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",FluxFM Chillout
 https://fluxfm.streamabc.net/flx-chillout-mp3-320-6160841
-#EXTINF:0,foxco radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",foxco radio
 http://foxco-radio.stream.laut.fm/foxco-radio
-#EXTINF:0,chilled beats country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",chilled beats
 http://chilled-beats.stream.laut.fm/chilled-beats
-#EXTINF:0,Amsterdam Waterfront Radio country="Netherlands" countrycode="NL"
+#EXTINF:-1 tvg-country="NL" country="Netherlands" tags="chillout",Amsterdam Waterfront Radio
 http://onair15.xdevel.com:7060/1
-#EXTINF:0,activeradiode country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",activeradiode
 http://activeradiode.stream.laut.fm/activeradiode
-#EXTINF:0,RADIO BOB - Chillout Unplugged Songs_neu country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RADIO BOB - Chillout Unplugged Songs_neu
 https://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-192-5567718?sABC=6n7889n7%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23ubzrcntr&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1786284455
-#EXTINF:0,DJrhamburg country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",DJrhamburg
 https://djrhamburg.stream.laut.fm/djrhamburg?ref=radiode&t302=2026-08-09_14-07-38&uuid=b851ba99-0da8-48db-a232-bb23564cc000
-#EXTINF:0,Eifellounge Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Eifellounge Listen live
 https://eifellounge.stream.laut.fm/eifellounge?t302=2026-08-09_14-08-39&uuid=2198d64e-2727-4c56-8c61-f2174642bd56
-#EXTINF:0,linefm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",linefm
 http://linefm.stream.laut.fm/linefm
-#EXTINF:0,Radio PSR Private Chillout country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio PSR Private Chillout
 https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6n7889r2%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1786284514
-#EXTINF:0,Lordreider 41 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Lordreider 41
 https://lordreider41.stream.laut.fm/lordreider41?ref=radiode&t302=2026-08-09_14-08-31&uuid=26c7e2d3-31c5-4c33-aaf3-8047de4b58aa
-#EXTINF:0,Passion Ibiza Radio country="France" countrycode="FR"
+#EXTINF:-1 tvg-country="FR" country="France" tags="chillout",Passion Ibiza Radio
 https://listen.radioking.com/radio/431798/stream/485591
-#EXTINF:0,rheinmaingaming country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",rheinmaingaming
 http://rheinmaingaming.stream.laut.fm/rheinmaingaming
-#EXTINF:0,Chillarea country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Chillarea
 https://chillarea.stream.laut.fm/chillarea?ref=radiode&t302=2026-08-09_14-08-54&uuid=416ea8d7-22ad-42ae-a103-c04fb5d23229
-#EXTINF:0,Mountain Chill
+#EXTINF:-1 tags="ambient-lo-fi-chill",Mountain Chill
 https://mountain-chill.radiocult.fm/stream
-#EXTINF:0,Yoga Sounds country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Yoga Sounds
 https://fluxfm.streamabc.net/flx-yogasounds-aacplus-64-6792162
-#EXTINF:0,Varox FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Varox FM
 https://varoxfm.stream.laut.fm/varoxfm?ref=radiode&t302=2026-08-09_14-08-13&uuid=03b134a5-3c21-4b7d-8c6a-c14c2b3e4739
-#EXTINF:0,ECK FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",ECK FM
 https://eck-fm.stream.laut.fm/eck-fm
-#EXTINF:0,RauteMusik – Study country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RauteMusik – Study
 http://rautemusik.stream37.radiohost.de/study?upd-meta&upd-scheme=http&_art=dD0xNzg2Mjg0NzM5JmQ9NWYxNTI1YWMwNmNiMjljMTc4ODU
-#EXTINF:0,ghoster country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",ghoster
 http://ghoster.stream.laut.fm/ghoster
-#EXTINF:0,friede freude musik country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",friede freude musik
 http://friede-freude-musik.stream.laut.fm/friede-freude-musik
-#EXTINF:0,dj-swing-ak-hits country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",dj-swing-ak-hits
 https://dj-swing-ak-hits.stream.laut.fm/dj-swing-ak-hits?t302=2026-08-09_14-07-56&uuid=c725002a-ea2f-4464-bcc9-42ee99abadb4
-#EXTINF:0,remixstation country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",remixstation
 http://remixstation.stream.laut.fm/remixstation
-#EXTINF:0,pilots-radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",pilots-radio
 http://pilots-radio.stream.laut.fm/pilots-radio?t302=2026-08-09_14-08-12&uuid=011da9de-bcbf-43fe-ad8b-00e06ce2019d
-#EXTINF:0,Lounge 96
+#EXTINF:-1 tags="chillout",Lounge 96
 https://edge1.radyotvonline.net/shoutcast/play/loungefm
-#EXTINF:0,Life Radio Chill Out country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Life Radio Chill Out
 https://liferadio.streamabc.net/lfr-chillout-mp3-192-3102923?sABC=6n7889o7%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23enqvbng&aw_0_1st.playerid=radioat&amsparams=playerid:radioat;skey:1786284471
-#EXTINF:0,lupus country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",lupus
 https://lupus.stream.laut.fm/lupus?ref=radiode&t302=2026-08-09_14-07-52&uuid=9331936d-2d97-4cc6-9b97-9eb0b5880c69
-#EXTINF:0,KAIROS country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",KAIROS
 https://kairos.stream.laut.fm/kairos?ref=radiode&t302=2026-08-09_14-09-14&uuid=3afee622-81c0-402e-b0d6-f732ded41ab4
-#EXTINF:0,apostrophe country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",apostrophe
 https://apostrophe.stream.laut.fm/apostrophe?ref=radiode&t302=2026-08-09_14-07-36&uuid=e7708ff6-c537-4aea-bff1-084fcc045687
-#EXTINF:0,colditzeins country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",colditzeins
 http://colditzeins.stream.laut.fm/colditzeins
-#EXTINF:0,Radio Phoenix Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio Phoenix Listen live
 https://radio-phoenix.stream.laut.fm/radio-phoenix
-#EXTINF:0,jazzloft country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",jazzloft
 https://jazzloft.stream.laut.fm/jazzloft?ref=radiode&t302=2026-08-09_14-08-32&uuid=3f55b0fc-1edc-4503-90fa-6e6f9989bf68
-#EXTINF:0,radio SAW Relax country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radio SAW Relax
 https://vmg.streamabc.net/117-relax-mp3-192-9429628?listenerid=9cb916f9922d93303911b91deb483a8e&ref=radiode
-#EXTINF:0,tropenradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",tropenradio
 http://tropenradio.stream.laut.fm/tropenradio
-#EXTINF:0,Ibchood Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Ibchood Radio
 https://lbchoodradio.stream.laut.fm/lbchoodradio?t302=2026-08-09_14-08-16&uuid=a5a685ac-cbd4-4d0d-8fdd-4ec43e7bbe81
-#EXTINF:0,RADIO BOB! - BOBs Chillout Unplugged Songs - 192 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RADIO BOB! - BOBs Chillout Unplugged Songs - 192 kbit/s
 http://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-192-5567718?sABC=6901sn6p%230%232734r319n1331sp86602p728p4o3qq8p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1761737324
-#EXTINF:0,bastelkorbfm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",bastelkorbfm
 https://bastelkorbfm.stream.laut.fm/bastelkorbfm?ref=radiode&t302=2026-08-09_14-08-28&uuid=f0025249-056a-48bc-bd7a-e77fd4a478d6
-#EXTINF:0,radiospacede country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",radiospacede
 http://radiospacede.stream.laut.fm/radiospacede
-#EXTINF:0,goa-channel-one country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",goa-channel-one
 http://goa-channel-one.stream.laut.fm/goa-channel-one?t302=2026-08-09_14-08-53&uuid=c9d491eb-d7d1-4887-bcc6-54b33c1518f4
-#EXTINF:0,we are music country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",we are music
 http://we-are-music.stream.laut.fm/we-are-music
-#EXTINF:0,djfelixradiozone country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",djfelixradiozone
 https://djfelixradiozone.stream.laut.fm/djfelixradiozone?ref=radiode&t302=2026-08-09_14-07-18&uuid=53f6015c-3a0a-487f-8928-f333b72e9329
-#EXTINF:0,Best Time fm radio
+#EXTINF:-1 tags="chillout",Best Time fm radio
 http://cristim84.radi0.im:8000/stream.nsv
-#EXTINF:0,Radio Kamchatka Live Chillout - 128 kbit/s country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="chillout",Radio Kamchatka Live Chillout - 128 kbit/s
 http://radio.kamchatkalive.ru:8100/chillout
-#EXTINF:0,het Bosch Waterfront Radio
+#EXTINF:-1 tags="chillout",het Bosch Waterfront Radio
 http://onair15.xdevel.com:7060/stream/1/
-#EXTINF:0,Chilltrax radio
+#EXTINF:-1 tvg-logo="https://panel.retrolandigital.com/favicon.ico" tags="chillout",Chilltrax radio
 https://panel.retrolandigital.com/listen/instrumental_hits_radio/listen
-#EXTINF:0,SPLASH Lounge country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://edge60.radio.antennevorarlberg.at/favicon.ico" country="Austria" tags="chillout",SPLASH Lounge
 https://edge60.radio.antennevorarlberg.at/av-coffee?aggregator=radio.at
-#EXTINF:0,[RMF CHILLOUT] - 128 kbit/s country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="chillout",[RMF CHILLOUT] - 128 kbit/s
 http://rs9-krk2-cyfronet.rmfstream.pl/rmf_chillout
-#EXTINF:0,apresski lounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",apresski lounge
 http://apresski-lounge.stream.laut.fm/apresski-lounge
-#EXTINF:0,chillout country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",chillout
 https://chillout.stream.laut.fm/chillout?ref=radiode&t302=2026-08-09_14-08-38&uuid=b52160bb-6216-4e0a-b76f-919049efe4ff
-#EXTINF:0,Life Radio Chill Out Hits - 0 - Austria - ambient and relaxation music - chill out - chillout country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Life Radio Chill Out Hits - 0 - Austria - ambient and relaxation music - chill out - chillout
 https://liferadio.streamabc.net/lfr-chillout-mp3-192-3102923?sABC=6n7889o3%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23fgernz.yvsrenqvb.ng&aw_0_1st.playerid=stream.liferadio.at&amsparams=playerid:stream.liferadio.at;skey:1786284467
-#EXTINF:0,RPR1.Yoga country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",RPR1.Yoga
 https://audiotainment-sw.streamabc.net/atsw-yogasounds-mp3-128-4096431?sABC=6n7889s8%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23gjy06&aw_0_1st.playerid=twl06&amsparams=playerid:twl06;skey:1786284536
-#EXTINF:0,1.FM - Chillout Lounge Radio - 128 kbit/s
+#EXTINF:-1 tags="chillout",1.FM - Chillout Lounge Radio - 128 kbit/s
 http://strm112.1.fm:80/chilloutlounge_128
-#EXTINF:0,RMF ON – RMF Relaks
+#EXTINF:-1 tags="chillout",RMF ON – RMF Relaks
 http://195.150.20.242:8000/rmf_relaks
-#EXTINF:0,RadioNos Relaxing Channel country="Brazil" countrycode="BR"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://nos.radio.br/favicon.ico" country="Brazil" tags="chillout",RadioNos Relaxing Channel
 https://nos.radio.br/stream/10/
-#EXTINF:0,Radio 91.2 - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream16.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio 91.2 - Dein Lounge Radio
 https://rnrw.stream16.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=014d&kombi=Dortmund&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0NzQ2JmQ9YmM3ZmNlOGE3YjE4Y2JmMTVkYzc
-#EXTINF:0,101.ru - Chillstep country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="chillout",101.ru - Chillstep
 https://pub0101.101.ru/stream/pro/aac/64/260?
-#EXTINF:0,Lounge by rautemusik country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream43.radiohost.de/favicon.ico" country="Germany" tags="chillout",Lounge by rautemusik
 https://rautemusik.stream43.radiohost.de/lounge?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODE3JmQ9N2UzOWNkYjdhNTI4ZWE5NTI0YzI
-#EXTINF:0,Radio Sunshine-Relax country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Radio Sunshine-Relax
 https://sunsl.streamabc.net/sunsl-relax-mp3-192-4997432
-#EXTINF:0,Radio WMW - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream48.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio WMW - Dein Lounge Radio
 https://rnrw.stream48.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=0146&kombi=MMS&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0NzE2JmQ9MzNlZDZjNjAyYjA3MDExNmQzYjA
-#EXTINF:0,LoungeFM UKW OÖ codec="MP3"
+#EXTINF:-1 codec="MP3" tags="chillout",LoungeFM UKW OÖ
 https://s35.derstream.net//lounge-ooe.mp3
-#EXTINF:0,djsteam country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",djsteam
 http://djsteam.stream.laut.fm/djsteam
-#EXTINF:0,Chilltrax - The World's Chillout Channel
+#EXTINF:-1 tags="chillout",Chilltrax - The World's Chillout Channel
 http://streamssl.chilltrax.com:80/live
-#EXTINF:0,Hotmixradio Classical
+#EXTINF:-1 tags="chillout",Hotmixradio Classical
 https://streaming.hotmixradio.com/hotmix-classical-en-pre?
-#EXTINF:0,MCR - Music Club Radio country="Italy" countrycode="IT"
+#EXTINF:-1 tvg-country="IT" tvg-logo="https://gs5028.streamingmedia.it/favicon.ico" country="Italy" tags="chillout",MCR - Music Club Radio
 https://gs5028.streamingmedia.it/stream
-#EXTINF:0,WITK 1550 AM country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://ice10.securenetsystems.net/favicon.ico" country="The United States Of America" tags="chillout",WITK 1550 AM
 https://ice10.securenetsystems.net/WITK
-#EXTINF:0,Radio Ennepe Ruhr - Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream43.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio Ennepe Ruhr - Lounge Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0e3&sid=0159&kombi=Westfunk&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzg2Mjg0NzYyJmQ9MWI1NGExYzE1Y2I4NTU1YzU1MzE
-#EXTINF:0,Radio Emscher Lippe - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream43.radiohost.de/favicon.ico" country="Germany" tags="chillout",Radio Emscher Lippe - Dein Lounge Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=0166&kombi=Westfunk&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0ODM4JmQ9ODUxNDEzMjI3ZGExMTJlNjZiOGY
-#EXTINF:0,ANTENNE MÜNSTER - Dein Lounge Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rnrw.stream43.radiohost.de/favicon.ico" country="Germany" tags="chillout",ANTENNE MÜNSTER - Dein Lounge Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinlounge_mp3-192?ar-distributor=f0a0&sid=01a1&kombi=MMS&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzg2Mjg0NzQxJmQ9ZjAxNWRkN2RlMmI2ODVhMzk1MDU
-#EXTINF:0,Epic Lounge - Christmas Lounge country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Epic Lounge - Christmas Lounge
 https://0nlineradio.stream13.radiohost.de/lounge-christmas-lounge?upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0ODA5JmQ9ZGJlMTcwYmMyYzJjZjUwMTczYTQ
-#EXTINF:0,Bravo! radio country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",Bravo! radio
 https://26343.live.streamtheworld.com/SAM06AAC057_SC
-#EXTINF:0,Radio 538 - Ibiza Radio country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="chillout",Radio 538 - Ibiza Radio
 https://29023.live.streamtheworld.com/TLPSTR19.mp3
-#EXTINF:0,Hit Radio FFH – Acoustic Hits country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" tags="chillout",Hit Radio FFH – Acoustic Hits
 http://mp3.ffh.de/ffhchannels/hqacoustichits.mp3
-#EXTINF:0,Pretty Dope Xperience
+#EXTINF:-1 tags="chillout",Pretty Dope Xperience
 https://streamer.radio.co/scfb5749d1/listen
-#EXTINF:0,Bellissima Relax country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",Bellissima Relax
 https://strw3.openstream.co/816?aw_0_1st.collectionid%3D3607%26stationId%3D3607%26publisherId%3D840%26k%3D1786284435
-#EXTINF:0,Antenne Niedersachsen Relax country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",Antenne Niedersachsen Relax
 https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4454nmq&upd-meta&upd-scheme=https&_art=dD0xNzg2Mjg0NzkyJmQ9MzcwYmRiMGUzMjdhNGRiMzM2MzQ
-#EXTINF:0,TOPzen country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" codec="MP3" tags="chillout",TOPzen
 https://27823.live.streamtheworld.com/TOPZEN.mp3
-#EXTINF:0,chillout-area country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",chillout-area
 https://chillout-area.stream.laut.fm/chillout-area?ref=radiode&t302=2026-08-09_14-06-59&uuid=5bb96d4c-f309-4856-8fa6-9b79ac3bd439
-#EXTINF:0,Ibiza BPM Radio
+#EXTINF:-1 tags="chillout",Ibiza BPM Radio
 https://streams.radio.co/s3ed04b8f7/listen
-#EXTINF:0,Cool Coffee country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",Cool Coffee
 https://strw3.openstream.co/707?aw_0_1st.collectionid%3D6781%26stationId%3D6781%26publisherId%3D731%26k%3D1786284414
-#EXTINF:0,FFH Digital Lounge - Chillout country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",FFH Digital Lounge - Chillout
 http://mp3.ffh.de/ffhchannels/hqlounge.aac
-#EXTINF:0,servfm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="chillout",servfm
 https://servfm.stream.laut.fm/servfm?ref=radiode&t302=2026-08-09_14-08-56&uuid=877e7120-bc1a-4d09-b842-7223ff095353
-#EXTINF:0,Ecstatic Zone Radio country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="chillout",Ecstatic Zone Radio
 https://pub0102.101.ru:8443/stream/personal/aacp/64/1698067
-#EXTINF:0,KKMS AM 980 The Mission country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",KKMS AM 980 The Mission
 https://18853.live.streamtheworld.com/KKMSAMAAC_SC
-#EXTINF:0,1.FM - Chillout Lounge
+#EXTINF:-1 tags="chillout",1.FM - Chillout Lounge
 https://strmreg.1.fm/chilloutlounge_mobile_mp3
-#EXTINF:0,Lounge Music Station country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="chillout",Lounge Music Station
 https://str3.openstream.co/2308?aw_0_1st.collectionid%3D6229%26stationId%3D6229%26publisherId%3D2332%26k%3D1786284519
-#EXTINF:0,RMF Chillout Listen live country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="chillout",RMF Chillout Listen live
 https://rs102-krk.rmfstream.pl/CHILLOUT
-#EXTINF:0,WJEV-LP Radio Vida 97.7 FM country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://ice41.securenetsystems.net/favicon.ico" country="The United States Of America" tags="chillout",WJEV-LP Radio Vida 97.7 FM
 https://ice41.securenetsystems.net/WJEV
-#EXTINF:0,deepradio.live
+#EXTINF:-1 tags="chillout",deepradio.live
 https://s2.radio.co/s098f4886e/listen

@@ -1,676 +1,676 @@
 #EXTM3U
 # PACK: 轻柔慢曲电台包
-#EXTINF:0,Classic Vinyl HD country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" country="United States" codec="MP3" bitrate="320" tags="1930,1940,1950,1960,beautiful music,big band,oldies,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,orchestral,ambient,strings,unwind,walm" homepage="https://walmradio.com/classic",Classic Vinyl HD
 https://icecast.walmradio.com:8443/classic
-#EXTINF:0,101 SMOOTH JAZZ country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://101smoothjazz.com/favicon.ico" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,jazz" homepage="http://101smoothjazz.com/",101 SMOOTH JAZZ
 http://jking.cdnstream1.com/b22139_128mp3
-#EXTINF:0,COOL Fahrenheit 93 FM country="Thailand" countrycode="TH" language="thai" codec="MP3"
+#EXTINF:-1 tvg-country="TH" tvg-language="thai" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/KvDHAwT62s.png" country="Thailand" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,easy listening,thai,thailand" homepage="https://www.coolism.net/",COOL Fahrenheit 93 FM
 https://coolism-web.cdn.byteark.com/;stream/1
-#EXTINF:0,Magic Fm country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="80" stream_type="aac_direct" tags="70s,80s,90s,easy listening,oldies,soft,soft music" homepage="https://www.magicfm.ro/",Magic Fm
 https://live.magicfm.ro/magicfm.aacp
-#EXTINF:0,106.7 LITE FM MEGA MANILA country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://yt3.googleusercontent.com/loBdloDCCozJ879JljLp9doG7MGAsxZNNTqmOtG3zVU9NkxiAIr6QeoB9dzEc-juvmg5gEr4nQ=s900-c-k-c0x00ffffff-no-rj" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://zeno.fm/radio/DWVA1031FM?fbclid=Iwb21leARCqn9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR6D6vgXCuMyvsLlI_WCCTkRRGjPaG4Kb7pLlaJ68OG4dDIIWTIMDCi0ApXuMA_aem_D8mD9-n-LBAjkvnpebkrFw",106.7 LITE FM MEGA MANILA
 https://stream.zeno.fm/kc3cct89sxquv
-#EXTINF:0,Jacaranda FM country="South Africa" countrycode="ZA" codec="MP3"
+#EXTINF:-1 tvg-country="ZA" country="South Africa" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="easy listening" homepage="https://www.jacaranda.com/",Jacaranda FM
 https://live.jacarandafm.com/jacarandahigh.mp3
-#EXTINF:0,Otvoreni Radio country="Croatia" countrycode="HR" language="croatian" codec="AAC"
+#EXTINF:-1 tvg-country="HR" tvg-language="croatian" country="Croatia" codec="AAC" bitrate="48" stream_type="generic" tags="croatian,easy listening,news,pop,rock,zagreb" homepage="https://www.otvoreni.hr/",Otvoreni Radio
 https://stream.otvoreni.hr/otvoreni
-#EXTINF:0,Smooth Radio country="United Kingdom" countrycode="GB" language="English" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="easy listening,soft music" homepage="http://www.smoothradio.com/",Smooth Radio
 http://media-the.musicradio.com/SmoothEastMids
-#EXTINF:0,Youtube country="American Samoa" countrycode="AS" codec="MP3"
+#EXTINF:-1 tvg-country="AS" tvg-logo="http://player.181fm.com/?station=181-xtraditional" country="American Samoa" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="easy listening" homepage="http://youtube.com/",Youtube
 http://listen.181fm.com/181-xtraditional_128k.mp3?listenerId=esAdblock074493&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1669379836
-#EXTINF:0,Radio Relax country="Ukraine" countrycode="UA" language="ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" country="Ukraine" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.radiorelax.ua/",Radio Relax
 https://online.radiorelax.ua/RadioRelax
-#EXTINF:0,Sky Radio 101 FM country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" tvg-logo="http://www.skyradio.nl/favicon.ico" country="Netherlands" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="soft pop" homepage="http://www.skyradio.nl/",Sky Radio 101 FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIO.mp3
-#EXTINF:0,RDS relax country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://rdsrelax.it/images/logo.png" country="Italy" codec="MP3" bitrate="256" stream_type="generic" tags="relax, italian, easy listening" homepage="https://rdsrelax.it/",RDS relax
 http://icstream.rds.radio/rdsrelax
-#EXTINF:0,LOVE RADIO Only Love Songs 70s80s90s - www.love.radio country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="192" stream_type="generic" tags="70s,80s,90s,easy listening,romantic" homepage="https://love.radio/",LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
 http://shoutcast3.streamingmedia.it:3162/
-#EXTINF:0,Pepper 96.6 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://www.pepper966.gr/wp-content/uploads/2018/06/logo-pepper.png" country="Greece" codec="MP3" stream_type="generic" tags="easy listening" homepage="https://www.pepper966.gr/",Pepper 96.6
 https://stream.radiojar.com/pepper
-#EXTINF:0,80s Drive country="United States" countrycode="US" language="american english,british english,english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english,british english,english" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/s39agjsfxs3v.png" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="#80s,1980,80s,80,80s live radio,80s radio,80s rock,80s soft rock,album tracks,oldies,eighties,adult contemporary,livestream,retro" homepage="https://mytuner-radio.com/radio/80s-drive-479732/",80s Drive
 https://samcloud.spacial.com/api/listen?sid=111415&m=sc&rid=293634&t=ssl?&80sradio128mp3stereo44
-#EXTINF:0,NATURE RADIO SLEEP country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,bird,city,easy listening,forest,italy,meditation,natura,natural,nature,new age,ocean,rain,relax,rome,sleep,soft,suoni" homepage="https://natureradiosleep.weebly.com/",NATURE RADIO SLEEP
 https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
-#EXTINF:0,The Breeze - Wide Bay - 102.5 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/Q38BvWDt/Breeze-Wide-Bay-102-5-300x78-1.png" country="Australia" codec="AAC" bitrate="64" stream_type="generic" tags="adult contemporary,easy listening" homepage="https://thebreeze.com.au/widebay/",The Breeze - Wide Bay - 102.5 FM (AAC)
 https://s8.yesstreaming.net:17099/BrzWB
-#EXTINF:0,The Breez， The World's Easy Listening Leader country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.thebreez.com",The Breez, The World's Easy Listening Leader
 http://radio.streemlion.com:3220/stream
-#EXTINF:0,JIB On The WEB country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="beautiful music,easy listening" homepage="http://jibontheweb.com/",JIB On The WEB
 https://ais-sa2.cdnstream1.com/2379_128.mp3
-#EXTINF:0,Radio Capital Soft country="Italy" countrycode="IT" language="italian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-soft-320x320.jpg" country="Italy" codec="AAC" bitrate="128" hls="1" stream_type="hls" tags="love,romantic,soft,soft music,soft pop" homepage="https://www.capital.it/",Radio Capital Soft
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalsoft/playlist.m3u8
-#EXTINF:0,LM Radio country="Mozambique" countrycode="MZ" language="english,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="MZ" tvg-language="english,portuguese" country="Mozambique" codec="MP3" stream_type="generic" tags="easy listening" homepage="https://lmradio.co.mz/",LM Radio
 https://ukwesta.streaming.broadcast.radio/lmradio
-#EXTINF:0,A MISSISSIPPI BLUES country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-26/7358e7e8c2649a65c1a9d821887e32e3.ico.png" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="blues,bluesrock,canada,country,delta blues,guitar,guitarist,jazz,mississippi,rock,rock and blues,soft blues" homepage="https://radiosuitenetwork.torontocast.stream/amississippiblues/",A MISSISSIPPI BLUES
 https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
-#EXTINF:0,Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/pPjxdHL/87942553-2883129141777223-4694288285457973248-n.jpg" country="Australia" codec="AAC+" bitrate="320" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm953",Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac
-#EXTINF:0,Fun Radio For Kids - Bedtime Stories country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://forkids.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="books,kids,radio reading service,reading,readings,soft,spoken word,stories,storytelling,talk" homepage="https://forkids.radio/",Fun Radio For Kids - Bedtime Stories
 https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio
-#EXTINF:0,SMOOTH JAZZ 24/7 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,jazz" homepage="http://www.smoothjazz247.com/",SMOOTH JAZZ 24/7
 http://jking.cdnstream1.com/b75154_128mp3
-#EXTINF:0,Biloela 4BRZ 89.7MHz FM The Breeze Central Queensland country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://thebreeze.com.au/wp-content/uploads/2022/06/breeze-favicon-500x500-1-100x100.png" country="Australia" codec="AAC" bitrate="64" tags="ballads,country,news,old skool,soft rock,weather" homepage="https://thebreeze.com.au/",Biloela 4BRZ 89.7MHz FM The Breeze Central Queensland
 https://s8.yesstreaming.net:17065/BrzCNQ
-#EXTINF:0,RADIO DIMENSIONE RELAX country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://favicon-generator.org/favicon-generator/htdocs/favicons/2025-01-13/a46c8e118c24923aa862f46d62f93152.ico.png" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambient lounge,ambiental,chillout,lounge,deep ambient,italian music,jazz,relax,soft music" homepage="https://rdastation.it/",RADIO DIMENSIONE RELAX
 https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3
-#EXTINF:0,RADIO RELAX Italia country="Italy" countrycode="IT" codec="AAC+"
+#EXTINF:-1 tvg-country="IT" country="Italy" codec="AAC+" bitrate="195" stream_type="generic" tags="80s,90s,classic italian pop,easy listening,italian music,pop,romantic,relax,relax music,ambient" homepage="https://radiorel.ax/",RADIO RELAX Italia
 https://radiorelax.streamingmedia.it/play
-#EXTINF:0,The Breeze - Miles - 101.3 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/Xx3PNpr5/Breeze-Miles-101-3-300x78-1.png" country="Australia" codec="AAC" bitrate="64" stream_type="generic" tags="adult contemporary,easy listening" homepage="https://thebreeze.com.au/miles/",The Breeze - Miles - 101.3 FM (AAC)
 https://s8.yesstreaming.net:17065/BrzDD
-#EXTINF:0,0R - PIANO JAZZ LOUNGE || Jazz， Piano， Lounge， Smooth， Chill， Relax， Soft， Acoustic， Instrumental， Evening， Romantic， Background， Coffee， Mellow， Elegant country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png" country="Germany" codec="MP3" bitrate="192" stream_type="generic" tags="acoustic,ambient,ambient lounge,classical piano,coffee,easy listening,jazz,jazz lounge,lounge,piano,restaurant,retro" homepage="https://plus.rm.fm/",0R - PIANO JAZZ LOUNGE || Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant
 https://0nlineradio.radioho.st/lounge-piano-jazz-bar?ref=radio-browser26
-#EXTINF:0,Classic Hits 109 - Soft Rock country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/83758.v15.png" country="United States" codec="MP3" bitrate="128" tags="2000s,10s,70s,80s,90s,easy listening,hits,pop,rock" homepage="https://www.classichits109.com/",Classic Hits 109 - Soft Rock
 https://broadcast.classichits109.com/softrock
-#EXTINF:0,Smooth Relax country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,ambient" homepage="https://www.smoothradio.com/relax/",Smooth Relax
 https://icecast.thisisdax.com/SmoothRelaxMP3
-#EXTINF:0,101 SMOOTH JAZZ MELLOW MIX country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,mellow,jazz" homepage="http://www.101smoothjazz.com/mellow.html",101 SMOOTH JAZZ MELLOW MIX
 http://streaming.live365.com/b48071_128mp3
-#EXTINF:0,Radio Soft country="Denmark" countrycode="DK" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://listenapi.s3.amazonaws.com/img/ConfigWebListenBarLogoImageUrl/212.jpg?ver=1490197142" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="soft pop" homepage="http://www.radioplay.dk/radiosoft",Radio Soft
 http://tx-bauerdk.sharp-stream.com/http_live.php?i=radiosoft_dk_mp3
-#EXTINF:0,EXTASIS DIGITAL 105.9 (GDL) - 105.9 FM - XHQJ-FM - Radiorama de Occidente - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90987/images/logod.png" country="Mexico" codec="MP3" bitrate="48" stream_type="generic" tags="105.9 fm,70s,1980's,80s,90s,70 80 hits,70s soft rock,80s rock,90s y mas,alternative classics,classics,entertainment,spanish,hits 70's,music,new classics,new classics 80 s,oldies,pop en ingles,radiorama de occidente,rock classics,extasis digital" homepage="https://extasisdigital1059.com/",EXTASIS DIGITAL 105.9 (GDL) - 105.9 FM - XHQJ-FM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream.zeno.fm/ct70b7m1qa0uv
-#EXTINF:0,- 1 A - Relax von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.1aradio.com/logos/1a-relax_600x600.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,chillout,easy listening,electronic" homepage="http://www.1aradio.com/",- 1 A - Relax von 1A Radio
 https://1a-relax.radionetz.de/1a-relax.mp3
-#EXTINF:0,Studio Brussel - Vuurland country="Belgium" countrycode="BE" language="dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/stubru-vuurland/v3/color.svg" country="Belgium" codec="AAC" stream_type="aac_direct" tags="easy listening,melancholic,ambient,pop,rock,vrt" homepage="https://www.stubru.be/",Studio Brussel - Vuurland
 http://icecast.vrtcdn.be/stubru_tgs.aac
-#EXTINF:0,- 0 N - Relax on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-relax_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="80s,90s,easy listening,hits,oldies,pop,rock" homepage="http://www.0nradio.com/",- 0 N - Relax on Radio
 https://0n-relax.radionetz.de/0n-relax.mp3
-#EXTINF:0,SENSUAL LOUNGE RADIO country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-02-16/253ad4a8eaed27bf80efa9d428914089.ico.png" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="ambient,ambient lounge,canada,chillout,lounge,deep ambient,easy listening,erotic,jazz,jazz lounge,lounge radio,sensual,sensuale,smooth lounge,soft music,toronto,vocal lounge" homepage="https://radiosuitenetwork.torontocast.stream/sensual-lounge",SENSUAL LOUNGE RADIO
 https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
-#EXTINF:0,Soft Radio country="France" countrycode="FR" language="english,french" codec="AAC+"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://static.wixstatic.com/media/8f2aad_aa6143964e8d4a1f80be28d048517260~mv2.png" country="France" codec="AAC+" bitrate="192" stream_type="generic" tags="calm,classical,jazz,ambient,soft,soundtracks" homepage="https://www.softradio.net/",Soft Radio
 https://stream10.xdevel.com/audio14s976748-2279/stream/icecast.audio
-#EXTINF:0,MFM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://radios.justweb.pt/8074/stream",MFM
 https://radios.justweb.pt/8074/stream
-#EXTINF:0,0R - HOTEL LOUNGE || Chill， Jazz， Smooth， Relax， Soft Music， Acoustic， Background， Dinner， Romantic， Evening， Calm， Cafe， Instrumental， Soft Pop country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" country="Germany" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,ambiental,background,calm,chamber,chillout,lounge,easy listening,easy music,instrumental,lounge radio,romantic,smooth lounge,soft pop" homepage="https://plus.rm.fm/",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
 https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
-#EXTINF:0,Galaxy 92 FM country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="http://resources.live24.gr/resources/images/stations/e0031951-d236-4811-8bf5-d09f0235e9b0.jpg" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,pop,rock" homepage="https://www.galaxy92.gr/",Galaxy 92 FM
 http://galaxy.live24.gr/galaxy9292
-#EXTINF:0,EXTASIS DIGITAL 105.9 (Poza Rica) - 105.9 FM - XHCOV-FM - Radiorama Poza Rica - Poza Rica， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.allradio.net/500/u_GWJW6v-irKpnA78DXEv.webp" country="Mexico" codec="MP3" bitrate="128" tags="105.9 fm,70s,1980's,80s,90s,70 80 hits,70s soft rock,80s rock,90s y mas,alternative classics,classics,entertainment,spanish,hits 70's,music,new classics,new classics 80 s,oldies,pop en ingles,poza rica,radiorama poza rica,rock classics,extasis digital" homepage="https://www.extasisdigital.mx/",EXTASIS DIGITAL 105.9 (Poza Rica) - 105.9 FM - XHCOV-FM - Radiorama Poza Rica - Poza Rica, Veracruz
 https://stream-280.surfernetwork.com/u3pd78exzuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1M3BkNzhleHp1aHZ2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImJDcVQwenNhUWg2ZURsdV9HdXBCV0EiLCJpYXQiOjE3OTA4Njc1MTIsImV4cCI6MTc5MDg2NzU3Mn0.BgNCrmcif-5IEWUUGmRF329JWn-VeK3wGw-U7Hrx5zg
-#EXTINF:0,Downtempo.Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://scontent.fmad16-1.fna.fbcdn.net/v/t39.30808-6/720293003_1465983065546849_639163258992427538_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s2000x2000&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cMlWdRfL9u0Q7kNvwH0kEgj&_nc_oc=Ado13PWZsEwQ9T8siNMIjv7o8PmJWT6dV5jIWLQg4PhUmeA8_TsLHzyfABIKVHx3uqU&_nc_zt=23&_nc_ht=scontent.fmad16-1.fna&_nc_gid=GAUhhOSSR0z7fcGelLX1Dg&_nc_ss=7b2a8&oh=00_Af9Rde6dZ5_vuwVWGKdeVKIDRWFTzLTdUzvL-4MFFMXmcw&oe=6A2DA53E" country="United States" codec="MP3" bitrate="128" tags="chillout,downtempo,easy listening" homepage="https://downtempo.radio/",Downtempo.Radio
 https://listen.downtempo.radio/
-#EXTINF:0,SomaFM Left Coast 70s (320k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/seventies400.jpg" country="United States" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening,mellow album rock,rock,yacht rock" homepage="https://somafm.com/seventies/",SomaFM Left Coast 70s (320k MP3)
 https://ice5.somafm.com/seventies-320-mp3
-#EXTINF:0,Radio M Utrecht country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" tvg-logo="https://s.regiogroei.cloud/img/favicons/utrecht/apple-touch-icon.png?v=1698097333309" country="Netherlands" codec="MP3" bitrate="192" stream_type="generic" tags="news,easy listening" homepage="https://www.rtvutrecht.nl/",Radio M Utrecht
 https://d18rwjdhpr8dcw.cloudfront.net/icecast/rtvutrecht/radiomutrecht-bb-mp3
-#EXTINF:0,SMOOTH JAZZ DELUXE country="Canada" countrycode="CA" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-29/b4058cf6abde795b40675623669b665f.ico.png" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="acid jazz,canada,fusion jazz,guirar,instrumental,jazz,lounge,sax,sensual,soft,soft jazz,trumpeth" homepage="https://radiosuitenetwork.torontocast.stream/smooth-jazz-deluxe/",SMOOTH JAZZ DELUXE
 https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
-#EXTINF:0,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/ZBZD4yz/89102254-2856298334439483-8500983319628873728-n.jpg" country="Australia" codec="AAC+" bitrate="320" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm915",Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac
-#EXTINF:0,Hunter FM - Master country="Brazil" countrycode="BR" language="Portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://hunter.fm/" country="Brazil" codec="AAC" stream_type="generic" tags="adulta,classic hits 80's 90's,easy listening" homepage="https://hunter.fm/",Hunter FM - Master
 https://live.hunter.fm/master_normal
-#EXTINF:0,0R - DINNER LOUNGE || Lounge， Chill， Jazz， Soft Music， Acoustic， Easy Listening， Background， Romantic， Dinner， Smooth， Instrumental， Evening， Relax， Calm， Cafe country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/JjYRX77z/Dinner-Lounge.png" country="Germany" codec="MP3" bitrate="192" tags="ambient,lounge,easy listening,instrumental,romantic,jazz,smooth lounge" homepage="https://plus.rm.fm/",0R - DINNER LOUNGE || Lounge, Chill, Jazz, Soft Music, Acoustic, Easy Listening, Background, Romantic, Dinner, Smooth, Instrumental, Evening, Relax, Calm, Cafe
 https://0nlineradio.radioho.st/lounge-dinner-lounge?ref=radio-browser26
-#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://listenonlineradio.com/wp-content/uploads/All4Masti.jpg" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" tags="beats,jazz,rock,easy listening" homepage="https://all4masti.com/",All4Masti
 http://stream.zeno.fm/bahhkuge5zhvv
-#EXTINF:0,Nostalgie Extra (What a Feeling) country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://nl.nostalgie.be/icons/icon-144x144.png?v=afcbc45fada5babe32741403f76fa06c" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="192kbps,easy listening,pop" homepage="https://nl.nostalgie.be/radio-player/nostalgie-classics-top-2021",Nostalgie Extra (What a Feeling)
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3
-#EXTINF:0,Dimensione Suono Soft country="Italy" countrycode="IT" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-logo="https://www.radio.de/images/broadcasts/25/0f/117624/1/c300.png" country="Italy" codec="AAC" bitrate="65" hls="1" stream_type="hls" tags="adult contemporary,soft pop" homepage="https://www.dimensionesuonosoft.it/",Dimensione Suono Soft
 https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8
-#EXTINF:0,- 0 N - Lounge on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,chillout,easy listening,lounge" homepage="http://www.0nradio.com/",- 0 N - Lounge on Radio
 https://0n-lounge.radionetz.de/0n-lounge.mp3
-#EXTINF:0,Smooth Radio (Suffolk) country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="adult contemporary,chillout,oldies,easy listening" homepage="https://www.smoothradio.com/suffolk/",Smooth Radio (Suffolk)
 https://media-ssl.musicradio.com/SmoothSuffolk
-#EXTINF:0,Smooth Jazz CD 101.9 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="easy listening,new york city,jazz" homepage="https://smoothjazzcd1019.com/",Smooth Jazz CD 101.9
 https://streaming.live365.com/a43749
-#EXTINF:0,Instrumentals Forever country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://instrumentalsforever.eu/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="big band,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals Forever
 http://quincy.torontocast.com:1910/stream
-#EXTINF:0,CLASSY NetRadio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://classynetradio.com/wp-content/uploads/2020/06/favclassy.png" country="Indonesia" codec="AAC" bitrate="80" stream_type="icecast" tags="adult contemporary,easy listening,pop,jazz" homepage="https://classynetradio.com/",CLASSY NetRadio
 https://streaming.classynetradio.com:8000/classySD
-#EXTINF:0,#1 RdMix Love Songs country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="00's,2000s,70s,80s,90s,oldies,love,love song,romantic,lovesongs,music,pop,public radio,regional,relax,ambient,rnb,adult contemporary,soft music,soft pop,rock" homepage="https://radiodimensionemix.torontocast.stream/",#1 RdMix Love Songs
 https://maggie.torontocast.com:2020/stream/rdmixlovesongs
-#EXTINF:0,REDfm country="Malaysia" countrycode="MY" language="chinese,english" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="chinese,english" tvg-logo="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" country="Malaysia" codec="AAC+" bitrate="64" tags="adult contemporary,oldies,classical,contemporary pop,easy listening,feel good,news,man,mandopop,pop,ambient,rock,top 40" homepage="https://radio.rtm.gov.my/station/red-fm",REDfm
 https://22273.live.streamtheworld.com/RED_FMAAC.aac
-#EXTINF:0,Love FM country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.lovefm.it/themes/default/assets/img_c/favicon.ico" country="Italy" codec="MP3" bitrate="128" tags="canosa di puglia,love songs,soft adult contemporary,soft music" homepage="http://www.lovefm.it/",Love FM
 http://wma07.fluidstream.net:7600/;stream.mp3
-#EXTINF:0,Enigmatic 3 - Magnetic Chillout country="Russia" countrycode="RU" codec="AAC"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC" bitrate="64" stream_type="generic" tags="ambient,atmospheric,chillout,easy listening,lounge,new age" homepage="http://enigmatic.su/radio-station/enigmatic-3",Enigmatic 3 - Magnetic Chillout
 http://radio.enigmatic.su:8050/radio
-#EXTINF:0,ГУСЬ-Релакс country="Russia" countrycode="RU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://radiogoose.ru/res/logo/relax.png" country="Russia" codec="AAC" bitrate="128" tags="chillout,easy listening,new age,relax,sleepingpill" homepage="https://radiogoose.ru/relax",ГУСЬ-Релакс
 https://stream4.radiogoose.ru/listen/relax/play
-#EXTINF:0,EXTASIS DIGITAL 107.7 (Cuernavaca) - 107.7 FM - XHASM-FM - Radiorama Morelos - Cuernavaca， Morelos country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-extasis-digital-107-7-fm-morelos-mexico.webp" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="107.7 fm,70s,1980's,80s,90s,70 80 hits,70s soft rock,80s rock,90s y mas,alternative classics,classics,cuernavaca,entertainment,spanish,hits 70's,morelos,music,new classics,new classics 80 s,oldies,pop en ingles,radiorama morelos,rock classics,extasis digital" homepage="https://radioramamorelos.com.mx/principal/2019/12/18/extasis/",EXTASIS DIGITAL 107.7 (Cuernavaca) - 107.7 FM - XHASM-FM - Radiorama Morelos - Cuernavaca, Morelos
 https://stream-152.zeno.fm/476gbad3ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0NzZnYmFkM2VraHZ2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoicDNxcFZxdFJRV3F4bGM1YWNtOU91QSIsImlhdCI6MTc2ODQzMzk3NSwiZXhwIjoxNzY4NDM0MDM1fQ.mvYK0uVZZ-pu_9dvIRu2gXRrXBQsFRXQN5vW4mq8pyA
-#EXTINF:0,Fm Rainbow Hyderabad country="India" countrycode="IN" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="easy listening" homepage="https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/media_11865.ts",Fm Rainbow Hyderabad
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/chunklist.m3u8
-#EXTINF:0,Calm Radio - Solo Piano country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" country="Canada" codec="MP3" stream_type="generic" tags="easy listening,piano" homepage="https://www.calmradio.com/",Calm Radio - Solo Piano
 http://streams.calmradio.com:1228/
-#EXTINF:0,RadiAura country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://radioaurastorage2.blob.core.windows.net/music-files/branding/radiaura/logo.jpg" country="United States" codec="MP3" bitrate="320" tags="ai radio,ambient,easy listening,jazz,new age" homepage="https://radiaura.net/live",RadiAura
 https://stream.radiaura.net/station-12a6e82e-a8f1-4cc6-8c37-80d73b0582e2
-#EXTINF:0,The Breeze - Gold Coast - 100.6 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/Bv0Jt5V/Breeze-Gold-Coast100-6-300x78-1.png" country="Australia" codec="AAC" bitrate="64" tags="adult contemporary,easy listening" homepage="https://thebreeze.com.au/goldcoast/",The Breeze - Gold Coast - 100.6 FM (AAC)
 https://s8.yesstreaming.net:17065/BrzGC
-#EXTINF:0,Slowly Radio country="France" countrycode="FR" language="English, French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English, French" tvg-logo="https://slowlyradio.com/wp-content/uploads/2023/06/slowlyradio-iconlogo_v-2_4.png" country="France" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,cool music seduction,easy listening,love,love songs,slow,slow radio,slowly musics,soft adult contemporary" homepage="https://slowlyradio.com/",Slowly Radio
 https://stream.slowlyradio.com/
-#EXTINF:0,Exclusively Whitney Houston country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="80s soft rock,pop" homepage="https://exclusive.radio/",Exclusively Whitney Houston
 https://streaming.exclusive.radio/er/whitneyhouston/icecast.audio
-#EXTINF:0,2NUR FM - Newcastle - 103.7 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/JHFXDXP/5e49ca2ce2ecc02a1d9f9eeb.webp" country="Australia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="community radio,easy listening,university radio" homepage="https://www.2nurfm.com.au/",2NUR FM - Newcastle - 103.7 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2NURFM.mp3
-#EXTINF:0,- 0 N - Love on Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.0nradio.com/logos/0n-love_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="balladen,romantic,pop,soft pop,rock" homepage="http://www.0nradio.com/",- 0 N - Love on Radio
 https://0n-love.radionetz.de/0n-love.mp3
-#EXTINF:0,- 0 N - Soft Pop on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-soft-pop_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="balladen,lovesongs,pop,soft pop,rock" homepage="http://www.0nradio.com/",- 0 N - Soft Pop on Radio
 https://0n-softpop.radionetz.de/0n-softpop.mp3
-#EXTINF:0,Easy 80s country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s302357/images/logoq.png" country="New Zealand" codec="MP3" bitrate="128" tags="80s,easy listening" homepage="https://www.auckland80s.com/easy-80s.html",Easy 80s
 http://procyon.shoutca.st:8032/;
-#EXTINF:0,100 FM Radio 1 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/aeb10c36-ed7d-4645-a308-bd213a7ed860.jpg" country="Greece" codec="MP3" bitrate="256" stream_type="generic" tags="oldies,pop,soft" homepage="https://www.facebook.com/RadioOneSerres/",100 FM Radio 1
 http://s3.onweb.gr:8814/;
-#EXTINF:0,KCCR ON AIR | That’s The Way The Cookie Crumbles country="United States" countrycode="US" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://www.kccrcookiecrumbles.com/uploads/1/5/5/1/155167881/kccr-on-air-logo-master-1254x1254.png" country="United States" codec="AAC" bitrate="320" tags="70s rock ballads,70s soft rock,oldies,greatest hits,music 70s 80s 90s,oldies & retro hits 70s 80s 90s 00s" homepage="https://www.kccrcookiecrumbles.com/",KCCR ON AIR | That’s The Way The Cookie Crumbles
 https://s5.radio.co/s8e4882ae6/listen
-#EXTINF:0,Genta FM Bali country="Indonesia" countrycode="ID" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-logo="https://radio-online.id/assets/image/radio/180/genta-bali.jpg" country="Indonesia" codec="MP3" bitrate="112" stream_type="generic" tags="easy listening,news,local radio" homepage="https://www.balipost.com/radio-genta-bali-fm-96.1",Genta FM Bali
 http://stream.werdimedia.com:8200/
-#EXTINF:0,Radio Art - Healing country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Healing
 http://air-tunein.radioart.com/fHealing.mp3
-#EXTINF:0,RMC Love Songs country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="romantic,adult contemporary,soft music" homepage="http://www.radiomontecarlo.net/",RMC Love Songs
 http://edge.radiomontecarlo.net/rmcweb006
-#EXTINF:0,Magic Gold Hits country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606494213/brand_manager/stations/x6xeyevggfagng9eahwl.jpg" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="oldies,gold,greatest hits,soft music" homepage="https://www.magicfm.ro/",Magic Gold Hits
 https://live.magicfm.ro/magic.gold.hits
-#EXTINF:0,Coffee Morning country="United Kingdom" countrycode="GB" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.urcOy5KLidgx_JRwHUewewAAAA%26pid%3DApi&f=1&ipt=52c4c14b37a85c76dcb3d11f83b678bf7eddd5574cb09cd4839d7e64110eb25d&ipo=images" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="global,heart,live playlist,media-the,easy listening,uk" homepage="https://global.com/global-player",Coffee Morning
 https://media-the.musicradio.com/Global-M-CoffeeMorning
-#EXTINF:0,- 1 A - Entspannt von 1A Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.1aradio.com/logos/1a-entspannt_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="chillout,easy listening,jazz" homepage="http://www.1aradio.com/",- 1 A - Entspannt von 1A Radio
 https://1a-entspannt.radionetz.de/1a-entspannt.mp3
-#EXTINF:0,Harties FM country="South Africa" countrycode="ZA" language="afrikaans,english" codec="MP3"
+#EXTINF:-1 tvg-country="ZA" tvg-language="afrikaans,english" country="South Africa" codec="MP3" bitrate="320" stream_type="generic" tags="afrikaans,easy listening,pop,rock" homepage="https://hartiesfm.com/",Harties FM
 https://s5.radio.co/s68c6f4028/listen
-#EXTINF:0,DWDM Eagle FM 95.5 country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" country="Philippines" codec="MP3" stream_type="generic" tags="classics,easy listening,jazz,love,pop,rock" homepage="https://net25.com/eaglefm955",DWDM Eagle FM 95.5
 https://stream.radiojar.com/yus0r2bghd3vv
-#EXTINF:0,The Breeze - Logan - 92.1 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/hxb4ZKM4/Breeze-Logan-92-1-300x78-1.png" country="Australia" codec="AAC" bitrate="64" stream_type="generic" tags="adult contemporary,easy listening" homepage="https://thebreeze.com.au/logan/",The Breeze - Logan - 92.1 FM (AAC)
 https://s8.yesstreaming.net:17065/BrzLgn
-#EXTINF:0,2MCR 100.3 - Sounds of Macarthur - Macarthur Community Radio country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://soundsofmacarthur.org.au/wp-content/uploads/2023/10/cropped-309270845_532506612211750_519226750394612052_n-removebg-preview-180x180.png" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="australian music,community radio,easy listening,oldies,talkback,world" homepage="https://2mcr.org.au/",2MCR 100.3 - Sounds of Macarthur - Macarthur Community Radio
 https://cast4.my-control-panel.com/proxy/tim1/som
-#EXTINF:0,Smooth-Relax country="Australia" countrycode="AU" language="australian,english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="australian,english" tvg-logo="https://www.smooth.com.au/assets/smooth/icons/favicon/apple-touch-icon.png" country="Australia" codec="AAC+" bitrate="48" tags="relax,easy listening" homepage="https://www.smooth.com.au/relax/",Smooth-Relax
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC.aac
-#EXTINF:0,Radyo Odtu Easy country="Turkey" countrycode="TR" codec="AAC+"
+#EXTINF:-1 tvg-country="TR" country="Turkey" codec="AAC+" bitrate="128" stream_type="icecast" tags="easy listening" homepage="https://radyoodtu.com.tr/",Radyo Odtu Easy
 https://stream3.radyoodtu.com.tr:8000/easy
-#EXTINF:0,Radio Bamberg country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://radiobamberg.s3-cdn.welocal.cloud/sources/63eb7f0a1d909.svg" country="Germany" codec="MP3" bitrate="128" tags="easy listening,regional" homepage="https://www.radio-bamberg.de/",Radio Bamberg
 https://webstream.radio-bamberg.de/radio-bamberg.mp3
-#EXTINF:0,Radio Arabella Oberösterreich country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.arabella.at/static/base/img/favicon.png" country="Austria" codec="AAC" stream_type="generic" tags="2000s,80s,90s,austrian music,austropop,easy listening" homepage="https://www.arabella.at/oberoesterreich/",Radio Arabella Oberösterreich
 https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
-#EXTINF:0,Smooth FM Brisbane (AAC+ 128k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/4sf2VtL/300351188-127081350061367-3496605637001018922-n.jpg" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmbrisbane",Smooth FM Brisbane (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC128.aac
-#EXTINF:0,Soundstorm – Relax Radio country="Germany" countrycode="DE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english" country="Germany" codec="MP3" bitrate="128" tags="chillout,easy listening,electronic" homepage="https://soundstorm-radio.com/",Soundstorm – Relax Radio
 http://stream.soundstorm-radio.com/listen/soundstorm/radio.mp3
-#EXTINF:0,Radiostorm - At Work 104 country="United States" countrycode="US" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english,english" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="70s,70 80 hits,70s soft rock,80s soft rock,hits,oldies,hits 70's,pop-rock,rock,soft,adult contemporary,soft pop" homepage="http://www.radiostorm.com/",Radiostorm - At Work 104
 http://streaming.live365.com/b30572_128mp3
-#EXTINF:0,Russian Lounge country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" country="Russia" codec="MP3" bitrate="192" tags="chillout,downtempo,jazz,jazz easy listening,lounge radio,russian" homepage="https://muzdolet.com/",Russian Lounge
 https://muzdolet.com/radio.mp3
-#EXTINF:0,Instrumentals forever (64kbp) country="Belgium" countrycode="BE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://instrumentalsforever.eu/favicon.ico" country="Belgium" codec="AAC" bitrate="64" stream_type="generic" tags="big band,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals forever (64kbp)
 http://quincy.torontocast.com:1920/stream
-#EXTINF:0,Smooth Radio (London， UK) 48k aac+ country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="easy listening" homepage="https://www.smoothradio.com/london",Smooth Radio (London, UK) 48k aac+
 http://media-the.musicradio.com/SmoothLondon
-#EXTINF:0,1 Slow-Radio - laut.fm country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="60er,70s,80s,90s,easy listening,lovesongs,oldies,pop,slow" homepage="https://laut.fm/1_slowradio",1 Slow-Radio - laut.fm
 https://1slowradio.stream.laut.fm/1_slowradio
-#EXTINF:0,YourClassical Peaceful Piano country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://img.apmcdn.org/1c913ad25eb3d0eebfda08e6ee2f3f4034346dad/square/a79a44-20210225-peaceful-piano-webp400.webp" country="United States" codec="AAC" bitrate="128" tags="classical piano,easy,easy listening,easy music,music,piano,piano music,solo piano" homepage="https://www.yourclassical.org/",YourClassical Peaceful Piano
 https://peacefulpiano.stream.publicradio.org/peacefulpiano.aac
-#EXTINF:0,art FM country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/0db18c17-4d17-4464-a375-ba2870eba634.png" country="Greece" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="slow,soft" homepage="https://www.artfmradio.com/",art FM
 https://cast.artfmradio.com/radio/8000/radio.mp3?1579455658
-#EXTINF:0,Ten FM - Tenderfield - 89.7 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/DVRK3nj/44183-122279374494149-4520424-n.jpg" country="Australia" codec="AAC+" bitrate="80" tags="community radio,easy listening,variety" homepage="https://www.tenfm.org.au/",Ten FM - Tenderfield - 89.7 FM (AAC+)
 https://stream.tcom.net.au/2ten
-#EXTINF:0,Radio Six International country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="easy listening,alternative,jazz,oldies,talk,unsigned" homepage="http://www.radiosix.com/",Radio Six International
 http://www.radiosix.com/radiosix.mp3
-#EXTINF:0,Crooner Radio Dean Martin country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-DEAN-MARTIN.jpg" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="crooner,crooners,dean,dean martin,martin,oldies,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-dean-martin-webradio/",Crooner Radio Dean Martin
 http://croonerradio_deanmartin.ice.infomaniak.ch/croonerradio-deanmartin-midfi.mp3
-#EXTINF:0,Radio Radio Network Jazz country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://cdn.instant.audio/images/logos/emisora-org-es/radio-radio-network.png" country="Spain" codec="MP3" bitrate="128" tags="classic jazz,jazz,easy listening" homepage="https://radioradio.es/",Radio Radio Network Jazz
 https://premium.streams.gr/sc/rrnjazz/stream
-#EXTINF:0,Radio Art - Smooth Vocal country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="jazz,music,easy listening,vocal" homepage="https://www.radioart.com/",Radio Art - Smooth Vocal
 https://live.radioart.com/fSmooth_vocal.mp3
-#EXTINF:0,Smooth FM 95.3 country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://d2nzqyyfd6k6c7.cloudfront.net/favicon_2.ico" country="Australia" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="easy listening" homepage="https://www.smooth.com.au/smooth",Smooth FM 95.3
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC48.aac?src=neweb
-#EXTINF:0,SWR4 Ulm country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.swr.de/assets/swr/swraktuell/apple-touch-icon-120x120.png" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/index.html",SWR4 Ulm
 https://liveradio.swr.de/sw282p3/swr4ul/
-#EXTINF:0,2CHR - Cessnock - 96.5 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6506a91eb05bc240e3aae2d0" country="Australia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="community radio,easy listening,music" homepage="https://www.2chr.org/",2CHR - Cessnock - 96.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2CHR.mp3
-#EXTINF:0,original 106 gold country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="128" tags="rock,easy listening" homepage="https://www.original106.co.uk/gold/",original 106 gold
 https://listen-original.sharp-stream.com/originalgold.mp3
-#EXTINF:0,Fress FM country="Indonesia" countrycode="ID" language="bahasa indonesia" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOM4Hu71atAn0HP-2Ye-TYCceB3QTwwXM2FA&usqp=CAU" country="Indonesia" codec="AAC+" bitrate="128" stream_type="generic" tags="easy listening,koplo,local music,music,pop" homepage="https://www.fressfm.com/",Fress FM
 http://streaming.fressfm.com:11185/stream
-#EXTINF:0,Kafka Chill country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://kafka.icu/icon-256.png" country="United Kingdom" codec="MP3" bitrate="256" tags="chillout,downtempo,lofi,lofi beats,lounge,mellow,relax,easy listening" homepage="https://kafka.icu/",Kafka Chill
 http://kafka.icu:8181/stream
-#EXTINF:0,Rundfunk FM country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" tvg-logo="https://rundfunk.fm/static/assets/favicon/favicon-32x32.png" country="Switzerland" codec="MP3" bitrate="170" stream_type="mp3_direct" tags="easy listening" homepage="https://rundfunk.fm/",Rundfunk FM
 http://rundfunk.ice.infomaniak.ch/rundfunk-192.mp3
-#EXTINF:0,FIP autour de l’électro country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.fipradio.fr/dist/favicons/logo-120.png" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="easy listening,electronic" homepage="http://www.fipradio.fr/",FIP autour de l’électro
 http://direct.fipradio.fr/live/fip-webradio8.mp3
-#EXTINF:0,Radyo Gökçeada country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.radyogokceada.net/favicon.ico" country="Turkey" codec="MP3" bitrate="128" stream_type="generic" tags="90s,easy listening,jazz,turkish pop" homepage="https://www.radyogokceada.net/",Radyo Gökçeada
 https://radyo.yayin.com.tr:6179/;
-#EXTINF:0,Great Southern FM - Albany - 100.9 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/wrFRWxV8/67c4f8a8d93c99fd1cda00b2.webp" country="Australia" codec="MP3" bitrate="128" tags="blues,rock,classical,community radio,country,easy listening,entertainment,first nations,gospel,news,jazz,local,weather" homepage="https://www.greatsouthernfm.com/",Great Southern FM - Albany - 100.9 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/6CRA.mp3
-#EXTINF:0,Special-Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="alternative,cafe,cafe lounge,chill-out,chillout,classics,easy listening,entspannung,filmmusik,focustime,home office,jazz,jazzbar,klassik,lo-fi,lofi,lounge,love,lovemusic,lovesongs,meditation,movie,movies,night,nightbar,orchestral,relax,series,soundtracks" homepage="https://www.anmacha.de/special-radio",Special-Radio
 https://special-radio.stream.laut.fm/special-radio?t302=2026-03-24_22-09-25&uuid=bbf6c4db-2005-4024-9674-9ccb3a4d3d90
-#EXTINF:0,Radio Martino country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT-qvVd2Juea7aAcyGgzH31jzr2WTNP-xNnE88FXXySGHrI6p_pmeq1AANt_d3GurxdG3552TUggL_8D4vDtXBmbbSOCMtLzoFw4qmq80IDT35CoqqYgSiXEOoKc9CnAMsNKR-QF7GaBglZ-SvJSVjwk6qkuMNyb7dnwutHGu7fQHQK4fMWa6Nzf4VZ4w/s320/favicon.png" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="culture,easy listening,greek" homepage="https://www.radiomartino.gr/",Radio Martino
 https://eu1.fastcast4u.com/proxy/radiomartino?mp=/1
-#EXTINF:0,Crooner Radio Italiano country="France" countrycode="FR" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,italian" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2021/06/LOGO-CROONER-RADIO-WR-ITALIANO.jpg" country="France" codec="MP3" bitrate="128" tags="crooner,crooner radio,crooners,italiano,oldies,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-italiano-webradio/",Crooner Radio Italiano
 http://croonerradio_italiano.ice.infomaniak.ch/croonerradio-italiano-midfi.mp3
-#EXTINF:0,Instrumentals Forever [AAC 64 kbit] country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://instrumentalsforever.eu/wp-content/uploads/2018/03/Instrumentals-Forever.png" country="Belgium" codec="AAC" bitrate="64" stream_type="generic" tags="beautiful music,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals Forever [AAC 64 kbit]
 https://quincy.torontocast.com:1925/stream
-#EXTINF:0,Catolica Radio country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.catolicaradiopr.com/",Catolica Radio
 https://live.turadio.stream:7017/catolicaradiopr
-#EXTINF:0,laut.fm - Soft Lounge Cinema country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://assets.laut.fm/bf340417915e8c2b40e5eeccc1969e53" country="Germany" codec="MP3" bitrate="128" tags="bebop,bossa nova,chillout,feel good,film music,jazz,lounge,soft jazz" homepage="https://laut.fm/soft-lounge-cinema",laut.fm - Soft Lounge Cinema
 https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?t302=2026-06-27_02-30-14&uuid=f7e06c62-b025-4b81-aabe-d618bd867484
-#EXTINF:0,LOVERADIO247 country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://loveradio247.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="192" tags="adult contemporary,ballads,easy listening,love songs,oldies,pop,romantic,soul" homepage="https://loveradio247.com/",LOVERADIO247
 https://a5.asurahosting.com/listen/loveradio247/radio.mp3
-#EXTINF:0,Smooth Tyne & Wear country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="MP3" bitrate="128" tags="easy listening,newcastle" homepage="https://www.smoothradio.com/",Smooth Tyne & Wear
 https://media-ice.musicradio.com/SmoothNorthEastNMP3
-#EXTINF:0,Peaceful Christmas from Family Life country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="128" tags="christian,christmas,classical,easy listening,instrumental music,smooth jazz" homepage="https://www.familylife.org/",Peaceful Christmas from Family Life
 https://streaming.live365.com/a51517_2
-#EXTINF:0,Raincoast Jazz country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://www.raincoastjazz.ca/assets/images/image01.jpg?v=4c73a871" country="Mexico" codec="MP3" bitrate="128" tags="jazz,late night,soft jazz" homepage="https://www.raincoastjazz.ca/",Raincoast Jazz
 https://a13.asurahosting.com/listen/raincoast_jazz/radio.mp3
-#EXTINF:0,Lounge King country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://loungekingradio.com/_assets/media/6e288db4899a4b2c2c99398f59416a05.png" country="Mexico" codec="MP3" bitrate="96" tags="chillout,lounge,easy listening,jazz" homepage="https://loungekingradio.com/",Lounge King
 https://cento02.mipanelradio.com/proxy/loungeki?mp=/stream
-#EXTINF:0,Radio Románticas Inolvidables (FMLima) country="Peru" countrycode="PE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="https://i.imgur.com/JG1kYZ7.png" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,bolero,romantic,soft music" homepage="https://inolvidable.fmlima.com/",Radio Románticas Inolvidables (FMLima)
 https://stream-289.surfernetwork.com/6m1ba7yt3vduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2bTFiYTd5dDN2ZHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVQOGY5YUF0VG9LVmtSOUxFaFJUNUEiLCJpYXQiOjE3OTA0MDcyNDcsImV4cCI6MTc5MDQwNzMwN30.PXMqpAVNsGcXBP9c0uywQ5gaaQMUq9fIAosqiHhqi6A
-#EXTINF:0,Crooner Radio Love (Romantique) country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-LOVE.jpg" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="crooner,crooner radio,crooners,romantic,oldies,romantique,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-love-webradio/",Crooner Radio Love (Romantique)
 http://croonerradio_love.ice.infomaniak.ch/croonerradio-love-midfi.mp3
-#EXTINF:0,__TRAURIG__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="English, German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English, German" tvg-logo="https://www.rm.fm/favicon.ico" country="Germany" codec="MP3" bitrate="192" tags="easy listening,feelings,slow,traurig,yordi rosado" homepage="https://www.rm.fm/traurig",__TRAURIG__ by rautemusik (rm.fm)
 https://traurig-high.rautemusik.fm/?ref=radiobrowser
-#EXTINF:0,#1 Splash Spa country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="american english,english" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambiental,chillout,downtempo,easy listening,zen ambient" homepage="https://www.splashradio.eu/",#1 Splash Spa
 https://ais-sa2.cdnstream1.com/2347_128.mp3
-#EXTINF:0,Smooth FM Perth (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/RNPsVMH/301162825-100225646159865-7355344177527896705-n.jpg" country="Australia" codec="AAC+" bitrate="320" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmperth",Smooth FM Perth (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC320.aac
-#EXTINF:0,MODERN PIANO by Epic Piano country="Germany" countrycode="DE" language="various languages" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="various languages" country="Germany" codec="MP3" bitrate="192" tags="easy listening,piano" homepage="https://epic-piano.com/",MODERN PIANO by Epic Piano
 https://stream.epic-piano.com/modern-piano
-#EXTINF:0,Smooth 80s Australia (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7gRQNcT/smooth80s.png" country="Australia" codec="AAC+" bitrate="320" tags="80s,easy listening" homepage="https://smooth.com.au/station/smooth80s",Smooth 80s Australia (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac
-#EXTINF:0,0nlineradio CHILLOUT country="Germany" countrycode="DE" language="English, German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English, German" country="Germany" codec="MP3" bitrate="192" tags="chillout,downtempo,easy listening,relax,ambient,rnb,slow" homepage="https://0nlineradio.com/",0nlineradio CHILLOUT
 https://stream.0nlineradio.com/chillout?ref=radiobrowser
-#EXTINF:0,Lifeline Heinsberg country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="easy listening" homepage="https://laut.fm/lifeline",Lifeline Heinsberg
 https://lifeline.stream.laut.fm/lifeline?pl=m3u&t302=2026-08-19_11-00-08&uuid=919f076c-e52c-4b8c-8cfb-fecb731d1a4d
-#EXTINF:0,The River Of Calm country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://play-lh.googleusercontent.com/HT2ucrf6Yvsfvt1yHz0TxD7JlMcj7-RhF4k6mkDISMesN0_rWv26av2NdURuakftH2U" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,lounge,piano,easy listening" homepage="https://www.theriverofcalm.com/",The River Of Calm
 https://listen.radioking.com/radio/49831/stream/86743
-#EXTINF:0,KISQ 98.1 The Breeze country="United States" countrycode="US" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://i.iheart.com/v3/re/assets.brands/5e0a3df06f30114a05e0279e?ops=new(),flood(%22white%22),swap(),merge(%22over%22),gravity(%22center%22),contain(167,167),quality(80),format(%22png%22)" country="United States" codec="AAC" tags="easy listening" homepage="https://981thebreeze.iheart.com/",KISQ 98.1 The Breeze
 http://stream.revma.ihrhls.com/zc285
-#EXTINF:0,SWR 4 Heilbronn country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://www.swr.de/assets/swr/swr4/favicon.ico" country="Germany" codec="MP3" bitrate="128" tags="easy listening,nachrichten,regional,pop" homepage="https://www.swr.de/swr4/index.html",SWR 4 Heilbronn
 https://liveradio.swr.de/sw282p3/swr4hn/
-#EXTINF:0,1A Good Life country="Germany" countrycode="DE" codec="AAC"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="AAC" tags="chillout,easy listening" homepage="http://www.1a-webradio.de/",1A Good Life
 http://stream.1a-webradio.de/saw-goodlife/aac-48/radiosure-1a/stream.mp3
-#EXTINF:0,Onda Tenerife country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="MP3" bitrate="128" tags="easy listening" homepage="https://www.radio-espana.es/onda-tenerife",Onda Tenerife
 https://radioserver11.profesionalhosting.com/proxy/pkg90177?mp=/stream
-#EXTINF:0,RT1 Relax country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Germany" codec="MP3" bitrate="128" tags="easy listening,relax" homepage="https://www.rt1.de/",RT1 Relax
 https://frontend.streamonkey.net/rt1-ch23/stream/mp3?aggregator=radiobrowser&aw_0_1st.playerid=radiobrowser
-#EXTINF:0,The Wave 105.9 FM country="United States" countrycode="US" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://1059thewavefm.com/wp-content/uploads/sites/3/250x75-kpoi-fm-logo-clean.png" country="United States" codec="AAC+" bitrate="64" tags="hawaiian,jazz,easy listening" homepage="https://1059thewavefm.com/",The Wave 105.9 FM
 https://pacificmedia.cdnstream1.com/2781_64.aac
-#EXTINF:0,Radio Regenbogen Soft & Lazy country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://cdn.regenbogen.de/sites/default/files/scald/image/SoftAndLazy_AG_600x600.jpg" country="Germany" codec="MP3" stream_type="generic" tags="ambient,chillout,entspannung,lounge,soft pop" homepage="https://www.regenbogen.de/",Radio Regenbogen Soft & Lazy
 https://stream.regenbogen.de/softlazy/mp3-128/radiobrowser
-#EXTINF:0,RADIOSATELLITE country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://imagizer.imageshack.com/img922/6016/d4gqW2.png" country="France" codec="MP3" bitrate="320" tags="country,easy listening,instrumental music,jazz,world" homepage="https://radiosatellite.eu/",RADIOSATELLITE
 http://manager10.streamradio.fr:1770/stream
-#EXTINF:0,SomaFM Left Coast 70s (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/seventies400.jpg" country="United States" codec="AAC" bitrate="128" stream_type="generic" tags="easy listening,mellow album rock,rock,yacht rock" homepage="https://somafm.com/seventies/",SomaFM Left Coast 70s (128k AAC)
 https://ice6.somafm.com/seventies-128-aac
-#EXTINF:0,Radio USM country="Chile" countrycode="CL" language="español chile,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="español chile,spanish" tvg-logo="https://radio.usm.cl/wp-content/uploads/2021/11/logo.png" country="Chile" codec="MP3" bitrate="320" tags="classical,easy listening" homepage="https://radio.usm.cl/",Radio USM
 https://stream99.usastreams.com:8012/stream
-#EXTINF:0,Radio Art - Solo Harp country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="http://cdn-profiles.tunein.com/s187592/images/logoq.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Solo Harp
 http://air-tunein.radioart.com/fSolo_harp.mp3
-#EXTINF:0,Radio Art - Yoga country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Yoga
 http://air-tunein.radioart.com/fYoga.mp3
-#EXTINF:0,Magic De Pahar country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" tvg-logo="https://www.magicfm.ro/apple-touch-icon.png" country="Romania" codec="AAC" bitrate="128" tags="easy listening,folk,romanian folk" homepage="https://www.magicfm.ro/playlist/297/magic-de-pahar",Magic De Pahar
 https://dc.digi.live.kissfm.ro/magicdepahar
-#EXTINF:0,ARB FM JAKARTA country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/5s5EbCjR42.jpg" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,easy listening,music,pop" homepage="https://arbfmbogor.blogspot.com/",ARB FM JAKARTA
 https://void.idserverhost.com/8018/stream
-#EXTINF:0,SomaFM Left Coast 70s (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/seventies400.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,mellow album rock,rock,yacht rock" homepage="https://somafm.com/seventiesr/",SomaFM Left Coast 70s (128k MP3)
 https://ice2.somafm.com/seventies-128-mp3
-#EXTINF:0,CITY23 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.city23.at/wp-content/themes/city23/medias/app-icons/apple-icon-120x120.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="dab+,easy listening" homepage="http://city23.at/",CITY23
 http://live.radiomax.technology/city23
-#EXTINF:0,Radio Caprice - Erotic country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="chillout,deep,downtempo,jazz,sensual,easy listening" homepage="http://radcap.ru/erotic.html",Radio Caprice - Erotic
 http://79.120.39.202:8000/erotic
-#EXTINF:0,Radio Art - For Study(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - For Study(2)
 http://air.radioart.com/fFor_study.mp3
-#EXTINF:0,The Breeze - Gloucester - 97.7 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/8n7BdYBN/Breeze-Gloucester-97-7-300x78-1.png" country="Australia" codec="AAC" bitrate="64" tags="adult contemporary,easy listening" homepage="https://thebreeze.com.au/gloucester/",The Breeze - Gloucester - 97.7 FM (AAC)
 https://s8.yesstreaming.net:17065/BrzMNC
-#EXTINF:0,TROY.FM country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://troy.fm/favicon.png" country="United States" codec="MP3" bitrate="128" tags="easy listening,world" homepage="https://troy.fm/",TROY.FM
 https://s2.free-shoutcast.com/stream/18014
-#EXTINF:0,Calm Smooth country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/106317201.jpg" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="chillout,easy listening" homepage="https://radioly.app/radio/calm-smooth/",Calm Smooth
 https://nl4.mystreaming.net/uber/calmsmooth/icecast.audio
-#EXTINF:0,Exclusively Lana Del Rey country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2022/05/Exclusively-Lana-Del-Rey-220x108.webp" country="United States" codec="MP3" bitrate="128" tags="country,ballads,beautiful music,cinematic,downtempo,female vocalists,femalevocals,jazz,pop,pop ballads,sadcore,slow,soft,soft pop" homepage="https://play.exclusive.radio/",Exclusively Lana Del Rey
 https://streaming.exclusive.radio/er/lanadelrey/icecast.audio
-#EXTINF:0,Crooner Radio Gentlemen Drivers country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-GENTLEMEN-DRIVERS.jpg" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="crooner,crooner radio,crooners,gentlemen drivers,oldies,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-gentlemen-drivers-webradio/",Crooner Radio Gentlemen Drivers
 http://croonerradio_gentlemendrivers.ice.infomaniak.ch/croonerradio-gentlemendrivers-midfi.mp3
-#EXTINF:0,Crooner Radio Barbra Streisand country="France" countrycode="FR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-BARBRA-STREISAND.jpg" country="France" codec="MP3" bitrate="128" tags="barbra,barbra streisand,crooner,crooners,oldies,easy listening,smoothest songs,streisand,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-barbra-streisand-webradio/",Crooner Radio Barbra Streisand
 http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
-#EXTINF:0,Exclusively Sade country="United Arab Emirates" countrycode="AE" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/84bbdae1-3fba-4fab-a9b4-86d31db702a5.jpg" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="quiet storm" homepage="https://play.you.radio/station/623",Exclusively Sade
 http://2.mystreaming.net/er/sade/icecast.audio
-#EXTINF:0,Radio 94，3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://radio943.se/Logotype.png" country="Sweden" codec="MP3" bitrate="192" tags="country,dansband,easy listening,pop,rock" homepage="https://radio943.se/",Radio 94,3
 https://stream.radio943.se/stream
-#EXTINF:0,Radio S Lounge country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Lounge1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout,domaca,lounge,soft electronic,strana" homepage="https://www.radios.rs/digitalni-radio/63/lounge",Radio S Lounge
 https://stream.radios.rs:9062/stream
-#EXTINF:0,A Radio Banja Luka country="Bosnia and Herzegovina" countrycode="BA" language="serbian" codec="AAC"
+#EXTINF:-1 tvg-country="BA" tvg-language="serbian" tvg-logo="https://radiouzivo.online/files/images/radio-uzivo/A-Radio-Banja-Luka.png" country="Bosnia and Herzegovina" codec="AAC" bitrate="96" tags="jazz,pop,easy listening,urban" homepage="https://atvbl.rs/",A Radio Banja Luka
 https://aradiostream.atvbl.com/live
-#EXTINF:0,Chris TDL Radio - ASMR country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://cdn.onlineradiobox.com/img/l/7/102307.v1.png" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="asmr,chillout,music,relax,easy listening" homepage="https://onlineradiobox.com/ca/christdlasmr/",Chris TDL Radio - ASMR
 https://stream.zeno.fm/mwpb4ea6qs8uv
-#EXTINF:0,Radio Art - For Study country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - For Study
 http://air-tunein.radioart.com/fFor_study.mp3
-#EXTINF:0,Radio Verde Vida country="Brazil" countrycode="BR" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://radioverdevida.com.br/assets/favicon-BVxS_dfB.ico" country="Brazil" codec="AAC" bitrate="64" tags="latin,easy listening" homepage="https://radioverdevida.com.br/",Radio Verde Vida
 https://srv.radioverdevida.com.br/listen/rvv/normal
-#EXTINF:0,RMF 5 Lagodne Przeboje country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="soft pop" homepage="http://www.rmfon.pl/play,97",RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
-#EXTINF:0,2WCR - Warrumbungle Community Radio - Coonabarabran - 99.5 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening,indigenous,variety" homepage="http://2wcrfm.org.au/",2WCR - Warrumbungle Community Radio - Coonabarabran - 99.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2WCR.mp3
-#EXTINF:0,Gentle Praise from Family Life country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="128" tags="christian,classical,easy listening,instrumental,jazz" homepage="https://www.familylife.org/",Gentle Praise from Family Life
 https://streaming.live365.com/a59845_2
-#EXTINF:0,Harmony Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="192" tags="adult contemporary,easy listening,oldies" homepage="http://www.harmonyradio.com/",Harmony Radio
 http://stream3.themediasite.co.uk:8244/stream
-#EXTINF:0,Smooth FM Adelaide (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/0YnRqYB/301372093-106105575559582-2328156488574036248-n.jpg" country="Australia" codec="AAC+" bitrate="320" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmadelaide",Smooth FM Adelaide (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac
-#EXTINF:0,Garmonia Mira country="Ukraine" countrycode="UA" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-logo="https://garmoniamira.com/wa-data/public/site/themes/garmonia/img/mylogo.png" country="Ukraine" codec="MP3" bitrate="128" stream_type="generic" tags="classical,jazz,easy listening" homepage="https://garmoniamira.com/",Garmonia Mira
 https://garmonia-stream.fakel.com.ua/1
-#EXTINF:0,Best Net Radio - Warm and Soft Hits country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="adult contemporary,soft music" homepage="http://www.bestnetradio.com/",Best Net Radio - Warm and Soft Hits
 http://bigrradio.cdnstream1.com/5170_128?listenerid=43889c39c8ecf4f87725056b0d737597&cb=176618.mp3
-#EXTINF:0,PJD2 102.7 FM Sint Maarten country="Anguilla" countrycode="AI" language="anguilla,english,sint maarten" codec="MP3"
+#EXTINF:-1 tvg-country="AI" tvg-language="anguilla,english,sint maarten" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240710_225347764.jpg?alt=media&token=be5277fc-cbfa-4ff8-a3db-1b338621a001" country="Anguilla" codec="MP3" bitrate="64" stream_type="generic" tags="philipsburg,pop,rock,soft,world" homepage="https://pjd2radiosxm.com/",PJD2 102.7 FM Sint Maarten
 http://142.4.219.8:8181/
-#EXTINF:0,103.9 MAX FM - Moncton's Greatest Hits country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="64" stream_type="generic" tags="rock,easy listening" homepage="https://1039maxfm.com/",103.9 MAX FM - Moncton's Greatest Hits
 http://mbsradio-ais.leanstream.co/CFQMFM-MP3?args=mobile_01&aw_0_req.gdpr=false&gdpr=false
-#EXTINF:0,KHOY 88.1 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP.wcYkKV13xMuZPTuont_oNgAAAA%26pid%3DApi&f=1&ipt=1a380ed57ee85d667d21d2a299bae3cdef74571cd2a79ca7284195b8bb8e5d05&ipo=images" country="United States" codec="MP3" bitrate="128" tags="catholic,easy listening" homepage="https://www.khoy.org/",KHOY 88.1
 https://www.streamcontrol.net:8444/s/14060
-#EXTINF:0,Gem FM - Bowen - 95.1 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/6sQZJkL/622afb382c11ab8ba9319c8e.webp" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="community radio,easy listening" homepage="https://www.951gemfm.org/",Gem FM - Bowen - 95.1 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4GEMAAC.aac
-#EXTINF:0,Superfly webradio Easy country="Austria" countrycode="AT" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="AAC" stream_type="generic" tags="funk,easy listening,soul" homepage="https://superfly.fm/player/index.php?stream=musiccast_latin_app_playlist",Superfly webradio Easy
 https://edge81.stream.superfly.fm/superfly-easy
-#EXTINF:0,Lounge.FM Kanal 2 - Wien country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.lounge.fm/wp-content/uploads/2014/06/loungefm_logo_colour2-300x300.jpg" country="Austria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="downtempo,easy listening,lounge,jazz" homepage="https://www.lounge.fm/",Lounge.FM Kanal 2 - Wien
 https://s35.derstream.net/ukwwien.mp3
-#EXTINF:0,Chérie Belgique country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.cheriebelgique.be/build/images/favicon.png" country="Belgium" codec="AAC" stream_type="generic" tags="64kbps,lovesongs,soft pop" homepage="https://www.cheriebelgique.be/",Chérie Belgique
 https://stream.rcs.revma.com/r3cprzsqtg0uv
-#EXTINF:0,98.6 the mix server 3: the magnatune and Independant  artist channel country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" tags="blind,classical,easy listening,jazz,variety" homepage="https://magnatune.jaredrimer.net/",98.6 the mix server 3: the magnatune and Independant  artist channel
 http://listen.jaredrimer.net:8060/
-#EXTINF:0,Easy Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="easy,easy listening" homepage="https://www.nationplayer.com/easy-radio-south/",Easy Radio
 https://listen-nation.sharp-stream.com/breezyradiouk.mp3
-#EXTINF:0,Sunshine 106.8 country="Ireland" countrycode="IE" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-logo="https://mm.aiircdn.com/529/5e1463a7c9707.png" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.sunshineradio.ie/",Sunshine 106.8
 https://live-bauerie.sharp-stream.com/SUN?_=808250
-#EXTINF:0,梅县客都之声 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2023/0714/20230714084034.jpeg" country="China" codec="MP3" tags="5g,auto,easy listening,entertainment,music" homepage="http://www.gdmx.gov.cn/?p=xb5ak",梅县客都之声
 https://lhttp.qtfm.cn/live/5021942/64k.mp3
-#EXTINF:0,Klassik Radio - Friends @ Home [AAC 64 kbit/s] country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="AAC" tags="beschwingte ryhtmen,easy listening,lounge,nu-jazz,positive energie" homepage="https://www.klassikradio.de/",Klassik Radio - Friends @ Home [AAC 64 kbit/s]
 https://stream.klassikradio.de/friendshome/aac-64/stream.klassikradio.de?aggregator=hoererdirekt
-#EXTINF:0,MyZen Radio country="France" countrycode="FR" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" country="France" codec="MP3" tags="easy listening" homepage="https://www.myzen.tv/fr/radio/",MyZen Radio
 https://stream.rcs.revma.com/gnn6u7czd8uvv
-#EXTINF:0,La Cible country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.lacibleradio.net/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,music,oldies,pop,slow,easy listening,rock" homepage="http://www.lacibleradio.net/",La Cible
 https://quincy.torontocast.com:3195/stream
-#EXTINF:0,Radio 17bis country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.dixseptbis.com/__ovh/common/img/favicon.ico" country="France" codec="MP3" bitrate="128" tags="jazz,popular,easy listening" homepage="http://www.dixseptbis.com/",Radio 17bis
 http://listen.radioking.com/radio/444/stream/1754
-#EXTINF:0,Bishop FM country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://www.bishopfm.com/wp-content/uploads/2023/03/bishopfm-onair-300x300.png" country="United Kingdom" codec="MP3" bitrate="128" tags="local radio,pop,easy listening" homepage="https://www.bishopfm.com/",Bishop FM
 http://bishop.radioca.st:8792/stream
-#EXTINF:0,RFM 91.3 - North Macedonia country="North Macedonia" countrycode="MK" language="macedonian" codec="MP3"
+#EXTINF:-1 tvg-country="MK" tvg-language="macedonian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241108_165044336.jpg?alt=media&token=af90a123-dc5a-436e-a840-ed68b7e3e83f" country="North Macedonia" codec="MP3" bitrate="128" stream_type="generic" tags="macedonian,pop,rock,soft" homepage="http://www.nasatv.com.mk/",RFM 91.3 - North Macedonia
 http://213.133.109.18:10004/stream
-#EXTINF:0,Smooth FM Adelaide (AAC+ 128k) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/0YnRqYB/301372093-106105575559582-2328156488574036248-n.jpg" country="Australia" codec="AAC+" bitrate="128" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmadelaide",Smooth FM Adelaide (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC128.aac
-#EXTINF:0,Fraser Coast FM - Hervey Bay - 107.5 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/YdTtjqS/622af9292c11ab8ba9319c8c.webp" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="community radio,easy listening,local" homepage="https://www.frasercoast.fm/",Fraser Coast FM - Hervey Bay - 107.5 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4FCRAAC.aac
-#EXTINF:0,Wheelerz Net Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://play-lh.googleusercontent.com/593oaY3vi9R50zM2fnUvyIPEdaljbnuGbB_95NM1VCCB_09roetib1ont2AvHSSY1A=w600-h300-pc0xffffff-pd" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="hits,alternative,easy listening,pop,pop rock,rock" homepage="http://www.wheelerzradio.net/",Wheelerz Net Radio
 http://167.114.131.90:5448/stream/
-#EXTINF:0,Radio Art - Spa country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s247230/images/logoq.jpg" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Spa
 http://air-tunein.radioart.com/fSpa.mp3
-#EXTINF:0,24/7 Online Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://usercontent.one/wp/www.247onlineradio.com/wp-content/uploads/2020/02/247-Online-Radio-Station-Logo.jpg" country="United Kingdom" codec="MP3" bitrate="64" tags="chillout,easy listening,independent artists,lounge" homepage="https://www.247onlineradio.com/24-7-online-radio/",24/7 Online Radio
 https://ec3.yesstreaming.net:3585/stream
-#EXTINF:0,89.9 TheLight country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://thelight.com.au/assets/uploads/2020/03/Youtube-icon.png" country="Australia" codec="AAC+" bitrate="64" tags="christian,easy listening,music,pop,positive,religion,rock" homepage="https://thelight.com.au/",89.9 TheLight
 https://stream.thelight.com.au:8130/stream/
-#EXTINF:0,181.FM - Smooth AC country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="http://www.181.fm/",181.FM - Smooth AC
 http://listen.181fm.com/181-smoothac_128k.mp3
-#EXTINF:0,Exclusively Simon And Garfunkel country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="am pop,folk pop,singer-songwriter,soft pop,the sound of silence" homepage="https://play.exclusive.radio/",Exclusively Simon And Garfunkel
 https://streaming.exclusive.radio/er/simongarfunkle/icecast.audio
-#EXTINF:0,Smooth Bristol and Bath country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.smoothradio.com/bristol/",Smooth Bristol and Bath
 https://media-the.musicradio.com/SmoothBristolMP3
-#EXTINF:0,181.FM - The Breeze country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="http://www.181.fm/",181.FM - The Breeze
 http://listen.181fm.com/181-breeze_128k.mp3
-#EXTINF:0,Radio Art - New Age country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://www.radioart.com/templates/yootheme/cache/logo-2d9baf0b.png" country="Greece" codec="MP3" bitrate="96" tags="easy listening,instrumental,new age,relax" homepage="https://www.radioart.com/",Radio Art - New Age
 http://air.radioart.com/fNew_age.mp3
-#EXTINF:0,Exclusively Chicago country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="70s soft rock,80s soft rock,pop rock,rock" homepage="https://exclusive.radio/",Exclusively Chicago
 https://streaming.exclusive.radio/er/chicago/icecast.audio
-#EXTINF:0,Smooth Chill (UK) 48k AAC+ country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://assets.smoothradio.com/2020/16/smooth-chill-1587657338-editorial-mid-form-0.jpg" country="United Kingdom" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,easy listening,limited commercials,mobile" homepage="https://www.smoothradio.com/chill/",Smooth Chill (UK) 48k AAC+
 http://icecast.thisisdax.com/SmoothChill
-#EXTINF:0,2CHR - Cessnock - 96.5 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="AAC+" bitrate="128" tags="community radio,easy listening,music" homepage="https://www.2chr.org/",2CHR - Cessnock - 96.5 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2CHRAAC.aac
-#EXTINF:0,16Bit.FM EXB.1 country="Russia" countrycode="RU" language="English, Russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="English, Russian" tvg-logo="https://16bitfm.com/images/logo.png" country="Russia" codec="MP3" bitrate="192" tags="easy listening,friendly radio" homepage="http://16bitfm.com/",16Bit.FM EXB.1
 http://16bitfm.com:8000/exb1_mp3
-#EXTINF:0,Radio Art - Meditation country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s187596/images/logoq.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Meditation
 http://air-tunein.radioart.com/fMeditation.mp3
-#EXTINF:0,Crooner Radio Michael Buble country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2019/05/LOGO-CROONER-RADIO-WR-MICHAEL-BUBLE.jpg" country="France" codec="MP3" bitrate="128" tags="buble,crooner,crooner radio,crooners,michael,michael buble,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-michael-buble-webradio/",Crooner Radio Michael Buble
 http://croonerradio_michaelbuble.ice.infomaniak.ch/croonerradio-michaelbuble-midfi.mp3
-#EXTINF:0,Radio Art - Smooth Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/images/channels/Smooth_jazz.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="jazz,music,easy listening" homepage="https://www.radioart.com/",Radio Art - Smooth Jazz
 https://live.radioart.com/fSmooth_jazz.mp3
-#EXTINF:0,Exclusively Kenny G country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" tags="easy listening,jazz" homepage="https://you.radio/",Exclusively Kenny G
 https://nl4.mystreaming.net/er/kennyg/icecast.audio
-#EXTINF:0,#1 Splash Coffee country="Spain" countrycode="ES" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="american english,english" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,ambiental,chillout,easy listening,slow,splash" homepage="https://www.splashradio.eu/",#1 Splash Coffee
 https://ais-sa2.cdnstream1.com/2345_128.mp3
-#EXTINF:0,Radio S Easy country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/radio/Easy.png" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" tags="ballads,domaca,easy listening,soft pop,strana" homepage="https://www.radios.rs/digitalni-radio/41/easy",Radio S Easy
 https://stream.radios.rs:9044/stream
-#EXTINF:0,Bahana FM Ngawi country="Indonesia" countrycode="ID" language="bahasa indonesia" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQyyuhJ7WoyN_ccyGvIjCT2qUBtBNGzVlkA&usqp=CAU" country="Indonesia" codec="AAC+" bitrate="32" stream_type="generic" tags="easy listening,adult contemporary,koplo,news" homepage="https://www.bahanafmngawi.com/",Bahana FM Ngawi
 http://bahanafm.onlivestreaming.net:10450/live
-#EXTINF:0,Smooth FM Perth (AAC+ 48k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/RNPsVMH/301162825-100225646159865-7355344177527896705-n.jpg" country="Australia" codec="AAC+" bitrate="48" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmperth",Smooth FM Perth (AAC+ 48k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC48.aac
-#EXTINF:0,Australian Digital Radio Network - Easy Mix 2 (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Easy Mix 2 (MP3)
 http://abm22.com.au:8000/CONTAINER175
-#EXTINF:0,Radio AR Bali country="Indonesia" countrycode="ID" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/rb7qsaes7dmq.jpg" country="Indonesia" codec="AAC" bitrate="56" stream_type="generic" tags="easy listening,news,local radio" homepage="https://radioarbali.com/",Radio AR Bali
 https://live.radioarbali.com:8450/radioar
-#EXTINF:0,Technikum City country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="dab+,easy listening" homepage="http://www.radiotechnikum.at/",Technikum City
 https://stream.radiotechnikum.at/TECHCITY
-#EXTINF:0,Smooth Chill - Music to chill to country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/au.png" country="Australia" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,easy listening" homepage="https://www.radio-australia.org/gb/chill",Smooth Chill - Music to chill to
 https://media-ssl.musicradio.com/SmoothChill
-#EXTINF:0,The Best Of Easy country="United Arab Emirates" countrycode="AE" language="english" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="UNKNOWN" hls="1" tags="easy listening" homepage="https://you.radio/",The Best Of Easy
 https://drive.uber.radio/uber-app/starboxeasy/chunks.m3u8?
-#EXTINF:0,Sun 91.1 country="Anguilla" countrycode="AI" language="anguilla" codec="MP3"
+#EXTINF:-1 tvg-country="AI" tvg-language="anguilla" country="Anguilla" codec="MP3" bitrate="128" stream_type="generic" tags="pop,rock,soft,top 40" homepage="http://www.shoutcast.com/",Sun 91.1
 http://listen.digital-origin.com:8005/
-#EXTINF:0,Hot FM - Mildura - 106.7 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/9W994cz/3-HOT-2546971-config-background-image-1692685773.jpg" country="Australia" codec="AAC+" bitrate="128" tags="community radio,easy listening" homepage="https://hotfm.org.au/",Hot FM - Mildura - 106.7 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3HOTAAC.aac
-#EXTINF:0,Paradise FM 103.1 Curacao country="Curacao" countrycode="CW" language="willemstad" codec="MP3"
+#EXTINF:-1 tvg-country="CW" tvg-language="willemstad" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_131655662.jpg?alt=media&token=3b0fd44f-02ec-483e-b0c5-2842e00d4ea0" country="Curacao" codec="MP3" bitrate="192" stream_type="generic" tags="music,pop,soft,willemstad" homepage="https://paradisefm.cw/",Paradise FM 103.1 Curacao
 http://stream.paradisefm.cw/ParadiseFM
-#EXTINF:0,Radio Art - Smooth Bossa Nova country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="bossa nova,jazz,easy listening" homepage="https://www.radioart.com/",Radio Art - Smooth Bossa Nova
 https://live.radioart.com/fSmooth_bossa_nova.mp3
-#EXTINF:0,2NUR FM - Newcastle - 103.7 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/JHFXDXP/5e49ca2ce2ecc02a1d9f9eeb.webp" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="community radio,easy listening,university radio" homepage="https://www.2nurfm.com.au/",2NUR FM - Newcastle - 103.7 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2NURFMAAC.aac
-#EXTINF:0,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 128k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/ZBZD4yz/89102254-2856298334439483-8500983319628873728-n.jpg" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm915",Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC128.aac
-#EXTINF:0,CFMZ 96.3 "The New Classical FM" country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://classicalfm.ca/favicon.ico" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="baroque,classical,easy listening,opera,orchestral,romantic" homepage="https://classicalfm.ca/",CFMZ 96.3 "The New Classical FM"
 https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2
-#EXTINF:0,Stay.FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusYGyHO1SmhC2EZnxiKmaJOrBz0WaYzn04PhKXgJChNkDYFlu5RNxxk3p&s=10" country="Malaysia" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,hits,jazz,music,pop,soul" homepage="https://stayfm.com/",Stay.FM
 https://stayfm.com:8443/archive
-#EXTINF:0,რიონი FM country="Georgia" countrycode="GE" language="georgian" codec="MP3"
+#EXTINF:-1 tvg-country="GE" tvg-language="georgian" country="Georgia" codec="MP3" tags="folk music,soft music" homepage="https://radio.rionitv.com/",რიონი FM
 https://video.rionitv.com/s;stream
-#EXTINF:0,Radio Art - Love Smooth Jazz country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="jazz,love,easy listening" homepage="https://www.radioart.com/",Radio Art - Love Smooth Jazz
 https://live.radioart.com/fLove_smooth_jazz.mp3
-#EXTINF:0,Smooth FM Adelaide (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/0YnRqYB/301372093-106105575559582-2328156488574036248-n.jpg" country="Australia" codec="MP3" bitrate="96" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmadelaide",Smooth FM Adelaide (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE.mp3
-#EXTINF:0,The Penthouse country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.thepenthouse.fm/images/apple-touch-icon-114x114.png" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="jazz easy listening" homepage="https://www.thepenthouse.fm/",The Penthouse
 http://sc1.mystreamserver.com:8052/;?1400276246062.mp3
-#EXTINF:0,Smooth 105.6FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://i.postimg.cc/C1wKgw1w/Smooth.jpg" country="New Zealand" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.smoothfm.co.nz/",Smooth 105.6FM
 https://servidor26.brlogic.com:7110/live
-#EXTINF:0,Riduna-radio.com country="Guernsey" countrycode="GG" codec="MP3"
+#EXTINF:-1 tvg-country="GG" country="Guernsey" codec="MP3" bitrate="128" stream_type="generic" tags="country,news,local radio,pop,rock,easy listening" homepage="https://www.riduna-radio.com/",Riduna-radio.com
 https://stream.radio.co/sa70b464db/listen
-#EXTINF:0,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 48k) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/ZBZD4yz/89102254-2856298334439483-8500983319628873728-n.jpg" country="Australia" codec="AAC+" bitrate="48" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm915",Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 48k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC48.aac
-#EXTINF:0,Antenne Niedersachsen X-Mas country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="ambient,christmas,easy listening,holiday,instrumental,pop,seasonal,top 40" homepage="http://webradio.antenne.com/",Antenne Niedersachsen X-Mas
 http://stream.antenne.com/antenne-nds-event01/mp3-192/linux/
-#EXTINF:0,iLounge 24x7 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="lounge downtempo chillout ambient easy listening" homepage="https://ilounge.hgoor.duckdns.org/",iLounge 24x7
 https://ilounge.hgoor.duckdns.org/listen/ilounge24x7/radio.mp3
-#EXTINF:0,East Coast FM Haddington country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i0.wp.com/eastcoastfm.co.uk/wp-content/uploads/2015/11/ECFM-logo-master_P_2016_Thumb-e1447607310782.png?ssl=1" country="United Kingdom" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="easy listening" homepage="https://www.eastcoastfm.co.uk/",East Coast FM Haddington
 http://radio.canstream.co.uk:8117/live.mp3
-#EXTINF:0,Clasic Radio_Smooth -București country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://www.clasicradio.ro/logo/smooth.jpg" country="Romania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="easy listening" homepage="https://www.clasicradio.ro/",Clasic Radio_Smooth -București
 https://live.radioclasic.com/listen/radio_clasic_smooth/live.mp3
-#EXTINF:0,D2BS country="Netherlands" countrycode="NL" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-logo="https://d2bs.nl/images/D2BS.png" country="Netherlands" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening,electronic,pop,soul" homepage="https://d2bs.nl/",D2BS
 http://solid1.streamupsolutions.com:8041/d2bs
-#EXTINF:0,LiSTNR - 90s Soft Pop (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/KxSzyYy3/Li-STNR-Square-Tile-3000x3000-90s-SOFT-POP.jpg" country="Australia" codec="AAC" bitrate="130" hls="1" stream_type="hls" tags="90s,soft pop" homepage="https://play.listnr.com/station/90s-soft-pop",LiSTNR - 90s Soft Pop (HLS)
 http://sa46.scastream.com.au/live/790ssoftpop_128.stream/playlist.m3u8
-#EXTINF:0,Radio Art - George Handel country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/George_handel.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,easy listening,george handel" homepage="https://www.radioart.com/",Radio Art - George Handel
 http://air.radioart.com/fGeorge_handel.mp3
-#EXTINF:0,Radio Art - Yoga(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Yoga(2)
 http://air.radioart.com/fYoga.mp3
-#EXTINF:0,Positively Easy -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/ab269dc8-4a0c-4eaa-8529-f1105e72442c.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="lounge,easy listening" homepage="https://play.you.radio/station/1166",Positively Easy -om
 https://streaming.positivity.radio/pr/posieasy/icecast.audio
-#EXTINF:0,Tank FM - Kempsey - 103.1 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" country="Australia" codec="AAC+" bitrate="128" tags="oldies,community radio,country,easy listening,gospel,kids,rock,rock and roll" homepage="https://tankfm.org/",Tank FM - Kempsey - 103.1 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac
-#EXTINF:0,Triple H - Horsham - 96.5 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/pX3NxKf/2020-3-9-3-HHH-1500px.webp" country="Australia" codec="AAC+" bitrate="128" tags="community radio,easy listening" homepage="https://www.tripleh965fm.org.au/",Triple H - Horsham - 96.5 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3HHHAAC.aac
-#EXTINF:0,Smooth 80s Australia (AAC+ 128k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7gRQNcT/smooth80s.png" country="Australia" codec="AAC+" bitrate="128" tags="80s,easy listening" homepage="https://smooth.com.au/station/smooth80s",Smooth 80s Australia (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac
-#EXTINF:0,Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 128k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/pPjxdHL/87942553-2883129141777223-4694288285457973248-n.jpg" country="Australia" codec="AAC+" bitrate="128" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm953",Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC128.aac
-#EXTINF:0,Oxygen Spencer-Hill country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening,italo,pop,soundtrack" homepage="https://oxygenmusic.hu/",Oxygen Spencer-Hill
 https://oxygenmusic.hu:8443/oxygenspencerhillzenek
-#EXTINF:0,Smooth FM Brisbane (AAC+ 320k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="AAC+" bitrate="320" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmbrisbane",Smooth FM Brisbane (AAC+ 320k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC320.aac
-#EXTINF:0,Star Classic Radio GR country="Greece" countrycode="GR" language="Greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="Greek" tvg-logo="https://starclassic.gr/wp-content/uploads/2023/03/starclassic_logo_long_40-px_white_bgr.jpg" country="Greece" codec="MP3" bitrate="128" tags="ballads,slow,soft music" homepage="https://starclassic.gr/",Star Classic Radio GR
 https://starclassicserver2021.radioca.st/stream
-#EXTINF:0,4YOU - Rockhampton - 98.5 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/myFcpPp/630881174b5e3218503383ec.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening" homepage="https://www.4you.org.au/",4YOU - Rockhampton - 98.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4YOU.mp3
-#EXTINF:0,Tank FM - Kempsey - 103.1 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" country="Australia" codec="MP3" bitrate="128" tags="oldies,community radio,country,easy listening,gospel,kids,rock,rock and roll" homepage="https://tankfm.org/",Tank FM - Kempsey - 103.1 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3
-#EXTINF:0,Radio Art - Pyotr Tchaikovsky country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,easy listening" homepage="https://www.radioart.com/",Radio Art - Pyotr Tchaikovsky
 http://air.radioart.com/fPyotr_tchaikovsky.mp3
-#EXTINF:0,Exclusively Lionel Richie country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,quiet storm,rnb,soul" homepage="https://play.exclusive.radio/",Exclusively Lionel Richie
 https://streaming.exclusive.radio/er/lionelrichie/icecast.audio
-#EXTINF:0,Crooner Radio Celine Dion country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-CELINE-DION-1.jpg" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="celine,celine dion,crooner,crooners,dion,female vocals,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-celine-dion-webradio/",Crooner Radio Celine Dion
 http://croonerradio_celinedion.ice.infomaniak.ch/croonerradio-celinedion-midfi.mp3
-#EXTINF:0,Power Ace Radio country="United Kingdom" countrycode="GB" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english,french" tvg-logo="https://www.poweraceradio.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" tags="world,easy listening,jazz,reggae,reggaeton,soul" homepage="https://www.poweraceradio.com/",Power Ace Radio
 https://music-station.live/radio/8030/radio.mp3
-#EXTINF:0,Radio Broadgreen country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="160" tags="ac,oldies,community radio,easy listening" homepage="https://radiobroadgreeen.com/",Radio Broadgreen
 http://europa.shoutca.st:8324/;
-#EXTINF:0,Oxygen Lounge country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,easy listening,lounge" homepage="https://oxygenmusic.hu/",Oxygen Lounge
 https://oxygenmusic.hu:8443/oxygenlounge
-#EXTINF:0,Radio Art - Lute country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/templates/yootheme/cache/logo-2d9baf0b.png" country="Greece" codec="MP3" bitrate="96" tags="classical,easy listening,ambient" homepage="https://www.radioart.com/",Radio Art - Lute
 http://air.radioart.com/fLute.mp3
-#EXTINF:0,CFAM 950 Altona， MB country="Canada" countrycode="CA" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="CA" tvg-logo="https://www.pembinavalleyonline.com/assets/pembinavalley/apple-icon-120x120-77936dc241735282db8ef97db14139877612a7baedf342b6b6d89672549f9043.png" country="Canada" codec="AAC+" bitrate="64" hls="1" stream_type="hls" tags="easy listening" homepage="https://www.pembinavalleyonline.com/cfam",CFAM 950 Altona, MB
 https://goldenwest.leanstream.co/goldenwest/CFAMAM.stream/playlist.m3u8
-#EXTINF:0,Radio Eastern FM - Croydon， Melbourne - 98.1 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/LdgnjVs/6657bb4621d4053c389c0b69.webp" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="community radio,easy listening" homepage="https://www.radioeasternfm.com.au/",Radio Eastern FM - Croydon, Melbourne - 98.1 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3ECBAAC.aac
-#EXTINF:0,VIP Radio GR country="Greece" countrycode="GR" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://www.vipradio.gr/images/logo.png" country="Greece" codec="AAC" bitrate="128" tags="soft music" homepage="https://www.vipradio.gr/",VIP Radio GR
 https://stream3.proradio.gr/listen/vipradio/vipHQ?refresh=1729198569592
-#EXTINF:0,RBS Radio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,regional" homepage="https://www.rbsradio.be/",RBS Radio
 http://streams.movemedia.eu/rbs
-#EXTINF:0,StarBox Easy country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://starbox.radio/",StarBox Easy
 https://drive.uber.radio/uber/starboxeasy/icecast.audio
-#EXTINF:0,Radio Art - Healing(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Healing(2)
 http://air.radioart.com/fHealing.mp3
-#EXTINF:0,Radio Art - Aura(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Aura(2)
 http://air.radioart.com/fAura.mp3
-#EXTINF:0,Smooth FM Brisbane (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/4sf2VtL/300351188-127081350061367-3496605637001018922-n.jpg" country="Australia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmbrisbane",Smooth FM Brisbane (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE.mp3
-#EXTINF:0,Radio Art - Joseph Haydn country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,easy listening" homepage="https://www.radioart.com/",Radio Art - Joseph Haydn
 http://air.radioart.com/fJoseph_haydn.mp3
-#EXTINF:0,Radio Arya country="Italy" countrycode="IT" codec="MP3"
+#EXTINF:-1 tvg-country="IT" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="easy listening,pop,rock,jazz,webradio" homepage="https://radioarya.it/",Radio Arya
 https://radioarya.it/listen/radio_arya/radio.mp3
-#EXTINF:0,Radio Maya Online country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,jazz,latin salsa,music,pop" homepage="https://www.facebook.com/",Radio Maya Online
 http://s1.cmesolution.my:5266/
-#EXTINF:0,Hrvatski radio - Pop glazba country="Croatia" countrycode="HR" language="croatian" codec="MP3"
+#EXTINF:-1 tvg-country="HR" tvg-language="croatian" tvg-logo="https://radio.hrt.hr/static/pop.jpg" country="Croatia" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,pop,rock" homepage="https://radio.hrt.hr/stream/26",Hrvatski radio - Pop glazba
 http://27783.live.streamtheworld.com:3690/HR_POP_SC
-#EXTINF:0,Smooth FM 91.5 - Melbourne - 91.5 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/ZBZD4yz/89102254-2856298334439483-8500983319628873728-n.jpg" country="Australia" codec="MP3" bitrate="96" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm915",Smooth FM 91.5 - Melbourne - 91.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915.mp3
-#EXTINF:0,Radio Art - 21st Century country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,culture,easy listening" homepage="https://www.radioart.com/",Radio Art - 21st Century
 http://air.radioart.com/f21st_Century.mp3
-#EXTINF:0,Radio Art - 20th Century country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="classical,culture,easy listening" homepage="https://www.radioart.com/",Radio Art - 20th Century
 http://air.radioart.com/f20th_Century.mp3
-#EXTINF:0,Hybrid Radio country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.radiohybrid.net/favicon.ico" country="Italy" codec="MP3" bitrate="128" tags="easy listening" homepage="https://www.radiohybrid.net/",Hybrid Radio
 https://nr9.newradio.it/proxy/content?mp=/stream
-#EXTINF:0,Chill-Radio country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" country="New Zealand" codec="AAC" bitrate="48" stream_type="generic" tags="chillout,relax,easy listening" homepage="https://www.smoothradio.com/chill/",Chill-Radio
 https://media-sov.musicradio.com/Chill
-#EXTINF:0,Sky Radio Smooth Hits country="Netherlands" countrycode="NL" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" tvg-logo="http://www.skyradio.nl/favicon.ico" country="Netherlands" codec="AAC+" bitrate="64" stream_type="generic" tags="easy listening" homepage="http://www.skyradio.nl/",Sky Radio Smooth Hits
 http://22713.live.streamtheworld.com/SRGSTR15AAC_SC
-#EXTINF:0,Wey Valley country="United Kingdom" countrycode="GB" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://www.weyvalleyradio.uk/favicon.ico" country="United Kingdom" codec="AAC+" bitrate="64" tags="easy listening,pop" homepage="https://www.weyvalleyradio.uk/l",Wey Valley
 https://stream.readyformed.com:8443/wey1
-#EXTINF:0,Soy un Clasico country="Argentina" countrycode="AR" language="español argentina,español internacional" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,español internacional" tvg-logo="https://streaminglocucionar.com/portal/images/logos/soyunclasico.png" country="Argentina" codec="AAC+" bitrate="32" stream_type="generic" tags="80s soft rock,soft music,soft pop" homepage="http://soyunclasico.com.ar/",Soy un Clasico
 https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream
-#EXTINF:0,Radio Art - Aura country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Aura
 http://air-tunein.radioart.com/fAura.mp3
-#EXTINF:0,WAI FM Bidayuh country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8pbcoyYJNxHDp-knMnAy2Nolw0_8MjY5DRQ&usqp=CAU" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="oldies,rock,easy listening,jazz,local government,news,pop,pop rock,hits" homepage="https://waifmbidayuh.rtm.gov.my/",WAI FM Bidayuh
 http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
-#EXTINF:0,Radio Art - Spa(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ambient,instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Spa(2)
 http://air.radioart.com/fSpa.mp3
-#EXTINF:0,RMF 5 Lagodne Przeboje + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="soft pop" homepage="http://www.rmfon.pl/play,97",RMF 5 Lagodne Przeboje + FAKTY
 http://31.192.216.8/RMF5F
-#EXTINF:0,Play Radio MNE Soft country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,soft music" homepage="https://www.playradio.me/",Play Radio MNE Soft
 https://stream.playradio.me:8443/soft.mp3
-#EXTINF:0,Great Southern FM - Albany - 100.9 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/wrFRWxV8/67c4f8a8d93c99fd1cda00b2.webp" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="blues,rock,classical,community radio,country,easy listening,entertainment,first nations,gospel,news,jazz,local,weather" homepage="https://www.greatsouthernfm.com/",Great Southern FM - Albany - 100.9 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/6CRAAAC.aac
-#EXTINF:0,Smooth FM Perth (AAC+ 128k) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/RNPsVMH/301162825-100225646159865-7355344177527896705-n.jpg" country="Australia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmperth",Smooth FM Perth (AAC+ 128k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC128.aac
-#EXTINF:0,Valley FM - Parkes & Forbes - 97.9 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/kQQHCRw/Valley-FM-Logo-Large.jpg" country="Australia" codec="MP3" bitrate="32" tags="community radio,country,easy listening,oldies" homepage="https://www.valleyfm.org.au/",Valley FM - Parkes & Forbes - 97.9 FM (MP3)
 http://valleyfmstream.primcast.com:6674/;stream.mp3
-#EXTINF:0,Radio 101 Soft Sound country="Croatia" countrycode="HR" language="croatian" codec="MP3"
+#EXTINF:-1 tvg-country="HR" tvg-language="croatian" tvg-logo="https://radio101.hr/favicon.ico" country="Croatia" codec="MP3" bitrate="192" stream_type="generic" tags="rock,soft sound" homepage="https://radio101.hr/",Radio 101 Soft Sound
 https://live.radio101.hr:8020/
-#EXTINF:0,Radiopod Fediverse country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radiopod.top/radiopod.png" country="Hungary" codec="MP3" tags="jazz,easy listening,talk,variety" homepage="https://radiopod.top/",Radiopod Fediverse
 https://radiopod.top/radio.mp3
-#EXTINF:0,Radio Art - Eric Satie country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,easy listening" homepage="https://www.radioart.com/",Radio Art - Eric Satie
 http://air.radioart.com/fEric_satie.mp3
-#EXTINF:0,Triple H - Horsham - 96.5 FM (MP3) country="Australia" countrycode="AU" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/pX3NxKf/2020-3-9-3-HHH-1500px.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening" homepage="https://www.tripleh965fm.org.au/",Triple H - Horsham - 96.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3HHH.mp3
-#EXTINF:0,1000 Melodien country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="http://1000melodien.de/apple-icon-120x120.png" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,easy listening,instrumental" homepage="http://1000melodien.de/",1000 Melodien
 http://stream.laut.fm/1000melodien
-#EXTINF:0,Only Romantic Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" tvg-logo="https://assets.laut.fm/93a555fdbfdebbd23ad4d262bf03881f?t=_80x80" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,lovesongs,pop" homepage="https://laut.fm/",Only Romantic Radio
 https://stream.laut.fm/only-romantic-radio
-#EXTINF:0,Fraser Coast FM - Hervey Bay - 107.5 FM (MP3) country="Australia" countrycode="AU" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/YdTtjqS/622af9292c11ab8ba9319c8c.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening,local" homepage="https://www.frasercoast.fm/",Fraser Coast FM - Hervey Bay - 107.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4FCR.mp3
-#EXTINF:0,Australian Digital Radio Network - Easy Instrumental (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening,instrumental" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Easy Instrumental (MP3)
 http://abm21.com.au:8000/CONTAINER119
-#EXTINF:0,Létt Bylgjan country="Iceland" countrycode="IS" language="icelandic" codec="AAC+"
+#EXTINF:-1 tvg-country="IS" tvg-language="icelandic" country="Iceland" codec="AAC+" bitrate="98" stream_type="aac_direct" tags="easy listening,local music" homepage="http://lettbylgjan.visir.is/",Létt Bylgjan
 http://icecast.365net.is:8000/orbLettBylgjan.aac
-#EXTINF:0,Rose City FM - Warwick - 89.3 FM (MP3) country="Australia" countrycode="AU" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/jhSr5Vs/4-SDB-2546771-config-station-logo-image-1659310492.png" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening" homepage="https://www.rosecityfm.org.au/",Rose City FM - Warwick - 89.3 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4SDB.mp3
-#EXTINF:0,Australian Digital Radio Network - Jazz (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening,jazz" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Jazz (MP3)
 http://abm21.com.au:8000/CONTAINER121
-#EXTINF:0,Gem FM - Bowen - 95.1 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://www.951gemfm.org/favicon.ico" country="Australia" codec="MP3" bitrate="128" tags="community radio,easy listening" homepage="https://www.951gemfm.org/",Gem FM - Bowen - 95.1 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4GEM.mp3
-#EXTINF:0,Mix 93.8 FM country="South Africa" countrycode="ZA" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="ZA" tvg-language="english" country="South Africa" codec="AAC" stream_type="aac_direct" tags="adult contemporary,easy listening,electronic" homepage="http://mixfm.co.za/",Mix 93.8 FM
 https://edge.iono.fm/xice/113_medium.aac
-#EXTINF:0,Radio Mix 90.1 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152219338.jpg?alt=media&token=75e6cd7a-5213-4c68-afe8-fbe9968b6dc8" country="Paraguay" codec="AAC" bitrate="32" hls="1" stream_type="hls" tags="music,pop,rock,soft" homepage="https://radiomix.com.py/",Radio Mix 90.1 FM
 https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8
-#EXTINF:0,4YOU - Rockhampton - 98.5 FM (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="AAC+" bitrate="128" tags="community radio,easy listening" homepage="https://www.4you.org.au/",4YOU - Rockhampton - 98.5 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/4YOUAAC.aac
-#EXTINF:0,Smooth FM Perth (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/RNPsVMH/301162825-100225646159865-7355344177527896705-n.jpg" country="Australia" codec="MP3" bitrate="96" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmperth",Smooth FM Perth (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH.mp3
-#EXTINF:0,Smooth 80s Australia (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7gRQNcT/smooth80s.png" country="Australia" codec="MP3" bitrate="96" tags="80s,easy listening" homepage="https://smooth.com.au/station/smooth80s",Smooth 80s Australia (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S.mp3
-#EXTINF:0,Totally Radio - Easy (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7GT6nrZ/Easy-2017-nyk468hxd4jmibnhq05llse8xal7g55mon8ph5x2sg.png" country="Australia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="easy listening" homepage="https://totallyradio.com.au/Easy/",Totally Radio - Easy (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_EASY_S01AAC.aac
-#EXTINF:0,Taliferro Music Radio country="United States" countrycode="US" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://music.taliferro.com/img/favicon.ico" country="United States" codec="UNKNOWN" hls="1" tags="lounge downtempo chillout ambient easy listening" homepage="https://music.taliferro.com/",Taliferro Music Radio
 https://radio.taliferro.com/hls/downtempo/index.m3u8
-#EXTINF:0,Australian Digital Radio Network - Easy Vocal (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening,vocal" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Easy Vocal (MP3)
 http://abm21.com.au:8000/CONTAINER120
-#EXTINF:0,Бурлеск FM country="Russia" countrycode="RU" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" country="Russia" codec="MP3" bitrate="128" tags="easy listening,jazz,music,pop,tango" homepage="http://www.burlesquefm.com/",Бурлеск FM
 http://burlesquefm.ru:8000/radio
-#EXTINF:0,SKGLOBE.NET | SENSES country="Greece" countrycode="GR" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" country="Greece" codec="AAC" bitrate="64" stream_type="generic" tags="bossa nova,bossanova,lounge,easy listening,smooth lounge,trip hop,trip-hop,triphop" homepage="https://skglobe.net/",SKGLOBE.NET | SENSES
 https://smartstream.link/senses
-#EXTINF:0,Smooth FM 95.3 - Sydney - 95.3 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/pPjxdHL/87942553-2883129141777223-4694288285457973248-n.jpg" country="Australia" codec="MP3" bitrate="96" tags="easy listening" homepage="https://smooth.com.au/station/smoothfm953",Smooth FM 95.3 - Sydney - 95.3 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953.mp3
-#EXTINF:0,Radio Art - Stress Relief country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" tvg-logo="https://cdn-profiles.tunein.com/s138805/images/logoq.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="instrumental,soft music" homepage="https://www.radioart.com/",Radio Art - Stress Relief
 http://air-tunein.radioart.com/fStress_relief.mp3
-#EXTINF:0,Smooth FM Adelaide (AAC+ 48k) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/0YnRqYB/301372093-106105575559582-2328156488574036248-n.jpg" country="Australia" codec="AAC+" bitrate="48" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmadelaide",Smooth FM Adelaide (AAC+ 48k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC48.aac
-#EXTINF:0,Smooth 80s Australia (AAC+) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/7gRQNcT/smooth80s.png" country="Australia" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="80s,easy listening" homepage="https://smooth.com.au/station/smooth80s",Smooth 80s Australia (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC.aac
-#EXTINF:0,CJRB 1220 Boissevain， MB country="Canada" countrycode="CA" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://goldenweststreaming.com/cjrb/console/img/cjrb-logo.svg" country="Canada" codec="AAC+" bitrate="63" tags="oldies,easy listening" homepage="https://www.discoverwestman.com/cjrb",CJRB 1220 Boissevain, MB
 https://goldenwest.leanstream.co/CJRBAM
-#EXTINF:0,Smooth FM Brisbane (AAC+ 48k) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/4sf2VtL/300351188-127081350061367-3496605637001018922-n.jpg" country="Australia" codec="AAC+" bitrate="48" tags="easy listening" homepage="https://smooth.com.au/station/smoothfmbrisbane",Smooth FM Brisbane (AAC+ 48k)
 http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC48.aac
-#EXTINF:0,潍坊市潍城区 FM100.8城市之声 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2019/0225/20190225094045.jpeg" country="China" codec="MP3" tags="auto,easy listening,enjoy,entertainment,music,traffic,traffic radio broadcast" homepage="http://www.wfdaily.net.cn/content/node_21746_2.htm",潍坊市潍城区 FM100.8城市之声
 https://lhttp.qtfm.cn/live/20211696/64k.mp3
-#EXTINF:0,VINTAGE SOFT country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_320d9822b87440c49c7cffdac32339e6~mv2.png/v1/fill/w_600,h_337,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO%20VINTAGE%20SOFT_arte%20web%20.png" country="Brazil" codec="MP3" bitrate="96" tags="soft" homepage="https://www.webvintageradio.com/",VINTAGE SOFT
 https://servidor37.brlogic.com:7020/live
-#EXTINF:0,Akaroa World Radio country="New Zealand" countrycode="NZ" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s86464/images/logod.jpg?t=152329" country="New Zealand" codec="AAC" stream_type="generic" tags="easy listening" homepage="https://www.akaroaradio.co.nz/",Akaroa World Radio
 https://n07.radiojar.com/k0t12bsns1duv?rj-ttl=5&rj-tok=AAABf7nGP10A7NK4A0_6v63i4w
-#EXTINF:0,MoyChay country="Russia" countrycode="RU" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="UNKNOWN" hls="1" tags="ambient,chillstep,easy listening,electronic,ethnic,soul,minimal wave,psychill,relax" homepage="https://moychay.ru/",MoyChay
 https://r.moychay.ru/radio.m3u8
-#EXTINF:0,Australian Digital Radio Network - Easy Oldies (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening,oldies" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Easy Oldies (MP3)
 http://abm21.com.au:8000/CONTAINER122
-#EXTINF:0,MC2 Unforgettable Channel country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://www.rmc2.net/wp-content/uploads/2020/08/10_UNF_1200px.jpg" country="Italy" codec="MP3" tags="easy listening" homepage="https://www.rmc2.net/webradio/mc2-unforgettable/",MC2 Unforgettable Channel
 https://stream.rcs.revma.com/nt1qhvnp81uvv
-#EXTINF:0,Lounge countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="generic" tags="Relax Soft Calm Ambient Elegant Refined Easy lounge    soft calm ambient elegant refined easy",Lounge
 http://radio.anim8.gr:1570/stream
-#EXTINF:0,ctuSlow countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening",ctuSlow
 http://ams-pioneer02.dedicateware.com:1460/stream
-#EXTINF:0,Henk's Streaming Audio. countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="icecast" tags="Dutch Folk Easy Listening Evergreens Instrumentals",Henk's Streaming Audio.
 http://stream.henksplace.nl:8000/HSA
-#EXTINF:0,LiteFavorites.com - Today's Hits & Yesterday's Favorites country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="128" stream_type="icecast" tags="Pop Rock 80s 90s 2000s Hits Soft Easy Lite" homepage="http://www.LiteFavorites.com/",LiteFavorites.com - Today's Hits & Yesterday's Favorites
 http://das-edge35-sa25-dal03.cdnstream.com:80/1255_128?fromyp=true
-#EXTINF:0,Beautiful Music 101 countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening",Beautiful Music 101
 http://radio.streemlion.com:1660/stream
-#EXTINF:0,At Work 104 - Your All Day Office Music Station! - A Star104.net Station countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="icecast" tags="easy listening",At Work 104 - Your All Day Office Music Station! - A Star104.net Station
 http://das-edge27-sa23-lax02.cdnstream.com:80/1067_128?fromyp=true
-#EXTINF:0,WFLM， The World's Finest Listening Music countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening",WFLM, The World's Finest Listening Music
 http://radio.streemlion.com:2100/stream
-#EXTINF:0,RTL 102.5 RomeoAndJuliet countrycode="XX" codec="AAC+"
+#EXTINF:-1 tvg-country="XX" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="easy listening",RTL 102.5 RomeoAndJuliet
 http://streaming504.radionomy.com:80/rtl-1025-romeoandjuliet_48.aac
-#EXTINF:0,.113FM Kofi Haus country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="128" stream_type="icecast" tags="easy listening" homepage="https://www.113.fm",.113FM Kofi Haus
 http://113fm.cdnstream1.com:80/1728_128?fromyp=true
-#EXTINF:0,SUNSET JAZZ RADIO country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" country="France" codec="MP3" bitrate="128" tags="soft jazz  100% vocal" homepage="http://www.sunset-jazz-radio.com/",SUNSET JAZZ RADIO
 https://radio2.vip-radios.fm:18077/stream-mp3-SunsetJazz
-#EXTINF:0,Uturn Radio: Classic Rock Music country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="MP3" bitrate="192" stream_type="generic" tags="classic rock rock soft rock hard rock" homepage="http://www.classicrock.com.es",Uturn Radio: Classic Rock Music
 http://listen.uturnradio.com:7000/classic_rock
-#EXTINF:0,Radio Diamante country="Peru" countrycode="PE" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="english,spanish" country="Peru" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening,rock" homepage="https://radiodiamanteperu.com/",Radio Diamante
 https://stream.zeno.fm/8s6b3v091k8uv
-#EXTINF:0,WEST COAST countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="generic" tags="oldies soft rock",WEST COAST
 http://radio10.pro-fhi.net:9101/192stream
-#EXTINF:0,Play Radio SOFT country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="easy,soft" homepage="https://www.playradio.rs/",Play Radio SOFT
 https://stream.playradio.rs:8443/soft.mp3
-#EXTINF:0,Smooth Moods countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="64" stream_type="generic" tags="easy listening",Smooth Moods
 https://s25.ssl-stream.com:8090/radio.mp3
-#EXTINF:0,Arabella RELAX countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streams.arabella.at/favicon.ico" codec="MP3" stream_type="generic" tags="easy listening",Arabella RELAX
 http://frontend.streams.arabella.at/arabella-relax/stream/mp3?aggregator=icecastdirectory

@@ -1,48 +1,48 @@
 #EXTM3U
 # PACK: 白噪静心电台包
-#EXTINF:0,intra Nature Radio - Meditation， Nature Sounds， Relaxation， Spa and Sleep Music country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="http://intranature.com/favicon.ico" country="United States" codec="MP3" bitrate="64" stream_type="generic" tags="nature" homepage="http://intranature.com/",intra Nature Radio - Meditation, Nature Sounds, Relaxation, Spa and Sleep Music
 http://nap.casthost.net:8793/stream
-#EXTINF:0,NATURE RADIO SLEEP country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,bird,city,easy listening,forest,italy,meditation,natura,natural,nature,new age,ocean,rain,relax,rome,sleep,soft,suoni" homepage="https://natureradiosleep.weebly.com/",NATURE RADIO SLEEP
 https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
-#EXTINF:0,MyNoise Rainy Day country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Rainy Day
 http://rainyday.radio.mynoise.net/
-#EXTINF:0,Radio Nature country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://www.radio.pl/300/radionature.png" country="Spain" codec="MP3" bitrate="128" stream_type="aac_direct" tags="ambient,chillout,meditation,nature,relax,zen" homepage="http://radionature.weebly.com/",Radio Nature
 https://stream.zeno.fm/3ac97ysh6f0uv.aac
-#EXTINF:0,Ambi Nature Radio country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://cdn-radiotime-logos.tunein.com/s266086d.png" country="Switzerland" codec="MP3" bitrate="320" stream_type="generic" tags="field recording,nature,sounds of nature" homepage="https://www.ambinature.xyz/",Ambi Nature Radio
 https://nature-rex.radioca.st/stream
-#EXTINF:0,MyNoise Zen Garden country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Zen Garden
 http://zengarden.radio.mynoise.net/
-#EXTINF:0,MyNoise Ocean Waves country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Ocean Waves
 http://oceanwaves.radio.mynoise.net/
-#EXTINF:0,Klassik Radio country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://static-assets.iamrad.io/klassikradio/1648817852231/icons/icon_64.a00w80w0000.png" country="Germany" codec="MP3" stream_type="generic" tags="sounds of nature" homepage="https://select.klassikradio.de/senderwelten/zen",Klassik Radio
 http://stream.klassikradio.de/nature/mp3-128
-#EXTINF:0,Nature Radio Rain country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,nature,rainorshine,relax,relaxation music,sounds of nature" homepage="https://radiosuitenetwork.torontocast.stream/nature-radio-rain/",Nature Radio Rain
 https://maggie.torontocast.com:2020/stream/natureradiorain
-#EXTINF:0,Phaune radio country="France" countrycode="FR" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://phauneradio.com/wp-content/uploads/cropped-phaune-favicon-180x180.png" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="sounds of nature,sounds of the wild" homepage="http://phauneradio.com/",Phaune radio
 http://stream.phauneradio.com/phaune_128
-#EXTINF:0,MyNoise Pure Nature country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Pure Nature
 https://purenature-mynoise.radioca.st/stream
-#EXTINF:0,LiSTNR - Light Rain [Soundscapes] (HLS) country="Australia" countrycode="AU" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/ZbmcWLG/Li-STNR-Square-Tile-3000x3000-LIGHT-RAIN.jpg" country="Australia" codec="AAC" bitrate="130" hls="1" stream_type="hls" tags="ambient,light rain,soundscape" homepage="https://play.listnr.com/station/light-rain",LiSTNR - Light Rain [Soundscapes] (HLS)
 http://sa46.scastream.com.au/live/lightrain_128.stream/playlist.m3u8
-#EXTINF:0,24/7 Country Walks Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.247onlineradio.com/wp-content/uploads/2023/04/247-Country-Walks.jpg" country="United Kingdom" codec="MP3" bitrate="64" stream_type="generic" tags="environnement,meditation,nature,ambient" homepage="https://www.247onlineradio.com/24-7-online-radio-group-stations/24-7-country-walks-radio/",24/7 Country Walks Radio
 https://ec6.yesstreaming.net:1585/stream
-#EXTINF:0,24/7 Seawaves Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.247natureradio.com/wp-content/uploads/2021/09/247-Seawaves-Radio.jpg" country="United Kingdom" codec="MP3" bitrate="64" stream_type="generic" tags="meditation,nature,ambient,seawaves" homepage="https://www.247natureradio.com/24-7-seawaves-radio/",24/7 Seawaves Radio
 https://ec6.yesstreaming.net:1505/stream
-#EXTINF:0,Sleepscapes |Rain country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="64" tags="ambient,nature sounds" homepage="https://www.willstare.com/sleep/",Sleepscapes |Rain
 https://stream.willstare.com:8850/;
-#EXTINF:0,Radio Relax - Nature country="Moldova" countrycode="MD" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-logo="https://radiorelax.md/front-assets/favicon/apple-touch-icon.png" country="Moldova" codec="AAC" bitrate="128" tags="ambient,nature" homepage="https://radiorelax.md/",Radio Relax - Nature
 https://radio8.dixi.md/listen/relax_ice_arena/relaxicearena128.aac
-#EXTINF:0,24/7 Nature Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.getmeradio.com/stations/247natureradio-4493/logos/512x512.png" country="United Kingdom" codec="MP3" bitrate="64" stream_type="generic" tags="environment,nature" homepage="https://www.247natureradio.com/",24/7 Nature Radio
 https://ec3.yesstreaming.net:3545/stream
-#EXTINF:0,SeaSalt country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://zupimages.net/up/20/06/gczx.jpg" country="Germany" codec="MP3" bitrate="128" tags="nature,ocean" homepage="http://www.laut.fm/seasaltradio",SeaSalt
 http://stream.laut.fm/seasaltradio
-#EXTINF:0,Klassik Radio - Nature country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25028q.png" country="Germany" codec="MP3" tags="nature,sounds" homepage="http://www.klassikradio.de/",Klassik Radio - Nature
 http://stream.klassikradio.de/nature/mp3-128/www.klassikradio.de/
-#EXTINF:0,Naturmacher Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://workloom.de/media/radio/logo512.png" country="Germany" codec="MP3" bitrate="192" tags="kids,entspannung,familie,family,folk,kinder,nature,pop,ambient" homepage="https://workloom.de/radio/live/",Naturmacher Radio
 https://workloom.de/radio/live.mp3
-#EXTINF:0,MANARADIO country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://mana.bzh/favicon.png" country="France" codec="MP3" bitrate="192" tags="ambiance,ambient,associatif,breizh,bretagne,ess,nature,solidarite" homepage="https://mana.bzh/",MANARADIO
 https://radio.mana.bzh/listen/mana/radio.mp3
-#EXTINF:0,Radio Dreamland country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" tags="music,nature,spiritual,talk,torino" homepage="http://www.radiodreamland.it/",Radio Dreamland
 https://dreamsiteradiocp3.com/proxy/dreamland?mp=/stream
-#EXTINF:0,Arty country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="sounds of nature" homepage="https://www.arty.gr/",Arty
 https://radio.streamings.gr/proxy/artyradio?mp=/stream

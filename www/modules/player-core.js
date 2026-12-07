@@ -1694,7 +1694,7 @@
             } else if (station.loudness_db != null && typeof window.initializeWithPresetGain === 'function') {
                 window.initializeWithPresetGain(Math.pow(10, station.loudness_db / 20));
             }
-        }).catch(err => {
+        }).catch(async err => {
             console.error('播放失败:', err, '| url:', (actualUrl || '').substring(0, 120));
 
             // NotSupportedError + 当前走代理 → 降级直连重试一次
@@ -1705,7 +1705,13 @@
                     if (directUrl && directUrl.startsWith('https://')) {
                         console.warn('[降级] 代理播放失败，尝试直连:', directUrl.substring(0, 80));
                         if (/\.m3u8(\?|$)/i.test(directUrl)) {
-                            // HLS 不走代理，直连用 HLS.js
+                            // HLS 不走代理，直连用 HLS.js（hls.js 已按需加载，此处兜底等待）
+                            try {
+                                if (typeof Hls === 'undefined' && typeof window._ensureHlsLoaded === 'function') {
+                                    await window._ensureHlsLoaded();
+                                }
+                            } catch (eHls) { console.warn('[降级] HLS.js 加载失败:', eHls.message); }
+                            if (typeof Hls === 'undefined') return;
                             const hls = new Hls();
                             hls.loadSource(directUrl);
                             hls.attachMedia(audio);

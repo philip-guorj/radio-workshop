@@ -1,226 +1,226 @@
 #EXTM3U
 # PACK: 儿童电台包
-#EXTINF:0,radio achkid fm راديوأشكيدإف إم country="Morocco" countrycode="MA" codec="MP3"
+#EXTINF:-1 tvg-country="MA" tvg-logo="https://radiolive.ma/logos/achkid-fm.png" country="Morocco" codec="MP3" bitrate="128" stream_type="generic" tags="achkidfm,antinea radio,radio amazigh,radio berbere,radio maghreb,radio maroc,radio marocaine,radio plus agadir" homepage="https://www.facebook.com/achkidfm",radio achkid fm راديوأشكيدإف إم
 https://stream.zeno.fm/7nqu31p6xg0uv
-#EXTINF:0,dinamo.fm sleep country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" tags="ambient,chillout,lullaby,sleep,zen" homepage="http://www.dinamo.fm/",dinamo.fm sleep
 http://channels.dinamo.fm/sleep-mp3
-#EXTINF:0,Fun Kids country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_211904850.jpg?alt=media&token=bcf08431-92fb-47f1-9703-5779d8e83bce" country="United Kingdom" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids" homepage="https://www.funkidslive.com/",Fun Kids
 https://listen-funkids.sharp-stream.com/funkids.mp3
-#EXTINF:0,Fun Radio For Kids - Bedtime Stories country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://forkids.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="books,kids,radio reading service,reading,readings,soft,spoken word,stories,storytelling,talk" homepage="https://forkids.radio/",Fun Radio For Kids - Bedtime Stories
 https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio
-#EXTINF:0,Positively Sleep Baby -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/ee7a91c9-47e7-4931-9bb3-d35e222c7d71.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,baby,lullaby,piano" homepage="https://play.you.radio/station/1146",Positively Sleep Baby -om
 https://streaming.positivity.radio/pr/sleepbaby/icecast.audio
-#EXTINF:0,Kids Public Radio Jabberwocky country="United States" countrycode="US" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english,english" country="United States" codec="MP3" bitrate="128" stream_type="icecast" tags="kids" homepage="http://www.kidspublicradio.org/",Kids Public Radio Jabberwocky
 http://kidspublicradio.got.net:8000/jabberwocky
-#EXTINF:0,TOGGO Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://media.plus.rtl.de/music/upload/Toggo_Radio_Logo_2021_1400_x_1400_85180bd8af.png" country="Germany" codec="MP3" stream_type="generic" tags="kids,kinderradio,radio teddy,rtl,super rtl,toggo radio" homepage="https://www.toggo.de/audio/toggo-radio",TOGGO Radio
 https://radio.toggo.de/live/mp3-192
-#EXTINF:0,Radino - Mein Kinderradio Wien 103，2 country="Austria" countrycode="AT" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="german" tvg-logo="https://www.meinkinderradio.at/wp-content/uploads/2021/07/favicon.png" country="Austria" codec="MP3" bitrate="192" stream_type="generic" tags="kids,dab+" homepage="http://www.meinkinderradio.at/",Radino - Mein Kinderradio Wien 103,2
 http://stream01.zogl.net:8906/stream
-#EXTINF:0,Kids Radio country="Greece" countrycode="GR" language="greek" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://sao.fm/wp-content/uploads/20240824164954119.jpg" country="Greece" codec="AAC" stream_type="generic" tags="kids,music,test" homepage="https://www.kidsradio.com/",Kids Radio
 https://n03.rcs.revma.com/n7d6z9ez1duvv
-#EXTINF:0,ANTENNE BAYERN Hits für Kids country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.antenne.de/media/cache/3/version/7349/streamlogo_hits_fuer_kids_aby-v1.jpg/f6f7ef41785e9306a943e3e63f1b85fb.webp" country="Germany" codec="AAC" tags="children,kids" homepage="https://www.antenne.de/",ANTENNE BAYERN Hits für Kids
 http://s2-webradio.antenne.de/hits-fuer-kids.aac
-#EXTINF:0,Radio Teddy - Livestream country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.radioteddy.de/assets/icons/apple-touch-icon.png" country="Germany" codec="MP3" stream_type="mp3_direct" tags="kids" homepage="http://www.radioteddy.de/",Radio Teddy - Livestream
 http://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3
-#EXTINF:0,Laut.FM Kinderradio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300" country="Germany" codec="MP3" bitrate="128" tags="kids,kinderlieder" homepage="http://laut.fm/kinderradio",Laut.FM Kinderradio
 http://stream.laut.fm/kinderradio
-#EXTINF:0,Naxi Kids Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" tags="kids",Naxi Kids Radio
 https://naxidigital-kids128ssl.streaming.rs:8052/;
-#EXTINF:0,Écoutez Mon petit France Inter country="France" countrycode="FR" language="French" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" tvg-logo="https://www.radiofrance.fr/pikapi/images/cbfde3c3-8213-45a6-ac89-b6a3b521025c/200x200" country="France" codec="UNKNOWN" hls="1" stream_type="hls" tags="kids,musiques des enfants" homepage="https://www.radiofrance.fr/podcasts/enfants",Écoutez Mon petit France Inter
 https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8
-#EXTINF:0,DLR-5 大连少儿广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="kids,music" homepage="http://www.dlxww.com/",DLR-5 大连少儿广播
 https://lhttp.qtfm.cn/live/5022506/64k.mp3
-#EXTINF:0,Allzic Radio Disney country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids,film music,movies,score,soundtracks" homepage="http://www.allzicradio.com/",Allzic Radio Disney
 http://allzic52.ice.infomaniak.ch/allzic52.mp3
-#EXTINF:0,Radio Art - Music for Kids country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="kids,childrens music,music" homepage="https://www.radioart.com/",Radio Art - Music for Kids
 http://air.radioart.com/fMusic_for_kids.mp3
-#EXTINF:0,Galactic Hearts Radio country="Philippines" countrycode="PH" language="english,filipino,various filipino languages" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino,various filipino languages" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK0Rv1JEEYfLlYp3ZcwXRi1phc08rdF9VFeKDd1F0alCmXxnaoa8C7ZwIJ&s=10" country="Philippines" codec="MP3" tags="christian-gospel,commercial free,kids,news,pop,variety" homepage="https://www.galacticheartsradio.com/",Galactic Hearts Radio
 https://ca.azura.linkodev.ch/listen/galactic_hearts_radio/jttcgalactichearts
-#EXTINF:0,大连少儿广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" tags="kids" homepage="http://www.dlxww.com/",大连少儿广播
 https://lhttp.qtfm.cn/live/1084/64k.mp3
-#EXTINF:0,Fun Kids Junior country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://assets.radioplayer.org/826/8261471/600/600/kwdqc7lt.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids" homepage="https://www.funkidslive.com/",Fun Kids Junior
 http://listen-funkids.sharp-stream.com/funkidsjunior.mp3
-#EXTINF:0,Detské Rádio country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+#EXTINF:-1 tvg-country="SK" tvg-language="slovak" tvg-logo="https://www.detske.radio/favicon-32x32.png" country="Slovakia" codec="MP3" stream_type="mp3_direct" tags="kids,childrens music" homepage="https://www.detske.radio/",Detské Rádio
 http://stream.21.sk/detskeradio-192.mp3
-#EXTINF:0,🍒 La Radio sous la Cerise 🍒 country="France" countrycode="FR" language="Breton, French" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="Breton, French" tvg-logo="https://laradio.souslacerise.fr/wp-content/uploads/sites/10/2016/11/cropped-Picto-radio-sous-la-cerise-icone-270x270.png" country="France" codec="AAC" bitrate="46" hls="1" tags="kids,musiques des enfants" homepage="https://laradio.souslacerise.fr/",🍒 La Radio sous la Cerise 🍒
 https://laradio.souslacerise.fr/radio.m3u8
-#EXTINF:0,Radio Regenbogen - Kinderlieder country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://file.atsw.de/production/static/1668075739340/icons/icon_64.b8wxo2c0800.png" country="Germany" codec="AAC" tags="kinderlieder" homepage="http://www.regenbogen.de/radioplayer/kinderlieder",Radio Regenbogen - Kinderlieder
 http://streams.regenbogen.de/rr-kinderlieder-128-mp3
-#EXTINF:0,Albanian Baby Radio country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/MQ1s1nBeqNgtvN5wlvewLIHrnwQMT5rbIKI59Qm82-c/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1F4ZnJZa3dzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1ExYV9NbkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTcxMTc4NDAwMA.webp" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="kids,music" homepage="https://zeno.fm/radio/albanian-baby-radio/",Albanian Baby Radio
 https://stream.zeno.fm/d6v0xkba04zuv
-#EXTINF:0,Family FM 89.5 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://www.radiofamily.gr/uploads/2025/10/cropped-favicon-192x192.png" country="Greece" codec="MP3" bitrate="128" tags="children's music" homepage="https://www.radiofamily.gr/",Family FM 89.5
 http://193.227.111.111:8002/;
-#EXTINF:0,SRo9 Rádio Junior country="Slovakia" countrycode="SK" language="slovak" codec="MP3"
+#EXTINF:-1 tvg-country="SK" tvg-language="slovak" country="Slovakia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids,public radio,rtvs" homepage="https://junior.rtvs.sk/",SRo9 Rádio Junior
 http://live.slovakradio.sk:8000/Junior_128.mp3
-#EXTINF:0,Keys for Kids country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" tags="kids" homepage="https://keysforkids.net/",Keys for Kids
 https://streaming.live365.com/a78246
-#EXTINF:0,Kinderlieder Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="kids,kinderlieder,remagen" homepage="http://www.kinderlieder-radio.de/",Kinderlieder Radio
 http://stream.laut.fm/kinderlieder
-#EXTINF:0,SUN Junior country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://assets.radioplayer.org/250/2501923/600/600/mrp1g2m0.png" country="France" codec="MP3" bitrate="160" tags="kids" homepage="https://lesonunique.com/mysun/parcourir/sun-junior",SUN Junior
 https://diffusion.lafrap.fr/sun-junior.mp3
-#EXTINF:0,Kinderlieder-123 country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="kids,kinderlieder,remagen" homepage="http://www.kinderlieder-radio.de/index.php?station=kinderlieder-123",Kinderlieder-123
 http://kinderlieder-123.stream.laut.fm/kinderlieder-123?t302=2026-01-15_02-13-12&uuid=03630424-7ba6-40f3-99a8-44cfa877a0c6
-#EXTINF:0,Radio Teddy - Kinderlieder country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.radioteddy.de/assets/icons/apple-touch-icon.png" country="Germany" codec="MP3" stream_type="mp3_direct" tags="kids,kinderlieder" homepage="http://www.radioteddy.de/",Radio Teddy - Kinderlieder
 http://streamtdy.ir-media-tec.com/kinderlieder/mp3-128/web/play.mp3
-#EXTINF:0,Efteling Kids Radio country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" country="Netherlands" codec="MP3" bitrate="128" stream_type="generic" tags="kids" homepage="http://www.efteling.com/radio",Efteling Kids Radio
 http://22343.live.streamtheworld.com/TLPSTR07_SC
-#EXTINF:0,Pigy.cz – Pohádky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="fairytales,kids" homepage="https://www.pigy.cz/radia/",Pigy.cz – Pohádky
 http://ice.actve.net/web-pg-pohadky
-#EXTINF:0,Ostseeplatt country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://assets.laut.fm/bdcb2123599005092ded4ea884943e5f" country="Germany" codec="MP3" bitrate="128" tags="plattdeutsche kinderlieder,plattdeutsche musik,plattdeutsche schlager,plattdeutscher pop" homepage="https://laut.fm/ostseeplatt",Ostseeplatt
 https://stream.laut.fm/ostseeplatt
-#EXTINF:0,TOGGO Radio Party country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.toggo.de/favicon.ico" country="Germany" codec="MP3" tags="kids,childrens music,party hits" homepage="https://www.toggo.de/",TOGGO Radio Party
 http://radio.toggo.de/party/mp3-192
-#EXTINF:0,China Radio-5 少儿频道 country="United States" countrycode="US" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="chinese" tvg-logo="https://imgres.crsky.com/crsky/123/611013-202405061645176638989d866f0.jpg" country="United States" codec="MP3" tags="kids" homepage="http://www.cnr.cn/",China Radio-5 少儿频道
 https://lhttp-hw.qtfm.cn/live/20500038/64k.mp3?
-#EXTINF:0,Radio Teddy - Kinder Disco country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.radioteddy.de/assets/icons/apple-touch-icon.png" country="Germany" codec="MP3" stream_type="mp3_direct" tags="kids,kinderlieder" homepage="http://www.radioteddy.de/",Radio Teddy - Kinder Disco
 http://streamtdy.ir-media-tec.com/disco/mp3-128/web/play.mp3
-#EXTINF:0,Polskie Radio Dzieciom country="Poland" countrycode="PL" language="polish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl7cjFZEQL8Ap_j7lrlhjKvVWrUxrEAXdPlQ&s" country="Poland" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="kids" homepage="https://www.polskieradio.pl/18,radio-dzieciom",Polskie Radio Dzieciom
 https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
-#EXTINF:0,Arion Kids country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://cdn.e-radio.gr/logos/gr/big/arionkids.png" country="Greece" codec="MP3" bitrate="128" tags="kids" homepage="https://www.arionradio.com/",Arion Kids
 https://ice2.onestreaming.com/arionkids
-#EXTINF:0,Adonia-KidsRadio country="Switzerland" countrycode="CH" language="swiss german" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="swiss german" country="Switzerland" codec="MP3" bitrate="192" stream_type="generic" tags="kids,christian,kinder,teens" homepage="http://puma.streemlion.com:1930/",Adonia-KidsRadio
 http://puma.streemlion.com:1930/stream
-#EXTINF:0,Positively Sleep Kids -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/94d1af8b-a87c-49d3-96cd-a6727ac5eaed.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,kids,sleep" homepage="https://play.you.radio/station/1147",Positively Sleep Kids -om
 https://streaming.positivity.radio/pr/sleepkids/icecast.audio
-#EXTINF:0,Radio Doudou country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://radiodoudou.com/upload/52f8cc26745829.05897109.ico" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="baby,childrens music" homepage="http://radiodoudou.com/",Radio Doudou
 https://listen.radioking.com/radio/11565/stream/22961
-#EXTINF:0,Kinder-Weihnacht country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="kids,christmas,kinderlieder,remagen" homepage="http://www.kinderlieder-radio.de/index.php?station=kinderweihnachtsradio",Kinder-Weihnacht
 http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2026-01-15_06-24-57&uuid=65bdcee9-27c3-49a5-9f5e-9131fbed59bc
-#EXTINF:0,Pigy.cz – Disko Trysko country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,kids" homepage="https://www.pigy.cz/radia/",Pigy.cz – Disko Trysko
 http://ice.actve.net/web-pg-disko
-#EXTINF:0,Csukás Meserádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://mediaklikk.hu/wp-content/plugins/hms-mediaklikk/common/styles/images/csukas_logo_horizontal_v2.svg" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="kids" homepage="https://mediaklikk.hu/csukas/",Csukás Meserádió
 https://mr-stream.connectmedia.hu/4611/mr10.mp3
-#EXTINF:0,Rai Radio Kids country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="kids,public radio,rai" homepage="http://www.wr8.rai.it/",Rai Radio Kids
 http://icestreaming.rai.it/11.mp3
-#EXTINF:0,Allzic Radio Comptines country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.allzicradio.com/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids,musiques des enfants" homepage="http://www.allzicradio.com/fr/player/listen/6/allzic-radio-comptines",Allzic Radio Comptines
 http://allzic05.ice.infomaniak.ch/allzic05.mp3
-#EXTINF:0,Iheart Kids Hits country="United States" countrycode="US" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/new_assets/8f12c8d7-de43-4b74-82f7-db4929a32cc8?ops=fit(960%2C960)%2Cresize(0%2C390)" country="United States" codec="AAC" bitrate="24" hls="1" tags="kids" homepage="https://www.iheart.com/live/kids-hits-7223/",Iheart Kids Hits
 https://stream.revma.ihrhls.com/zc7223/hls.m3u8
-#EXTINF:0,CCTV-少儿伴音 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="kids" homepage="https://www.cctv.com/",CCTV-少儿伴音
 https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
-#EXTINF:0,Kinder Rockradio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="kids,kinderlieder,remagen,rock" homepage="http://www.kinderlieder-radio.de/index.php?station=kinderrockradio",Kinder Rockradio
 http://stream.laut.fm/kinderrockradio
-#EXTINF:0,Radio Teddy - Deutschpop Nonstop country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="http://www.radioteddy.de/assets/icons/apple-touch-icon.png" country="Germany" codec="MP3" tags="kids" homepage="http://www.radioteddy.de/",Radio Teddy - Deutschpop Nonstop
 http://streamtdy.ir-media-tec.com/deutschpop/mp3-128/web/play.mp3
-#EXTINF:0,Rádio Zig Zag country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-zig-zag.png" country="Portugal" codec="AAC" bitrate="173" hls="1" stream_type="hls" tags="criancas,kids,portugal,portuguese,portugues,rdp,rtp" homepage="https://www.rtp.pt/play/zigzag/direto/radio",Rádio Zig Zag
 https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
-#EXTINF:0,Naturmacher Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://workloom.de/media/radio/logo512.png" country="Germany" codec="MP3" bitrate="192" tags="kids,entspannung,familie,family,folk,kinder,nature,pop,ambient" homepage="https://workloom.de/radio/live/",Naturmacher Radio
 https://workloom.de/radio/live.mp3
-#EXTINF:0,Pigy.cz – Písničky z pohádek country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="childrens music" homepage="https://www.pigy.cz/radia/",Pigy.cz – Písničky z pohádek
 http://ice.actve.net/web-pg-pisnicky
-#EXTINF:0,MDR tweens country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://cdn.mdr.de/tweens/tweenie-100_v-variantBig16x9_wm-true_zc-ecbbafc6.png?version=33666" country="Germany" codec="MP3" bitrate="128" tags="kids,german,mdr" homepage="https://www.mdr.de/tweens/index.html",MDR tweens
 http://mdr-991101-0.cast.mdr.de/mdr/991101/0/mp3/high/stream.mp3
-#EXTINF:0,thegreatiamb Kids country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://zeno.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="country,ballet,kids,classical,classics,history,poetry,spoken art" homepage="https://zeno.fm/radio/thegreatiambkids/",thegreatiamb Kids
 https://stream.zeno.fm/fwcpjdir9o1uv
-#EXTINF:0,Radio S Kids country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Kids-350x350px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="kids" homepage="https://www.radios.rs/digitalni-radio/7/radio-s-kids",Radio S Kids
 https://stream.radios.rs:9022/stream
-#EXTINF:0,Disney Resorts Radio country="United States" countrycode="US" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/new_assets/6261902a5f6390ce49dad01d?ops=fit(960%2C960)%2Cresize(0%2C390)" country="United States" codec="AAC" bitrate="24" hls="1" stream_type="hls" tags="disney,kids" homepage="https://www.iheart.com/live/disney-resorts-radio-9414/",Disney Resorts Radio
 https://stream.revma.ihrhls.com/zc9414/hls.m3u8
-#EXTINF:0,RMF Dla dzieci country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="kids" homepage="http://www.rmfon.pl/play,43",RMF Dla dzieci
 http://195.150.20.8/BABY
-#EXTINF:0,MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qingting.fm/2020/0404/20200404112833.jpeg!200" country="China" codec="MP3" stream_type="hls" tags="kids,music,lifestyle" homepage="http://www.chinactv.com/",MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播
 https://ls.qingting.fm/live/4984/64k.m3u8
-#EXTINF:0,河南卷卷猫电台（2） country="China" countrycode="CN" language="chinese" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" bitrate="128" hls="1" stream_type="hls" tags="am1557,kids,education" homepage="http://www.hndt.com/",河南卷卷猫电台（2）
 http://stream3.hndt.com/now/PHucVOu2/playlist.m3u8
-#EXTINF:0,Naxi Kids country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" tags="kids",Naxi Kids
 https://naxidigital-kids128ssl.streaming.rs:8052/
-#EXTINF:0,KCMP Minnesota Public Radio "Rock the Cradle" Stream - Northfield， MN country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="http://www.thecurrent.org/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="kids,minneapolis,minnesota public radio,music,northfield,public radio,st. paul" homepage="http://www.thecurrent.org/rock-the-cradle",KCMP Minnesota Public Radio "Rock the Cradle" Stream - Northfield, MN
 http://rockthecradle.stream.publicradio.org/rockthecradle.mp3
-#EXTINF:0,Детский Канал - Русское Радио country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://rusradio.ru/uploads/8e/08/4ce3ff8344dd6e98f853daa1ec9d.png" country="Russia" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="children music,fairytales" homepage="https://rusradio.ru/online/detskii-kanal",Детский Канал - Русское Радио
 https://rr-detskijkanal.hostingradio.ru/detskijkanal96.aacp
-#EXTINF:0,RadioNL kids country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" country="Netherlands" codec="MP3" bitrate="192" stream_type="generic" tags="kids" homepage="https://www.radionlkids.nl/",RadioNL kids
 https://stream.radionlkids.nl/rnlkids
-#EXTINF:0,Efteling Kids Radio (nieuw) country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" country="Netherlands" codec="MP3" tags="kids,efteling" homepage="https://www.efteling.com/nl/kids/radio",Efteling Kids Radio (nieuw)
 https://media.hostin.live/audio/efteling.mp3?source=eftelingcom
-#EXTINF:0,Radio of Magic country="France" countrycode="FR" language="English, French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English, French" tvg-logo="https://www.radio-of-magic.com/wp-content/uploads/2021/05/favicon-512x512-1.png" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="disney,disneyland paris,kids,radio disney" homepage="https://www.radio-of-magic.com/fr/",Radio of Magic
 https://listen.radioking.com/radio/418372/stream/471466
-#EXTINF:0,Radios 100FM - 100% Kids country="Israel" countrycode="IL" codec="AAC+"
+#EXTINF:-1 tvg-country="IL" tvg-logo="https://d203uamca1bsc4.cloudfront.net/app/thumbnails/t-kids.png" country="Israel" codec="AAC+" bitrate="128" tags="kids" homepage="https://digital.100fm.co.il/#kids",Radios 100FM - 100% Kids
 https://gb25.streamgates.net/radios-audio/100Kids/icecast.audio
-#EXTINF:0,Radios 100FM - 100% Stars (ערוץ הכוכבים) country="Israel" countrycode="IL" language="hebrew" codec="AAC+"
+#EXTINF:-1 tvg-country="IL" tvg-language="hebrew" tvg-logo="https://d203uamca1bsc4.cloudfront.net/app/thumbnails/t-stars.png" country="Israel" codec="AAC+" bitrate="128" tags="kids" homepage="https://digital.100fm.co.il/#stars",Radios 100FM - 100% Stars (ערוץ הכוכבים)
 https://gb25.streamgates.net/radios-audio/100Stars/icecast.audio
-#EXTINF:0,Radio Art - Greek Art for Kids country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="kids,greek" homepage="https://www.radioart.com/",Radio Art - Greek Art for Kids
 http://air.radioart.com/fGreek_art_for_kids.mp3
-#EXTINF:0,ESSENTIEL kidz country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.essentielradio.com/upload/Radios%20digitales/ESSENTIELKidz1200.png" country="France" codec="MP3" bitrate="128" tags="kids" homepage="http://www.essentielradio.com/",ESSENTIEL kidz
 http://essentielradioing.streamakaci.com/essentielkidz.mp3
-#EXTINF:0,Allzic Radio 4/7 ans country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.allzicradio.com/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids" homepage="http://www.allzicradio.com/en/player/listen/382/allzic-radio-enfants-4-7-ans",Allzic Radio 4/7 ans
 http://allzic15.ice.infomaniak.ch/allzic15.mp3
-#EXTINF:0,Детское радио Ярославль 107.0 FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="MP3" bitrate="128" tags="child,kids,music,region 76,yaroslavl" homepage="https://top-radio.ru/yaroslavl/detskoe",Детское радио Ярославль 107.0 FM
 http://s0.radioheart.ru:8000/detifm76
-#EXTINF:0,优优宝贝广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t019dac03c3a9d0b20f.jpg" country="China" codec="MP3" bitrate="128" tags="kids" homepage="https://baike.so.com/doc/6970003-7192689.html",优优宝贝广播
 https://stream.zeno.fm/de26yhn9yy8uv
-#EXTINF:0,Oxygen Kids country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="kids,soundtrack" homepage="https://oxygenmusic.hu/",Oxygen Kids
 https://oxygenmusic.hu:8443/oxygenkids
-#EXTINF:0,Radio ASP (Asociatia Paraschiva Arges) - Retevoiești country="Romania" countrycode="RO" language="românä" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="românä" tvg-logo="https://www.radioexpert.net/radio-logo/romania/radio-asp-561-arge%C8%99-romania-320.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="kids,populara" homepage="https://ssl.omegahost.ro/cp/widgets/player/?p=8096",Radio ASP (Asociatia Paraschiva Arges) - Retevoiești
 https://ssl.omegahost.ro/8096/stream
-#EXTINF:0,Australian Digital Radio Network - Kids Music (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="kids,music" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Kids Music (MP3)
 http://abm21.com.au:8000/CONTAINER21
-#EXTINF:0,Allzic Radio 7-12 ans country="France" countrycode="FR" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" tvg-logo="http://www.allzicradio.com/favicon.ico" country="France" codec="MP3" bitrate="128" tags="kids" homepage="http://www.allzicradio.com/en/player/listen/449/allzic-radio-enfants-7-12-ans",Allzic Radio 7-12 ans
 http://allzic16.ice.infomaniak.ch/allzic16.mp3
-#EXTINF:0,Allzic Radio 0/4 ans country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.allzicradio.com/favicon.ico" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids" homepage="http://www.allzicradio.com/en/player/listen/381/allzic-radio-enfants-0-4-ans",Allzic Radio 0/4 ans
 http://allzic14.ice.infomaniak.ch/allzic14.mp3
-#EXTINF:0,Himlen TV7 country="Sweden" countrycode="SE" language="english,swedish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" country="Sweden" codec="AAC" bitrate="3137" hls="1" stream_type="hls" tags="kids,christian,family,news,youth" homepage="https://www.himlentv7.se/",Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
-#EXTINF:0,Momó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="kids,music" homepage="https://momoradio.hu/",Momó Rádió
 https://stream.diazol.hu:7092/zene.mp3
-#EXTINF:0,Momó Rádió Mese country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="kids,fairytales" homepage="https://momoradio.hu/meset-hallgatok/",Momó Rádió Mese
 https://stream.diazol.hu:7092/mese.mp3
-#EXTINF:0,BANANRADION country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" tvg-logo="https://lyssna.bananradion.se/static/uploads/bananradion/background.1740701637.png" country="Sweden" codec="AAC" bitrate="128" tags="caribbean,kids,tropical" homepage="https://www.bananradion.se/",BANANRADION
 https://lyssna.bananradion.se/listen/bananradion/128aac
-#EXTINF:0,Deti.FM - Radio for Kids (Moscow) country="Russia" countrycode="RU" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://detifm.ru/favicon.ico" country="Russia" codec="AAC" bitrate="129" hls="1" tags="kids,childrens music" homepage="https://detifm.ru/",Deti.FM - Radio for Kids (Moscow)
 https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
-#EXTINF:0,Australian Digital Radio Network - Kids Christmas Music (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas,kids" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Kids Christmas Music (MP3)
 http://abm21.com.au:8000/CONTAINER22
-#EXTINF:0,Radio ZET Kids country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://www.radiozet.pl/" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="kids,polish" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-Dla-Dzieci",Radio ZET Kids
 http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
-#EXTINF:0,Clasic Radio_Kids -București country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://www.clasicradio.ro/logo/kids.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="kids" homepage="https://www.clasicradio.ro/",Clasic Radio_Kids -București
 https://live.radioclasic.com/listen/radio_clasic_kids/live.mp3
-#EXTINF:0,Tank FM - Kempsey - 103.1 FM (AAC) country="Australia" countrycode="AU" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" country="Australia" codec="AAC+" bitrate="128" tags="oldies,community radio,country,easy listening,gospel,kids,rock,rock and roll" homepage="https://tankfm.org/",Tank FM - Kempsey - 103.1 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac
-#EXTINF:0,Tank FM - Kempsey - 103.1 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" country="Australia" codec="MP3" bitrate="128" tags="oldies,community radio,country,easy listening,gospel,kids,rock,rock and roll" homepage="https://tankfm.org/",Tank FM - Kempsey - 103.1 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3
-#EXTINF:0,Radio Cron country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://radiocron.altervista.org/wp-content/uploads/2021/03/cropped-radio-cron-512-180x180.png" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="anime,carpi,kids,soundtracks" homepage="https://radiocron.altervista.org/",Radio Cron
 https://cron.stream.laut.fm/cron
-#EXTINF:0,Panda NG country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/LptBR19kqyZBq1dQgNEG6jxnwpkGY51-OnG2c_j1viI/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRElsT3pWbkFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJREl0T3pvbWdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTEwOTA3MzAwMA.webp" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="kids" homepage="https://twitter.com/RadioPandaNG",Panda NG
 https://stream.zeno.fm/61ux2pwbuuhvv
-#EXTINF:0,Pirinola country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="MP3" bitrate="128" stream_type="generic" tags="kids,infantil" homepage="http://www.radiopirinola.cl/",Pirinola
 http://curiosity.shoutca.st:6451/autodj
-#EXTINF:0,Детское радио Сыктывкар 92.0 FM country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241022_205614445.jpg?alt=media&token=363bd323-56de-4c78-bb8c-07104e5e5d88" country="Russia" codec="MP3" bitrate="128" tags="child,kids,music" homepage="https://top-radio.ru/syiktyivkar/detskoe",Детское радио Сыктывкар 92.0 FM
 https://cast.severmedia.ru:5443/DET_11_01
-#EXTINF:0,Australian Digital Radio Network - Destiny's Child (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="destiny's child" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Destiny's Child (MP3)
 http://abm22.com.au:8000/CONTAINER80
-#EXTINF:0,BrightFM Kids country="Netherlands" countrycode="NL" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-logo="https://www.bright.fm/wp-content/uploads/2016/08/cropped-bright.fm-ico-180x180.png" country="Netherlands" codec="AAC+" bitrate="64" stream_type="generic" tags="christian,kids" homepage="https://www.bright.fm/kids/",BrightFM Kids
 http://str1.hollanddata.eu:8020/;
-#EXTINF:0,Radio Art - Inspire country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="anime,kids,childrens music,disney,music" homepage="https://www.radioart.com/",Radio Art - Inspire
 http://air.radioart.com/fDisney.mp3
-#EXTINF:0,sonorizados kids country="Mexico" countrycode="MX" codec="AAC"
+#EXTINF:-1 tvg-country="MX" country="Mexico" codec="AAC" bitrate="320" tags="kids,niños,series" homepage="https://sonorizados.com/",sonorizados kids
 https://kids.sonorizados.com/
-#EXTINF:0,Bobos Family country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="https://static.wixstatic.com/media/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg" country="Greece" codec="MP3" stream_type="generic" tags="kids,family,music,talk" homepage="https://www.bobosartsfestival.com/",Bobos Family
 http://n05.radiojar.com/3h7ncy1y9vzuv?rj-ttl=5&rj-tok=AAABeKgazAUAdnYvDVxAK843MA
-#EXTINF:0,汉川少儿广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://i2.hdslb.com/bfs/face/51589874ae7fb25769d80b29414ea25f07310911.jpg@168w_168h_1c.webp" country="China" codec="MP3" bitrate="48" tags="kids" homepage="https://space.bilibili.com/3546652761656084",汉川少儿广播
 https://stream.zeno.fm/6pa9cwlcb98vv
-#EXTINF:0,Polis 91.1 HeyKids Παιδικά country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://akoustakalytera.gr/polis911/wp-content/uploads/2017/01/polis-logo-pedika.webp" country="Greece" codec="MP3" bitrate="128" tags="kids" homepage="https://polis911.gr/",Polis 91.1 HeyKids Παιδικά
 https://s2.e-resellers.gr/proxy/poliskids/stream/;
-#EXTINF:0,РТС - Радио Београд - Вртешка country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="childrens music" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - Вртешка
 https://rtsradio-live.morescreens.com/RTS_2_008/audio/chunklist.m3u8
-#EXTINF:0,RMF Dla dzieci + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="kids" homepage="http://www.rmfon.pl/play,43",RMF Dla dzieci + FAKTY
 http://195.150.20.8/BABYF
-#EXTINF:0,苏州儿童广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="kids,education" homepage="http://www.csztv.cn/",苏州儿童广播
 https://ls.qingting.fm/live/2807/64k.m3u8
-#EXTINF:0,Rádio Comercial Kids country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" stream_type="aac_direct" tags="kids" homepage="https://bauermedia.pt/radiocomercial/rc-kids",Rádio Comercial Kids
 https://stream-icy.bauermedia.pt/rckids.aac
-#EXTINF:0,baden.fm Kidsclub countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streams.baden.fm/favicon.ico" codec="MP3" stream_type="generic" tags="kids",baden.fm Kidsclub
 http://frontend.streams.baden.fm/badenfm-kidsclub/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,河南卷卷猫电台 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" country="China" codec="MP3" stream_type="hls" tags="kids,education" homepage="http://www.hndt.com/",河南卷卷猫电台
 http://stream3.hndt.com/now/PHucVOu2/playlist.m3u8
-#EXTINF:0,SinterklaasRadio country="Netherlands" countrycode="NL" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" country="Netherlands" codec="MP3" bitrate="128" tags="kids" homepage="https://www.sinterklaasradio.nl/",SinterklaasRadio
 https://stream06.dotpoint.nl:8004/stream
-#EXTINF:0,Onic Kids country="Ireland" countrycode="IE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/301/67eecf376f000.png" country="Ireland" codec="AAC" bitrate="127" stream_type="generic" tags="kids" homepage="https://www.onic.ie/player/onic-kids/",Onic Kids
 https://live.onic.ie/stream-kids?_=661229
-#EXTINF:0,河南少儿广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/sso/198/1578894276503_W5Zbkg4ZK.png" country="China" codec="MP3" tags="kids" homepage="http://www.hndt.com/",河南少儿广播
 https://lhttp.qtfm.cn/live/20500038/64k.mp3
-#EXTINF:0,001 .:. U L Y O T .:. 11:00-23:00 UTC UlYoT RaDiO https://ulyot.my1.ru ulyot@hotmail.com countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="90s World Ethnic Electronic Epic Uplifting Trance Techno Hardcore Acid Rave Goa Psy Psychedelic Psytrance Dub Deep House Chill Neural AI Female Russian Child Voice",001 .:. U L Y O T .:. 11:00-23:00 UTC UlYoT RaDiO https://ulyot.my1.ru ulyot@hotmail.com
 http://ulyot.sytes.net:10000/mp3
-#EXTINF:0,..:: SKAZKA FM - Ğ¡ĞšĞ�Ğ—ĞšĞ� FM ::.. AMG RADIO countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://dirxiph.amgradio.ru/favicon.ico" codec="MP3" bitrate="128" stream_type="generic" tags="kids talk amg_radio",..:: SKAZKA FM - Ğ¡ĞšĞ�Ğ—ĞšĞ� FM ::.. AMG RADIO
 https://dirxiph.amgradio.ru/Skazka?dirxiph
-#EXTINF:0,Radio Disney country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="kids, disney",Radio Disney
 https://26233.live.streamtheworld.com/XHFOFMAAC/HLS/playlist.m3u8?dist=onlineradiobox

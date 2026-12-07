@@ -1,46 +1,46 @@
 #EXTM3U
 # PACK: Haiti电台包
-#EXTINF:0,RADIO BBC NEWS HAITI country="Haiti" countrycode="HT" language="haitian creole" codec="AAC"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" tvg-logo="https://www.haytinews.com/wp-content/uploads/2023/08/cropped-drapeau-icone-180x180.png" country="Haiti" codec="AAC" bitrate="128" stream_type="generic" tags="musuc,news" homepage="http://www.bbcnewshaiti.com/",RADIO BBC NEWS HAITI
 http://stream.zeno.fm/hpdayz31vd0uv
-#EXTINF:0,Men Konpa country="Haiti" countrycode="HT" language="english,haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="english,haitian creole" country="Haiti" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.menkonpa.com/",Men Konpa
 http://stream.radio.co/s84b4fb736/listen
-#EXTINF:0,Radyo ACICORP country="Haiti" countrycode="HT" language="french,haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="french,haitian creole" tvg-logo="https://www.acicorpinc.com/radyo/icon-512.png" country="Haiti" codec="MP3" bitrate="192" tags="adventist,christian,community,education,gospel,haiti,talk" homepage="https://www.acicorpinc.com/radyo/",Radyo ACICORP
 https://radio.acicorpinc.com/listen/radio/radio.mp3
-#EXTINF:0,KONPA MIX RADIO! country="Haiti" countrycode="HT" language="creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="creole" tvg-logo="https://www.ipower.com/images/icons/apple-touch-icons/apple-touch-icon-ipower.png" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="http://konpamix.com/",KONPA MIX RADIO!
 http://streaming.live365.com/a15951
-#EXTINF:0,Radio Television Supreme (RTVS) country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.zeno.fm/radio/radio-television-supreme/",Radio Television Supreme (RTVS)
 https://stream.zeno.fm/bdkwbv3rt98uv
-#EXTINF:0,Radio Scoop FM country="Haiti" countrycode="HT" language="haitian creole" codec="AAC+"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="AAC+" bitrate="64" stream_type="generic" tags="talk" homepage="https://www.scoopfmhaiti.com/",Radio Scoop FM
 https://studio.sitegenial.com/8006/stream
-#EXTINF:0,hhh country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="https://jazzchristmas.stream.laut.fm/jazzchristmas?t302=2023-12-19_08-05-17&uuid=43cac575-4695-4eca-baf1-5d2f18f5897b",hhh
 https://jazzchristmas.stream.laut.fm/jazzchristmas?t302=2023-12-19_08-05-17&uuid=43cac575-4695-4eca-baf1-5d2f18f5897b
-#EXTINF:0,Radio Jamesen Show country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-logo="https://radio.ht/jamesen-show/" country="Haiti" codec="MP3" bitrate="128" tags="variety" homepage="https://web.facebook.com/Jamesenshow/",Radio Jamesen Show
 https://stream.zeno.fm/aparrwtkwyzuv
-#EXTINF:0,Radio Bien Etre FM country="Haiti" countrycode="HT" language="creole,english,french" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="creole,english,french" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="caribbean,contemporary music,pop" homepage="https://www.radiobienetre.com/",Radio Bien Etre FM
 https://stream.zeno.fm/zxg8t9gr3f8uv
-#EXTINF:0,Radio Haiti Tropical country="Haiti" countrycode="HT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="english" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="hits,top 40" homepage="https://www.radiohaititropical.com/",Radio Haiti Tropical
 http://zafemradio.com:9934/
-#EXTINF:0,Ananda Marga Haiti country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="mantra,spiritual discourses" homepage="https://www.anandamarga.org/haiti/",Ananda Marga Haiti
 https://stream-152.zeno.fm/vm8mgn3eewzuv?zs=HWkYw7B5S2C0W0cAcrdGZQ
-#EXTINF:0,Radio Jeanvonvon country="Haiti" countrycode="HT" language="haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="ht creole" homepage="https://onlineradiobox.com/ht/jeanvonvon/",Radio Jeanvonvon
 https://stream-152.zeno.fm/28zya4hubwzuv?zs=KHC-EIFRRNCzl-jbVyJyjg
-#EXTINF:0,Radi Macaya country="Haiti" countrycode="HT" language="haitian creole" codec="AAC"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="AAC" bitrate="64" stream_type="generic" tags="news" homepage="http://www.radiomacaya.com/",Radi Macaya
 http://stream.zeno.fm/e7s1qpe5d4duv
-#EXTINF:0,Radyo Tipiti country="Haiti" countrycode="HT" language="french,haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="french,haitian creole" tvg-logo="https://tipiti.biz/site/wp-content/uploads/2019/10/favicon.gif" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://tipiti.biz/",Radyo Tipiti
 https://a8.asurahosting.com:7530/stream
-#EXTINF:0,RFI country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" country="Haiti" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="news" homepage="https://www.rfi.fr/",RFI
 https://rfimonde-96k.ice.infomaniak.ch/rfimonde-96k.mp3
-#EXTINF:0,Radio Tele Eclair country="Haiti" countrycode="HT" language="french,haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="french,haitian creole" country="Haiti" codec="MP3" stream_type="generic" homepage="https://radioteleeclair.com/",Radio Tele Eclair
 http://stream.radiojar.com/2b0gs3cu4tzuv
-#EXTINF:0,Radio Boursiquot's FM 101.7 country="Haiti" countrycode="HT" language="haitian creole" codec="AAC"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="AAC" bitrate="128" stream_type="generic" tags="music,news,sport" homepage="https://www.radioboursiquotfm.com/",Radio Boursiquot's FM 101.7
 https://stream.zeno.fm/yoz610evcpltv
-#EXTINF:0,Radio Vision 2000 Sud Est 90.9 FM country="Haiti" countrycode="HT" language="haitian creole" codec="AAC"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="AAC" bitrate="128" stream_type="generic" tags="music variety" homepage="https://www.radiovision2000sudest.com/",Radio Vision 2000 Sud Est 90.9 FM
 http://stream.zeno.fm/xmyroy1iu80uv
-#EXTINF:0,Radio St Charles FM country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-logo="https://c.sd1.fr/favicon.png" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="http://lejournaliste.centerblog.net/",Radio St Charles FM
 http://stream.zeno.fm/fd9kyc28dchvv
-#EXTINF:0,Radio 4VEH country="Haiti" countrycode="HT" language="haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="haitian creole" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.ht/4veh/",Radio 4VEH
 https://stream.zeno.fm/0zef35h1my5tv
-#EXTINF:0,RHAI country="Haiti" countrycode="HT" codec="MP3"
+#EXTINF:-1 tvg-country="HT" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiohaitiameriqueinternationale.com/",RHAI
 https://stream-165.zeno.fm/mbd2kns9m5zuv
-#EXTINF:0,Radio Bonpounou country="Haiti" countrycode="HT" language="english,haitian creole" codec="MP3"
+#EXTINF:-1 tvg-country="HT" tvg-language="english,haitian creole" country="Haiti" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.bonpounou.com/music.html",Radio Bonpounou
 https://centova.wlservices.org/proxy/wiszuaec/stream/

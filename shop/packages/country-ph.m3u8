@@ -1,824 +1,824 @@
 #EXTM3U
 # PACK: 菲律宾电台包
-#EXTINF:0,Star FM 92.7 Pampanga country="Philippines" countrycode="PH" language="english,filipino,kapampangan" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino,kapampangan" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHoQVFuIUXKdX_TU6p_ZGGKvUVSp6nP_Sv2Bpy68NRw&s=10" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" tags="music,news" homepage="https://news.bomboradyo.com/live-stream/",Star FM 92.7 Pampanga
 https://stream-13.zeno.fm/g1pmt17nz9duv
-#EXTINF:0,TGON KoolFM 106.7 country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMevFwanO7z87BOD1457R8Wzl4RsDmc3rALUU73dl0QFsNWEsPNDePtbM&s=10" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" tags="chr,news,music" homepage="https://linktr.ee/tgonkoolfm",TGON KoolFM 106.7
 https://stream-31.zeno.fm/2ss1hgnu6hhvv
-#EXTINF:0,106.7 LITE FM MEGA MANILA country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://yt3.googleusercontent.com/loBdloDCCozJ879JljLp9doG7MGAsxZNNTqmOtG3zVU9NkxiAIr6QeoB9dzEc-juvmg5gEr4nQ=s900-c-k-c0x00ffffff-no-rj" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://zeno.fm/radio/DWVA1031FM?fbclid=Iwb21leARCqn9leHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR6D6vgXCuMyvsLlI_WCCTkRRGjPaG4Kb7pLlaJ68OG4dDIIWTIMDCi0ApXuMA_aem_D8mD9-n-LBAjkvnpebkrFw",106.7 LITE FM MEGA MANILA
 https://stream.zeno.fm/kc3cct89sxquv
-#EXTINF:0,Easy Rock Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.easyrock.com.ph/stations/2023/6/LDzGhg_eq-3UUUI_Hc-ET.webp" country="Philippines" codec="MP3" bitrate="128" tags="rock" homepage="https://www.easyrock.com.ph/",Easy Rock Manila
 https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3
-#EXTINF:0,ABS-CBN All Radio 101.9 FM country="Philippines" countrycode="PH" language="english,filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz1ERZBjCdStxOc4uCDvwgRa780ElW2hkU1icaaJSa6w&s=10" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="music,news,talk" homepage="https://allradio1035.com.ph/",ABS-CBN All Radio 101.9 FM
 http://209.126.124.126:8872/stream
-#EXTINF:0,90.7 Love Radio - DZMB country="Philippines" countrycode="PH" language="filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://cdn.radio-addict.com/media/stream/abca2de8-7541-4943-aa6f-094129beffa8_59C57FA36EFC3510970B5BE22B85E9AC_latest.png" country="Philippines" codec="MP3" bitrate="128" tags="adult contemporary,hits,music,opm,pop" homepage="https://www.loveradio.com.ph/radio?station=90.7-love-radio-manila",90.7 Love Radio - DZMB
 https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
-#EXTINF:0,97.9 Home Radio Manila country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC+" bitrate="24" homepage="http://www.979homeradio.com/",97.9 Home Radio Manila
 http://142.44.212.114:9071/stream
-#EXTINF:0,101.1 Yes FM Manila country="Philippines" countrycode="PH" language="filipino,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino,tagalog" tvg-logo="https://www.yesfm.com.ph/android-chrome-512x512.png" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="middle of the road,philippines" homepage="https://www.yesfm.com.ph/",101.1 Yes FM Manila
 https://azura.yesfm.com.ph/listen/yes_fm_manila/radio.mp3
-#EXTINF:0,Mellow 94.7 BFM country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://mellow947.com/wp-content/uploads/2025/03/mellow_2026_ico.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" tags="adult contemporary" homepage="https://mellow947.com/",Mellow 94.7 BFM
 https://streamer.radio.co/sec36cd5f1/listen
-#EXTINF:0,Barangay LS 97.1 Manila country="Philippines" countrycode="PH" language="filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVyc_tSPPOg-OsGjJUOSlAcdaEcRFFL3_nKQ&s" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="opm,talk,top 40,variety" homepage="https://www.gmanetwork.com/radio/streaming/dwls",Barangay LS 97.1 Manila
 http://28093.live.streamtheworld.com:3690/MORFM_S01AAC_SC
-#EXTINF:0,Big Radio 88.7 FM country="Philippines" countrycode="PH" language="filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq9jwtRc8lkGzRbQzRCJ7GodcYedry8wheFUxwrqKogPZO4il6AqNaHZwd&s=10" country="Philippines" codec="AAC+" bitrate="128" stream_type="generic" tags="music,news" homepage="https://www.bigradio.ph/",Big Radio 88.7 FM
 http://162.220.162.10:8184/stream
-#EXTINF:0,107.1 RETRO DWKR-FM country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://cdn.radio-addict.com/media/stream/1fad5c43-7a2c-4f79-82c3-3ce8772b04d3_9578A5E55A9628FEF494E9C2253AEFF6_657331318_122215371830277259_6028817841815359248_n.jpg" country="Philippines" codec="MP3" bitrate="128" tags="oldies,retro" homepage="https://www.facebook.com/share/173i9hLR2z/",107.1 RETRO DWKR-FM
 https://stream-178.zeno.fm/r8pmp16khf9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyOHBtcDE2a2hmOXV2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IktRRHREM1ZjVElxN3hfWFRra3A4X1EiLCJpYXQiOjE3ODAzMDk0NDQsImV4cCI6MTc4MDMwOTUwNH0.jF2jnAwv16igOcpKToSdZhBMic7GscoiRoJcNl5dmXk
-#EXTINF:0,99.5 DZYW koolFM country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://assets.clrd.net/uploads/logos/radios/019ee2c7-3a47-7dea-8a43-de299a77084c/d5d586fe-d253-4042-975e-dd4d6e9238c7.webp" country="Philippines" codec="MP3" bitrate="128" tags="adult,music,opm,pop" homepage="https://www.youtube.com/@koolTVLIVE",99.5 DZYW koolFM
 https://audio.cloudrad.io/9a77084c/live
-#EXTINF:0,105.5 KOOL FM country="Philippines" countrycode="PH" language="English, Tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="English, Tagalog" tvg-logo="https://radioinsight.com/wp-content/uploads/2020/12/1055koolfm.png" country="Philippines" codec="MP3" bitrate="128" tags="adult,music,opm,top 40,variety" homepage="https://zeno.fm/radio/tgon-koolfm/",105.5 KOOL FM
 http://95.154.197.82:24823/stream
-#EXTINF:0,MOR 101.9 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e5/MOR_101.9_Logo_2018.svg/440px-MOR_101.9_Logo_2018.svg.png" country="Philippines" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.abs-cbn.com/entertainment/music",MOR 101.9 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/MORFM_S01.mp3
-#EXTINF:0,DWAV FM RP3 Alert 89.1 - HD2 country="Philippines" countrycode="PH" language="Tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="Tagalog" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8AelTGTQ7iHDIOvZ8EDdYODjs1upE72-s5_Mdo6ZHqA&s" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="music,news" homepage="https://pbs.gov.ph/",DWAV FM RP3 Alert 89.1 - HD2
 http://58.97.187.52:5007/rp3
-#EXTINF:0,105.5 Wild FM Baguio country="Philippines" countrycode="PH" language="filipino,ilocano" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino,ilocano" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD6tHoPGbx9K90Y-EkaJPYwW22A2yzS9pb2w&usqp=CAU" country="Philippines" codec="AAC+" bitrate="24" tags="opm,top 40,variety" homepage="https://tunein.com/radio/Wild-FM-1059-s14702/",105.5 Wild FM Baguio
 http://62.138.18.102:8133/stream
-#EXTINF:0,89.7 Manila Zounds country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://cdn.radio-addict.com/media/stream/77c8f624-3613-41a2-90c4-ae947a32a70b_FD556B21E32827B3490C21FE10EDF71A_logo.png" country="Philippines" codec="MP3" bitrate="128" tags="entertainment,music,pop,top 40" homepage="https://www.facebook.com/share/18mFGTbFqu/",89.7 Manila Zounds
 https://visayas.radyonatinfm.com:8000/stream
-#EXTINF:0,FReSH FM Philippines country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://freshfmph.com/wp-content/uploads/2020/10/Fresh-FM-icon.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://freshfmph.com/",FReSH FM Philippines
 https://s36.radiolize.com/radio/8170/radio.mp3
-#EXTINF:0,DYHP RMN Cebu 612 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="64" homepage="https://rmn.ph/dyhp612cebu/",DYHP RMN Cebu 612
 http://62.138.18.102:8257/stream
-#EXTINF:0,101.7 Your Love FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://1017yourlovefm.com/images/apps/128.png" country="Philippines" codec="MP3" bitrate="128" tags="opm,talk,top 40,variety" homepage="https://1017yourlovefm.com/",101.7 Your Love FM
 https://radio.1017yourlovefm.com/listen/sanibpwersa/radio.mp3
-#EXTINF:0,DYHP 612 RMN Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/DYHP_612.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="http://www.dyhp612.com/",DYHP 612 RMN Cebu
 https://de3.amfmph.com/ssl/rmncebu?mp=%2Fstream
-#EXTINF:0,Idol FM 105.5 Naga country="Philippines" countrycode="PH" language="bicolano,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="bicolano,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmH4u4mq2RB4xRjHDN2R3LV8Dli5Ry8Rbvow&usqp=CAU" country="Philippines" codec="MP3" stream_type="generic" tags="news,talk" homepage="https://cignal.tv/channels",Idol FM 105.5 Naga
 https://edge.mixlr.com/channel/gtqpn?listening-from-radio-garden=1654604184
-#EXTINF:0,FM Radio Davao Region (Davao and Tagum) country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.amfmph.com/wp-content/uploads/amfmph/tagum-davsur.png?1757031766" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://us2.amfmph.com:2199/start/fmrtagum/",FM Radio Davao Region (Davao and Tagum)
 http://148.72.153.65:9226/stream
-#EXTINF:0,Home Radio Naga country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/95.1_Home_Radio_Naga.png/500px-95.1_Home_Radio_Naga.png" country="Philippines" codec="AAC+" bitrate="24" stream_type="generic" homepage="http://www.979homeradio.com/index.php/95-1-homeradio-naga/#",Home Radio Naga
 http://142.44.212.114:9349/stream
-#EXTINF:0,DWIZ 882 Manila country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.dwiz882am.com/wp-content/uploads/2017/07/DWIZ-logo-e1493796729564.png" country="Philippines" codec="AAC+" bitrate="56" stream_type="generic" homepage="https://www.dwiz882am.com/",DWIZ 882 Manila
 http://142.44.212.114:9079/stream
-#EXTINF:0,DZRH country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://dzrh.com.ph/opengraph-image.png?56ff2bbe65b6c224" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.dzrh.com.ph/",DZRH
 https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3
-#EXTINF:0,102.7 Star FM Manila - DWSM country="Philippines" countrycode="PH" language="english,filipino" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://cdn.radio-addict.com/media/stream/39da4b9f-a8f5-4b0c-a614-dc49b894feb6_EC5F6AB62CFE7B5F92E429F77BA2F0BC_150px-1027starfm.png" country="Philippines" codec="AAC" bitrate="96" tags="music,news,talk,variety" homepage="https://news.bomboradyo.com/live-stream/",102.7 Star FM Manila - DWSM
 https://stream-288.surfernetwork.com/g1pmt17nz9duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnMXBtdDE3bno5ZHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJMaXZRVVVnMVJBNllJVm1CMzZweXlRIiwiaWF0IjoxNzgxNjc4NzM0LCJleHAiOjE3ODE2Nzg3OTR9.5G1wZmONFqXySurSj1Oj6_UtSmcJMwlc6JJy2oL7fX8
-#EXTINF:0,Vibe 95.9 FM Central Luzon country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/WOVO-HD2_95.9TheVibe_logo.jpg/250px-WOVO-HD2_95.9TheVibe_logo.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="hits,opm" homepage="https://onlineradiobox.com/us/959thevibe/",Vibe 95.9 FM Central Luzon
 https://stream.zeno.fm/zf0ac4raqy8uv
-#EXTINF:0,MAGIC 89.9 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://magic899.com/assets/logo-DHv2j_kh.webp" country="Philippines" codec="MP3" bitrate="128" tags="hits,music,pop,top 40" homepage="https://magic899.com/",MAGIC 89.9
 https://stream.zeno.fm/hcbrvvfd938uv
-#EXTINF:0,FMR Central Luzon 105.5 country="Philippines" countrycode="PH" language="filipino,kampampangan" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino,kampampangan" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwlweKWJhQcfgi8kqVMXb9APowp4fNagi_KogIZBf7og&s=10" country="Philippines" codec="AAC+" bitrate="64" tags="music,news,talk" homepage="https://pcmc.com.ph/fm-radio/",FMR Central Luzon 105.5
 http://de3.amfmph.com:8715/live
-#EXTINF:0,Yes FM Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.yesthebest.com.ph/radio?station=104.7-yes-the-best-cagayan-de-oro",Yes FM Cebu
 http://comet.shoutca.st:8040/stream
-#EXTINF:0,Adventist World Radio Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://home.awrmanila.ph/images/awrmanila891fmlogo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="icecast" tags="gospel" homepage="https://home.awrmanila.ph/index.html",Adventist World Radio Manila
 http://192.53.113.120:8000/stream
-#EXTINF:0,98.3 Love Radio Dagupan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" tags="pop" homepage="https://www.loveradio.com.ph/dagupan",98.3 Love Radio Dagupan
 https://loveradiodagupan.radioca.st/
-#EXTINF:0,90s Pinoy Alternative country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://cast3.my-control-panel.com:9364/autodj" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" tags="alternative,opm" homepage="https://90spinoyaltradio.com/",90s Pinoy Alternative
 http://cast3.my-control-panel.com:9364/autodj
-#EXTINF:0,Emotions country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/114755.v5.png" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classics,romantic" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",Emotions
 https://stream.zeno.fm/03v7z8edgphvv.mp3
-#EXTINF:0,FM Radio Tacloban country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.amfmph.com/wp-content/uploads/amfmph/fmr-tacloban.png?1742473172" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://us2.amfmph.com:2199/start/fmrtacloban/",FM Radio Tacloban
 http://148.72.153.65:9192/stream
-#EXTINF:0,96.3 WRocK CEBU country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://963wrock.exodusbroadcasting.com/wp-content/uploads/2018/07/DYRK_glow.png" country="Philippines" codec="MP3" bitrate="80" stream_type="generic" homepage="https://963wrock.com/",96.3 WRocK CEBU
 http://136.243.44.41:8010/stream
-#EXTINF:0,Radio Maria Philippines country="Philippines" countrycode="PH" language="english,filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" country="Philippines" codec="AAC+" bitrate="32" stream_type="generic" tags="catholic radio" homepage="https://www.radiomaria.ph/",Radio Maria Philippines
 https://dreamsiteradiocp2.com/proxy/rmphilippine?mp=/stream?ver=748140
-#EXTINF:0,Exotica Radio country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://www.exotica.radio/assets/cover-fallback.png" country="Philippines" codec="MP3" bitrate="320" tags="dance,funk,house,lounge,world" homepage="https://www.exotica.radio/",Exotica Radio
 https://www.exotica.radio/listen/exotica_radio/radio.mp3
-#EXTINF:0,Brigada News FM Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" tags="music,news" homepage="https://www.brigadanews.ph/",Brigada News FM Manila
 https://makatistream.brigadanews.ph/
-#EXTINF:0,FMR Butuan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1784102429_fmrbutuan2026.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://pcmc.com.ph/favoritemusicradio/",FMR Butuan
 https://stream.zeno.fm/rdnfm6z4ks7uv
-#EXTINF:0,Brigada News FM Zamboanga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.brigadanews.ph/wp-content/uploads/2025/02/images.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.brigadanews.ph/radio-streaming/",Brigada News FM Zamboanga
 http://18.141.67.248:8018/stream/1/
-#EXTINF:0,106.7 Easy Rock La Union country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Easy_Rock_logo_2021.svg" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" tags="rock,hot ac,opm" homepage="https://www.easyrock.com.ph/",106.7 Easy Rock La Union
 http://proxima.shoutca.st:8227/stream
-#EXTINF:0,Ang Totoong Buhay sa Diyos country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://i0.wp.com/tligradio.org/wp-content/uploads/2017/11/cropped-cropped-Jesus-Christ.jpg?fit=192%2C192&ssl=1" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://tligradio.org/tl/",Ang Totoong Buhay sa Diyos
 https://stream.tligradio.org/listen/filipino/radio.mp3
-#EXTINF:0,81.7 Happy Pikz FM | Ang Radio ng Masa country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjjlBph-OmHewA6qH1-B4_KN8xWTkwnMnZO5CkGfB2xyw7ksgqnytnYxDuwybBh-bOKndmGoQfEJmSbd3X6p6OeczvGY5up3kLTl4fD7tmQfdT57tRfjCnyIrveJC_7zJUnamJPdQrPqz2LrKCPeujgaV-IwxlXUVDKm9ypoA2zDR-l9-OklvG5J0bXSsVq=s1200" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.817happypikzfm.org/",81.7 Happy Pikz FM | Ang Radio ng Masa
 http://s3.voscast.com:11272/stream/1/
-#EXTINF:0,AMFMPH Streams Demo (48K AAC) country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://play-lh.googleusercontent.com/nVavEWbjH6GFL07XpRgkuEheP4mSnusra5EMrOJwaI39nnttDfgPTyZXX5FBBgb4n2rg=s200-rw" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.amfmph.net/demo/#player",AMFMPH Streams Demo (48K AAC)
 https://us1.amfmph.com/proxy/iceshout?mp=/ac48&1689431249640
-#EXTINF:0,Clubmix country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FI85PfNTxKBkqwBN-IxdnbMFEAJj0H5MgqH1xvCBgkPw%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUN3bHVPRnNBb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJeWNINTFRc01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NzI1MDQxMDkwMDA.webp&w=1080&q=100" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="club,dance,electronic,party" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",Clubmix
 https://stream.zeno.fm/vztn8ux96zhvv
-#EXTINF:0,Brigada News FM Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigadanews.ph/fmstreamv2/assets/stationLogo/cebu.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-cebu/",Brigada News FM Cebu
 http://18.141.67.248:8026/stream/1/
-#EXTINF:0,Home Radio Cagayan de Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.979homeradio.com/",Home Radio Cagayan de Oro
 http://142.44.212.114:9337/stream
-#EXTINF:0,Galactic Hearts Radio country="Philippines" countrycode="PH" language="english,filipino,various filipino languages" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino,various filipino languages" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK0Rv1JEEYfLlYp3ZcwXRi1phc08rdF9VFeKDd1F0alCmXxnaoa8C7ZwIJ&s=10" country="Philippines" codec="MP3" tags="christian-gospel,commercial free,kids,news,pop,variety" homepage="https://www.galacticheartsradio.com/",Galactic Hearts Radio
 https://ca.azura.linkodev.ch/listen/galactic_hearts_radio/jttcgalactichearts
-#EXTINF:0,DYHB 747 RMN Bacolod country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://thermnnetworks.ph/wp-content/uploads/sites/4/2025/10/STATION-INFO-KV-39-980x551.jpg" country="Philippines" codec="AAC+" bitrate="24" stream_type="generic" homepage="https://thermnnetworks.ph/",DYHB 747 RMN Bacolod
 http://148.72.153.65:8848/stream
-#EXTINF:0,AXR Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://content.audiospace.co/stations/210/files/Logos/final_designlogostandart-01.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.axr.online/",AXR Manila
 http://22273.live.streamtheworld.com/AXR_SC
-#EXTINF:0,DWIZ 882 country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC+" bitrate="56" stream_type="generic" homepage="https://www.dwiz882am.com/",DWIZ 882
 http://dwizmanila.radioca.st:9079/stream
-#EXTINF:0,Radyo Natin (Mindanao) country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.radyonatin.com/img/favicon.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://radyonatin.com/",Radyo Natin (Mindanao)
 https://mindanao.radyonatinfm.com:8000/stream
-#EXTINF:0,Downtown Eclipse country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://scontent.fcgy3-1.fna.fbcdn.net/v/t39.30808-6/315209736_5360109684115602_2516008308741115133_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=25d718&_nc_eui2=AeE7fQe1JrYirkjIWk7siFy5c2CybP7-T7BzYLJs_v5PsCNaZ9cSB7ORArBnALewnI-r6cLv8ai--zr5R4vlLKe8&_nc_ohc=M7tmb5fcIzoQ7kNvwF9c4FV&_nc_oc=Adq83TpfYp5ybn11Yo_7yZ4nP7Hh2aJco7IxKELo6G5YZCHnl4DtSArzyYRv4lt8Np8&_nc_zt=23&_nc_ht=scontent.fcgy3-1.fna&_nc_gid=zACDof0-QMMhpijg4yPVXA&_nc_ss=7a3a8&oh=00_Af2cokRiSxCu7qRvyynGJdnB-zSdPwTvxQ0UYId7qS73kw&oe=69DE212B" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://downtowneclipse.weebly.com/",Downtown Eclipse
 https://stream.zeno.fm/81sjev0tizduv
-#EXTINF:0,KUYA HENRY PANCHO ILIGAN country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://scontent.fcgy3-1.fna.fbcdn.net/v/t39.30808-6/651274322_122167917452832573_2514245086509664878_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeEgouFvzTdiAkXMAsJIg4XpagwwTCUIYRdqDDBMJQhhFxoaFpqSooucTPA3Y--4FgLW_YRDJqVqyR3ysgzIKUbE&_nc_ohc=VQJVxCktoooQ7kNvwF904Ni&_nc_oc=AdpEFv_YYhhOCQnGVC4y_U-IP95u_GuxFVTTvSqBcDeJAksMHQOsNtTXH_EkChUpamQ&_nc_zt=23&_nc_ht=scontent.fcgy3-1.fna&_nc_gid=fJBOSFpenLmmn9yscXMTpQ&_nc_ss=7a3a8&oh=00_Af1JIrT1vTjAPWJEjEhgHjuIz5HoMXh-ZJV-GYJBHmPtqw&oe=69DE5473" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream.zeno.fm/81sjev0tizduv",KUYA HENRY PANCHO ILIGAN
 https://stream.zeno.fm/t9opranhul1uv
-#EXTINF:0,Islamic Radio Filipino country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="320" homepage="https://islamicbulletin.org/?page_id=46",Islamic Radio Filipino
 http://islamicbulletin.site:8030/stream
-#EXTINF:0,Bible Radio country="Philippines" countrycode="PH" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://bible.radio/wp-content/webp-express/webp-images/uploads/2021/03/Bible-Radio-Cover-Small.jpg.webp" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://bible.radio/",Bible Radio
 http://stream.radio.co/se9de95c10/low
-#EXTINF:0,DWIZ News FM Western Visayas (Iloilo) country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.dwiz882am.com/wp-content/uploads/2023/04/LOGO_89.5-WESTERN-VISAYAS-ILOILO.png" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.dwiz882am.com/index.php/listen-live-dwiz-iloilo/",DWIZ News FM Western Visayas (Iloilo)
 http://142.44.212.114:9345/stream
-#EXTINF:0,Home Radio Palawan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png" country="Philippines" codec="AAC+" bitrate="48" tags="opm" homepage="http://www.979homeradio.com/",Home Radio Palawan
 http://142.44.212.114:9381/stream
-#EXTINF:0,Capital FM2 country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://pbs.gov.ph/wp-content/uploads/2018/03/station-fm2.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://pbs.gov.ph/stations/#",Capital FM2
 http://58.97.187.52:5007/fm2
-#EXTINF:0,DWDM Eagle FM 95.5 country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" country="Philippines" codec="MP3" stream_type="generic" tags="classics,easy listening,jazz,love,pop,rock" homepage="https://net25.com/eaglefm955",DWDM Eagle FM 95.5
 https://stream.radiojar.com/yus0r2bghd3vv
-#EXTINF:0,Easy Rock Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.easyrock.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.easyrock.com.ph/radio",Easy Rock Cebu
 http://easyrockcebu.radioca.st:8219/stream
-#EXTINF:0,Brigada News FM Mega Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/BrigadaManila.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Mega Manila
 http://18.141.67.248:8068/stream/1/
-#EXTINF:0,iMix Radio country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FMU0aBy8KKuZnbUuKncqrOoOX2-YWodaubyqbIZa1qfI%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2NiNGY2ZTk1LTQyNGEtNDU0NS1hZGVlLWEzYTJlNzVjMTI0Mi9pbWFnZS8_dXBkYXRlZD0xNjc1MTM5NDI0MDAw.webp&w=1080&q=100" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,party,powerbeats,remix" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",iMix Radio
 https://stream.zeno.fm/sbmi7cx5z8buv
-#EXTINF:0,Bombo Radyo Iloilo country="Philippines" countrycode="PH" language="filipino" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://www.bomboradyo.com/favicon.ico" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="news" homepage="https://www.bomboradyo.com/",Bombo Radyo Iloilo
 https://stream.zenolive.com/gzudz59nz9duv
-#EXTINF:0,Kiss 102.3 Bohol country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.kiss102fmbohol.com/wp-content/uploads/2023/02/PNG-KISS-1.png" country="Philippines" codec="MP3" bitrate="64" stream_type="icecast" homepage="http://www.kiss102fmbohol.com/",Kiss 102.3 Bohol
 http://live.kiss102fmbohol.com:8000/kiss
-#EXTINF:0,MOR country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://azuretv2devewu00sca63.blob.core.windows.net/abscbnimages/icon.png" country="Philippines" codec="MP3" bitrate="96" homepage="https://ent.abs-cbn.com/audio",MOR
 http://22273.live.streamtheworld.com:3690/MORFM_S01_SC
-#EXTINF:0,B 107.9 FM Tacloban country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://scontent.fcrk2-1.fna.fbcdn.net/v/t39.30808-6/434284856_932647278870933_4526926449357807322_n.jpg?stp=c0.5000x0.5000f_dst-jpg_e15_p725x287_q60_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_rml=0&_nc_ht=scontent.fcrk2-1.fna&_nc_cat=102&_nc_ohc=tZjuCxq0VwcQ7kNvgF0k2mS&ccb=1-7&_nc_sid=5f2048&oh=00_AYA3iTTl_IR4jf2GuFUueqg1UvIYjDNMfz7ZIymbvhWfDw&oe=664DCF67" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://m.facebook.com/B1079",B 107.9 FM Tacloban
 http://streamnavs.net:8147/stream
-#EXTINF:0,Spirit FM Lucena 103.9 country="Philippines" countrycode="PH" language="filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://i0.wp.com/spiritfm1039lucena.com/wp-content/uploads/2021/07/logo.png?resize=768%2C768&ssl=1" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,catholic radio" homepage="https://spiritfm1039lucena.com/",Spirit FM Lucena 103.9
 http://stream.zeno.fm/fp689r8sty8uv
-#EXTINF:0,XFM 99.5 Mega Manila country="Philippines" countrycode="PH" language="Tagalog" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="Tagalog" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ab/995XFMManila.jpg" country="Philippines" codec="AAC+" bitrate="64" tags="music,news,talk" homepage="https://web.facebook.com/XFM99.5MegaManilaOfficial/",XFM 99.5 Mega Manila
 http://62.138.18.102:8753/stream
-#EXTINF:0,Home Radio Gensan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png" country="Philippines" codec="AAC+" bitrate="24" homepage="http://www.979homeradio.com/",Home Radio Gensan
 http://142.44.212.114:9341/stream
-#EXTINF:0,MYX Philippines country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://myx.global/",MYX Philippines
 http://28093.live.streamtheworld.com:3690/MYXFM_SC
-#EXTINF:0,K-Lite 101.9 FM Manila country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5gRrv6bNrdMDjgw1SMGRDDwf2YvaZNtuGwi5mP6wUqsUqhYrI_5U5rara&s=10" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="opm,pop,top 40" homepage="https://www.facebook.com/share/1Aivbayoah/",K-Lite 101.9 FM Manila
 https://streaming.live365.com/a06369
-#EXTINF:0,Brigada News FM Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigadanews.ph/fmstreamv2/assets/stationLogo/davao.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-davao/",Brigada News FM Davao
 http://18.141.67.248:8004/stream/1/
-#EXTINF:0,Aksyon Radyo Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wixstatic.com/media/b93bb1_ff0e4b102fed49d39b2e4b4dba557d5c~mv2.png/v1/fill/w_560,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Aksyon%20Cebu%20648.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.dyrcaksyonradyocebu.com/",Aksyon Radyo Cebu
 http://5.9.13.39:8110/stream
-#EXTINF:0,Love Radio Santiago country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/i_GUwvmqugYXNTfyACK4m.webp" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=94.5-love-radio-santiago",Love Radio Santiago
 http://148.251.43.149:8832/stream
-#EXTINF:0,RMN DYHB Bacolod country="Philippines" countrycode="PH" language="filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://i2.wp.com/rmn.ph/wp-content/uploads/2019/08/admin-ajax-4.png?w=400&ssl=1" country="Philippines" codec="AAC+" bitrate="24" stream_type="generic" tags="news" homepage="https://rmn.ph/dyhb747bacolod",RMN DYHB Bacolod
 http://us2.amfmph.com:8848/live
-#EXTINF:0,DZRH News FM GenSan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wixstatic.com/media/b93bb1_2a0d8703327c44269eec7d9885cabbef~mv2.png/v1/fill/w_756,h_676,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screen%20Shot%202021-01-11%20at%209_14_33%20PM%20-%20dzrhnewsfm%20gensan.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.dzrhnewsfm.com/",DZRH News FM GenSan
 http://198.27.74.142:6137/stream
-#EXTINF:0,Aksyon Radyo Catbalogan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cd/DYMS_logo_2021.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/",Aksyon Radyo Catbalogan
 http://195.201.166.244:8149/stream
-#EXTINF:0,Dream Radio Tacloban country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://dreamradiotacloban.weebly.com/uploads/1/4/0/1/140104418/profile-picture-dream-radio-transparent_orig.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="adult contemporary" homepage="https://dreamradiotacloban.weebly.com/",Dream Radio Tacloban
 http://streamnavs.net:8133/live
-#EXTINF:0,EWTN Radio Philippines country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.ewtn.com/img/ewtn-generic-show.jpg" country="Philippines" codec="AAC" homepage="https://www.ewtn.com/",EWTN Radio Philippines
 https://ewtn-ice.streamguys1.com/philippines-aac
-#EXTINF:0,Love Radio Lucena country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.loveradio.com.ph/stations/2023/8/NExp4Adm7xdJIXZitCon8.webp" country="Philippines" codec="MP3" bitrate="64" homepage="https://www.loveradio.com.ph/radio?station=100.7-love-radio-lucena",Love Radio Lucena
 http://148.251.43.231:8158/stream
-#EXTINF:0,Love Radio Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="80" stream_type="generic" homepage="https://www.loveradio.com.ph/radio",Love Radio Cebu
 http://loveradiocebu.radioca.st:8033/stream
-#EXTINF:0,FM Radio Camiguin country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.amfmph.com/wp-content/uploads/amfmph/fmr-camiguin.png?1742473478" country="Philippines" codec="MP3" bitrate="64" homepage="https://us2.amfmph.com:2199/start/fmrcamiguin/",FM Radio Camiguin
 http://148.72.153.65:9204/stream
-#EXTINF:0,Abante Radyo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.abante.com.ph/wp-content/uploads/2022/09/abante-logo.webp" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.abante.com.ph/e/",Abante Radyo
 https://stream.radio.co/s97e866418/listen
-#EXTINF:0,Home Radio Dagupan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png" country="Philippines" codec="AAC+" bitrate="48" homepage="http://www.979homeradio.com/",Home Radio Dagupan
 http://142.44.212.114:9377/stream
-#EXTINF:0,CCTN TV 47 Cebu country="Philippines" countrycode="PH" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="UNKNOWN" hls="1" homepage="https://cctn47.com/cctn/?page_id=2",CCTN TV 47 Cebu
 http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
-#EXTINF:0,Eagle FM 95.5 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" stream_type="generic" homepage="https://net25.com/eaglefm955",Eagle FM 95.5
 https://n06.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABkvtiUekApAzmoP0lG-3HVQ
-#EXTINF:0,Scream Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://play.google.com/favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative,rock,emo,punk" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",Scream Radio
 https://stream.zeno.fm/c3z135w8zxhvv.mp3
-#EXTINF:0,MOR 97.1 Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/71/DYLS_MORCebu_2018.png/330px-DYLS_MORCebu_2018.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" country="Philippines" codec="MP3" bitrate="256" homepage="https://mor971lupigsila.blogspot.com/?m=1",MOR 97.1 Cebu
 http://198.27.74.142:6004/stream
-#EXTINF:0,BMC Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="192" homepage="https://m2gph.online/public/bmc_radio",BMC Radio
 https://m2gph.online/listen/bmc_radio/radio.mp3
-#EXTINF:0,Bilyonaryo News Channel country="Philippines" countrycode="PH" hls="1" codec="AAC,H.264"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bnc.bilyonaryo.com/wp-content/uploads/2024/06/cropped-BNC-LOGO-BLACK-768x220.png" country="Philippines" codec="AAC,H.264" bitrate="5129" hls="1" stream_type="hls" homepage="https://www.bnc.ph/",Bilyonaryo News Channel
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
-#EXTINF:0,Hot Hiphop N RnB country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://play.google.com/favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",Hot Hiphop N RnB
 https://stream.zeno.fm/snqnkbnm208uv
-#EXTINF:0,91.5 Win Radio Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" homepage="https://winradioph.net/",91.5 Win Radio Manila
 http://stream.zeno.fm/2ss1hgnu6hhvv#livestream
-#EXTINF:0,4506 Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://4506radio.com/assets/4506-radio-logo-header.png" country="Philippines" codec="MP3" bitrate="192" homepage="https://4506radio.com/#home",4506 Radio
 https://a6.asurahosting.com:6540/radio.mp3
-#EXTINF:0,iFM Iloilo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://i0.wp.com/rmn.ph/wp-content/uploads/2019/07/2019-iFM-Iloilo.png?w=592&ssl=1" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://rmn.ph/ifm951iloilo/",iFM Iloilo
 http://62.138.18.102:8288/stream
-#EXTINF:0,Christmas Radio Philippines - Powered By www.amfmph.net country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://3.bp.blogspot.com/-XIKo9uslHNI/UjxFM6XsReI/AAAAAAAAAO0/OdA6V6Oxy0c/s200/christmas-radio.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="https://www.amfmph.com/",Christmas Radio Philippines - Powered By www.amfmph.net
 https://us1.amfmph.com/ssl/christmasradio?mp=/stream&1641738050672
-#EXTINF:0,Brigada News FM Dipolog country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="96" homepage="https://www.brigadanews.ph/category/local-news/mindanao/dipolog",Brigada News FM Dipolog
 https://dipologstream.brigadanews.ph/
-#EXTINF:0,Tunog Pinoy Power FM country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="128" stream_type="generic" homepage="https://tppfm.weebly.com/",Tunog Pinoy Power FM
 http://streamnavs.net:8143/live
-#EXTINF:0,DYRD Bohol Worldwide country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.auza.net/wp-content/uploads/2012/07/ic_launcher.png" country="Philippines" codec="MP3" bitrate="80" stream_type="icecast" homepage="http://dyrdam.com/",DYRD Bohol Worldwide
 http://live.kiss102fmbohol.com:8000/dyrdam
-#EXTINF:0,Aksyon Radyo Catarman country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radio-stations-philippines.com/storage/radios/25459/70599/conversions/YqG621utxl51bSsGcsRqkibb4U5bNI-metaQ0FUQVJNQU4uanBn--lg.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="http://arcatarman.radioca.st:2199/start/arcatarman/",Aksyon Radyo Catarman
 http://comet.shoutca.st:8165/stream
-#EXTINF:0,OK-FM Legazpi country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.pbnbicol.com/images/ok-fm-legazpi-logo.png" country="Philippines" codec="MP3" bitrate="102" homepage="https://www.pbnbicol.com/",OK-FM Legazpi
 https://s2.netradiostation.com/proxy/dwgb?mp=/stream
-#EXTINF:0,DWDM-fm 95.5 country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a1/DWDM_2001.png/revision/latest?cb=20250509103555" country="Philippines" codec="MP3" stream_type="generic" tags="adult contemporary,dazzling music" homepage="https://www.net25.com/eaglefm955",DWDM-fm 95.5
 http://n09.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABlsS40MAAYw8ZM_Db37Hs-w
-#EXTINF:0,Wild FM Gensan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://3.bp.blogspot.com/-x48-Nk3A4zY/Vu-L7-XOO3I/AAAAAAAACEE/KCJF_Qhwi_IISlWqjLPxCHzx2KahSLKPg/s200/wild-fm-gensan-99-1-amfmph.png" country="Philippines" codec="AAC+" bitrate="48" homepage="https://www.amfmph.com/wild-fm-gensan-dxrt-99-1-mhz-12935.html",Wild FM Gensan
 http://148.72.153.65:9247/stream
-#EXTINF:0,94.5 BIGFM - DAVAO REGION country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://r2-pub.rork.com/attachments/gmvhmfd80mj39szgjbql7.jpeg" country="Philippines" codec="MP3" bitrate="128" homepage="https://945bigfm.rork.app/#home",94.5 BIGFM - DAVAO REGION
 https://s2.myradiostream.com/9590/listen.mp3
-#EXTINF:0,103.1 MOR Baguio country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/MOR_103.1_Baguio_logo_2018.png" country="Philippines" codec="AAC+" bitrate="64" homepage="https://web.archive.org/web/20210124063437/https://www.abs-cbn.com/audio",103.1 MOR Baguio
 https://playerservices.streamtheworld.com/api/livestream-redirect/MORFM_S01AAC.aac
-#EXTINF:0,AWR HOPE RADIO 106.3 FM TOLEDO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://hoperadiotoledo.weebly.com/uploads/1/4/4/5/144543717/hope-toledo-baner_orig.png" country="Philippines" codec="MP3" bitrate="320" stream_type="generic" homepage="https://hoperadiotoledo.weebly.com/",AWR HOPE RADIO 106.3 FM TOLEDO
 http://stream.zeno.fm/etwbrrdrf6cuv?1721286162242
-#EXTINF:0,90.5 Hot FM Baguio country="Philippines" countrycode="PH" language="filipino,ilocano" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino,ilocano" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDgkrab3wgMCxIOU3RhdGlvblByb2ZpbGUYgIDgmr7V3AoMogEEemVubw/images/logo" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" tags="hot ac,opm,top 40" homepage="https://zeno.fm/radio/hot-fm/",90.5 Hot FM Baguio
 http://148.251.43.149:8675/stream
-#EXTINF:0,92.3 XFM - DWFM country="Philippines" countrycode="PH" language="filipino" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://radiobox.live/storage/station-images/52934.webp" country="Philippines" codec="AAC+" bitrate="64" tags="music,news,talk" homepage="https://www.radio-free.com/station/xfm-92-3-mega-manila--433aeb0a-4b6c-4640-b2fd-4de41b051257",92.3 XFM - DWFM
 http://148.72.153.65:9198/stream
-#EXTINF:0,Radyong Sira! country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://i.ibb.co/HDdjX4r3/RS-Logo.png" country="Philippines" codec="MP3" bitrate="192" tags="ac" homepage="https://radyongsira.ltg.network/",Radyong Sira!
 https://a7.asurahosting.com:9110/radio.mp3
-#EXTINF:0,97.7 Sweet Radio Santiago country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://sweet977.com/wp-content/uploads/2023/01/200-x-200-Sweet-radio.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://sweet977.com/",97.7 Sweet Radio Santiago
 https://stream.zeno.fm/ja3azzofj40tv
-#EXTINF:0,Star FM 94.5 La Union country="Philippines" countrycode="PH" language="english,ilocano" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,ilocano" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3fce2TK6jt01JVhZsymURZPb-CzGlveIF4zJKVatMeTVfB7wY0S6lalwO&s=10" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" tags="music,news" homepage="https://news.bomboradyo.com/live-stream/",Star FM 94.5 La Union
 https://stream-144.zeno.fm/sa27v4d29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzYTI3djRkMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjAzWkd2TktFVFk2ZDBYMjlQQk9WVUEiLCJpYXQiOjE3MzkxNDI4MjEsImV4cCI6MTczOTE0Mjg4MX0.k1L24899hTkQMsVjbACkzzfi8EpFurlfG1OJlkXpJiA
-#EXTINF:0,Radyo Bandilyo DYWC 801 AM Dumaguete country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1716081842_DYWCradyoandilyo.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://dywc801am.com/",Radyo Bandilyo DYWC 801 AM Dumaguete
 https://stream.surfernetwork.com/y44vjussapdvv
-#EXTINF:0,98.7 DZFE The Master's Touch country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" country="Philippines" codec="MP3" bitrate="128" stream_type="icecast" tags="broadway,christian,classical,jazz" homepage="https://dzfe.febc.ph/",98.7 DZFE The Master's Touch
 http://sg-icecast.eradioportal.com:8000/febc_dzfe
-#EXTINF:0,Favorite All Hit Radio Tagum country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1782434708_favorite_allhitradio.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyoph.com/station/favorite-all-hit-radio-tagum",Favorite All Hit Radio Tagum
 https://cd.radyoph.com:8010/fahr_tagum
-#EXTINF:0,Happy Radio Davao Region country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1787457375_happyradio.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyoph.com/station/happyradio",Happy Radio Davao Region
 https://tx.amfm.link:8000/happyradio
-#EXTINF:0,Radyo Natin Sorsogon country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-SORSOGON-CITY-91.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/sorsogoncity/",Radyo Natin Sorsogon
 https://stream.radyonatinfm.com:8010/sorsogon
-#EXTINF:0,103.5 Retro Cebu country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/1035RetroCebuLogo.jpg/400px-1035RetroCebuLogo.jpg" country="Philippines" codec="AAC+" bitrate="64" homepage="https://us2.amfmph.com:2199/start/retrocebu/",103.5 Retro Cebu
 http://148.72.153.65:9232/stream
-#EXTINF:0,Wild FM Iligan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://3.bp.blogspot.com/-TFC4N9nLUBo/Vu-L8BTF1hI/AAAAAAAACEI/HQe407-HzJIeLzIMJtbT1J06Zya532row/s200/wild-fm-iligan-103-1-amfmph.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.amfmph.com/wild-fm-iligan-dxil-103-1-mhz-11516.html",Wild FM Iligan
 http://148.72.153.65:9250/stream
-#EXTINF:0,CBCP Online Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cbcpnews.net/podcast/wp-content/uploads/2023/04/cbcpradio3-1024x1024-1.jpg" country="Philippines" codec="MP3" bitrate="128" homepage="https://cbcpnews.net/podcast/",CBCP Online Radio
 http://167.114.174.204:8132/stream
-#EXTINF:0,Bombo Radyo Bacolod country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/default-banner-bacolod.jpg" country="Philippines" codec="AAC" bitrate="64" homepage="https://bacolod.bomboradyo.com/",Bombo Radyo Bacolod
 https://stream.zenolive.com/g2ak4fu78heuv
-#EXTINF:0,106.7 Hot FM Agoo country="Philippines" countrycode="PH" language="filipino,ilocano" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino,ilocano" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKSLClYSp0K5z0_30YaxDWFS5NdSuN_wR7G6wenoL85Q&s=10" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" tags="hot ac,opm,top 40" homepage="https://zeno.fm/radio/hot-fm/",106.7 Hot FM Agoo
 http://88.99.195.180:8027/stream
-#EXTINF:0,DZTV DepEd Radio 1386 AM country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNkmjudqmIcxh50HL23bLJx6IkHeTrzeKUYhWlrjGXfw&s=10" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="distance learning,education" homepage="https://sites.google.com/deped.gov.ph/depedtv/",DZTV DepEd Radio 1386 AM
 http://58.97.187.52:5007/rp4
-#EXTINF:0,Yes The Best Dagupan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="http://www.yesthebest.com.ph/dagupan/",Yes The Best Dagupan
 http://yesfmdagupan.radioca.st:10300/stream
-#EXTINF:0,Star FM Dipolog country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://1.bp.blogspot.com/-UW1Wq9-oUH4/V0kFTg_KTjI/AAAAAAAACMY/cvbner3jQ88E6fgYXo6jXTG4uxRsbf7SACLcB/s200/star-fm-dipolog-amfmph.png" country="Philippines" codec="MP3" bitrate="96" homepage="https://www.bomboradyo.com/",Star FM Dipolog
 https://stream.zeno.fm/qd45x88q0y5tv.aac
-#EXTINF:0,James Spider Kaka WebFM Internet Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://webfm100.com/wp-content/uploads/2022/07/logo-1000-768x470-1.png" country="Philippines" codec="MP3" bitrate="80" homepage="https://webfm100.com/",James Spider Kaka WebFM Internet Radio
 http://136.243.44.41:8033/stream
-#EXTINF:0,Aksyon Radyo Tacloban country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7d/DYVL_logo_2021.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/",Aksyon Radyo Tacloban
 http://142.4.216.144:8279/stream
-#EXTINF:0,Love Radio Legazpi country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/GUPrjc_6Tn55iX-9luNFi.webp" country="Philippines" codec="MP3" bitrate="96" homepage="https://www.loveradio.com.ph/radio?station=99.5-love-radio-legazpi",Love Radio Legazpi
 http://176.9.104.253:8035/stream
-#EXTINF:0,AllHitz24 country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/jdxb88_fZlTTiDQdjHxkf5aIhYPQ1xJTOmUcUwMJDKo/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNTY4M2Q2N2UtMzllYS00MTY4LTg2MzctMDBhNWM1ZTgwYjIxL2ltYWdlLz91PTE3MzgxNDU3MDMwMDA.webp" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.allhitz24.com/",AllHitz24
 http://stream.allhitz24.com/64
-#EXTINF:0,89.5 DWIZ EASTERN VISAYAS TACLOBAN country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.dwiz882am.com/wp-content/uploads/2025/12/dwiz-logo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.dwiz882am.com/",89.5 DWIZ EASTERN VISAYAS TACLOBAN
 https://stream.zeno.fm/ug8mkqpr7jtvv
-#EXTINF:0,R597 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radio597.weebly.com/uploads/1/3/9/8/139847559/1_orig.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://radio597.weebly.com/",R597
 https://stream3.hornhost.com:8136/stream
-#EXTINF:0,Hope FM Kenya country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.hopemediakenya.org/",Hope FM Kenya
 https://a5.asurahosting.com:7530/radio.mp3
-#EXTINF:0,MRGV FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1780186003_MRGV.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://radyoph.com/station/mrgv-fm",MRGV FM
 https://stream.zeno.fm/rm90k478s18uv
-#EXTINF:0,98.5 Radyo Kaibigan Valencia City country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://us2.amfmph.com/ssl/vegiemaxplus?mp=/high&1681395562481",98.5 Radyo Kaibigan Valencia City
 https://us2.amfmph.com/ssl/vegiemaxplus?mp=/high&1681395562481
-#EXTINF:0,Love Radio Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=90.7-love-radio-davao",Love Radio Davao
 http://148.251.43.149:8227/stream
-#EXTINF:0,AWR 89.1 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://awrmanila.ph/wp-content/uploads/2024/06/cropped-AWR360coloredlogo_white.png" country="Philippines" codec="MP3" bitrate="320" homepage="https://awrmanila.ph/",AWR 89.1 FM
 http://stream11.awr.live/listen/awrmanila/broadcast
-#EXTINF:0,Anchor Radio Urdaneta country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.theanchor.app/60b1b311-e39f-4d72-8499-81fed8e49f72/files/stationLogo.png" country="Philippines" codec="MP3" bitrate="256" stream_type="generic" homepage="https://cbc.theanchor.app/#/",Anchor Radio Urdaneta
 https://icecast.theanchor.app/cbc
-#EXTINF:0,Radyo Natin Bais country="Philippines" countrycode="PH" language="English, Tagalog" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="English, Tagalog" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-BAIS-CITY-105.5-V2.png" country="Philippines" codec="AAC" bitrate="64" tags="filipino,music,negros,news,pinoy,tagalog,talk" homepage="https://radyonatinfm.com/bais",Radyo Natin Bais
 https://sound.amfm.link/radio/8000/dybr
-#EXTINF:0,702 Dzas country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8LA27R8OyUlSDhzday5uJJot-LNiQXZ9aw&s" country="Philippines" codec="MP3" bitrate="128" stream_type="icecast" tags="religion" homepage="http://dzas.febc.ph/",702 Dzas
 http://sg-icecast.eradioportal.com:8000/febc_dzas
-#EXTINF:0,Brigada News FM Cotabato country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-cotabato/",Brigada News FM Cotabato
 https://cotabatostream.brigadanews.ph/
-#EXTINF:0,Brigada News FM Koronadal country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-koronadal/",Brigada News FM Koronadal
 https://koronadalstream.brigadanews.ph/
-#EXTINF:0,Budots FM 98.9 country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240318_162919520.jpg?alt=media&token=362a8ada-7d51-4550-b664-d30640b4878e" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="budots,remix" homepage="https://www.radio-philippines.com/budots-fm-989",Budots FM 98.9
 https://stream-171.zeno.fm/2uhuu5hvzqzuv?zs=oGfN_quRRSyJUGCfzxagdw
-#EXTINF:0,Brigada News FM Dumaguete country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/",Brigada News FM Dumaguete
 https://dumaguetestream.brigadanews.ph/
-#EXTINF:0,Radyo Todo Aklan 88.5 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyotodo.ph/wp-content/uploads/2024/01/RadyoTODO-Logo-horizontal.png.webp" country="Philippines" codec="MP3" bitrate="256" homepage="https://radyotodo.ph/",Radyo Todo Aklan 88.5
 https://radyotodoaklan.vonnhost.workers.dev/radyotodoaklan
-#EXTINF:0,Brigada News FM Iligan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://i0.wp.com/brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png?resize=150%2C150&ssl=1" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/bnfm-iligan/",Brigada News FM Iligan
 https://iliganstream.brigadanews.ph/
-#EXTINF:0,EWTN Philippines country="Philippines" countrycode="PH" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://ewtnasiapacific.com/wp-content/uploads/2022/04/cropped-ewtn-badge-2.jpg" country="Philippines" codec="AAC" bitrate="64" hls="1" stream_type="hls" tags="catholic radio" homepage="https://m.facebook.com/EWTNasia/",EWTN Philippines
 https://ewtn-sgrewind.streamguys1.com/sgrewind/philippines/playlist.m3u8
-#EXTINF:0,Brigada News FM Oroquieta country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="192" homepage="https://www.brigadanews.ph/bnfm-oroqueta/",Brigada News FM Oroquieta
 https://oroquietastream.brigadanews.ph/
-#EXTINF:0,PH Lite country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2025/12/phlite-2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/lite",PH Lite
 https://stream.amfm.link/listen/ch1/phlite
-#EXTINF:0,Spirit FM Gumaca country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1773237138_spiritgumaca.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radyoph.com/station/spirit-fm-gumaca",Spirit FM Gumaca
 https://stream.zeno.fm/ybdnwr4ws4zuv
-#EXTINF:0,RPN DZBS Baguio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://tunein.rpnradio.com/images/banners/baguio_b.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://rpnradio.com/dzbs-baguio",RPN DZBS Baguio
 http://88.198.70.25:8169/stream
-#EXTINF:0,IBCD Online Radio - Dumaguete City country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://anchorfm.sgp1.cdn.digitaloceanspaces.com/88bdb544-61a0-42e0-ac1f-5d317969c64c/files/stationLogo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://ibcd.theanchor.app/#/",IBCD Online Radio - Dumaguete City
 https://icecast.theanchor.app/ibcd
-#EXTINF:0,Brigada News FM Cauayan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/bnfm-cauayan/",Brigada News FM Cauayan
 https://cauayanstream.brigadanews.ph/
-#EXTINF:0,Marino News FM Zamboanga country="Philippines" countrycode="PH" language="filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="http://zscmst.edu.ph/",Marino News FM Zamboanga
 https://stream.zeno.fm/4xq4cb6x6k0uv
-#EXTINF:0,100.7 My FM Bataan country="Philippines" countrycode="PH" language="filipino" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="http://myfmbataan.weebly.com/uploads/2/2/7/4/22741694/published/my-fm-logo-removebg-preview.png?1656321209" country="Philippines" codec="AAC" bitrate="48" stream_type="generic" tags="opm hits" homepage="http://myfmbataan.weebly.com/",100.7 My FM Bataan
 https://stream.zeno.fm/vvsqe5qk7yzuv
-#EXTINF:0,Adventist Radio South Philippines country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://spucadventist.org/sites/default/files/favicon_0.ico" country="Philippines" codec="AAC" bitrate="64" stream_type="mp3_direct" homepage="https://spucadventist.org/awr",Adventist Radio South Philippines
 https://stream3.awr.live/listen/adventist_radio_southph/radio.mp3
-#EXTINF:0,Bombo Radyo Baguio country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/baguio-default-banner.jpg" country="Philippines" codec="AAC" bitrate="96" homepage="https://baguio.bomboradyo.com/",Bombo Radyo Baguio
 https://stream.zenolive.com/zmb6xdf29heuv
-#EXTINF:0,Bombo Radyo Naga country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/naga-default-banner.jpg" country="Philippines" codec="AAC" bitrate="64" homepage="https://naga.bomboradyo.com/",Bombo Radyo Naga
 http://stream.zenolive.com/a0zn713mz9duv
-#EXTINF:0,Wild FM Davao country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/23371.v7.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://us2.amfmph.com:2199/start/wilddavao/",Wild FM Davao
 http://148.72.153.65:9244/stream
-#EXTINF:0,Lite FM Lanao del Norte DXVL 107.7 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://3.bp.blogspot.com/_yY_Enb_xs0k/TGU9cjn1BJI/AAAAAAAAAEs/84oKbku7Ad4/s200/107.7_litefm_logo.gif" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.amfmph.com/lite-fm-lanao-del-norte-dxvl-107-7-mhz-1601.html",Lite FM Lanao del Norte DXVL 107.7
 https://stream.zeno.fm/8c27zbgcmzzuv
-#EXTINF:0,Filipino Music Central country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240421_064020824.jpg?alt=media&token=1bc711a7-80f7-4873-85ba-e4f3d5653c57" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" tags="added by redbullet28" homepage="https://www.filipinomc.com/",Filipino Music Central
 https://stream.zeno.fm/yqkru9yv3yzuv
-#EXTINF:0,IDMZ SAYAW PINOY! country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.89dmz.com/img/idmz-favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.89dmz.com/",IDMZ SAYAW PINOY!
 https://cast3.asurahosting.com/proxy/idmzsayawpinoy/stream
-#EXTINF:0,Brigada News FM Antique country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/category/local-news/visayas/antique/",Brigada News FM Antique
 https://antiquestream.brigadanews.ph/
-#EXTINF:0,MYX P-POP country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="opm" homepage="https://myx.global/myx-p-pop-radio/",MYX P-POP
 http://das-edge11-live365-dal03.cdnstream.com/a63316
-#EXTINF:0,Radyo Natin Roxas， Palawan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=https%3A%2F%2Fradyonatin-bucket.s3.ap-southeast-1.amazonaws.com%2Fstations%2Flogos%2Fdb03b1c7-6e31-4cd6-b3cb-4fa410137c97-rn-roxas-1013.png&w=640&q=100" country="Philippines" codec="AAC" bitrate="64" homepage="https://www.radyonatin.com.ph/station?station=radyo-natin-roxas-palawan",Radyo Natin Roxas, Palawan
 https://cd.radyonatinfm.com:8020/roxaspalawan
-#EXTINF:0,Dear FM Kabacan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1787883455_dearfm.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://rx.amfm.link:8000/",Dear FM Kabacan
 https://rx.amfm.link:8000/dearfm
-#EXTINF:0,Kasangga At Kalusugan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1784900510_Kasangga_at_Kalusugan.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://www.facebook.com/KasanggaKalusugan/",Kasangga At Kalusugan
 https://cd.amfm.link:8030/kasangga
-#EXTINF:0,Radyo Natin Sto. Tomas country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=https%3A%2F%2Fradyonatin-bucket.s3.ap-southeast-1.amazonaws.com%2Fstations%2Flogos%2F59af1ab6-2e4d-4cae-aa70-4c99aa1c2c02-rn-sto-tomas-1053.png&w=640&q=100" country="Philippines" codec="AAC" bitrate="64" homepage="https://www.radyonatin.com.ph/station?station=radyo-natin-sto-tomas",Radyo Natin Sto. Tomas
 https://stream.radyonatinfm.com:8000/santotomas
-#EXTINF:0,Yes FM Zamboanga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.yesfm.com.ph/stations/2024/2/IMDpyv76do7wzpencjGsX.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.yesfm.com.ph/radio?station=102.7-yes-the-best-zamboanga",Yes FM Zamboanga
 http://proxima.shoutca.st:8313/stream
-#EXTINF:0,RPN DYKC Cebu country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://tunein.rpnradio.com/images/banners/cebu_b.png" country="Philippines" codec="MP3" bitrate="64" homepage="https://tunein.rpnradio.com/cebu",RPN DYKC Cebu
 http://88.198.70.25:8236/stream
-#EXTINF:0,Love Radio Dagupan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/GuysKKLoqftBGsvftWhVU.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=98.3-love-radio-dagupan",Love Radio Dagupan
 http://proxima.shoutca.st:8195/stream
-#EXTINF:0,RPN DZRL Batac country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://tunein.rpnradio.com/images/banners/batac_b.png" country="Philippines" codec="MP3" bitrate="64" homepage="https://tunein.rpnradio.com/batac",RPN DZRL Batac
 http://88.198.70.25:8956/stream
-#EXTINF:0,BiG SOUND fm Cauayan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bigsound.com/bi65sound.jpg" country="Philippines" codec="MP3" bitrate="96" homepage="http://www.bigsoundfm.com/",BiG SOUND fm Cauayan
 http://162.220.162.10:8192/stream
-#EXTINF:0,KKBN INTERNET HEALTH RADIO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://kkbn.weebly.com/uploads/2/7/3/9/27390269/published/10922329-423658654453269-2621332701201372493-o_1.png?1549721087" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="http://kkbn.weebly.com/",KKBN INTERNET HEALTH RADIO
 https://stream.zeno.fm/8qt5kzmh144vv
-#EXTINF:0,Win Radio Valencia country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static-media.streema.com/media/cache/ee/71/ee718e6915ce64e4439d5eda02f488f9.jpg" country="Philippines" codec="AAC" bitrate="96" homepage="https://m.facebook.com/people/Win-Radio-977FM-Valencia-City-Bukidnon/100071214578309/",Win Radio Valencia
 https://stream.zeno.fm/1uphwerxpnquv
-#EXTINF:0,Bombo Radyo Tuguegarao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.bomboradyo.com/wp-images/tuguegarao-default-banner.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tuguegarao.bomboradyo.com/",Bombo Radyo Tuguegarao
 https://stream.zenolive.com/w8pcsam29heuv
-#EXTINF:0,Bombo Radyo GenSan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/gensan-default-banner.jpg" country="Philippines" codec="AAC" bitrate="64" homepage="https://gensan.bomboradyo.com/",Bombo Radyo GenSan
 https://stream.zenolive.com/ke2denfnz9duv
-#EXTINF:0,Bombo Radyo Butuan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/default-banner-butuan.jpg" country="Philippines" codec="MP3" bitrate="128" homepage="https://butuan.bomboradyo.com/",Bombo Radyo Butuan
 http://stream.zenolive.com/4xptk2enz9duv
-#EXTINF:0,PAGUDPUD BEACH RADIO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://pagudpud-beachradio-org.weebly.com/uploads/1/1/9/5/119523222/published/pagudpud-radio-128pixel.jpg?1525671906" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://pagudpud-beachradio-org.weebly.com/",PAGUDPUD BEACH RADIO
 https://stream.zeno.fm/a3ggpf8rt6duv
-#EXTINF:0,Spirit FM Lucena country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://spiritfm1039lucena.com/wp-content/uploads/2025/12/logo-768x432.png" country="Philippines" codec="AAC" bitrate="128" homepage="https://spiritfm1039lucena.com/",Spirit FM Lucena
 http://stream.zeno.fm/fz4z4r8sty8uv
-#EXTINF:0,Win Radio Naga country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://winradionaga.weebly.com/uploads/8/1/6/7/8167297/kuya-ed-machette-13_orig.png" country="Philippines" codec="AAC" bitrate="128" stream_type="generic" homepage="https://winradionaga.weebly.com/",Win Radio Naga
 https://stream.zeno.fm/sxzgyqjtehntv
-#EXTINF:0,Easy Rock Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.easyrock.com.ph/v1/media/display?bucket=static.easyrock.com.ph&key=stations/2023/8/P1kmWKE4uriGyU1a0ZON8.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.easyrock.com.ph/radio?station=105.1-easy-rock-davao",Easy Rock Davao
 http://proxima.shoutca.st:8285/stream
-#EXTINF:0,Love Radio Roxas country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.loveradio.com.ph/stations/2023/8/Y8h4lkIo0U1EqK5ypl4uX.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://mobile.loveradio.com.ph/station/105.7-love-radio-roxas",Love Radio Roxas
 http://pollux.shoutca.st:8216/stream
-#EXTINF:0,89.1 LOVE FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wixstatic.com/media/45dbef_4d1c55066fa34ce4909f6360b9faab96~mv2.jpg/v1/fill/w_474,h_271,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/45dbef_4d1c55066fa34ce4909f6360b9faab96~mv2.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://891lovefm.wixsite.com/my-site",89.1 LOVE FM
 https://eu8.fastcast4u.com/proxy/lovefmradio?mp=/1&1729057858413
-#EXTINF:0,RPN DXDX GenSan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://tunein.rpnradio.com/images/banners/gensan_b.png" country="Philippines" codec="MP3" bitrate="96" homepage="https://rpnradio.com/dxdx-gensan/",RPN DXDX GenSan
 http://88.198.70.25:8952/stream
-#EXTINF:0,Love Radio Baguio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=95.1-love-radio-baguio",Love Radio Baguio
 http://138.201.198.218:8252/stream
-#EXTINF:0,Easy Rock Boracay country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.easyrock.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.easyrock.com.ph/boracay/",Easy Rock Boracay
 http://easyrockboracay.radioca.st:8887/stream
-#EXTINF:0,Love Radio Tacloban country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/tacloban",Love Radio Tacloban
 http://lovetacloban.radioca.st:8113/stream
-#EXTINF:0,Radyo Natin Sagay country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2026/02/sagay-88.3.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyonatinfm.com/sagay/",Radyo Natin Sagay
 https://cd.radyonatinfm.com:8030/sagay
-#EXTINF:0,Energy FM Balamban Cebu country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1787215873_EnergyFMbalamban.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyoph.com/station/dyhc",Energy FM Balamban Cebu
 https://dj.amfm.link:8010/dyhc64
-#EXTINF:0,Radyo Natin Cotabato country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-COTABATO-CITY-95.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyonatinfm.com/cotabato/",Radyo Natin Cotabato
 https://amp.radyonatinfm.com:8000/cotabato
-#EXTINF:0,RJ FM 100.3 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wixstatic.com/media/5d7c87_76ab6ed6c6d7410692e9191386e03211~mv2.png/v1/fill/w_282,h_282,al_c,q_80,usm_0.66_1.00_0.01/5d7c87_76ab6ed6c6d7410692e9191386e03211~mv2.png" country="Philippines" codec="MP3" stream_type="icecast" homepage="https://www.rjplanet.com/",RJ FM 100.3
 http://111.125.87.226:8000/rjfm
-#EXTINF:0,Magnum Radyo 99.9 Cagayan de Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.magnum999.com/Magnum.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.magnum999.com/",Magnum Radyo 99.9 Cagayan de Oro
 http://www.magnum999.com/radio/live.mp3
-#EXTINF:0,Love Radio Iloilo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.loveradio.com.ph/stations/2023/8/MzjhA15gaPWuUsgayZahD.webp" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=97.5-love-radio-iloilo",Love Radio Iloilo
 http://148.251.43.231:8132/stream
-#EXTINF:0,MORe - Visayas country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1695753244_MOR2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.facebook.com/share/1EC4dEBFMs/",MORe - Visayas
 https://stream-152.zeno.fm/dphe9050afhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkcGhlOTA1MGFmaHZ2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlJUWWpCbjdaUllXNFU4NUd0bUQ1dmciLCJpYXQiOjE3NzQ1OTc2MzksImV4cCI6MTc3NDU5NzY5OX0.KD6hwzK2nrHDXy4Z0gRjPrO7MBUih5O7vgSla7WdQgE
-#EXTINF:0,Home Radio Legazpi country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/LOGO-1024PNG.png" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://www.979homeradio.com/index.php/92-3-homeradio-legazpi/",Home Radio Legazpi
 http://142.44.212.114:9373/stream
-#EXTINF:0,Star FM Iloilo country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a3/99.5_Star_FM_Iloilo.jpg" country="Philippines" codec="AAC" stream_type="generic" homepage="http://www.bomboradyo.com/",Star FM Iloilo
 https://stream.zeno.fm/t9tm8gm29heuv
-#EXTINF:0,Star FM Baguio country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://news.bomboradyo.com/wp-content/uploads/2024/08/star_baguo_square_logo-560x560.png" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" homepage="https://news.bomboradyo.com/",Star FM Baguio
 https://stream.zeno.fm/sa27v4d29heuv
-#EXTINF:0,DXBH Hope Radio 103.7Mhz country="Philippines" countrycode="PH" language="cebuano,english,tagalog" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="cebuano,english,tagalog" tvg-logo="https://dxbh.net/awr-logo.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="gospel" homepage="https://dxbh.net/",DXBH Hope Radio 103.7Mhz
 https://stream.dxbh.net/main_mp3
-#EXTINF:0,Radyo Natin Daanbantayan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-DAANBANTAYAN-101.3-V2.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyonatinfm.com/daanbantayan/",Radyo Natin Daanbantayan
 https://ph.radyonatinfm.com:8020/daanbantayan
-#EXTINF:0,FIA Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.instant.audio/images/logos/radio-org-ph/fia.png" country="Philippines" codec="MP3" bitrate="192" homepage="http://fiaradio.org/",FIA Radio
 https://www.fiaradio.org:8000/radio.mp3
-#EXTINF:0,Home Radio Davao country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png" country="Philippines" codec="AAC+" bitrate="24" stream_type="generic" homepage="http://www.979homeradio.com/",Home Radio Davao
 http://142.44.212.114:9357/stream
-#EXTINF:0,Gold FM Kidapawan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://goldfmkid.weebly.com/uploads/7/6/6/5/766534/1385539.jpg?244" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://goldfmkid.weebly.com/",Gold FM Kidapawan
 http://us2.amfmph.com:8119/high
-#EXTINF:0,RPN DYKB Bacolod country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://tunein.rpnradio.com/images/banners/bacolod_b.png" country="Philippines" codec="MP3" bitrate="64" homepage="https://rpnradio.com/dykb-bacolod",RPN DYKB Bacolod
 http://88.198.70.25:8251/stream
-#EXTINF:0,Retro Davao 95.5 country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Retrodavao.jpg/500px-Retrodavao.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.amfmph.com/retro-95-5-davao-15875.html",Retro Davao 95.5
 http://62.138.18.102:8135/stream
-#EXTINF:0,WXB 102 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://storage.mixlrcdn.com/cdn-cgi/image/format=auto,fit=contain,gravity=auto,width=100,height=100,quality=80,dpr=2/2rgx2522kp5d62ie5lfujf1rzxx7" country="Philippines" codec="MP3" homepage="https://wxb102.mixlr.com/",WXB 102
 https://edge.mixlr.com/channel/lldmm
-#EXTINF:0,Agusan Del Sur Media Club country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/logo.ico" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyoph.com/station/amc-radio",Agusan Del Sur Media Club
 https://io.amfm.link:8030/amcradio
-#EXTINF:0,Spirit FM Masbate country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.spiritfmmasbate.com/assets/img/logo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.spiritfmmasbate.com/",Spirit FM Masbate
 https://us4new.listen2myradio.com:12373/;
-#EXTINF:0,DWYG LiPS 106 FM country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/rtqfcnbzbetm.png" country="Philippines" codec="AAC" bitrate="48" stream_type="generic" homepage="https://mytuner-radio.com/radio/dwyg-lips-106-fm-474388/",DWYG LiPS 106 FM
 https://stream.zeno.fm/28dkf5qum7zuv
-#EXTINF:0,Bombo Radyo Cebu country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/cebu-default-banner.jpg" country="Philippines" codec="AAC" bitrate="64" homepage="https://cebu.bomboradyo.com/",Bombo Radyo Cebu
 http://stream.zenolive.com/cc4d8bbnz9duv
-#EXTINF:0,Jeepney Pinoy Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.jeepneypinoyradio.com/",Jeepney Pinoy Radio
 https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=/1
-#EXTINF:0,Joy FM Tangub country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://joyfm-radio.com/wp-content/uploads/2017/12/joyfm-chat.png" country="Philippines" codec="MP3" homepage="http://stream.joyfm-radio.com/",Joy FM Tangub
 http://122.53.61.251:8000/tangub.ogg
-#EXTINF:0,Radyo Sincero Valencia country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.broadtekmedia.com/img/20251127_092720_1f7e9895_692819788e74e.webp" country="Philippines" codec="MP3" bitrate="96" homepage="https://getradio.ph/station/radyo-sincero-valencia",Radyo Sincero Valencia
 http://stream.zeno.fm/vzrt2visttbvv
-#EXTINF:0,Kakampi Partido 99.3 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://km993.radiostream123.com/users.img/2742817/1664329940/icon_thumb_80_1664329940.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://km993.radiostream123.com/",Kakampi Partido 99.3 FM
 https://stream.zeno.fm/ctyttfz5p06tv
-#EXTINF:0,100.7 Love Radio Lucena country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" tags="pop",100.7 Love Radio Lucena
 https://loveradiolucena.radioca.st/
-#EXTINF:0,Anchor 101.1FM Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://anchorfm.sgp1.cdn.digitaloceanspaces.com/dfd86453-6f27-41cf-b542-82108f39233a/files/stationLogo.png" country="Philippines" codec="MP3" bitrate="320" stream_type="generic" homepage="https://bbbc.theanchor.app/#/",Anchor 101.1FM Davao
 https://icecast.theanchor.app/bbbc
-#EXTINF:0,Palawan Wave FM country="Philippines" countrycode="PH" language="tagalog" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="tagalog" tvg-logo="https://palawanwavefm.com/wp-content/uploads/2024/06/Station-Logo-4-Trans.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="filipino,music,news,palawan,pinoy,tagalog,talk" homepage="https://radyoph.com/station/palawanwavefm",Palawan Wave FM
 https://xcite.radyoph.com:8020/dzrt
-#EXTINF:0,Magik FM Tuguegarao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wikia.nocookie.net/tvradioschedules/images/c/c3/91.7_Magik_FM_%E2%80%93_Tuguegarao.png/revision/latest?cb=20250927133758%20d='M3%204h18v8.737l-3.83-3.191a.916.916%200%200%200-1.282.108l-4.924%205.744-3.891-3.114a.92.92%200%200%200-1.146%200L3%2014.626V4zm19-2H2a1%201%200%200%200-1%201v18a1%201%200%200%200%201%201h20a1%201%200%200%200%201-1V3a1%" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/dwcntuguegarao/",Magik FM Tuguegarao
 http://159.89.206.221:8020/radio.mp3
-#EXTINF:0,Magik FM Lucena country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://magikfm903.weebly.com/uploads/7/2/1/7/7217396/1341973447.png" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://magikfm903.weebly.com/",Magik FM Lucena
 http://159.89.206.221:8030/radio.mp3
-#EXTINF:0,Magik FM Vigan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2023/07/Magik-FM-Vigan-100x47.webp" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/magikfmvigan/",Magik FM Vigan
 http://159.89.206.221:8000/radio.mp3
-#EXTINF:0,Magik FM Laoag country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/63/DWCK.png" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/magikfmlaoag/",Magik FM Laoag
 http://159.89.206.221:8010/radio.mp3
-#EXTINF:0,Magik FM Dipolog country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wikia.nocookie.net/russel/images/5/54/90.9_Magik_FM_Dipolog.png/revision/latest?cb=20210601092801" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/magikfmdipolog/",Magik FM Dipolog
 http://159.89.206.221:8050/radio.mp3
-#EXTINF:0,Love Radio Butuan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="256" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=95.1-love-radio-butuan",Love Radio Butuan
 http://176.9.104.253:8319/stream
-#EXTINF:0,Brigada News FM Legazpi country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigadanews.ph/fmstreamv2/assets/stationLogo/null.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Legazpi
 http://18.141.67.248:8048/stream/1/
-#EXTINF:0,Radyo Bandera Puerto Princesa Palawan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://1.bp.blogspot.com/-_w45lSZJl38/WdyOH8go99I/AAAAAAAADkM/uyAMtiCGXBkn_QckfCT6KzgGcWBJ52YgACLcBGAs/s320/radyo_bandera_palawan.png" country="Philippines" codec="AAC" bitrate="128" stream_type="icecast" homepage="https://radyobanderafm.com/",Radyo Bandera Puerto Princesa Palawan
 https://bandera.radyoph.com:8000/895hq
-#EXTINF:0,Yes FM Iligan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.yesthebest.com.ph/radio?station=99.3-yes-the-best-iligan",Yes FM Iligan
 http://proxima.shoutca.st:8181/stream
-#EXTINF:0,Win Radio Davao country="Philippines" countrycode="PH" language="cebuano,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="cebuano,filipino" tvg-logo="https://winradioph.net/favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://winradioph.net/win-stations/davao/",Win Radio Davao
 https://stream-42.zeno.fm/1noxhem5qpkuv
-#EXTINF:0,105.5 Radyo Gwapito country="Philippines" countrycode="PH" language="bicolano,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="bicolano,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5HIDgsryKOsAhQvI0wqJYW0uL4beUYqN9lylfn9pRYA&s=10" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="music,news" homepage="https://zeno.fm/radio/rgfm-radyo-gwapito-105-5/",105.5 Radyo Gwapito
 https://stream-179.zeno.fm/b1vknfz1yedvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiMXZrbmZ6MXllZHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlJJdGVyTjJMVEZtVUtuRGwwZEF4QmciLCJpYXQiOjE3NzY5MjQwMzMsImV4cCI6MTc3NjkyNDA5M30.m-bkCncFsKE-Wu_Dzhde3nvA5X15xQcWwL5jhu87vH0
-#EXTINF:0,Brigada News FM Palawan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-palawan/",Brigada News FM Palawan
 https://puertopalawanstream.brigadanews.ph/
-#EXTINF:0,Brigada News FM Tagum country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" homepage="https://brigadanews.ph/",Brigada News FM Tagum
 https://tagumstream.brigadanews.ph/
-#EXTINF:0,Magik FM Tacloban country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/a2nKut-sYsgZeGSk3Oo2kuF6jdIvBSVNjz26bRGFwAs/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvM2JhMGZmZWMtOThmMS00NmUwLTlkYzEtMTc5NTg5MDgyN2EzL2ltYWdlLz91PTE3MDE2OTczNzcwMDA.webp" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/98.3MagikfmTacloban/",Magik FM Tacloban
 http://159.89.206.221:8060/radio.mp3
-#EXTINF:0,Pinoy Rap Radio country="Philippines" countrycode="PH" language="filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240319_232622087.jpg?alt=media&token=a04a49c8-0272-4f24-b68a-a3b9fa0c8f0d" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="filipino,hip-hop" homepage="https://theonestopradio.com/",Pinoy Rap Radio
 https://stream.zeno.fm/0cdp55nqam0uv
-#EXTINF:0,Radyo Natin Odiongan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-ODIONGAN-101.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="romblon" homepage="https://radyonatinfm.com/odiongan/",Radyo Natin Odiongan
 https://ph.radyonatinfm.com:8010/odiongan
-#EXTINF:0,Radyo Bandera Malaybalay country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://4.bp.blogspot.com/-sH8hzAiB-hg/WdyOGYU7OWI/AAAAAAAADkI/EcTBhg4GTAECo9aPd3BVvCmFKJSi-YpcwCLcBGAs/s320/radyo_bandera_malaybalay.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://dj.radyoph.com:8000/",Radyo Bandera Malaybalay
 https://dj.radyoph.com:8000/bandera64
-#EXTINF:0,Feels Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/4fzyrJApDu.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://mytuner-radio.com/radio/feels-radio-485536/",Feels Radio
 https://stream.zeno.fm/8yak4n5qf48uv
-#EXTINF:0,Switch FM country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://switchfmnet.files.wordpress.com/2021/10/fb_img_1633677235927.jpg?w=180" country="Philippines" codec="MP3" bitrate="112" stream_type="generic" tags="internet radio" homepage="https://switchfmnet.wordpress.com/",Switch FM
 http://stream.zeno.fm/st932y9xs98uv
-#EXTINF:0,Energy FM Dipolog country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2025/03/energyfmdipolog.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radyoph.com/station/energy-fm-dipolog/",Energy FM Dipolog
 https://stream.zeno.fm/xjtlneetbu0tv
-#EXTINF:0,90.7 Birada Fm Claver country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/90-7-birada-fm-claver/",90.7 Birada Fm Claver
 https://stream.zeno.fm/srw89vzrmgiuv
-#EXTINF:0,R6 News FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FBl-dWBUTUwfYwCSucuK32zYxhTKt9PvIw6e8EptWIao%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzg0N2U4NjIyLTM0ZGEtNDM0NS1hYTJmLTZiODAwNzJmZWFiOS9pbWFnZS8_dXBkYXRlZD0xNjc0ODE2OTY2MDAw.webp&w=750&q=100" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/r6-news-fm/",R6 News FM
 https://stream.zeno.fm/adqlxubrtshvv
-#EXTINF:0,Brigada News FM Lucena country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/bnfm-lucena/",Brigada News FM Lucena
 https://lucenastream.brigadanews.ph/
-#EXTINF:0,Brigada News FM Olongapo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" homepage="https://www.brigadanews.ph/bnfm-olongapo/",Brigada News FM Olongapo
 https://olongapostream.brigadanews.ph/
-#EXTINF:0,Cloudstaff Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radio.cloudstaff.com/img/cs-radio-logo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.cloudstaff.com/",Cloudstaff Radio
 https://cs-streamradio.cloudstaff.com:8020/cloudoverdrive.mp3
-#EXTINF:0,GOLDEN TIGER RADIO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.goldentigerradio.com/assets/img/demos/product-landing/logo-gtr.png" country="Philippines" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="https://www.goldentigerradio.com/#",GOLDEN TIGER RADIO
 http://a2.asurahosting.com:6980/radio.mp3
-#EXTINF:0,Magik FM Butuan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/DXMK_97.5_MHz.png" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/magikfmbutuan/",Magik FM Butuan
 http://159.89.206.221:8070/radio.mp3
-#EXTINF:0,Brigada News FM Bogo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigadanews.ph/fmstreamv2/assets/stationLogo/null.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Bogo
 http://18.141.67.248:8028/stream/1/
-#EXTINF:0,Radyo Natin Santiago country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-SANTIAGO-93.7-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/santiago/",Radyo Natin Santiago
 https://pinas.radyonatinfm.com:8020/santiago
-#EXTINF:0,Radyo Natin Brooke's Point country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-BROOKE_S-POINT-104.5-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinbrookespoint.com/",Radyo Natin Brooke's Point
 https://xcite.radyonatinfm.com:8010/brookespoint
-#EXTINF:0,Radyo Natin Lemery country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=%2Flogo.png&w=256&q=75" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="news talk music tagalog filipino" homepage="https://radyonatinfm.com/lemery/",Radyo Natin Lemery
 https://xcite.radyonatinfm.com:8020/lemery
-#EXTINF:0,Radyo Katribu Philippines Teleradyo country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2025/02/radyokatribu-150x150.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/station/radyokatribu/",Radyo Katribu Philippines Teleradyo
 https://io.radyoph.com:8020/katribu
-#EXTINF:0,Radyo Natin Caluag country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=https%3A%2F%2Fradyonatin-bucket.s3.ap-southeast-1.amazonaws.com%2Fstations%2Flogos%2F4ebf75d1-d762-4090-8ab8-c09ba57c1ea6-rn-calauag-1009.png&w=256&q=80" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://www.radyonatin.com.ph/?station=radyo-natin-caluag-quezon",Radyo Natin Caluag
 https://dj.radyonatinfm.com:8000/calauag
-#EXTINF:0,Radyo Natin Sablayan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-SABLAYAN-103.3-V2-271x300.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/sablayan/",Radyo Natin Sablayan
 https://air.radyonatinfm.com:8020/sablayan
-#EXTINF:0,Brigada News FM Siargao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Siargao
 https://siargaostream.brigadanews.ph/
-#EXTINF:0,Brigada News FM Cagayan de Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-cagayan-de-oro/",Brigada News FM Cagayan de Oro
 https://cagayanstream.brigadanews.ph/
-#EXTINF:0,Love Radio Palawan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/CuTZLvgS5h2dIN4bRTcy_.webp" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=98.3-love-radio-palawan",Love Radio Palawan
 http://138.201.198.218:8256/stream
-#EXTINF:0,Radyo Todo 88.5 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/11/radyotodo.png" country="Philippines" codec="MP3" bitrate="256" stream_type="generic" homepage="https://www.facebook.com/RadyoTodo885Fm/",Radyo Todo 88.5 FM
 http://rmstream.todostreamcast.com/radyotodoaklan
-#EXTINF:0,Brigada News FM Gensan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://i0.wp.com/www.brigadanews.ph/wp-content/uploads/2023/03/cropped-334235450_3434528716836116_7383637898991836081_n-removebg-preview-removebg-preview.png?w=579&ssl=1" country="Philippines" codec="MP3" bitrate="96" stream_type="icecast" homepage="https://www.brigadanews.ph/bnfm-gensan-3/",Brigada News FM Gensan
 http://18.141.67.248:8000/stream/1/
-#EXTINF:0,Radyo Natin Madridejos country="Philippines" countrycode="PH" language="tagalog" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="tagalog" tvg-logo="http://vipcore.s3.ap-southeast-1.amazonaws.com/rn/logo/480/madridejos+102.9+dyee.png" country="Philippines" codec="AAC" bitrate="64" tags="cebu,filipino,music,news,pinoy,tagalog,talk" homepage="https://radyonatinfm.com/madridejos",Radyo Natin Madridejos
 https://tx.radyonatinfm.com:8010/madridejos
-#EXTINF:0,Wild FM Cagayan de Oro country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/WildFMCDO2023Logo.jpg/500px-WildFMCDO2023Logo.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.amfmph.com/wild-zee-dxwz-94-3-mhz-cdo-13244.html",Wild FM Cagayan de Oro
 http://148.72.153.65:9241/stream
-#EXTINF:0,Yes The Best Cauayan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" tags="pop" homepage="https://www.yesthebest.com.ph/cauayan",Yes The Best Cauayan
 http://yesfmcauayan.radioca.st:9933/stream
-#EXTINF:0,Radyo Sincero GenSan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://getradio.ph/img/radyo-sinsero-logo-gensan.webp" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://getradio.ph/embed?id=24#",Radyo Sincero GenSan
 http://mercury.reliastream.com:8013/stream
-#EXTINF:0,DXGT RADYO ABANTE country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1770859251_RadyoAbanteMaramag.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/station/dxgt-radyo-bante-maramag-bukidnon",DXGT RADYO ABANTE
 https://stream.zeno.fm/z80zubtvrf9uv
-#EXTINF:0,Bombo Radyo Laoag country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://img.bomboradyo.com/newscenter/2024/02/android-chrome-192x192-1.png" country="Philippines" codec="AAC" bitrate="160" stream_type="generic" homepage="https://laoag.bomboradyo.com/",Bombo Radyo Laoag
 https://stream.zenolive.com/gzvmgtp78heuv
-#EXTINF:0,Brigada News FM Batangas country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-batangas/",Brigada News FM Batangas
 http://18.141.67.248:8040/stream/1/
-#EXTINF:0,Magik FM Cauayan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.facebook.com/p/Magik-FM-905-Cauayan-100063763255132/",Magik FM Cauayan
 http://159.89.206.221:8040/radio.mp3
-#EXTINF:0,Extreme radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://extremeonlinefm.com/wp-content/uploads/2024/04/cropped-d7abe07a-54d7-4790-842a-439101070354-transformed.png" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://extremeonlinefm.com/",Extreme radio
 https://razzrdfx.com/listen/extreme_radio/radio.mp3?1724304820301
-#EXTINF:0,GV 99.9 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://gv99-9.live/GV999.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://gv99-9.live/",GV 99.9 FM
 https://gvstream.tail160f79.ts.net/stream
-#EXTINF:0,Brigada News FM Naga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigadanews.ph/fmstreamv2/assets/stationLogo/null.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Naga
 http://18.141.67.248:8052/stream/1/
-#EXTINF:0,Christmas Radio Philippines country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="https://us1.amfmph.com:2199/start/christmasradio/",Christmas Radio Philippines
 http://209.126.124.126:8888/stream
-#EXTINF:0,28.2 GoodVibes Fm country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="alternative country,redbullet28,technoypi" homepage="https://onlineradiobox.com/ph/282goodvibe/?cs=ph.282goodvibe&played=1",28.2 GoodVibes Fm
 https://stream.zeno.fm/fu24r3f24c9uv
-#EXTINF:0,Radyo Natin Malita country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/01/480-RN-MALITA-105.5-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/malita/",Radyo Natin Malita
 https://link.radyonatinfm.com:8020/malita
-#EXTINF:0,Radyo Natin Guiuan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-GUIUAN-103.7-V2-150x150.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/guiuan/",Radyo Natin Guiuan
 https://air.radyonatinfm.com:8030/guiuan
-#EXTINF:0,Aksyon Radyo Bacolod country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/DYEZ_Logo_2021.jpg/500px-DYEZ_Logo_2021.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/",Aksyon Radyo Bacolod
 http://176.9.104.253:8095/stream
-#EXTINF:0,MBS Radio country="Philippines" countrycode="PH" language="english,filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,filipino" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="music,news" homepage="https://blank/",MBS Radio
 https://stream-171.zeno.fm/67srwcmawgqtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2N3Nyd2NtYXdncXR2IiwiaG9zdCI6InN0cmVhbS0xNzEuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9JOGhDX0VfU0c2SXNBcDZmM1JzNnciLCJpYXQiOjE3MTU5NTQ1NzUsImV4cCI6MTcxNTk1NDYzNX0.VriCaRn4HyN7yDVnwXeryLgfMKkV4y_aJzugoJJ9Yeg
-#EXTINF:0,Love Radio Koronadal country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/android-chrome-192x192.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://mobile.loveradio.com.ph/station/100.1-love-radio-koronadal",Love Radio Koronadal
 http://138.201.198.218:8241/stream
-#EXTINF:0,Yes FM Dagupan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.yesfm.com.ph/stations/2024/2/ndMRsECTpt8TOpMCftBxX.webp" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://mobile.yesfm.com.ph/station/106.3-yes-the-best-dagupan",Yes FM Dagupan
 http://5.9.13.39:10300/stream
-#EXTINF:0,Aksyon Radyo Laoag country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wixstatic.com/media/b93bb1_f7572b2f1c424e5c8b7facf254e4630b~mv2.png/v1/fill/w_560,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b93bb1_f7572b2f1c424e5c8b7facf254e4630b~mv2.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.dzjcaksyonradyo747khzlaoag.com/home",Aksyon Radyo Laoag
 http://5.9.13.39:8136/stream
-#EXTINF:0,KJM 94.3 FM country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://m.facebook.com/KJMFM/",KJM 94.3 FM
 https://stream.amfm.link:8010/kjm
-#EXTINF:0,90.7 Radyo Oragon Legazpi country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static-media.streema.com/media/cache/11/49/1149a6f8dc1fbc097cd0ea137891d131.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.facebook.com/p/Radyo-Oragon-907-News-Fm-100084331060993/",90.7 Radyo Oragon Legazpi
 http://streamnavs.net:8181/live
-#EXTINF:0,Bombo Radyo La Union country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.bomboradyo.com/wp-images/la-union-default-banner.jpg" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://launion.bomboradyo.com/",Bombo Radyo La Union
 https://stream.zenolive.com/n6wgdtu78heuv
-#EXTINF:0,Lucky Radio Bayugan City country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.amfmph.com/wp-content/uploads/amfmph/station_logo.png?1719967501" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.amfmph.com/",Lucky Radio Bayugan City
 http://de3.amfmph.com:8564/live
-#EXTINF:0,Retro 95.5 Davao country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Retrodavao.jpg/500px-Retrodavao.jpg" country="Philippines" codec="AAC+" bitrate="64" homepage="https://www.amfmph.com/retro-95-5-davao-15875.html",Retro 95.5 Davao
 http://148.72.153.65:9235/stream
-#EXTINF:0,DWHQ 98.1 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_224x224/https://images.zeno.fm/lshAP7swCfKKOccwcuAK0sECigodObgz1VUS33-FkOc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMWNmYjYzMDMtYzNlOS00YmExLTlhMjUtYzMwOTM1ZjM0ZmRlL2ltYWdlLz91PTE3MTQzNzAxNjUwMDA.webp" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/dwhq-98-1-fm/",DWHQ 98.1 FM
 https://stream.zeno.fm/bcxtfmdce19uv
-#EXTINF:0,PGRP Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://sa-mp.com/",PGRP Radio
 http://stream.zeno.fm/2xm2rdg48cquv
-#EXTINF:0,Pinoy Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.pinoyradio.com/",Pinoy Radio
 http://167.114.11.79:16224/stream/1/
-#EXTINF:0,FactBusters Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/favicon.ico" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/factbusters-radio/",FactBusters Radio
 https://stream.zeno.fm/h8xpcgffowluv
-#EXTINF:0,DZRJ-AM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://eradioportal.com/wp-content/uploads/2020/08/RJFM-Transparent-Logo.png" country="Philippines" codec="MP3" stream_type="icecast" homepage="https://www.rjplanet.com/",DZRJ-AM
 http://111.125.87.226:8000/dzrjam
-#EXTINF:0,Aksyon Radyo Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/69/DXGO_logo_2021.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/?station=aksyon-radyo-davao",Aksyon Radyo Davao
 http://5.9.13.39:8140/stream
-#EXTINF:0,Aksyon Radyo Iloilo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://aksyonradyoiloilo.com.ph/wp-content/uploads/2025/10/AksyonRadyoLogo512x512.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/?station=aksyon-radyo-iloilo#top",Aksyon Radyo Iloilo
 http://148.251.43.149:8213/stream
-#EXTINF:0,Radyo Natin CDO country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-CAGAYAN-DE-ORO-106.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/cdo",Radyo Natin CDO
 https://wave.radyonatinfm.com:8030/cdo
-#EXTINF:0,Radyo Natin Baao country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-BA-AO-88.7-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/baao/",Radyo Natin Baao
 https://xcite.radyonatinfm.com:8030/baao
-#EXTINF:0,Radyo Natin Baler country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=https%3A%2F%2Fradyonatin-bucket.s3.ap-southeast-1.amazonaws.com%2Fstations%2Flogos%2F925d7225-1445-4adf-88b9-66b4c8eeb3e2-rn-baler.png&w=256&q=80" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://www.radyonatin.com.ph/",Radyo Natin Baler
 https://wave.radyonatinfm.com:8010/baler
-#EXTINF:0,99.5 Play FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/265/play-fm-philippines.c1a0b065.jpg" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radio-philippines.com/play-fm",99.5 Play FM
 http://142.4.219.8:8226/stream
-#EXTINF:0,96.9 POWER FM Naga City country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://images.zeno.fm/KKGyp1jIgNJxXrSw1EZpJKm9V-lO6RHn5goQcFf3uqA/rs:fit:440:440/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRdktURnVBb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNReHVHLWtRb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9NDQweDQ0MCZ1cGRhdGVkPTE2NjE3MzI3NDMwMDA.webp" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/amp/radio/POWERFM_NAGA/",96.9 POWER FM Naga City
 https://stream.zeno.fm/n4q1s7r4qzzuv
-#EXTINF:0,NovieG Retro Radio OPM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/novieg-opm-radio/",NovieG Retro Radio OPM
 https://stream.zeno.fm/r14c219day8uv
-#EXTINF:0,Spotlight Radio FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="internet radio" homepage="https://www.spotlightradiofm.com/",Spotlight Radio FM
 https://cast2.my-control-panel.com/proxy/dennis/stream
-#EXTINF:0,Star FM 95.5 Cebu country="Philippines" countrycode="PH" language="cebuano,english,filipino" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-language="cebuano,english,filipino" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkmJbMGly1Bat3iKoG3oxBckfAntnOFUH4X5wFwsCe9laDEYCkVWJ5UA&s=10" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" tags="music,news" homepage="https://news.bomboradyo.com/live-stream/",Star FM 95.5 Cebu
 https://stream-146.zeno.fm/60cb36c29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGNiMzZjMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImJMWEdONUVnUWFpUG1ETU1EeUhYX2ciLCJpYXQiOjE3NDE0MzA4NjIsImV4cCI6MTc0MTQzMDkyMn0.4qElo5I_0GF5A3aE5mUfF6T44wqKi0drur2zii2Q0KA
-#EXTINF:0,AMFMPH Streams Online country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.amfmph.com/wp-content/uploads/rafael/header.png" country="Philippines" codec="MP3" bitrate="24" stream_type="generic" tags="internet radio" homepage="https://www.amfmph.com/",AMFMPH Streams Online
 http://us1.amfmph.com:8005/stream
-#EXTINF:0,Gensan music to enjoy country="Philippines" countrycode="PH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://laut.fm/gensan-city_music_to_enjoy",Gensan music to enjoy
 https://laut.fm/gensan-city_music_to_enjoy
-#EXTINF:0,Star FM Cebu country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/95.5_Star_FM_Cebu_logo.png" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" homepage="https://www.bomboradyo.com/starfm/star-fm-cebu",Star FM Cebu
 https://stream.zeno.fm/60cb36c29heuv
-#EXTINF:0,Bombo Radyo Vigan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/default-banner-vigan.jpg" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://vigan.bomboradyo.com/",Bombo Radyo Vigan
 http://stream.zenolive.com/wg8yn4cnz9duv
-#EXTINF:0,Star FM Roxas country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/11/StarFMRoxas.png" country="Philippines" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.bomboradyo.com/",Star FM Roxas
 https://stream.zeno.fm/6qehcpd29heuv
-#EXTINF:0,Shakey's Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.shakeyspizza.ph/logos/shakeys@1024.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.shakeyspizza.ph/",Shakey's Radio
 https://play.radioking.io/shakeys-radio1
-#EXTINF:0,Radio Boracay 106.1 fm country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/556/radio-boracay-1061-fm.94127501.jpg" country="Philippines" codec="AAC" bitrate="64" stream_type="mp3_direct" homepage="https://radio.org.ph/boracay-fm/",Radio Boracay 106.1 fm
 https://s135.radiolize.com/radio/8020/radio.mp3
-#EXTINF:0,Rage Music Philippines country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hip-hop,rnb" homepage="https://facebook.com/ragemusicph",Rage Music Philippines
 https://stream.zeno.fm/yu9dryfs7x8uv.mp3
-#EXTINF:0,Radyo Natin Roxas (Oriental Mindoro) country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2021/06/cropped-web_icon_rn_480-180x180.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/roxasormin",Radyo Natin Roxas (Oriental Mindoro)
 http://hifi.radyonatinfm.com:8020/roxas
-#EXTINF:0,Radyo Bandera Valencia country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://2.bp.blogspot.com/--DFC-9Ap150/WmVL_av16LI/AAAAAAAADz4/oOVMG13UD2QtHcvyRhJdZIJzuKwPK941wCLcBGAs/s320/radyo-bandera-valencia-amfmph.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyobanderafm.com/valencia/",Radyo Bandera Valencia
 https://xcite.radyoph.com:8000/rbvalencia64
-#EXTINF:0,Jungle Radio country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/06/jungleradio.png" country="Philippines" codec="AAC" bitrate="64" homepage="https://radyoph.com/station/jungle-radio-puerto-princesa/",Jungle Radio
 https://dj.radyoph.com:8020/jungleradio
-#EXTINF:0,Radyo Natin San Jose de Buenavista Antique country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radyonatin.com.ph/_next/image?url=https%3A%2F%2Fradyonatin-bucket.s3.ap-southeast-1.amazonaws.com%2Fstations%2Flogos%2Fbd76b624-e634-43e2-aabc-875268dcc7d5-rn-san-jose-917-1.png&w=256&q=80" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://www.radyonatin.com.ph/?station=radyo-natin-san-jose-de-buenavista-antique",Radyo Natin San Jose de Buenavista Antique
 https://hifi.radyonatinfm.com:8010/sja
-#EXTINF:0,Radyo Natin Bayombong country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-BAYOMBONG-104.5-V2.png" country="Philippines" codec="AAC" bitrate="64" tags="local radio" homepage="https://radyonatinfm.com/bayombong/",Radyo Natin Bayombong
 https://web.radyonatinfm.com:8030/bayombong
-#EXTINF:0,Yes FM Dumaguete country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.yesthebest.com.ph/radio?station=106.3-yes-the-best-dumaguete",Yes FM Dumaguete
 http://148.251.43.231:8406/stream
-#EXTINF:0,DXKI Strong Radio Cagayan de Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://strongradio.net/wp-content/uploads/2022/06/strongradio-logo-150-x-150-pixel-150x150.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://strongradio.net/",DXKI Strong Radio Cagayan de Oro
 https://stream.zeno.fm/femnnphrtcltv
-#EXTINF:0,RMN DXDC Davao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://i0.wp.com/rmn.ph/wp-content/uploads/2019/07/Station-DXDC-Davaoresized.png?resize=768%2C660&ssl=1" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://rmn.ph/dxdc621davao/",RMN DXDC Davao
 https://stream.zeno.fm/qrrgyy1hyuatv
-#EXTINF:0,Raysland Radio country="Philippines" countrycode="PH" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-language="english" tvg-logo="https://raysland.live/raysland.png" country="Philippines" codec="AAC+" bitrate="128" stream_type="generic" tags="adult contemporary" homepage="https://raysland.live/",Raysland Radio
 https://stream.hornhost.com:8002/stream
-#EXTINF:0,Love Radio Laoag country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="64",Love Radio Laoag
 http://loveradiolaoag.radioca.st:8027/stream
-#EXTINF:0,Kaboses Teleradyo country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.radio-addict.com/media/stream/f0eca215-9f5d-4cdb-8aba-3356a5bb0343_6CB9931FC4BEB40D742ABF13C9F5DE03_icon.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.facebook.com/DYAB104.7?__cft__[0]=AZV4BjOxb9ge4-U5pdRARIsA_IFklZI5a4ZW-IwslGtp_E6qgK9uTvWgTJQCK10vEKkJUxY6AAWANTdjcTrjxeEmNct0LID2YJ99KW94AVEGnws6Zt4EWXvTdvGqqvN0DDeeHGvCbgUT_Z7ggr0hW1qG2jCIweHeL_pDie1T06RZzhWhw7pSIFZEFlJWw_Ho1E4&__tn__=-]C%2CP-R",Kaboses Teleradyo
 http://streamnavs.net:8147/live
-#EXTINF:0,Bombo Radyo Koronadal country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" homepage="https://koronadal.bomboradyo.com/",Bombo Radyo Koronadal
 http://stream.zenolive.com/s81g7zfnz9duv
-#EXTINF:0,DWJW 96.7 FM Power FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.facebook.com/PowerFM96.7/",DWJW 96.7 FM Power FM
 https://stream.zenolive.com/n4q1s7r4qzzuv.aac
-#EXTINF:0,Bombo Radyo Cauayan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bomboradyo.com/wp-images/cauayan-default-banner.jpg" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://cauayan.bomboradyo.com/",Bombo Radyo Cauayan
 https://stream.zenolive.com/0psak3m29heuv
-#EXTINF:0,JESUS IS LORD country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://imagedelivery.net/HHwzmHgltKa2rO5RHhbhqQ/8be2d580-6382-4d52-97af-91c8056c0e00/public" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://jilworldwide.org/",JESUS IS LORD
 https://stream.zeno.fm/ygy55015e4duv
-#EXTINF:0,Dzas 702 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://philippines.mom-gmr.org/uploads/tx_lfrogmom/media/1405-2446_import.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://febc.ph/",Dzas 702
 https://stream.radio.co/s14821250a/listen
-#EXTINF:0,Star FM Cotabato country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cotabato.bomboradyo.com/wp-content/uploads/2024/07/Cotabato-Live-Streamx.jpg" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" homepage="https://cotabato.bomboradyo.com/",Star FM Cotabato
 https://stream.zeno.fm/hf1yubc29heuv
-#EXTINF:0,Bombo Radyo Tacloban country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://img.bomboradyo.com/newscenter/2024/01/Bombo-Radyo-Default-Banner.jpg" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://tacloban.bomboradyo.com/",Bombo Radyo Tacloban
 https://stream.zeno.fm/e8zw1dg0xy5tv
-#EXTINF:0,Manila Wave Radio 2 country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/779/manila-wave-radio.bcdfccf4.jpg" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://manilawaveradio.weebly.com/",Manila Wave Radio 2
 https://a13.asurahosting.com/listen/manila_wave_radio_2/radio.mp3
-#EXTINF:0,Love Radio Kalibo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=100.1-love-radio-kalibo",Love Radio Kalibo
 http://148.251.43.149:8511/stream
-#EXTINF:0,Aksyon Radyo La Union country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b0/AksyonRadyo.png/revision/latest/scale-to-width-down/200?cb=20160726103454" country="Philippines" codec="MP3" bitrate="96" homepage="https://www.facebook.com/aksyonradyo.launion/",Aksyon Radyo La Union
 http://176.9.76.61:8004/stream
-#EXTINF:0,Easy Rock Baguio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://api.easyrock.com.ph/v1/media/display?bucket=static.easyrock.com.ph&key=stations/2023/8/l-TEWUfICyQA3zoxDbpWp.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.easyrock.com.ph/radio?station=91.9-easy-rock-baguio",Easy Rock Baguio
 http://comet.shoutca.st:8274/stream
-#EXTINF:0,Aksyon Radyo Pangasinan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/YYH3FBRQrd.jpg" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://aksyonradyo.mbcmediagroup.com/",Aksyon Radyo Pangasinan
 http://148.251.43.149:8238/stream
-#EXTINF:0,Yes FM Valencia country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" homepage="https://www.yesthebest.com.ph/radio?station=104.1-yes-the-best-valencia",Yes FM Valencia
 http://proxima.shoutca.st:8231/stream
-#EXTINF:0,OK-FM Sogod country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn.broadtekmedia.com/img/20260223_090839_99bc13c6_699c1917cae69.webp" country="Philippines" codec="MP3" bitrate="56" stream_type="generic" homepage="https://getradio.ph/",OK-FM Sogod
 https://mercury.reliastream.com/proxy/broadte3?mp=/;
-#EXTINF:0,Love Radio Santiago (M3U) country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.loveradio.com.ph/santiago",Love Radio Santiago (M3U)
 https://lovesantiago.radioca.st/stream.m3u
-#EXTINF:0,STARR Radio Tayasan country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://starrradiotayasan.weebly.com/uploads/3/8/4/2/38427519/yy_orig.jpg" country="Philippines" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://starrradiotayasan.weebly.com/",STARR Radio Tayasan
 http://cast5.asurahosting.com/proxy/mosfet/stream
-#EXTINF:0,Yes FM Cauayan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="64" homepage="https://www.yesthebest.com.ph/radio?station=89.7-yes-the-best-cauayan",Yes FM Cauayan
 http://142.132.158.102:9933/stream
-#EXTINF:0,Tops Media Center country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="http://topsmediacenter.com/wp-content/uploads/2020/06/logo-1.png" country="Philippines" codec="MP3" bitrate="192" stream_type="generic" homepage="http://topsmediacenter.com/",Tops Media Center
 https://s2.radio.co/s8d8aade20/listen
-#EXTINF:0,Ignite Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://mixlr-assets.s3.amazonaws.com/users/bc0fccb624eddccd3a489ed900440d20/thumb.jpg?1634678509" country="Philippines" codec="MP3" stream_type="generic" homepage="https://mixlr.com/ignite-radio-broadcast/embed",Ignite Radio
 https://edge.mixlr.com/channel/jkbwc
-#EXTINF:0,Yes The Best Dumaguete country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic",Yes The Best Dumaguete
 http://yesfmdumaguete.radioca.st:8406/stream
-#EXTINF:0,Easy Rock Cagayan De Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.easyrock.com.ph/radio?station=96.9-easy-rock-cagayan-de-oro",Easy Rock Cagayan De Oro
 http://142.132.158.102:9720/stream
-#EXTINF:0,97.1 XFM Roxas， Palawan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://xfmphilippines.com/wp-content/uploads/2024/02/cropped-XFM-Icon-300x300.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://xfmphilippines.com/roxas/",97.1 XFM Roxas, Palawan
 https://sound.amfm.link:8010/xfmroxas
-#EXTINF:0,DXGP 89.7 Agusan Radio country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1772169743_dxgpagusan.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/station/dxgp",DXGP 89.7 Agusan Radio
 https://ph.amfm.link:8020/dxgp
-#EXTINF:0,Radio Libertas Pampanga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://holycrosscollegepampanga.com/radio-libertas/",Radio Libertas Pampanga
 https://stream.zeno.fm/9td2da86gg8uv
-#EXTINF:0,King Radio Tabuk City country="Philippines" countrycode="PH" language="filipino" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="filipino" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/king-radio-tabuk-city/",King Radio Tabuk City
 https://stream.zeno.fm/hqmmdrw2b48uv?aw_0_req_lsid=213084d0938e3fc5344aa1adb0f8fb3a&triton-uid=cookie%3A7cebc1db-d1a7-403b-87ca-ccba0eb42e6b
-#EXTINF:0,1188 DZXO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1772957285_DZXO.png" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="http://www.bigsoundfm.com:2199/start/dzxotoa/",1188 DZXO
 http://162.220.162.10:8010/stream
-#EXTINF:0,Radyo Pilipinas 1 (RP1 News) country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyopilipinas.ph/wp-content/uploads/2023/05/RP-MANILA-768x768.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://radyopilipinas.ph/",Radyo Pilipinas 1 (RP1 News)
 http://58.97.187.52:5001/rp1
-#EXTINF:0,103.3 DXJL The New J Cagayan de Oro country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://febc.ph/",103.3 DXJL The New J Cagayan de Oro
 https://s3.radio.co/s3e33745fb/listen
-#EXTINF:0,Easy Rock Bacolod country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.easyrock.com.ph/radio?station=105.5-easy-rock-bacolod",Easy Rock Bacolod
 http://142.132.158.102:8679/stream
-#EXTINF:0,Radyo Ni Sano country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/09/Radyo_Ni_Sano.png" country="Philippines" codec="AAC" bitrate="128" stream_type="icecast" homepage="https://radyoph.com/station/radyo-ni-sano/",Radyo Ni Sano
 https://cd.radyoph.com:8000/rns128
-#EXTINF:0,Pinoy DJ Radio country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240318_160305014.jpg?alt=media&token=1e649b60-0fd9-4cba-bc65-deda692905b5" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="alternative country,opm,pop" homepage="https://pinoydjradio.com/",Pinoy DJ Radio
 http://usa4.fastcast4u.com:5276/stream?type=http&nocache=10
-#EXTINF:0,Brigada News FM Valencia country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Valencia
 https://valenciastream.brigadanews.ph/
-#EXTINF:0,CARE 104.3 DWAY-FM Legazpi country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="320" stream_type="icecast" homepage="https://dway.febc.ph/",CARE 104.3 DWAY-FM Legazpi
 http://sg-icecast.eradioportal.com:8000/febc_dway
-#EXTINF:0,Brigada News FM Daet country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.brigadanews.ph/wp-content/uploads/2025/02/images.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/",Brigada News FM Daet
 http://18.141.67.248:8046/stream/1/
-#EXTINF:0,Brigada News FM Sorsogon country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-sorsogon/",Brigada News FM Sorsogon
 https://sorsogonstream.brigadanews.ph/
-#EXTINF:0,ABSFM Maramag country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1770608594_ABSFM_MARAMAG_CRP.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/station/absfm-maramag-bukidnon",ABSFM Maramag
 https://dj.radyoph.com:8010/absfm_maramag
-#EXTINF:0,Radyo Natin Kiamba country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-KIAMBA-101.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/kiamba/",Radyo Natin Kiamba
 https://hifi.radyonatinfm.com:8030/kiamba
-#EXTINF:0,WOW RADIO country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1776758608_WOW_Radio.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyoph.com/station/wowradio",WOW RADIO
 https://ph.amfm.link:8030/wowradio
-#EXTINF:0,Bestfriend FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://lh3.googleusercontent.com/sWkEtMZ3Mu4W-ahFueKZp3DsEHdWF5lhx6EKDYHYZCsqCQn31QV77-LNZtzfnDj3rnfpyjjGIYDOHvQV9hYlC-8=w16383" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.bestfriendfm.com/home",Bestfriend FM
 http://stream.zeno.fm/aqjyy8xcampuv
-#EXTINF:0,Radyo Natin Laguna country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-LAGUNA-106.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/laguna/",Radyo Natin Laguna
 https://wave.radyonatinfm.com:8020/laguna
-#EXTINF:0,Radyo Natin Boac country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-BOAC-105.7-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/boac/",Radyo Natin Boac
 https://phils.radyonatinfm.com:8010/boac
-#EXTINF:0,Radyo Natin Pinamungajan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/01/480-RN-PINAMUNGAJAN-103.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/pinamungajan/",Radyo Natin Pinamungajan
 https://audio.radyonatinfm.com:8010/pinamungajan
-#EXTINF:0,Radyo Natin Naval country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-NAVAL-103.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/naval/",Radyo Natin Naval
 https://dj.radyonatinfm.com:8010/naval
-#EXTINF:0,Radyo Kidlat 91.3 FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/YRSCVHn9gK.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.samelco-1.com/",Radyo Kidlat 91.3 FM
 https://stream.zeno.fm/t3bvque9fc9uv
-#EXTINF:0,Radyo Natin BonPen country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-BONPEN-102.5.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" tags="filipino,local,music,news,pinoy,quezon,tagalog,talk" homepage="https://radyonatinfm.com/bonpen",Radyo Natin BonPen
 https://stream.radyonatinfm.com:8020/bonpen
-#EXTINF:0,Lite Rock Manila country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/499/rxs-radio.1973dc17.png" country="Philippines" codec="MP3" bitrate="256" stream_type="generic" homepage="https://www.facebook.com/literockmanila",Lite Rock Manila
 http://us1.streamingpulse.com:7544/stream
-#EXTINF:0,Prime FM Tagalog country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://4.bp.blogspot.com/-Y1XYp2_7yrQ/W_IokJkfM1I/AAAAAAAAENY/ioZjKiFbYe0YGal__mQRaq32-UFNSDY4gCLcBGAs/s320/prime-fm-radio-amfmph.png" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.amfmph.com/prime-fm-tagalog-17352.html",Prime FM Tagalog
 http://148.72.153.65:9268/stream
-#EXTINF:0,Radyo Natin Gumaca country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-GUMACA-107.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyonatinfm.com/gumaca/",Radyo Natin Gumaca
 https://cd.radyonatinfm.com:8000/gumaca
-#EXTINF:0,Radyo Natin Lebak country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/01/480-RN-LEBAK-105.1-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyonatinfm.com/lebak/",Radyo Natin Lebak
 https://hifi.radyonatinfm.com:8000/lebak
-#EXTINF:0,Pinoy Seoul Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEg2Q3B3KUbwTi2m_Q3hI1NSe2shw5aS8XbJOlI2mTSd8hXhkvmmp2iv605yz6rsXHZfu87B9r0xKZo4zJkLbL_zl-NqI88jtglT1CvygfRmh-aFVpnkKFQvUr9-3tYnaET5SlUvtVYkPPSc4tP8G1l-P6WmWwL0uiykuSpoYvJrL0r4Pgcm6uvdK96YqD8=s838" country="Philippines" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.pinoyseoul.com/",Pinoy Seoul Radio
 https://radio.pinoyseoul.com/radio/8000/live.mp3
-#EXTINF:0,Yes FM Urdaneta (mp3) country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.yesfm.com.ph/stations/2024/2/bEWWYZSmye1TK1oysjbX0.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://mobile.yesfm.com.ph/station",Yes FM Urdaneta (mp3)
 http://proxima.shoutca.st:8258/stream
-#EXTINF:0,NewsRadio Buletin Southern Luzon country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1772956626_NewsRadioBuletinSouthernLuzon.png" country="Philippines" codec="MP3" bitrate="64" stream_type="aac_direct" homepage="https://www.reymod.com/radios/philippines/newsradio-buletin",NewsRadio Buletin Southern Luzon
 https://eu8.fastcast4u.com/proxy/nixifof473?mp=/citrasluzon&amp;type=.aac
-#EXTINF:0,Love Radio Zamboanga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.loveradio.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/zamboanga/",Love Radio Zamboanga
 http://lovezamboanga.radioca.st:8157/stream
-#EXTINF:0,YeY FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2025/02/yeyfmnewyork.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radyoph.com/station/yey-fm/",YeY FM
 https://stream-174.zeno.fm/pnjlccj6jd2uv
-#EXTINF:0,Radyo Natin Margosatubig country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/margosatubig/",Radyo Natin Margosatubig
 https://pinas.radyonatinfm.com:8030/margosatubig
-#EXTINF:0,OK FM 97.5 Olongapo country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://public-rf-upload.minhawebradio.net/250236/logo/ed2c7aa831964fff33d3c5c4f868dfff.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://okfm975.mystation.me/",OK FM 97.5 Olongapo
 https://servidor22-5.brlogic.com:7014/live?source=website
-#EXTINF:0,ABN 96.5 FM Laoag country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1772206011_ABN.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radyoph.com/station/abn-965-fm-laoag",ABN 96.5 FM Laoag
 https://stream.zeno.fm/vkm1e1y2f3quv
-#EXTINF:0,Yes The Best Iligan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="320" stream_type="generic",Yes The Best Iligan
 http://yesfmiligan.radioca.st:8181/stream
-#EXTINF:0,Brigada News FM Butuan country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.brigadanews.ph/bnfm-butuan/",Brigada News FM Butuan
 https://butuanstream.brigadanews.ph/
-#EXTINF:0,Love Radio Daet country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.loveradio.com.ph/stations/2023/8/aeVyeIj8c-_rkvGa3IUci.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=95.3-love-radio-daet",Love Radio Daet
 http://148.251.43.149:8804/stream
-#EXTINF:0,Radyo Natin Moalboal country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/moalboal/",Radyo Natin Moalboal
 https://fx.radyonatinfm.com:8030/moalboal
-#EXTINF:0,Radyo Natin Masbate country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/masbate/",Radyo Natin Masbate
 https://net.radyonatinfm.com:8030/masbate
-#EXTINF:0,Radio Manila - 98.6 FM country="Philippines" countrycode="PH"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://stream15.top-ix.org/favicon.ico" country="Philippines" tags="pop",Radio Manila - 98.6 FM
 http://stream15.top-ix.org/radiomanila
-#EXTINF:0,Radio Popular Brasileira country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" tags="popular" homepage="http://www.popradio.vip",Radio Popular Brasileira
 http://everest.servercast.com.br:1370/stream
-#EXTINF:0,Bliss Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://blissradio.net/",Bliss Radio
 https://stream.blissradio.net/radio/8000//radio.mp3
-#EXTINF:0,Extreme Online Radio country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/HBBVcHQn9LERyNDHg3BckitvuRB7ciO7anf2uh0r-fc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EwUHU5MFFzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3d5ckNLMkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcxMDcwOTU2ODAwMA.webp" country="Philippines" codec="AAC" bitrate="128" homepage="https://zeno.fm/radio/extreme-online-radio/",Extreme Online Radio
 https://stream.zeno.fm/s7vpxyv9gv8uv?t=1779627154371
-#EXTINF:0,Bombo Radyo Legazpi country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://legazpi.bomboradyo.com/",Bombo Radyo Legazpi
 http://stream.zenolive.com/u0uugg5mz9duv
-#EXTINF:0,Radyo Natin Paracale country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-PARACALE-101.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyonatinfm.com/paracale/",Radyo Natin Paracale
 https://mbc.radyonatinfm.com:8000/paracale
-#EXTINF:0,Radyo Natin Calapan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-CALAPAN-96.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="icecast" homepage="https://radyonatinfm.com/calapan/",Radyo Natin Calapan
 https://sound.radyonatinfm.com:8000/calapan
-#EXTINF:0,STATIC FLOW - POP RADIO country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.popradio.vip",STATIC FLOW - POP RADIO
 http://ec2.yesstreaming.net:1040/stream
-#EXTINF:0,Radyo Natin Infanta country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/04/480-RN-INFANTA-105.3-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/infanta/",Radyo Natin Infanta
 https://cd.radyonatinfm.com:8010/infanta
-#EXTINF:0,Radyo Natin Tiwi country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyonatinfm.com/wp-content/uploads/2023/02/480-RN-TIWI-104.9-V2.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/tiwi/",Radyo Natin Tiwi
 https://io.radyonatinfm.com:8020/tiwi
-#EXTINF:0,Pines FM Bataraza country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://pinesfmbataraza.com/wp-content/uploads/2021/11/cropped-logo_160-180x180.png" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://pinesfmbataraza.com/",Pines FM Bataraza
 https://xcite.radyoph.com:8010/pinesfm
-#EXTINF:0,Big Sound FM Tuguegarao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2021/12/BiG-SOUND-FM.webp" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.vanguardradionetwork.com/mainmenu.php",Big Sound FM Tuguegarao
 http://162.220.162.10:8008/stream
-#EXTINF:0,Voice Radio Catarman country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/11/voicecatarman.png" country="Philippines" codec="AAC" bitrate="56" stream_type="generic" homepage="https://radyoph.com/station/voice-radio-catarman/",Voice Radio Catarman
 https://stream.zeno.fm/gbfhjvrljhxuv
-#EXTINF:0,Radyo Natin Lupon country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/lupon/",Radyo Natin Lupon
 https://link.radyonatinfm.com:8030/lupon
-#EXTINF:0,Love Radio Catarman country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="http://www.loveradio.com.ph/catarman/",Love Radio Catarman
 http://148.251.43.149:8796/stream
-#EXTINF:0,Yes The Best Valencia country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="96" stream_type="generic",Yes The Best Valencia
 http://yesfmvalencia.radioca.st:8231/stream
-#EXTINF:0,Star FM Bacolod country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://radyoph.com/wp-content/uploads/2024/11/StarFMBacolod.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.bomboradyo.com/",Star FM Bacolod
 https://stream.zeno.fm/kg6tx8w4t9duv
-#EXTINF:0,Republika ni Juan 87.5 country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/875republikanijuan.jpg/440px-875republikanijuan.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://pbs.gov.ph/stations/",Republika ni Juan 87.5
 http://58.97.187.52:5001/fm1
-#EXTINF:0,Bee 927 Bohol country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://bee927fmbohol.com/wp-content/uploads/2026/01/BeeLogoTrembleTrans.gif" country="Philippines" codec="MP3" stream_type="generic" homepage="https://bee927fmbohol.com/",Bee 927 Bohol
 https://cast3.asurahosting.com/proxy/victorjr/bee927fmbohol
-#EXTINF:0,RADIO MARIA PHILIPPINES - 32 kbit/s country="Philippines" countrycode="PH"
+#EXTINF:-1 tvg-country="PH" country="Philippines" tags="talk",RADIO MARIA PHILIPPINES - 32 kbit/s
 http://dreamsiteradiocp2.com:8052/stream/1/
-#EXTINF:0,Star FM Zamboanga country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="96" stream_type="generic" homepage="https://www.bomboradyo.com/",Star FM Zamboanga
 https://stream.zeno.fm/sfaqs2c29heuv
-#EXTINF:0,Retro House Radio country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.retrohouseradio.eu/images/hero_bg_3.jpg" country="Philippines" codec="AAC+" bitrate="64" homepage="https://retrohouseradio.eu/",Retro House Radio
 https://listen.streamaudio.co/proxy/retrohouseradio/house
-#EXTINF:0,Yes The Best Zamboanga country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.yesthebest.com.ph/apple-touch-icon.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.yesthebest.com.ph/zamboanga/",Yes The Best Zamboanga
 http://yesfmzamboanga.radioca.st:8313/stream
-#EXTINF:0,Basco Radio 93.3 Studio 2 country="Philippines" countrycode="PH" language="tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="tagalog" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240318_153841964.jpg?alt=media&token=b527f479-68eb-4821-ae64-dac7330be8b7" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel" homepage="https://mytuner-radio.com/radio/basco-radio-933-studio-2-480423/",Basco Radio 93.3 Studio 2
 https://stream-176.zeno.fm/a3th9bd1fs8uv?zs=e8ersugnTZy8yQsXXp2s2A
-#EXTINF:0,Love Radio Tuguegarao country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.loveradio.com.ph/stations/2023/8/TWeql8DS635kj9oB-cr6m.webp" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.loveradio.com.ph/radio?station=94.1-love-radio-tuguegarao",Love Radio Tuguegarao
 http://hubble.shoutca.st:8209/stream
-#EXTINF:0,Radyo Natin Naga country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC" bitrate="64" stream_type="generic" homepage="https://radyonatinfm.com/naga/",Radyo Natin Naga
 https://web.radyonatinfm.com:8010/naga
-#EXTINF:0,Highway 94 Radio country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://yp.casterclub.com/station-detail.php?id=5622",Highway 94 Radio
 http://riverstyx.ddns.net:8000/stream
-#EXTINF:0,MY FM 100.7 Bataan country="Philippines" countrycode="PH" codec="AAC"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://apk.radyoph.com/upload/1716077993_myfmbataan.png" country="Philippines" codec="AAC" bitrate="48" stream_type="generic" homepage="https://radyoph.com/station/my-fm-1007-bataan",MY FM 100.7 Bataan
 https://stream.zeno.fm/ra87k5qk7yzuv
-#EXTINF:0,MY965FM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.facebook.com/my96.5fm",MY965FM
 http://stream.zeno.fm/4udquzh4t8quv
-#EXTINF:0,Radyo Kalibasib country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/922/radyo-kalibasib.5520d807.png" country="Philippines" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.facebook.com/RadyoKalibasib/",Radyo Kalibasib
 https://eu1.fastcast4u.com/proxy/radyokalibasib?mp=/1
-#EXTINF:0,SANIB PWERSA 101.7 YLFM & 90.5 HFM country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://www.1017yourlovefm.com/images/YourLoveFMLogo.png" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.1017yourlovefm.com/",SANIB PWERSA 101.7 YLFM & 90.5 HFM
 https://chloreign.com/listen/sanibpwersa/radio.mp3
-#EXTINF:0,RTG FM ㋡ country="Philippines" countrycode="PH" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://file.garden/Zzg7g9nzzkEeNTar/RTG.png" country="Philippines" codec="MP3" stream_type="generic" homepage="https://zharlzzz.netlify.app/",RTG FM ㋡
 https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=67sn43rs%231%23ahyy%23ubzrcntr_jnpxra&mode=preroll&aw_0_1st.skey=1744454636&cb=424203436&listenerid=null&aw_0_1st.playerid=homepage_wacken&amsparams=playerid:homepage_wacken;skey:1744454639?.mp3;audio.mp3
-#EXTINF:0,Radyo Primera country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://cdn-profiles.tunein.com/s355190/images/logoq.jpg?t=639115667170000000" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://tunein.com/radio/Radyo-Primera-941-s355190/",Radyo Primera
 https://us1.amfmph.com:8838/live

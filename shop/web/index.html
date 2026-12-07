@@ -7,6 +7,15 @@
 <link rel="icon" href="icons/app-icon-36.png" />
 <title>电台工坊 · 电台清单商店 / RadioWorkshop Station Packs</title>
 <meta name="description" content="按类型/语言/地区筛选电台清单包，加入购物车一次结算，下载 M3U/JSON 后导入电台工坊 App。" />
+<!-- 首帧前套用已存主题，避免白闪/黑闪（必须在 styles.css 之前执行） -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('rw-theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -19,6 +28,9 @@
     </div>
   </div>
   <div class="head-right" aria-label="操作">
+    <button id="theme-toggle" class="theme-btn" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+      <span class="theme-icon" aria-hidden="true">🌙</span>
+    </button>
     <div class="lang" id="lang-toggle" role="group" aria-label="Language">
       <button data-lang="zh" class="active" type="button">中</button>
       <button data-lang="en" type="button">EN</button>
@@ -43,7 +55,7 @@
 
   <section class="intro">
     <h2 data-i18n="introTitle">按类型整理的电台清单</h2>
-    <p data-i18n="introDesc">电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据）。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。</p>
+    <p data-i18n="introDesc">电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率/台标等元数据）。M3U 采用标准 IPTV 扩展属性（tvg-country / tvg-language / tvg-logo），除导入 App 外，也能直接拖进 VLC、Kodi、IPTVnator 播放。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。</p>
     <div class="steps">
       <div><span>1</span><i data-i18n="step1">筛选 / 加购</i></div><div class="arrow">→</div>
       <div><span>2</span><i data-i18n="step2">统一结账</i></div><div class="arrow">→</div>

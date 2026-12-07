@@ -1,442 +1,442 @@
 #EXTM3U
 # PACK: 保加利亚电台包
-#EXTINF:0,Deep House Radio country="Bulgaria" countrycode="BG" language="american english,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="american english,english" tvg-logo="https://deephouseradio.co/img/deephouseradio.png" country="Bulgaria" codec="AAC" bitrate="140" hls="1" stream_type="hls" tags="best,deep,house,deep house edm music,deep house music radio,deep house online radio,deep house radio,the best deep house music radio,the best deep house radio" homepage="https://deephouseradio.co/",Deep House Radio
 https://home.radionrg.com/hls/deephouse/live.m3u8
-#EXTINF:0,Радио Дарик Русе 91.6 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/darickbg.png" country="Bulgaria" codec="MP3" bitrate="320" tags="local radio,music,news" homepage="https://darikradio.bg/",Радио Дарик Русе 91.6 FM
 https://a12.asurahosting.com/listen/darik_radio/radio.mp3
-#EXTINF:0,Radio Melody country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiomelody.bg/i/logo.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://radiomelody.bg/",Radio Melody
 http://193.108.24.6:8000/melody?file=.mp3
-#EXTINF:0,Radio Veselina country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="105" hls="1" tags="folk",Radio Veselina
 https://bss1.neterra.tv/veselina/veselina.m3u8
-#EXTINF:0,Energy NRJ Bulgaria country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop,dance,retro" homepage="https://radioenergy.bg/",Energy NRJ Bulgaria
 http://play.global.audio/nrj128
-#EXTINF:0,Radio 1 Rock country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radio1rock.bg/theme_assets/radio1rock/images/logo.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="rock" homepage="https://www.radio1rock.bg/",Radio 1 Rock
 http://play.global.audio/radio1rockhi.aac
-#EXTINF:0,Extreme Deep House Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://scontent.fbre4-1.fna.fbcdn.net/v/t39.30808-6/294865141_110190498433524_6398220129326637406_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gM8-afZumNgAX_ZBvv7&_nc_ht=scontent.fbre4-1.fna&oh=00_AfAuZDwZvdbnXoKWuNCS_pjQFLhTjwwOpzpD2aKQuDVF3Q&oe=65F139C1" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="house,nu disco,vocal house" homepage="https://www.extremedeephouse.com/",Extreme Deep House Radio
 https://whsh4u-panel.com/proxy/yfryujzw/stream
-#EXTINF:0,Радио CITY country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="https://www.city.bg/",Радио CITY
 http://31.13.223.148:8000/city.mp3
-#EXTINF:0,Radio Nostalgia country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" tvg-logo="https://radiodns.mpbnl.nl/logos/note/radio-nostalgia.png" country="Bulgaria" codec="AAC+" bitrate="384" stream_type="mp3_direct" tags="2010s music,2010,2000s,hit music,pop,dance" homepage="https://notefmbg.free.bg",Radio Nostalgia
 https://sc.mpbnl.nl/radionostalgia.mp3
-#EXTINF:0,Радио FM+ country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="http://fmplus.net/",Радио FM+
 http://193.108.24.21:8000/fmplus
-#EXTINF:0,Radio 1 (Bulgaria) country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://radio1.bg/theme_assets/radio1/images/favicon.png" country="Bulgaria" codec="OGG" stream_type="ogg" tags="oldies" homepage="http://radio1.bg/",Radio 1 (Bulgaria)
 http://149.13.0.81/radio1.ogg
-#EXTINF:0,Nova country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="OGG" stream_type="ogg" tags="dance,electronic,house" homepage="http://radionova.bg/",Nova
 http://stream.metacast.eu/nova.ogg
-#EXTINF:0,Радио Fresh! country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://radiofresh.bg/",Радио Fresh!
 http://31.13.223.148:8000/fresh.mp3
-#EXTINF:0,City Radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/radiocity.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="dance,high,hits,pop,rnb,top, 5" homepage="https://www.city.bg/",City Radio
 http://play.global.audio/cityhi.aac
-#EXTINF:0,1 Rock Bulgaria country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" country="Bulgaria" codec="MP3" stream_type="mp3_direct" tags="rock" homepage="http://www.radio1rock.bg/",1 Rock Bulgaria
 http://31.13.223.148:8000/1_rock.mp3
-#EXTINF:0,Радио Зиг Заг - Най-яките парчета country="Bulgaria" countrycode="BG" language="Bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="Bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="dance and 90's,pop" homepage="https://radio-zigzag.free.bg/",Радио Зиг Заг - Най-яките парчета
 https://radyo.yayin.com.tr:4474/stream
-#EXTINF:0,BNR Horizont country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://bnr.bg/img/logos/logo-white-horizont.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" tags="classical" homepage="https://bnr.bg/horizont",BNR Horizont
 https://play.global.audio/testb.aac?dist=RADIOPLAY
-#EXTINF:0,SWEET RADIO - BULGARIA country="Bulgaria" countrycode="BG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="english" tvg-logo="https://sweetradio.online/wp-content/uploads/cropped-sweet-1a.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="dance,house,nu disco" homepage="https://sweetradio.online/",SWEET RADIO - BULGARIA
 https://stream.sweetradio.online:8001/HD
-#EXTINF:0,Ultra Sandanski country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="chalga" homepage="http://www.radioultra.bg/",Ultra Sandanski
 http://88.80.96.25:8000/
-#EXTINF:0,BG Radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://bgradio.net/theme_assets/bgradio/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://bgradio.net/",BG Radio
 http://stream.radioreklama.bg/bgradio128
-#EXTINF:0,Jazz FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://jazzfm.bg/static/bg/microsites/jazzfm/img/favicon.ico" country="Bulgaria" codec="MP3" homepage="https://jazzfm.bg/",Jazz FM
 https://cdn.bweb.bg/radio/jazz-fm.mp3
-#EXTINF:0,Veronika country="Bulgaria" countrycode="BG" codec="OGG"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="OGG" stream_type="ogg" tags="classical" homepage="http://www.radioveronika.bg/",Veronika
 http://stream.metacast.eu/veronika.ogg
-#EXTINF:0,City HipHop R&B country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/cityrab.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="hiphop r&b" homepage="https://radioplay.bg/",City HipHop R&B
 https://play.global.audio/cityrabhi.aac
-#EXTINF:0,BNR Varna country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="bnr,pop,public radio" homepage="http://bnr.bg/varna",BNR Varna
 http://broadcast.masters.bg:8000/live
-#EXTINF:0,Radio Jega Жега country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.predavatel.com/theme/images/favicon.gif" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://www.predavatel.com/bg/live/",Radio Jega Жега
 http://g5.turbohost.eu:8004/stream
-#EXTINF:0,BG Estrada country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/bgestrada.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://bgradio.bg/",BG Estrada
 https://play.global.audio/bgestrada
-#EXTINF:0,Z-Rock radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://zrockradio.bg/wp-content/uploads/2017/08/zrock_logo.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="rock" homepage="https://zrockradio.bg/",Z-Rock radio
 http://193.108.24.6:8000/zrock
-#EXTINF:0,Radio Horo country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://www.radiohoro.com/images/logo.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.radiohoro.com/",Radio Horo
 http://g5.turbohost.eu:8020/stream256
-#EXTINF:0,Avto Radio country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.avtoradio.bg/ar_logo.f88b409f.png" country="Bulgaria" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="pop" homepage="https://www.avtoradio.bg/",Avto Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_L.aac
-#EXTINF:0,Energy NRJ Bulgaria 90s Only country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop,90s,dance" homepage="https://radioenergy.bg/",Energy NRJ Bulgaria 90s Only
 http://play.global.audio/energy-90s
-#EXTINF:0,BadRock Hard & Heavy country="Bulgaria" countrycode="BG" language="Bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="rock,punk,metal,heavy power metal,heavy rock,power metal" homepage="https://badrockradio.net/",BadRock Hard & Heavy
 https://play-radio0.jump.bg:7049/live
-#EXTINF:0,Fresh! country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://1.bp.blogspot.com/_RoR-1v43z1E/TToGkbRBWuI/AAAAAAAAAU0/0VrxqD0ipm8/s1600/radiofresh.jpg" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="hits" homepage="http://radiofresh.bg/",Fresh!
 http://193.108.24.21:8000/fresh
-#EXTINF:0,Radio Veronika country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/radioveronika.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="etno,pop-folk,-" homepage="https://www.radioveronika.bg/",Radio Veronika
 http://play.global.audio/veronikahi.aac
-#EXTINF:0,Metro Love 80s country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Metro Love 80s
 https://eu1.reliastream.com/proxy/love80?mp=/MLR80S
-#EXTINF:0,BadRock Classic Rock country="Bulgaria" countrycode="BG" language="Bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="classic rock,rock" homepage="https://www.badrockradio.net/",BadRock Classic Rock
 https://play-radio0.jump.bg:7489/live
-#EXTINF:0,Radioplay Cafe country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/cafe.png" country="Bulgaria" codec="AAC" bitrate="160" stream_type="aac_direct" tags="cafe" homepage="https://radioplay.bg/",Radioplay Cafe
 https://play.global.audio/cafehi.aac
-#EXTINF:0,MAGIC FM country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://www.liveonlineradio.net/wp-content/uploads/2016/11/Magic-FM-Bulgaria.jpg" country="Bulgaria" codec="AAC" bitrate="105" hls="1" stream_type="hls" tags="pop" homepage="https://m.magic.bg/",MAGIC FM
 https://bss1.neterra.tv/magicfm/magicfm.m3u8
-#EXTINF:0,Авторадио country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="OGG" tags="dance,hits,opus,pop" homepage="http://avtoradio.bg/",Авторадио
 http://play.global.audio/avtoradio.opus
-#EXTINF:0,folk mix country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="AAC" bitrate="256" stream_type="generic" tags="folk" homepage="https://radiofolkmix.com/",folk mix
 https://listen.radiofolkmix.com/folkmixios
-#EXTINF:0,Metro DANCE Radio country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" tvg-logo="https://metrocast.top/wp-content/uploads/2021/09/metrodance.png" country="Bulgaria" codec="MP3" bitrate="112" stream_type="generic" tags="club,dance,in the morning,news,talk" homepage="https://metrocast.top/dance",Metro DANCE Radio
 https://eu1.reliastream.com/proxy/mdr?mp=/MDR
-#EXTINF:0,Радио Пауър ФМ - Radio Power FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" homepage="http://www.powerfm.bg/",Радио Пауър ФМ - Radio Power FM
 http://a1.virtualradio.eu:8000/powerfm.mp3
-#EXTINF:0,RADIO CITY country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.city.bg/theme_assets/city/images/logo.png" country="Bulgaria" codec="MP3" bitrate="64" tags="pop" homepage="https://www.city.bg/",RADIO CITY
 http://play.global.audio/city64
-#EXTINF:0,Metro Love country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Metro Love
 https://eu1.reliastream.com/proxy/service?mp=/service
-#EXTINF:0,&#1056;&#1072;&#1076;&#1080;&#1086; FM+ country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://shorturl.at/jfGEP" country="Bulgaria" codec="OGG" stream_type="icecast" tags="90s,adult,contemporary;rock,pop,pop-rock,soul" homepage="http://fmplus.net/",&#1056;&#1072;&#1076;&#1080;&#1086; FM+
 http://31.13.223.148:8000/fmplus.ogg
-#EXTINF:0,Radio Retro Folk country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Retro Folk
 http://79.98.108.170:8053/
-#EXTINF:0,Vanilla country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/vanilla.png" country="Bulgaria" codec="AAC" bitrate="160" stream_type="aac_direct" tags="chill out" homepage="https://radioplay.bg/",Vanilla
 https://play.global.audio/vanillahi.aac
-#EXTINF:0,Radio Lagoshevtsi country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" homepage="https://lagushevtsi.com/",Radio Lagoshevtsi
 https://radio.vidinlan.com/mp3
-#EXTINF:0,Badrock National country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock-Logo-tvoyat1.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="rock" homepage="https://badrockradio.net/",Badrock National
 https://streams.badrockradio.net/national
-#EXTINF:0,Metro HITS Radio country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,hits,morning show,news,pop,talk,top 40" homepage="https://metrocast.top/hits",Metro HITS Radio
 https://eu1.reliastream.com/proxy/mhr?mp=/MHR
-#EXTINF:0,Metro Virtuoso Hits country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="classical",Metro Virtuoso Hits
 https://eu1.reliastream.com/proxy/mvr?mp=/MVR
-#EXTINF:0,Radio Vitosha country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="105" hls="1" stream_type="hls" tags="pop",Radio Vitosha
 https://bss1.neterra.tv/vitosha/vitosha.m3u8
-#EXTINF:0,Ultra Blagoevgrad country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="112" stream_type="generic" tags="chalga" homepage="http://www.radioultra.bg/",Ultra Blagoevgrad
 http://88.80.96.25:3060/
-#EXTINF:0,Note FM country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" tvg-logo="https://radiodns.mpbnl.nl/logos/note/note-fm.png" country="Bulgaria" codec="AAC+" bitrate="384" stream_type="mp3_direct" tags="hit music,pop,dance" homepage="https://notefmbg.free.bg",Note FM
 https://sc.mpbnl.nl/notefm.mp3
-#EXTINF:0,Deluxe Radio Bulgaria | HQ country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/deluxe.png" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,chillout,lounge" homepage="https://radiomaxxfm.com/",Deluxe Radio Bulgaria | HQ
 https://play.radiomaxxfm.com/deluxe-high
-#EXTINF:0,Badrock Golden Era country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock-Logo-tvoyat1.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="rock" homepage="https://badrockradio.net/",Badrock Golden Era
 https://streams.badrockradio.net/golden-era
-#EXTINF:0,Extreme Deep House country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://scontent.fbre4-1.fna.fbcdn.net/v/t39.30808-6/294865141_110190498433524_6398220129326637406_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gM8-afZumNgAX_ZBvv7&_nc_ht=scontent.fbre4-1.fna&oh=00_AfAuZDwZvdbnXoKWuNCS_pjQFLhTjwwOpzpD2aKQuDVF3Q&oe=65F139C1" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="house,nu disco,vocal house" homepage="https://www.extremedeephouse.com/",Extreme Deep House
 http://whsh4u-panel.com:14113/stream
-#EXTINF:0,Radio 1 радио 1 класическите хитове country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://www.radio1.bg/theme_assets/radio1/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="64" stream_type="generic" tags="oldies,news" homepage="http://www.radio1.bg/",Radio 1 радио 1 класическите хитове
 http://stream.radioreklama.bg/radio164
-#EXTINF:0,Eilo Radio - Progressive Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="progressive" homepage="https://eilo.org/progressive-radio",Eilo Radio - Progressive Radio
 http://eilo.org:8000/progressive
-#EXTINF:0,Bad Rock Radio 1 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="96" stream_type="generic" tags="rock",Bad Rock Radio 1
 https://play-radio0.jump.bg:7028/live
-#EXTINF:0,Sunny Beach Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.facebook.com/SunnyBeachRadio.Bulgaria/",Sunny Beach Radio
 https://sunny-beachradio.stream.laut.fm/sunny-beachradio
-#EXTINF:0,BNR Burgas country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC+" bitrate="36" tags="public radio" homepage="https://bnr.bg/burgas",BNR Burgas
 http://stream.bnr.bg:8037/radio-burgas.aac
-#EXTINF:0,KATRA FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://www.katrafm.com/favicon.ico" country="Bulgaria" codec="MP3" bitrate="192" stream_type="icecast" tags="hits" homepage="http://www.katrafm.com/",KATRA FM
 http://www.katrafm.com:8000/live
-#EXTINF:0,radio Maia country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" homepage="https://radiomaia.com/",radio Maia
 https://radio.rn-tv.com:8000/stream/1/
-#EXTINF:0,Metro Love Xmas Radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://metrocast.top/wp-content/uploads/2022/10/metro-love-xmas.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="128k,christmas,hd,love,xmas," homepage="https://metrocast.top/",Metro Love Xmas Radio
 https://radio.jump.bg/proxy/feedyyy02?mp=/MLR70S
-#EXTINF:0,Nova News country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://nstatic.nova.bg/files/nova/images/apple-touch-icon.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="generic" tags="nova news" homepage="https://nova.bg/radio",Nova News
 http://149.13.0.80/novanews.mp4
-#EXTINF:0,Radio Jugomania country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Jugomania
 https://s8.yesstreaming.net:17051/autodj
-#EXTINF:0,Radio 999 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic",Radio 999
 http://62.204.158.5:8081/live
-#EXTINF:0,Energy NRJ Bulgaria 90s Only (ogg) country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" country="Bulgaria" codec="OGG" stream_type="ogg" tags="pop,90s,dance" homepage="https://radioenergy.bg/",Energy NRJ Bulgaria 90s Only (ogg)
 http://play.global.audio/energy-90s.ogg
-#EXTINF:0,EILO Trance Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="trance" homepage="https://www.eilo.org/",EILO Trance Radio
 https://eilo.org/streamer.php?ch=trance
-#EXTINF:0,Радио Жега 96 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="96" stream_type="generic" tags="folk",Радио Жега 96
 http://g5.turbohost.eu:8004/stream96
-#EXTINF:0,Авто Радио country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://avtoradio.bg/ar_logo.f88b409f.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="dance,top 40" homepage="https://www.avtoradio.bg/",Авто Радио
 http://stream80.metacast.eu/avtoradiohi.aac
-#EXTINF:0,Luxor Web Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" tags="electronic",Luxor Web Radio
 http://79.98.108.170:8078/autodj
-#EXTINF:0,XRaydio 2 – Your Vintage Jukebox country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://xraydio.net/wp-content/uploads/2024/03/2.jpg" country="Bulgaria" codec="AAC" bitrate="160" stream_type="generic" tags="vintage,oldies,jet set lounge,garage,mod,vintage soul,roughneck country,bubblegum pop,glam rock,funk,soundtracks,library music,rockabilly,crime jazz,jungle exotica" homepage="https://xraydio.net/",XRaydio 2 – Your Vintage Jukebox
 https://xraydio.ddns.net/jukebox
-#EXTINF:0,Радио Пияника country="Bulgaria" countrycode="BG" language="greek" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="greek" tvg-logo="https://www.radiopi.top/favicon.ico" country="Bulgaria" codec="AAC" bitrate="224" stream_type="generic" tags="greece,greek,greek music" homepage="https://www.radiopi.top/",Радио Пияника
 http://mpc1.mediacp.eu:8024/;
-#EXTINF:0,Радио „Епархийски глас“ country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://mitropolia-sofia.org/wp-content/uploads/2023/09/heder-newvision5-1-150x150.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="christian orthodox,christianity,faith,orthodox,christian,orthodox church,orthodoxy" homepage="https://radio-glas.mitropolia-sofia.org/",Радио „Епархийски глас“
 https://radio.mitropolia-sofia.org:7610/stream
-#EXTINF:0,kef.fm country="Bulgaria" countrycode="BG" language="Bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="Bulgarian" tvg-logo="https://kef.fm/keffm.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="folk,pop-folk,retro folk" homepage="https://kef.fm/",kef.fm
 http://91.227.77.124/keffm
-#EXTINF:0,DJ ZONE HOUSE RADIO 24/7 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" homepage="https://djzone.mobi/",DJ ZONE HOUSE RADIO 24/7
 https://stream.djzone.mobi/djzone
-#EXTINF:0,radio1rock country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" tags="classic rock,heavy metal,rock" homepage="https://www.radio1rock.bg/",radio1rock
 https://149.13.0.81/radio1rock128
-#EXTINF:0,Radio Slavi country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Slavi
 http://79.98.108.170:8043/;
-#EXTINF:0,MIXX country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://www.radiomixx.net/",MIXX
 http://83.97.65.98:9000/Title1=Radio
-#EXTINF:0,Vega+ Sandaski country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiovega.bg/wp-content/uploads/2022/05/cropped-favicon-180x180.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,80s,90s" homepage="http://www.radiovega.bg/",Vega+ Sandaski
 http://88.80.96.25:8040/
-#EXTINF:0,Радио FM+ Русе 94.4 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiofmplus.bg/i/logo.png" country="Bulgaria" codec="MP3" bitrate="128" tags="pop" homepage="https://radiofmplus.bg/",Радио FM+ Русе 94.4 FM
 https://pulsar.atlantis.bg:8443/fmplusnew
-#EXTINF:0,Radio Cyberfolk country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiocyberfolk.com/cyberfolk.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="pop-folk" homepage="https://radiocyberfolk.com/",Radio Cyberfolk
 http://91.227.77.124/cyberfolk
-#EXTINF:0,Maxx FM Bulgaria | HQ country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/maxxfmlogo.png" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="dance,house,electronic" homepage="https://radiomaxxfm.com/",Maxx FM Bulgaria | HQ
 https://play.radiomaxxfm.com/maxx-high
-#EXTINF:0,FolkBG Player 2 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://folkbg.net/wp-content/uploads/2020/02/logo.png" country="Bulgaria" codec="MP3" bitrate="128" homepage="https://folkbg.net/",FolkBG Player 2
 http://folkbg.ombadmin.com:8001/folkbg
-#EXTINF:0,Radio Party Mix country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://pozdravite.net/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://pozdravite.net/",Radio Party Mix
 https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
-#EXTINF:0,Metro Country Rock HD country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://metrocast.top/wp-content/uploads/2023/03/COUNTRY-ROCK-HD-LOGO-FINAL.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="country,country rock,metro,modern country,rock" homepage="https://metrocast.top/",Metro Country Rock HD
 https://radio.jump.bg/proxy/feed104?mp=/MSRR
-#EXTINF:0,Radio Hushove country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Hushove
 http://79.98.108.173:8006/radioxaschove
-#EXTINF:0,ARHEA ORG country="Bulgaria" countrycode="BG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="english" tvg-logo="http://arhea.org/favicon.ico" country="Bulgaria" codec="MP3" bitrate="32" stream_type="generic" tags="advertising,dance,minimal techno" homepage="http://arhea.org/",ARHEA ORG
 http://stream.zeno.fm/na6nbx6qqwzuv
-#EXTINF:0,Chanove country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://www.chanove.com/templates/beez_20/images/plus.png" country="Bulgaria" codec="MP3" bitrate="128" homepage="http://www.chanove.com/",Chanove
 http://radio.chanove.com:8000/stream
-#EXTINF:0,Lozenets Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" homepage="https://new-age.listen2myshow.com/",Lozenets Radio
 https://c18.radioboss.fm/stream/784
-#EXTINF:0,Energy NRJ Bulgaria 00s Only country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://media.metacast.eu/pictures/02_2023/Aud5WKLJ6ZOzqVThrMmU-84388.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" tags="pop,00's,2000s" homepage="https://radioenergy.bg/",Energy NRJ Bulgaria 00s Only
 http://play.global.audio/energy-00s.aac
-#EXTINF:0,Radio Ultra Pernik country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://play.radioultra.bg/wp-content/uploads/2022/05/cropped-radio-ultra-150x150-1-192x192.jpg" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://play.radioultra.bg/",Radio Ultra Pernik
 http://88.80.96.25:8020/;
-#EXTINF:0,Cherveniat Papagal country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Cherveniat Papagal
 https://stream-64.zeno.fm/80qzq207rm0uv?zs=_xFVUn2nS3qDiPZ-lCCmIQ
-#EXTINF:0,Metro Top Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="64" stream_type="generic" tags="pop",Metro Top Radio
 https://eu1.reliastream.com/proxy/mgr?mp=/MGR
-#EXTINF:0,Dark Wave Radomir country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://dwr.radio/wp-content/uploads/2023/10/cropped-favicon.png" country="Bulgaria" codec="AAC" bitrate="32" stream_type="generic" tags="alternative,avantgarde,dark wave,ebm,experimental,grindcore,new wave,noise,post-punk" homepage="https://dwr.radio/",Dark Wave Radomir
 https://dwrstream.eu/
-#EXTINF:0,Radio Nova Bulgaria country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" country="Bulgaria" codec="OGG" stream_type="ogg" homepage="http://www.radionova.bg/",Radio Nova Bulgaria
 https://play.global.audio/nova.opus
-#EXTINF:0,Stream House Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="256" stream_type="generic" tags="electronic",Stream House Radio
 http://79.98.108.170:8018/autodj
-#EXTINF:0,bTV Radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://btvradio.bg/static/bg/microsites/btv/img/favicon.ico" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://btvradio.bg/",bTV Radio
 https://cdn.bweb.bg/radio/btv-radio.mp3
-#EXTINF:0,Radio NRG country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radionrg.com/img/radionrg.png" country="Bulgaria" codec="AAC" bitrate="140" hls="1" stream_type="hls" tags="best,dance,hip-hop,hit,hits,modern,music,nrg,nrj,party,party hits,party mix,pop,retro,urban" homepage="https://radionrg.com/",Radio NRG
 https://home.radionrg.com/hls/live/live.m3u8
-#EXTINF:0,House Music Radio country="Bulgaria" countrycode="BG" language="american english,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="american english,english" tvg-logo="https://housemusic.co/img/housemusic.png" country="Bulgaria" codec="AAC" bitrate="140" hls="1" tags="house" homepage="https://housemusic.co/",House Music Radio
 https://home.radionrg.com/hls/housemusic/live.m3u8
-#EXTINF:0,Radio Metronom country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="misc",Radio Metronom
 http://radiometronom.com:8010/
-#EXTINF:0,Radio Strimonika country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="misc",Radio Strimonika
 https://play-radio0.jump.bg:7666/stream
-#EXTINF:0,Коледно радио country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/koledno_lilly.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="christmas,hd," homepage="https://www.radio1.bg/article/xmas-radio",Коледно радио
 https://play.global.audio/radio1-koledahi.aac
-#EXTINF:0,Radio Viva -Ruse country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radioviva.at.ua/.s/t/1241/slide.jpg" country="Bulgaria" codec="MP3" bitrate="128" tags="dance" homepage="https://radioviva.at.ua/",Radio Viva -Ruse
 http://stream.radioextra-bg.net:8000/viva-eurodance
-#EXTINF:0,Radio Family country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="misc",Radio Family
 http://a1.virtualradio.eu:8000/family.mp3
-#EXTINF:0,Radio Hashove country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" tags="chalga,pop-folk" homepage="http://bg-radia.com/",Radio Hashove
 http://79.98.108.173:8006/radioxashove
-#EXTINF:0,Radio Helikon country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://radio.helikon.bg/images_v2/icons/android-icon-192x192.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://radio.helikon.bg/",Radio Helikon
 http://radio.helikon.bg:9000/live_128
-#EXTINF:0,Radio Pianica country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.radiopi.top/favicon.ico" country="Bulgaria" codec="AAC" bitrate="224" stream_type="generic" homepage="https://www.radiopi.top/",Radio Pianica
 http://mpc1.mediacp.eu:8024/
-#EXTINF:0,Мая country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic",Мая
 http://www.rnmediagroup.com:9000/
-#EXTINF:0,Vocal Mix Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="electronic",Vocal Mix Radio
 http://79.98.108.170:8015/autodj
-#EXTINF:0,Maya Varna country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="hits,dance,adult contemporary" homepage="http://radiomaia.com/",Maya Varna
 http://rnmediagroup.com:10000/;
-#EXTINF:0,Bad Rock Radio-Hard & Heavy Rock country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="rock",Bad Rock Radio-Hard & Heavy Rock
 https://radio.jump.bg:7049/live
-#EXTINF:0,bTV Radio Русе 89.9 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://btvradio.bg/static/bg/microsites/btvradio/img/new/logo.svg" country="Bulgaria" codec="MP3" bitrate="128" tags="music,news" homepage="https://btvradio.bg/",bTV Radio Русе 89.9 FM
 https://cdn.btv.bg/radio/btv-radio.mp3
-#EXTINF:0,FolkBG country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://folkbg.net/wp-content/uploads/2020/02/logo.png" country="Bulgaria" codec="MP3" bitrate="320" homepage="https://folkbg.net/",FolkBG
 http://listen.folkbg.net:8002/folkbg
-#EXTINF:0,Raimos Rock Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="rock",Raimos Rock Radio
 http://a1.virtualradio.eu:8000/rockradio
-#EXTINF:0,Raimos Disco Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="pop",Raimos Disco Radio
 http://a1.virtualradio.eu:8000/discoradio
-#EXTINF:0,Glarus Retro FM country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://glarusretro.com/wp-content/uploads/2026/01/logo-white.webp" country="Bulgaria" codec="MP3" bitrate="320" homepage="https://glarusretro.com/",Glarus Retro FM
 https://radio.comnet.bg:12301/radio-glarus-retro.mp3
-#EXTINF:0,Radio Dance With Me country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://www.dancewithme-bg.com/images/liveradio/logo.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.dancewithme-bg.com/index.html",Radio Dance With Me
 http://g5.turbohost.eu:8002/stream128
-#EXTINF:0,Радио Фокус Русе 99.7 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/focusbg.png" country="Bulgaria" codec="MP3" bitrate="320" tags="pop" homepage="https://www.focus-radio.net/",Радио Фокус Русе 99.7 FM
 https://focusradio.dataserv.cc/1
-#EXTINF:0,Radio ZARA country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.radiozara.bg/logo.png" country="Bulgaria" codec="AAC+" bitrate="256" homepage="https://www.radiozara.bg/",Radio ZARA
 https://www.radiozara.bg/play
-#EXTINF:0,XRaydio 1 – Your Kaleidoscope Of Sounds country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="160" stream_type="generic" tags="acid house,country,dance,dream pop,electronic,garage punk,alternative,noise rock,post punk,rock,shoegaze,synthwave,techno,vaporwave,yacht rock" homepage="https://xraydio.net/",XRaydio 1 – Your Kaleidoscope Of Sounds
 https://xraydio.ddns.net/live
-#EXTINF:0,BadRock Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp" country="Bulgaria" codec="MP3" bitrate="96" stream_type="generic" tags="rock,punk,metal,heavy power metal,heavy rock,power metal" homepage="https://www.badrockradio.net/",BadRock Radio
 https://radio.jump.bg:7028/live
-#EXTINF:0,Radio Favorit country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Favorit
 http://79.98.108.170:8235/stream
-#EXTINF:0,Hot Hits FM country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://hothitsfm.com/hhfm-290.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://hothitsfm.com/",Hot Hits FM
 https://live.hothitsfm.com/stream
-#EXTINF:0,Metro Dance Radio HD country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://metrocast.top/wp-content/uploads/2021/09/metrodance.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://metrocast.top/dance/",Metro Dance Radio HD
 https://radio.jump.bg/proxy/predp?mp=/MDR
-#EXTINF:0,Радио N-JOY Русе 101.6 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/njoy.png" country="Bulgaria" codec="MP3" tags="pop" homepage="https://njoy.bg/",Радио N-JOY Русе 101.6 FM
 https://cdn.btv.bg/radio/njoy.mp3
-#EXTINF:0,NovaNews Bulgaria country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://nstatic.nova.bg/files/nova/images/nova-logo.svg" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" homepage="https://nova.bg/news",NovaNews Bulgaria
 https://play.global.audio/novanews.aac
-#EXTINF:0,City Radio Bulgaria country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" country="Bulgaria" codec="OGG" stream_type="ogg" tags="hits" homepage="http://www.city.bg/",City Radio Bulgaria
 https://play.global.audio/city.opus
-#EXTINF:0,Radio Ruse country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="local radio,music,news" homepage="https://radioruse.com/",Radio Ruse
 https://radio.ruse.bg:8010/radioruse
-#EXTINF:0,Radio Mega Hit country="Bulgaria" countrycode="BG" language="bulgaria" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgaria" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://tat.freewb.ro/-radio-mega-hit",Radio Mega Hit
 http://sunaer-stream.com:7824/
-#EXTINF:0,Veronika 6 bez 10 country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="AAC" bitrate="56" tags="pop folk" homepage="http://www.radioveronika.bg/",Veronika 6 bez 10
 https://play.global.audio/6bez10.aac
-#EXTINF:0,Radio Mixx Bulgaria country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://radiomixx.net/",Radio Mixx Bulgaria
 http://83.97.65.98:9000/;
-#EXTINF:0,Nova Bulgaria country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" country="Bulgaria" codec="MP3" stream_type="mp3_direct" homepage="http://www.radionova.bg/",Nova Bulgaria
 http://31.13.223.148:8000/nova.mp3
-#EXTINF:0,Радио Bulgaria ON AIR Русе 103.9 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/bgonair-new3.png" country="Bulgaria" codec="MP3" bitrate="320" tags="pop" homepage="https://www.bgonair.bg/",Радио Bulgaria ON AIR Русе 103.9 FM
 https://live.radio.bgonair.bg/RadioBOA
-#EXTINF:0,Radio Tomeko country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="256" stream_type="generic" tags="pop",Radio Tomeko
 http://79.98.108.170:8024/live
-#EXTINF:0,Radio Fresh -Ruse 93，6 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiofresh.bg/i/logo.png" country="Bulgaria" codec="MP3" bitrate="128" tags="entertainment,news,pop,rock,sports" homepage="https://radiofresh.bg/",Radio Fresh -Ruse 93,6 FM
 https://streamer2.atlantis.bg:8443/fresh
-#EXTINF:0,Radio Slavianska Parodia country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="international",Radio Slavianska Parodia
 http://79.98.108.170:8033/autodj
-#EXTINF:0,Turbo Lounge country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="misc",Turbo Lounge
 http://79.98.108.170:8115/autodj
-#EXTINF:0,Radio Winbet country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="misc",Radio Winbet
 http://79.98.108.170:8010/autodj
-#EXTINF:0,Maya Burgas country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="hits,adult contemporary,local radio" homepage="http://radiomaia.com/",Maya Burgas
 http://rnmediagroup.com:9000/;
-#EXTINF:0,XRaydio 3 – Your Rock & Roll Partner In Crime country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://xraydio.net/wp-content/uploads/2024/03/3.jpg" country="Bulgaria" codec="AAC" bitrate="160" stream_type="generic" tags="blues punk,garage rock,glam rock,outlaw country,power pop,psychobilly,pub rock,rock & roll,sludge,southern rock,space rock,stoner rock,surf,swamp rock" homepage="https://xraydio.net/",XRaydio 3 – Your Rock & Roll Partner In Crime
 https://xraydio.ddns.net/xraydio3
-#EXTINF:0,Radio 1 (Радио 1 -Едно Русе0 -Ruse 88.9 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio1bg.jpg" country="Bulgaria" codec="AAC+" bitrate="128" tags="local radio,music,news" homepage="https://radio1.bg/",Radio 1 (Радио 1 -Едно Русе0 -Ruse 88.9 FM
 https://28933.live.streamtheworld.com/RADIO_1AAC_H.aac
-#EXTINF:0,Bar Friends Pernik country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="misc",Bar Friends Pernik
 http://79.98.108.170:8278/autodj
-#EXTINF:0,Radio Beatport country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="electronic",Radio Beatport
 http://79.98.108.170:8014/autodj
-#EXTINF:0,ALMA MATER country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://i.ibb.co/TM3LMLN9/wp.png" country="Bulgaria" codec="AAC" bitrate="160" stream_type="icecast" homepage="https://www.radioalmamater.bg/",ALMA MATER
 http://a1.vizitec.com:8000/almamater
-#EXTINF:0,Радио Канон - Radio Kanon country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://www.radiokanon.com/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="christian,orthodox,religion" homepage="http://www.radiokanon.com/",Радио Канон - Radio Kanon
 http://79.98.108.170:8059/stream
-#EXTINF:0,Radio El Shada country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="talk",Radio El Shada
 https://stream-40.zeno.fm/hku46gxdexquv?zs=d8gnzJrzS0GpfjuXp_Lx_Q
-#EXTINF:0,Radio Dobrudja country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="talk",Radio Dobrudja
 http://5.104.174.128:8000/radiodobrudja
-#EXTINF:0,Radio Vidin country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="talking" homepage="https://bnr.bg/vidin",Radio Vidin
 http://89.106.110.85:8000/
-#EXTINF:0,Radio Rezonans country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="icecast" tags="misc",Radio Rezonans
 http://88.87.10.53:8000/*.ogg
-#EXTINF:0,onlineDJradio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="electronic",onlineDJradio
 https://play.onlinedjradio.com:7000/live
-#EXTINF:0,Radio Zorana Sofia country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="256" stream_type="generic" tags="misc",Radio Zorana Sofia
 https://radio.jump.bg/proxy/radio12/stream
-#EXTINF:0,Bumerang FM country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://www.bumerangfm.net/images/logo.jpg" country="Bulgaria" codec="MP3" bitrate="256" homepage="http://www.bumerangfm.net/",Bumerang FM
 http://185.20.88.1:8010/
-#EXTINF:0,Test NRJ Sergio IP country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="90s" homepage="https://www.radioenergy.bg/",Test NRJ Sergio IP
 http://149.13.0.80/energy-90s
-#EXTINF:0,Note Party country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://notefmbg.free.bg/note.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://notefmbg.free.bg/index.html",Note Party
 http://stream.zeno.fm/ux3k5mabt18uv
-#EXTINF:0,Bad Rock Radio-Classic Rock country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="320" stream_type="generic" tags="rock",Bad Rock Radio-Classic Rock
 https://radio.jump.bg:7489/live
-#EXTINF:0,BNR Stara Zagora country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="192" stream_type="icecast" tags="bnr,public radio,stara zagora" homepage="http://bnr.bg/starazagora",BNR Stara Zagora
 http://82.103.99.99:8000/radiosz
-#EXTINF:0,Radio Zone Mix country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="electronic",Radio Zone Mix
 http://79.98.108.170:8036/autodj
-#EXTINF:0,Radio AXE Project country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="misc",Radio AXE Project
 http://79.98.108.170:8004/autodj
-#EXTINF:0,Radio Music BG country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Radio Music BG
 http://79.98.108.170:8243/stream
-#EXTINF:0,Fred Film Radio(Български език) country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="culture,film,movie" homepage="http://www.fred.fm/",Fred Film Radio(Български език)
 https://s10.webradio-hosting.com/proxy/fredradiobg/stream
-#EXTINF:0,Radio Vega + country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiovega.bg/wp-content/uploads/2022/05/logo.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiovega.bg/",Radio Vega +
 http://88.80.96.25:3050/;?1705023133784
-#EXTINF:0,RADIO BGRADIO country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://bgradio.bg/theme_assets/bgradio/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://bgradio.bg/",RADIO BGRADIO
 https://play.global.audio/bgradio128
-#EXTINF:0,Energy NRJ Bulgaria 90s Only (aac) country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" tags="pop,90s,dance" homepage="https://radioenergy.bg/",Energy NRJ Bulgaria 90s Only (aac)
 http://play.global.audio/energy-90s.aac
-#EXTINF:0,БГ радио (opus) country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://bgradio.bg/theme_assets/bgradio/images/favicon.png" country="Bulgaria" codec="OGG" stream_type="ogg" tags="bg only,dance,party,pop" homepage="https://bgradio.bg/",БГ радио (opus)
 http://stream.radioreklama.bg/bgradio.opus
-#EXTINF:0,City HipHop RaB country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/cityrab.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" tags="hiphop r&b" homepage="https://radioplay.bg/",City HipHop RaB
 https://play.global.audio/cityrab.aac
-#EXTINF:0,Radio Teteven country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="misc",Radio Teteven
 http://g5.turbohost.eu:8001/teteven
-#EXTINF:0,Metro Urban Hits country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop",Metro Urban Hits
 https://eu1.reliastream.com/proxy/metroxmas?mp=/MCR
-#EXTINF:0,Radio The Voice country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="105" hls="1" stream_type="hls" tags="pop",Radio The Voice
 https://bss1.neterra.tv/thevoicefm/thevoicefm.m3u8
-#EXTINF:0,Radio 1 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128",Radio 1
 http://stream.metacast.eu/radio1128
-#EXTINF:0,Eternal Radio country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radio.eternalnetworktm.com/images/favicon.png" country="Bulgaria" codec="MP3" bitrate="128" homepage="https://radio.eternalnetworktm.com/#",Eternal Radio
 http://79.98.108.170:8217/stream
-#EXTINF:0,БНР Радио Русе 98.6 FM country="Bulgaria" countrycode="BG" language="bulgarian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/bnr.png" country="Bulgaria" codec="UNKNOWN" hls="1" tags="talk" homepage="https://bnrnews.bg/shumen",БНР Радио Русе 98.6 FM
 https://e106-ts.cdn.bg/regstations/fls/Shumen.stream/chunklist.m3u8
-#EXTINF:0,Radio Vega Plus country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop",Radio Vega Plus
 http://88.80.96.25:40070/vega.mp3
-#EXTINF:0,Radio Sladko Izkushenie country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="folk",Radio Sladko Izkushenie
 http://g5.turbohost.eu:8006/autodj
-#EXTINF:0,Radio Melodia Silistra country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="misc",Radio Melodia Silistra
 http://g5.turbohost.eu:8010/stream128
-#EXTINF:0,Радио БНР програма Христо Ботев Русе 95.7 FM country="Bulgaria" countrycode="BG" language="bulgarian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjJusaIg46ObkF14JycLTOLnA-K2KxiIsRPQ&s" country="Bulgaria" codec="UNKNOWN" hls="1" tags="pop" homepage="https://bnrnews.bg/",Радио БНР програма Христо Ботев Русе 95.7 FM
 https://e106-ts.cdn.bg/regstations/fls/HrBotev.stream/chunklist.m3u8
-#EXTINF:0,Victoria Radio country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/victoriafm.png" country="Bulgaria" codec="AAC+" bitrate="80" stream_type="generic" tags="dance,pop" homepage="https://radiomaxxfm.com/",Victoria Radio
 https://play.radiomaxxfm.com/victoriafm
-#EXTINF:0,Radio Globe country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Radio Globe
 http://79.98.108.170:8019/autodj
-#EXTINF:0,KOLEDNOTO RADIO country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://www.radioplay.bg/assets/logos/koledno.png" country="Bulgaria" codec="AAC" bitrate="48" stream_type="aac_direct" homepage="https://www.radioplay.bg/?radio=koledno",KOLEDNOTO RADIO
 https://play.global.audio/radio1-koleda.aac
-#EXTINF:0,Metro Love 00s country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="64" stream_type="generic" tags="pop",Metro Love 00s
 https://eu1.reliastream.com/proxy/metroplusc?mp=/MLR2K
-#EXTINF:0,Радио Вероника Русе 99.0 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/veronika.png" country="Bulgaria" codec="AAC+" bitrate="128" tags="etno,folk,pop" homepage="https://www.radioveronika.bg/",Радио Вероника Русе 99.0 FM
 https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac
-#EXTINF:0,Радио БГ Русе 97.4 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.bgradio.bg/theme_assets/bgradio/images/hb_bgradio_logo.png" country="Bulgaria" codec="AAC+" bitrate="128" tags="pop" homepage="https://www.bgradio.bg/",Радио БГ Русе 97.4 FM
 https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac
-#EXTINF:0,Радио Energy Болгария Русе 100.5 FM country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/nrj.png" country="Bulgaria" codec="AAC+" bitrate="128" tags="pop" homepage="https://radioenergy.bg/",Радио Energy Болгария Русе 100.5 FM
 https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac
-#EXTINF:0,Radio ORV country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Radio ORV
 http://radio.orvmedia.com:8005/stream
-#EXTINF:0,Радио Веселина Русе 93.1 FM country="Bulgaria" countrycode="BG" language="bulgarian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-Veselina.png" country="Bulgaria" codec="UNKNOWN" hls="1" tags="local radio,music,news" homepage="https://www.radioveselina.bg/",Радио Веселина Русе 93.1 FM
 https://bss1.neterra.tv/veselina/stream_0.m3u8
-#EXTINF:0,Metro Country Rock country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="64" stream_type="generic" tags="rock",Metro Country Rock
 https://eu1.reliastream.com/proxy/feedb?mp=/CRR64
-#EXTINF:0,Zetra country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" stream_type="generic" tags="misc",Zetra
 http://79.98.108.170:8092/;
-#EXTINF:0,Radioxaschove country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" homepage="http://tat.freewb.ro/-radioxaschove",Radioxaschove
 http://79.98.108.173:8006/
-#EXTINF:0,Енерджи (opus) country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="OGG" stream_type="ogg" tags="dance,hits,party,pop" homepage="https://radioenergy.bg/",Енерджи (opus)
 http://stream.radioreklama.bg/nrj.opus
-#EXTINF:0,БНР – Радио Благоевград country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="AAC+" bitrate="36" stream_type="aac_direct" tags="public radio" homepage="https://bnr.bg/blagoevgrad",БНР – Радио Благоевград
 http://stream.bnr.bg:8035/radio-blagoevgrad.aac
-#EXTINF:0,Radio Nova country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://share.google/KA2Q5J6Vfv6tHoIwD" country="Bulgaria" codec="AAC+" bitrate="48" homepage="https://www.radionova.bg/",Radio Nova
 https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
-#EXTINF:0,BadRock Radio National country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png" country="Bulgaria" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.badrockradio.net/",BadRock Radio National
 https://radiocp.jump.bg/proxy/stan1?mp=/live
-#EXTINF:0,Radio Big Boss country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="AAC" bitrate="64" tags="chalga" homepage="https://141.147.25.113/public/radio_big_boss",Radio Big Boss
 https://141.147.25.113:8000/radio.mp3
-#EXTINF:0,Online DJ Radio 64 country="Bulgaria" countrycode="BG" language="bulgarian,english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian,english" country="Bulgaria" codec="MP3" bitrate="64" stream_type="icecast" tags="dance,house,top 40" homepage="https://onlinedjradio64.bg/",Online DJ Radio 64
 http://play-radio11.jump.bg:8000/stream64_autodj
-#EXTINF:0,RADIO ZETRA country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="192" homepage="https://zetramedia.com/",RADIO ZETRA
 https://radio.jump.bg/proxy/etzetrap/;stream/1
-#EXTINF:0,Radio Beinsa Duno country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="48" stream_type="icecast" tags="talk",Radio Beinsa Duno
 http://87.252.182.193:8000/;
-#EXTINF:0,Radio City  (Bulgaria) country="Bulgaria" countrycode="BG" codec="OGG"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="OGG" stream_type="ogg" homepage="https://www.city.bg/",Radio City  (Bulgaria)
 http://play.global.audio/city_low.ogg
-#EXTINF:0,N-Joy BG country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" country="Bulgaria" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="https://njoy.bg/",N-Joy BG
 https://cdn.bweb.bg/radio/njoy.mp3
-#EXTINF:0,Радио БНР програма Хоризонт Русе 103.0 FM country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://bnrnews.bg/favicon.ico" country="Bulgaria" codec="AAC" bitrate="41" hls="1" homepage="https://bnrnews.bg/horizont",Радио БНР програма Хоризонт Русе 103.0 FM
 https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
-#EXTINF:0,BNR - Hristo Botev country="Bulgaria" countrycode="BG" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://bnrnews.bg/cms/media?Name=bnr-logo&Size=default&v=1761045061564" country="Bulgaria" codec="AAC" bitrate="41" hls="1" tags="classical,jazz,talk" homepage="https://bnrnews.bg/hristobotev",BNR - Hristo Botev
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
-#EXTINF:0,.113FM Power country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" stream_type="icecast" tags="rnb" homepage="https://www.powerfm.lv",.113FM Power
 http://113fm.cdnstream1.com:80/1730_128?fromyp=true
-#EXTINF:0,Radio Contact country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" tags="misc",Radio Contact
 https://listen.radioking.com/radio/490082/stream/546899
-#EXTINF:0,Radio Gamma country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="128" tags="misc",Radio Gamma
 http://g5.turbohost.eu:8003/gama128
-#EXTINF:0,nrj64 - 48 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="various",nrj64 - 48 kbit/s
 http://stream.radioreklama.bg/nrj64
-#EXTINF:0,Energy 90s - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="90s",Energy 90s - 128 kbit/s
 http://stream.radioreklama.bg/energy-90s
-#EXTINF:0,veronika64 - 48 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="various",veronika64 - 48 kbit/s
 http://stream.radioreklama.bg/veronika64
-#EXTINF:0,RADIO ENERGY - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="pop",RADIO ENERGY - 128 kbit/s
 http://stream.radioreklama.bg/nrj128
-#EXTINF:0,RADIO CITY - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="pop",RADIO CITY - 128 kbit/s
 http://stream.radioreklama.bg/city128
-#EXTINF:0,city64 - 48 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="various",city64 - 48 kbit/s
 http://stream.radioreklama.bg/city64
-#EXTINF:0,RADIO 1 ROCK - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="rock",RADIO 1 ROCK - 128 kbit/s
 http://stream.radioreklama.bg/radio1rock64
-#EXTINF:0,Energy Bulgaria country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://149.13.0.80/favicon.ico" country="Bulgaria" tags="dance",Energy Bulgaria
 http://149.13.0.80/nrj128
-#EXTINF:0,RADIO NOVA - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="house",RADIO NOVA - 128 kbit/s
 http://stream.radioreklama.bg/nova128
-#EXTINF:0,Nova NEWS - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="various",Nova NEWS - 128 kbit/s
 http://stream.radioreklama.bg/novanews.aac
-#EXTINF:0,Radio Fresh country="Bulgaria" countrycode="BG" language="bulgarian" codec="OGG"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="http://radiofresh.bg/i/logo.png" country="Bulgaria" codec="OGG" tags="commercial,dance,fresh,hits,pop,top,top30" homepage="http://radiofresh.bg/",Radio Fresh
 http://31.13.223.148:8000/fresh.ogg
-#EXTINF:0,Power FM country="Bulgaria" countrycode="BG" codec="AAC+"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC+" bitrate="64" stream_type="generic" tags="pop chr dance" homepage="https://www.powerfm.lv",Power FM
 http://radio.powerfm.lv:1090/stream
-#EXTINF:0,OnlineDJRadio64 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="64" stream_type="icecast" tags="Dance EDM Tech Progressive Big Room Deep Electro Future House Hits Mix Mixes Remixes Various" homepage="https://onlinedjradio.com",OnlineDJRadio64
 http://play.onlinedjradio.com:8000/stream64_autodj
-#EXTINF:0,RADIO 1 - 128 kbit/s country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" tvg-logo="http://stream.radioreklama.bg/favicon.ico" country="Bulgaria" tags="pop",RADIO 1 - 128 kbit/s
 http://stream.radioreklama.bg/radio1128
-#EXTINF:0,Classic FM country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-logo="https://classicfm.bg/static/bg/microsites/classicfm/img/logo_header.png" country="Bulgaria" codec="MP3" homepage="http://www.classicfm.bg/",Classic FM
 https://cdn.bweb.bg/radio/classic-fm.mp3
-#EXTINF:0,BNR Радио Стара Загора country="Bulgaria" countrycode="BG"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" tags="folk",BNR Радио Стара Загора
 https://e106-ts.cdn.bg/regstations/fls/StZagora.stream/playlist.m3u8

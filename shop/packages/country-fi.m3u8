@@ -1,204 +1,204 @@
 #EXTM3U
 # PACK: 芬兰电台包
-#EXTINF:0,Yle Radio1HIFI 256 Kb/s country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="AAC+" tags="classical",Yle Radio1HIFI 256 Kb/s
 http://icecast.live.yle.fi/radio/YleRadio1Hifi/icecast.audio
-#EXTINF:0,Kaaos Radio 24h Chill country="Finland" countrycode="FI" language="finish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finish" tvg-logo="https://kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" tags="chillout" homepage="https://kaaosradio.fi/",Kaaos Radio 24h Chill
 http://stream.kaaosradio.fi:8000/chill
-#EXTINF:0,Yle Radio Suomi， Helsinki country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/yle-radio-suomi-helsinki_vt.png" country="Finland" codec="AAC+" stream_type="generic" tags="helsinki,yle radio suomi" homepage="https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi",Yle Radio Suomi, Helsinki
 http://icecast.live.yle.fi/radio/YleRS/icecast.audio
-#EXTINF:0,Radio Rock country="Finland" countrycode="FI" language="english,finnish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="english,finnish" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt" country="Finland" codec="AAC" bitrate="262" hls="1" stream_type="hls" tags="helsinki,metal,rock" homepage="https://www.supla.fi/radiorock",Radio Rock
 https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
-#EXTINF:0,HitMix country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/HitMix_2560x2560.jpg?itok=0vJyAWi8" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/hitmix",HitMix
 https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,YLE Radio Suomi - Tampere country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/f_auto,fl_progressive/q_auto/w_2890,h_2890,c_crop,x_632,y_612/w_700/v1641897373/39-90051461dd5d3129248.jpg" country="Finland" codec="AAC+" stream_type="generic" homepage="https://yle.fi/aihe/s/yle-radio-suomi/yle-tampere",YLE Radio Suomi - Tampere
 https://icecast.live.yle.fi/radio/YleTampere/icecast.audio
-#EXTINF:0,IDA Radio country="Finland" countrycode="FI" language="finnish" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://idaidaida.net/og-image.png" country="Finland" codec="AAC" bitrate="320" tags="alternative,community,electronic,underground" homepage="https://www.idaidaida.net/",IDA Radio
 https://broadcast.idaidaida.net:8000/stream
-#EXTINF:0,Radio SuomiPop country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Suomipop_2560x2560.jpg?itok=PbwAfqXn" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/radiosuomipop",Radio SuomiPop
 https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,Radio Sun country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://radiosun.fi/wp-content/uploads/2023/10/Radio-SUN-LOGO-Asiallisesti-paikallinen-1-1170x599.png" country="Finland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://radiosun.fi/",Radio Sun
 https://st.downtime.fi/sun.mp3
-#EXTINF:0,POPfm country="Finland" countrycode="FI" language="Finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="Finnish" tvg-logo="https://www.popfm.fi/uploads/mediabank/dbd8b0c4-5184-459e-912b-661ab845b3ba.png" country="Finland" codec="AAC+" bitrate="96" stream_type="generic" tags="pop" homepage="https://www.popfm.fi/pop/home",POPfm
 https://stream.madmenmedia.se/popfm
-#EXTINF:0,RADIO SANDELS country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://www.radiosandels.fi/attachments/Image/InShot_20211202_175929630_1.gif?template=generic" country="Finland" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiosandels.fi/",RADIO SANDELS
 https://radiosandels.radiotaajuus.fi:9050/radio
-#EXTINF:0,Järviradio country="Finland" countrycode="FI" language="finish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finish" tvg-logo="https://www.jarviradio.fi/favicon.ico" country="Finland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.jarviradio.fi/",Järviradio
 https://jarviradio.radiotaajuus.fi:9000/jr
-#EXTINF:0,Aito Iskelmä country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/AitoIskelma_2560x2560.jpg?itok=hieHKR3-" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/aitoiskelma",Aito Iskelmä
 https://aud-stream-aitoiskelma.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,Radio Nova country="Finland" countrycode="FI" language="finnish" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://assets.planetradio.co.uk/img/ConfigLockScreenImageUrl/254.jpg" country="Finland" codec="AAC" bitrate="64" tags="pop" homepage="https://radioplay.fi/radio-nova",Radio Nova
 https://stream-redirect.bauermedia.fi/radionova/radionova_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
-#EXTINF:0,Sea FM country="Finland" countrycode="FI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english" country="Finland" codec="MP3" bitrate="192" tags="dance,pop,r n b,top 40" homepage="https://www.seafm.fi/",Sea FM
 https://s3.myradiostream.com/4976/listen.mp3
-#EXTINF:0,Roll FM country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="192" stream_type="generic" tags="rock,country" homepage="https://www.rollfm.fi/",Roll FM
 https://rollfm.online/
-#EXTINF:0,Radio KAAKKO country="Finland" countrycode="FI" language="finnish" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="AAC" bitrate="96" stream_type="aac_direct" tags="kymenlaakso" homepage="https://radiokaakko.fi/",Radio KAAKKO
 http://wr2.downtime.fi/kaakko.aac
-#EXTINF:0,Radio Mega country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1695977442/brand_manager/stations/axgv7nukphikxkagqldx.png" country="Finland" codec="MP3" bitrate="128" tags="local,pop,rock" homepage="https://radioplay.fi/radio-mega",Radio Mega
 https://streaming.radioplay.fi/fi_radiomega_128.mp3
-#EXTINF:0,YLE Radio Suomi Hämeenlinna country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/ar_1:1,b_auto:predominant_gradient:4,c_pad,d_yle-areena.jpg,f_auto,fl_lossy,q_auto:eco,w_720/v1607003766/13-1-1416159.jpg" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-hameenlinna",YLE Radio Suomi Hämeenlinna
 https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio
-#EXTINF:0,Radio Moreeni country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGt9a82dooyJLF6ezBmg3exN_JynT88IilVYDRKESzfg&s=10" country="Finland" codec="MP3" homepage="https://radiomoreeni.fi/",Radio Moreeni
 https://moreenistream.tuni.fi/moreeni.mp3
-#EXTINF:0,Radio Patmos country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.patmos.fi/wp-content/themes/patmos/dist/favicon/apple-icon-120x120.png" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://www.patmos.fi/radio-patmos/",Radio Patmos
 http://s3.yesstreaming.net:7011/radio
-#EXTINF:0,Finest Fm country="Finland" countrycode="FI" language="estonian" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="estonian" tvg-logo="http://finestfm.fi/upload/5e10861c127007.32944399.ico" country="Finland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="hits" homepage="http://finestfm.fi/",Finest Fm
 http://212.47.220.188:8000/listen.mp3
-#EXTINF:0,Yle Radio Suomi， Joensuu country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://areena.yle.fi/favicon.ico" country="Finland" codec="AAC+" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-joensuu",Yle Radio Suomi, Joensuu
 https://icecast.live.yle.fi/radio/YleJoensuu/icecast.audio
-#EXTINF:0,Yle Radio Suomi Kajaani country="Finland" countrycode="FI" language="finnish,suomi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish,suomi" country="Finland" codec="UNKNOWN" hls="1" tags="music,talk" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-kajaani",Yle Radio Suomi Kajaani
 https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/256/variant.m3u8
-#EXTINF:0,Radio Helsinki 98，5 Mhz country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" stream_type="generic" homepage="https://www.radiohelsinki.fi/",Radio Helsinki 98,5 Mhz
 https://stream.radiohelsinki.fi/stream
-#EXTINF:0,Yle Klassinen (HLS) country="Finland" countrycode="FI" language="finnish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/c_scale,h_180,w_180/yle-areena-app.png" country="Finland" codec="AAC" bitrate="256" hls="1" tags="classical" homepage="https://areena.yle.fi/podcastit/opas",Yle Klassinen (HLS)
 https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8
-#EXTINF:0,Vömba FM country="Finland" countrycode="FI" language="estonian" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="estonian" country="Finland" codec="AAC" bitrate="320" tags="80s,90s,community,estonian" homepage="https://vombafm.fi/",Vömba FM
 https://c4.radioboss.fm:18123/live
-#EXTINF:0,Sea FM Radio country="Finland" countrycode="FI" language="english,finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english,finnish" country="Finland" codec="MP3" bitrate="192" stream_type="generic" homepage="https://seafm.fi/",Sea FM Radio
 http://s3.myradiostream.com:4976/;
-#EXTINF:0,Tampereen Kiakkoradio: Tappara country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://kiakkoradio.fi/wp-content/uploads/2023/09/masnepp.png" country="Finland" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://kiakkoradio.fi/",Tampereen Kiakkoradio: Tappara
 https://st.downtime.fi/kiakko-tappara.aac
-#EXTINF:0,Yle Vega Västnyland country="Finland" countrycode="FI" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="swedish" tvg-logo="https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-vastnyland",Yle Vega Västnyland
 https://icecast.live.yle.fi/radio/YleVegaVastnyland/icecast.audio
-#EXTINF:0,Doubleclap Radio country="Finland" countrycode="FI" language="english,finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english,finnish" tvg-logo="https://doubleclap.dance/wp-content/uploads/2020/05/logo.png" country="Finland" codec="MP3" bitrate="192" stream_type="generic" tags="dance,electronic,house,lounge,psytrance,trance" homepage="https://doubleclap.dance/",Doubleclap Radio
 https://s3.radio.co/scfd7273b2/listen
-#EXTINF:0,FinnRadio country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="192" tags="alternative" homepage="https://finnradio.net/",FinnRadio
 https://servidor39-5.brlogic.com:7076/live
-#EXTINF:0,Yle Vega Åboland country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://arenan.yle.fi/favicon.ico" country="Finland" codec="AAC+" homepage="https://arenan.yle.fi/poddar/1-72901213",Yle Vega Åboland
 http://icecast.live.yle.fi/radio/YleVegaAboland/icecast.audio
-#EXTINF:0,Yle Radio Suomi， Oulu Radio country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="AAC+" stream_type="generic" tags="talk",Yle Radio Suomi, Oulu Radio
 http://icecast.live.yle.fi/radio/YleOulu/icecast.audio
-#EXTINF:0,Radio Vaasa country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiovaasa.fi/wp-content/uploads/2020/12/cropped-radiovaasa-favicon-300x300.png" country="Finland" codec="MP3" bitrate="192" tags="bilingual,community,local,regional" homepage="https://www.radiovaasa.fi/",Radio Vaasa
 https://stream.protonbroadcast.com:8443/radiovaasa.mp3
-#EXTINF:0,Karjalainen Syke country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.karjalainensyke.fi/wp-content/uploads/sites/5/2024/08/og-image-karjalainensyke.jpg" country="Finland" codec="MP3" bitrate="320" tags="local,news,pop,regional" homepage="https://www.karjalainensyke.fi/",Karjalainen Syke
 https://radio.diks.fi/karjalainensyke
-#EXTINF:0,Radio Boofi country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://boofi.fi/boofi/radio-boofi.png" country="Finland" codec="MP3" bitrate="256" homepage="https://iranian.fi/",Radio Boofi
 https://radio.iranian.fi/listen/vip/radio.mp3
-#EXTINF:0,Radio Kaleva country="Finland" countrycode="FI" language="finnish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiokaleva.fi/wp-content/uploads/sites/337/2022/01/Kaleva_favicon_1_512x512px-300x300.png" country="Finland" codec="AAC" bitrate="137" hls="1" stream_type="hls" homepage="https://www.radiokaleva.fi/",Radio Kaleva
 https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
-#EXTINF:0,Radio Soho country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" tags="community,local,music" homepage="https://radiosoho.fi/",Radio Soho
 https://sohostream.djonline.fi:8008/radio
-#EXTINF:0,Kaaos Radio Chiptune country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" tags="chiptune" homepage="https://kaaosradio.fi/",Kaaos Radio Chiptune
 http://stream.kaaosradio.fi:8000/chip
-#EXTINF:0,Järviradio Puhe country="Finland" countrycode="FI" language="finnish,suomi" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish,suomi" tvg-logo="https://www.jarviradio.fi/wp-content/uploads/2025/08/JRPUHE_LOGO_taajuus.png" country="Finland" codec="MP3" bitrate="128" tags="puhe,puheradio,talk" homepage="https://www.jarviradio.fi/jrpuhe",Järviradio Puhe
 https://jarviradio.radiotaajuus.fi:9000/jrpuhe
-#EXTINF:0,LBC country="Finland" countrycode="FI" language="british english" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="british english" tvg-logo="http://ice-sov.musicradio.com/favicon.ico" country="Finland" codec="AAC" bitrate="48" stream_type="generic" tags="talk" homepage="http://ice-sov.musicradio.com/LBCLondon",LBC
 http://ice-sov.musicradio.com/LBCLondon
-#EXTINF:0,Classic Hits country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/ClassicHits_2560x2560.jpg?itok=GlCBWF9m" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/classichits",Classic Hits
 https://aud-stream-classichits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,Radio Auran Aallot country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1757058708/brand_manager/stations/qbecm3zuewkfkdpho0na.jpg" country="Finland" codec="MP3" bitrate="128" tags="adult contemporary,local,pop,rock,top 40" homepage="https://radioplay.fi/auran-aallot",Radio Auran Aallot
 https://streaming.radioplay.fi/fi_auranaallot_128.mp3
-#EXTINF:0,Tekoälyradio country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1701166742/brand_manager/stations/h71vihwdoll5yuxpwgfe.jpg" country="Finland" codec="MP3" bitrate="128" tags="ai,hits,pop" homepage="https://radioplay.fi/tekoalyradio",Tekoälyradio
 https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
-#EXTINF:0,Radio Classic country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/463.png?ver=1583241345" country="Finland" codec="MP3" bitrate="128" tags="classical,instrumental" homepage="https://radioplay.fi/radio-classic",Radio Classic
 https://streaming.radioplay.fi/fi_classic_128.mp3
-#EXTINF:0,Easy Hits country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/EasyHits_2560x2560.jpg?itok=k1gFgGRt" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/easyhits",Easy Hits
 https://aud-stream-easyhits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,SuomiRap country="Finland" countrycode="FI" language="finnish" codec="AAC"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1710402023/brand_manager/stations/mdenzfihtj0m7lqv8lhb.png" country="Finland" codec="AAC" bitrate="63" tags="finnish rap,hip-hop" homepage="https://radioplay.fi/suomirap",SuomiRap
 https://streaming.radioplay.fi/fi_suomirap_128.mp3
-#EXTINF:0,Kaaos Radio Techno Electro country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" homepage="https://kaaosradio.fi/",Kaaos Radio Techno Electro
 http://stream.kaaosradio.fi:8000/stream2
-#EXTINF:0,FugeFM country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://fuengirola.fi/wp-content/uploads/2024/09/FugeFM-logo.jpg" country="Finland" codec="MP3" stream_type="generic" homepage="https://fuengirola.fi/fugefm/",FugeFM
 https://streaming.broadcast.radio/fugefm
-#EXTINF:0,Radio Santa Claus country="Finland" countrycode="FI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,helsinki,rsl" homepage="http://www.radiosantaclaus.com/",Radio Santa Claus
 https://streaming.radiostreamlive.com/radiosantaclaus_devices
-#EXTINF:0,Radio Dei country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei
 http://isojako.radiodei.fi:8000/yleisohjelma
-#EXTINF:0,Savon Aallot country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.savonaallot.fi/wp-content/uploads/sites/3/2020/10/cropped-savon-aallot-ikoni-180x180.png" country="Finland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.savonaallot.fi/",Savon Aallot
 https://cast.savonaallot.fi/savonaallot
-#EXTINF:0,Radio Dei Rovaniemi country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Rovaniemi
 http://isojako.radiodei.fi:8000/rovaniemi
-#EXTINF:0,Kaaosradio - 24h country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="http://www.kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" tags="electronic,punk,techno" homepage="http://www.kaaosradio.fi/",Kaaosradio - 24h
 http://stream.kaaosradio.fi:8000/stream
-#EXTINF:0,Rondo Classic Klasu Pro country="Finland" countrycode="FI" codec="FLAC"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/UyZJwdEzqv.jpg" country="Finland" codec="FLAC" stream_type="generic" tags="classical" homepage="https://rondo.fi/",Rondo Classic Klasu Pro
 https://iradio.fi/klasupro.flac
-#EXTINF:0,Pride Radio country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1749542901/brand_manager/stations/ssli16wlj77nvc1qxaz3.png" country="Finland" codec="MP3" bitrate="128" tags="dance,hits,lgbt,pop" homepage="https://radioplay.fi/pride-radio",Pride Radio
 https://streaming.radioplay.fi/fi_pride_128.mp3
-#EXTINF:0,Yle Radio Suomi， Mikkeli country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/audio/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-mikkeli",Yle Radio Suomi, Mikkeli
 https://icecast.live.yle.fi/radio/YleMikkeli/icecast.audio
-#EXTINF:0,YleRadioSuomiLahti country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-lahti&size=128" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-lahti",YleRadioSuomiLahti
 https://icecast.live.yle.fi/radio/YleLahti/icecast.audio
-#EXTINF:0,Radio Musa country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://scontent.fqlf1-2.fna.fbcdn.net/v/t39.30808-1/308105715_527626122702103_6824181411014449596_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=bKYlPRptaX0Q7kNvwGugkgE&_nc_oc=AdpvOX6ebbVJt9iaIrPU8V152LyogTqTWRjXHqRw2zBq0o40ONhnk5z1fNzYrftio-c&_nc_zt=24&_nc_ht=scontent.fqlf1-2.fna&_nc_gid=6U2Yw9P6qFeeCAxvVR-Gjw&_nc_ss=7a389&oh=00_Af0tqi7_3KzV0zF5YQcQGKkOHvEMcqe63uE_81aRXz4fyA&oe=69DC3D38" country="Finland" codec="MP3" stream_type="generic" tags="nostalgia,nostalgic,nostalgico,nostalgie" homepage="https://www.facebook.com/radiomusa/",Radio Musa
 http://n09.radiojar.com/n6yg5q0z8vzuv.m4a
-#EXTINF:0,Yle Radio Suomi， Kuopio country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://yle.fi/",Yle Radio Suomi, Kuopio
 https://icecast.live.yle.fi/radio/YleKuopio/icecast.audio
-#EXTINF:0,Yle Vega Österbotten country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://arenan.yle.fi/radio/program/yle-vega?_c=radio-vega-osterbotten",Yle Vega Österbotten
 https://icecast.live.yle.fi/radio/YleVegaOsterbotten/icecast.audio
-#EXTINF:0,Yle Radio Suomi， Turku country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/yle-radio-suomi-turku_vt.png" country="Finland" codec="AAC+" stream_type="generic" tags="news,local radio" homepage="http://yle.fi/uutiset/turku/",Yle Radio Suomi, Turku
 http://icecast.live.yle.fi/radio/YleTurku/icecast.audio
-#EXTINF:0,Yle Radio Suomi - Pori country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/audio/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-pori",Yle Radio Suomi - Pori
 https://icecast.live.yle.fi/radio/YlePori/icecast.audio
-#EXTINF:0,Yle Radio Suomi， Rovaniemi country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="AAC+" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-rovaniemi",Yle Radio Suomi, Rovaniemi
 https://icecast.live.yle.fi/radio/YleRovaniemi/icecast.audio
-#EXTINF:0,Kohina - Old School Game and Demo Music country="Finland" countrycode="FI" codec="OGG"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://www.kohina.com/images/kohina.gif" country="Finland" codec="OGG" stream_type="icecast" homepage="https://www.kohina.com/",Kohina - Old School Game and Demo Music
 http://kohina.duckdns.org:8000/stream.ogg
-#EXTINF:0,Radio Dei Kristiinankaupunki country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiodei.fi/wp-content/uploads/2016/05/default.png" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" tags="religion" homepage="http://www.radiodei.fi/",Radio Dei Kristiinankaupunki
 http://isojako.radiodei.fi:8000/kristiinankaupunki
-#EXTINF:0,Kerhoradio country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://kerhoradio.fi/wp-content/uploads/2025/08/Kerhoradio_logo_fix_pienikopio-3.png" country="Finland" codec="MP3" bitrate="192" stream_type="generic" tags="ice-hockey,sport" homepage="https://kerhoradio.fi/",Kerhoradio
 https://c40.radioboss.fm:8056/stream
-#EXTINF:0,Radio Dei Helsinki country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="http://www.radiodei.fi/favicon.ico" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Helsinki
 http://isojako.radiodei.fi:8000/helsinki
-#EXTINF:0,Radio Dei Oulu country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="http://www.radiodei.fi/favicon.ico" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Oulu
 http://isojako.radiodei.fi:8000/oulu
-#EXTINF:0,Radio Keskisuomalainen country="Finland" countrycode="FI" language="finland,finnish,keski-suomi" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finland,finnish,keski-suomi" tvg-logo="https://www.radiokeskisuomalainen.fi/wp-content/uploads/2020/04/cropped-radio-keskisuomalainen-favicon-1-192x192.png" country="Finland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.radiokeskisuomalainen.fi/",Radio Keskisuomalainen
 https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
-#EXTINF:0,Radio Voima country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiovoima.fi/wp-content/uploads/sites/2/2020/10/cropped-radio-voima-icon-180x180.png" country="Finland" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="https://www.radiovoima.fi/",Radio Voima
 https://cast2.radiovoima.fi/voima.mp3
-#EXTINF:0,Radio Dei Turku ja Eurajoki country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Turku ja Eurajoki
 http://isojako.radiodei.fi:8000/turkueurajoki
-#EXTINF:0,Radio Tuottaja1 country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="320" stream_type="generic" tags="music,pop" homepage="https://kaupunkikanava.fi/",Radio Tuottaja1
 https://kaupunkiradio.radiotaajuus.fi:9013/radio
-#EXTINF:0,RattoRadio country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://www.rattoradio.fi/static/img/favicon.9c4505f3d862.png" country="Finland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.rattoradio.fi/",RattoRadio
 https://stream.rattoradio.fi/ratto.mp3
-#EXTINF:0,Radio Hear country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://www.hear.fi/hear-icon-114px.png" country="Finland" codec="MP3" bitrate="256" stream_type="mp3_direct" homepage="http://www.hear.fi/",Radio Hear
 http://hear.fi:8000/hear.mp3
-#EXTINF:0,REPLAY NEWS - Suomi country="Finland" countrycode="FI" language="finland" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finland" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-FI.png" country="Finland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Suomi
 https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
-#EXTINF:0,Radio Tempo country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://www.radiotempo.fi/wp-content/themes/radiotempo/images/logo.png" country="Finland" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.radiotempo.fi/",Radio Tempo
 https://cast.radiotempo.fi/radiotempo
-#EXTINF:0,Kantriradio country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Kantriradio_2560x2560.jpg?itok=HyCzbiaa" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/kantriradio",Kantriradio
 https://aud-stream-kantriradio.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,Yle radio Suomi Etelä-pohjanmaa country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://areena.yle.fi/favicon.ico" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-seinajoki",Yle radio Suomi Etelä-pohjanmaa
 https://icecast.live.yle.fi/radio/YleSeinajoki/icecast.audio
-#EXTINF:0,Yle Radio Suomi， Kotka country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fill,f_auto,h_160,q_auto:eco/v0/yle-radio-suomi-kotka_vt.png" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-kotka",Yle Radio Suomi, Kotka
 https://icecast.live.yle.fi/radio/YleKotka/icecast.audio
-#EXTINF:0,Loop country="Finland" countrycode="FI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Loop_2560x2560.jpg?itok=4Nosr7tW" country="Finland" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.supla.fi/loop",Loop
 https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
-#EXTINF:0,Yle radio Vega Östnyland country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/radio/suorat/radio-vega-ostnyland",Yle radio Vega Östnyland
 https://icecast.live.yle.fi/radio/YleVegaOstnyland/icecast.audio
-#EXTINF:0,Radio Nostalgia country="Finland" countrycode="FI" codec="AAC"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="AAC" bitrate="67" tags="nostalgia" homepage="https://www.radioplayer.fi/kanavat/radio-nostalgia",Radio Nostalgia
 https://streaming.radioplay.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_ukrp&aw_0_req.userConsentV2=~TCSTRING~&rp_source=1&aw_0_1st.skey=1770708690
-#EXTINF:0,Yle radio Suomi Pohjanmaa country="Finland" countrycode="FI" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6",Yle radio Suomi Pohjanmaa
 https://icecast.live.yle.fi/radio/YlePohjanmaa/icecast.audio
-#EXTINF:0,YLE radio Suomi， Jyväskylä country="Finland" countrycode="FI" language="finnish" codec="AAC+"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="AAC+" stream_type="generic" homepage="https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-jyvaskyla",YLE radio Suomi, Jyväskylä
 https://icecast.live.yle.fi/radio/YleJKL/icecast.audio
-#EXTINF:0,Radio Pori country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1590476006/brand_manager/stations/gnxolu1alqpmvisgznda.png" country="Finland" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radioplay.fi/radio-pori/",Radio Pori
 https://stream-redirect.bauermedia.fi/radiopori/radiopori_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
-#EXTINF:0,Radio Dei Kajaani country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiodei.fi/wp-content/uploads/2016/05/default.png" country="Finland" codec="MP3" bitrate="256" stream_type="generic" tags="christian" homepage="https://www.radiodei.fi/",Radio Dei Kajaani
 https://stream.dei.fi:8443/kajaani
-#EXTINF:0,Sun Radio - Club country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="MP3" bitrate="192" stream_type="generic" tags="house funky club electronic" homepage="http://radiosun.fi/",Sun Radio - Club
 http://radio2.vip-radios.fm:8071/private-192kmp3-ClubSoulside_autodj
-#EXTINF:0,Radio Dei Lahti country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiodei.fi/wp-content/uploads/2016/05/default.png" country="Finland" codec="MP3" bitrate="256" stream_type="generic" homepage="https://www.radiodei.fi/",Radio Dei Lahti
 https://stream.dei.fi:8443/lahti
-#EXTINF:0,Sun Radio - Club (Club - Soulside radio) country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="house funky club electronic" homepage="http://radiosun.fi/",Sun Radio - Club (Club - Soulside radio)
 http://radio2.vip-radios.fm:8071/relay-shoutcast-club_autodj
-#EXTINF:0,Sun Radio - Cafe (Café - Soulside radio) country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="lounge smooth downtempo soul ambient" homepage="http://radiosun.fi/",Sun Radio - Cafe (Café - Soulside radio)
 http://radio2.vip-radios.fm:8068/stream-128kmp3-CafeSoulside_autodj
-#EXTINF:0,POPFM Ğ‘Ğ¸Ñ€Ğ¾Ğ±Ğ¸Ğ´Ğ¶Ğ°Ğ½ country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://popfm.fi/",POPFM Ğ‘Ğ¸Ñ€Ğ¾Ğ±Ğ¸Ğ´Ğ¶Ğ°Ğ½
 http://stream.popfm-bir.ru:1040/stream
-#EXTINF:0,Radio Dei Kokkola country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="https://www.radiodei.fi/wp-content/uploads/2016/05/default.png" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Kokkola
 http://isojako.radiodei.fi:8000/kruunupyy
-#EXTINF:0,Radio Dei Pohjanmaa country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Pohjanmaa
 http://isojako.radiodei.fi:8000/lapua
-#EXTINF:0,Radio Dei Kemi country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" bitrate="256" stream_type="icecast" homepage="http://www.radiodei.fi/",Radio Dei Kemi
 http://isojako.radiodei.fi:8000/tornio
-#EXTINF:0,Radio SunriseFM country="Finland" countrycode="FI" codec="MP3"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="multicultureel" homepage="http://www.sunriseradio.fm/",Radio SunriseFM
 http://stream.sfmstreaming.nl:8893/stream
-#EXTINF:0,HYPR demoscene radio country="Finland" countrycode="FI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english" tvg-logo="https://hypr.website/favicon.ico" country="Finland" codec="MP3" tags="demos,demoscene" homepage="https://hypr.website/",HYPR demoscene radio
 https://hypr.website/hypr.mp3
-#EXTINF:0,POPFM Ğ ÑƒÑ�Ñ�ĞºĞ¾Ğµ country="Finland" countrycode="FI" codec="AAC"
+#EXTINF:-1 tvg-country="FI" country="Finland" codec="AAC" bitrate="128" stream_type="generic" tags="g nnngog34g" homepage="https://popfm.fi/",POPFM Ğ ÑƒÑ�Ñ�ĞºĞ¾Ğµ
 http://stream.popfm-bir.ru:1080/stream
-#EXTINF:0,Radioverkko country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" country="Finland" codec="MP3" stream_type="icecast" tags="community" homepage="http://radioverkko.fi/",Radioverkko
 http://kuuntele.radioverkko.fi:8000/live
-#EXTINF:0,Kaaosradio country="Finland" countrycode="FI"
+#EXTINF:-1 tvg-country="FI" country="Finland" tags="video-game-chiptune-soundtracks",Kaaosradio
 https://kaaosradio.fi:8001/chip

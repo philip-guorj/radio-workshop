@@ -1,266 +1,266 @@
 #EXTM3U
 # PACK: 节日欢庆电台包
-#EXTINF:0,Conyers Old Time Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="64" stream_type="generic" tags="christmas,d-day,halloween,oldies,radio drama" homepage="http://www.conyersradio.net/",Conyers Old Time Radio
 https://s8.yesstreaming.net:17011/stream
-#EXTINF:0,RADIO ZION 540 (Tijuana) - 540 AM - XESURF-AM - Zion Multimedia - Tijuana， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s24699/images/logod.png" country="Mexico" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="540 am,christian,christian talk,christian-gospel,christmas,contemporary christian,cristian,cristianas,cristiano,spanish,mensajes cristianos,cristiana,religiosa,radio cristiana,religion,religous,san diego,spanish christian,tijuana,zion multimedia" homepage="https://radiozion540.com/",RADIO ZION 540 (Tijuana) - 540 AM - XESURF-AM - Zion Multimedia - Tijuana, Baja California
 http://zionmultimedia.live/radio/8010/radio.mp3
-#EXTINF:0,Rádio 7 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" tags="christian,christmas" homepage="http://www.radio7.cz/",Rádio 7
 http://icecast8.play.cz/radio7-128.mp3
-#EXTINF:0,2020 The Beacon -- Shining A Light On You country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.2020thebeacon.com/favicon.ico" country="United States" codec="MP3" bitrate="192" tags="adult contemporary,blind,christmas,country,pop,rock,talk,variety" homepage="https://www.2020thebeacon.com/",2020 The Beacon -- Shining A Light On You
 http://azura12.instainternet.com/listen/2020_the_beacon/radio.mp3
-#EXTINF:0,1110 Cristo Rey Radio (Ciudad Juárez) - 1110 AM - XEWR-AM - MegaRadio - Ciudad Juárez， Chihuahua country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/SsWg47Cf/cristoreyradio.jpg" country="Mexico" codec="MP3" bitrate="64" tags="1110 am,catolica,catolico,ciudad juarez,cristo,cristo rey radio,el paso,spanish,espiritual,talk,iglesia catolica,las cruces,megaradio,religion,religioso,religioso catolico,rosario,santa misa santo rosario catolica,texas" homepage="https://cristoreyradio.com.mx/",1110 Cristo Rey Radio (Ciudad Juárez) - 1110 AM - XEWR-AM - MegaRadio - Ciudad Juárez, Chihuahua
 https://live.turadio.stream:7021/stream
-#EXTINF:0,P7 Klem (AAC HQ) country="Norway" countrycode="NO" language="norwegian" codec="AAC"
+#EXTINF:-1 tvg-country="NO" tvg-language="norwegian" tvg-logo="https://ddjh0q34m0xak.cloudfront.net/mmo/ncl/637fa6b4-f0ea-415f-8d99-3ca4c2bab5fe.png?w=600&ar=1x1" country="Norway" codec="AAC" bitrate="191" stream_type="generic" tags="p4,80s,90s,pop,christmas" homepage="https://www.p7klem.no/",P7 Klem (AAC HQ)
 https://p7.p4groupaudio.com/P07_AH
-#EXTINF:0,KCRW 88.9 FM - Live country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.kcrw.com/++theme++kcrw.theme/icons/apple-touch-icon.png" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="culture,music,news,public radio,santa monica,santa monica college" homepage="https://www.kcrw.com/",KCRW 88.9 FM - Live
 https://streams.kcrw.com/kcrw_mp3?aw_0_1st.playerid=radio-browser.info
-#EXTINF:0,Classic Country Legends Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://classiccountrylegendsradio.neocities.org/android-chrome-192x192.png" country="United States" codec="MP3" bitrate="128" tags="christmas,classic country,classics,country,golden,legends,music for study,music radio,oldies,retro,roots" homepage="https://classiccountrylegendsradio.neocities.org/",Classic Country Legends Radio
 https://stream-178.surfernetwork.com/wf3w5y2rjdhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3ZjN3NXkycmpkaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJFM1FWVGQ4eVNmdXBlbWRuSllHa2pnIiwiaWF0IjoxNzg1MTczMjEzLCJleHAiOjE3ODUxNzMyNzN9.dPM3C02OEnU6dj4DHGiC4_0QK07CO86tjQlDOYWARj8
-#EXTINF:0,1000 Christmashits country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="christmas" homepage="http://1000christmashits.de/",1000 Christmashits
 http://1000christmashits.stream.laut.fm/1000christmashits
-#EXTINF:0,Radio Xmas country="Austria" countrycode="AT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AT" tvg-language="english" tvg-logo="http://www.radio-xmas.at/assets/img/santa.png" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="christmas" homepage="http://www.radio-xmas.at/",Radio Xmas
 http://www.radio-xmas.at:443/xmas?1512905036085
-#EXTINF:0,__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://christmas-channel.com/wp-content/themes/christmaschannel2020/img/favicon.png" country="Germany" codec="MP3" bitrate="192" tags="ballads,christmas,holiday,klassik weihnachten christmas,seasonal,weihnachten" homepage="https://christmas-channel.com/",__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm)
 https://christmas-high.rautemusik.fm/?ref=radiobrowser
-#EXTINF:0,Hotmix Christmas country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://cdn.hotmixradio.com/hotmix-christmas-en-mp3.jpg" country="France" codec="MP3" bitrate="128" tags="christmas,noel-music" homepage="https://hotmixradio.com/",Hotmix Christmas
 https://streaming.hotmixradio.com/hotmix-christmas-en-mp3?provider=radiobrowser
-#EXTINF:0,Metro Love Xmas Radio country="Bulgaria" countrycode="BG" language="bulgarian" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://metrocast.top/wp-content/uploads/2022/10/metro-love-xmas.png" country="Bulgaria" codec="MP3" bitrate="128" stream_type="generic" tags="128k,christmas,hd,love,xmas," homepage="https://metrocast.top/",Metro Love Xmas Radio
 https://radio.jump.bg/proxy/feedyyy02?mp=/MLR70S
-#EXTINF:0,myHolidaysEtc.com country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://myholidaysetc.com/favicon.ico" country="United States" codec="MP3" bitrate="192" tags="comedy,country,halloween,holiday,jazz,movie,music,summer" homepage="https://myholidaysetc.com/",myHolidaysEtc.com
 https://ec4.yesstreaming.net/myHolidaysEtc1
-#EXTINF:0,104 Christmas Hits (Radiostorm) country="United States" countrycode="US" language="american english,british english,english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english,british english,english" tvg-logo="http://www.radiostorm.com/favicon.ico" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="christmas,christmas rock,christmas songs,holiday,holiday music (nov-dec),merry christmas,seasonal/holiday" homepage="http://www.radiostorm.com/",104 Christmas Hits (Radiostorm)
 http://hestia2.cdnstream.com/1077_64
-#EXTINF:0,181.FM - Christmas Smooth Jazz country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="christmas,jazz" homepage="http://www.181.fm/",181.FM - Christmas Smooth Jazz
 http://listen.181fm.com/181-xsmooth_128k.mp3
-#EXTINF:0,J-Pop Christmas country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/jc512.jpeg" country="Japan" codec="MP3" bitrate="128" tags="christmas,pop,japanese" homepage="https://asiadreamradio.com/",J-Pop Christmas
 https://cast3.torontocast.com:1170/;
-#EXTINF:0,Nadal iradio country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://retrincos.gal/iradio/nadal/nadal-iradio.png" country="Spain" codec="MP3" bitrate="128" tags="christmas,holiday music" homepage="https://retrincos.gal/iradio/nadal/live/",Nadal iradio
 https://pl.crystalweb.net:5112/stream
-#EXTINF:0,Kinder-Weihnacht country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="kids,christmas,kinderlieder,remagen" homepage="http://www.kinderlieder-radio.de/index.php?station=kinderweihnachtsradio",Kinder-Weihnacht
 http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2026-01-15_06-24-57&uuid=65bdcee9-27c3-49a5-9f5e-9131fbed59bc
-#EXTINF:0,Love 101 FM country="Jamaica" countrycode="JM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JM" tvg-language="english" tvg-logo="https://love101.org/wp-content/uploads/2022/03/Love-FM-Logo-150x150.png" country="Jamaica" codec="MP3" bitrate="192" stream_type="generic" tags="christian,christian-gospel,christmas,gospel,music,religion" homepage="https://love101.org/",Love 101 FM
 https://stream.zeno.fm/webzstrtpy5tv
-#EXTINF:0,Peaceful Christmas from Family Life country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="128" tags="christian,christmas,classical,easy listening,instrumental music,smooth jazz" homepage="https://www.familylife.org/",Peaceful Christmas from Family Life
 https://streaming.live365.com/a51517_2
-#EXTINF:0,__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://www.rm.fm/favicon.ico" country="Germany" codec="MP3" bitrate="192" tags="christmas,discofox,klassik weihnachten christmas,pop,schlagerhits,weihnachten,weihnachtsrock" homepage="https://www.rm.fm/christmas-schlager",__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm)
 https://christmas-schlager-high.rautemusik.fm/?ref=radiobrowser
-#EXTINF:0,0nlineradio AMERICAN CHRISTMAS country="Germany" countrycode="DE" language="american english,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,english,german" country="Germany" codec="MP3" bitrate="192" tags="country,ballads,christian,christmas,holiday,seasonal" homepage="https://0nlineradio.com/",0nlineradio AMERICAN CHRISTMAS
 https://stream.0nlineradio.com/us-christmas?ref=radiobrowser
-#EXTINF:0,Christmas Radio Philippines - Powered By www.amfmph.net country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" tvg-logo="https://3.bp.blogspot.com/-XIKo9uslHNI/UjxFM6XsReI/AAAAAAAAAO0/OdA6V6Oxy0c/s200/christmas-radio.jpg" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="https://www.amfmph.com/",Christmas Radio Philippines - Powered By www.amfmph.net
 https://us1.amfmph.com/ssl/christmasradio?mp=/stream&1641738050672
-#EXTINF:0,RADIO PSR Weihnachts-Superhits country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://upload.radiopsr.de/production/static/1699276561931/icons/icon_64.cawac0w0200.png" country="Germany" codec="MP3" tags="advent,christmas,hits,last christmas,pop,radio psr,rock,steffen lukas,weihnachen,wham" homepage="https://www.radiopsr.de/",RADIO PSR Weihnachts-Superhits
 https://regiocast.streamabc.net/regc-psrevent013140163-mp3-192-9512835?sABC=69683rq6%230%23q280o0r09ns9qpq3889p9qqn13p5753s%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1768439510
-#EXTINF:0,Antenne Bayern - Weihnachtshits country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png" country="Germany" codec="MP3" bitrate="128" tags="christmas music" homepage="http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",Antenne Bayern - Weihnachtshits
 http://mp3channels.webradio.antenne.de/weihnachts-hits
-#EXTINF:0,R.SA LIVE Dresden country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="MP3" tags="50s,60s,70s,80s,90s,2000s,2010s,21st century,alternative,aor / slow rock / soft rock,art rock,classic/dance/pop-rock,folk,glam rock,rock,heavy rock,metal,new age,new wave,oldies,pop,pop-rock,prog / symphonic rock,punk,seasonal/holiday,singer/songwriter,traditional rock and roll" homepage="https://www.rsa-sachsen.de/",R.SA LIVE Dresden
 http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=69687037%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1768452151
-#EXTINF:0,Hit Radio FFH - Weihnachtsradio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.ffh.de/android-icon.png" country="Germany" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.ffh.de/",Hit Radio FFH - Weihnachtsradio
 http://mp3.ffh.de/ffhchannels/hqspezial1.mp3
-#EXTINF:0,Радио Рекорд Christmas Chill country="Russia" countrycode="RU" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" country="Russia" codec="AAC" tags="chillout,christmas" homepage="https://radiorecord.ru/",Радио Рекорд Christmas Chill
 http://radiorecord.hostingradio.ru/christmaschill96.aacp
-#EXTINF:0,SomaFM Christmas Lounge 256k country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/christmas-400.jpg" country="United States" codec="MP3" bitrate="256" tags="chillout,christmas" homepage="https://somafm.com/christmas/",SomaFM Christmas Lounge 256k
 https://ice2.somafm.com/christmas-256-mp3
-#EXTINF:0,Polmax Kolędy country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://polmaxfm.github.io/images/logo-zima.png" country="Poland" codec="AAC" bitrate="128" stream_type="generic" tags="christmas" homepage="https://polmaxfm.github.io/polmax-koledy.html",Polmax Kolędy
 https://stream.zeno.fm/vorzdeodup8uv
-#EXTINF:0,181.FM - Christmas Highway country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/images/playerlanding/181.FM.jpg" country="United States" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.181.fm/",181.FM - Christmas Highway
 http://listen.181fm.com/181-xhighway_128k.mp3
-#EXTINF:0,181.FM - Christmas Oldies country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="christmas,oldies" homepage="http://www.181.fm/",181.FM - Christmas Oldies
 http://listen.181fm.com/181-xoldies_128k.mp3
-#EXTINF:0,181.FM - Christmas Gospel country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="christmas,gospel" homepage="http://www.181.fm/",181.FM - Christmas Gospel
 http://listen.181fm.com/181-xgospel_128k.mp3
-#EXTINF:0,SomaFM Department Store Christmas country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/deptstore400.jpg" country="United States" codec="AAC" bitrate="128" tags="christmas" homepage="https://somafm.com/deptstore/",SomaFM Department Store Christmas
 https://ice4.somafm.com/deptstore-128-aac
-#EXTINF:0,181.FM - Christmas R&B country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/images/playerlanding/181.FM.jpg" country="United States" codec="MP3" bitrate="128" tags="christmas,rnb,soul" homepage="http://www.181.fm/",181.FM - Christmas R&B
 http://listen.181fm.com/181-xtrue_128k.mp3
-#EXTINF:0,RADIO VISION country="Chile" countrycode="CL" language="español chile" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="español chile" tvg-logo="https://radiovisionweb.cl/wp-content/uploads/2021/07/new_end_logo_mini.png" country="Chile" codec="MP3" bitrate="192" tags="christmas" homepage="https://radiovisionweb.cl/",RADIO VISION
 https://neondex.cl/listen/radio_vision/radio.mp3
-#EXTINF:0,Rádio Itapoá Fácil country="Brazil" countrycode="BR" language="português (br)" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="português (br)" tvg-logo="http://itapoafacil.com.br/radio/favicon.png" country="Brazil" codec="MP3" tags="latin,comedy music,folk,folk brasileiro,forro,gaucha,itapoa,animada,autoral,brasileira,divertida,humoristica,independente,popular,regional mexican,novelty music,parodia,pop brasileiro,regional brazilia,santa catarina,country,vaneira,vanerao,xote" homepage="https://itapoafacil.com.br/radio/",Rádio Itapoá Fácil
 https://cast5.hoost.com.br:8175/stream
-#EXTINF:0,Antena Zagreb - Xmas country="Croatia" countrycode="HR" language="croatian" codec="AAC+"
+#EXTINF:-1 tvg-country="HR" tvg-language="croatian" tvg-logo="http://www.antenazagreb.hr/favicon.ico" country="Croatia" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas,xmas" homepage="http://www.antenazagreb.hr/",Antena Zagreb - Xmas
 http://live.antenazagreb.hr:8015/;
-#EXTINF:0,Christmas Hope (MP3 80k) country="Australia" countrycode="AU" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://hope1032.com.au/wp-content/themes/hope/images/favicon.png" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="christmas" homepage="https://hope1032.com.au/",Christmas Hope (MP3 80k)
 https://stream.hopemedia.com.au/christmashope-mp3
-#EXTINF:0,101.5 The River country="United States" countrycode="US" language="English" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://i.iheart.com/v3/re/assets.brands/5b0d4db0c6122c023734605a?ops=new(),flood(%22white%22),swap(),merge(%22over%22),gravity(%22center%22),contain(167,167),quality(80),format(%22png%22)" country="United States" codec="UNKNOWN" hls="1" tags="adult contemporary,holiday" homepage="https://1015theriver.iheart.com/",101.5 The River
 https://ample.revma.ihrhls.com/zc1853/19_1n3b2kyukilj602/playlist.m3u8?zip=&streamid=1853&pname=live_profile&companionAds=false&dist=iheart&terminalId=159&deviceName=web-mobile&aw_0_1st.playerid=iHeartRadioWebPlayer&listenerId=&clientType=web&profileId=6319548085&aw_0_1st.skey=6319548085&host=webapp.US&playedFrom=157&stationid=1853&territory=US
-#EXTINF:0,KSCO "Talk Back Radio" 1080 AM Santa Cruz， CA country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="32" tags="news,santa cruz,talk" homepage="http://www.ksco.com/",KSCO "Talk Back Radio" 1080 AM Santa Cruz, CA
 http://184.105.148.154:8000/live
-#EXTINF:0,Radio Record Christmas country="Russia" countrycode="RU" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" country="Russia" codec="AAC" tags="christmas" homepage="https://www.radiorecord.ru/",Radio Record Christmas
 https://radiorecord.hostingradio.ru/christmas96.aacp
-#EXTINF:0,K-Love Christmas country="United States" countrycode="US" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://cdn.corpemf.com/www/default-artwork/k-love-christmas/album-md.png" country="United States" codec="AAC+" bitrate="64" tags="christian,christmas" homepage="https://listen.klove.com/Christmas",K-Love Christmas
 https://maestro.emfcdn.com/stream_for/k-love-christmas/airable/aac
-#EXTINF:0,Treasure Emporium Christmas Radio - Central Coast (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://www.treasure-emporium.com.au/favicon.ico" country="Australia" codec="MP3" bitrate="128" tags="christmas" homepage="https://www.treasure-emporium.com.au/",Treasure Emporium Christmas Radio - Central Coast (MP3)
 http://stream.zeno.fm/5z3f8h42c48uv
-#EXTINF:0,High Entropy Radio country="The United States Of America" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://highentropy.stream/antenna.png" country="The United States Of America" codec="MP3" bitrate="128" tags="eclectic seasonal talk otr ska ebm" homepage="https://highentropy.stream/",High Entropy Radio
 https://icecast.highentropy.stream/radio.mp3
-#EXTINF:0,Freak Stream Freak Radio Santa Cruz country="United States" countrycode="US" language="american english,english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="american english,english" tvg-logo="https://www.mynetblog.com/files/newtower-icon.png" country="United States" codec="MP3" bitrate="128" tags="community politics music radical,community radio,community radio station,pirate,pirate radio,progressive politics,radical,santa cruz" homepage="https://freakradio.org/",Freak Stream Freak Radio Santa Cruz
 http://war.str3am.com:5110/
-#EXTINF:0,Radio Santa Claus country="Finland" countrycode="FI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="english" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" country="Finland" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,helsinki,rsl" homepage="http://www.radiosantaclaus.com/",Radio Santa Claus
 https://streaming.radiostreamlive.com/radiosantaclaus_devices
-#EXTINF:0,London Christmas Radio - London (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/WVGsCJ4/image.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.londonchristmasradio.co.uk/",London Christmas Radio - London (MP3)
 http://stream.zeno.fm/xkyvftapsqruv
-#EXTINF:0,Коледно радио country="Bulgaria" countrycode="BG" language="bulgarian" codec="AAC"
+#EXTINF:-1 tvg-country="BG" tvg-language="bulgarian" tvg-logo="https://www.radioplay.bg/assets/logos/koledno_lilly.png" country="Bulgaria" codec="AAC" bitrate="128" stream_type="aac_direct" tags="christmas,hd," homepage="https://www.radio1.bg/article/xmas-radio",Коледно радио
 https://play.global.audio/radio1-koledahi.aac
-#EXTINF:0,Xtra FM country="Spain" countrycode="ES" language="catalan" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="catalan" tvg-logo="https://www.xtrafm.cat/favicon.ico" country="Spain" codec="MP3" bitrate="192" tags="music,santa cristina d'aro" homepage="https://www.xtrafm.cat/",Xtra FM
 http://stream.internetgirona.com:8000/;
-#EXTINF:0,melyh christmas country="Mexico" countrycode="MX" codec="MP3"
+#EXTINF:-1 tvg-country="MX" country="Mexico" codec="MP3" bitrate="128" tags="christmas,oldies,navidad,pop" homepage="https://stream.zeno.fm/rks5ag8p2w9uv",melyh christmas
 https://stream.zeno.fm/rks5ag8p2w9uv
-#EXTINF:0,Christmas Songs Radio (MP3) country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://i.ibb.co/80F1Tt9/379113600-862436885351326-685316686628482702-n.jpg" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="christmas" homepage="https://christmassongsradio.com/",Christmas Songs Radio (MP3)
 http://cheetah.streemlion.com:1050/stream
-#EXTINF:0,Radio Bellissima Christmas country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://radiobellissima.it/favicon.ico" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,christmas rock,christmas songs,klassik weihnachten christmas,last christmas,merry christmas,noel-music,xmas" homepage="https://radiobellissima.it/",Radio Bellissima Christmas
 https://puma.streemlion.com:1340/stream
-#EXTINF:0,Sunny 105 - Feel Good Christmas Variety country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.internet-radio.com/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="70s,80s,90s,christmas,classical,holiday" homepage="https://www.internet-radio.com/search/?radio=sunny+105",Sunny 105 - Feel Good Christmas Variety
 http://us5.internet-radio.com:8121/stream
-#EXTINF:0,Like Radio - CHRISTMAS (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/KmB0qR8/xmas.png" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas,pop" homepage="https://like.radio/likechristmas/",Like Radio - CHRISTMAS (MP3)
 http://likeradiostream.com/likexmas
-#EXTINF:0,All Time Hits Radio Christmas - Melbourne (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/wBT2K4h/734706-255f5d1e6c924022a55a96996dd5e596-mv2.png" country="Australia" codec="MP3" bitrate="96" stream_type="generic" tags="christmas,classical,holiday,seasonal" homepage="https://djr0607.wixsite.com/hitsradiochristmas",All Time Hits Radio Christmas - Melbourne (MP3)
 http://167.114.11.80:2044/;
-#EXTINF:0,SomaFM Xmas in Frisco (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/xmasinfrisko-400.jpg" country="United States" codec="AAC" bitrate="64" tags="christmas,nsfw,san francisco,seasonal" homepage="https://somafm.com/xmasinfrisko/",SomaFM Xmas in Frisco (64k AAC)
 https://ice5.somafm.com/xmasinfrisko-64-aac
-#EXTINF:0,Christmas Mix Radio - Newcastle upon Tyne (AAC) country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/3kxpPph/image.webp" country="United Kingdom" codec="AAC" bitrate="56" stream_type="generic" tags="christmas" homepage="http://www.christmasmixradio.co.uk/",Christmas Mix Radio - Newcastle upon Tyne (AAC)
 http://stream.zeno.fm/360sf3z88e9uv
-#EXTINF:0,Free FM X-Mas country="Spain" countrycode="ES" language="english,french,italian,japanese,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,french,italian,japanese,spanish" country="Spain" codec="AAC" bitrate="112" stream_type="generic" tags="christmas,free fm,free radio,x-mas,xmas" homepage="http://freefmradio.net/",Free FM X-Mas
 http://stream.zeno.fm/h60er015v68uv
-#EXTINF:0,La radio de Noël country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" bitrate="140" tags="christmas" homepage="http://www.radionoel.fr/",La radio de Noël
 http://live1.jupinfo.fr:8000/radiodenoel
-#EXTINF:0,Christmas Hope (AAC+ 64k) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://hope1032.com.au/wp-content/themes/hope/images/favicon.png" country="Australia" codec="AAC+" bitrate="128" stream_type="generic" tags="christmas" homepage="https://hope1032.com.au/",Christmas Hope (AAC+ 64k)
 https://stream.hopemedia.com.au/christmashope
-#EXTINF:0,Klassik Radio - Klassische Weihnachten country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="AAC" tags="christmas,classical" homepage="https://www.klassikradio.de/home/",Klassik Radio - Klassische Weihnachten
 https://klassikr.streamabc.net/klr_iy6mpimjwei_n5e7-aac-128-5331326?sABC=6758900q%230%23orq240r0103qo0337onr6o922140oq34%23&zrgnvq=13161515-30nq-42r4-no2p-42n979n7n853&ezfvq=fryrpg-jro&aw_0_1st.playerid=%26metaid%3D13161515-30ad-42e4-ab2c-42a979a7a853%26rmsid%3Dselect-web&amsparams=playerid:%26metaid%3D13161515-30ad-42e4-ab2c-42a979a7a853%26rmsid%3Dselect-web;skey:1733857293
-#EXTINF:0,Klassik Xmas country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" tags="christmas,classical,xmas" homepage="https://laut.fm/klassik-xmas",Klassik Xmas
 http://stream.laut.fm/klassik-xmas
-#EXTINF:0,Australian Digital Radio Network - Kids Christmas Music (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas,kids" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Kids Christmas Music (MP3)
 http://abm21.com.au:8000/CONTAINER22
-#EXTINF:0,Radio R Louange country="Switzerland" countrycode="CH" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="CH" tvg-language="french" tvg-logo="https://radio-r.ch/wp-content/uploads/2024/03/radio-r-louange_cover_cropOK_1080x1080px.png" country="Switzerland" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="christian,christian praise&worship,christmas" homepage="https://radio-r.ch/",Radio R Louange
 https://radiorlouange.ice.infomaniak.ch/radiorlouange-96.aac
-#EXTINF:0,Antenne Niedersachsen X-Mas country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="ambient,christmas,easy listening,holiday,instrumental,pop,seasonal,top 40" homepage="http://webradio.antenne.com/",Antenne Niedersachsen X-Mas
 http://stream.antenne.com/antenne-nds-event01/mp3-192/linux/
-#EXTINF:0,Ella Radio - Christmas Jazz country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://cms.ella-radio.de/wp-content/uploads/2026/06/Ella-Christmas-Jazz_2500x2500.jpg" country="Germany" codec="MP3" bitrate="192" tags="christian,christmas,jazz,lounge" homepage="https://www.ella-radio.de/",Ella Radio - Christmas Jazz
 https://stream.ella-radio.de/ella-christmas-jazz/mp3-192?ref=radio-browser
-#EXTINF:0,Tinder Radio - Christmas Carols country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/9af2a0dc-ea99-4bcc-9752-a18c7f2e2e06.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,christmas carols,youradio" homepage="https://tinder.radio/station/110/119",Tinder Radio - Christmas Carols
 https://streaming.exclusive.radio/er/christmascarols/icecast.audio
-#EXTINF:0,Radio Santa - London (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/nwg154f/a-HR0c-HM6-Ly9zd-HJl-YW0td-G9vb-HMuem-Vub21l-ZGlh-Lm-Nvb-S9jb250-ZW50-L3-N0-YXRpb25z-L2-Fne-Hpmbn-Bs.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.radiosanta.co.uk/",Radio Santa - London (MP3)
 http://stream.zeno.fm/dpdd77k99f0uv
-#EXTINF:0,Fresh Christmas - London (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/pPCzvS6/image.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.freshchristmas.co.uk/",Fresh Christmas - London (MP3)
 http://stream.zeno.fm/wahc3kxfcd0uv
-#EXTINF:0,Santa Christmas Radio (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/B6qv1P6/a-HR0c-HM6-Ly9zd-HJl-YW0td-G9vb-HMuem-Vub21l-ZGlh-Lm-Nvb-S9jb250-ZW50-L3-N0-YXRpb25z-L2-Fne-Hpmbn-Bs.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.santachristmasradio.co.uk/",Santa Christmas Radio (MP3)
 http://stream.zeno.fm/e0m2rnz86p8uv
-#EXTINF:0,Midlands Radio Christmas (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/CQxxVBK/image.webp" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.midlandsradiochristmas.co.uk/",Midlands Radio Christmas (MP3)
 http://stream.zeno.fm/b0ykm1bpb78uv
-#EXTINF:0,Treasure Emporium Christmas Radio (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/1bDxv2J/image.jpg" country="Australia" codec="MP3" bitrate="128" tags="christmas" homepage="https://www.treasure-emporium.com.au/",Treasure Emporium Christmas Radio (MP3)
 http://stream.zeno.fm/gker4h42c48uv
-#EXTINF:0,The Miller Lights Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://themillerlights.com/img/radio-logo-512.png" country="United States" codec="MP3" bitrate="192" tags="christmas" homepage="https://www.themillerlights.com/",The Miller Lights Radio
 https://radio.themillerlights.com/listen/themillerlights/radio.mp3
-#EXTINF:0,Happy Christmas Radio (AAC) country="Canada" countrycode="CA" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://i.ibb.co/swbSVDt/125492851-3426508000731508-5074256668395448619-n.png" country="Canada" codec="AAC" bitrate="64" tags="christmas" homepage="https://www.happychristmasradio.net/",Happy Christmas Radio (AAC)
 http://radio1.streamserver.link/radio/8070/hcr-aac
-#EXTINF:0,Like Radio - HOLIDAY CLASSICS (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/CBfMh9c/App-Icon-Android-Like-Holiday-Classics-512-x-512.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="classics,holiday,pop" homepage="https://like.radio/likeholidayclas/",Like Radio - HOLIDAY CLASSICS (MP3)
 http://likeradiostream.com/likeholclas
-#EXTINF:0,A Country Christmas Mix country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="192" stream_type="icecast" tags="christmas holiday office" homepage="https://hr.ps/live/sound",A Country Christmas Mix
 http://ais-edge148-pit01.cdnstream.com:80/1833_192?fromyp=true
-#EXTINF:0,Mai Radio Xmas (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/Y78kfmQ/a-HR0c-HM6-Ly9zd-HJl-YW0td-G9vb-HMuem-Vub21l-ZGlh-Lm-Nvb-S9jb250-ZW50-L3-N0-YXRpb25z-Lz-Ji-ZGI5-MDBj.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.mairadioxmas.co.uk/",Mai Radio Xmas (MP3)
 http://stream-172.zeno.fm/w7rjrqogne9vv
-#EXTINF:0,Positively Christmas Carols -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/68cf5138-97e2-46d7-9296-b6c453459029.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,hits" homepage="https://play.you.radio/station/119",Positively Christmas Carols -om
 https://2.mystreaming.net/er/christmascarols/icecast.audio
-#EXTINF:0,Radio Paraiso 92.9 FM country="Puerto Rico" countrycode="PR" language="castellano. español,español - latinoamerica,espaňol" codec="AAC+"
+#EXTINF:-1 tvg-country="PR" tvg-language="castellano. español,español - latinoamerica,espaňol" tvg-logo="https://static.wixstatic.com/media/40af02_89e36a03a4e14aa385dab6105615ed24~mv2.png/v1/fill/w_105,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo-dig_1.png" country="Puerto Rico" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="christian,christmas" homepage="https://www.wtpm.org/",Radio Paraiso 92.9 FM
 http://stream.eleden.com:8240/wtpm.aac
-#EXTINF:0,1.FM - Always-Christmas Radio country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="christmas" homepage="https://www.1.fm/",1.FM - Always-Christmas Radio
 http://strm112.1.fm/christmas_mobile_mp3
-#EXTINF:0,Kerstradio Noordzee country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="christmas" homepage="https://www.radionoordzee105.be/",Kerstradio Noordzee
 http://stream.noordzee105.be:8000/krn
-#EXTINF:0,Globus Guld Jul country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" country="Denmark" codec="MP3" bitrate="192" stream_type="generic" tags="christmas,holiday" homepage="https://globusguld.dk/globus-guld-jul/",Globus Guld Jul
 https://stream.probroadcast.dk/guldjul
-#EXTINF:0,Australian Digital Radio Network - Santana (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="santana" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Santana (MP3)
 http://abm22.com.au:8000/CONTAINER107
-#EXTINF:0,Christmas Crooners Radio (MP3) country="Canada" countrycode="CA" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="English" tvg-logo="https://i.ibb.co/LP19k2L/images.png" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="christmas" homepage="https://christmas-crooners.com/",Christmas Crooners Radio (MP3)
 http://cheetah.streemlion.com:3040/stream
-#EXTINF:0,Merry Christmas Radio (AAC) country="Canada" countrycode="CA" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://i.ibb.co/spfFbG5/128277752-2144226782374218-2658818537882362272-n.png" country="Canada" codec="AAC" bitrate="64" tags="christmas" homepage="https://www.merrychristmasradio.net/",Merry Christmas Radio (AAC)
 http://radio1.streamserver.link/radio/8090/mcr-aac
-#EXTINF:0,Radio Padova Christmas country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.radiopadova.com/wp-content/uploads/2022/05/cropped-radio-padova-icona-180x180.png" country="Italy" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christmas" homepage="https://www.radiopadova.com/",Radio Padova Christmas
 https://sphera.fluidstream.eu/rpd_christmas.mp3
-#EXTINF:0,Traditional Christmas country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="http://www.unitedmusic.it/favicon_6.ico?v=1722509814047" country="Italy" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.unitedmusic.it/",Traditional Christmas
 http://icecast.unitedradio.it/um033.mp3
-#EXTINF:0,Diciembre Radio Colombia country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgc0jp3CjSw9WoppSoK6Pnz4zRqMJf3CWMdmzzbYOZj3FmXNc6sctr6sbqYyDSBTSa3U_9zfnq6unASIvFEwSwfGolGmXDKQkl3qcxg2qhcDiP7lw3NkO9G7wnGHVJK0NZgOa4RdwxfsSt0PN-kD5HCTxEklid1vUMb_zRnQOJuYejMHJrGtsgm6Wihfi0=s1235" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="christmas,colombian music,latin,navidad,popular,salsa,vallenato" homepage="https://diciembreradiocolombia.blogspot.com/",Diciembre Radio Colombia
 https://stream.zeno.fm/8mklmefaucjuv
-#EXTINF:0,Like Radio - HOLIDAY (MP3) country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://i.ibb.co/CPr0Mcx/App-Icon-Android-Like-Holiday-512-x-512.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="holiday,pop" homepage="https://like.radio/likeholiday/",Like Radio - HOLIDAY (MP3)
 http://likeradiostream.com/likeholnew
-#EXTINF:0,EBS | Xmas country="Romania" countrycode="RO" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-logo="https://ebsradio.ro/stream/img/stream-xmas.png" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="christmas,holiday music,xmas" homepage="https://ebsradio.ro/",EBS | Xmas
 https://azura.ebsmedia.ro/listen/xmas/xmas128.mp3
-#EXTINF:0,Chilli ZET Christmas country="Poland" countrycode="PL" codec="MP3"
+#EXTINF:-1 tvg-country="PL" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="christmas" homepage="https://www.chillizet.pl/",Chilli ZET Christmas
 https://ch03.cdn.eurozet.pl/CHISWI.mp3
-#EXTINF:0,Christmas Radio Philippines country="Philippines" countrycode="PH" codec="AAC+"
+#EXTINF:-1 tvg-country="PH" country="Philippines" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="https://us1.amfmph.com:2199/start/christmasradio/",Christmas Radio Philippines
 http://209.126.124.126:8888/stream
-#EXTINF:0,Festive365 (MP3) country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://i.ibb.co/PtvvPXM/379328-482753205095385-1890942591-n.jpg" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="http://www.festive365.co.uk/",Festive365 (MP3)
 http://uk2-pn.mixstream.net/8394/listen.mp3
-#EXTINF:0,SomaFM Christmas Rocks! country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/xmasrocks-400.jpg" country="United States" codec="MP3" bitrate="128" tags="alternative,christmas,rock" homepage="http://somafm.com/xmasrocks/",SomaFM Christmas Rocks!
 http://ice5.somafm.com/xmasrocks-128-mp3
-#EXTINF:0,Smooth Christmas country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas" homepage="https://www.smoothradio.com/news/christmas/",Smooth Christmas
 https://media-ice.musicradio.com/SmoothXmasMP3
-#EXTINF:0,SomaFM Christmas Lounge 64k country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/christmas-400.jpg" country="United States" codec="AAC" bitrate="64" tags="chillout,christmas" homepage="https://somafm.com/christmas/",SomaFM Christmas Lounge 64k
 https://ice6.somafm.com/christmas-64-aac
-#EXTINF:0,Like Radio - CHRISTMAS (AAC+) country="United Kingdom" countrycode="GB" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/KmB0qR8/xmas.png" country="United Kingdom" codec="AAC+" bitrate="48" tags="christmas,pop" homepage="https://like.radio/likechristmas/",Like Radio - CHRISTMAS (AAC+)
 http://likeradiostream.com/likexmasaac
-#EXTINF:0,RMF Swieta country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,17",RMF Swieta
 http://195.150.20.7/SWIETA
-#EXTINF:0,RMF Koledy country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" tags="christmas" homepage="http://www.rmfon.pl/play,80",RMF Koledy
 http://31.192.216.7/KOLEDY
-#EXTINF:0,RMF Swieta + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,17",RMF Swieta + FAKTY
 http://195.150.20.7/SWIETAF
-#EXTINF:0,RMF Koledy + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="christmas" homepage="http://www.rmfon.pl/play,80",RMF Koledy + FAKTY
 http://31.192.216.7/KOLEDYF
-#EXTINF:0,Australian Digital Radio Network - Christmas Dance (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas,dance" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Christmas Dance (MP3)
 http://abm22.com.au:8000/CONTAINER50
-#EXTINF:0,Real Xmas country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://live24.gr/resrc/styles/custom-popups/realchristmas/main-graphic.png?2" country="Greece" codec="MP3" bitrate="192" tags="christmas" homepage="https://live24.gr/radio/realchristmas.jsp",Real Xmas
 https://realxmas.live24.gr/realxmas
-#EXTINF:0,Nation Xmas country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="christmas,christmas songs" homepage="https://www.nationplayer.com/nation-xmas/",Nation Xmas
 https://listen-nation.sharp-stream.com/nationxmas.mp3
-#EXTINF:0,Deejay 4 Christmas country="Italy" countrycode="IT" language="italian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.deejay.it/favicon.ico" country="Italy" codec="UNKNOWN" hls="1" stream_type="hls" tags="christmas songs,seasonal" homepage="https://www.deejay.it/webradio/01/",Deejay 4 Christmas
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejay80/live.m3u8
-#EXTINF:0,La Plana Ràdio country="Spain" countrycode="ES" language="catalan" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="catalan" tvg-logo="http://laplanaradio.cat/laplanaradio/favicon-128.png" country="Spain" codec="MP3" bitrate="128" tags="santa barbara" homepage="http://laplanaradio.cat/",La Plana Ràdio
 https://enacast.com/laplanaradio/streams/HD
-#EXTINF:0,Australian Digital Radio Network - Christmas Country (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas,country" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Christmas Country (MP3)
 http://abm22.com.au:8000/CONTAINER173
-#EXTINF:0,Rainbow 89 Christmas country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" stream_type="generic" tags="christmas,christmas songs,pop" homepage="https://89rainbow.gr/",Rainbow 89 Christmas
 http://stream.radiojar.com/4nwwcyesv8hvv
-#EXTINF:0,Australian Digital Radio Network - Christmas Channel (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Christmas Channel (MP3)
 http://abm21.com.au:8000/CONTAINER124
-#EXTINF:0,Antenne Vorarlberg Christkindl Radio country="Austria" countrycode="AT" codec="AAC"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" country="Austria" codec="AAC" stream_type="generic" tags="christmas" homepage="https://www.antennevorarlberg.at/",Antenne Vorarlberg Christkindl Radio
 https://web.radio.antennevorarlberg.at/av-christkindl
-#EXTINF:0,AM 830 LT8 Rosario country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://i0.wp.com/www.lt8.com.ar/wp-content/uploads/2020/06/cropped-android-chrome-512x512-1.png?fit=180%2c180&#038;ssl=1" country="Argentina" codec="MP3" bitrate="48" stream_type="generic" tags="argentine football,news,rosario,santa fe" homepage="https://www.lt8.com.ar/",AM 830 LT8 Rosario
 https://stream.lt8.com.ar:8443/lt8radio.mp3
-#EXTINF:0,Channel 27 Christmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="192" stream_type="generic" tags="christmas" homepage="https://hr.ps/live/sound",Channel 27 Christmas
 http://cast1.torontocast.com:4850/stream
-#EXTINF:0,Christmas Hits 1 country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="generic" tags="christmas pop hits noel" homepage="https://hr.ps/live/sound",Christmas Hits 1
 http://pollux.shoutca.st:8262/christmas_autodj
-#EXTINF:0,RuChristmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="256" stream_type="generic" tags="holiday" homepage="https://hr.ps/live/sound",RuChristmas
 http://s.ruworship.ru:4010/stream
-#EXTINF:0,.113FM Mistletoe country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas" homepage="https://www.113.fm",.113FM Mistletoe
 http://113fm.cdnstream1.com:80/1867_128?fromyp=true
-#EXTINF:0,1000 Weihnachten countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="weihnachtslieder christmas x-mas",1000 Weihnachten
 http://1000weihnachten.stream.laut.fm/1000weihnachten
-#EXTINF:0,1000 Christmas country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="christmas xmas weihnachten holiday" homepage="https://1000christmas.com",1000 Christmas
 http://janus.cdnstream.com:5743/autodj
-#EXTINF:0,Powerhitz.com - Classic Christmas Hits country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas" homepage="https://hr.ps/live/sound",Powerhitz.com - Classic Christmas Hits
 http://live.powerhitz.com:80/millennium?fromyp=true
-#EXTINF:0,NOSTALGIE Sommer country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Germany" codec="MP3" stream_type="generic" tags="holiday" homepage="https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie",NOSTALGIE Sommer
 http://frontend.streamonkey.net/nostalgie-sommer/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,baden.fm Weihnachten countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streams.baden.fm/favicon.ico" codec="MP3" stream_type="generic" tags="christmas",baden.fm Weihnachten
 http://frontend.streams.baden.fm/badenfm-weihnachten/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ANTENNE THÃœRINGEN Weihnachtshits countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streamonkey.net/favicon.ico" codec="MP3" stream_type="generic" tags="christmas",ANTENNE THÃœRINGEN Weihnachtshits
 http://frontend.streamonkey.net/antthue-weihnachtshits/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,LiteFavorites.com - The Christmas Lite country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="64" stream_type="icecast" tags="christmas" homepage="http://www.LiteFavorites.com/",LiteFavorites.com - The Christmas Lite
 http://ais-edge94-nyc04.cdnstream.com:80/1304_64?fromyp=true
-#EXTINF:0,Christmas Jesus Radio codec="MP3"
+#EXTINF:-1 tvg-logo="https://radio.sttreams.cc/favicon.ico" codec="MP3" tags="christmas, gospel",Christmas Jesus Radio
 https://radio.sttreams.cc/listen/christmasjesusradio/radio.mp3
-#EXTINF:0,Word of Truth Radio: Acoustic Christmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="holiday folk" homepage="https://hr.ps/live/sound",Word of Truth Radio: Acoustic Christmas
 http://wotrstream.com:8025/christmas2
-#EXTINF:0,Christmas Weihnachten country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="christmas, german, music",Christmas Weihnachten
 https://christmasweihnachten.stream.laut.fm/christmasweihnachten
-#EXTINF:0,LandesWelle Thüringen Weihnachts Welle countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streamonkey.net/favicon.ico" codec="MP3" stream_type="generic" tags="christmas",LandesWelle Thüringen Weihnachts Welle
 http://frontend.streamonkey.net/landeswelle-weihnachtswelle/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,011.FM - Holiday Piano - 192 kbit/s
+#EXTINF:-1 tags="holiday, piano, instrumental, relax",011.FM - Holiday Piano - 192 kbit/s
 http://listen.011fm.com:80/stream32
-#EXTINF:0,Dead Air
+#EXTINF:-1 tags="christmas-holiday",Dead Air
 https://screamcheese.radioca.st/stream
-#EXTINF:0,Arabella Christmas country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streams.arabella.at/favicon.ico" country="Palestine" codec="AAC" stream_type="generic" tags="holiday music" homepage="https://hr.ps/live/sound",Arabella Christmas
 http://frontend.streams.arabella.at/arabella-christmas/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,NOSTALGIE Christmas country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Germany" codec="MP3" stream_type="generic" tags="holiday" homepage="https://www.nostalgie.be/radio/comment-ecouter-nostalgie",NOSTALGIE Christmas
 http://frontend.streamonkey.net/nostalgie-christmas/stream/mp3?aggregator=icecastdirectory

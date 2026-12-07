@@ -32,3 +32,9 @@ shop/orders/
 # 电台工坊 Android release 签名密钥（勿入库）
 android/keystore/
 android/*.keystore
+
+# Xcode DerivedData 本地构建目录（devtest/release/sim，不入库）
+ios/dd-*/
+
+# 全库离线导出（生成产物，由 scripts/export-*.py 重新生成）
+exports/

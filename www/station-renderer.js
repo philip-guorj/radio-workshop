@@ -918,6 +918,8 @@ function delayClass(ms) {
     return 'delay-bad';
 }
 window.delayClass = delayClass;
+window.heatLevel = heatLevel;
+window.formatClicks = formatClicks;
 
 // 当前播放电台的权威引用（与推荐页 _isStationPlaying 同源，避免两套判定不一致）
 function playingStationRef() {
@@ -1313,6 +1315,144 @@ window.renderStationItemHTML = renderStationItemHTML;
 
 // ============ 主列表显示 ============
 
+// ============ 主列表分块渲染 ============
+// 全库 4.7 万台：一次渲染会生成 20MB+ HTML 与 4.7 万个节点 → 主线程卡死。
+// 策略：首屏 60 条，滚动接近底部追加 150 条，末尾常驻「已显示 X / Y」哨兵。
+const _RENDER_FIRST = 60;
+const _RENDER_STEP = 150;
+let _renderState = null;
+
+function _renderAppend(n) {
+    var st = _renderState;
+    if (!st || st.pos >= st.total) return 0;
+    // 数据还没到齐（首屏只取了一页，total 是库里真实总数）→ 先不追加，等 __rwLocalListExpand
+    var end = Math.min(st.total, st.list.length, st.pos + (n || _RENDER_STEP));
+    if (end <= st.pos) return 0;
+    var html = '';
+    for (var i = st.pos; i < end; i++) {
+        var station = st.list[i];
+        if (!station) continue;
+        var realIndex = st.idxOf(station);
+        html += renderStationItemHTML(station, {
+            idPrefix: 'station-item-',
+            idSuffix: realIndex,
+            onclick: 'playStation',
+            homepageArray: 'stations',
+            isFav: false,
+            favBtnHandler: 'toggleFavorite(' + realIndex + ')',
+            isAlreadyFav: isFavorite(station)
+        });
+    }
+    // 哨兵永远在末尾：追加前先摘掉，追加后重建，保证顺序正确
+    var old = st.listEl.querySelector('.rw-more');
+    if (old) old.remove();
+    st.listEl.insertAdjacentHTML('beforeend', html);
+    st.pos = end;
+    _renderSentinel();
+    return end;
+}
+
+function _renderSentinel() {
+    var st = _renderState;
+    if (!st) return;
+    var remain = st.total - st.pos;
+    var old = st.listEl.querySelector('.rw-more');
+    if (remain <= 0) {
+        if (old) old.remove();
+        return;
+    }
+    var el = old || document.createElement('div');
+    el.className = 'rw-more';
+    el.innerHTML = '';
+    var t = window.t || function (k) { return k; };
+    var line = document.createElement('div');
+    line.textContent = String(t('rwMoreShown') || '已显示 {shown} / {total} 台')
+        .replace('{shown}', st.pos.toLocaleString('en-US'))
+        .replace('{total}', st.total.toLocaleString('en-US'));
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = String(t('rwMoreBtn') || '继续加载');
+    btn.onclick = function () { _renderAppend(_RENDER_STEP * 2); };
+    el.appendChild(line);
+    el.appendChild(btn);
+    if (!old) st.listEl.appendChild(el);
+}
+
+// 触底自动追加（被动监听，不抢滚动性能）；同时给 station-data 的无限滚动一个"别插手"信号
+function _mainListVisible() {
+    var sec = document.getElementById('stationsSection');
+    return !!(sec && sec.style.display !== 'none');
+}
+window.__rwLocalListPending = function () {
+    if (!_renderState || _renderState.pos >= _renderState.total) return false;
+    if (!_renderState.listEl || !_renderState.listEl.isConnected) { _renderState = null; return false; }
+    // 列表不在屏上（分类视图/收藏页等）就别拦 API 的无限滚动
+    return _mainListVisible();
+};
+window.addEventListener('scroll', function () {
+    var st = _renderState;
+    if (!st || st.pos >= st.total) return;
+    if (st.listEl && !st.listEl.isConnected) { _renderState = null; return; }
+    if (!_mainListVisible()) return;
+    if (st._pending) return;
+    var docH = Math.max(document.body.scrollHeight || 0, document.documentElement.scrollHeight || 0);
+    if (window.innerHeight + window.pageYOffset < docH - 700) return;
+    st._pending = true;
+    requestAnimationFrame(function () {
+        var cur = _renderState;
+        if (!cur) return;
+        cur._pending = false;
+        if (cur.pos < cur.total) _renderAppend(_RENDER_STEP);
+    });
+}, { passive: true });
+
+// O(n) 建「url → stations 下标」表：原来每条都 findIndex → 4.7 万条 = 22 亿次比较，直接卡死主线程
+function _buildIdxOf() {
+    var idxMap = Object.create(null);
+    var _src = window.stations || [];
+    for (var _i = 0; _i < _src.length; _i++) {
+        var _s = _src[_i];
+        if (!_s) continue;
+        if (_s.url && idxMap[_s.url] === undefined) idxMap[_s.url] = _i;
+        if (_s.url_resolved && idxMap[_s.url_resolved] === undefined) idxMap[_s.url_resolved] = _i;
+    }
+    return function (station) {
+        var v = idxMap[station.url];
+        if (v === undefined) v = idxMap[station.url_resolved];
+        return v === undefined ? -1 : v;
+    };
+}
+
+// 首屏只渲染本地库第一页（几十条），全量在后台补。全量到齐后把渲染队列换成全量数组：
+// 已渲染的 DOM 一律不动（两批数据同序，索引前缀不变），所以不会跳滚动位置。
+window.__rwLocalListExpand = function (fullList) {
+    var st = _renderState;
+    if (!st || !fullList || !fullList.length) return false;
+    if (!st.listEl || !st.listEl.isConnected) return false;
+    var next = fullList.filter(function (s) { return s && s.is_active !== false; });
+    // 比「已拿到的数据」多才算扩充（total 可能已被真实总数占位，不能拿它比）
+    if (next.length <= st.list.length) return false;
+    // 前缀一致性校验：首屏那页必须与全量数组前 N 条逐一对应（同 url）。
+    // 不一致说明两次读的排序/过滤变了，已渲染卡片上的 playStation(index) 会指错台 → 整表重建。
+    var ok = true;
+    for (var i = 0; i < st.pos && i < next.length; i++) {
+        var a = st.list[i], b = next[i];
+        if (!a || !b || a.url !== b.url) { ok = false; break; }
+    }
+    if (!ok) {
+        try { displayStations(fullList, true); return true; } catch (e) { return false; }
+    }
+    st.list = next;
+    st.total = next.length;
+    st.idxOf = _buildIdxOf();
+    window.__rwListTotalHint = 0;
+    // 播放列表同步成全量：耳机/蓝牙 next-prev 才能在整库范围里切
+    window._currentListViewStations = next;
+    try { if (window.BRState && BRState.setDisplayList) BRState.setDisplayList(next); } catch (e) {}
+    _renderSentinel();
+    return true;
+};
+
 function displayStations(stationList, showMoreButton, forceShow) {
     // 收藏/排行/推荐页面：不渲染主列表，也不覆盖玩家当前选中的栏目播放列表
     if (_currentPage === 'favorites' || _currentPage === 'ranking' || _currentPage === 'recommend') return;
@@ -1369,30 +1509,25 @@ function displayStations(stationList, showMoreButton, forceShow) {
     // 保证耳机/蓝牙 next/prev 在该栏目内切换，且切到其它栏目时播放列表也跟随更新（不卡在旧栏目）。
     BRState.setDisplayList(window._currentListViewStations);
 
-    var html = validStations.map(function(station, index) {
-        // 在 stations 数组中找到真实索引
-        var realIndex = window.stations.findIndex(function(s) {
-            return s && station && (
-                (s.url && station.url && s.url === station.url) ||
-                (s.url_resolved && station.url_resolved && s.url_resolved === station.url_resolved)
-            );
-        });
-        if (realIndex < 0) realIndex = -1;
+    // O(n) 建索引表（见 _buildIdxOf）：4.7 万条也不会卡
+    var realIdxOf = _buildIdxOf();
 
-        var isFavorited = isFavorite(station);
-
-        return renderStationItemHTML(station, {
-            idPrefix: 'station-item-',
-            idSuffix: realIndex,
-            onclick: 'playStation',
-            homepageArray: 'stations',
-            isFav: false,
-            favBtnHandler: 'toggleFavorite(' + realIndex + ')',
-            isAlreadyFav: isFavorited
-        });
-    }).join('');
-
-    listEl.innerHTML = html;
+    // 分块渲染：首屏只插 60 条，滚动接近底部再追加。
+    // 4.7 万台一次 innerHTML 会生成 ~20MB 字符串 + 4.7 万个节点，手机上必卡死。
+    // 首屏只拿到一页时用库里的真实总数占位：哨兵直接显示「已显示 60 / 46,984 台」，
+    // 数据到齐前 _renderAppend 受 list.length 限制不会越界追加。
+    // 只对「整库主列表」生效：分类/语言等子集列表传进来的不是 window.stations，不能用全库总数。
+    var _totalHint = Number(window.__rwListTotalHint) || 0;
+    if (stationList !== window.stations || _totalHint < validStations.length) _totalHint = 0;
+    _renderState = {
+        list: validStations,
+        pos: 0,
+        total: Math.max(validStations.length, _totalHint),
+        listEl: listEl,
+        idxOf: realIdxOf
+    };
+    listEl.innerHTML = '';
+    _renderAppend(validStations.length <= 300 ? validStations.length : _RENDER_FIRST);
     updateHeaderPlaceholder();
 
     // 意图预取（①）：hover/focus 卡片时，提前预取该台 + 下一台。

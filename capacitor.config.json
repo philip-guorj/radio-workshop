@@ -2,11 +2,10 @@
   "appId": "com.radioworkshop.app",
   "appName": "电台工坊",
   "webDir": "www",
-  "server": {
-    "url": "https://radioworkshop.ccbreeze.cloud/app/",
-    "androidScheme": "https"
-  },
   "ios": {
     "scheme": "radioworkshop"
+  },
+  "server": {
+    "androidScheme": "https"
   }
 }

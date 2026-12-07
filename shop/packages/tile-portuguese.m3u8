@@ -1,904 +1,904 @@
 #EXTM3U
 # PACK: 葡萄牙语电台包
-#EXTINF:0,Antena 1 Rio country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.antena1rio.com.br/wp-content/uploads/2024/01/logo-antena-1.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="adult contemporary,hits,latin" homepage="https://www.antena1rio.com.br/",Antena 1 Rio
 http://a1rj.streams.com.br:7801/stream
-#EXTINF:0,89 Goiânia country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="http://89goiania.com.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="rock,pop rock,rock'n'roll" homepage="http://89goiania.com.br/",89 Goiânia
 https://ice.fabricahost.com.br/89aradiorockgo
-#EXTINF:0,CMR - Correio da Manhã Rádio country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,talk" homepage="https://cmradio.pt/",CMR - Correio da Manhã Rádio
 https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
-#EXTINF:0,Antena 1 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" country="Portugal" codec="AAC" bitrate="185" hls="1" stream_type="hls" tags="sports,music,talk" homepage="https://www.rtp.pt/play/direto/antena1",Antena 1 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
-#EXTINF:0,Rádio Clube 105.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio11839_1658250334.png" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="ecletica,pagode,samba,sertaneja" homepage="http://www.clube.fm/",Rádio Clube 105.5 FM
 https://8157.brasilstream.com.br/stream
-#EXTINF:0,M80 Radio Macau - 90s country="Macao" countrycode="MO" language="chinese,portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="MO" tvg-language="chinese,portuguese" tvg-logo="https://bauermedia.pt/m80/m80-90/favicon.ico" country="Macao" codec="AAC" bitrate="128" stream_type="aac_direct" tags="90s,hits,pop,retro,rock" homepage="https://bauermedia.pt/m80/m80-90",M80 Radio Macau - 90s
 https://stream-icy.bauermedia.pt/m8090.aac
-#EXTINF:0,Rádio Bossa Nova Brazil country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://www.vip-radios.fm/favicon.ico" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="bossa nova,latin" homepage="http://www.vip-radios.fm/station/bossa-nova-brazil/",Rádio Bossa Nova Brazil
 http://54.38.43.201:8009/stream-128kmp3-BossaNovaBrazil
-#EXTINF:0,M80 rádio country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000's,70s,80s,90s" homepage="https://m80.iol.pt/",M80 rádio
 http://stream-icy.bauermedia.pt/m80.mp3
-#EXTINF:0,Smooth FM (AAC) country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="127" tags="jazz,smooth jazz" homepage="https://smoothfm.iol.pt/",Smooth FM (AAC)
 https://stream-icy.bauermedia.pt/smooth.aac
-#EXTINF:0,Máquina do Tempo (MPB Brasil) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://cdn-profiles.tunein.com/s121927/images/logoq.jpg?t=636255" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" homepage="http://mpbmaquinatempo.minhawebradio.net/",Máquina do Tempo (MPB Brasil)
 http://servidor28.brlogic.com:8032/live
-#EXTINF:0,Rádio 80FM country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://www.radio80fm.com.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="104" stream_type="generic" tags="classic hits 80s" homepage="https://www.radio80fm.com.br/",Rádio 80FM
 http://104.247.221.130:9020/stream1
-#EXTINF:0,Jovem pan 107，3 FM Varginha country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://tunein.com/radio/Jovem-Pan-FM-1073-s158405/?hl=pt-BR" country="Brazil" codec="AAC" bitrate="128" tags="jovem,top 40" homepage="https://jovempan.com.br/afiliada/varginha-fm",Jovem pan 107,3 FM Varginha
 https://8374.brasilstream.com.br/stream
-#EXTINF:0,Rádio Comercial country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png" country="Portugal" codec="AAC" bitrate="127" hls="1" stream_type="hls" tags="dance,pop,rock" homepage="https://radiocomercial.pt/",Rádio Comercial
 https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
-#EXTINF:0,RFM Oceano Pacifico country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="pop,pop rock" homepage="https://rfm.sapo.pt/",RFM Oceano Pacifico
 https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
-#EXTINF:0,novecinco3cinco country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://nove3cinco.pt/sv/wp-content/uploads/2015/05/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://nove3cinco.pt/",novecinco3cinco
 https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
-#EXTINF:0,Rádio Renascença country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rrsite-images.azureedge.net/favicon/apple-touch-icon.png" country="Portugal" codec="MP3" bitrate="64" stream_type="generic" tags="national news" homepage="http://rr.sapo.pt/",Rádio Renascença
 http://22653.live.streamtheworld.com/RADIO_RENASCENCA_SC
-#EXTINF:0,Rádio BBN 94.7 FM country="Brazil" countrycode="BR" language="Portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio8826_1580130163.jpg" country="Brazil" codec="AAC" bitrate="56" stream_type="generic" tags="gospel" homepage="https://www.bbnradio.org/",Rádio BBN 94.7 FM
 https://audio-edge-es6pf.mia.g.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
-#EXTINF:0,Liberdade country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.rdliberdade.com.br/wp-content/uploads/2026/01/newLogo.png" country="Brazil" codec="MP3" bitrate="96" tags="gaucha,nativista,tradicionalista" homepage="https://www.rdliberdade.com.br/",Liberdade
 http://cast4.audiostream.com.br:8655/mp3
-#EXTINF:0,M80 Rádio – Rock country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="127" tags="80s,pop rock,rock" homepage="https://m80.iol.pt/",M80 Rádio – Rock
 https://stream-icy.bauermedia.pt/m80rock.aac
-#EXTINF:0,TOP 80 - Todos Os Exitos De 80 A 2000 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.top80.fm/wp-content/uploads/2023/03/cropped-ic_launcher_top80-180x180.png" country="Portugal" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.top80.fm/",TOP 80 - Todos Os Exitos De 80 A 2000
 http://live.top80.fm:8086/
-#EXTINF:0,MFM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://radios.justweb.pt/8074/stream",MFM
 https://radios.justweb.pt/8074/stream
-#EXTINF:0,Antena 3 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://i.ibb.co/1rcQ9sr/1-143718101410.webp" country="Portugal" codec="AAC" bitrate="170" hls="1" stream_type="hls" tags="alternative,music" homepage="https://www.rtp.pt/",Antena 3 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR
-#EXTINF:0,Rádio Gaúcha 93.7 FM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13176_1628168105.png" country="Brazil" codec="UNKNOWN" bitrate="1000" hls="1" stream_type="hls" tags="news,soccer" homepage="https://radiogauchafm.com/",Rádio Gaúcha 93.7 FM
 https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
-#EXTINF:0,Antena 2 (AAC) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.rtp.pt/favicon.ico" country="Portugal" codec="AAC" bitrate="259" hls="1" stream_type="hls" tags="classical" homepage="https://www.rtp.pt/antena2/",Antena 2 (AAC)
 http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8
-#EXTINF:0,TSF Rádio Notícias country="Portugal" countrycode="PT" language="portuguese,português  brasil" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese,português  brasil" tvg-logo="https://www.celsoazevedo.com/files/2024/tsf.png" country="Portugal" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="desporto,futebol,news,portugal,talk" homepage="https://www.tsf.pt/",TSF Rádio Notícias
 https://directo.tsf.pt/tsfdirecto.mp3
-#EXTINF:0,Rádio Nova Era country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radionovaera.pt/resources/img/favicon/apple-icon-120x120.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="pop,top 40" homepage="http://www.radionovaera.pt/",Rádio Nova Era
 http://centova.radio.com.pt:9478/
-#EXTINF:0,Rádio Record 1000 AM country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio14193_1680012587.png" country="Brazil" codec="AAC+" bitrate="48" tags="entertainment,news,songs" homepage="https://radiorecordsp.com/",Rádio Record 1000 AM
 https://stm10.voxhd.com.br:9702/stream
-#EXTINF:0,Rádio Atlântida 100.9 FM - Florianópolis - SC country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/5/53/Logotipo_da_Rede_Atl%C3%A2ntida.PNG" country="Brazil" codec="MP3" bitrate="96" tags="pop rock" homepage="https://atlantidasc.com.br/",Rádio Atlântida 100.9 FM - Florianópolis - SC
 https://26493.live.streamtheworld.com:443/ATL_FLO.mp3
-#EXTINF:0,Atlântico Sul 105，7 FM country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://radiosaovivo.net/atlantico-fortaleza/" country="Brazil" codec="AAC" bitrate="128" tags="adult contemporary,hits,latin,popular" homepage="https://gcmais.com.br/radio/atlanticosul/",Atlântico Sul 105,7 FM
 https://streaming.livespanel.com:21057/stream
-#EXTINF:0,SZR 城市 FM 97.1 Macau - HD2 country="Macao" countrycode="MO" language="cantonese,portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MO" tvg-language="cantonese,portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/95/Szr.jpg?20060826171746" country="Macao" codec="AAC" bitrate="128" hls="1" stream_type="hls" tags="top 40,variety,world" homepage="https://www.szmg.com.cn/",SZR 城市 FM 97.1 Macau - HD2
 https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8
-#EXTINF:0,Mix Rio 102.1 Rio de Janeiro， RJ country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="48" stream_type="generic" tags="brazilian pop,rio de janeiro,top 40" homepage="http://mixriofm.uol.com.br/",Mix Rio 102.1 Rio de Janeiro, RJ
 http://26563.live.streamtheworld.com:3690/MIXRIOAAC_SC
-#EXTINF:0,Rádio jangadeiro 88，9 FM country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jangadeiro-889-fm/13520" country="Brazil" codec="AAC" bitrate="128" tags="ecletica,popular" homepage="https://jangadeirofm.com.br/",Rádio jangadeiro 88,9 FM
 https://stream.zeno.fm/xuh02vfzurhvv
-#EXTINF:0,Rádio Amália country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113888q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="fado,folk,local music" homepage="http://www.amalia.fm/",Rádio Amália
 http://centova.radio.com.pt:9496/;
-#EXTINF:0,CBN MACEIÓ country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/CBN_Macei%C3%B3_logo.png" country="Brazil" codec="AAC+" bitrate="32" stream_type="generic" tags="cbn maceio" homepage="https://www.sistemacorreioderadio.com.br/audiocbn",CBN MACEIÓ
 http://v3.directradios.com:8229/stream
-#EXTINF:0,Rádio Centro América 101.5 FM country="Brazil" countrycode="BR" language="Portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://cadena-high-volume.b-cdn.net/uploads/station/vertical_logo/155755294/RONDONOPOLIS.jpg" country="Brazil" codec="AAC" bitrate="64" tags="entertainment,news,music" homepage="https://cafm.com.br/",Rádio Centro América 101.5 FM
 https://centova.svdns.com.br:20111/stream
-#EXTINF:0,Rádio Educadora 91.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio12843_1676385507.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="dance,pop,pop/rock" homepage="https://www.educadorafm.com.br/",Rádio Educadora 91.7 FM
 https://stm22.xcast.com.br:11282/stream
-#EXTINF:0,Radio 019 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radio.app019.com/radio019-tile-512.png" country="Brazil" codec="MP3" bitrate="128" tags="country,empregos,classica,news,regiao 019,variedades" homepage="https://app019.com/radio019/",Radio 019
 https://radio.app019.com/live.mp3
-#EXTINF:0,Rádio Moçambique Antena Nacional country="Mozambique" countrycode="MZ" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="MZ" tvg-language="portuguese" country="Mozambique" codec="MP3" stream_type="generic" tags="news" homepage="https://www.rm.co.mz/rm.co.mz/",Rádio Moçambique Antena Nacional
 https://node.stream-africa.com:8443/AntenaNacional
-#EXTINF:0,Rádio Popular Madeira (101.0 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio_popular.png" country="Portugal" codec="MP3" bitrate="192" tags="pop" homepage="https://rpopular.pt/",Rádio Popular Madeira (101.0 FM)
 https://audio.serv.pt/8018/stream.mp3
-#EXTINF:0,Rádio Café Viola country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil,portuguese" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="sertaneja,country,sertanejo raiz" homepage="https://radiocafeviola.com.br/",Rádio Café Viola
 https://stm6.xcast.com.br:9328/;?1685284162874
-#EXTINF:0,Radio Bitcoin country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiobitcoin.org/icon-512.png" country="Brazil" codec="MP3" tags="bitcoin,brasil,crypto,cryptocurrency,finance,music" homepage="https://radiobitcoin.org/",Radio Bitcoin
 https://stream.radiobitcoin.org/radio
-#EXTINF:0,FUTURA - Rádio de Autor country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radiofutura.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.radiofutura.pt/",FUTURA - Rádio de Autor
 https://s4.radio.co/s7e7b6c165/listen
-#EXTINF:0,105 FM - SP country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="pagode,hip-hop,samba" homepage="https://radio105fm.com.br/",105 FM - SP
 http://www.appradio.app:8010//live
-#EXTINF:0,RTM Brasil country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/sM6aed4N56.jpg" country="Brazil" codec="AAC+" bitrate="32" stream_type="generic" tags="gospel" homepage="https://www.rtmbrasil.org.br/",RTM Brasil
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOTRANSMUNDIALAAC_SC
-#EXTINF:0,CBN Vale country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio14459_1605727774.png" country="Brazil" codec="AAC" bitrate="32" stream_type="generic" tags="news,sports" homepage="https://www.cbnvale.com.br/",CBN Vale
 https://8018.brasilstream.com.br/stream
-#EXTINF:0,Antena 1 Rio de Janeiro， RJ (ZYD 463， 103，7 MHz FM) country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="adult contemporary,latin,jazz,pop" homepage="http://www.antena1rio.com.br/",Antena 1 Rio de Janeiro, RJ (ZYD 463, 103,7 MHz FM)
 http://a1rj.streams.com.br:7801/sm
-#EXTINF:0,MGT GOSPEL country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.mgtradio.net/favicon.ico" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="brasil,crista,gospel,jesus" homepage="https://www.mgtradio.net/",MGT GOSPEL
 https://cast.mgtradio.net/radio/8040/aac
-#EXTINF:0,Rádio Santiago country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" tags="football,news,local radio" homepage="https://www.guimaraesdigital.pt/index.php/informacao/radio-santiago-grid",Rádio Santiago
 http://eu6.fastcast4u.com:5002/stream
-#EXTINF:0,Rádio Itapoan FM 97.5 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="axe,local music,local radio,pagode" homepage="https://www.itapoanfm.com.br/",Rádio Itapoan FM 97.5
 https://cast.radiu.live:9300/stream
-#EXTINF:0,Máquina do Tempo (Internacional) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiomaquinadotempo.com.br/",Máquina do Tempo (Internacional)
 http://servidor28.brlogic.com:8212/live
-#EXTINF:0,Rádio Brasil de Fato country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio63689_1524753430.jpeg" country="Brazil" codec="MP3" bitrate="320" stream_type="generic" tags="eclectic" homepage="https://www.brasildefato.com.br/",Rádio Brasil de Fato
 https://s09.hstbr.net:8238/live
-#EXTINF:0,M80 Rádio – 60s country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://webradiodirectory.com/wp-content/uploads/2021/01/fe90a6d0b5158acae63737fe4b9b204f.jpg" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="60s,70s,80s" homepage="https://m80.iol.pt/",M80 Rádio – 60s
 https://stream-icy.bauermedia.pt/m8060.aac
-#EXTINF:0,Rádio Difusora Bondespachense country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="caipira,international,latin,news,pop,sertaneja,sports" homepage="https://www.difusorabd.com.br/site/",Rádio Difusora Bondespachense
 https://ssl.conectastreaming.com:7040/;
-#EXTINF:0,Rádio Planície 92.8 Moura country="Portugal" countrycode="PT" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="Portuguese" tvg-logo="http://www.radioplanicie.com/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,pop,talkshow" homepage="http://www.radioplanicie.com/",Rádio Planície 92.8 Moura
 http://109.71.41.6:8026/stream
-#EXTINF:0,Antena 2 (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2024/antena-2.png" country="Portugal" codec="AAC" bitrate="262" hls="1" stream_type="hls" tags="classical" homepage="https://www.rtp.pt/play/direto/antena2",Antena 2 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR
-#EXTINF:0,Jovem pan 95，9 FM country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-959-fm/24574" country="Brazil" codec="AAC+" bitrate="128" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/recife-fm",Jovem pan 95,9 FM
 https://cast4.audiostream.com.br:20004/jp95
-#EXTINF:0,91 Rock - Curitiba (web) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="brazilian rock,rock" homepage="https://91rock.com.br/",91 Rock - Curitiba (web)
 http://servidor40.brlogic.com:8044/live
-#EXTINF:0,Rap/Hip Hop country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,portugal,tuga" homepage="http://185.32.188.17:8097/stream",Rap/Hip Hop
 http://185.32.188.17:8097/stream
-#EXTINF:0,Jovem Pan BH country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://jpimg.com.br/uploads/2024/02/avatar-belo-horizonte-rgb-500x500.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,music,pop" homepage="https://jovempan.com.br/afiliada/bh-fm",Jovem Pan BH
 https://8062.brasilstream.com.br/mp3
-#EXTINF:0,Radio Prata FM country="Brazil" countrycode="BR" language="portuguese,português  brasil" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese,português  brasil" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" tags="news,country" homepage="https://radiopratafm.com.br/",Radio Prata FM
 https://r15.ciclano.io/proxy/radiopr2/stream
-#EXTINF:0,Radio Comercial Rock country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/79496.v16.png" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="rock" homepage="https://radiocomercial.pt/",Radio Comercial Rock
 https://stream-icy.bauermedia.pt/rcrock.aac
-#EXTINF:0,Central FM 104.9 country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://www.centralfmquixada.com.br/_next/image?url=%2Flogo_central.png&w=256&q=75" country="Brazil" codec="AAC+" bitrate="128" homepage="https://www.centralfmquixada.com.br/",Central FM 104.9
 https://stream3.svrdedicado.org/8174/stream?1785033180115=
-#EXTINF:0,101.9 Radio Educativa - Campinas country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop & samba - antigas" homepage="http://www.educativa.fm.br/",101.9 Radio Educativa - Campinas
 http://streaming.ima.sp.gov.br:8000/educativa.mp3
-#EXTINF:0,102.3 FM Porto Alegre ZYD566 language="Portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-language="Portuguese" tvg-logo="https://cdn-profiles.tunein.com/s147113/images/logoq.jpg?t=155051" codec="UNKNOWN" bitrate="1000" hls="1" tags="ac,latin,rock" homepage="http://1023.clicrbs.com.br/",102.3 FM Porto Alegre ZYD566
 http://1192747t.ha.azioncdn.net/primary/ita_poa.sdp/playlist.m3u8
-#EXTINF:0,FM Rio Jaguaribe 104.5 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://fmriojaguaribe.com.br/assets/images/logo-v2.png" country="Brazil" codec="AAC+" bitrate="128" tags="jaguaribe" homepage="https://fmriojaguaribe.com.br/",FM Rio Jaguaribe 104.5
 https://sws.onradio.biz:9972/stream
-#EXTINF:0,Rádio Fé Angola country="Angola" countrycode="AO" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="AO" tvg-language="portuguese" tvg-logo="https://zeno.fm/favicon.ico" country="Angola" codec="MP3" bitrate="128" stream_type="generic" tags="religiao" homepage="https://zeno.fm/radio/radio-fe-angola/",Rádio Fé Angola
 http://stream-284.surfernetwork.com/gsndh1xvczetv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnc25kaDF4dmN6ZXR2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjJBRkg2Zm5NVFd5elZMemM2UGZYQ2ciLCJpYXQiOjE3OTA0MjkxMDIsImV4cCI6MTc5MDQyOTE2Mn0.47peskc_qTvqmvKssq2UBke7t9sYwCSB1JGRTgpuljE
-#EXTINF:0,Educativa Inatel country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://inatel.br/radio/images/logo-sobre-a-radio.webp" country="Brazil" codec="MP3" bitrate="128" tags="adult contemporary,oldies" homepage="https://inatel.br/radio/",Educativa Inatel
 https://educativainatel.radioca.st/stream
-#EXTINF:0,Radio Nova country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radionova.fm/favicon.ico" country="Portugal" codec="MP3" bitrate="128" tags="culture,news,pop" homepage="http://www.radionova.fm/",Radio Nova
 http://centova.radios.pt:9528/
-#EXTINF:0,voz do esporte 2 country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="esportes,esportes futebol" homepage="https://vozdoesporte.com.br/",voz do esporte 2
 https://paineldj.com.br:20172/stream
-#EXTINF:0,Radio Pampa FM 97，5 - Porto Alegre country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="48" stream_type="generic" tags="news" homepage="http://www.radiopampa.com.br/",Radio Pampa FM 97,5 - Porto Alegre
 http://cast4.audiostream.com.br:8653/aac
-#EXTINF:0,RFM LATINAS country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="latin" homepage="https://rfm.sapo.pt/",RFM LATINAS
 https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac
-#EXTINF:0,RDP Africa (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/rdp-africa.jpg" country="Portugal" codec="AAC" bitrate="170" hls="1" stream_type="hls" tags="africa,antena 1,portugal,portuguese,portugues,rdp,rdp africa,rtp" homepage="https://www.rtp.pt/play/direto/rdpafrica",RDP Africa (Portugal)
 https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
-#EXTINF:0,Rádio MEO Music country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81786q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,pop,rock,top 40" homepage="http://radiomeomusic.meo.pt/",Rádio MEO Music
 http://centova.radio.com.pt:8495/;
-#EXTINF:0,Hiper FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.hiper.fm/apple-touch-icon.png?v=qaqbm5nz6j" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,pop,top 40" homepage="http://www.hiper.fm/",Hiper FM
 http://195.23.85.126:9500/;
-#EXTINF:0,Rádio Sertaneja Top country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio25503_1725610340.jpg" country="Brazil" codec="MP3" bitrate="128" tags="sertaneja,sertanejo raiz" homepage="https://laut.fm/radiosertanejatop",Rádio Sertaneja Top
 https://radiosertanejatop.stream.laut.fm/radiosertanejatop?1771935991274
-#EXTINF:0,92 FM (Porto Alegre) country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://92radio.clicrbs.com.br/wp-content/uploads/2019/09/92_2-150x150.png" country="Brazil" codec="UNKNOWN" bitrate="1000" hls="1" stream_type="hls" homepage="http://92radio.clicrbs.com.br/",92 FM (Porto Alegre)
 https://1592747t.ha.azioncdn.net/primary/92fm.sdp/playlist.m3u8
-#EXTINF:0,Classic Pan country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/logos-player/classicpan.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,greatest hits,music,pop" homepage="https://jovempan.com.br/classic-pan",Classic Pan
 https://stream.zeno.fm/rtk4pzcome3vv
-#EXTINF:0,Rádio Bateu Saudade country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do braasil,portuguese,português  brasil" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do braasil,portuguese,português  brasil" tvg-logo="https://www.radiobateusaudade.com.br/favicon.png" country="Brazil" codec="MP3" bitrate="128" tags="80's,90s,anos 80,anos 90,flashback,love songs,lovesongs,romantic,romantica" homepage="https://www.radiobateusaudade.com.br/",Rádio Bateu Saudade
 https://kauankubaski.stream.laut.fm/kauankubaski
-#EXTINF:0,Jovem pan 104，1 FM country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1041-fm/13348" country="Brazil" codec="AAC+" bitrate="128" tags="jovem,pop rock" homepage="http://manaus.jovempanfm.com.br/",Jovem pan 104,1 FM
 https://shout25.crossradio.com.br:18022/stream
-#EXTINF:0,Radio Fado de Coimbra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="fado" homepage="https://www.radiofadodecoimbra.pt/",Radio Fado de Coimbra
 https://nl.digitalrm.pt:8048/stream
-#EXTINF:0,SpaceSex 93.1 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://hfnews.com.br/wp-content/uploads/2026/02/Untitled-1.png" country="Brazil" codec="AAC+" bitrate="96" tags="eletronic,retro,pop" homepage="https://hfnews.com.br/spacesex/",SpaceSex 93.1
 https://8846.brasilstream.com.br/stream
-#EXTINF:0,Rádio Band 106.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio10362_1526480554.jpg" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="pagode,popular,samba,country" homepage="https://www.bandfmcampinas.com/",Rádio Band 106.7 FM
 https://stm2.xcast.com.br:11264/stream
-#EXTINF:0,RFM DANCE IT country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="dance" homepage="https://rfm.sapo.pt/",RFM DANCE IT
 https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac
-#EXTINF:0,Liderança FM 105.9 country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://instagram.ffor4-1.fna.fbcdn.net/v/t51.2885-19/466340833_3954076511537270_5453908475429171672_n.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44ODYuZXhwZXJpbWVudGFsIn0&_nc_ht=instagram.ffor4-1.fna.fbcdn.net&_nc_cat=102&_nc_oc=Q6cZ2gG4PNftft4C5tH-EBTf8msqyxkfoehMBXuDSovL1MEWp7N-IYgQZ3d9xj-wm7L5izexHd-SHn64ft9ZWgmcUOsp&_nc_ohc=5pWvNILgQ8UQ7kNvwG50X0t&_nc_gid=PCT8gXxEnXoNrvVCfLtHDg&edm=AP4sbd4BAAAA&ccb=7-5&oh=00_AQCWtKHqNg35UiY1yx_9RiMsiHTllPymqQJ7torX7ZdZxA&oe=6A6B39A9&_nc_sid=7a9f4b" country="Brazil" codec="MP3" bitrate="64" homepage="https://www.instagram.com/liderancaquixada/?hl=en",Liderança FM 105.9
 http://stream.notoris.com.br:8472/stream?1785032475212=
-#EXTINF:0,Noroeste FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="128" tags="country" homepage="https://sites.google.com/view/noroestefm",Noroeste FM
 https://stream.zeno.fm/jdet3xofeifvv
-#EXTINF:0,Rádio Imaculada FM country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio15717_1686746735.png" country="Brazil" codec="MP3" bitrate="128" tags="catolica" homepage="https://www.miliciadaimaculada.org.br/",Rádio Imaculada FM
 https://radio.saopaulo01.com.br:10863/stream
-#EXTINF:0,Grande Rio FM 99，1 Penedo country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-grande-rio-fm-991/26140" country="Brazil" codec="AAC" bitrate="96" tags="ecletica,music" homepage="https://radiogranderiofm.websitenoar.net/",Grande Rio FM 99,1 Penedo
 https://hts07.brascast.com:10708/live
-#EXTINF:0,M80 Rádio – Indie country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://webradiodirectory.com/wp-content/uploads/2021/01/bb1443327bbcc1a1ef97d0668929c581.jpg" country="Portugal" codec="AAC" bitrate="128" stream_type="aac_direct" tags="alternative,rock" homepage="https://m80.iol.pt/",M80 Rádio – Indie
 https://stream-icy.bauermedia.pt/m80indie.aac
-#EXTINF:0,Primeira Linha Web Rádio country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="64" stream_type="aac_direct" tags="adulta" homepage="https://primeiralinhawebradio.com/",Primeira Linha Web Rádio
 https://rrdns-megasistema.webnow.com.br/diario.aac?v=5499
-#EXTINF:0,Antena 1  - Porto Alegre country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.antena1.com.br/apple-touch-icon.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://www.antena1.com.br/",Antena 1  - Porto Alegre
 https://antenaone.crossradio.com.br/stream/1
-#EXTINF:0,Radio Soft Tribuna FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://framerusercontent.com/images/pcPyZM67mrS4QeJa70mvnSJOawM.png" country="Brazil" codec="AAC" bitrate="48" stream_type="generic" tags="retro" homepage="https://www.tribunafm.com.br/",Radio Soft Tribuna FM
 https://ice.fabricahost.com.br/tribunafm
-#EXTINF:0,Meio Norte FM 96.7 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" homepage="http://fmmeionortequixada.com.br/",Meio Norte FM 96.7
 https://webradio.amsolution.com.br/radio/8200/quixada
-#EXTINF:0,Pontal FM 91.5 FM country="Brazil" countrycode="BR" language="Portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="AAC" bitrate="64" homepage="https://www.pontalfm.com.br/",Pontal FM 91.5 FM
 https://9128.brasilstream.com.br/stream?origem=site
-#EXTINF:0,Rádio Gospel Hits country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://webradio.bsoundradio.com.br/api/station/gospelhits/art/-1" country="Brazil" codec="AAC" bitrate="64" tags="christian,gospel,pop,rock,worship" homepage="https://radiogospelhits.com.br/",Rádio Gospel Hits
 https://webradio.bsoundradio.com.br/listen/gospelhits/live
-#EXTINF:0,Radio MAX Correio FM 99.1 Souza - PB country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.correiosat.com.br/img/logo_correiosat.svg" country="Brazil" codec="AAC+" bitrate="128" tags="esportes,muscat,news,sports" homepage="https://www.correiosat.com.br/",Radio MAX Correio FM 99.1 Souza - PB
 http://stm22.xcast.com.br:9166/stream
-#EXTINF:0,Jovem pan 103，1 FM Caruaru country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1013-fm/24305" country="Brazil" codec="AAC+" bitrate="128" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/caruaru-fm",Jovem pan 103,1 FM Caruaru
 https://cast4.audiostream.com.br:20003/jp101
-#EXTINF:0,VINTAGE 70 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_5eec78e1465e4cc6886ecfab8dc316b9~mv2.png/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/968b35_5eec78e1465e4cc6886ecfab8dc316b9~mv2.png" country="Brazil" codec="MP3" bitrate="128" tags="anos 70,anos 80" homepage="https://www.webvintageradio.com/",VINTAGE 70
 https://servidor22.brlogic.com:7062/live
-#EXTINF:0,FOQO country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn.shopk.it/assets/logo/shopkit-abbr-black-64x64.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,metal,hip-hop,house,pop,rock" homepage="http://www.foqo.pt/",FOQO
 http://185.32.188.17:8003/stream
-#EXTINF:0,Rádio IBNJ Paris country="France" countrycode="FR" language="French, Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="French, Portuguese" tvg-logo="https://stmplay.com/favicon.ico" country="France" codec="MP3" bitrate="128" tags="gospel" homepage="https://radioibnjparis.com/",Rádio IBNJ Paris
 https://stmplay.com/listen/radioibnj/radio.mp3
-#EXTINF:0,Rádio Ondas de Portugal country="Andorra" countrycode="AD" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="AD" tvg-language="portuguese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKoZnDF2FXEnZEimEZpmzDFSFwk7Jsera-ZF5RFkQErA&s=10" country="Andorra" codec="MP3" bitrate="128" tags="fado,folk,pimba,pop",Rádio Ondas de Portugal
 https://ssl.ndvendas.eu:9538/stream.mp3/;
-#EXTINF:0,Jovem pan 101，3 FM Maringá country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1013-fm/8801" country="Brazil" codec="AAC+" bitrate="64" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/maringa-fm",Jovem pan 101,3 FM Maringá
 https://shout35.crossradio.com.br:18040/stream
-#EXTINF:0,Rádio Regional - Mirandela country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" country="Portugal" codec="MP3" bitrate="128" tags="80s,hits,news,music,oldies,pop,sports,top,top 40,world" homepage="https://radioregional.pt/",Rádio Regional - Mirandela
 https://play.radioregional.pt/stream/4/
-#EXTINF:0,Rádio Livre som country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="http://radiolivresom.com.br/admin/assets/img/logo.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="local radio,variety" homepage="https://www.radiolivresom.com.br/",Rádio Livre som
 https://server19.srvsh.com.br:8934/stream
-#EXTINF:0,Radio Maria Brazil country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.radiomaria.org.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,christian,talk" homepage="https://www.radiomaria.org.br/",Radio Maria Brazil
 http://dreamsiteradiocp.com:8064/stream
-#EXTINF:0,Rádio Atalaia country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.radioatalaia.pt/images/apple-touch-icon.png" country="Portugal" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.radioatalaia.pt/",Rádio Atalaia
 https://mpc.my-control-panel.eu/stream/radioatalaia
-#EXTINF:0,Posto Emissor do Funchal (PEF) - Canal 1 OM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2026/pef-am.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="madeira,portugal,portuguese" homepage="https://www.pef.pt/",Posto Emissor do Funchal (PEF) - Canal 1 OM
 https://centova.radio.com.pt/proxy/422?mp=/stream;
-#EXTINF:0,ABC Portugal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="latin,world" homepage="http://www.abcportugal.pt/",ABC Portugal
 http://centova.radio.com.pt:8547/;
-#EXTINF:0,Rádio Maravilha 89.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio269259_1752093044.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="gospel" homepage="https://89maravilhafm.com/",Rádio Maravilha 89.1 FM
 https://stm19.srvstm.com:7080/stream?1771884971836
-#EXTINF:0,Antena 1 Fado country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/1022-000919141305.png?q=10&v=3&w=120" country="Portugal" codec="MP3" stream_type="mp3_direct" tags="fado" homepage="https://www.rtp.pt/play/direto/antena1fado",Antena 1 Fado
 http://radiocast.rtp.pt/antena1fado80a.mp3
-#EXTINF:0,Alternativa FM Quixadá 93.7 country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://alternativafmquixada.redederadio.com.br/public/12899-2025-11-04.jpg" country="Brazil" codec="MP3" bitrate="128" tags="ecletica" homepage="https://alternativafmquixada.redederadio.com.br/",Alternativa FM Quixadá 93.7
 https://srv1.braudio.com.br:7412/stream
-#EXTINF:0,Rádio Bandeirantes 85.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio10412_1630622638.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="journalism,soccer" homepage="https://www.radiobandeirantescampinas.com.br/",Rádio Bandeirantes 85.7 FM
 https://stm23.xcast.com.br:11284/stream
-#EXTINF:0,Rádio NoAr country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="popular music" homepage="https://radionoar.pt/",Rádio NoAr
 https://radios.justweb.pt/8034/stream
-#EXTINF:0,Jovem pan 100，9 FM feira de Santana country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1009-fm/13358" country="Brazil" codec="AAC+" bitrate="128" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/feiradesantana-fm",Jovem pan 100,9 FM feira de Santana
 https://8046.brasilstream.com.br/stream
-#EXTINF:0,AfriRádio country="Angola" countrycode="AO" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="AO" tvg-language="portuguese" country="Angola" codec="MP3" bitrate="128" stream_type="generic" homepage="https://afriradio.co.ao/",AfriRádio
 https://cast4.asurahosting.com/proxy/afriradi/stream
-#EXTINF:0,Sucesso FM 88，3 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://public-rf-upload.minhawebradio.net/17549/program/7d841a5fa803032a7e8656166559739f.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="brasil,funk,nova friburgo,pagode,pop,rio de janeiro,country" homepage="https://sucessofm.com.br/",Sucesso FM 88,3
 https://servidor36.brlogic.com:8300/live?1696916321806
-#EXTINF:0,Rádio Nacional Rio de Janeiro country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" country="Brazil" codec="AAC" bitrate="235" hls="1" tags="brazilian,latin,news,sports,talk" homepage="https://radios.ebc.com.br/nacionalrioam",Rádio Nacional Rio de Janeiro
 https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8
-#EXTINF:0,Rádio USP 93.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio14248_1676304953.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="varieties" homepage="http://usp.br/radiousp/",Rádio USP 93.7 FM
 https://flow.emm.usp.br:8008/radiousp-128.mp3
-#EXTINF:0,Rádio Pão Diário country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" tags="gospel" homepage="https://paodiario.org.br/radio-pao-diario/",Rádio Pão Diário
 https://servidor24.brlogic.com:8808/live
-#EXTINF:0,97 FM Natal country="Brazil" countrycode="BR" language="portuguese,pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese,pt-br" country="Brazil" codec="MP3" bitrate="128" tags="arrocha,forro,forro e sertanejo,pisadinha,pop,country,vaquejada" homepage="https://97fmnatal.com.br/",97 FM Natal
 https://azevedo.jmvstream.com/stream
-#EXTINF:0,Rádio Gospel country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="gospel" homepage="http://www.gospel.fm.br/",Rádio Gospel
 http://148.72.158.239:8120/live
-#EXTINF:0,Rádio AMC country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese,português  brasil" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese,português  brasil" tvg-logo="https://radioamc.com.br/shared/amclogo.png" country="Brazil" codec="AAC+" bitrate="104" tags="anime,pop,jrock" homepage="https://radioamc.com.br/",Rádio AMC
 https://radioamc.com.br/stream/amc
-#EXTINF:0,M80 Rádio – Pop country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="70s,80s,90s,pop" homepage="https://m80.iol.pt/",M80 Rádio – Pop
 https://stream-icy.bauermedia.pt/m80pop.aac
-#EXTINF:0,M80 Rádio – Dance country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="70s,80s,90s,dance" homepage="https://m80.iol.pt/",M80 Rádio – Dance
 https://stream-icy.bauermedia.pt/m80dance.aac
-#EXTINF:0,Rádio Águia FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" tags="gospel" homepage="https://zeno.fm/radio/aguia-fm-fortaleza/",Rádio Águia FM
 https://stream-178.surfernetwork.com/zg2qr00vrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZzJxcjAwdnJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkQ3bFFVVXc0VHVLck5HaWVQSk9HcVEiLCJpYXQiOjE3ODIzMjk1NTUsImV4cCI6MTc4MjMyOTYxNX0.beDDfBuAZOI-y4FLmk_42_KkrfUAd0CGfiorOSC2L5w
-#EXTINF:0,Rádio Ótima 95.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13788_1646778590.png" country="Brazil" codec="AAC+" bitrate="48" stream_type="generic" tags="hits,popular" homepage="https://www.otimafm.com.br/",Rádio Ótima 95.5 FM
 https://ice.fabricahost.com.br/otimafm955
-#EXTINF:0,Mix FM 98，3 Maceió country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-mix-983-fm/13177" country="Brazil" codec="MP3" bitrate="128" tags="jovem,pop rock" homepage="http://98fmmaceio.com.br/",Mix FM 98,3 Maceió
 https://virtues.live:8184/stream
-#EXTINF:0,Rádio Verde Oliva - Resende country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio203158_1707503509.jpg" country="Brazil" codec="AAC" bitrate="48" homepage="https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva",Rádio Verde Oliva - Resende
 https://ice.fabricahost.com.br/verdeolivaresende
-#EXTINF:0,Radio Capital 87.9 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" homepage="https://www.capitalfmpalmas.webradios.net/",Radio Capital 87.9 FM
 https://sv11.hdradios.net:6928/stream
-#EXTINF:0,Ouro Verde FM Easy 105.5 country="Brazil" countrycode="BR" language="brazilian portuguese,pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,pt-br" tvg-logo="https://ouroverdefm.com.br/wp-content/uploads/2022/11/favicon-150x150.png" country="Brazil" codec="AAC" bitrate="64" tags="brasil,latin,oldies,curitiba,ouro verde,parana,pop,pop rock" homepage="https://ouroverdefm.com.br/",Ouro Verde FM Easy 105.5
 https://8522.brasilstream.com.br/stream
-#EXTINF:0,Rádio Zig Zag country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-zig-zag.png" country="Portugal" codec="AAC" bitrate="173" hls="1" stream_type="hls" tags="criancas,kids,portugal,portuguese,portugues,rdp,rtp" homepage="https://www.rtp.pt/play/zigzag/direto/radio",Rádio Zig Zag
 https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
-#EXTINF:0,Rádio Universitária do Minho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.rum.pt/_nuxt/icons/icon_64.08fe96.png" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="local music,world" homepage="http://www.rum.pt/",Rádio Universitária do Minho
 http://centova.radio.com.pt:9558/;
-#EXTINF:0,NiTfm country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.nit.pt/wp-content/themes/nit-sage-v2/dist/images/favicon/favicon-128.png" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="pop rock,rock" homepage="https://www.nit.pt/",NiTfm
 https://sp0.redeaudio.com/8028/stream/
-#EXTINF:0,Rádio Universitária UMinho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/773/rum-radio-universitaria-do-minho.b70e0901.png" country="Portugal" codec="MP3" bitrate="192" tags="alternative,universitaria" homepage="https://www.rum.pt/",Rádio Universitária UMinho
 http://centova.radio.com.pt:9558/stream
-#EXTINF:0,Pajuçara FM 103，7 Maceió country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-pajucara-1037-fm/14126" country="Brazil" codec="MP3" bitrate="128" tags="ecletica,popular" homepage="https://www.tnh1.com.br/103/",Pajuçara FM 103,7 Maceió
 https://cast3.hoost.com.br:8679/stream
-#EXTINF:0,Rádio C country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://cordeiroplasticos.com.br/radioc1.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://toligado.net.br/",Rádio C
 https://stm5.painelcast.com:7578/stream
-#EXTINF:0,antena 1 portugal country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/antena-1.png" country="Portugal" codec="AAC" bitrate="193" hls="1" stream_type="hls" homepage="https://www.rtp.pt/play/direto/antena1",antena 1 portugal
 http://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8
-#EXTINF:0,Lobo web rádio Penedo country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="http://play.radios.com.br/228029" country="Brazil" codec="AAC+" bitrate="64" tags="gospel music" homepage="https://www.radiolobo.com.br/",Lobo web rádio Penedo
 http://stm21.srvaudio.com.br:9358/stream
-#EXTINF:0,Rádio Ziggy - Rock Brasil (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/fYN5mfBr/94405-v2.jpg" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="latin,rock" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - Rock Brasil (MP3)
 http://stream.zeno.fm/0y68rshdreruv
-#EXTINF:0,Rádio Terra Nova country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s171052q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,pop,top 40" homepage="http://www.terranova.pt/",Rádio Terra Nova
 http://centova.radio.com.pt:9404/;
-#EXTINF:0,Rádio Vida FM 97.1 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,variety" homepage="http://www.vidafm.com/",Rádio Vida FM 97.1
 http://centova.radio.com.pt:9482/;
-#EXTINF:0,97 Rock Web Radio country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="alternative,rock,rock-pop" homepage="https://www.97rockwebradio.com/",97 Rock Web Radio
 http://euroticast5.euroti.com.br:8094/stream?1696889015855
-#EXTINF:0,baiana fm 89.3 country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil,portuguese,português  brasil,português (brasil)" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil,portuguese,português  brasil,português (brasil)" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="esportes,music,news" homepage="https://baianafm.com.br/",baiana fm 89.3
 https://cast.radiu.live:8903/stream
-#EXTINF:0,Rádio XL country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,pop" homepage="https://radioxlfm.pt/",Rádio XL
 https://radios.justweb.pt/8002/stream
-#EXTINF:0,Rádio 89.3 FM Imbituba country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://www.ouvir89.com.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="64" tags="brega,esportes,forro,gauchesca,news,latin,country,sports" homepage="https://www.ouvir89.com.br/",Rádio 89.3 FM Imbituba
 https://live.paineldj.com.br/proxy/radiofm89f?mp=/stream
-#EXTINF:0,Alerta Penedo country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica" homepage="https://www.alertapenedo.com.br/",Alerta Penedo
 http://stm28.srvaudio.com.br:11706/stream
-#EXTINF:0,Radio Cantinho da Madeira country="Portugal" countrycode="PT" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="Portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,local radio" homepage="http://www.cantinhodamadeira.pt/",Radio Cantinho da Madeira
 http://109.71.41.6:8129/stream
-#EXTINF:0,Ebnézer Rádio country="Angola" countrycode="AO" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="AO" tvg-language="portuguese" country="Angola" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="http://www.shaloministerio.org/",Ebnézer Rádio
 http://08.stmip.net:10028/;;
-#EXTINF:0,Rádio Shekinah Só Louvor country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/md/radio15612_1701426271.jpg" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="gospel" homepage="http://www.shekinahfm.com.br/",Rádio Shekinah Só Louvor
 https://player.voxpainel.com.br/proxy/7076
-#EXTINF:0,Rádio 107.1 FM country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese,pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese,pt-br" tvg-logo="https://play-lh.googleusercontent.com/SRyINe6Tu9JsYL_42Vjnw9mCz9Ypj5NF8TmxJVpTKvnC2xqlmg7hmqFTetwGmOt-d1R7FvWbPH-v7u3jPnnS9Q" country="Brazil" codec="AAC+" bitrate="128" tags="80s,90s,brazilian music,charme,edm,freestyle,funk antigo,funk melody,house,international,latin,latin freestyle,miami bass,national,pop,r&b,rnb,rock" homepage="https://radio107fmrio.com.br/",Rádio 107.1 FM
 https://servidor25.brlogic.com:7024/live
-#EXTINF:0,Difusora 93，3 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-difusora-933-fm/13036" country="Brazil" codec="AAC+" bitrate="128" tags="jornalismo,popular" homepage="http://www.izp.al.gov.br/",Difusora 93,3 FM Maceió
 https://radio.saopaulo01.com.br/9348/stream
-#EXTINF:0,Rádio Amigos do Rock country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://www.wix.com/favicon.ico" country="Brazil" codec="AAC+" bitrate="72" stream_type="generic" homepage="https://radioamigosdorock.wixsite.com/radio-amigos-do-ro-1",Rádio Amigos do Rock
 https://stm25.srvaudio.com.br:11358/;
-#EXTINF:0,98 Rock country="Brazil" countrycode="BR" language="portuguese,português (brasil)" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese,português (brasil)" country="Brazil" codec="AAC" bitrate="64" tags="rock" homepage="https://rede98.com.br/",98 Rock
 https://8185.brasilstream.com.br/stream
-#EXTINF:0,M80 Rádio – Portugal country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://webradiodirectory.com/wp-content/uploads/2021/01/f506762ed247f010c6c41c494c279e57.jpg" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="portuguese music,portuguese pop,portugues" homepage="https://m80.iol.pt/",M80 Rádio – Portugal
 https://stream-icy.bauermedia.pt/m80nacional.aac
-#EXTINF:0,EP FM Araraquara country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.epfm.com.br/img/logo.svg" country="Brazil" codec="AAC" bitrate="64" tags="pop" homepage="https://www.epfm.com.br/",EP FM Araraquara
 https://8345.brasilstream.com.br/stream?rand=dITCD
-#EXTINF:0,Jornal web rádio de Penedo country="Brazil" countrycode="BR" language="pt-br" codec="OGG"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-web-jornal-de-penedo/29336" country="Brazil" codec="OGG" tags="ecletica" homepage="http://jornaldepenedoal.com/",Jornal web rádio de Penedo
 https://09.stmip.net:2380/stream
-#EXTINF:0,Rádio MEC AM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F49%2F1%2Fradio-mec-logo-png_seeklogo-494149.png&f=1&nofb=1&ipt=27ab00eb7c162df6795eb22aa64d4ce46646ba94477f562bb2907be4ba990d63" country="Brazil" codec="AAC" bitrate="307" hls="1" stream_type="hls" tags="instrumental,jazz,latin,public radio" homepage="https://radios.ebc.com.br/mecamrio",Rádio MEC AM
 https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8
-#EXTINF:0,Jovem pan 107，5 FM Belém country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1075-fm/266119" country="Brazil" codec="MP3" bitrate="128" tags="jovem,pop rock,top 40" homepage="https://jovempan.com.br/afiliada/belem-fm#",Jovem pan 107,5 FM Belém
 https://radio01.zas.media/8038/stream
-#EXTINF:0,Nova Brasil 106，5 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-nova-brasil-1065-fm/124924" country="Brazil" codec="AAC+" bitrate="48" tags="adult contemporary,hits,latin" homepage="https://novabrasilfm.com.br/",Nova Brasil 106,5 FM Maceió
 https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet
-#EXTINF:0,Guararema 103.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="256" homepage="https://onlineradiobox.com/br/guararema1035/?cs=br.guararema1035&played=1",Guararema 103.5 FM
 https://srv1.braudio.com.br:7020/;
-#EXTINF:0,Jovem pan 91，3 FM country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-913-fm/11272" country="Brazil" codec="AAC" bitrate="48" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/salvador-fm",Jovem pan 91,3 FM
 https://e-spo-101.fabricahost.com.br/jpsalvador?f=1781720454N01KVBD156X2QB7Q3HVYGECQMZ5&tid=01KVBD156XN96YD5591R27V2R9
-#EXTINF:0,Alagoas FM 102，5 Penedo country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-alagoas-1025-fm/285922" country="Brazil" codec="AAC+" bitrate="64" tags="jornalismo(all news)" homepage="https://fmalagoas.com.br/",Alagoas FM 102,5 Penedo
 https://stm26.xcast.com.br:11260/stream
-#EXTINF:0,CBN Floripa country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" homepage="https://cbntotal.com.br/",CBN Floripa
 https://26673.live.streamtheworld.com/CBN_FLOAAC.aac
-#EXTINF:0,IA Music & News - Português country="France" countrycode="FR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="portuguese" country="France" codec="MP3" bitrate="128" tags="aimusic,info,news" homepage="https://iaradio.eu/",IA Music & News - Português
 https://ianewspt.ice.infomaniak.ch/ianewspt-128.mp3
-#EXTINF:0,Cultura AM 1260 country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://sonicpanel.oficialserver.com/favicon.ico" country="Brazil" codec="AAC+" bitrate="24" stream_type="generic" homepage="https://www.radioculturaam1260.com.br/",Cultura AM 1260
 https://sonicpanel.oficialserver.com/9990/stream
-#EXTINF:0,96 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-96-maceio-fm/18335" country="Brazil" codec="AAC" bitrate="128" tags="ecletica,hits,popular" homepage="https://96noticias.com.br/",96 FM Maceió
 https://streaming.livespanel.com:20096/radio96fm
-#EXTINF:0,Antena 3 Madeira (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-3-madeira.png" country="Portugal" codec="AAC" bitrate="168" hls="1" stream_type="hls" tags="antena 1,madeira,music,rdp,rtp" homepage="https://www.rtp.pt/play/direto/antena3madeira",Antena 3 Madeira (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
-#EXTINF:0,Antena 1 Madeira (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-1-madeira.png" country="Portugal" codec="AAC" bitrate="192" hls="1" stream_type="hls" tags="antena 1 madeira,madeira,news,rdp,rdp madeira,rtp" homepage="https://www.rtp.pt/play/direto/antena1madeira",Antena 1 Madeira (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
-#EXTINF:0,105.4 Cascais - O Rock da Linha country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.1054cascais.com/img/cover.jpg" country="Portugal" codec="MP3" bitrate="256" stream_type="generic" tags="rock" homepage="https://www.1054cascais.com/",105.4 Cascais - O Rock da Linha
 https://play.radioregional.pt:8220/stream/2/;;/stream.mp3
-#EXTINF:0,Rádio Clube de Sintra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radiorcs.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="gospel,news,variety" homepage="http://www.radiorcs.pt/",Rádio Clube de Sintra
 http://centova.radio.com.pt:8445/;
-#EXTINF:0,Antena 2 Jazzin (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-jazzin.png" country="Portugal" codec="AAC" bitrate="171" hls="1" stream_type="hls" tags="jazz" homepage="https://www.rtp.pt/play/direto/antena2jazzin",Antena 2 Jazzin (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
-#EXTINF:0,Rádio Difusora de Imbituba 100.3 FM country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZM5fH4HgyCjkpqDmHx-okcdRH_YvHi56Asg&s" country="Brazil" codec="MP3" bitrate="192" tags="brega,esportes,gauchesca,news,latin,country" homepage="https://www.instagram.com/difusorafm100.3imbituba/",Rádio Difusora de Imbituba 100.3 FM
 http://r13.ciclano.io:8927/stream
-#EXTINF:0,Morena FM Easy country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://tudoradio.com/img/uploads/radios/5d8e83522fc9e.png" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" homepage="https://tudoradio.com/player/radio/2375-morena-fm-easy",Morena FM Easy
 https://centova.svdns.com.br:20110/stream
-#EXTINF:0,Atlântida - ATL country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="UNKNOWN" bitrate="1000" hls="1" stream_type="hls" tags="m3u8" homepage="http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8",Atlântida - ATL
 http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8
-#EXTINF:0,93.3 FM (Barbacena) country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://93fmbq.com.br/wp-content/uploads/2024/01/Logo-93-negativa-1.png" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="latin,news" homepage="https://93fmbq.com.br/",93.3 FM (Barbacena)
 https://sws.onradio.biz/8126/stream?1746145643130
-#EXTINF:0,Rádio Marginal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25146q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="jazz" homepage="http://www.marginal.fm/",Rádio Marginal
 http://centova.radio.com.pt:8499/;
-#EXTINF:0,Rádio Portalegre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radioportalegre.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,pop,top 40" homepage="http://www.radioportalegre.pt/",Rádio Portalegre
 http://centova.radio.com.pt:9492/;
-#EXTINF:0,RFM TOCA PORTUGAL country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="portuguese music" homepage="https://rfm.sapo.pt/",RFM TOCA PORTUGAL
 https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac
-#EXTINF:0,OXIGÉNIO 102.6 FM country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.oxigenio.fm/wp-content/uploads/2018/11/cropped-favicon-180x180.png" country="Portugal" codec="AAC" bitrate="192" stream_type="generic" homepage="https://www.oxigenio.fm/",OXIGÉNIO 102.6 FM
 http://proic1.evspt.com/oxigenio_aac
-#EXTINF:0,Rádio Almenara FM country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://play-lh.googleusercontent.com/IM2SRSSvwJFUFxfwfdIys1lxmtRKXzk-NDslvtMTh88eUFECR665sVyZVD9FLF-iS7pc" country="Brazil" codec="AAC" bitrate="64" tags="country" homepage="https://radioalmenarafm.com.br/",Rádio Almenara FM
 https://8247.brasilstream.com.br/stream?rand=DRo5m
-#EXTINF:0,Smooth Jazz Portugal country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://bauermedia.pt/favicon.ico" country="Portugal" codec="AAC" bitrate="128" hls="1" stream_type="hls" tags="jazz" homepage="https://bauermedia.pt/smoothfm/smooth-jazz",Smooth Jazz Portugal
 https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
-#EXTINF:0,Rádio Valdevez country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84205q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://www.radiovaldevez.com/",Rádio Valdevez
 http://centova.radios.pt:9508/stream
-#EXTINF:0,Gazeta FM 94，1 Maceió country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-gazeta-941-fm/13291" country="Brazil" codec="MP3" bitrate="128" tags="ecletica,popular" homepage="http://www.gazetafmmaceio.com.br/",Gazeta FM 94,1 Maceió
 https://www.appradio.app:8061/stream
-#EXTINF:0,Espacial FM - Pará de Minas 105.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="latin,gerais,minas" homepage="http://www.jcnoticias.com.br/",Espacial FM - Pará de Minas 105.5 FM
 http://paineldj4.com.br:8300/stream.mp3?type=.mp3
-#EXTINF:0,Rádio Marumby country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiomarumby.com.br/wp-content/uploads/2021/08/favicon-marumby.png" country="Brazil" codec="AAC" bitrate="64" hls="1" stream_type="hls" tags="radio cristiana" homepage="http://www.radiomarumby.com/",Rádio Marumby
 http://wz4.dnip.com.br/marumbyaac/marumbyaac.stream/playlist.m3u8
-#EXTINF:0,Rádio Manawa country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://manawa.com.br/favicon.ico" country="Brazil" codec="AAC" bitrate="64" stream_type="mp3_direct" tags="eletronica,latin,rock" homepage="https://manawa.com.br/",Rádio Manawa
 http://161.97.82.133:8000/radio.mp3
-#EXTINF:0,Nativa country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="local music" homepage="http://www.nativafmsantamaria.com.br/",Nativa
 http://centova17.ciclanohost.com.br:8085/stream.mp3
-#EXTINF:0,So Musica Boa country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://imgur.com/a/iHyG7hm" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="retro,pop" homepage="https://sites.google.com/view/somusicaboa/in%C3%ADcio",So Musica Boa
 https://stm19.voxhd.com.br:10218/stream
-#EXTINF:0,GOLD CLASSIC country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/ficons/688516_f0e336b624114a699f7cd4daa2db1792~mv2.ico" country="Brazil" codec="MP3" bitrate="160" tags="60's & 70's,retro" homepage="https://www.goldclassic.com.br/",GOLD CLASSIC
 https://centova2.svdns.com.br:20009/stream
-#EXTINF:0,VINTAGE SERTÃO country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_e8885c7187ff4d3a8471bfd06e744f25~mv2.png/v1/fill/w_600,h_337,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4.png" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="sertanejo raiz" homepage="https://www.sistemavintage.com/",VINTAGE SERTÃO
 https://servidor16.brlogic.com:7022/live
-#EXTINF:0,KSQQ 96.1 FM country="United States" countrycode="US" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="portuguese" tvg-logo="https://www.ksqq.com/wp-content/uploads/wm.png" country="United States" codec="MP3" bitrate="116" tags="community radio,oakland,san jose" homepage="http://www.ksqq.com/",KSQQ 96.1 FM
 http://war.str3am.com:8480/ksqq
-#EXTINF:0,Tabajara FM 105，5 Mhz country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiotabajara-assets.pages.dev/tabajara-player-site.jpeg" country="Brazil" codec="AAC+" bitrate="128" homepage="https://radiotabajara.pb.gov.br/radio-ao-vivo/radio-fm",Tabajara FM 105,5 Mhz
 https://stm2.xcast.com.br:7524/stream
-#EXTINF:0,Mar azul 104，9 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-mar-azul-1049-fm/59465" country="Brazil" codec="AAC+" bitrate="104" tags="comunitaria,ecletica" homepage="http://www.radiomarazulfmmaceio.com/",Mar azul 104,9 FM Maceió
 http://stm25.xcast.com.br:7666/stream
-#EXTINF:0,Rádio Petrolina FM (ZYX802， 98，3 MHz FM， Petronila， PE) country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="MP3" bitrate="128" tags="community radio,petrolina,petrolinafm" homepage="http://www.petrolinafm.com/",Rádio Petrolina FM (ZYX802, 98,3 MHz FM, Petronila, PE)
 http://hd4.matutos.com.br:8324/;stream.mp3
-#EXTINF:0,Radio Nova Porto 98.9FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-32x32.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="info,local,pop,rock" homepage="https://www.radionova.fm/",Radio Nova Porto 98.9FM
 http://centova.radios.pt:9528/stream
-#EXTINF:0,Rádio The Beatles (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/zhyZZTxB/image.webp" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,rock,oldies,pop,the beatles" homepage="https://www.xn--rdiothebeatles-vgb.br/",Rádio The Beatles (MP3)
 http://stream-204.surfernetwork.com/6gnr5yq68nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2Z25yNXlxNjhuaHZ2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNpNUV5ejJxVEkyUWtURUhQZTY3c1EiLCJpYXQiOjE3OTA0MDMyMDMsImV4cCI6MTc5MDQwMzI2M30.mxbjdIPGxLYQVJN2s-rw7E7fTImP7q1l8hGrAXmMuTE
-#EXTINF:0,Rádio Nacional Brasília AM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" country="Brazil" codec="AAC" bitrate="235" hls="1" tags="brazilian,latin,news,public radio,talk" homepage="https://radios.ebc.com.br/radionacional",Rádio Nacional Brasília AM
 https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8
-#EXTINF:0,Rádio Evangelica Calafate country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" tags="crista,gospel,louvores" homepage="https://radioevangelicacalafate.sintoniaonline.com.br/",Rádio Evangelica Calafate
 https://stm2.radioipbr.com.br:7106/live
-#EXTINF:0,cidade hiphop country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" hls="1" stream_type="hls" tags="hip-hop" homepage="https://cidade.fm/",cidade hiphop
 https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8
-#EXTINF:0,Rádio Ondas do Lima country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,talk" homepage="http://www.rol.nortenet.pt/",Rádio Ondas do Lima
 http://centova.radio.com.pt:8407/;
-#EXTINF:0,Rádio Maanaim country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiomaanaim.com.br/wp-content/uploads/2023/03/logo-maanaim.png.webp" country="Brazil" codec="AAC+" bitrate="49" hls="1" stream_type="hls" tags="evangelica,gospel" homepage="https://radiomaanaim.com.br/",Rádio Maanaim
 https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
-#EXTINF:0,M80 Rádio – 70s country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" stream_type="aac_direct" tags="70s,80s,pop" homepage="https://m80.iol.pt/",M80 Rádio – 70s
 https://stream-icy.bauermedia.pt/m8070.aac
-#EXTINF:0,Web Rádio Nova Onda country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio198185_1648563107.png" country="Brazil" codec="AAC+" bitrate="104" stream_type="generic" tags="sertaneja" homepage="https://webradionovaondanoar.blogspot.com/",Web Rádio Nova Onda
 https://stm16.voxhd.com.br:8852/stream?1771880722838
-#EXTINF:0,Music FM 88.7 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.radios.com.br/img/apple-touch-icon.png" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radios.com.br/aovivo/radio-music-887-fm/56321",Music FM 88.7
 http://cast4.audiostream.com.br:8006/live
-#EXTINF:0,Rádio CV Mais 97.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio157979_1628521296.jpeg" country="Brazil" codec="AAC+" bitrate="128" tags="hits,popular" homepage="http://www.cvmais.com/",Rádio CV Mais 97.5 FM
 https://ssl1.transmissaodigital.com:20098/;?1771932556038
-#EXTINF:0,Universal Health Radio (Português) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://universalhealthradio.org/favicon.png" country="Brazil" codec="MP3" tags="cdc,education,fda,health,news,portuguese,public health,who" homepage="https://universalhealthradio.org/",Universal Health Radio (Português)
 https://radio.universalhealthradio.org/uhr-pt.mp3
-#EXTINF:0,Rádio Clube da Feira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="fado,local music" homepage="http://radioclubedafeira.pt/",Rádio Clube da Feira
 http://centova.radio.com.pt:9544/;
-#EXTINF:0,Rádio Popular Afifense country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84209q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,local music" homepage="http://rpafifense.pt.vc/",Rádio Popular Afifense
 http://centova.radio.com.pt:8471/;
-#EXTINF:0,Imaculada 92，3 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-imaculada-923-fm/15070" country="Brazil" codec="MP3" bitrate="128" tags="catolica" homepage="https://www.miliciadaimaculada.org.br/link-ao-vivo?id=6",Imaculada 92,3 FM Maceió
 https://radio.saopaulo01.com.br:10862/stream
-#EXTINF:0,Rádio CBN Campinas 99.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio11233_1573682868.jpg" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" tags="debates & interviews,journalism,soccer" homepage="http://www.portalcbncampinas.com.br/",Rádio CBN Campinas 99.1 FM
 https://8214.brasilstream.com.br/stream
-#EXTINF:0,Rádio Batuta MPB - A webradio do Instituto Moreira Salles country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="icecast" tags="latin,samba" homepage="http://radiobatuta.com.br/",Rádio Batuta MPB - A webradio do Instituto Moreira Salles
 http://radioims.out.airtime.pro:8000/radioims_a
-#EXTINF:0,Web Rádio Prep Maré country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio217136_1683208620.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="sertaneja,sertanejo raiz" homepage="https://www.prepmare.webradios.net/",Web Rádio Prep Maré
 https://sv15.hdradios.net:8898/stream?1771935689650
-#EXTINF:0,Digital Jazz country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="48" stream_type="generic" tags="blues,bossa nova,jazz" homepage="http://www.digitaljazz.com.br/",Digital Jazz
 http://stm01.virtualcast.com.br:8190/live
-#EXTINF:0,104 (Porto Alegre) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" homepage="http://radio104.com.br/",104 (Porto Alegre)
 http://cast4.audiostream.com.br:8651/mp3
-#EXTINF:0,Continental FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" homepage="http://radiocontinental.com.br/",Continental FM
 http://cast4.audiostream.com.br:8650/mp3
-#EXTINF:0,RTP Antena 3 Madeira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" stream_type="mp3_direct" tags="alternative,alternative pop,madeira,newcomer,pop,portugal,youth programming" homepage="https://madeira.rtp.pt/",RTP Antena 3 Madeira
 https://radiocast.rtp.pt/antena3madeira80a.mp3
-#EXTINF:0,Rádio RBN Digital country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio46251_1493923294.png" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="retro" homepage="https://www.rbndigital.com/",Rádio RBN Digital
 https://radio.rbndigital.com/live
-#EXTINF:0,Rádio Voz da Guiné country="Guinea Bissau" countrycode="GW" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="GW" tvg-language="portuguese" country="Guinea Bissau" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://zeno.fm/radio/radio-voz-da-guine/",Rádio Voz da Guiné
 https://stream-179.surfernetwork.com/iwioelqe6qwtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpd2lvZWxxZTZxd3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlI3bmhuQURWVDV5RUFITVF5UC14ekEiLCJpYXQiOjE3OTA0MzEyNjcsImV4cCI6MTc5MDQzMTMyN30.kl8JlD55r3VyDon3KHBIxwW6U6zElfwyWE5xdBXPYj4
-#EXTINF:0,Newton Bello FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radionewtonbellofm.com.br/public/41419-2025-06-24.jpg" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica,forro,community radio,country" homepage="https://radionewtonbellofm.com.br/",Newton Bello FM
 https://stm1.voxnovo.com.br:7010/stream
-#EXTINF:0,Rádio Nova Paradiso 89.5 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio14223_1743774985.jpeg" country="Brazil" codec="AAC+" bitrate="48" tags="adulta,retro,latin" homepage="https://novaparadiso.com/",Rádio Nova Paradiso 89.5 FM
 https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412
-#EXTINF:0,Adore 89，3 FM Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-adore-893-fm/198032" country="Brazil" codec="AAC+" bitrate="96" tags="catolica,gospel music" homepage="https://adorefm.com/",Adore 89,3 FM Maceió
 https://03.painelstreaming.com.br:27014/stream
-#EXTINF:0,Francês FM 103，6 Penedo country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-frances-1063-fm/27626" country="Brazil" codec="MP3" bitrate="96" tags="ecletica,popular" homepage="https://www.radios.com.br/aovivo/radio-frances-1063-fm/27626",Francês FM 103,6 Penedo
 https://s16.maxcast.com.br:8711/live
-#EXTINF:0,VINTAGE BRASIL country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_ed58ea50126a440db954ab28fe0b9217~mv2.png/v1/fill/w_600,h_337,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6.png" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="brasil" homepage="https://www.sistemavintage.com/",VINTAGE BRASIL
 https://servidor37.brlogic.com:7094/live
-#EXTINF:0,Rádio Hot 107 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio8760_1565178044.png" country="Brazil" codec="AAC" bitrate="32" stream_type="generic" tags="hits,samba pagode,sertaneja" homepage="http://www.hot107.com.br/",Rádio Hot 107 FM
 https://9772.brasilstream.com.br/stream?1771879083516
-#EXTINF:0,Rádio Ótima 90.3 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio27258_1646778302.png" country="Brazil" codec="AAC" bitrate="48" stream_type="generic" tags="hits,popular" homepage="https://www.otimafm.com.br/",Rádio Ótima 90.3 FM
 https://ice.fabricahost.com.br/otimafm903
-#EXTINF:0,Fronteira FM 97.1 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="24" stream_type="generic" tags="hits,pop,rock,country" homepage="https://radiofronteirafm.com.br/",Fronteira FM 97.1
 https://sonicpanel.oficialserver.com/9992/stream
-#EXTINF:0,Metropolitana FM 97，7 Maceió country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-metropolitana-977-fm/260824" country="Brazil" codec="AAC" bitrate="128" tags="pop rock popular,sertaneja" homepage="https://maceiofm97-7.mobirisesite.com/",Metropolitana FM 97,7 Maceió
 https://streaming.livespanel.com:8032/maceiofm
-#EXTINF:0,Rádio Senado (Brasília) country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" country="Brazil" codec="UNKNOWN" hls="1" tags="local government,latin,news,samba" homepage="https://www12.senado.leg.br/radio",Rádio Senado (Brasília)
 https://www12.senado.leg.br/radiosenado/fmaac/chunklist_w490874864.m3u8
-#EXTINF:0,Estção FM 89.5 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" tags="barao,carlos barbosa,news" homepage="http://www.estacaofm.com.br/",Estção FM 89.5
 https://play.radio.br:8089/estacaofm/estacaofm/icecast.audio
-#EXTINF:0,Atlântida (Santa Maria) country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://atl.clicrbs.com.br/favicon.ico" country="Brazil" codec="UNKNOWN" bitrate="1000" hls="1" stream_type="hls" tags="music" homepage="http://atl.clicrbs.com.br/",Atlântida (Santa Maria)
 http://222747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_sma.sdp/playlist.m3u8
-#EXTINF:0,Torres Novas FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s107330q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,world" homepage="http://www.torresnovasfm.com/",Torres Novas FM
 http://centova.radio.com.pt:8475/;
-#EXTINF:0,TLA Rádio country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87851q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,world" homepage="http://www.tlaradio.net/",TLA Rádio
 http://centova.radio.com.pt:8545/;
-#EXTINF:0,Rádio do Concelho de Mafra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.rcmafra.pt/img/apple-touch-icon.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="euro hits,local music" homepage="http://www.rcmafra.pt/",Rádio do Concelho de Mafra
 http://centova.radio.com.pt:8551/;
-#EXTINF:0,Rádio Comunitária Aconchego country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radioaconchego.org/files/2015/03/cropped-cropped-5617042203_961643d1a0_o-180x180.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="autonomia,tecnologica,comunitaria,engenho do meio,livre,popular,recife,roda de fogo,saude integral,servico integrado de saude,sitio das palmeiras,torroes" homepage="https://radioaconchego.org/",Rádio Comunitária Aconchego
 https://fm.radioaconchego.org
-#EXTINF:0,Rádio Ziggy - MPB (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/yFSBcW2p/85253-v3.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="latin,pop" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - MPB (MP3)
 http://stream.zeno.fm/g5xt330zkd0uv
-#EXTINF:0,SuperFM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.superfm.com/wp-content/uploads/2015/09/superfmlogo.png" country="Portugal" codec="MP3" bitrate="256" tags="metal,portugal,portuguese,rock" homepage="https://www.superfm.com/",SuperFM
 https://play.radioregional.pt:8210/stream/2/;/stream.mp3
-#EXTINF:0,Rádio Sol Madeira (103.7 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-sol.png" country="Portugal" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="popular,portuguesa,pop" homepage="https://rsol.pt/",Rádio Sol Madeira (103.7 FM)
 https://audio.serv.pt/8010/stream.mp3
-#EXTINF:0,Rock na Teia country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/1cf649_94d7175b59cc43d4ba0c0c9b9a025dac%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/1cf649_94d7175b59cc43d4ba0c0c9b9a025dac%7emv2.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.rocknateia.com.br/",Rock na Teia
 http://s19.maxcast.com.br:8182/live
-#EXTINF:0,Rádio Castrense country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,local music,world" homepage="http://www.radiocastrense.net/",Rádio Castrense
 http://centova.radio.com.pt:8431/;
-#EXTINF:0,Alvor FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81734q.png" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="pop,top 40" homepage="http://www.alvorfm.com/",Alvor FM
 http://centova.radio.com.pt:8469/;
-#EXTINF:0,Ultra FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87852q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="gospel,oldies" homepage="http://www.ultrafm.pt/",Ultra FM
 http://centova.radio.com.pt:9506/;
-#EXTINF:0,Rádio Condestável country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s11079q.png" country="Portugal" codec="MP3" bitrate="160" stream_type="generic" tags="latin,local music" homepage="http://www.radiocondestavel.pt/",Rádio Condestável
 http://centova.radio.com.pt:8427/;
-#EXTINF:0,Rádio Ziggy - MIX (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/xK4z5ZLr/80505-v11.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="latin,pop" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - MIX (MP3)
 http://stream.zeno.fm/h0bbyx9fzs8uv
-#EXTINF:0,Voz do Neiva country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radiovozdoneiva.net/voz-neiva.jpg" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://radiovozdoneiva.net/",Voz do Neiva
 https://sp0.redeaudio.com/8092/stream
-#EXTINF:0,Rádio Ziggy - Raiz (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/4w0gZ5sT/85352-v4.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="sertaneja" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - Raiz (MP3)
 http://stream.zeno.fm/pyt8f8z5gd0uv
-#EXTINF:0,Rádio Lisboa country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/42/78/103539/1/c175.png" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="community radio,podcasts" homepage="https://radiolisboa.pt/",Rádio Lisboa
 http://radiolisboa.ddns.net:8080/stream/1/
-#EXTINF:0,mexfm country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://mexfm.com/assets/img/favicon.png" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica,pop,rock" homepage="https://mexfm.com/",mexfm
 https://stm22.xcast.com.br:12658/stream.mp3
-#EXTINF:0,Rádio Teresópolis Rio de Janeiro country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://portalgrpcom.com.br/cgi-sys/images/favicons/favicon-128.png" country="Brazil" codec="MP3" bitrate="320" stream_type="generic" tags="news,talk,teresopolis" homepage="http://portalgrpcom.com.br/radio-teresopolis/",Rádio Teresópolis Rio de Janeiro
 http://cast3.hoost.com.br:8096/stream
-#EXTINF:0,Irecê Líder FM 103.7 Irecê - BA country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13469_1512044898.jpg" country="Brazil" codec="AAC+" bitrate="112" tags="ecletica" homepage="https://www.irecelider.com.br/",Irecê Líder FM 103.7 Irecê - BA
 http://192.99.14.210:8223/stream?1716384253550=
-#EXTINF:0,Antena 2 Ópera country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-opera.png" country="Portugal" codec="AAC" bitrate="165" hls="1" stream_type="hls" tags="antena 2,classics,opera,rdp,rtp" homepage="https://www.rtp.pt/play/direto/antena2opera",Antena 2 Ópera
 https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
-#EXTINF:0,Rádio Clube Madeira (106.8 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-clube.png" country="Portugal" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://rclube.pt/",Rádio Clube Madeira (106.8 FM)
 https://audio.serv.pt/8020/stream.mp3
-#EXTINF:0,Antena 1 Açores (Portugal) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-1-acores.png" country="Portugal" codec="AAC" bitrate="182" hls="1" stream_type="hls" tags="acores,antena 1,antena 1 acores,azores,news,portugal,rdp,rdp acores" homepage="https://www.rtp.pt/play/direto/antena1acores",Antena 1 Açores (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
-#EXTINF:0,Rádio LAM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/a50a7a_81465ac4da92440e8e9dbca4534a3a02~mv2.png" country="Brazil" codec="MP3" bitrate="128" tags="rock,blues,brazilian rock" homepage="https://www.radiolam.com.br/",Rádio LAM
 https://stream1.svrdedicado.org/8028/stream
-#EXTINF:0,Rádio Studio Souto - The Beatles (AAC+) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/d0rps2bk/279586968-2291494730988635-8074650480271811715-n.jpg" country="Brazil" codec="MP3" bitrate="128" tags="rock,the beatles" homepage="https://studiosouto.com/",Rádio Studio Souto - The Beatles (AAC+)
 https://centova5.transmissaodigital.com:20001/;
-#EXTINF:0,Rádio Betim Web country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio43819_1519927670.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="ecletica,sertaneja" homepage="http://radiobetimweb.com/",Rádio Betim Web
 https://s24.maxcast.com.br:8636/live?1771864141808
-#EXTINF:0,Antena 3 (AAC) country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="166" hls="1" stream_type="hls" tags="alternative,pop" homepage="https://media.rtp.pt/antena3/",Antena 3 (AAC)
 http://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8
-#EXTINF:0,Rádio Unisinos country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="192" tags="bossa nova,latin,culture" homepage="https://radio.unisinos.br/",Rádio Unisinos
 https://servidor16-5.brlogic.com:7064/live
-#EXTINF:0,Rádio Ziggy - The Beatles (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/Y7XQnynd/85123-v7.png" country="Brazil" codec="MP3" bitrate="96" tags="rock,the beatles" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - The Beatles (MP3)
 http://stream.zeno.fm/18sv42teknzuv
-#EXTINF:0,Diana FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83912q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,variety" homepage="http://www.dianafm.com/",Diana FM
 http://centova.radio.com.pt:9460/;
-#EXTINF:0,Rádio Cister country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9924q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,talk,world" homepage="http://cister.fm/cister/",Rádio Cister
 http://centova.radio.com.pt:8453/;
-#EXTINF:0,Rádio Horizonte Algarve country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1653q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="house,top 40,world" homepage="http://www.radiohorizonte.com/",Rádio Horizonte Algarve
 http://centova.radio.com.pt:9458/;
-#EXTINF:0,TSF Rádio Açores country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.acorianooriental.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news" homepage="http://www.acorianooriental.pt/noticias/tsf",TSF Rádio Açores
 http://centova.radio.com.pt:8243/;
-#EXTINF:0,CBN Grandes Lagos country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio28672_1573683042.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="news,sports" homepage="http://www.cbnrp.com.br/",CBN Grandes Lagos
 http://stm10.conectastm.com:8276/stream
-#EXTINF:0,24 Horas Rádio country="United Kingdom" countrycode="GB" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="portuguese" tvg-logo="http://www.24horasradio.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" tags="gospel,religion,variety" homepage="http://www.24horasradio.com/",24 Horas Rádio
 http://94.23.159.187:9958/;stream.mp3
-#EXTINF:0,Rádio Calheta country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://player.radiocalheta.pt/static/uploads/radiocalheta/album_art.1762951317.png" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" homepage="https://player.radiocalheta.pt/",Rádio Calheta
 https://player.radiocalheta.pt/listen/radiocalheta/live
-#EXTINF:0,TSF Rádio Madeira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,news" homepage="http://www.netmadeira.com/radios/tsf-madeira",TSF Rádio Madeira
 http://centova.radio.com.pt:9470/;
-#EXTINF:0,Hot Mix 94.9 FM country="Brazil" countrycode="BR" language="pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://hotmixfm.com.br/wp-content/uploads/2025/02/cropped-logoLogin-1-32x32.png" country="Brazil" codec="MP3" bitrate="128" tags="hits" homepage="https://hotmixfm.com.br/",Hot Mix 94.9 FM
 https://stm17.xcast.com.br:10908/stream?type=http
-#EXTINF:0,Antena Livre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://www.896.fm/",Antena Livre
 http://centova.radio.com.pt:9456/;
-#EXTINF:0,Rádio nove3cinco country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="latin,pop,top 40" homepage="http://www.nove3cinco.com/",Rádio nove3cinco
 http://centova.radio.com.pt:9522/;
-#EXTINF:0,Rádio Teomidia country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio205342_1662632414.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="gospel" homepage="https://teomidia.radio.br/teomidia/",Rádio Teomidia
 https://usa3.fastcast4u.com/proxy/teomidiaradio?mp=/1
-#EXTINF:0,Dadiva Net country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://dadiva.net/logo.png" country="Brazil" codec="MP3" bitrate="128" tags="gospel evangelica" homepage="https://dadiva.net/",Dadiva Net
 https://stm47.stmsrv.com:16180/stream
-#EXTINF:0,Universidade FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,student,talk,world" homepage="http://www.universidade.fm/",Universidade FM
 http://centova.radio.com.pt:8405/;
-#EXTINF:0,CamoesRadio.com - Toronto， ON country="Canada" countrycode="CA" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="portuguese" tvg-logo="https://camoesradio.com/ewrt87u6ythghrhfg/2018/07/camoesradio-com-icon-150x150.png" country="Canada" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="brazilian pop,ethnic,portuguese pop,toronto" homepage="https://camoesradio.com/",CamoesRadio.com - Toronto, ON
 http://camoesradio.out.airtime.pro:8000/camoesradio_a#.mp3
-#EXTINF:0,Rádio Gaudéria das Missões country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiogauderiadasmissoes.com/imagens/thumbs/06e22116c1e42e6a0f5390cc19b7536d.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="gaucha,nativa" homepage="https://radiogauderiadasmissoes.com/",Rádio Gaudéria das Missões
 https://s41.maxcast.com.br:8258/live?id=319843422524
-#EXTINF:0,Rádio Minas 99.3 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13695_1762186156.png" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="esportes,noticiarios,sertaneja" homepage="https://www.radiominasfm.com.br/",Rádio Minas 99.3 FM
 http://centova.jmvstream.com:9816/stream?1771878727642
-#EXTINF:0,Rádio Ótima 89.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio39929_1646778380.jpeg" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="hits,popular" homepage="https://otimafm.com.br/",Rádio Ótima 89.1 FM
 https://f108.fabricahost.com.br/otimafm891?f=1768437175N01KEZH3NEF9QXY6TAT9WJ3VS5D&tid=01KEZH3NEF5YQV674YKSCWC9NN
-#EXTINF:0,Rádio Ziggy - Blues Rock (MP3) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://i.ibb.co/KxjnmpNy/85131-v4.png" country="Brazil" codec="MP3" bitrate="96" tags="rock,metal" homepage="https://ziggywebradio.wixsite.com/radioziggy",Rádio Ziggy - Blues Rock (MP3)
 http://stream.zeno.fm/apph08p9hqzuv
-#EXTINF:0,RFM NOVAS country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="music" homepage="https://rfm.sapo.pt/",RFM NOVAS
 https://22733.live.streamtheworld.com/RFM_FRESCASAAC.aac
-#EXTINF:0,Rádio Delta FM Bagé country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://ps-str.srvsite.com/arquivos/2724/favicon.ico" country="Brazil" codec="AAC+" bitrate="128" tags="bage,brasil,latin,delta fm bage,rio grande do sul" homepage="https://www.deltafmbage.com.br/",Rádio Delta FM Bagé
 https://player.painelvox.com/proxy/8066
-#EXTINF:0,Rádio Gerais 97.9 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13298_1750093923.jpg" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica,hits,sertaneja" homepage="https://radiogeraisfm.com.br/",Rádio Gerais 97.9 FM
 https://live.paineldj.com.br/proxy/geraisfm?mp=/stream&1771933578586
-#EXTINF:0,Rádio Rapadura Rock Web country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.rapadurarockweb.com.br/admin/assets/img/logo.png" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.rapadurarockweb.com.br/",Rádio Rapadura Rock Web
 https://stm35.srvstm.com:6806/;?type=http&amp;nocache=1
-#EXTINF:0,Rádio Tropical Vale 96.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio15003_1588852945.png" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="hits,sertaneja" homepage="http://www.tropicalminas.com.br/",Rádio Tropical Vale 96.1 FM
 https://8442.brasilstream.com.br/stream?1771884870919
-#EXTINF:0,Rádio Clube de Arganil country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="arganil,public radio" homepage="http://www.rcarganil.pt/",Rádio Clube de Arganil
 http://176.9.43.216:8135/stream
-#EXTINF:0,Rádio Viva 106.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio11337_1656340351.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="aracatuba,cultura am,ecletica,futebol,popular,ronda policial" homepage="https://vivafm106.com.br/",Rádio Viva 106.7 FM
 http://stm51.conectastm.com:11314/stream
-#EXTINF:0,Rádio Ansiães country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="community radio,local music" homepage="http://www.radioansiaes.pt/",Rádio Ansiães
 http://centova.radio.com.pt:8419/;
-#EXTINF:0,Tucano FM country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" tvg-logo="http://www.tucanofm.com.br/favicon.ico" country="Brazil" codec="MP3" bitrate="128" tags="radio do sertao,tucano fm" homepage="http://www.tucanofm.com.br/",Tucano FM
 http://centova13.ciclanohost.com.br:8056/stream
-#EXTINF:0,Rádio RCS 91.2 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.novotempo.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="ccm,gospel" homepage="https://www.novotempo.pt/radio",Rádio RCS 91.2 FM
 http://centova.radio.com.pt:8445/stream
-#EXTINF:0,Rádio Regional - Vila Real country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" country="Portugal" codec="MP3" bitrate="128" tags="hits,news,music,pop,sports,top 40" homepage="https://radioregional.pt/",Rádio Regional - Vila Real
 https://play.radioregional.pt/stream/3/
-#EXTINF:0,Rádio Vidigueira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,world" homepage="http://www.radiovidigueira.com/",Rádio Vidigueira
 http://centova.radio.com.pt:8567/;
-#EXTINF:0,Singa FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82204q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,world" homepage="http://www.singafm.com/",Singa FM
 http://centova.radio.com.pt:8487/;
-#EXTINF:0,Conexão FM 98，1 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="entreterimento,musicas,news" homepage="https://www.redeconexao.com.br/",Conexão FM 98,1
 https://ssl1.transmissaodigital.com:20441/stream
-#EXTINF:0,Jovem Pan Natal country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/apple-touch-icon.png" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="entreterimento,esportes,news,politica" homepage="https://jovempan.com.br/afiliada/natal-fm",Jovem Pan Natal
 http://pannatal.jmvstream.com:8522/stream/
-#EXTINF:0,Rádio 98.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="256" tags="ecletica,samba pagode,sertaneja" homepage="https://98fmipatinga.com.br/",Rádio 98.1 FM
 https://9526.brasilstream.com.br/stream?1771933780794
-#EXTINF:0,Class FM Sorocaba country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/2ab735_60b1c515fa95412bac405bfba4bedb2f%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/2ab735_60b1c515fa95412bac405bfba4bedb2f%7emv2.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.classfm.com.br/",Class FM Sorocaba
 https://cast2.hoost.com.br:8248/stream
-#EXTINF:0,Rádio Lusitânia country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-lusitania.png" country="Portugal" codec="AAC" bitrate="172" hls="1" stream_type="hls" tags="antena 1,local music,portugal,rdp,rtp" homepage="https://www.rtp.pt/play/direto/radiolusitania",Rádio Lusitânia
 https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
-#EXTINF:0,The Brother´s FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio156919_1598040403.jpg" country="Brazil" codec="MP3" bitrate="128" tags="hip-hop" homepage="https://zeno.fm/the-brothers-fm/",The Brother´s FM
 https://stream-177.zeno.fm/0y8rbwb6bzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIweThyYndiNmJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik9rTkpiY0JqVHZla1V5RkdpQ3NZNEEiLCJpYXQiOjE3NzE5MzU4NDgsImV4cCI6MTc3MTkzNTkwOH0.fnZN9H6ZbV1B5E5aN8nE8DgIJx-lgwb4JA9Lh5IWyUY&1771935847246
-#EXTINF:0,Rádio Coringão country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio24914_1439401618.jpg" country="Brazil" codec="AAC" bitrate="64" stream_type="generic" tags="soccer" homepage="https://www.radiocoringao.com/",Rádio Coringão
 https://s18.maxcast.com.br:8010/live
-#EXTINF:0,Rádio Musical country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="anos 2000,anos 80,anos 90,ecletica,romantic,musicas atuais" homepage="http://radiomusical.net/",Rádio Musical
 http://stm21.conectastm.com:6892/stream
-#EXTINF:0,Rádio Hertz country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radiohertz.pt/wp-content/uploads/2017/01/cropped-Teste1-192x192.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,news" homepage="https://radiohertz.pt/",Rádio Hertz
 https://radios2.justweb.pt/8042/stream
-#EXTINF:0,Terra Quente FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83751q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local,pop,talk,top 40" homepage="http://www.terraquentefm.net/",Terra Quente FM
 http://centova.radio.com.pt:9402/;
-#EXTINF:0,Imparsom FM Governador Valadares country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="128" hls="1" tags="#pop" homepage="http://www.imparsomfm.com.br/",Imparsom FM Governador Valadares
 http://wz3.dnip.com.br/imparsomhd/imparsomhd.stream/playlist.m3u8
-#EXTINF:0,Rádio Federal Fm 101，3 Mhz UNIFAL country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="education,university radio" homepage="http://www.radiofederalfm.com.br/",Rádio Federal Fm 101,3 Mhz UNIFAL
 http://cast61.sitehosting.com.br:8443/live
-#EXTINF:0,Rádio Antena Livre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84143q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,local music,pop,top 40" homepage="http://www.antenalivre.pt/",Rádio Antena Livre
 http://centova.radio.com.pt:8571/;
-#EXTINF:0,Rádio Clube de Grândola country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,jazz,local music" homepage="http://www.rcg.pt/",Rádio Clube de Grândola
 http://link.radios.pt/rcg
-#EXTINF:0,Posto Emissor do Funchal FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,talk" homepage="http://pef.pt/sitepef/inicio/",Posto Emissor do Funchal FM
 http://centova.radio.com.pt:9426/;
-#EXTINF:0,Rádio Vizela country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="hits,news" homepage="http://www.radiovizela.pt/",Rádio Vizela
 https://proxy-audio.ptisp.com:8100/stream
-#EXTINF:0,Rádio Regional - Portugal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" country="Portugal" codec="MP3" bitrate="128" tags="80s,news,sports" homepage="https://radioregional.pt/",Rádio Regional - Portugal
 https://play.radioregional.pt/stream/1/
-#EXTINF:0,Rádio Cidade Hoje country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82196q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://cidadehoje.pt/wp/",Rádio Cidade Hoje
 http://centova.radio.com.pt:8119/;
-#EXTINF:0,Rádio Sudoeste country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://radiosudoeste.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiosudoeste.pt/",Rádio Sudoeste
 https://centova.radios.pt/proxy/495?mp=/stream
-#EXTINF:0,Estação Diária Rádio， Viseu – 96.8 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.968.fm/images/logo_mobile.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.968.fm/",Estação Diária Rádio, Viseu – 96.8 FM
 https://centova.radio.com.pt/proxy/430?mp=/stream
-#EXTINF:0,Rádio Pico country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://www.radiopico.com/fx/logo_radiopico_2012.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiopico.com/",Rádio Pico
 http://centova.radios.pt:9420/stream
-#EXTINF:0,Rádio Onda Viva country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,talk" homepage="http://radioondaviva.pt/",Rádio Onda Viva
 http://centova.radio.com.pt:9524/;
-#EXTINF:0,Rádio Lagoa country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://www.radiolagoa.pt/",Rádio Lagoa
 http://centova.radio.com.pt:9488/;
-#EXTINF:0,Jazz Medley Webradio country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://www.umbertovettori.com/images/layout/logo-novo_1542311908.jpg" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="classic jazz,jazz" homepage="http://www.umbertovettori.com/",Jazz Medley Webradio
 http://server01.ouvir.radio.br:8006/stream
-#EXTINF:0,Rádio Sucesso FM 101，7 Mhz (Barbacena MG) country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="misc" homepage="http://www.radiosucesso.com.br/",Rádio Sucesso FM 101,7 Mhz (Barbacena MG)
 http://s01.onradio.biz:7666/stream
-#EXTINF:0,Play Radios country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio26768_1729224001.png" country="Brazil" codec="AAC" bitrate="64" stream_type="generic" tags="ecletica" homepage="https://leonardocunhacamil.wixsite.com/radio-forromix",Play Radios
 https://stream-159.zeno.fm/33vspum02t9vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzM3ZzcHVtMDJ0OXZ2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ijc0YjU2cGhtUkRDSnlZbVNES0J1NlEiLCJpYXQiOjE3NzE5MzUxMDEsImV4cCI6MTc3MTkzNTE2MX0.GKwXmd0dg93XdTj8Q2ceMuAVLVdDuKZmSWtg48Jhlos&1771935100853
-#EXTINF:0,Rádio Nordeste FM Brasília country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio275898_1761741443.png" country="Brazil" codec="AAC+" bitrate="64" tags="ecletica,retro,forro" homepage="http://nordestefmbrasilia.com.br/",Rádio Nordeste FM Brasília
 https://centova3.transmissaodigital.com:20018/stream?1771934399261
-#EXTINF:0,Jovem pan FM Curitiba 103，9 country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1039-fm/13401" country="Brazil" codec="AAC" bitrate="128" tags="jovem,pop rock" homepage="https://jovempan.com.br/afiliada/curitiba-fm",Jovem pan FM Curitiba 103,9
 https://f100.fabricahost.com.br/jpcuritiba?f=1781707014N01KVB0705NGYGVCWVT3PW4GE37&tid=01KVB0705NCA4ZWMVE2AHH52AB
-#EXTINF:0,Radio Leve - Santos country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.radioleve.com.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="adulta,retro,romantic,webradio" homepage="https://www.radioleve.com/",Radio Leve - Santos
 https://s09.maxcast.com.br:8098/live
-#EXTINF:0,Torres FM 101，1 country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil,portuguese,português (br),português (brasil)" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil,portuguese,português (br),português (brasil)" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="80s,90s" homepage="https://www.redepampa.com.br/radios/torres-fm/",Torres FM 101,1
 https://cast4.audiostream.com.br:2661/mp3
-#EXTINF:0,Rádio Futebol FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio89770_1736166164.png" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica,esportes,romantic" homepage="https://radiofutebolfm.com.br/",Rádio Futebol FM
 https://stm14.xcast.com.br:9116/stream?1771935389390
-#EXTINF:0,Rádio Inconfidência FM 100，9 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.inconfidencia.com.br/wp-content/uploads/2022/10/RadioInconfidenciaAMFM.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.inconfidencia.com.br/",Rádio Inconfidência FM 100,9
 https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream
-#EXTINF:0,porão da nau 2 country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9l5hioJHnb99wLMAOD7sai10WTa6YpW1JfW5GvSJWGE8C_r0KfPieC4gCYPJtRgLOhcBjihgMoOQ3KvTNAB3iaO5T3LRSmrvjE-3-WA3u0HZa_3jIk1Gpq2buERY8F8IxpWBPcVsn5dbSOk0dUiYncOOCweTZ-e0UP3VyJWeSPtp208W3i_YJkwRWG3-A/s1080/PCIMG_2026-03-19_10-06-56.JPG" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="dance" homepage="https://spaceneonradio.blogspot.com/",porão da nau 2
 http://uk20freenew.listen2myradio.com:5382/
-#EXTINF:0,NBC FM - Rádio Comunitária de Nova Brasília - Imbituba/SC country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://www.nbcfm.com.br/wp-content/uploads/sites/7/2022/04/cropped-favicon.png" country="Brazil" codec="MP3" bitrate="128" tags="esportes,futebol,gauchesca,news,country" homepage="https://www.nbcfm.com.br/",NBC FM - Rádio Comunitária de Nova Brasília - Imbituba/SC
 https://radio02.zas.media/proxy/nbcfm/stream
-#EXTINF:0,Tejo Rádio Jornal country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.tejofm.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="news,world" homepage="http://www.tejoradiojornal.pt/",Tejo Rádio Jornal
 http://centova.radio.com.pt:8531/;
-#EXTINF:0,Radio Advento - Londrina country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="128" tags="comunitaria,gospel" homepage="http://adventofm.com.br/",Radio Advento - Londrina
 https://9121.brasilstream.com.br/stream
-#EXTINF:0,Morena FM 98 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="blues,latin,rock,pop" homepage="https://www.morenafm.com/",Morena FM 98
 https://ssl1.transmissaodigital.com:2692/stream
-#EXTINF:0,Rádio Barca country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music" homepage="http://www.radiobarca.pt/",Rádio Barca
 http://centova.radio.com.pt:8483/;
-#EXTINF:0,Rádio Riba-Távora country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,talk" homepage="http://www.radiosetv.com/radio/radio-riba-tavora-online.html",Rádio Riba-Távora
 http://centova.radio.com.pt:9542/;
-#EXTINF:0,Rádio Popular de Source country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="news,local radio,pop" homepage="https://radiosoure.pt/",Rádio Popular de Source
 https://nl.digitalrm.pt:8072/stream?1671016403075=
-#EXTINF:0,Elite Studio FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="retro,pop,pop-rock,rock" homepage="https://www.elitestudiofm.com.br/",Elite Studio FM
 https://stream.zeno.fm/jjgtqyoqkpvuv
-#EXTINF:0,Rádio UFMG Educativa country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" tags="latin,university radio,rock,talk,universitaria" homepage="https://www.ufmg.br/comunicacao/radio-ufmg-educativa/",Rádio UFMG Educativa
 https://www3.ufmg.br/streamingradioaovivo/aovivo.mp3
-#EXTINF:0,Rádio Montalegre country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,pop,top 40" homepage="http://www.radiomontalegre.net/",Rádio Montalegre
 http://centova.radio.com.pt:9566/;
-#EXTINF:0,Rádio Profecia Expresso country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio36252_1586963115.jpg" country="Brazil" codec="AAC+" bitrate="24" tags="gospel" homepage="https://radioprofeciaexpressomg.blogspot.com/",Rádio Profecia Expresso
 https://stm14.xcast.com.br:10110/;?1771935594982
-#EXTINF:0,Jovem Pan FM - Passo Fundo - RS country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="80s,90s,music,pop" homepage="https://jovempan.com.br/afiliada/passo-fundo-fm",Jovem Pan FM - Passo Fundo - RS
 https://radio.saopaulo01.com.br:10937/aac
-#EXTINF:0,Rádio Torre country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio275580_1761048505.jpg" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica" homepage="https://radiotorrebadaromg.com.br/",Rádio Torre
 https://stm2.aovivodigital.com.br:10642/stream?1771933020259
-#EXTINF:0,Jovem Fm country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="96" hls="1" stream_type="hls" tags="pop rock,popular" homepage="http://redejovemfm.com.br/",Jovem Fm
 http://wz3.dnip.com.br/aycomau1/aycomau1.stream/playlist.m3u8
-#EXTINF:0,Rádio Medianeira FM 100.9 country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="music" homepage="http://100.9.radiomedianeira.com.br/",Rádio Medianeira FM 100.9
 http://65.19.178.74:7092/stream
-#EXTINF:0,Antenna 2 Opera country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" country="Portugal" codec="MP3" stream_type="mp3_direct" tags="opera" homepage="https://www.rtp.pt/play/direto/antena2opera",Antenna 2 Opera
 http://radiocast.rtp.pt/antena2opera80a.mp3
-#EXTINF:0,BBN Portuguese country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="64" stream_type="generic" tags="christian" homepage="https://bbn1.bbnradio.org/portuguese/",BBN Portuguese
 https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
-#EXTINF:0,MS Web Rádio country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio62729_1627756599.jpeg" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" tags="esportes,hits,sertaneja" homepage="http://www.mswebradio.com.br/",MS Web Rádio
 https://s25.maxcast.com.br:8108/live?1771879594681
-#EXTINF:0,Rádio Barcelos country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82123q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="news,sport,world" homepage="http://radiobarcelos.com.pt/",Rádio Barcelos
 http://centova.radio.com.pt:8563/;
-#EXTINF:0,Radio Esperança country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://drive.google.com/file/d/1wLItN6713aEcU0oBswIQSKej6qEYpX70/view?usp=drivesdk" country="Brazil" codec="MP3" bitrate="128" tags="christian-gospel,gospel,gospel music,religiosa,religion" homepage="https://www.esperancaradio.com.br/",Radio Esperança
 https://stm10.xcast.com.br:12112/
-#EXTINF:0,Rádio Transamérica Hits (Barreiras) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="48" stream_type="generic" tags="brazilian pop" homepage="http://www.radiotransamerica.com.br/hits/barreiras",Rádio Transamérica Hits (Barreiras)
 http://servidor39.brlogic.com:8146/live
-#EXTINF:0,Rádio Elmo country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,world" homepage="http://www.radioelmo.com/",Rádio Elmo
 http://centova.radio.com.pt:8463/;
-#EXTINF:0,SM Brasil country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/af7c44_c3f09027f809407ea5af0ff4e7acdc03~mv2.png/v1/fill/w_197,h_201,al_c,usm_0.66_1.00_0.01/1569425153841.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiosmbrasil.wixsite.com/main",SM Brasil
 http://stream-179.zeno.fm/xt4tf9zsxeruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dDR0Zjl6c3hlcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoib29CbXNJTk1SOU9fX3BxejNmUzZKQSIsImlhdCI6MTc2ODQzMzU4OCwiZXhwIjoxNzY4NDMzNjQ4fQ.UjKH0pUeBwvNl2iGhKlW0bb_C_X1HY00nxTuBKFXUNo
-#EXTINF:0,Posto Emissor do Funchal (Canal 1 - OM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://pef.pt/favicon.ico" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="http://pef.pt/sitepef/category/canal-1/",Posto Emissor do Funchal (Canal 1 - OM)
 http://centova.radio.com.pt:9422/
-#EXTINF:0,Rádio Caturité country="Brazil" countrycode="BR" language="portuguese,português  brasil,pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese,português  brasil,pt-br" tvg-logo="https://www.radiocaturite.com.br/img/favicon.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiocaturite.com.br/",Rádio Caturité
 http://radio01.logicahost.com.br:8255/;stream.nsv?1732909310643
-#EXTINF:0,Rádio Cova da Beira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,talk,variety" homepage="http://www.rcb-radiocovadabeira.pt/",Rádio Cova da Beira
 http://centova.radio.com.pt:8467/;
-#EXTINF:0,Rádio USP 107.9 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio18857_1676304399.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="varieties" homepage="https://usp.br/radiousp/",Rádio USP 107.9 FM
 https://flow.emm.usp.br:8008/radiousp-rp-128.mp3
-#EXTINF:0,Rádio Medianeira FM 102.7 country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="AAC+" bitrate="96" tags="news" homepage="http://102.7.radiomedianeira.com.br/",Rádio Medianeira FM 102.7
 http://65.19.178.74:7094/stream
-#EXTINF:0,Rádio Nacional Brasília FM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" country="Brazil" codec="AAC" bitrate="235" hls="1" stream_type="hls" tags="brazilian,latin" homepage="https://radios.ebc.com.br/nacionalfmbrasilia",Rádio Nacional Brasília FM
 https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8
-#EXTINF:0,RUC Rádio Universidade de Coimbra country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.ruc.pt/apple-icon.png" country="Portugal" codec="MP3" stream_type="generic" tags="alternative,university radio" homepage="https://ruc.pt/",RUC Rádio Universidade de Coimbra
 http://stream.ruc.pt/high
-#EXTINF:0,Jovem Pan Patos de Minas country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/apple-touch-icon.png" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://jovempan.com.br/afiliada/patosdeminas-fm",Jovem Pan Patos de Minas
 https://shout25.crossradio.com.br:24030//1
-#EXTINF:0,Rádio Miudos country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiomiudos.pt/",Rádio Miudos
 http://109.71.41.6:8020/live
-#EXTINF:0,Rádio Interativa FM 94.9 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://interativafm.net/wp-content/uploads/2024/11/7-150x150.png" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.interativafm.net/",Rádio Interativa FM 94.9
 http://suaradio1.dyndns.ws:13551/stream
-#EXTINF:0,Radio Maria Portugal country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,radio maria,religion" homepage="https://radiomaria.pt/",Radio Maria Portugal
 https://dreamsiteradiocp5.com/proxy/rmportugal1?mp=/stream
-#EXTINF:0,REPLAY NEWS - Português country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-PT.png" country="Portugal" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Português
 https://replaynewspt.ice.infomaniak.ch/replaynewspt-128.mp3
-#EXTINF:0,Rádio Nova 98.9 FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-180x180.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radionova.fm/",Rádio Nova 98.9 FM
 http://centova.radio.com.pt:9528/
-#EXTINF:0,Rádio Beach Park FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://radio.beachpark.com.br/favicon.ico" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radio.beachpark.com.br/",Rádio Beach Park FM
 http://www.radioideal.net:8026/;stream/1
-#EXTINF:0,Radio Linear country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="160" stream_type="generic" tags="oldies,hits,pop" homepage="http://www.radiolinear.pt/",Radio Linear
 http://nl.digitalrm.pt:8184/stream
-#EXTINF:0,Rádio Difusora 960 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio25236_1464190289.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="retro" homepage="https://www.difusora960.com/",Rádio Difusora 960
 https://s23.maxcast.com.br:8130/live
-#EXTINF:0,Rádio Jornal de Recife 90.3 FM country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13488_1558098324.jpg" country="Brazil" codec="UNKNOWN" hls="1" tags="jornalismo(all news)" homepage="https://radiojornal.com.br/",Rádio Jornal de Recife 90.3 FM
 https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
-#EXTINF:0,Radio Germanica country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static1.s123-cdn-static-a.com/uploads/3327316/400_5eadbec66cd8d.png" country="Brazil" codec="MP3" bitrate="128" tags="german,multi,tirol" homepage="https://www.radiogermanica.com.br/",Radio Germanica
 https://s18.maxcast.com.br:8983/live
-#EXTINF:0,Rádio Antena Minho country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="160" stream_type="generic" tags="news,sport,world" homepage="http://www.antena-minho.pt/",Rádio Antena Minho
 http://centova.radio.com.pt:9464/;
-#EXTINF:0,Portuguese Radio Australia country="Australia" countrycode="AU" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="portuguese" tvg-logo="https://www.portugueseradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="94 fm,australia,petersham,portuguese,sydney" homepage="https://www.portugueseradio.com/",Portuguese Radio Australia
 https://s2.radio.co/sdff54b89f/listen
-#EXTINF:0,Maragogi Fm 97.3 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://maragogifm.com.br/images/logo.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="contemporary music,forro,news,latin" homepage="https://maragogifm.com.br/",Maragogi Fm 97.3
 https://04.painelstreaming.com.br:27124/;
-#EXTINF:0,Rádio Web Infinito 8 country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio24351_1439401613.jpg" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="ecletica,retro" homepage="https://radiowebinfinito8.com.br/",Rádio Web Infinito 8
 https://s37.maxcast.com.br:8042/live?1771880828083
-#EXTINF:0,Caiçara (Porto Alegre) country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" homepage="http://radiocaicara.com.br/",Caiçara (Porto Alegre)
 http://cast4.audiostream.com.br:8654/mp3
-#EXTINF:0,Rede Boa Nova country="Brazil" countrycode="BR" language="Portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="andre luiz,espiritismo,rbn,spitiritist" homepage="https://radioboanova.com.br/",Rede Boa Nova
 http://srv39.brasilstream.com.br:8592/stream
-#EXTINF:0,Rádio Nova Geração FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio32447_1722586805.png" country="Brazil" codec="AAC" bitrate="64" tags="christian,gospel" homepage="http://www.radionovageracaofm.com.br/",Rádio Nova Geração FM
 https://virtues.live:8138/stream?1771933686426
-#EXTINF:0,RFM JAZZY country="Portugal" countrycode="PT" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" country="Portugal" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="jazz" homepage="https://rfm.sapo.pt/",RFM JAZZY
 https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac
-#EXTINF:0,RDS Romantica country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://player.yesstreaming.com/uploads/logos/1727175777_c4e6b4b27f8127d74391.jpg" country="Portugal" codec="MP3" bitrate="320" stream_type="generic" homepage="https://rds.pt/",RDS Romantica
 https://s9.yesstreaming.net:9066/stream
-#EXTINF:0,Rádio Nova Onda 104.9 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://www.novaonda.com.br/linhares/radio/images/img0002li.png" country="Brazil" codec="MP3" bitrate="64" tags="country,linhares,religion" homepage="http://novaonda.com.br/linhares/",Rádio Nova Onda 104.9 FM
 https://virtues.live:8076/stream
-#EXTINF:0,voz do esporte 4 country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil,portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://vozdoesporte.com.br/",voz do esporte 4
 https://paineldj.com.br:20193/stream
-#EXTINF:0,Rádio RNP country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio243062_1713273568.jpg" country="Brazil" codec="MP3" bitrate="64" tags="rock,curitiba,metal,new music" homepage="https://rocknopinheiro.com.br/",Rádio RNP
 https://hts02.brascast.com:11442/stream
-#EXTINF:0,Rádio Cidade - Classic Rock country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiocidade.fm/player/img/classic-rock.svg" country="Brazil" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="rock" homepage="https://radiocidade.fm/player/index.php",Rádio Cidade - Classic Rock
 http://playerservices.streamtheworld.com/api/livestream-redirect/CLASSICROCK_S01AAC_64.aac
-#EXTINF:0,Fan FM Aracaju country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese,pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese,pt-br" tvg-logo="https://redefanfm.com.br/wp-content/uploads/2023/07/favicon.jpg" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="latin,pop,rock" homepage="https://redefanfm.com.br/",Fan FM Aracaju
 http://08.stmip.net:7114/
-#EXTINF:0,Radio S D S country="Brazil" countrycode="BR" language="p,pt-br" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="p,pt-br" tvg-logo="https://serradosul.com.br/fallback-covers/serra-do-sul.png" country="Brazil" codec="MP3" bitrate="128" tags="pop,radiohits,top 40" homepage="https://serradosul.com.br/",Radio S D S
 https://radio.serradosul.com.br/listen/serra_do_sul_/live
-#EXTINF:0,Rádio Maiorca country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://maiorcafm.pt/maiorcafm_logo.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="christian,news,local radio,pop" homepage="https://maiorcafm.pt/",Rádio Maiorca
 https://nl.digitalrm.pt:8182/stream
-#EXTINF:0,Rádio TMC 100.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio8803_1760319906.png" country="Brazil" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="debates e entrevistas,esportes,jornalismo(all news)" homepage="https://tmc360.com.br/",Rádio TMC 100.1 FM
 https://24373.live.streamtheworld.com/RT_SP.mp3?dist=RadiosComBr-TMC&1771879327541
-#EXTINF:0,Rádio Nacional São Paulo country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" country="Brazil" codec="AAC" bitrate="228" hls="1" tags="brazilian,latin,news,public radio,talk" homepage="https://radios.ebc.com.br/radio-nacional-fm-sao-paulo",Rádio Nacional São Paulo
 https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8
-#EXTINF:0,Mundo Livre FM Londrina 93，1 country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="londrina,rock" homepage="https://mundolivrefm.com.br/",Mundo Livre FM Londrina 93,1
 https://rrdns-continental.webnow.com.br/mllondrina.mp3
-#EXTINF:0,RADIO RCP-VAR country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="tradicional" homepage="https://www.rcp-var.com/",RADIO RCP-VAR
 https://sonic.servsonic.com/8028/stream
-#EXTINF:0,Limeira FM country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" country="Brazil" codec="AAC+" bitrate="56" stream_type="generic" tags="rock" homepage="http://limeirafm.com.br/",Limeira FM
 https://centova.svdns.com.br:20050/stream
-#EXTINF:0,Radio Uirapuru country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="sports,music,news,novedades" homepage="https://rduirapuru.com.br/#",Radio Uirapuru
 https://radio.saopaulo01.com.br:7002/stream
-#EXTINF:0,Rádio Comercial Kids country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" stream_type="aac_direct" tags="kids" homepage="https://bauermedia.pt/radiocomercial/rc-kids",Rádio Comercial Kids
 https://stream-icy.bauermedia.pt/rckids.aac
-#EXTINF:0,Rádio Estação Pop country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio29801_1439401712.jpg" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" tags="pop-rock" homepage="http://radioestacaopop.com/",Rádio Estação Pop
 https://s46.maxcast.com.br:8026/live?1771884575757
-#EXTINF:0,Clube FM 99.1 country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="hits,pop,popular" homepage="http://www.clubepe.fm/",Clube FM 99.1
 https://radio.saopaulo01.com.br:10913/stream
-#EXTINF:0,Rádio Nacional da Memória Adventista country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FIOCvpX-OlhsD6ZzpgXuF_2eu3sBF67ZBeEy_vAlzxC0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURJN01XNTRBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJdE5QSHN3a01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE1NDc1ODYwMDA_dT01NzYyODU4.webp&w=750&q=100" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="religion" homepage="https://zeno.fm/radio/CNMABR",Rádio Nacional da Memória Adventista
 https://stream-178.surfernetwork.com/m3ytuubv0uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtM3l0dXVidjB1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjQsImp0aSI6InBjUW1EeGxIUXBpSGhWS0xvcGRwUXciLCJpYXQiOjE3OTA0MjkyMjQsImV4cCI6MTc5MDQyOTI4NH0.NxpBtdFpiEjf9hdglXHmstMAduu3uKfk33m7IpnvTAA
-#EXTINF:0,Rádio Batuta Clássicos country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://radiobatuta.com.br/",Rádio Batuta Clássicos
 http://classicoims.out.airtime.pro:8000/classicoims_a
-#EXTINF:0,Grauna FM 95，5 country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="48" stream_type="generic" homepage="https://grauna.com.br/",Grauna FM 95,5
 https://f108.fabricahost.com.br/graunafm?f=1768434569N01KEZEM4AAB8VSEVFTM75NQAE1&tid=01KEZEM4AA8K03BRVJTSHHCPCJ
-#EXTINF:0,Massa FM São Paulo country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="icecast" tags="entertainment,music" homepage="https://www.massafm.com.br/",Massa FM São Paulo
 https://stm01.virtualcast.com.br:8000/massasaopaulo
-#EXTINF:0,Rádio JB FM 99.9 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg" country="Brazil" codec="AAC+" bitrate="48" tags="adulta,retro,latin" homepage="https://jb.fm/",Rádio JB FM 99.9
 https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
-#EXTINF:0,Rádio Nacional Alto Solimões country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" country="Brazil" codec="AAC" bitrate="119" hls="1" tags="brazilian,latin,news,public radio,talk" homepage="https://radios.ebc.com.br/nacionalaltosolimoes",Rádio Nacional Alto Solimões
 https://radionacionalaltosolimoes-stream.ebc.com.br/ebc/radionacionalaltosolimoes/playlist.m3u8
-#EXTINF:0,Radio Libertadora country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://radiolibertadora.com.br/wp-content/themes/main/assets/img/radiolibertadora-instagram.png" country="Brazil" codec="AAC+" bitrate="128" tags="gospel" homepage="https://www.radiolibertadora.com.br/",Radio Libertadora
 https://stm12.pluscast.com.br:7222//;stream.mp3
-#EXTINF:0,Liberal FM 97.5MHz country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="32" stream_type="mp3_direct" tags="local music" homepage="https://www.oliberal.com/radioliberal/",Liberal FM 97.5MHz
 http://177.105.192.70:9750/liberalfm.mp3
-#EXTINF:0,Rádio Universidade (1.160 KHz - Pelotas) country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="32" stream_type="generic" homepage="https://ru.ucpel.edu.br/",Rádio Universidade (1.160 KHz - Pelotas)
 http://suaradio2.dyndns.ws:8098/stream
-#EXTINF:0,Radio Liberdade 92.9 (Belo Horizonte - MG) country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="128" tags="country" homepage="https://radioliberdade.com.br/",Radio Liberdade 92.9 (Belo Horizonte - MG)
 https://8335.brasilstream.com.br/stream
-#EXTINF:0,Rádio Comercial Dance country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="128" stream_type="aac_direct" tags="dance,pop" homepage="https://radiocomercial.iol.pt/",Rádio Comercial Dance
 https://stream-icy.bauermedia.pt/rcdance.aac
-#EXTINF:0,VINTAGE ROCK country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_8abc350821884ad6b3b35e24cd6839b2~mv2.png/v1/fill/w_600,h_337,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.png" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="rock" homepage="https://www.sistemavintage.com/",VINTAGE ROCK
 https://servidor29.brlogic.com:7004/live
-#EXTINF:0,Rádio Jaraguá 101.3 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio8757_1743081746.png" country="Brazil" codec="AAC" bitrate="48" tags="hits,popular" homepage="http://www.diariodajaragua.com.br/",Rádio Jaraguá 101.3 FM
 https://wz7.servidoresbrasil.com:8066/stream?1771932661160
-#EXTINF:0,Rádio Condá country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.ofen.com.br/estaticos/1V6z.svg" country="Brazil" codec="AAC+" bitrate="56" tags="esportes,futebol,gauchesca,popular" homepage="https://condafm.clicrdc.com.br/",Rádio Condá
 https://stm10.virtualcast.com.br:8292/conda
-#EXTINF:0,VINTAGE SOFT country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://static.wixstatic.com/media/968b35_320d9822b87440c49c7cffdac32339e6~mv2.png/v1/fill/w_600,h_337,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO%20VINTAGE%20SOFT_arte%20web%20.png" country="Brazil" codec="MP3" bitrate="96" tags="soft" homepage="https://www.webvintageradio.com/",VINTAGE SOFT
 https://servidor37.brlogic.com:7020/live
-#EXTINF:0,Mais FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/xl/radio32168_1548148138.png" country="Brazil" codec="AAC" bitrate="128" homepage="http://maistvdenois.com.br/",Mais FM
 https://streaming.livespanel.com:20970/maisfm977
-#EXTINF:0,RUA FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://rua.pt/wp-content/uploads/2021/10/cropped-favicon-270x270.png" country="Portugal" codec="MP3" stream_type="generic" tags="electric,soul,pop,rock" homepage="https://rua.pt/",RUA FM
 https://centova.radio.com.pt/proxy/037?mp=/stream
-#EXTINF:0,Rádio Cidade - drop80 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiocidade.fm/player/img/drop-80.svg" country="Brazil" codec="AAC+" bitrate="64" tags="rock" homepage="https://radiocidade.fm/player/index.php",Rádio Cidade - drop80
 http://playerservices.streamtheworld.com/api/livestream-redirect/DROP80_S01AAC.aac
-#EXTINF:0,Rede Resgate Fm country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="128" tags="gospel dance,gospel pop" homepage="https://www.rederesgatefmonline.com.br/",Rede Resgate Fm
 https://stm9.xcast.com.br:12854/
-#EXTINF:0,Radio Facopp country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil,portuguese,português  brasil,português (brasil)" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil,portuguese,português  brasil,português (brasil)" tvg-logo="http://facopp.unoeste.br/facopp/wp-content/uploads/2021/08/logos_LABS-20-1-275x300.jpg" country="Brazil" codec="MP3" bitrate="128" homepage="http://facopp.unoeste.br/facopp/",Radio Facopp
 https://radio.saopaulo01.com.br/8276/stream
-#EXTINF:0,Gaúcha Serra country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://gauchazh.clicrbs.com.br/",Gaúcha Serra
 https://liverdgauserra.rbsdirect.com.br/primary/gau_serra.sdp/chunklist_b32baa2b-bdde-45e8-bf11-b64cac697b0a.m3u8
-#EXTINF:0,Rádio universitária FM 107.9 country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="56" stream_type="generic" homepage="http://www.radiouniversitariafm.com.br/",Rádio universitária FM 107.9
 http://200.129.35.230:8081/ouvir
-#EXTINF:0,Rádio Grande Vale 93.1 FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://grandevalefm.com.br/resources/uploads/website/1762967184277_logo.png" country="Brazil" codec="AAC+" bitrate="48" tags="brazilian music,brazilian pop,sertanejo" homepage="http://www.grandevalefm.com.br/",Rádio Grande Vale 93.1 FM
 https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+
-#EXTINF:0,M80 Rádio (AAC) country="Portugal" countrycode="PT" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="AAC" bitrate="127" stream_type="aac_direct" tags="2000's,70s,80s,90s,portugal" homepage="https://m80.iol.pt/",M80 Rádio (AAC)
 https://stream-icy.bauermedia.pt/m80.aac
-#EXTINF:0,Rádio Atlântida 104.3 FM - Joinville country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="http://atl.clicrbs.com.br/wp-content/themes/atlantida-wp-theme/img/icons/icon120.png" country="Brazil" codec="AAC+" bitrate="64" homepage="https://atl.clicrbs.com.br/#!/home",Rádio Atlântida 104.3 FM - Joinville
 https://24403.live.streamtheworld.com:443/ATL_JOIAAC.aac?1697701252085
-#EXTINF:0,Rádio Unifev country="Brazil" countrycode="BR" language="pt-br" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" country="Brazil" codec="AAC+" bitrate="32" tags="oldies,news,pop,rock,samba pagode" homepage="https://www.unifev.edu.br/tvunifev/",Rádio Unifev
 https://servidor17-4.brlogic.com:7618/live?source=7250
-#EXTINF:0,Rádio jovem pan 107，3 FM Varginha country="Brazil" countrycode="BR" language="pt-br" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="pt-br" tvg-logo="https://tunein.com/radio/Jovem-Pan-FM-1073-s158405/?hl=pt-BR" country="Brazil" codec="AAC" bitrate="32" tags="jovem,top 40" homepage="https://jovempan.com.br/afiliada/varginha-fm/",Rádio jovem pan 107,3 FM Varginha
 https://server01.ouvir.radio.br:8042/stream
-#EXTINF:0,Radio Oeste FM 94，5 country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="80" stream_type="generic" tags="variety" homepage="http://www.radiooestefm.com.br/",Radio Oeste FM 94,5
 http://radio.viaflux.com:5599/live
-#EXTINF:0,Rádio Rede Sucesso 98.3 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" stream_type="generic" homepage="http://www.radiosucessofm.com.br/goiania",Rádio Rede Sucesso 98.3 FM
 http://cast61.sitehosting.com.br:8446/live
-#EXTINF:0,Radio FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="64" tags="classic hits,hits,pop" homepage="https://radiocomercial.iol.pt/",Radio FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3
-#EXTINF:0,Mais FM Uirauna country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJklooGnb5RJIef_e6HNX1uw2apVJFhx0XMg&s" country="Brazil" codec="AAC" bitrate="128" tags="adult" homepage="http://maistvdenois.com.br/",Mais FM Uirauna
 https://streaming.livespanel.com:20101/maisfm1011
-#EXTINF:0,Radio Haragano country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://sistemaharagano.com.br/",Radio Haragano
 https://casthttps1.suaradionanet.net/13175/stream
-#EXTINF:0,Rádio Cidade - Beira 105.2 FM country="Mozambique" countrycode="MZ" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="MZ" tvg-language="portuguese" country="Mozambique" codec="MP3" stream_type="generic" homepage="https://www.rm.co.mz/canais/",Rádio Cidade - Beira 105.2 FM
 https://node.stream-africa.com:8443/RadioCidadeBeira
-#EXTINF:0,Radio Clube FM Rio Claro country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://cadena-high-volume.b-cdn.net/uploads/station/vertical_logo/118/iTunesArtwork_fm-1.png" country="Brazil" codec="AAC" bitrate="96" tags="hits sertanejo pagode" homepage="https://radioclube.fm.br/",Radio Clube FM Rio Claro
 https://r11.ciclano.io/proxy/radiojo1/stream
-#EXTINF:0,Radio Uniara country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="MP3" stream_type="mp3_direct" homepage="https://www.uniara.com.br/radio-uniara/",Radio Uniara
 http://radio.uniara.com.br:88/broadwavehigh.mp3
-#EXTINF:0,Sonora FM - Farroupilha country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="adulta,pop-rock" homepage="https://www.radiosonorafm.com.br/",Sonora FM - Farroupilha
 https://casthttps1.suaradionanet.net/10318/stream
-#EXTINF:0,Estação POP country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" homepage="http://radioestacaopop.com/",Estação POP
 https://s46.hstbr.net:8026/live?id=1530746592431
-#EXTINF:0,Radio Prefacio country="Brazil" countrycode="BR" language="Portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" country="Brazil" codec="MP3" bitrate="128" homepage="http://www.radioprefacio.com/",Radio Prefacio
 https://s10.maxcast.com.br:8014/live
-#EXTINF:0,Rádio Zarco Madeira (89.6 FM) country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-zarco.png" country="Portugal" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="madeira,regional mexican,pimba,popular" homepage="https://rzarco.pt/",Rádio Zarco Madeira (89.6 FM)
 https://audio.serv.pt/8014/stream.mp3
-#EXTINF:0,Rádio FLUX country="Portugal" countrycode="PT" language="english,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="english,portuguese" tvg-logo="https://fluxmedia.pt/wp-content/uploads/2026/11/FLUXMEDIA_square_520x520.jpg" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="dance,pop,rock,top 40" homepage="https://fluxmedia.pt/",Rádio FLUX
 http://148.251.43.149:8181/stream
-#EXTINF:0,Total FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://totalfm.pt/wp-content/uploads/fbrfg/favicon.ico" country="Portugal" codec="MP3" bitrate="128" tags="algarve,local radio,pop,portugal,top 40" homepage="https://totalfm.pt/",Total FM
 https://eu57-sonic.instainternet.com:8068/stream
-#EXTINF:0,Rádio Graviola country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://radiograviola.com/wp-content/themes/radio-graviola/dist/assets/img/favicon/apple-touch-icon.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiograviola.com/",Rádio Graviola
 http://servidor30.brlogic.com:8262/live
-#EXTINF:0,Radio Boa Vista 96.5 Paracatu， MG country="Brazil" countrycode="BR" language="portuguese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio10447_1439401380.jpg" country="Brazil" codec="AAC" bitrate="64" hls="1" stream_type="hls" tags="latin" homepage="http://www.lene.com.br/",Radio Boa Vista 96.5 Paracatu, MG
 http://wz3.dnip.com.br/sc_boavi/sc_boavi.stream/playlist.m3u8
-#EXTINF:0,Rádio CNMA country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://zeno.fm/favicon.ico" country="Brazil" codec="MP3" bitrate="96" stream_type="generic" tags="religion" homepage="https://zeno.fm/radio/CNMABR/",Rádio CNMA
 https://stream-178.surfernetwork.com/m3ytuubv0uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtM3l0dXVidjB1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlF4aEdwcWE0VEhhbmxvRUJ6SnRKNmciLCJpYXQiOjE3OTA4ODExNzksImV4cCI6MTc5MDg4MTIzOX0.8dMYqspc7N4L4Ja2ExCkp8jWhNnUIgWe7sZyfFq1I3g
-#EXTINF:0,Rádio Good Times country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio42444_1589543490.jpg" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="romantic" homepage="https://radiodgoodtimes.blogspot.com/",Rádio Good Times
 https://stm3.xcast.com.br:11480/stream?1771880605743
-#EXTINF:0,Rádio Felgueiras country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84093q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,fado,local music,pop,top 40" homepage="http://www.radiofelgueiras.pt/",Rádio Felgueiras
 http://centova.radio.com.pt:8459/;
-#EXTINF:0,Estação Diária country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81780q.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,pop,top 40" homepage="http://www.968.fm/",Estação Diária
 http://centova.radio.com.pt:9430/;
-#EXTINF:0,SFTD RADIO country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="192" stream_type="generic" tags="rock,metal" homepage="https://songs4deaf.blogspot.com/",SFTD RADIO
 http://hyades.shoutca.st:8270/stream/1/
-#EXTINF:0,Rádio Colméia 98.7 FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="catolica,popular" homepage="http://www.colmeiafm.com.br/",Rádio Colméia 98.7 FM
 https://stm04.virtualcast.com.br:8024/colmeiamaringa?1771884660703
-#EXTINF:0,Posto Emissor do Funchal OM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" tags="madeira,portugal,portuguese" homepage="http://pef.pt/sitepef/category/canal-1/",Posto Emissor do Funchal OM
 http://centova.radio.com.pt:9422/stream
-#EXTINF:0,Rádio Granada FM country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,talk" homepage="http://www.radiogranada.pt/",Rádio Granada FM
 http://centova.radio.com.pt:8549/;
-#EXTINF:0,Rádio Antena 1 country="Portugal" countrycode="PT" language="portuguese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Antena1_positivo_vert_RGB.png" country="Portugal" codec="UNKNOWN" hls="1" stream_type="hls" tags="fado,news,pop,public radio" homepage="https://antena1.rtp.pt/",Rádio Antena 1
 https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8
-#EXTINF:0,Radio Dorminhoca country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/dorminhoca/",Radio Dorminhoca
 http://stream.zeno.fm/dkyrn1814k0uv
-#EXTINF:0,Rádio Antena Nove country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="hits,news,pop" homepage="http://antenanove.com/",Rádio Antena Nove
 http://centova.radio.com.pt:8565/stream/1/
-#EXTINF:0,Radio Nova FM Nova Canaã country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://nova879.com.br/",Radio Nova FM Nova Canaã
 http://stream.splug.com.br:8000/Radio136
-#EXTINF:0,Rádio Fronteira country="Portugal" countrycode="PT" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="PT" tvg-language="portuguese" tvg-logo="https://i.imgur.com/EB5KAvF.png" country="Portugal" codec="MP3" bitrate="128" stream_type="generic" tags="106.9 fm,almeida,vilar formoso" homepage="https://radiofronteira.com/",Rádio Fronteira
 https://radios2.justweb.pt/8074/stream
-#EXTINF:0,Urbania Underground country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" tags="gothic,indie rock,new wave,post-punk,punk,synth-pop" homepage="https://urbaniaunderground.com/",Urbania Underground
 https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3
-#EXTINF:0,Radio Ativa Bom Despacho country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="caipira,funk,international,latin,pop,rock,sertaneja" homepage="http://www.radioativabdmg.com.br/",Radio Ativa Bom Despacho
 http://148.72.158.239:8036/live
-#EXTINF:0,Super Rede Boa Vontade 1230 AM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio10452_1439401380.jpg" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="ecumenical,gospel" homepage="https://www.boavontade.com/pt/radio#SP1230",Super Rede Boa Vontade 1230 AM
 https://9000.brasilstream.com.br/stream
-#EXTINF:0,Luz de zambi country="Brazil" countrycode="BR" language="portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC" bitrate="64" stream_type="generic" homepage="https://webradioluzdezambi.x10.mx/",Luz de zambi
 https://stream.zeno.fm/z6w4zbvs4a0uv
-#EXTINF:0,Radio Novas de Paz country="Brazil" countrycode="BR" language="brazilian portuguese,portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portuguese" tvg-logo="https://radionovasdepaz.com.br/wp-content/uploads/2024/12/logo-radio.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://radionovasdepaz.com.br/",Radio Novas de Paz
 https://radio.saopaulo01.com.br/8304/stream
-#EXTINF:0,SP RIO+ country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,news" homepage="https://spriomais.com.br/",SP RIO+
 https://s09.maxcast.com.br:8046/live
-#EXTINF:0,Unijuí FM country="Brazil" countrycode="BR" language="portuguese" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="MP3" bitrate="128" stream_type="icecast" tags="educacao" homepage="https://www.unijui.edu.br/",Unijuí FM
 http://fm.unijui.edu.br:8000/stream

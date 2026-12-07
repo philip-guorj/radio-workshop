@@ -1,210 +1,210 @@
 #EXTM3U
 # PACK: 斯洛文尼亚电台包
-#EXTINF:0,Rock Radio country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.rockradio.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.rockradio.si/",Rock Radio
 https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock;
-#EXTINF:0,Radio 1 country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://media.radio1.si/ico/32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://radio1.si/",Radio 1
 https://live.radio1.si/Radio1
-#EXTINF:0,BestFM country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://bestfm.si/icons/apple-touch-icon.png" country="Slovenia" codec="MP3" stream_type="generic" tags="balkan,slovenia" homepage="https://bestfm.si/",BestFM
 https://live.radio.si/BestFM
-#EXTINF:0,Radio Si country="Slovenia" countrycode="SI" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-logo="http://img.rtvslo.si/_static/novi/bootstrap/public/themes/rasi/icons/apple-touch-icon.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="adult contemporary,international,public radio,rtvslo" homepage="http://radiosi.eu/",Radio Si
 http://mp3.rtvslo.si/rsi
-#EXTINF:0,Radio ENTER country="Slovenia" countrycode="SI" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="https://enter.radio/images/icons/icon_192x192.png" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" tags="dance,house,techno" homepage="https://enter.radio/",Radio ENTER
 https://stream.nextmedia.si/proxy/enter_1?mp=/enter
-#EXTINF:0,Val 202 country="Slovenia" countrycode="SI" language="slovenian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raval202/icons/apple-touch-icon.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="adult contemporary,national music,public radio,rtvslo" homepage="http://val202.rtvslo.si/",Val 202
 http://mp3.rtvslo.si/val202
-#EXTINF:0,Radio Nula country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://radionula.com/favicon.png" country="Slovenia" codec="MP3" stream_type="generic" tags="cafe,dance,funk,hip-hop,jazz,soul" homepage="https://radionula.com/",Radio Nula
 https://strm.radionula.com/classics
-#EXTINF:0,Radio Aktual country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="http://radioaktual.si/img/logo.png" country="Slovenia" codec="MP3" stream_type="generic" tags="dalmatia,ex-yu music,slovenian music" homepage="http://www.radioaktual.si/",Radio Aktual
 http://195.95.158.131:9080/
-#EXTINF:0,ROCK RADIO Hard & Heavy country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://www.datocms-assets.com/49761/1624049293-icon.png?auto=format&h=192&w=192" country="Slovenia" codec="MP3" bitrate="128" tags="rock,hard rock heavy metal,metal,heavy rock" homepage="https://www.rockradio.si/",ROCK RADIO Hard & Heavy
 https://stream.nextmedia.si/proxy/rocks_2?mp=/stream
-#EXTINF:0,Radio Nula Organic country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://cdn-radiotime-logos.tunein.com/s111827g.png" country="Slovenia" codec="MP3" stream_type="generic" homepage="https://radionula.com/",Radio Nula Organic
 https://strm.radionula.com/channel2
-#EXTINF:0,Radio Student country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://radiostudent.si/sites/default/files/favicon_3.ico" country="Slovenia" codec="MP3" bitrate="256" stream_type="icecast" homepage="https://radiostudent.si/",Radio Student
 http://kruljo.radiostudent.si:8000/hiq
-#EXTINF:0,Radio Antena country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" tags="pop,top 40" homepage="https://radioantena.si/",Radio Antena
 http://live.radioantena.si/Antena
-#EXTINF:0,Hitradio Center country="Slovenia" countrycode="SI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" tags="public radio" homepage="http://radiocenter.si/",Hitradio Center
 http://stream3.radiocenter.si:8000/center
-#EXTINF:0,Retro Radio country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.retro.sg/favicon.ico" country="Slovenia" codec="MP3" bitrate="128" tags="oldies" homepage="https://www.retro.sg/",Retro Radio
 https://zvok.ragla.si/gr
-#EXTINF:0,Radio MMR country="Slovenia" countrycode="SI" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://img.rtvslo.si/_static/novi/channels/radio-mmr.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" homepage="https://mmr.rtvslo.si/",Radio MMR
 https://mp3.rtvslo.si/mmr
-#EXTINF:0,Radi Frajer country="Slovenia" countrycode="SI" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://www.datocms-assets.com/162001/1751630822-frajer-logo.svg" country="Slovenia" codec="UNKNOWN" hls="1" stream_type="hls" tags="narodnozabavna glasba,oberkrainer" homepage="https://radiofrajer.si/",Radi Frajer
 https://stream2.nextmedia.si/hls/frj/128k/frj-128.m3u8
-#EXTINF:0,Radio Veseljak country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" stream_type="generic" tags="folk" homepage="http://veseljak.si/",Radio Veseljak
 http://195.95.158.131:9060/
-#EXTINF:0,Radio Rogla country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiorogla.si/wp-content/uploads/2021/01/cropped-logo_rogla.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="pop,rock" homepage="https://www.radiorogla.si/",Radio Rogla
 http://193.105.67.24:8010/;?type=http&nocache=3804
-#EXTINF:0,Radio ARS country="Slovenia" countrycode="SI" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raars/icons/apple-touch-icon.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" homepage="https://ars.rtvslo.si/",Radio ARS
 https://mp3.rtvslo.si/ars
-#EXTINF:0,Rock Radio Classics country="Slovenia" countrycode="SI" language="slovenian,slovenski" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian,slovenski" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb",Rock Radio Classics
 https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb
-#EXTINF:0,Radio Capodistria country="Slovenia" countrycode="SI" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="italian" tvg-logo="http://cdn-radiotime-logos.tunein.com/s16010q.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="adult contemporary,international,italian programming,public radio,rtvslo" homepage="http://www.rtvslo.si/radiocapodistria/",Radio Capodistria
 http://mp3.rtvslo.si/capo
-#EXTINF:0,ROCK RADIO SI country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="http://www.rockradio.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="http://www.rockradio.si/",ROCK RADIO SI
 http://stream.rockradio.si:9034/;
-#EXTINF:0,Radio Štajerski val country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.stajerskival.si/assets/banners/0855810001603838423.png" country="Slovenia" codec="MP3" stream_type="generic" tags="news,local radio,pop" homepage="https://www.stajerskival.si/",Radio Štajerski val
 https://stream.stajerskival.si:8443/live
-#EXTINF:0,Toti Radio country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://media.totiradio.si/toti.jpg" country="Slovenia" codec="MP3" stream_type="generic" tags="football,news,pop,talk" homepage="https://totiradio.si/",Toti Radio
 https://live.radio.si/Toti
-#EXTINF:0,Radio Nula Beatz country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://cdn-radiotime-logos.tunein.com/s111827g.png" country="Slovenia" codec="MP3" stream_type="generic" homepage="https://radionula.com/",Radio Nula Beatz
 https://strm.radionula.com/lounge
-#EXTINF:0,Radio Veseljak-Pumpa country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" stream_type="generic" homepage="https://veseljak.si/oddaje/petkova-pumpa",Radio Veseljak-Pumpa
 http://live.radio.si/VeseljakPumpa
-#EXTINF:0,Radio Prvi country="Slovenia" countrycode="SI" language="slovenian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raprvi/icons/apple-touch-icon.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="news,public radio,rtvslo" homepage="http://radioprvi.rtvslo.si/",Radio Prvi
 http://mp3.rtvslo.si/ra1
-#EXTINF:0,Hitradio center yu country="Slovenia" countrycode="SI" language="croatian,slovenian" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-language="croatian,slovenian" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center yu
 http://stream3.radiocenter.si:8100/;stream/1
-#EXTINF:0,Radio KRka country="Slovenia" countrycode="SI" language="slovenian,slovenski" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian,slovenski" tvg-logo="https://radiokrka.si/images/favicon.bmp" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="balkan,pop,rock" homepage="https://radiokrka.si/",Radio KRka
 https://live.radio.si/Krka
-#EXTINF:0,Hitradio center 80's country="Slovenia" countrycode="SI" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center 80's
 http://stream3.radiocenter.si:8064/;stream/1
-#EXTINF:0,Radio Mister Deejay country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://mister-deejay.com/favicon.ico" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="clubbing,dance,dj mix,house" homepage="https://mister-deejay.com/",Radio Mister Deejay
 http://stream.mister-deejay.com:9008/;
-#EXTINF:0,Capital Radio SL country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://www.capitalradio.sl/wp/wp-content/uploads/2021/01/cropped-caplogo.gif" country="Slovenia" codec="MP3" bitrate="128" homepage="https://www.capitalradio.sl/",Capital Radio SL
 http://live.capitalradio.sl/
-#EXTINF:0,Radio Antena (105.2MHz) country="Slovenia" countrycode="SI" language="slovenian,slovenski" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian,slovenski" tvg-logo="https://media.radioantena.si/ico/32.png" country="Slovenia" codec="MP3" stream_type="generic" tags="pop,rock,song hits" homepage="https://www.radioantena.si/",Radio Antena (105.2MHz)
 https://live.radio.si/Antena
-#EXTINF:0,Toti Maxi country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://media.radiomaxi.si/maxi.svg?3" country="Slovenia" codec="MP3" stream_type="generic" homepage="https://radiomaxi.si/",Toti Maxi
 https://live.radio.si/Maxi
-#EXTINF:0,bAm BaM RADIO - All shades of house country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://www.bambamradio.com/img/favicon.png" country="Slovenia" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance,club hits,club house,house,funky house,hits,party hits,vocal house" homepage="https://www.bambamradio.com/",bAm BaM RADIO - All shades of house
 https://stream.laidbackvib.es:8888/320
-#EXTINF:0,Radio 1 80-a country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://radio.svet24.si/favicon.ico" country="Slovenia" codec="MP3" bitrate="320" homepage="https://radio.svet24.si/Radio80-v-zivo",Radio 1 80-a
 http://live.radio1.si/Radio80
-#EXTINF:0,Hitradio center megamix country="Slovenia" countrycode="SI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center megamix
 http://stream3.radiocenter.si:8066/;stream/1
-#EXTINF:0,Hitradio center fresh pop country="Slovenia" countrycode="SI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center fresh pop
 http://stream3.radiocenter.si:8058/;stream/1
-#EXTINF:0,Rock Radio Best Ballads SLO country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://radijskepostaje.si/uploads/img/rock-radio.jpg" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="rock,rock ballads" homepage="https://www.rockradio.si/",Rock Radio Best Ballads SLO
 https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
-#EXTINF:0,Radio Salomon country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="http://www.radiosalomon.si/img/favicon.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,hip-hop,pop" homepage="http://www.radiosalomon.si/",Radio Salomon
 http://84.52.138.44/Salomon
-#EXTINF:0,Radio Capris SLO country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris SLO
 http://stream02.exit.si:8000/SLO?
-#EXTINF:0,Hitradio center love country="Slovenia" countrycode="SI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radiocenter.si/",Hitradio center love
 http://stream3.radiocenter.si:8060/;stream/1
-#EXTINF:0,FRAJER RADIO country="Slovenia" countrycode="SI" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://api.lemon-radio.com/public/logos/19410.png" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://radiofrajer.si/",FRAJER RADIO
 https://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb;
-#EXTINF:0,Hitradio center top 100 country="Slovenia" countrycode="SI" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radiocenter.si/",Hitradio center top 100
 http://stream3.radiocenter.si:9020/;stream/1
-#EXTINF:0,Radio Capris Number 1's country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/logo-capris.svg" country="Slovenia" codec="MP3" bitrate="128" homepage="https://www.radiocapris.si/",Radio Capris Number 1's
 http://stream02.exit.si:8000/NO1?
-#EXTINF:0,Radio Nula Classics country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="http://radionula.com/favicon.png" country="Slovenia" codec="MP3" stream_type="generic" tags="beat,funk,hip-hop,jazz,soul" homepage="http://radionula.com/",Radio Nula Classics
 http://streaming.radionula.com:8800/classics
-#EXTINF:0,Radio Capris Hits country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris Hits
 http://stream02.exit.si:8000/HITS?
-#EXTINF:0,Radio Capris POLETJE country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris POLETJE
 http://stream02.exit.si:8000/POLETJE?
-#EXTINF:0,Radio City MB country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" stream_type="mp3_direct" homepage="http://www.radiocity.si/",Radio City MB
 http://82.149.22.34:8000/CityMp3128.mp3
-#EXTINF:0,Radio Koper country="Slovenia" countrycode="SI" language="slovenian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="http://img.rtvslo.si/_static/r180/rakp/icons/favicon-194x194.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="public radio,rtvslo" homepage="http://www.rtvslo.si/radiokoper",Radio Koper
 http://mp3.rtvslo.si/rakp
-#EXTINF:0,Radio Terminal country="Slovenia" countrycode="SI" language="english,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,slovenian" tvg-logo="https://radioterminal.si/favicon.ico" country="Slovenia" codec="MP3" bitrate="320" stream_type="generic" tags="alternative" homepage="https://radioterminal.si/",Radio Terminal
 https://air.radioterminal.si/live
-#EXTINF:0,Univox country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://univox.si/wp-content/uploads/2021/01/cropped-univox-favicon-192x192.png" country="Slovenia" codec="MP3" bitrate="320" stream_type="generic" homepage="https://univox.si/",Univox
 https://solid33.streamupsolutions.com/proxy/vtmpasiq?mp=/stream
-#EXTINF:0,Rádio Timea country="Slovenia" countrycode="SI" language="english,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,slovenian" country="Slovenia" codec="MP3" bitrate="192" stream_type="generic" tags="oldies,folk,hits,pop" homepage="https://radiotimea.si/",Rádio Timea
 http://evcast.mediacp.eu:1480/stream
-#EXTINF:0,Radio Ognjišče country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="misc" homepage="https://radio.ognjisce.si/",Radio Ognjišče
 https://live.radio.si/ognjisce.mp3
-#EXTINF:0,Radio Sloven'c country="Slovenia" countrycode="SI" language="slovenian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://radioslovenc.si/images/slovenc.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="dance,folk,pop,talk" homepage="https://radioslovenc.si/",Radio Sloven'c
 http://89.142.192.172/live
-#EXTINF:0,Radio Frajer country="Slovenia" countrycode="SI" language="slovenian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.datocms-assets.com/162001/1751630822-frajer-logo.svg" country="Slovenia" codec="AAC" bitrate="134" hls="1" tags="folk,oberkrainer,polka" homepage="https://radiofrajer.si/",Radio Frajer
 https://stream2.nextmedia.si/hls/frj/live.m3u8
-#EXTINF:0,Rock Radio SLO country="Slovenia" countrycode="SI" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://radijskepostaje.si/uploads/img/rock-radio.jpg" country="Slovenia" codec="AAC+" bitrate="160" stream_type="generic" tags="rock" homepage="https://www.rockradio.si/",Rock Radio SLO
 https://stream.nextmedia.si/proxy/rockr2_2?mp=/stream
-#EXTINF:0,Radio Ognjišče - mp3 stream country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="192" stream_type="generic" tags="katoliski,ognjisce,public radio,slovenija" homepage="http://radio.ognjisce.si/",Radio Ognjišče - mp3 stream
 http://live.ognjisce.si/ognjisce.mp3
-#EXTINF:0,Hitradio center latin country="Slovenia" countrycode="SI" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,spanish" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center latin
 http://stream3.radiocenter.si:8200/;stream/1
-#EXTINF:0,Hitradio center rock country="Slovenia" countrycode="SI" language="english,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,slovenian" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="http://radiocenter.si/",Hitradio center rock
 http://stream.rockradio.si:9034/;stream/1
-#EXTINF:0,Zeleni val country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="320" stream_type="generic" tags="slovenian music" homepage="https://radio.zelenival.com/",Zeleni val
 https://jurepeterka.radioca.st/stream
-#EXTINF:0,Radio Capris 80 country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris 80
 http://stream02.exit.si:8000/80?
-#EXTINF:0,Radio Capris Dalmacija country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris Dalmacija
 http://stream02.exit.si:8000/DALMACIJA?
-#EXTINF:0,Radio Ptuj country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://radioptuj.svet24.si/images/RadioPtuj_logo.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioptuj.svet24.si/",Radio Ptuj
 https://live.radio.si/Ptuj
-#EXTINF:0,Hit Radio Center (Ljubljana - 102.4MHz) country="Slovenia" countrycode="SI" language="slovenian,slovenski" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian,slovenski" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" tags="pop,rock" homepage="http://radiocenter.si/",Hit Radio Center (Ljubljana - 102.4MHz)
 http://stream3.radiocenter.si:8000/;center/1
-#EXTINF:0,Radio Capris LOVE country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" tags="romantic" homepage="https://www.radiocapris.si/",Radio Capris LOVE
 http://stream02.exit.si:8000/LOVE?
-#EXTINF:0,Radio Slovenija 1 country="Slovenia" countrycode="SI" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raprvi/icons/apple-touch-icon.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" homepage="https://prvi.rtvslo.si/",Radio Slovenija 1
 https://mp3.rtvslo.si/prvi
-#EXTINF:0,Radio Capris Rock country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" tags="rock" homepage="https://www.radiocapris.si/",Radio Capris Rock
 http://stream02.exit.si:8000/ROCK?
-#EXTINF:0,Radio Capris 90 POP country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris 90 POP
 http://stream02.exit.si:8000/90?
-#EXTINF:0,Radio Sora country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://www.radio-sora.si/",Radio Sora
 http://radio-sora.si:8000/radio-sora.mp3
-#EXTINF:0,Radio Zica country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,ambiental,blues,rock,funk,psychedelic rock" homepage="http://radiozica.eu/",Radio Zica
 http://live.1chi.si/zica
-#EXTINF:0,Radio Sraka country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="http://radiosraka.com/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" country="Slovenia" codec="MP3" bitrate="112" stream_type="generic" tags="folk" homepage="http://www.radiosraka.com/",Radio Sraka
 http://193.105.67.24:8006/
-#EXTINF:0,Radio Roška country="Slovenia" countrycode="SI" language="bosnian,croatian,montenegrin,serbian,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="bosnian,croatian,montenegrin,serbian,slovenian" country="Slovenia" codec="MP3" bitrate="112" stream_type="generic" tags="ljubljana,slovenija" homepage="https://www.radioroska.online/",Radio Roška
 http://stream.zeno.fm/q7300aptbwzuv
-#EXTINF:0,Radio Tomi country="Slovenia" countrycode="SI" language="english,slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,slovenian" country="Slovenia" codec="MP3" bitrate="128" tags="80s,oldies" homepage="https://www.radiotomi.si/",Radio Tomi
 http://93.103.130.12:8080/tomi.mp3
-#EXTINF:0,Radio Ekspres SI country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="80s,90s" homepage="https://www.radioekspres.si/#",Radio Ekspres SI
 http://145.14.14.93:8016/stream/1/
-#EXTINF:0,Radio Expres country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment" homepage="https://www.radioekspres.si/live/",Radio Expres
 http://stream2.radioekspres.si:8016/stream?type=http&nocache=138
-#EXTINF:0,Radio Capris 90 DANCE country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris 90 DANCE
 http://stream02.exit.si:8000/MEGAMIX?
-#EXTINF:0,Radio Center 80s country="Slovenia" countrycode="SI" language="english,slovenian" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-language="english,slovenian" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" tags="80s,oldies" homepage="https://radiocenter.si/",Radio Center 80s
 http://stream2.radioekspres.si:8064/stream
-#EXTINF:0,Radio Maribor country="Slovenia" countrycode="SI" language="slovenian" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/ramb/icons/favicon-32x32.png" country="Slovenia" codec="AAC" bitrate="192" stream_type="generic" tags="local" homepage="https://www.rtvslo.si/radio-maribor",Radio Maribor
 https://mp3.rtvslo.si/rmb
-#EXTINF:0,Radio Capris EX - YU country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris EX - YU
 http://stream02.exit.si:8000/EXYU?
-#EXTINF:0,Radio robin country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://www.robin.si/wp-content/uploads/2021/09/cropped-robin-favicon-270x270.png" country="Slovenia" codec="MP3" stream_type="generic" tags="entertainment,local radio,pop" homepage="https://www.robin.si/",Radio robin
 https://live.radio.si/Robin
-#EXTINF:0,Radio Triglav country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="256" stream_type="generic" homepage="http://www.radiotriglav.si/",Radio Triglav
 http://live.radiotriglav.si/Triglav
-#EXTINF:0,Radio Capris ITALIA country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.radiocapris.si/",Radio Capris ITALIA
 http://stream02.exit.si:8000/ITA?
-#EXTINF:0,Radio Prlek country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://www.radioprlek.net/templates/jd_medical/images/presets/preset3/logo.png" country="Slovenia" codec="MP3" stream_type="icecast" homepage="https://www.radioprlek.net/",Radio Prlek
 http://86.61.68.81:8000/;stream.nsv&type=mp3
-#EXTINF:0,Radio City (Maribor) 100.6 FM country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" stream_type="mp3_direct" tags="hits,regional" homepage="http://www.radiocity.si/",Radio City (Maribor) 100.6 FM
 http://82.149.22.34:8000/CityMp364mono.mp3
-#EXTINF:0,Radio 1 Koroska country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://media.radio1.si/ico/192.png" country="Slovenia" codec="MP3" stream_type="generic" tags="hits,koroska,pop" homepage="https://radio1.svet24.si/",Radio 1 Koroska
 https://live.radio1.si/Radio1KOR
-#EXTINF:0,Radio Celje country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiocelje.si/",Radio Celje
 https://stream.rgl.si/Celje
-#EXTINF:0,RADIO NET FM country="Slovenia" countrycode="SI" codec="OGG"
+#EXTINF:-1 tvg-country="SI" tvg-logo="http://radionet.si/images/logo_footer.png" country="Slovenia" codec="OGG" stream_type="icecast" homepage="http://radionet.si/",RADIO NET FM
 http://reflector.radionet.si:8000/stream.ogg
-#EXTINF:0,radio nula lounge country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" stream_type="generic" homepage="http://www.radionula.com/",radio nula lounge
 http://streaming.radionula.com:8800/lounge
-#EXTINF:0,radio nula 2 country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" stream_type="generic" homepage="http://www.radionula.com/",radio nula 2
 http://streaming.radionula.com:8800/channel2
-#EXTINF:0,Radio 1 Rock country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://media.radio1.si/ico/rock/32.png" country="Slovenia" codec="MP3" bitrate="320" tags="rock" homepage="https://radio1rock.si/",Radio 1 Rock
 https://live.radio.si/Radio1Rock?t=1776880155210
-#EXTINF:0,Radio 27 Vibes country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://cast3.prosandoval.com/favicon.ico" country="Slovenia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="bossa" homepage="http://www.radio2.si",Radio 27 Vibes
 https://cast3.prosandoval.com/listen/radio_27_vibes/radio.mp3
-#EXTINF:0,Radio 2 Morrow country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="http://www.radio2.si",Radio 2 Morrow
 http://manager10.streamradio.fr:2640/stream
-#EXTINF:0,Radio Center Gen X country="Slovenia" countrycode="SI" language="slovenian,slovenski" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian,slovenski" tvg-logo="http://radiocenter.si/images/icons/icon_192x192.png" country="Slovenia" codec="AAC" bitrate="134" hls="1" stream_type="hls" tags="80s,rock" homepage="https://www.radiocenter.si/",Radio Center Gen X
 https://stream2.nextmedia.si/hls/gex/live.m3u8
-#EXTINF:0,RB PATEL RADIO 2 country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radio2.si",RB PATEL RADIO 2
 http://ec4.yesstreaming.net:1290/stream
-#EXTINF:0,Radio 27 Dance country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-logo="https://cast1.prosandoval.com/favicon.ico" country="Slovenia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="Dance disco hiphop   electronica eurodance  ecuador" homepage="http://www.radio2.si",Radio 27 Dance
 https://cast1.prosandoval.com/listen/radio_27_dance/radio.mp3
-#EXTINF:0,Radio 94 country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" stream_type="icecast" homepage="https://www.radio94.si/",Radio 94
 http://77.38.12.198:8000/radio94
-#EXTINF:0,MTI Radio 2 country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="http://www.radio2.si",MTI Radio 2
 http://s9.voscast.com:9132/radio2
-#EXTINF:0,CENTER 80s - 128 kbit/s country="Slovenia" countrycode="SI"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" tags="80s",CENTER 80s - 128 kbit/s
 http://stream.rockradio.si:8064/stream/1/
-#EXTINF:0,CENTER TOP 100 - 128 kbit/s country="Slovenia" countrycode="SI"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" tags="top_40",CENTER TOP 100 - 128 kbit/s
 http://stream.rockradio.si:9020/stream/1/
-#EXTINF:0,ROCK RADIO Hard &amp; Heavy - 128 kbit/s country="Slovenia" countrycode="SI"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" tags="rock",ROCK RADIO Hard &amp; Heavy - 128 kbit/s
 http://stream.rockradio.si:9040/stream/1/
-#EXTINF:0,Koroški radio country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" homepage="https://www.koroski-radio.si/",Koroški radio
 https://live.radio.si/Koroski
-#EXTINF:0,Radio City country="Slovenia" countrycode="SI" codec="MP3"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" codec="MP3" homepage="https://www.radiocity.si/",Radio City
 https://stream1.radiocity.si/CityMp3128.mp3
-#EXTINF:0,HITRADIO CENTER - Prvi v Sloveniji za hite - 128 kbit/s country="Slovenia" countrycode="SI"
+#EXTINF:-1 tvg-country="SI" country="Slovenia" tags="top_40",HITRADIO CENTER - Prvi v Sloveniji za hite - 128 kbit/s
 http://stream.rockradio.si:8000/stream/1/

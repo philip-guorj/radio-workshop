@@ -36,6 +36,38 @@ ok('解析出 2 台', parsed.length === 2, 'got ' + parsed.length);
 ok('名称正确', parsed[0].name === 'BBC World Service' && parsed[1].name === 'Radio France');
 ok('URL 正确', parsed[0].url.indexOf('bbc') > 0 && parsed[1].url.indexOf('r5.radiofrance') > 0);
 
+// 标准 IPTV 写法：扩展属性在逗号前（第三方 m3u 绝大多数如此）
+const iptvText = [
+  '#EXTM3U',
+  '#EXTINF:-1 tvg-id="one.fm" tvg-country="CH" tvg-language="German" tvg-logo="http://x/l.png" group-title="Pop",One FM',
+  'http://stream.onefm.ch/live',
+  '#EXTINF:-1 tvg-country="US",Radio, The Best',
+  'http://stream.example.com/best',
+].join('\n');
+const iptv = M3U.parse(iptvText, 'auto');
+ok('IPTV 属性在逗号前：解析 2 台', iptv.length === 2, 'got ' + iptv.length);
+ok('IPTV 台名不被属性污染', iptv[0].name === 'One FM', 'got "' + iptv[0].name + '"');
+ok('IPTV tvg-country → countrycode', iptv[0].countrycode === 'CH', 'got ' + iptv[0].countrycode);
+ok('IPTV tvg-language → language', iptv[0].language === 'German');
+ok('IPTV tvg-logo → favicon', iptv[0].favicon === 'http://x/l.png');
+ok('IPTV 台名自带逗号完整保留', iptv[1].name === 'Radio, The Best', 'got "' + iptv[1].name + '"');
+
+// 属性写在逗号后（部分工具）也不能把逗号带进台名
+const attrAfter = M3U.parse('#EXTM3U\n#EXTINF:0,countrycode="CH" codec="MP3",One FM\nhttp://a.example/1', 'auto');
+ok('属性在逗号后：台名干净', attrAfter[0].name === 'One FM', 'got "' + attrAfter[0].name + '"');
+ok('属性在逗号后：属性保留', attrAfter[0].countrycode === 'CH' && attrAfter[0].codec === 'MP3');
+
+// 无台名 → 退回 URL 尾段，不留空
+const noName = M3U.parse('#EXTM3U\n#EXTINF:-1 tvg-country="US",\nhttp://a.example/3', 'auto');
+ok('无台名回退 URL 尾段', noName[0].name === '3', 'got "' + noName[0].name + '"');
+
+// URL 缺斜杠的上游笔误要能纠正（http:host → http://host）
+const badUrl = M3U.parse('#EXTM3U\n#EXTINF:-1 tvg-country="CA",Eurodance\nhttp:quincy.example.com:2380/stream', 'auto');
+ok('url 少两个斜杠被纠正', badUrl.length === 1 && badUrl[0].url === 'http://quincy.example.com:2380/stream', JSON.stringify(badUrl[0] || null));
+const badUrl2 = M3U.parse('#EXTM3U\n#EXTINF:-1,Test\nhttp:/host.example/x', 'auto');
+ok('url 少一个斜杠被纠正', badUrl2[0] && badUrl2[0].url === 'http://host.example/x', JSON.stringify(badUrl2[0] || null));
+ok('非 http 协议仍丢弃', M3U.parse('#EXTM3U\n#EXTINF:-1,X\nftp://a/b', 'auto').length === 0);
+
 // .pls
 const plsText = 'playlist\nFileNumber1\nTitle1=My Music\nFileURL1=http://live.kexp.org/kexp128.mp3;\nFileNumber2\n';
 let p2 = M3U.parse(plsText, 'pls');

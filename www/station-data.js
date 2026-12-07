@@ -838,6 +838,8 @@
 
         if (list.length === 0) return false; // 本地空 → 交 API 兜底
 
+        // 这里给的是「已过滤的完整列表」，首屏占位用的全库总数不再适用，清掉
+        window.__rwListTotalHint = 0;
         BRState.setStations(list);
         try { currentOffset = 0; } catch (e) {}
         window._dataIsLangFiltered = !!cw;
@@ -883,6 +885,8 @@
         var _activeCat = '';
         try { var _act = document.querySelector('.category-tab.active'); if (_act) _activeCat = _act.getAttribute('data-category') || ''; } catch(e) {}
         if (_activeCat === 'category' || _activeCat === 'explore' || _activeCat === 'history' || _activeCat === 'news' || _activeCat === 'music' || _activeCat === 'favorites' || _activeCat === 'recommend') return;
+        // 本地库分块渲染还没铺完：触底由 station-renderer 自己追加，别去调 API 加载更多
+        if (window.__rwLocalListPending && window.__rwLocalListPending()) return;
         const threshold = 400;
         const scrollH = Math.max(
             document.body.scrollHeight || 0,

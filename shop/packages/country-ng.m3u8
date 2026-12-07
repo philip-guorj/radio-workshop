@@ -1,96 +1,96 @@
 #EXTM3U
 # PACK: 尼日利亚电台包
-#EXTINF:0,Radio East country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="music,talk" homepage="https://www.radioeast.com.ng/",Radio East
 http://stream.zeno.fm/7f4w4us5wp8uv
-#EXTINF:0,Bond 92.9 FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://cdn-radiotime-logos.tunein.com/s297865q.png" country="Nigeria" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radionigerialagos.gov.ng/",Bond 92.9 FM
 https://go.webgateready.com/bondfm
-#EXTINF:0,Afrobeats Gospel Radio country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FQQP3mGmsJ7eRVncsKMUkgNRs9dp4BsOgbjYSpFqWLZs%2Frs%3Afit%3A320%3A320%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly96ZW5vaW1hZ2VzLnMzLnVzLXdlc3QtMDAxLmJhY2tibGF6ZWIyLmNvbS9kYmJlZWM3Yy1hZjBmLTQwYzMtOWUxYS1hMTMxYTM3ZmU2ZjEvY2FyZHMvZjAzZjc4NzgtNjk4MS00OTMyLWJiYzktZjU4NmI3MTRiNmIwP3U9NTc1OTE3OA.webp&w=1080&q=75" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="african,world,christian,gospel,inspirational" homepage="https://www.afrobeatsgospel.com/",Afrobeats Gospel Radio
 https://stream.zeno.fm/zyd9stmdlnlvv
-#EXTINF:0,Afrofusion Gospel Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,pigin" tvg-logo="https://forwardmystream.com/stations/300/afrofusiongospelradio-5804.jpg" country="Nigeria" codec="MP3" bitrate="128" tags="world,afrofusion,christian,dance,gospel" homepage="https://sites.google.com/view/afrofusiongospelradio/home",Afrofusion Gospel Radio
 https://a10.asurahosting.com:7120/radio.mp3
-#EXTINF:0,Nigerian Gospel Music Radio (MP3) country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" tvg-logo="https://nigeriangospelmusic.com.ng/wp-content/uploads/2022/09/NGM-icon.png" country="Nigeria" codec="MP3" bitrate="192" stream_type="generic" tags="christian,gospel,gospel music,religion" homepage="https://nigeriangospelmusic.com.ng/",Nigerian Gospel Music Radio (MP3)
 http://stream.zeno.fm/3fmqr74a7f8uv
-#EXTINF:0,Splash FM 105.5 country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://splashfm1055.com/img/logo.png" country="Nigeria" codec="MP3" stream_type="generic" homepage="https://splashfm1055.com/",Splash FM 105.5
 https://edge.mixlr.com/channel/cfeki
-#EXTINF:0,MajorFM country="Nigeria" countrycode="NG" language="africa,english,ghana,usa" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="africa,english,ghana,usa" tvg-logo="https://zeno.fm/favicon.ico" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="80s,electronic,hip-hop,jazz,lounge,rnb" homepage="https://zeno.fm/radio/major-fm/",MajorFM
 http://stream.zeno.fm/pkza99xshkhvv
-#EXTINF:0,Softlife Afrofusion Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,pigin" tvg-logo="https://forwardmystream.com/stations/300/softlifeafrofusionradio-6653.jpg" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="afro r&b,world,afrofusion,amapioano,romantic" homepage="https://sites.google.com/view/softlife-afrofusion-radio/home",Softlife Afrofusion Radio
 https://a10.asurahosting.com:7540/radio.mp3
-#EXTINF:0,Adamimogo FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://i0.wp.com/adamimogofm.com/wp-content/uploads/2022/12/logo-removebg-preview-2.png?w=494&ssl=1" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://adamimogofm.com/",Adamimogo FM
 http://stream.zeno.fm/sywy4vua6zhvv
-#EXTINF:0,Obong University Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,pigin" tvg-logo="https://www.forwardmystream.com/stations/300/obongradio-7110.jpg" country="Nigeria" codec="MP3" bitrate="128" tags="afro-gospel,world,college,education,jazz" homepage="https://www.obonguniversity.edu.ng/event-details-obong-radio.html",Obong University Radio
 https://a10.asurahosting.com:7150/radio.mp3
-#EXTINF:0,GanGan Radio country="Nigeria" countrycode="NG" language="africa,english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="africa,english" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/100965.v3.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="world,traditional" homepage="https://liveonlineradio.net/gangan-radio",GanGan Radio
 https://stream.zeno.fm/9reuhyz8up8uv
-#EXTINF:0,Nagari Radio country="Nigeria" countrycode="NG" language="hausa l" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="hausa l" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="http://stream.zeno.fm/287z97ksdg8uv" homepage="http://stream.zeno.fm/287z97ksdg8uv",Nagari Radio
 http://stream.zeno.fm/287z97ksdg8uv
-#EXTINF:0,Nigeria Info country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/6600.v13.png" country="Nigeria" codec="MP3" bitrate="128" homepage="https://www.nigeriainfo.fm/",Nigeria Info
 https://nigeriainfofmlagos993-atunwadigital.streamguys1.com/nigeriainfofmlagos993
-#EXTINF:0,METRO FM LAGOS country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" country="Nigeria" codec="MP3" bitrate="64" stream_type="mp3_direct" homepage="https://go.webgateready.com/metrofm/radio.mp3",METRO FM LAGOS
 https://go.webgateready.com/metrofm/radio.mp3
-#EXTINF:0,RadioTiwa country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="talk" homepage="http://www.instagram.com/",RadioTiwa
 https://stream.zeno.fm/tvqvamkwe5zuv
-#EXTINF:0,Awoko Radio country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/90406.v10.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="african pop" homepage="https://liveonlineradio.net/awoko-radio",Awoko Radio
 http://node-05.zeno.fm/tqq99en94v8uv
-#EXTINF:0,LagosJump Radio country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" country="Nigeria" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="world" homepage="https://www.lagosjumpradio.com/",LagosJump Radio
 https://radio.lagosjumpradio.com/listen/lagosjump_radio/radio.mp3
-#EXTINF:0,Air Gospel country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://drive.google.com/drive/u/0/my-drive" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://airtv.world/",Air Gospel
 https://stream.zeno.fm/qkgrhugy908uv
-#EXTINF:0,Yes FM 101.7 country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://yesfmibadan.com/",Yes FM 101.7
 https://stream.zeno.fm/kqgbf9g3mfhvv
-#EXTINF:0,RFI Haoussa country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="http://www.rfi.fr/",RFI Haoussa
 http://live02.rfi.fr/rfihaoussa-96k.mp3
-#EXTINF:0,Blast 98.3 FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://blasturban983fm.com/wp-content/uploads/2022/06/BlastFMSocial-removebg-preview.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://blasturban983fm.com/",Blast 98.3 FM
 https://stream.zeno.fm/94a8u4h2uhhvv
-#EXTINF:0,YES 101.7 FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://yesfmibadan.com/",YES 101.7 FM
 https://stream.zenolive.com/kqgbf9g3mfhvv
-#EXTINF:0,Gospotainment Radio country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="world,christian,christian praise&worship,gospel,gospel music" homepage="https://gospotainment.com/",Gospotainment Radio
 https://radio.gotright.net/radio/8000/radio.mp3
-#EXTINF:0,Glow 99.1 FM Akure country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" tvg-logo="https://www.glowfmradio.com/glowfm%20logo.jpeg" country="Nigeria" codec="MP3" bitrate="128" tags="entertainment,music,news,politics,talk" homepage="https://www.glowfmradio.com/",Glow 99.1 FM Akure
 https://stream-176.zeno.fm/mwam2yirv1pvv
-#EXTINF:0,Air Radio country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://drive.google.com/drive/u/0/my-drive" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://airtv.world/",Air Radio
 https://stream.zeno.fm/xu7hp12tzv8uv
-#EXTINF:0,Metro 97.7 FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://radionigerialagos.gov.ng/metrofm/wp-content/uploads/2019/02/met.png" country="Nigeria" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radionigerialagos.gov.ng/metrofm",Metro 97.7 FM
 https://go.webgateready.com/metrofm
-#EXTINF:0,Wazobia FM: Lagos country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://cdn.onlineradiobox.com/img/l/4/6654.v11.png" country="Nigeria" codec="MP3" bitrate="128" homepage="https://www.wazobiafm.com/",Wazobia FM: Lagos
 https://wazobiafmlagos951-atunwadigital.streamguys1.com/wazobiafmlagos951
-#EXTINF:0,Trove Radio Station country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" tvg-logo="https://od.lk/s/NjJfNTI0Mjg3NDVf/TroveRadioGif2.gif" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="gospel,hip-pop,jazz" homepage="https://march3rdmedia.com.ng/",Trove Radio Station
 https://stream.zeno.fm/c4ghegiwnkcvv
-#EXTINF:0,Splash FM Abeokuta country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://splashfm1055.com/img/logo.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.splashfm1067.com/",Splash FM Abeokuta
 https://stream.zeno.fm/m9x6zr5trp8uv
-#EXTINF:0,Esan binoculars country="Nigeria" countrycode="NG" language="english,esan,pidgin english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,esan,pidgin english" tvg-logo="https://esanbinoculars.com/wp-content/uploads/2020/11/cropped-esanbinoculars_reallogo1.png" country="Nigeria" codec="MP3" bitrate="64" stream_type="generic" tags="community radio,indigenous" homepage="https://esanbinoculars.com/live-radio/",Esan binoculars
 https://fm.imediaport.com/ebradio
-#EXTINF:0,Agidigbo 88.7 FM country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" country="Nigeria" codec="MP3" bitrate="128" tags="community radio,news,talk,yoruba" homepage="https://agidigbo887fm.com/",Agidigbo 88.7 FM
 https://agidigbostream.com.ng/radio/8000/radio.mp3
-#EXTINF:0,FAD FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://fadfm.com/wp-content/uploads/2023/02/fadfm_logo-removebg-preview.png" country="Nigeria" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://fadfm.com/",FAD FM
 https://radio.gotright.net/listen/fadfm/radio.mp3
-#EXTINF:0,Usaku FM 90.5 country="Nigeria" countrycode="NG" language="english,hausa" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,hausa" country="Nigeria" codec="MP3" bitrate="96" stream_type="generic" tags="fm yola,radio yola,usaku,usaku fm,usaku radio" homepage="https://usakufm.com/",Usaku FM 90.5
 https://eu8.fastcast4u.com/proxy/usakufm?mp=/1
-#EXTINF:0,Vybz 94.5 FM country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://vybzfm.com/wp-content/uploads/2020/06/VYBZ-94.5-FM-YELLOW.png" country="Nigeria" codec="MP3" bitrate="128" homepage="https://vybzfm.com/",Vybz 94.5 FM
 https://mpc.my-control-panel.eu/stream/8138
-#EXTINF:0,URBAN RADIO ENUGU country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" stream_type="generic" homepage="https://www.urbanradio945.com/",URBAN RADIO ENUGU
 https://edge.mixlr.com/channel/cfldr
-#EXTINF:0,RCCG Central Parish Radio country="Nigeria" countrycode="NG" codec="AAC"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://centralparishradio.org/wp-content/uploads/2019/11/church.jpg" country="Nigeria" codec="AAC" bitrate="32" stream_type="generic" homepage="https://www.centralparishradio.org/#",RCCG Central Parish Radio
 https://s2.radio.co/s82911d13a/low
-#EXTINF:0,Crest 91.1 FM Ibadan country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" country="Nigeria" codec="MP3" bitrate="128" tags="ibadan,music,news,nigeria" homepage="https://zeno.fm/radio/crest-91-1-fm-ibadan/",Crest 91.1 FM Ibadan
 https://stream.zeno.fm/qvudrrg5tasvv
-#EXTINF:0,Domi Radio country="Nigeria" countrycode="NG" codec="AAC+"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/6820.v12.png" country="Nigeria" codec="AAC+" bitrate="128" homepage="http://www.domimedia.org/",Domi Radio
 http://radio.shoutcastmedia.net:8302/
-#EXTINF:0,Fresh 105.9 FM Ibadan country="Nigeria" countrycode="NG" language="english,yoruba" codec="AAC"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" tvg-logo="https://i0.wp.com/www.freshfmnigeria.com/wp-content/uploads/2019/05/FreshFM-Nigeria1-300x144.png?fit=192,92&ssl=1" country="Nigeria" codec="AAC" bitrate="128" tags="ibadan,music,news,nigeria,yoruba" homepage="https://www.freshfmnigeria.com/105-9fm-ibadan/",Fresh 105.9 FM Ibadan
 https://stream.zenolive.com/e9x2n97b9uduv
-#EXTINF:0,Fresh 105.9 FM country="Nigeria" countrycode="NG" codec="AAC"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://cdn.onlineradiobox.com/img/l/9/6819.v14.png" country="Nigeria" codec="AAC" bitrate="128" homepage="http://fresh1059fm.com/",Fresh 105.9 FM
 https://stream.zeno.fm/e9x2n97b9uduv
-#EXTINF:0,Inform Me Radio country="Nigeria" countrycode="NG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english" country="Nigeria" codec="MP3" bitrate="64" stream_type="generic" tags="business programs,family,farming,news,relationship,talk" homepage="https://www.informmeradio.com/",Inform Me Radio
 http://stream.zeno.fm/ta1fke6sz1zuv
-#EXTINF:0,MEMORIES 96.5FM UYO country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-logo="https://memoriesmediang.com/wp-content/uploads/2022/05/memories-fm-logo.png" country="Nigeria" codec="MP3" stream_type="generic" homepage="https://memoriesmediang.com/",MEMORIES 96.5FM UYO
 https://a5.asurahosting.com:6670/radio.mp3
-#EXTINF:0,Diamond 101.1 FM country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" tvg-logo="https://diamondfm.net/favicon.ico" country="Nigeria" codec="MP3" tags="ibadan,music,news,nigeria" homepage="https://diamondfm.net/",Diamond 101.1 FM
 https://cast1.asurahosting.com/proxy/brightb1/stream
-#EXTINF:0,Vicinity 95.3 FM country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" country="Nigeria" codec="MP3" bitrate="128" tags="community radio,music,news,talk" homepage="https://vicinity953fm.com.ng/",Vicinity 95.3 FM
 https://radio.fmmaria.com:8020/radio.mp3
-#EXTINF:0,Pidgin Radio country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" homepage="https://www.pidginradio.net/",Pidgin Radio
 https://stream.rcast.net/66702
-#EXTINF:0,Ajísebí Òyó Radio country="Nigeria" countrycode="NG" language="english,yoruba" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,yoruba" country="Nigeria" codec="MP3" bitrate="64" tags="christian-gospel,gospel" homepage="https://ajisebioyoradio.com/",Ajísebí Òyó Radio
 https://stream-178.surfernetwork.com/v3geyw3zrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2M2dleXczenJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI1X2lERXMxNlM5aW1pZzZCVUJfdlNBIiwiaWF0IjoxNzg4MDI2MjcwLCJleHAiOjE3ODgwMjYzMzB9.2JhqLINyX56HaZQucxs5wn7_PDNbhZCwN_sNvvbYdk8
-#EXTINF:0,Mob Urban Radio country="Nigeria" countrycode="NG" codec="MP3"
+#EXTINF:-1 tvg-country="NG" country="Nigeria" codec="MP3" bitrate="128" homepage="https://www.moburbanradio.com/",Mob Urban Radio
 https://a13.asurahosting.com/listen/mob_urban_radio/radio.mp3

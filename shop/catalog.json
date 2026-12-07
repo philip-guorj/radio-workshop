@@ -17,6 +17,7 @@
       "title_en": "Experience Pack · Public Stations",
       "type": "free",
       "kind": "stations",
+      "group": "featured",
       "category": "体验",
       "category_en": "Experience",
       "price_cny": 0,
@@ -31,8 +32,7 @@
       "files": [
         "packages/free-experience.m3u8",
         "packages/free-experience.json"
-      ],
-      "group": "featured"
+      ]
     },
     {
       "id": "news-talk",
@@ -40,6 +40,7 @@
       "title_en": "News & Talk Pack",
       "type": "paid",
       "kind": "stations",
+      "group": "catContent",
       "category": "新闻",
       "category_en": "News",
       "price_cny": 0.1,
@@ -54,8 +55,7 @@
       "files": [
         "packages/news-talk.m3u8",
         "packages/news-talk.json"
-      ],
-      "group": "catContent"
+      ]
     },
     {
       "id": "classical-jazz",
@@ -63,6 +63,7 @@
       "title_en": "Classical & Jazz Pack",
       "type": "paid",
       "kind": "stations",
+      "group": "catMusic",
       "category": "古典爵士",
       "category_en": "Classical & Jazz",
       "price_cny": 1,
@@ -77,8 +78,7 @@
       "files": [
         "packages/classical-jazz.m3u8",
         "packages/classical-jazz.json"
-      ],
-      "group": "catMusic"
+      ]
     },
     {
       "id": "pop-rock",
@@ -86,6 +86,7 @@
       "title_en": "Pop & Rock Pack",
       "type": "paid",
       "kind": "stations",
+      "group": "catMusic",
       "category": "流行摇滚",
       "category_en": "Pop & Rock",
       "price_cny": 1,
@@ -100,8 +101,7 @@
       "files": [
         "packages/pop-rock.m3u8",
         "packages/pop-rock.json"
-      ],
-      "group": "catMusic"
+      ]
     },
     {
       "id": "chinese-mandarin",
@@ -109,6 +109,7 @@
       "title_en": "Chinese / Mandarin Pack",
       "type": "paid",
       "kind": "stations",
+      "group": "catLanguage",
       "category": "华语",
       "category_en": "Chinese",
       "price_cny": 1,
@@ -123,8 +124,7 @@
       "files": [
         "packages/chinese-mandarin.m3u8",
         "packages/chinese-mandarin.json"
-      ],
-      "group": "catLanguage"
+      ]
     },
     {
       "id": "sub-demo-free",
@@ -132,6 +132,7 @@
       "title_en": "Subtitle Pass · 1-Hour Trial",
       "type": "free",
       "kind": "license",
+      "group": "subtitle",
       "category": "字幕",
       "category_en": "Subtitles",
       "price_cny": 0,
@@ -143,8 +144,7 @@
       "license_type": "trial",
       "license_hours": 1,
       "commercial_sensitivity": "normal",
-      "files": [],
-      "group": "subtitle"
+      "files": []
     },
     {
       "id": "sub-news-daily",
@@ -152,6 +152,7 @@
       "title_en": "Subtitle Pass · 30-Day Monthly",
       "type": "paid",
       "kind": "license",
+      "group": "subtitle",
       "category": "字幕",
       "category_en": "Subtitles",
       "price_cny": 12,
@@ -163,8 +164,7 @@
       "license_type": "monthly",
       "license_hours": 720,
       "commercial_sensitivity": "normal",
-      "files": [],
-      "group": "subtitle"
+      "files": []
     },
     {
       "id": "tile-chill",
@@ -1312,6 +1312,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "DE",
       "category": "德国",
       "category_en": "Germany",
       "desc": "德国（DE）可出声电台，按热度与质量排序。",
@@ -1320,8 +1321,7 @@
       "count": 2000,
       "lossless_count": 50,
       "normal_count": 1950,
-      "commercial_sensitivity": "normal",
-      "country_code": "DE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-us",
@@ -1330,6 +1330,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "US",
       "category": "美国",
       "category_en": "United States",
       "desc": "美国（US）可出声电台，按热度与质量排序。",
@@ -1338,8 +1339,7 @@
       "count": 2000,
       "lossless_count": 144,
       "normal_count": 1856,
-      "commercial_sensitivity": "normal",
-      "country_code": "US"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-fr",
@@ -1348,6 +1348,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "FR",
       "category": "法国",
       "category_en": "France",
       "desc": "法国（FR）可出声电台，按热度与质量排序。",
@@ -1356,8 +1357,7 @@
       "count": 1858,
       "lossless_count": 127,
       "normal_count": 1731,
-      "commercial_sensitivity": "normal",
-      "country_code": "FR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ru",
@@ -1366,6 +1366,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "RU",
       "category": "俄罗斯",
       "category_en": "Russia",
       "desc": "俄罗斯（RU）可出声电台，按热度与质量排序。",
@@ -1374,8 +1375,7 @@
       "count": 1797,
       "lossless_count": 420,
       "normal_count": 1377,
-      "commercial_sensitivity": "normal",
-      "country_code": "RU"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-gr",
@@ -1384,6 +1384,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "GR",
       "category": "希腊",
       "category_en": "Greece",
       "desc": "希腊（GR）可出声电台，按热度与质量排序。",
@@ -1392,8 +1393,7 @@
       "count": 1590,
       "lossless_count": 142,
       "normal_count": 1448,
-      "commercial_sensitivity": "normal",
-      "country_code": "GR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-cn",
@@ -1402,6 +1402,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CN",
       "category": "中国",
       "category_en": "China",
       "desc": "中国（CN）可出声电台，按热度与质量排序。",
@@ -1410,8 +1411,7 @@
       "count": 1584,
       "lossless_count": 38,
       "normal_count": 1546,
-      "commercial_sensitivity": "normal",
-      "country_code": "CN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-gb",
@@ -1420,6 +1420,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "GB",
       "category": "英国",
       "category_en": "United Kingdom",
       "desc": "英国（GB）可出声电台，按热度与质量排序。",
@@ -1428,8 +1429,7 @@
       "count": 1582,
       "lossless_count": 131,
       "normal_count": 1451,
-      "commercial_sensitivity": "normal",
-      "country_code": "GB"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-it",
@@ -1438,6 +1438,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IT",
       "category": "意大利",
       "category_en": "Italy",
       "desc": "意大利（IT）可出声电台，按热度与质量排序。",
@@ -1446,8 +1447,7 @@
       "count": 1424,
       "lossless_count": 57,
       "normal_count": 1367,
-      "commercial_sensitivity": "normal",
-      "country_code": "IT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-au",
@@ -1456,6 +1456,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AU",
       "category": "澳大利亚",
       "category_en": "Australia",
       "desc": "澳大利亚（AU）可出声电台，按热度与质量排序。",
@@ -1464,8 +1465,7 @@
       "count": 1300,
       "lossless_count": 42,
       "normal_count": 1258,
-      "commercial_sensitivity": "normal",
-      "country_code": "AU"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-br",
@@ -1474,6 +1474,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BR",
       "category": "巴西",
       "category_en": "Brazil",
       "desc": "巴西（BR）可出声电台，按热度与质量排序。",
@@ -1482,8 +1483,7 @@
       "count": 1195,
       "lossless_count": 20,
       "normal_count": 1175,
-      "commercial_sensitivity": "normal",
-      "country_code": "BR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-mx",
@@ -1492,6 +1492,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "MX",
       "category": "墨西哥",
       "category_en": "Mexico",
       "desc": "墨西哥（MX）可出声电台，按热度与质量排序。",
@@ -1500,8 +1501,7 @@
       "count": 1132,
       "lossless_count": 26,
       "normal_count": 1106,
-      "commercial_sensitivity": "normal",
-      "country_code": "MX"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-es",
@@ -1510,6 +1510,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "ES",
       "category": "西班牙",
       "category_en": "Spain",
       "desc": "西班牙（ES）可出声电台，按热度与质量排序。",
@@ -1518,8 +1519,7 @@
       "count": 1099,
       "lossless_count": 49,
       "normal_count": 1050,
-      "commercial_sensitivity": "normal",
-      "country_code": "ES"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ca",
@@ -1528,6 +1528,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CA",
       "category": "加拿大",
       "category_en": "Canada",
       "desc": "加拿大（CA）可出声电台，按热度与质量排序。",
@@ -1536,8 +1537,7 @@
       "count": 1096,
       "lossless_count": 42,
       "normal_count": 1054,
-      "commercial_sensitivity": "normal",
-      "country_code": "CA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-nl",
@@ -1546,6 +1546,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "NL",
       "category": "荷兰",
       "category_en": "Netherlands",
       "desc": "荷兰（NL）可出声电台，按热度与质量排序。",
@@ -1554,8 +1555,7 @@
       "count": 930,
       "lossless_count": 167,
       "normal_count": 763,
-      "commercial_sensitivity": "normal",
-      "country_code": "NL"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pl",
@@ -1564,6 +1564,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PL",
       "category": "波兰",
       "category_en": "Poland",
       "desc": "波兰（PL）可出声电台，按热度与质量排序。",
@@ -1572,8 +1573,7 @@
       "count": 877,
       "lossless_count": 51,
       "normal_count": 826,
-      "commercial_sensitivity": "normal",
-      "country_code": "PL"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ar",
@@ -1582,6 +1582,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AR",
       "category": "阿根廷",
       "category_en": "Argentina",
       "desc": "阿根廷（AR）可出声电台，按热度与质量排序。",
@@ -1590,8 +1591,7 @@
       "count": 850,
       "lossless_count": 11,
       "normal_count": 839,
-      "commercial_sensitivity": "normal",
-      "country_code": "AR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ro",
@@ -1600,6 +1600,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "RO",
       "category": "罗马尼亚",
       "category_en": "Romania",
       "desc": "罗马尼亚（RO）可出声电台，按热度与质量排序。",
@@ -1608,8 +1609,7 @@
       "count": 759,
       "lossless_count": 51,
       "normal_count": 708,
-      "commercial_sensitivity": "normal",
-      "country_code": "RO"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-in",
@@ -1618,6 +1618,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IN",
       "category": "印度",
       "category_en": "India",
       "desc": "印度（IN）可出声电台，按热度与质量排序。",
@@ -1626,8 +1627,7 @@
       "count": 633,
       "lossless_count": 16,
       "normal_count": 617,
-      "commercial_sensitivity": "normal",
-      "country_code": "IN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ae",
@@ -1636,6 +1636,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AE",
       "category": "阿联酋",
       "category_en": "United Arab Emirates",
       "desc": "阿联酋（AE）可出声电台，按热度与质量排序。",
@@ -1644,8 +1645,7 @@
       "count": 584,
       "lossless_count": 3,
       "normal_count": 581,
-      "commercial_sensitivity": "normal",
-      "country_code": "AE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-tr",
@@ -1654,6 +1654,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "TR",
       "category": "土耳其",
       "category_en": "Turkey",
       "desc": "土耳其（TR）可出声电台，按热度与质量排序。",
@@ -1662,8 +1663,7 @@
       "count": 538,
       "lossless_count": 15,
       "normal_count": 523,
-      "commercial_sensitivity": "normal",
-      "country_code": "TR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ch",
@@ -1672,6 +1672,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CH",
       "category": "瑞士",
       "category_en": "Switzerland",
       "desc": "瑞士（CH）可出声电台，按热度与质量排序。",
@@ -1680,8 +1681,7 @@
       "count": 506,
       "lossless_count": 22,
       "normal_count": 484,
-      "commercial_sensitivity": "normal",
-      "country_code": "CH"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-co",
@@ -1690,6 +1690,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CO",
       "category": "哥伦比亚",
       "category_en": "Colombia",
       "desc": "哥伦比亚（CO）可出声电台，按热度与质量排序。",
@@ -1698,8 +1699,7 @@
       "count": 455,
       "lossless_count": 7,
       "normal_count": 448,
-      "commercial_sensitivity": "normal",
-      "country_code": "CO"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-cl",
@@ -1708,6 +1708,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CL",
       "category": "智利",
       "category_en": "Chile",
       "desc": "智利（CL）可出声电台，按热度与质量排序。",
@@ -1716,8 +1717,7 @@
       "count": 454,
       "lossless_count": 33,
       "normal_count": 421,
-      "commercial_sensitivity": "normal",
-      "country_code": "CL"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-id",
@@ -1726,6 +1726,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "ID",
       "category": "印度尼西亚",
       "category_en": "Indonesia",
       "desc": "印度尼西亚（ID）可出声电台，按热度与质量排序。",
@@ -1734,8 +1735,7 @@
       "count": 432,
       "lossless_count": 6,
       "normal_count": 426,
-      "commercial_sensitivity": "normal",
-      "country_code": "ID"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ph",
@@ -1744,6 +1744,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PH",
       "category": "菲律宾",
       "category_en": "Philippines",
       "desc": "菲律宾（PH）可出声电台，按热度与质量排序。",
@@ -1752,8 +1753,7 @@
       "count": 411,
       "lossless_count": 9,
       "normal_count": 402,
-      "commercial_sensitivity": "normal",
-      "country_code": "PH"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pt",
@@ -1762,6 +1762,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PT",
       "category": "葡萄牙",
       "category_en": "Portugal",
       "desc": "葡萄牙（PT）可出声电台，按热度与质量排序。",
@@ -1770,8 +1771,7 @@
       "count": 393,
       "lossless_count": 11,
       "normal_count": 382,
-      "commercial_sensitivity": "normal",
-      "country_code": "PT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-be",
@@ -1780,6 +1780,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BE",
       "category": "比利时",
       "category_en": "Belgium",
       "desc": "比利时（BE）可出声电台，按热度与质量排序。",
@@ -1788,8 +1789,7 @@
       "count": 365,
       "lossless_count": 22,
       "normal_count": 343,
-      "commercial_sensitivity": "normal",
-      "country_code": "BE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-hu",
@@ -1798,6 +1798,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "HU",
       "category": "匈牙利",
       "category_en": "Hungary",
       "desc": "匈牙利（HU）可出声电台，按热度与质量排序。",
@@ -1806,8 +1807,7 @@
       "count": 304,
       "lossless_count": 43,
       "normal_count": 261,
-      "commercial_sensitivity": "normal",
-      "country_code": "HU"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-rs",
@@ -1816,6 +1816,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "RS",
       "category": "塞尔维亚",
       "category_en": "Serbia",
       "desc": "塞尔维亚（RS）可出声电台，按热度与质量排序。",
@@ -1824,8 +1825,7 @@
       "count": 277,
       "lossless_count": 9,
       "normal_count": 268,
-      "commercial_sensitivity": "normal",
-      "country_code": "RS"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-at",
@@ -1834,6 +1834,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AT",
       "category": "奥地利",
       "category_en": "Austria",
       "desc": "奥地利（AT）可出声电台，按热度与质量排序。",
@@ -1842,8 +1843,7 @@
       "count": 272,
       "lossless_count": 11,
       "normal_count": 261,
-      "commercial_sensitivity": "normal",
-      "country_code": "AT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ua",
@@ -1852,6 +1852,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "UA",
       "category": "乌克兰",
       "category_en": "Ukraine",
       "desc": "乌克兰（UA）可出声电台，按热度与质量排序。",
@@ -1860,8 +1861,7 @@
       "count": 234,
       "lossless_count": 63,
       "normal_count": 171,
-      "commercial_sensitivity": "normal",
-      "country_code": "UA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-bg",
@@ -1870,6 +1870,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BG",
       "category": "保加利亚",
       "category_en": "Bulgaria",
       "desc": "保加利亚（BG）可出声电台，按热度与质量排序。",
@@ -1878,8 +1879,7 @@
       "count": 220,
       "lossless_count": 26,
       "normal_count": 194,
-      "commercial_sensitivity": "normal",
-      "country_code": "BG"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-cz",
@@ -1888,6 +1888,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CZ",
       "category": "捷克",
       "category_en": "Czechia",
       "desc": "捷克（CZ）可出声电台，按热度与质量排序。",
@@ -1896,8 +1897,7 @@
       "count": 212,
       "lossless_count": 11,
       "normal_count": 201,
-      "commercial_sensitivity": "normal",
-      "country_code": "CZ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ba",
@@ -1906,6 +1906,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BA",
       "category": "波黑",
       "category_en": "Bosnia and Herzegovina",
       "desc": "波黑（BA）可出声电台，按热度与质量排序。",
@@ -1914,8 +1915,7 @@
       "count": 191,
       "lossless_count": 11,
       "normal_count": 180,
-      "commercial_sensitivity": "normal",
-      "country_code": "BA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pe",
@@ -1924,6 +1924,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PE",
       "category": "秘鲁",
       "category_en": "Peru",
       "desc": "秘鲁（PE）可出声电台，按热度与质量排序。",
@@ -1932,8 +1933,7 @@
       "count": 184,
       "lossless_count": 12,
       "normal_count": 172,
-      "commercial_sensitivity": "normal",
-      "country_code": "PE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-hr",
@@ -1942,6 +1942,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "HR",
       "category": "克罗地亚",
       "category_en": "Croatia",
       "desc": "克罗地亚（HR）可出声电台，按热度与质量排序。",
@@ -1950,8 +1951,7 @@
       "count": 164,
       "lossless_count": 21,
       "normal_count": 143,
-      "commercial_sensitivity": "normal",
-      "country_code": "HR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-se",
@@ -1960,6 +1960,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SE",
       "category": "瑞典",
       "category_en": "Sweden",
       "desc": "瑞典（SE）可出声电台，按热度与质量排序。",
@@ -1968,8 +1969,7 @@
       "count": 156,
       "lossless_count": 7,
       "normal_count": 149,
-      "commercial_sensitivity": "normal",
-      "country_code": "SE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-nz",
@@ -1978,6 +1978,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "NZ",
       "category": "新西兰",
       "category_en": "New Zealand",
       "desc": "新西兰（NZ）可出声电台，按热度与质量排序。",
@@ -1986,8 +1987,7 @@
       "count": 155,
       "lossless_count": 1,
       "normal_count": 154,
-      "commercial_sensitivity": "normal",
-      "country_code": "NZ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-za",
@@ -1996,6 +1996,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "ZA",
       "category": "南非",
       "category_en": "South Africa",
       "desc": "南非（ZA）可出声电台，按热度与质量排序。",
@@ -2004,8 +2005,7 @@
       "count": 152,
       "lossless_count": 5,
       "normal_count": 147,
-      "commercial_sensitivity": "normal",
-      "country_code": "ZA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ve",
@@ -2014,6 +2014,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "VE",
       "category": "委内瑞拉",
       "category_en": "Venezuela",
       "desc": "委内瑞拉（VE）可出声电台，按热度与质量排序。",
@@ -2022,8 +2023,7 @@
       "count": 140,
       "lossless_count": 3,
       "normal_count": 137,
-      "commercial_sensitivity": "normal",
-      "country_code": "VE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-tw",
@@ -2032,6 +2032,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "TW",
       "category": "中国台湾",
       "category_en": "Taiwan, Province of China",
       "desc": "中国台湾（TW）可出声电台，按热度与质量排序。",
@@ -2040,8 +2041,7 @@
       "count": 139,
       "lossless_count": 3,
       "normal_count": 136,
-      "commercial_sensitivity": "normal",
-      "country_code": "TW"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-dk",
@@ -2050,6 +2050,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "DK",
       "category": "丹麦",
       "category_en": "Denmark",
       "desc": "丹麦（DK）可出声电台，按热度与质量排序。",
@@ -2058,8 +2059,7 @@
       "count": 132,
       "lossless_count": 6,
       "normal_count": 126,
-      "commercial_sensitivity": "normal",
-      "country_code": "DK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ec",
@@ -2068,6 +2068,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "EC",
       "category": "Ecuador",
       "category_en": "Ecuador",
       "desc": "Ecuador（EC）可出声电台，按热度与质量排序。",
@@ -2076,8 +2077,7 @@
       "count": 130,
       "lossless_count": 3,
       "normal_count": 127,
-      "commercial_sensitivity": "normal",
-      "country_code": "EC"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ie",
@@ -2086,6 +2086,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IE",
       "category": "爱尔兰",
       "category_en": "Ireland",
       "desc": "爱尔兰（IE）可出声电台，按热度与质量排序。",
@@ -2094,8 +2095,7 @@
       "count": 126,
       "lossless_count": 12,
       "normal_count": 114,
-      "commercial_sensitivity": "normal",
-      "country_code": "IE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-no",
@@ -2104,6 +2104,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "NO",
       "category": "挪威",
       "category_en": "Norway",
       "desc": "挪威（NO）可出声电台，按热度与质量排序。",
@@ -2112,8 +2113,7 @@
       "count": 106,
       "lossless_count": 1,
       "normal_count": 105,
-      "commercial_sensitivity": "normal",
-      "country_code": "NO"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-si",
@@ -2122,6 +2122,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SI",
       "category": "斯洛文尼亚",
       "category_en": "Slovenia",
       "desc": "斯洛文尼亚（SI）可出声电台，按热度与质量排序。",
@@ -2130,8 +2131,7 @@
       "count": 104,
       "lossless_count": 6,
       "normal_count": 98,
-      "commercial_sensitivity": "normal",
-      "country_code": "SI"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ug",
@@ -2140,6 +2140,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "UG",
       "category": "Uganda",
       "category_en": "Uganda",
       "desc": "Uganda（UG）可出声电台，按热度与质量排序。",
@@ -2148,8 +2149,7 @@
       "count": 103,
       "lossless_count": 1,
       "normal_count": 102,
-      "commercial_sensitivity": "normal",
-      "country_code": "UG"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-fi",
@@ -2158,6 +2158,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "FI",
       "category": "芬兰",
       "category_en": "Finland",
       "desc": "芬兰（FI）可出声电台，按热度与质量排序。",
@@ -2166,8 +2167,7 @@
       "count": 101,
       "lossless_count": 10,
       "normal_count": 91,
-      "commercial_sensitivity": "normal",
-      "country_code": "FI"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-uy",
@@ -2176,6 +2176,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "UY",
       "category": "乌拉圭",
       "category_en": "Uruguay",
       "desc": "乌拉圭（UY）可出声电台，按热度与质量排序。",
@@ -2184,8 +2185,7 @@
       "count": 101,
       "lossless_count": 4,
       "normal_count": 97,
-      "commercial_sensitivity": "normal",
-      "country_code": "UY"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-il",
@@ -2194,6 +2194,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IL",
       "category": "以色列",
       "category_en": "Israel",
       "desc": "以色列（IL）可出声电台，按热度与质量排序。",
@@ -2202,8 +2203,7 @@
       "count": 100,
       "lossless_count": 6,
       "normal_count": 94,
-      "commercial_sensitivity": "normal",
-      "country_code": "IL"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-sk",
@@ -2212,6 +2212,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SK",
       "category": "斯洛伐克",
       "category_en": "Slovakia",
       "desc": "斯洛伐克（SK）可出声电台，按热度与质量排序。",
@@ -2220,8 +2221,7 @@
       "count": 91,
       "lossless_count": 3,
       "normal_count": 88,
-      "commercial_sensitivity": "normal",
-      "country_code": "SK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-do",
@@ -2230,6 +2230,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "DO",
       "category": "多米尼加",
       "category_en": "Dominican Republic",
       "desc": "多米尼加（DO）可出声电台，按热度与质量排序。",
@@ -2238,8 +2239,7 @@
       "count": 90,
       "lossless_count": 3,
       "normal_count": 87,
-      "commercial_sensitivity": "normal",
-      "country_code": "DO"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-lv",
@@ -2248,6 +2248,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "LV",
       "category": "拉脱维亚",
       "category_en": "Latvia",
       "desc": "拉脱维亚（LV）可出声电台，按热度与质量排序。",
@@ -2256,8 +2257,7 @@
       "count": 87,
       "lossless_count": 7,
       "normal_count": 80,
-      "commercial_sensitivity": "normal",
-      "country_code": "LV"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-th",
@@ -2266,6 +2266,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "TH",
       "category": "泰国",
       "category_en": "Thailand",
       "desc": "泰国（TH）可出声电台，按热度与质量排序。",
@@ -2274,8 +2275,7 @@
       "count": 84,
       "lossless_count": 21,
       "normal_count": 63,
-      "commercial_sensitivity": "normal",
-      "country_code": "TH"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ee",
@@ -2284,6 +2284,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "EE",
       "category": "爱沙尼亚",
       "category_en": "Estonia",
       "desc": "爱沙尼亚（EE）可出声电台，按热度与质量排序。",
@@ -2292,8 +2293,7 @@
       "count": 79,
       "lossless_count": 14,
       "normal_count": 65,
-      "commercial_sensitivity": "normal",
-      "country_code": "EE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-gh",
@@ -2302,6 +2302,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "GH",
       "category": "Ghana",
       "category_en": "Ghana",
       "desc": "Ghana（GH）可出声电台，按热度与质量排序。",
@@ -2310,8 +2311,7 @@
       "count": 77,
       "lossless_count": 1,
       "normal_count": 76,
-      "commercial_sensitivity": "normal",
-      "country_code": "GH"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-jp",
@@ -2320,6 +2320,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "JP",
       "category": "日本",
       "category_en": "Japan",
       "desc": "日本（JP）可出声电台，按热度与质量排序。",
@@ -2328,8 +2329,7 @@
       "count": 72,
       "lossless_count": 3,
       "normal_count": 69,
-      "commercial_sensitivity": "normal",
-      "country_code": "JP"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-md",
@@ -2338,6 +2338,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "MD",
       "category": "Moldova",
       "category_en": "Moldova",
       "desc": "Moldova（MD）可出声电台，按热度与质量排序。",
@@ -2346,8 +2347,7 @@
       "count": 70,
       "lossless_count": 2,
       "normal_count": 68,
-      "commercial_sensitivity": "normal",
-      "country_code": "MD"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-my",
@@ -2356,6 +2356,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "MY",
       "category": "马来西亚",
       "category_en": "Malaysia",
       "desc": "马来西亚（MY）可出声电台，按热度与质量排序。",
@@ -2364,8 +2365,7 @@
       "count": 67,
       "lossless_count": 4,
       "normal_count": 63,
-      "commercial_sensitivity": "normal",
-      "country_code": "MY"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-lt",
@@ -2374,6 +2374,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "LT",
       "category": "立陶宛",
       "category_en": "Lithuania",
       "desc": "立陶宛（LT）可出声电台，按热度与质量排序。",
@@ -2382,8 +2383,7 @@
       "count": 61,
       "lossless_count": 9,
       "normal_count": 52,
-      "commercial_sensitivity": "normal",
-      "country_code": "LT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-af",
@@ -2392,6 +2392,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AF",
       "category": "阿富汗",
       "category_en": "Afghanistan",
       "desc": "阿富汗（AF）可出声电台，按热度与质量排序。",
@@ -2400,8 +2401,7 @@
       "count": 60,
       "lossless_count": 3,
       "normal_count": 57,
-      "commercial_sensitivity": "normal",
-      "country_code": "AF"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-gt",
@@ -2410,6 +2410,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "GT",
       "category": "危地马拉",
       "category_en": "Guatemala",
       "desc": "危地马拉（GT）可出声电台，按热度与质量排序。",
@@ -2418,8 +2419,7 @@
       "count": 55,
       "lossless_count": 1,
       "normal_count": 54,
-      "commercial_sensitivity": "normal",
-      "country_code": "GT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-sa",
@@ -2428,6 +2428,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SA",
       "category": "沙特",
       "category_en": "Saudi Arabia",
       "desc": "沙特（SA）可出声电台，按热度与质量排序。",
@@ -2436,8 +2437,7 @@
       "count": 52,
       "lossless_count": 1,
       "normal_count": 51,
-      "commercial_sensitivity": "normal",
-      "country_code": "SA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-kr",
@@ -2446,6 +2446,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "KR",
       "category": "韩国",
       "category_en": "South Korea",
       "desc": "韩国（KR）可出声电台，按热度与质量排序。",
@@ -2454,8 +2455,7 @@
       "count": 52,
       "lossless_count": 12,
       "normal_count": 40,
-      "commercial_sensitivity": "normal",
-      "country_code": "KR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-dz",
@@ -2464,6 +2464,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "DZ",
       "category": "Algeria",
       "category_en": "Algeria",
       "desc": "Algeria（DZ）可出声电台，按热度与质量排序。",
@@ -2472,8 +2473,7 @@
       "count": 51,
       "lossless_count": 0,
       "normal_count": 51,
-      "commercial_sensitivity": "normal",
-      "country_code": "DZ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-hk",
@@ -2482,6 +2482,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "HK",
       "category": "中国香港",
       "category_en": "Hong Kong",
       "desc": "中国香港（HK）可出声电台，按热度与质量排序。",
@@ -2490,8 +2491,7 @@
       "count": 50,
       "lossless_count": 7,
       "normal_count": 43,
-      "commercial_sensitivity": "normal",
-      "country_code": "HK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-bo",
@@ -2500,6 +2500,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BO",
       "category": "Bolivia",
       "category_en": "Bolivia",
       "desc": "Bolivia（BO）可出声电台，按热度与质量排序。",
@@ -2508,8 +2509,7 @@
       "count": 50,
       "lossless_count": 1,
       "normal_count": 49,
-      "commercial_sensitivity": "normal",
-      "country_code": "BO"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-lk",
@@ -2518,6 +2518,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "LK",
       "category": "斯里兰卡",
       "category_en": "Sri Lanka",
       "desc": "斯里兰卡（LK）可出声电台，按热度与质量排序。",
@@ -2526,8 +2527,7 @@
       "count": 49,
       "lossless_count": 4,
       "normal_count": 45,
-      "commercial_sensitivity": "normal",
-      "country_code": "LK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ma",
@@ -2536,6 +2536,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "MA",
       "category": "Morocco",
       "category_en": "Morocco",
       "desc": "Morocco（MA）可出声电台，按热度与质量排序。",
@@ -2544,8 +2545,7 @@
       "count": 47,
       "lossless_count": 1,
       "normal_count": 46,
-      "commercial_sensitivity": "normal",
-      "country_code": "MA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-sg",
@@ -2554,6 +2554,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SG",
       "category": "新加坡",
       "category_en": "Singapore",
       "desc": "新加坡（SG）可出声电台，按热度与质量排序。",
@@ -2562,8 +2563,7 @@
       "count": 47,
       "lossless_count": 0,
       "normal_count": 47,
-      "commercial_sensitivity": "normal",
-      "country_code": "SG"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-lb",
@@ -2572,6 +2572,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "LB",
       "category": "黎巴嫩",
       "category_en": "Lebanon",
       "desc": "黎巴嫩（LB）可出声电台，按热度与质量排序。",
@@ -2580,8 +2581,7 @@
       "count": 47,
       "lossless_count": 2,
       "normal_count": 45,
-      "commercial_sensitivity": "normal",
-      "country_code": "LB"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ng",
@@ -2590,6 +2590,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "NG",
       "category": "尼日利亚",
       "category_en": "Nigeria",
       "desc": "尼日利亚（NG）可出声电台，按热度与质量排序。",
@@ -2598,8 +2599,7 @@
       "count": 47,
       "lossless_count": 0,
       "normal_count": 47,
-      "commercial_sensitivity": "normal",
-      "country_code": "NG"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-sv",
@@ -2608,6 +2608,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SV",
       "category": "El Salvador",
       "category_en": "El Salvador",
       "desc": "El Salvador（SV）可出声电台，按热度与质量排序。",
@@ -2616,8 +2617,7 @@
       "count": 47,
       "lossless_count": 2,
       "normal_count": 45,
-      "commercial_sensitivity": "normal",
-      "country_code": "SV"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ke",
@@ -2626,6 +2626,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "KE",
       "category": "肯尼亚",
       "category_en": "Kenya",
       "desc": "肯尼亚（KE）可出声电台，按热度与质量排序。",
@@ -2634,8 +2635,7 @@
       "count": 43,
       "lossless_count": 0,
       "normal_count": 43,
-      "commercial_sensitivity": "normal",
-      "country_code": "KE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pk",
@@ -2644,6 +2644,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PK",
       "category": "巴基斯坦",
       "category_en": "Pakistan",
       "desc": "巴基斯坦（PK）可出声电台，按热度与质量排序。",
@@ -2652,8 +2653,7 @@
       "count": 42,
       "lossless_count": 0,
       "normal_count": 42,
-      "commercial_sensitivity": "normal",
-      "country_code": "PK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-by",
@@ -2662,6 +2662,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BY",
       "category": "Belarus",
       "category_en": "Belarus",
       "desc": "Belarus（BY）可出声电台，按热度与质量排序。",
@@ -2670,8 +2671,7 @@
       "count": 41,
       "lossless_count": 1,
       "normal_count": 40,
-      "commercial_sensitivity": "normal",
-      "country_code": "BY"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-tn",
@@ -2680,6 +2680,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "TN",
       "category": "Tunisia",
       "category_en": "Tunisia",
       "desc": "Tunisia（TN）可出声电台，按热度与质量排序。",
@@ -2688,8 +2689,7 @@
       "count": 41,
       "lossless_count": 1,
       "normal_count": 40,
-      "commercial_sensitivity": "normal",
-      "country_code": "TN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-cr",
@@ -2698,6 +2698,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CR",
       "category": "哥斯达黎加",
       "category_en": "Costa Rica",
       "desc": "哥斯达黎加（CR）可出声电台，按热度与质量排序。",
@@ -2706,8 +2707,7 @@
       "count": 41,
       "lossless_count": 2,
       "normal_count": 39,
-      "commercial_sensitivity": "normal",
-      "country_code": "CR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pr",
@@ -2716,6 +2716,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PR",
       "category": "Puerto Rico",
       "category_en": "Puerto Rico",
       "desc": "Puerto Rico（PR）可出声电台，按热度与质量排序。",
@@ -2724,8 +2725,7 @@
       "count": 40,
       "lossless_count": 0,
       "normal_count": 40,
-      "commercial_sensitivity": "normal",
-      "country_code": "PR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ps",
@@ -2734,6 +2734,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PS",
       "category": "Palestine",
       "category_en": "Palestine",
       "desc": "Palestine（PS）可出声电台，按热度与质量排序。",
@@ -2742,8 +2743,7 @@
       "count": 38,
       "lossless_count": 6,
       "normal_count": 32,
-      "commercial_sensitivity": "normal",
-      "country_code": "PS"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-cy",
@@ -2752,6 +2752,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "CY",
       "category": "塞浦路斯",
       "category_en": "Cyprus",
       "desc": "塞浦路斯（CY）可出声电台，按热度与质量排序。",
@@ -2760,8 +2761,7 @@
       "count": 36,
       "lossless_count": 1,
       "normal_count": 35,
-      "commercial_sensitivity": "normal",
-      "country_code": "CY"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-me",
@@ -2770,6 +2770,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "ME",
       "category": "Montenegro",
       "category_en": "Montenegro",
       "desc": "Montenegro（ME）可出声电台，按热度与质量排序。",
@@ -2778,8 +2779,7 @@
       "count": 36,
       "lossless_count": 3,
       "normal_count": 33,
-      "commercial_sensitivity": "normal",
-      "country_code": "ME"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-mk",
@@ -2788,6 +2788,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "MK",
       "category": "北马其顿",
       "category_en": "North Macedonia",
       "desc": "北马其顿（MK）可出声电台，按热度与质量排序。",
@@ -2796,8 +2797,7 @@
       "count": 34,
       "lossless_count": 4,
       "normal_count": 30,
-      "commercial_sensitivity": "normal",
-      "country_code": "MK"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-py",
@@ -2806,6 +2806,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PY",
       "category": "Paraguay",
       "category_en": "Paraguay",
       "desc": "Paraguay（PY）可出声电台，按热度与质量排序。",
@@ -2814,8 +2815,7 @@
       "count": 32,
       "lossless_count": 1,
       "normal_count": 31,
-      "commercial_sensitivity": "normal",
-      "country_code": "PY"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-eg",
@@ -2824,6 +2824,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "EG",
       "category": "埃及",
       "category_en": "Egypt",
       "desc": "埃及（EG）可出声电台，按热度与质量排序。",
@@ -2832,8 +2833,7 @@
       "count": 31,
       "lossless_count": 0,
       "normal_count": 31,
-      "commercial_sensitivity": "normal",
-      "country_code": "EG"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-al",
@@ -2842,6 +2842,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AL",
       "category": "阿尔巴尼亚",
       "category_en": "Albania",
       "desc": "阿尔巴尼亚（AL）可出声电台，按热度与质量排序。",
@@ -2850,8 +2851,7 @@
       "count": 30,
       "lossless_count": 1,
       "normal_count": 29,
-      "commercial_sensitivity": "normal",
-      "country_code": "AL"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-jm",
@@ -2860,6 +2860,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "JM",
       "category": "牙买加",
       "category_en": "Jamaica",
       "desc": "牙买加（JM）可出声电台，按热度与质量排序。",
@@ -2868,8 +2869,7 @@
       "count": 30,
       "lossless_count": 1,
       "normal_count": 29,
-      "commercial_sensitivity": "normal",
-      "country_code": "JM"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-re",
@@ -2878,6 +2878,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "RE",
       "category": "Reunion",
       "category_en": "Reunion",
       "desc": "Reunion（RE）可出声电台，按热度与质量排序。",
@@ -2886,8 +2887,7 @@
       "count": 28,
       "lossless_count": 4,
       "normal_count": 24,
-      "commercial_sensitivity": "normal",
-      "country_code": "RE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-kz",
@@ -2896,6 +2896,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "KZ",
       "category": "哈萨克斯坦",
       "category_en": "Kazakhstan",
       "desc": "哈萨克斯坦（KZ）可出声电台，按热度与质量排序。",
@@ -2904,8 +2905,7 @@
       "count": 27,
       "lossless_count": 2,
       "normal_count": 25,
-      "commercial_sensitivity": "normal",
-      "country_code": "KZ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-sn",
@@ -2914,6 +2914,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "SN",
       "category": "Senegal",
       "category_en": "Senegal",
       "desc": "Senegal（SN）可出声电台，按热度与质量排序。",
@@ -2922,8 +2923,7 @@
       "count": 27,
       "lossless_count": 0,
       "normal_count": 27,
-      "commercial_sensitivity": "normal",
-      "country_code": "SN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-hn",
@@ -2932,6 +2932,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "HN",
       "category": "Honduras",
       "category_en": "Honduras",
       "desc": "Honduras（HN）可出声电台，按热度与质量排序。",
@@ -2940,8 +2941,7 @@
       "count": 26,
       "lossless_count": 1,
       "normal_count": 25,
-      "commercial_sensitivity": "normal",
-      "country_code": "HN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-pa",
@@ -2950,6 +2950,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "PA",
       "category": "巴拿马",
       "category_en": "Panama",
       "desc": "巴拿马（PA）可出声电台，按热度与质量排序。",
@@ -2958,8 +2959,7 @@
       "count": 25,
       "lossless_count": 0,
       "normal_count": 25,
-      "commercial_sensitivity": "normal",
-      "country_code": "PA"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-vn",
@@ -2968,6 +2968,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "VN",
       "category": "越南",
       "category_en": "Vietnam",
       "desc": "越南（VN）可出声电台，按热度与质量排序。",
@@ -2976,8 +2977,7 @@
       "count": 24,
       "lossless_count": 2,
       "normal_count": 22,
-      "commercial_sensitivity": "normal",
-      "country_code": "VN"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-az",
@@ -2986,6 +2986,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "AZ",
       "category": "阿塞拜疆",
       "category_en": "Azerbaijan",
       "desc": "阿塞拜疆（AZ）可出声电台，按热度与质量排序。",
@@ -2994,8 +2995,7 @@
       "count": 24,
       "lossless_count": 1,
       "normal_count": 23,
-      "commercial_sensitivity": "normal",
-      "country_code": "AZ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ir",
@@ -3004,6 +3004,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IR",
       "category": "伊朗",
       "category_en": "Iran",
       "desc": "伊朗（IR）可出声电台，按热度与质量排序。",
@@ -3012,8 +3013,7 @@
       "count": 22,
       "lossless_count": 0,
       "normal_count": 22,
-      "commercial_sensitivity": "normal",
-      "country_code": "IR"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ht",
@@ -3022,6 +3022,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "HT",
       "category": "Haiti",
       "category_en": "Haiti",
       "desc": "Haiti（HT）可出声电台，按热度与质量排序。",
@@ -3030,8 +3031,7 @@
       "count": 22,
       "lossless_count": 0,
       "normal_count": 22,
-      "commercial_sensitivity": "normal",
-      "country_code": "HT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-np",
@@ -3040,6 +3040,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "NP",
       "category": "尼泊尔",
       "category_en": "Nepal",
       "desc": "尼泊尔（NP）可出声电台，按热度与质量排序。",
@@ -3048,8 +3049,7 @@
       "count": 21,
       "lossless_count": 0,
       "normal_count": 21,
-      "commercial_sensitivity": "normal",
-      "country_code": "NP"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-et",
@@ -3058,6 +3058,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "ET",
       "category": "Ethiopia",
       "category_en": "Ethiopia",
       "desc": "Ethiopia（ET）可出声电台，按热度与质量排序。",
@@ -3066,8 +3067,7 @@
       "count": 21,
       "lossless_count": 1,
       "normal_count": 20,
-      "commercial_sensitivity": "normal",
-      "country_code": "ET"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-is",
@@ -3076,6 +3076,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IS",
       "category": "冰岛",
       "category_en": "Iceland",
       "desc": "冰岛（IS）可出声电台，按热度与质量排序。",
@@ -3084,8 +3085,7 @@
       "count": 21,
       "lossless_count": 1,
       "normal_count": 20,
-      "commercial_sensitivity": "normal",
-      "country_code": "IS"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-bd",
@@ -3094,6 +3094,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "BD",
       "category": "孟加拉国",
       "category_en": "Bangladesh",
       "desc": "孟加拉国（BD）可出声电台，按热度与质量排序。",
@@ -3102,8 +3103,7 @@
       "count": 21,
       "lossless_count": 0,
       "normal_count": 21,
-      "commercial_sensitivity": "normal",
-      "country_code": "BD"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-ge",
@@ -3112,6 +3112,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "GE",
       "category": "格鲁吉亚",
       "category_en": "Georgia",
       "desc": "格鲁吉亚（GE）可出声电台，按热度与质量排序。",
@@ -3120,8 +3121,7 @@
       "count": 21,
       "lossless_count": 0,
       "normal_count": 21,
-      "commercial_sensitivity": "normal",
-      "country_code": "GE"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-iq",
@@ -3130,6 +3130,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "IQ",
       "category": "伊拉克",
       "category_en": "Iraq",
       "desc": "伊拉克（IQ）可出声电台，按热度与质量排序。",
@@ -3138,8 +3139,7 @@
       "count": 20,
       "lossless_count": 1,
       "normal_count": 19,
-      "commercial_sensitivity": "normal",
-      "country_code": "IQ"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-tt",
@@ -3148,6 +3148,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "TT",
       "category": "Trinidad and Tobago",
       "category_en": "Trinidad and Tobago",
       "desc": "Trinidad and Tobago（TT）可出声电台，按热度与质量排序。",
@@ -3156,8 +3157,7 @@
       "count": 20,
       "lossless_count": 2,
       "normal_count": 18,
-      "commercial_sensitivity": "normal",
-      "country_code": "TT"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-um",
@@ -3166,6 +3166,7 @@
       "type": "paid",
       "kind": "stations",
       "group": "catCountry",
+      "country_code": "UM",
       "category": "The United States Minor Outlying Islands",
       "category_en": "The United States Minor Outlying Islands",
       "desc": "The United States Minor Outlying Islands（UM）可出声电台，按热度与质量排序。",
@@ -3174,8 +3175,7 @@
       "count": 20,
       "lossless_count": 2,
       "normal_count": 18,
-      "commercial_sensitivity": "normal",
-      "country_code": "UM"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "country-other",
@@ -3192,8 +3192,7 @@
       "count": 663,
       "lossless_count": 38,
       "normal_count": 625,
-      "commercial_sensitivity": "normal",
-      "country_code": "OTHER"
+      "commercial_sensitivity": "normal"
     },
     {
       "id": "all-stations",

@@ -1,50 +1,50 @@
 #EXTM3U
 # PACK: 阿塞拜疆电台包
-#EXTINF:0,Azerbaycan Radiosu 105.0 FM country="Azerbaijan" countrycode="AZ" language="Azerbaijani" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://images.keepone.net/1678714997-2023-03-13.png" country="Azerbaijan" codec="AAC" bitrate="220" hls="1" stream_type="hls" homepage="https://aztv.az/",Azerbaycan Radiosu 105.0 FM
 http://str.yodacdn.net/radio_respublica/video.m3u8
-#EXTINF:0,Media Fm 105.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" homepage="https://icecast.livetv.az/mediafm",Media Fm 105.5
 https://icecast.livetv.az/mediafm
-#EXTINF:0,Media fm jazz country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" tags="jazz fusion" homepage="https://mediafm.az/",Media fm jazz
 http://icecast.livetv.az/mediajazz
-#EXTINF:0,Yurd FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="folk" homepage="http://www.yurdfm.az/",Yurd FM
 https://icecast.livetv.az/yurdfm
-#EXTINF:0,Xezer FM country="Azerbaijan" countrycode="AZ" language="azerbaijani,russian" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,russian" tvg-logo="http://xezerfm.az/favicon.ico" country="Azerbaijan" codec="MP3" bitrate="160" stream_type="generic" tags="oldies,hits" homepage="http://xezerfm.az/",Xezer FM
 https://s40.myradiostream.com/:22546/listen.mp3?
-#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,azeri,english,russian" tvg-logo="https://boss.com.az/wp-content/uploads/2018/04/BOSS-MAGAZINE-LOGO.png" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="rock,baku,business,easy listening,hip-hop and rap oldies,motivational,pop,rap hiphop rnb,hits" homepage="https://boss.com.az/radio",Caspian Business Radio BOSS
 https://myradio24.org/bosscomaz
-#EXTINF:0,Asan Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="112" stream_type="generic" homepage="http://www.asanradio.az/",Asan Radio
 http://94.20.74.206:4448/stream1
-#EXTINF:0,AutoLife Radio Azerbaijan country="Azerbaijan" countrycode="AZ" language="azerbaijani,english,russian,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,english,russian,turkish" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://autoliferadio.com/",AutoLife Radio Azerbaijan
 http://radio.autoliferadio.com:8090/radio
-#EXTINF:0,Naxçıvan Radiosu country="Azerbaijan" countrycode="AZ" language="Azerbaijani" codec="AAC+"
+#EXTINF:-1 tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://radio.ntv.az/images/logo.png?v=2" country="Azerbaijan" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="music" homepage="https://radio.ntv.az/",Naxçıvan Radiosu
 http://s33.myradiostream.com:12782/listen.mp3
-#EXTINF:0,İctimai Radio – 90 FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="AAC" bitrate="322" hls="1" stream_type="hls" homepage="https://90fm.az/",İctimai Radio – 90 FM
 https://stream.itv.az/rtmp:/radio/playlist.m3u8
-#EXTINF:0,AVTO FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="icecast" tags="oldies" homepage="http://avtofm.az/",AVTO FM
 http://5.191.241.101:8000/avtofm
-#EXTINF:0,Araz Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://www.arazmarket.az/",Araz Supermarket Radio
 http://5.191.241.101:8000/arazmarket
-#EXTINF:0,NAZ RADIO country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="music,pop" homepage="https://www.nazradio.com/",NAZ RADIO
 https://s2.myradiostream.com/5286/listen.mp3
-#EXTINF:0,TMB 100.5 country="Azerbaijan" countrycode="AZ" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" homepage="http://s39.myradiostream.com:5458/",TMB 100.5
 http://s39.myradiostream.com:5458/
-#EXTINF:0,Real FM 107 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="256" stream_type="generic" homepage="https://realfm.az/",Real FM 107
 http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
-#EXTINF:0,Rahat Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://rahatmarket.az/",Rahat Supermarket Radio
 http://5.191.241.101:8000/rahatmarket
-#EXTINF:0,Bravo Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://www.bravosupermarket.az/",Bravo Supermarket Radio
 http://5.191.241.101:8000/bravo
-#EXTINF:0,Radio Enerji 101.1 FM country="Azerbaijan" countrycode="AZ" language="azer,azerbaijani,azr" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azer,azerbaijani,azr" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://enerjifm.az/",Radio Enerji 101.1 FM
 https://icecast.livetv.az/antennfm
-#EXTINF:0,DalğaFM 92.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://dalgafm.az/",DalğaFM 92.5
 https://live.dinle.az/dalgafm
-#EXTINF:0,AutoLife Azerbaijan country="Azerbaijan" countrycode="AZ" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-logo="https://radio.autoliferadio.com:8080/media/servers/alr_logo_gold-3.png" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" tags="genre" homepage="https://autoliferadio.com/",AutoLife Azerbaijan
 https://radio.autoliferadio.com:8005/radio
-#EXTINF:0,Sağlam Radio country="Azerbaijan" countrycode="AZ" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" homepage="https://sehiyye.gov.az/",Sağlam Radio
 https://s24.myradiostream.com/:17446/listen.mp3?nocache=1717082000
-#EXTINF:0,PlanetFM 88.7 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://planetfm.az/",PlanetFM 88.7
 https://live.dinle.az/planetfm
-#EXTINF:0,Azərbaycan Beynəlxalq Radiosu country="Azerbaijan" countrycode="AZ" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="AZ" country="Azerbaijan" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://aztv.az/az",Azərbaycan Beynəlxalq Radiosu
 https://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8
-#EXTINF:0,pegasus 106 fm country="Azerbaijan" countrycode="AZ" codec="AAC+"
+#EXTINF:-1 tvg-country="AZ" country="Azerbaijan" codec="AAC+" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.radio106.com.br",pegasus 106 fm
 http://168.119.74.185:9412/stream

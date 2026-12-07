@@ -1,62 +1,62 @@
 #EXTM3U
 # PACK: 阿尔巴尼亚电台包
-#EXTINF:0,chili moje country="Albania" countrycode="AL" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="English" tvg-logo="https://media-ssl.musicradio.com/favicon.ico" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="chilli" homepage="https://media-ssl.musicradio.com/ChillMP3",chili moje
 https://media-ssl.musicradio.com/ChillMP3
-#EXTINF:0,CLUB FM country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://clubfm.al/wp-content/uploads/2022/01/Logo-Club-FM-768x432.png" country="Albania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://clubfm.al/",CLUB FM
 https://cp1.sednastream.com/proxy/clubfm?mp=/stream
-#EXTINF:0,Club FM Kosova country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://clubfm.al/wp-content/uploads/2022/01/Kosove-768x432.png" country="Albania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://clubfm.al/",Club FM Kosova
 https://cp1.sednastream.com/proxy/clubfmkosova?mp=/stream
-#EXTINF:0,Radio Aksa country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://xatimg.com/image/95tgu6U2Wgkp.jpg" country="Albania" codec="MP3" bitrate="128" tags="classic hits pop rock" homepage="https://xat.com/radioaksa",Radio Aksa
 https://fire.doscast.com:8064/stream
-#EXTINF:0,RadioOne country="Albania" countrycode="AL" language="albanian,english,italian" codec="AAC+"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,english,italian" country="Albania" codec="AAC+" bitrate="128" tags="public radio" homepage="https://radioone.al/",RadioOne
 https://cp1.sednastream.com/proxy/radioone94?mp=/stream
-#EXTINF:0,Best Pro Electronic country="Albania" countrycode="AL" language="albanian,english" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,english" tvg-logo="https://bestproradio.com/wp-content/uploads/2021/05/cropped-bpr-bmp-180x180.png" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,techno" homepage="https://bestproradio.com/",Best Pro Electronic
 https://az1.sednastream.com/radio/8150/Live?1582297952
-#EXTINF:0,Albania News 24 TV country="Albania" countrycode="AL" language="albanian" hls="1" codec="AAC,H.264"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://www.balkanweb.com/icon//apple-touch-icon-120x120.png" country="Albania" codec="AAC,H.264" bitrate="632" hls="1" stream_type="hls" homepage="http://www.balkanweb.com/",Albania News 24 TV
 http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
-#EXTINF:0,Top Albanian Radio country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://www.topalbaniaradio.com/v7/wp-content/themes/topalbaniaradio/images/site-icons/apple-touch-icon.png" country="Albania" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.topalbaniaradio.com/",Top Albanian Radio
 https://live.top-media.al/tar
-#EXTINF:0,ArgusRadio country="Albania" countrycode="AL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="english" tvg-logo="https://argusradio.net/static/uploads/branding/argus_logo.png" country="Albania" codec="MP3" bitrate="192" tags="deep house,downtempo,melodic house,organic house" homepage="https://argusradio.net/public/argusradio",ArgusRadio
 https://stream.argusradio.net/radio.mp3
-#EXTINF:0,MCN Radio - Tirana 103.1 FM country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="http://mcnradio.al/wp-content/uploads/2016/10/favicon-32x32.png" country="Albania" codec="MP3" bitrate="320" stream_type="icecast" homepage="http://mcnradio.al/",MCN Radio - Tirana 103.1 FM
 http://46.183.121.48:8000/mcn
-#EXTINF:0,Radio Tirana 1 country="Albania" countrycode="AL" language="albanian,shqip" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,shqip" tvg-logo="https://rtsh-radio.s3.eu-central-1.amazonaws.com/2020/11/12cc0403e4c6491b8ab4b6f6f8c18426.png" country="Albania" codec="MP3" bitrate="170" stream_type="icecast" tags="shqip" homepage="https://radio.rtsh.al/",Radio Tirana 1
 http://79.106.48.2:8000/radiotirana1
-#EXTINF:0,Albanian Baby Radio country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/MQ1s1nBeqNgtvN5wlvewLIHrnwQMT5rbIKI59Qm82-c/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1F4ZnJZa3dzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1ExYV9NbkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTcxMTc4NDAwMA.webp" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="kids,music" homepage="https://zeno.fm/radio/albanian-baby-radio/",Albanian Baby Radio
 https://stream.zeno.fm/d6v0xkba04zuv
-#EXTINF:0,Radio Saranda country="Albania" countrycode="AL" language="albanian,english,greek" codec="AAC"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,english,greek" tvg-logo="https://radio.saranda.love/wp-content/uploads/2024/12/cropped-radiosaranda-icon-192x192.png" country="Albania" codec="AAC" bitrate="192" stream_type="mp3_direct" tags="electronic,pop,traditional" homepage="https://radio.saranda.love/",Radio Saranda
 https://s64.radiolize.com/radio/8050/radio.mp3
-#EXTINF:0,RTSH Radio Tirana International country="Albania" countrycode="AL" codec="AAC"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://static-media.streema.com/media/cache/5f/2f/5f2f19e9ec58297d250593785d6db54d.jpg" country="Albania" codec="AAC" bitrate="96" stream_type="icecast" homepage="https://rti.rtsh.al/",RTSH Radio Tirana International
 http://79.106.48.2:8000/rti
-#EXTINF:0,Radio Shqip - Tirana 92.0 MHz country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="http://shqipfm.al/favicon.ico" country="Albania" codec="MP3" bitrate="128" stream_type="generic" homepage="http://shqipfm.al/",Radio Shqip - Tirana 92.0 MHz
 https://cp1.sednastream.com/proxy/radioshqip?mp=/stream
-#EXTINF:0,Radio plus 102.2 FM country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://www.radioplus.fm/Theme/Air/assets/img/radioplus.svg" country="Albania" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioplus.fm/",Radio plus 102.2 FM
 https://cast2.my-control-panel.com/proxy/radiopl1/stream
-#EXTINF:0,Play Mix country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://playradio.one/upload/players/652a578135c427.81183518.png" country="Albania" codec="MP3" homepage="https://playradio.one/",Play Mix
 http://stream.radiojar.com/ev2tqttc49bwv
-#EXTINF:0,WindowRadio.de country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://drive.google.com/file/d/1JXtjD91h8RmszpQiCtSsIagMsekMsj6f/view?usp=drive_link" country="Albania" codec="MP3" bitrate="192" tags="albanian music" homepage="https://windowradio.de/",WindowRadio.de
 https://a8.asurahosting.com:8570/radio.mp3
-#EXTINF:0,My Music Radio - Tirana 97.3 FM country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" country="Albania" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.topalbaniaradio.com/v7/live/mymusicradio/",My Music Radio - Tirana 97.3 FM
 https://live.top-media.al/mmr
-#EXTINF:0,Radio burimi country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="albanian music,folk" homepage="https://zeno.fm/radio/Radio-Burimi/",Radio burimi
 https://stream-156.zeno.fm/vzp9uf0u3ehvv?zs=Jubk5XJHTEC2zFWm3mOTfA
-#EXTINF:0,Tirana Jazz Radio country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://tiranajazzradio.com/img/logo.jpg" country="Albania" codec="MP3" bitrate="128" homepage="https://tiranajazzradio.com/#",Tirana Jazz Radio
 https://live.tiranajazzradio.com:8443/stream
-#EXTINF:0,Sophie Caffe Radio country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://www.sophiecafferadio.live/sophie_logo.png" country="Albania" codec="MP3" stream_type="mp3_direct" homepage="https://sophiecafferadio.live/",Sophie Caffe Radio
 https://sophiecafferadio.live/sophie.mp3
-#EXTINF:0,Pendimi Kanali 2 country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://www.rtvpendimi.com/wp-content/uploads/2025/01/cropped-RTV-Pendimi-1.png" country="Albania" codec="MP3" bitrate="96" stream_type="generic" tags="islamic classical" homepage="https://www.rtvpendimi.com/",Pendimi Kanali 2
 https://www.rtvpendimi.com:8020/stream
-#EXTINF:0,Nest Radio country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" tvg-logo="https://radio.nestnews.al/assets/nest-logo.png" country="Albania" codec="MP3" bitrate="192" tags="albanian,dance,hits,international,pop" homepage="https://radio.nestnews.al/",Nest Radio
 https://radio.nestnews.al/listen/nest-radio/radio.mp3
-#EXTINF:0,Radio Logos country="Albania" countrycode="AL" codec="AAC+"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://radiologos.al/wp-content/uploads/2018/02/rl-logos-player-170x170.png" country="Albania" codec="AAC+" bitrate="64" stream_type="generic" tags="christian" homepage="https://radiologos.al",Radio Logos
 http://s2.stationplaylist.com:8240/
-#EXTINF:0,RADIO MARIA ALBANIA country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" country="Albania" codec="MP3" bitrate="64" stream_type="generic" tags="catholic,religion" homepage="https://www.radiomaria.al/",RADIO MARIA ALBANIA
 http://dreamsiteradiocp2.com:8028/stream
-#EXTINF:0,Radio Tirana 2 country="Albania" countrycode="AL" language="albanian" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian" country="Albania" codec="MP3" bitrate="170" homepage="https://rtsh.al/radio/",Radio Tirana 2
 http://79.106.48.2:8000/radiotirana2
-#EXTINF:0,Top Gold Radio country="Albania" countrycode="AL" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-logo="https://www.topalbaniaradio.com/wp-content/themes/topalbaniaradio/parts/gold.png" country="Albania" codec="MP3" bitrate="128" homepage="https://www.topalbaniaradio.com/",Top Gold Radio
 https://live.topgold.al/topgold
-#EXTINF:0,ipda cañete country="Albania" countrycode="AL" language="español peruano" codec="AAC+"
+#EXTINF:-1 tvg-country="AL" tvg-language="español peruano" country="Albania" codec="AAC+" bitrate="48" stream_type="generic" tags="alabanzas" homepage="https://radio.gisslive.com:8254/stream",ipda cañete
 https://radio.gisslive.com:8254/stream
-#EXTINF:0,RADIO MARIA ALBANIA - 48 kbit/s country="Albania" countrycode="AL"
+#EXTINF:-1 tvg-country="AL" country="Albania" tags="talk",RADIO MARIA ALBANIA - 48 kbit/s
 http://dreamsiteradiocp2.com:8028/stream/1/

@@ -1,54 +1,54 @@
 #EXTM3U
 # PACK: 斯瓦希里语电台包
-#EXTINF:0,Heaven FM Radio country="Kenya" countrycode="KE" language="Swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="Swahili" tvg-logo="https://zeno.fm/favicon.ico" country="Kenya" codec="MP3" stream_type="generic" tags="gospel/" homepage="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FjVwXjJnAN_TFwdnscjgzoRtEirCylumB5_sOFRQUbDM%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0lsdGlDbUFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lscWlLb0FnTW9nRUVlbVZ1YncvaW1hZ2UvP3Jlc2l6ZT0yNDB4MjQwJnVwZGF0ZWQ9MTY1NzYwMTQzNDAwMA.webp&w=750&q=75",Heaven FM Radio
 http://stream.zeno.fm/eequgfw72hhvv
-#EXTINF:0,CRI Kiswahili country="Kenya" countrycode="KE" language="kiswahili" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KE" tvg-language="kiswahili" tvg-logo="https://so1.360tres.com/t01d42733f392b2585c.jpg" country="Kenya" codec="UNKNOWN" hls="1" stream_type="hls" tags="international" homepage="http://swahili.cri.cn/",CRI Kiswahili
 https://sk.cri.cn/kenya.m3u8
-#EXTINF:0,RFI Kiswahili country="France" countrycode="FR" language="Swahili" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="Swahili" tvg-logo="https://www.rfi.fr/favicon-194x194.png" country="France" codec="MP3" bitrate="96" tags="news" homepage="http://www.kiswahili.rfi.fr/",RFI Kiswahili
 https://rfiswahili96k.ice.infomaniak.ch/rfiswahili-96k.mp3
-#EXTINF:0,Capital Radio country="Tanzania" countrycode="TZ" language="english,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="TZ" tvg-language="english,swahili" country="Tanzania" codec="MP3" bitrate="64" stream_type="generic" tags="news,talk" homepage="https://www.capitalradio.co.tz/",Capital Radio
 https://capitalradio.radioca.st/stream
-#EXTINF:0,East Africa Radio FM country="Tanzania" countrycode="TZ" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="TZ" tvg-language="swahili" country="Tanzania" codec="MP3" bitrate="64" stream_type="generic" tags="world,pop,soccer,sport,talk" homepage="https://www.eastafricaradio.com/",East Africa Radio FM
 https://eatv.radioca.st/stream
-#EXTINF:0,104.1 Favour FM - Gulu - 104.1 FM country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/P6b03Fx/image.webp" country="Uganda" codec="MP3" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.favourfm.org/",104.1 Favour FM - Gulu - 104.1 FM
 http://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream
-#EXTINF:0,Radio Kaya country="Kenya" countrycode="KE" language="english,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="english,swahili" country="Kenya" codec="MP3" bitrate="112" stream_type="generic" tags="jazz,news,talk,tarab" homepage="https://radiokaya.co.ke/",Radio Kaya
 http://usa9-vn.mixstream.net:8084/;
-#EXTINF:0,Enjiri Radio (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://images.zeno.fm/Ul6bCR7O_skhKp8i0XZo40RCJPV82us0PbqQYpWYYvE/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FkYTJlNDI3LTdlMmItNDIzNS05ZDNmLTllNjExOTk0NWMzNy9pbWFnZS8_dXBkYXRlZD0xNzA4MDg4NzU1MDAw.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,talk" homepage="http://www.enjiriradio.co.ug/",Enjiri Radio (MP3)
 http://stream.zeno.fm/xdb8nazajqcvv
-#EXTINF:0,KENYA1 FM country="Kenya" countrycode="KE" language="kikuyu swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="kikuyu swahili" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="comedy,music,news,talkshow" homepage="https://stream.zeno.fm/cmgkmed5u18uv",KENYA1 FM
 https://stream.zeno.fm/cmgkmed5u18uv
-#EXTINF:0,Kustommediaradio country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="pepea show la kijanja 1-4pm" homepage="https://stream.zeno.fm/3zgc6zpfvorvv",Kustommediaradio
 https://stream.zeno.fm/3zgc6zpfvorvv
-#EXTINF:0,Radio Sinza (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/hKkgYFP/image-3.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="http://www.radiosinza.co.ug/",Radio Sinza (MP3)
 http://stream.zeno.fm/raoopfak6k2vv
-#EXTINF:0,Gospel Kingz (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/1Rwx7GC/image-1.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://gospelkingz.com/",Gospel Kingz (MP3)
 http://stream.zeno.fm/vstzctms6rhvv
-#EXTINF:0,Foundation of Truth Christian Church - Online Radio (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/dsftncpL/u-1736320192000.avif" country="Uganda" codec="MP3" bitrate="128" tags="christian,gospel,religion,talk" homepage="https://fot-churches.org/",Foundation of Truth Christian Church - Online Radio (MP3)
 http://r1.comcities.com/proxy/fotonline/stream
-#EXTINF:0,Nakawa Online Radio - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/4Knx6nq/image-1.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,talk" homepage="https://www.radio.nakawapentecostal.org/",Nakawa Online Radio - Kampala (MP3)
 http://stream.zeno.fm/6hs5suuvqfhvv
-#EXTINF:0,Radio Uhai country="Tanzania" countrycode="TZ" language="swahili" codec="AAC"
+#EXTINF:-1 tvg-country="TZ" tvg-language="swahili" tvg-logo="https://www.radiouhai.co.tz/favicon/apple-touch-icon.png" country="Tanzania" codec="AAC" bitrate="128" stream_type="generic" tags="christian" homepage="https://www.radiouhai.co.tz/",Radio Uhai
 https://s2.citrus3.com:8050/stream
-#EXTINF:0,Watoto Radio country="Democratic Republic of the Congo" countrycode="CD" language="kiswahili" codec="MP3"
+#EXTINF:-1 tvg-country="CD" tvg-language="kiswahili" country="Democratic Republic of the Congo" codec="MP3" bitrate="128" stream_type="generic" homepage="https://watotoradio.info/",Watoto Radio
 https://stream-47.zeno.fm/xwx18us91k8uv?zs=D6hP5IeET_CVAjQuCUtmkg
-#EXTINF:0,Universal Health Radio (Kiswahili) country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" tvg-logo="https://universalhealthradio.org/favicon.png" country="Kenya" codec="MP3" tags="cdc,education,fda,health,news,public health,swahili,who" homepage="https://universalhealthradio.org/",Universal Health Radio (Kiswahili)
 https://radio.universalhealthradio.org/uhr-sw.mp3
-#EXTINF:0,Heavenly Altar Church Radio - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="http://www.heavenlyaltarchurch.co.ug/",Heavenly Altar Church Radio - Kampala (MP3)
 http://stream.zeno.fm/6s8719ctbphvv
-#EXTINF:0,Glory FM Maganjo - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/fnTZJLC/image-2.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="http://www.gloryfmmaganjo.co.ug/",Glory FM Maganjo - Kampala (MP3)
 http://stream.zeno.fm/bn7dbg8w0nhvv
-#EXTINF:0,Voice Of Heaven - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/Kz9VR9n/119909.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.voiceofheaven.co.ug/",Voice Of Heaven - Kampala (MP3)
 http://stream.zeno.fm/s961sfesdmntv
-#EXTINF:0,rmbb country="Democratic Republic of the Congo" countrycode="CD" language="french,kinand,kiswahili" codec="MP3"
+#EXTINF:-1 tvg-country="CD" tvg-language="french,kinand,kiswahili" country="Democratic Republic of the Congo" codec="MP3" bitrate="128" stream_type="generic" tags="radio communautaire" homepage="https://www.radiomoto.net/",rmbb
 https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868
-#EXTINF:0,Promise Radio UG (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/YFBWs4tp/images-1.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="https://christsheart.org/",Promise Radio UG (MP3)
 http://stream.zeno.fm/hkzgeqlcjoxuv
-#EXTINF:0,Juja FM country="Kenya" countrycode="KE" language="american english,english,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="american english,english,swahili" tvg-logo="http://repentandpreparetheway.org/favicon.ico" country="Kenya" codec="MP3" bitrate="192" stream_type="generic" homepage="http://repentandpreparetheway.org/",Juja FM
 http://node-10.zeno.fm/5w8y7wcf9x8uv?zs=xwoBg8DVTx2jYRhHsWgHXw&rj-ttl=5&rj-tok=AAABgnKqVSgAmEHnh12jXuZhAw
-#EXTINF:0,Viunga Business Radio country="Democratic Republic of the Congo" countrycode="CD" language="french,kiswahili" codec="MP3"
+#EXTINF:-1 tvg-country="CD" tvg-language="french,kiswahili" country="Democratic Republic of the Congo" codec="MP3" bitrate="128" stream_type="generic" tags="developpement,environnement,informations" homepage="https://virunga-radio.com/",Viunga Business Radio
 https://stream-172.zeno.fm/r6vaqx5zbg0uv?zs=WjrAW1N0QX-x4o-HQ4IMiw&zt=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJaZW5vTWVkaWEiLCJtYXhBZ2UiOjg2NDAwMDAwLCJob3N0IjoiaHR0cHM6Ly9zdHJlYW0tMTcyLnplbm8uZm0iLCJpZCI6Ildqc
-#EXTINF:0,REPLAY NEWS - Kiswahili country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-SW.png" country="Kenya" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Kiswahili
 https://replaynewssw.ice.infomaniak.ch/replaynewssw-128.mp3
-#EXTINF:0,Radio Mbiu country="Tanzania" countrycode="TZ" language="Swahili" codec="MP3"
+#EXTINF:-1 tvg-country="TZ" tvg-language="Swahili" country="Tanzania" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="news,sport" homepage="https://www.radiombiu.co.tz/",Radio Mbiu
 http://dreamsiteradiocp5.com:8004/stream.mp3

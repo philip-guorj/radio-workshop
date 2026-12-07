@@ -1,66 +1,66 @@
 #EXTM3U
 # PACK: Paraguay电台包
-#EXTINF:0,Radio Estación 40 91.1 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_211923664.jpg?alt=media&token=754b957d-19bb-49d6-8748-4da589fb8939" country="Paraguay" codec="AAC" bitrate="33" hls="1" stream_type="hls" tags="latin,music,pop,varios" homepage="https://estacion40.com.py/",Radio Estación 40 91.1 FM
 http://rds3.desdeparaguay.net/transestacion40/transestacion40/playlist.m3u8
-#EXTINF:0,Radio Monumental 1080 AM country="Paraguay" countrycode="PY" language="asunción,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción,spanish" country="Paraguay" codec="AAC" bitrate="93" stream_type="generic" tags="dance,news,pop,spansh" homepage="http://monumental.com.py/",Radio Monumental 1080 AM
 http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b
-#EXTINF:0,RADIO VALLENATOS CLÁSICOS country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" country="Paraguay" codec="MP3" bitrate="320" stream_type="generic" homepage="http://stream.zeno.fm/z07vyxbqz8quv",RADIO VALLENATOS CLÁSICOS
 http://stream.zeno.fm/z07vyxbqz8quv
-#EXTINF:0,Tereré Mix Paraguay country="Paraguay" countrycode="PY" language="#spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="#spanish" tvg-logo="https://zeno.fm/apple-icon-120x120.png" country="Paraguay" codec="AAC" bitrate="64" stream_type="generic" tags="cumbia,folk" homepage="https://zeno.fm/radio/terere-mix-paraguay",Tereré Mix Paraguay
 https://stream-286.surfernetwork.com/a0z8gjrlucluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHo4Z2pybHVjbHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkpiUHpwNF9jVHN5UWI3bGJDbGwtVkEiLCJpYXQiOjE3OTA4NjMxNzcsImV4cCI6MTc5MDg2MzIzN30.IhMdWKISQ4od6D_F0OfYSLxQkfNU8sYXOYZ4-9ukhDY
-#EXTINF:0,Radio Palma 106.5 FM country="Paraguay" countrycode="PY" language="español asunción" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="español asunción" country="Paraguay" codec="AAC" bitrate="125" tags="dance,latina,music,pop,spanish" homepage="http://www.palma.com.py/",Radio Palma 106.5 FM
 http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf
-#EXTINF:0,Radio 1000 AM country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" tvg-logo="https://1000noticias.com.py/wp-content/uploads/2024/03/130x30-1000-Noticias-1.png" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" tags="talk,news" homepage="https://1000noticias.com.py/",Radio 1000 AM
 https://1000noticias.live:8000/radio.mp3
-#EXTINF:0,Amabmay FM 100.5 country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" tvg-logo="https://amambayfm.com/wp-content/uploads/2020/07/Logo-ajustada-1.png" country="Paraguay" codec="AAC+" bitrate="64" stream_type="generic" tags="2000s,70s,80s,90s,oldies,hits,music" homepage="https://amambayfm.com/",Amabmay FM 100.5
 http://cp9.serverse.com:7221/amambayfm
-#EXTINF:0,Rock&Pop Paraguay country="Paraguay" countrycode="PY" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-logo="https://rockandpop.com.py/wp-content/uploads/2020/06/cropped-cropped-logorockas-180x180-1-180x180.png" country="Paraguay" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://rockandpop.com.py/",Rock&Pop Paraguay
 https://cp9.serverse.com/proxy/rockandpop/stream
-#EXTINF:0,Monumental 1080 AM country="Paraguay" countrycode="PY" codec="AAC"
+#EXTINF:-1 tvg-country="PY" country="Paraguay" codec="AAC" bitrate="93" stream_type="generic" homepage="https://monumental.com.py/en-vivo/",Monumental 1080 AM
 https://mdstrm.com/audio/62d81ca6a459e4082203c95b/icecast.audio
-#EXTINF:0,Radio Capital 101.7 FM country="Paraguay" countrycode="PY" language="coronel oviedo" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="coronel oviedo" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241105_204252387.jpg?alt=media&token=da81a455-548b-4df2-8a82-0ea75530bd00" country="Paraguay" codec="MP3" bitrate="192" stream_type="generic" tags="pop,soca,talk,varios" homepage="https://m.desdeparaguay.com/capital",Radio Capital 101.7 FM
 http://ic2489.c1788.fastserv.com/stream
-#EXTINF:0,94.3 FM del Este country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" tvg-logo="https://www.cadenaradialdeleste.com.py/wp-content/uploads/2021/03/logo_4.png" country="Paraguay" codec="AAC+" bitrate="128" stream_type="generic" tags="cumbia,music,urban,talk,vallenato" homepage="https://www.cadenaradialdeleste.com.py/",94.3 FM del Este
 http://radio.cdehosting.net:8040/;
-#EXTINF:0,Radio Pop 93.3 FM country="Paraguay" countrycode="PY" language="encarnación" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="encarnación" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241105_203135093.jpg?alt=media&token=3532e8d0-3443-48a5-beff-891a79cadf7b" country="Paraguay" codec="MP3" bitrate="128" stream_type="icecast" tags="latin,music,pop,world" homepage="http://radiopop.com.py/",Radio Pop 93.3 FM
 http://rps1.radiopop.com.py:8000/stream
-#EXTINF:0,Educación FM 99.7 country="Paraguay" countrycode="PY" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" tvg-logo="https://educacionfm.com.py/wp-content/uploads/2021/08/favicon-183x300.png" country="Paraguay" codec="AAC+" bitrate="128" stream_type="generic" tags="dance,hits,oldies,pop,reggaeton,rock,top 40" homepage="https://educacionfm.com.py/",Educación FM 99.7
 https://proxy01.servidorenlinea.net/cdehosting/8050/;
-#EXTINF:0,RADIO MARIA PARAGUAY country="Paraguay" countrycode="PY" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-logo="http://radiomaria.org.py/wp-content/uploads/2019/01/cropped-LogoRadioMaría-Favicon-512x512-32x32.png" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" tags="catholic,religion,talk" homepage="http://radiomaria.org.py/",RADIO MARIA PARAGUAY
 http://dreamsiteradiocp.com:8090/stream
-#EXTINF:0,Radio Aranduka 87.9 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152448137.jpg?alt=media&token=c2f91e77-f1e2-4779-aefc-625153c140a5" country="Paraguay" codec="AAC" bitrate="32" hls="1" stream_type="hls" tags="music,pop,talk,world" homepage="https://m.desdeparaguay.com/aranduka",Radio Aranduka 87.9 FM
 http://rds3.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
-#EXTINF:0,Radio ABC FM 98.5 (Asunción) country="Paraguay" countrycode="PY" language="asunción,espsñol" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción,espsñol" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" tags="asuncion,pop,rock,top 40" homepage="http://www.abc.com.pyl/",Radio ABC FM 98.5 (Asunción)
 https://media.streambrothers.com:8350/stream
-#EXTINF:0,Radio Mix 90.1 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152219338.jpg?alt=media&token=75e6cd7a-5213-4c68-afe8-fbe9968b6dc8" country="Paraguay" codec="AAC" bitrate="32" hls="1" stream_type="hls" tags="music,pop,rock,soft" homepage="https://radiomix.com.py/",Radio Mix 90.1 FM
 https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8
-#EXTINF:0,Radio OBEDIRA Online country="Paraguay" countrycode="PY" codec="MP3"
+#EXTINF:-1 tvg-country="PY" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.obedira.com.py/",Radio OBEDIRA Online
 https://s17.ssl-stream.com/proxy/obedira?mp=/live
-#EXTINF:0,Radio Digital 88.5 Fm Paraguay country="Paraguay" countrycode="PY" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" country="Paraguay" codec="AAC+" bitrate="192" stream_type="generic" homepage="http://streaming.camaronhosting.com:8036/",Radio Digital 88.5 Fm Paraguay
 http://streaming.camaronhosting.com:8036/
-#EXTINF:0,Radio Aspen 102.7 FM country="Paraguay" countrycode="PY" language="asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción" tvg-logo="https://www.radioaspen.com.py/wp-content/uploads/2021/05/cropped-android-chrome-512x512-1-1-180x180.png" country="Paraguay" codec="AAC" bitrate="48" hls="1" stream_type="hls" tags="dance,hip-hop,pop,rock,top 40" homepage="http://www.radioaspen.com.py/",Radio Aspen 102.7 FM
 https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
-#EXTINF:0,Radio Universo 92.5 Fm country="Paraguay" countrycode="PY" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" country="Paraguay" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://www.cadenaradialdeleste.com.py/",Radio Universo 92.5 Fm
 http://radio.cdehosting.net:8042/stream
-#EXTINF:0,Radio Aspen Paraguay country="Paraguay" countrycode="PY" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-logo="https://www.radioaspen.com.py/wp-content/uploads/2021/05/cropped-android-chrome-512x512-1-1-180x180.png" country="Paraguay" codec="AAC" bitrate="48" hls="1" stream_type="hls" homepage="https://www.radioaspen.com.py/",Radio Aspen Paraguay
 https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
-#EXTINF:0,RADIO EXITOS DE AYER country="Paraguay" countrycode="PY" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="english,spanish" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" homepage="http://stream.zeno.fm/hvnh6d5uebruv",RADIO EXITOS DE AYER
 http://stream.zeno.fm/hvnh6d5uebruv
-#EXTINF:0,Aranduka 87.9 FM Paraguay country="Paraguay" countrycode="PY" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" country="Paraguay" codec="AAC" bitrate="32" hls="1" stream_type="hls" tags="oldies,pop,top 40,world" homepage="http://www.desdeparaguay.com/aranduka",Aranduka 87.9 FM Paraguay
 http://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
-#EXTINF:0,Aspen FM 102.7 Paraguay country="Paraguay" countrycode="PY" language="español asunción" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="español asunción" country="Paraguay" codec="AAC" bitrate="48" hls="1" stream_type="hls" tags="community,pop,top 40" homepage="https://www.radioaspen.com.py/",Aspen FM 102.7 Paraguay
 https://copaco.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
-#EXTINF:0,Radio Tapiracuai 88.7 FM country="Paraguay" countrycode="PY" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" country="Paraguay" codec="AAC" bitrate="32" hls="1" stream_type="hls" homepage="https://www.desdeparaguay.com/tapiracuai",Radio Tapiracuai 88.7 FM
 https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8
-#EXTINF:0,Radio Top Milenium 91.5 FM country="Paraguay" countrycode="PY" language="español asunción" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="español asunción" country="Paraguay" codec="AAC+" bitrate="48" stream_type="generic" tags="dance,electronic,pop,top 40" homepage="http://www.topmilenium915.com.py/",Radio Top Milenium 91.5 FM
 http://sonic.host-live.com:8398/stream
-#EXTINF:0,Radio Cerro Cora 91.5 FM country="Paraguay" countrycode="PY" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="spanish" country="Paraguay" codec="MP3" bitrate="128" stream_type="generic" tags="dance,latina,music,pop" homepage="http://www.cerrocorafm.com.py/",Radio Cerro Cora 91.5 FM
 http://135.181.103.10:8018/stream
-#EXTINF:0,Radio Amambay 100.5 FM country="Paraguay" countrycode="PY" language="pedro juan caballero" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="pedro juan caballero" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241210_104440626.jpg?alt=media&token=27211221-2aba-4383-8e1b-dcc3f0e53e1a" country="Paraguay" codec="AAC+" bitrate="64" stream_type="generic" tags="latin,pop,rock,top 40" homepage="http://www.amambayfm.com/",Radio Amambay 100.5 FM
 http://cp9.serverse.com:7221/stream
-#EXTINF:0,Radio Ysapy 90.7 FM country="Paraguay" countrycode="PY" language="asunción,dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción,dutch" country="Paraguay" codec="AAC+" bitrate="72" stream_type="generic" tags="dance,pop,spanish,top 40" homepage="http://radioysapy.com.py/",Radio Ysapy 90.7 FM
 http://streamsoymedios.com:8014/stream
-#EXTINF:0,Radio ABC Cardinal 730 AM (Asunción) country="Paraguay" countrycode="PY" language="asunción,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PY" tvg-language="asunción,spanish" country="Paraguay" codec="MP3" bitrate="64" stream_type="generic" tags="cardinal,news,pop,sports,top 40" homepage="http://www.abc.com.py/",Radio ABC Cardinal 730 AM (Asunción)
 https://media.streambrothers.com:8342/stream
-#EXTINF:0,Radio Sonica Paraguay radio country="Paraguay" countrycode="PY"
+#EXTINF:-1 tvg-country="PY" tvg-logo="https://streamsoymedios.com/favicon.ico" country="Paraguay" tags="electronic",Radio Sonica Paraguay radio
 https://streamsoymedios.com/8034/stream

@@ -1,0 +1,9 @@
+{
+  "version": 29,
+  "versionCode": 27,
+  "versionName": "0.18.8",
+  "apkCode": 27,
+  "apkUrl": "/radioworkshop-release.apk?v=27",
+  "note": "v29: 修复主页白色空白且全屏点击无效：.app-container 的 overflow-x:hidden 在 WKWebView 下连带裁剪纵向内容，只剩固定头尾可见；改为 overflow:visible 并由 body 兜住横向滚动。同时移除页面入场透明度动画（曾卡在 opacity 0.597），并让本地库计数失败时显示导入引导。App 0.18.8",
+  "updatedAt": "2026-12-06T03:40:00Z"
+}

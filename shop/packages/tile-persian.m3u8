@@ -1,58 +1,58 @@
 #EXTM3U
 # PACK: 波斯语电台包
-#EXTINF:0,Iran International (HTTPS stream) country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://www.iranintl.com/favicon.ico" country="Iran" codec="MP3" stream_type="generic" homepage="https://www.iranintl.com/",Iran International (HTTPS stream)
 https://stream.radiojar.com/iintl_c
-#EXTINF:0,Radio Yar Plus2 country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/uqBFFhHClAuDfVunuQIJoSXPy3OlnXHUGEyXhzY-vqU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMWNjYzgzNTQtOWFkYi00ZjJjLTg4NmUtZmU4YzA5MDhiMWM5L2ltYWdlLz91PTE3NTc2MTE4MzkwMDA.webp" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioyar.com/plus2/",Radio Yar Plus2
 https://stream-163.zeno.fm/yxemzpoaocavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eGVtenBvYW9jYXZ2IiwiaG9zdCI6InN0cmVhbS0xNjMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InhKNHZlRTRtVFFPQTZ6RWJwMy1MOXciLCJpYXQiOjE3NTc2MzE3MDEsImV4cCI6MTc1NzYzMTc2MX0.KyIREwfc-nOvruWM_wiFaNS-xCgh1CfF2i8PE-xSm9E
-#EXTINF:0,go country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="donya" homepage="https://zeno.fm/radio/radiodonya/",go
 https://stream.zeno.fm/v5kxmagseg0uv
-#EXTINF:0,RadioYar country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music,talk" homepage="https://www.radioyar.com/",RadioYar
 https://shoutcast.glwiz.com/RadioYAR.mp3
-#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/CJRK_EastFM102.7_logo.png/220px-CJRK_EastFM102.7_logo.png" country="Canada" codec="MP3" bitrate="128" tags="multicultural,multilingual" homepage="http://www.eastfm.ca/",CJRK-FM 102.7 "East FM" Toronto, ON
 https://centova.radioservers.biz/proxy/eastfmc1/stream
-#EXTINF:0,Iran On Air country="Iran" countrycode="IR" language="persian" codec="AAC+"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="AAC+" bitrate="24" stream_type="generic" homepage="http://www.iranonair.com/",Iran On Air
 http://ice41.securenetsystems.net/KIRN
-#EXTINF:0,Radio Sarcheshme country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="96" stream_type="generic" homepage="http://sarcheshmeh.icdndhcp.com:18452/stream",Radio Sarcheshme
 http://sarcheshmeh.icdndhcp.com:18452/stream
-#EXTINF:0,hamsafar country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" stream_type="generic" homepage="https://www.hamsafarradio.se/",hamsafar
 http://n11.radiojar.com/pyea7q9h5ehvv
-#EXTINF:0,Radio Mojdeh - Iranian Farsi/Persian Christian music and talk country="Iran" countrycode="IR" language="faroese,iranian,persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="faroese,iranian,persian" tvg-logo="https://radiomojdeh.com/favicon.ico" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="christian,music,talk,world" homepage="https://radiomojdeh.com/",Radio Mojdeh - Iranian Farsi/Persian Christian music and talk
 https://ic2326.c1261.fastserv.com/rm128
-#EXTINF:0,RFE/RL Radio Farda country="Czechia" countrycode="CZ" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="persian" tvg-logo="http://www.radiofarda.com//Content/responsive/RFE/img/webApp/favicon.ico" country="Czechia" codec="MP3" stream_type="generic" tags="music,news,persian,rfe-rl,talk" homepage="http://www.radiofarda.com/",RFE/RL Radio Farda
 http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
-#EXTINF:0,Radio ZZA (Zan Zendegi Azadi) country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://image.radioking.io/radios/526993/logo/0586ce95-5dac-4996-ba76-2a051f3dffe4.jpeg" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiozza.com/",Radio ZZA (Zan Zendegi Azadi)
 https://listen.radioking.com/radio/526993/stream/585379
-#EXTINF:0,Radio Mojahed - رادیو مجاهد country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://assets.mojahedin.org/assets/images/fav.png" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="iran,mek,mko,mojahed,pmoi,radio mojahed, ," homepage="https://radio.mojahedin.org/",Radio Mojahed - رادیو مجاهد
 https://s2.radio.co/s830691c74/listen
-#EXTINF:0,Radio Mojdeh country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="http://www.radiomojdeh.com/favicon.ico" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="adventista,christian,persian" homepage="http://www.radiomojdeh.com/",Radio Mojdeh
 http://ic2326.c1261.fast-serv.com/rm128
-#EXTINF:0,Kringvarp Føroya (KVF) country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" country="The Faroe Islands" codec="MP3" bitrate="192" stream_type="generic" tags="faroe islands,national,news" homepage="http://kvf.fo/",Kringvarp Føroya (KVF)
 http://netvarp.kringvarp.fo:443/uvhm
-#EXTINF:0,امبدد country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="http://auds1.intacs.com/adorationgospelfm",امبدد
 http://auds1.intacs.com/adorationgospelfm
-#EXTINF:0,Sjey: Kristiligt Radio country="The Faroe Islands" countrycode="FO" language="faroese" codec="AAC+"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19234188.jpg" country="The Faroe Islands" codec="AAC+" bitrate="128" tags="christian,faroe islands,religion" homepage="https://sjey.fo/",Sjey: Kristiligt Radio
 https://lurta.sjey.fo/high_aac
-#EXTINF:0,FM98，7 country="The Faroe Islands" countrycode="FO" language="faroese" codec="AAC"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" tvg-logo="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/62733.png" country="The Faroe Islands" codec="AAC" bitrate="128" homepage="https://stream.fo/",FM98,7
 http://lindinlow.stream.fo:8000/high
-#EXTINF:0,Radio Hamrah رادیو همراه country="United States" countrycode="US" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="persian" tvg-logo="http://www.radiohamrah.com/favicon.ico" country="United States" codec="MP3" bitrate="64" stream_type="aac_direct" tags="farsi,persian,public radio,talk" homepage="http://www.radiohamrah.com/",Radio Hamrah رادیو همراه
 https://stream.zenolive.com/gxdq0awu30duv.aac
-#EXTINF:0,Kastle FM country="Ghana" countrycode="GH" language="akan,english,fante" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english,fante" tvg-logo="https://scontent-los4-1.xx.fbcdn.net/v/t39.30808-6/448764759_494200206468938_4159079020774120021_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEVbXwe19YPb5RXT6SNUO_rqeuluh5NrCqp66W6Hk2sKgDZWlMUAsFlMKKgjd2k4vp8rg3d1SjeZPbEwTiH3y6E&_nc_ohc=ciqDklNw4FcQ7kNvwE-uQM-&_nc_oc=AdoiXGGvhdTiyXXPALILpgQ8mb1Qd_rXcBRh7QibAKH_NZ7C7E7JISAyMmD8VAeB7ozK1ul2Gn1wNevT6vaBrsCR&_nc_zt=23&_nc_ht=scontent-los4-1.xx&_nc_gid=qG5eiICPcJ5CBfNfAklZaw&_nc_ss=7b2a8&oh=00_Af96wBVmEOkHlBMlHqqTOuwMdZgvHfmUrWnrXlnudOmzAw&oe=6A263750" country="Ghana" codec="MP3" bitrate="128" tags="cape coast,entertainment,ghana,mrcrosby,music,news,sports,talk" homepage="https://www.facebook.com/kastlefm",Kastle FM
 https://stream.zeno.fm/evaq9ab4k0hvv
-#EXTINF:0,Radio Ava Turkiye country="Turkey" countrycode="TR" language="persian,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="persian,turkish" country="Turkey" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://play.markaradyo.com/",Radio Ava Turkiye
 http://play.markaradyo.com:8002/stream
-#EXTINF:0,FM 1 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnAiLldwgwC_aYC7S7jIF4o4Cv1wpvqRComHe-d9WKg&s" country="The Faroe Islands" codec="MP3" bitrate="128" homepage="https://www.fm1.fo/",FM 1
 http://stream.midlar.fo/fm1-128
-#EXTINF:0,Radio Yar LA country="United States" countrycode="US" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="persian" country="United States" codec="MP3" bitrate="128" homepage="https://radioyar.com/",Radio Yar LA
 https://stream-170.zeno.fm/oyb5oh6ne3tuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveWI1b2g2bmUzdHV2IiwiaG9zdCI6InN0cmVhbS0xNzAuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkF1XzRzR2NnU3AyeHFxT2lPTnFkWHciLCJpYXQiOjE3MjU4Mzg0ODAsImV4cCI6MTcyNTgzODU0MH0.iqMp83z8l5E3MVzpCuZufblxNRnuoxkJ2dPMpReLpIE
-#EXTINF:0,radio campus country="Belgium" countrycode="BE" language="french,persian" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french,persian" tvg-logo="http://www.radiocampus.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative,community radio,free radio,university radio" homepage="http://www.radiocampus.be/",radio campus
 http://streamer.radiocampus.be/stream.mp3
-#EXTINF:0,Norðlýsið country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" tvg-logo="https://stream.fo/wp-content/uploads/2026/07/New-Project.jpg" country="The Faroe Islands" codec="MP3" bitrate="128" tags="klaksvik,local radio,nordlysid" homepage="https://nordlysid.fo/",Norðlýsið
 https://liveradio.stream.fo/listen/nordlysid/web
-#EXTINF:0,RFI Persian country="France" countrycode="FR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="persian" country="France" codec="MP3" bitrate="64" tags="persian" homepage="http://fa.rfi.fr/",RFI Persian
 http://live02.rfi.fr/rfienpersan-64k.mp3
-#EXTINF:0,KVF2 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" country="The Faroe Islands" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.kringvarp.fo/",KVF2
 http://netvarp.kringvarp.fo:4443/kvf2_2
-#EXTINF:0,Cape FM country="Ghana" countrycode="GH" language="akan,english,fante" codec="MP3"
+#EXTINF:-1 tvg-country="GH" tvg-language="akan,english,fante" tvg-logo="https://scontent-los4-1.xx.fbcdn.net/v/t39.30808-6/298517234_411173810998083_5547939028292378821_n.png?stp=dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHZmoq2RAg7MiqJ-V9MytFZWDXJe7Vlfz1YNcl7tWV_PZ-mpceiGSVWmonYOIpqnq46m0MNc-ZaDbCsoa9M303C&_nc_ohc=Z8S280Hgy9EQ7kNvwHKqRmQ&_nc_oc=AdocYNSKDPudYPz0WOWDl1i12YQJ8aj6U5c6Dd40zyq-zxyGiSBBFDjMhIRHDY0Yfr8dr6RVOCtWd4aJB12OYOz4&_nc_zt=23&_nc_ht=scontent-los4-1.xx&_nc_gid=1U3xh4QAPimjkyNNzWJhQA&_nc_ss=7b2a8&oh=00_Af_8YKNHOrXeBZwRNXNhqKWxeT5aK6S2nFgjLiGZJhvbMw&oe=6A2601A5" country="Ghana" codec="MP3" bitrate="128" tags="cape coast,entertainment,ghana,mrcrosby,music,sports,talk" homepage="https://www.facebook.com/Cape933/",Cape FM
 https://stream.zeno.fm/qpq7hygy77zuv
-#EXTINF:0,Rás 2 country="The Faroe Islands" countrycode="FO" language="faroese" codec="MP3"
+#EXTINF:-1 tvg-country="FO" tvg-language="faroese" country="The Faroe Islands" codec="MP3" stream_type="generic" tags="faroe islands,ras 2,tonleikur" homepage="http://www.midlar.fo/",Rás 2
 http://stream.midlar.fo/ras2

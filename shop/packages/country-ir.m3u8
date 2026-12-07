@@ -1,46 +1,46 @@
 #EXTM3U
 # PACK: 伊朗电台包
-#EXTINF:0,ایران‎  Radio Liberty (Iran) (official stream) country="Iran" countrycode="IR" language="irani,iranian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="irani,iranian" tvg-logo="https://www.radiofarda.com/content/responsive/rfe/img/webapp/ico-128x128.png" country="Iran" codec="MP3" stream_type="generic" homepage="https://www.radiofarda.com/",ایران‎  Radio Liberty (Iran) (official stream)
 https://stream.radiojar.com/cp13r2cpn3quv
-#EXTINF:0,RadioSimorgh country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="international" homepage="https://is.gd/y3vO00",RadioSimorgh
 https://stream.zeno.fm/jl8n7thgcdftv
-#EXTINF:0,Iran International (HTTPS stream) country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://www.iranintl.com/favicon.ico" country="Iran" codec="MP3" stream_type="generic" homepage="https://www.iranintl.com/",Iran International (HTTPS stream)
 https://stream.radiojar.com/iintl_c
-#EXTINF:0,parsa country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-logo="https://lh5.googleusercontent.com/proxy/25PMsUBa3Z6So8cdvAyZT7_93NyV26cJNuTTDY4xk6aJU1lcKPByf2C7o2HbrGrv-QxPvbI3dio2D39zYlgi1v6nLg" country="Iran" codec="MP3" bitrate="64" stream_type="generic" tags="classical" homepage="http://radio.sarcheshmeh.us/parsa.html",parsa
 http://parsa.icdndhcp.com:18000/stream
-#EXTINF:0,Radio Yar Plus2 country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/uqBFFhHClAuDfVunuQIJoSXPy3OlnXHUGEyXhzY-vqU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMWNjYzgzNTQtOWFkYi00ZjJjLTg4NmUtZmU4YzA5MDhiMWM5L2ltYWdlLz91PTE3NTc2MTE4MzkwMDA.webp" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioyar.com/plus2/",Radio Yar Plus2
 https://stream-163.zeno.fm/yxemzpoaocavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eGVtenBvYW9jYXZ2IiwiaG9zdCI6InN0cmVhbS0xNjMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InhKNHZlRTRtVFFPQTZ6RWJwMy1MOXciLCJpYXQiOjE3NTc2MzE3MDEsImV4cCI6MTc1NzYzMTc2MX0.KyIREwfc-nOvruWM_wiFaNS-xCgh1CfF2i8PE-xSm9E
-#EXTINF:0,Faz country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://www.radiofaaz.com:8000/radiofaaz",Faz
 http://www.radiofaaz.com:8000/radiofaaz
-#EXTINF:0,go country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="donya" homepage="https://zeno.fm/radio/radiodonya/",go
 https://stream.zeno.fm/v5kxmagseg0uv
-#EXTINF:0,Muhammad Siddiq al-Minshawi country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" bitrate="128" homepage="https://qurango.net/radio/mohammed_siddiq_alminshawi",Muhammad Siddiq al-Minshawi
 https://qurango.net/radio/mohammed_siddiq_alminshawi
-#EXTINF:0,RadioYar country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music,talk" homepage="https://www.radioyar.com/",RadioYar
 https://shoutcast.glwiz.com/RadioYAR.mp3
-#EXTINF:0,RadioSimorgh Authentic Iranian music country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-logo="https://drive.google.com/file/d/14pqOm4XzVJvRZa9oV3Iq9GeTPlIVhxdV/view?usp=drivesdk" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="https://is.gd/y3vO00",RadioSimorgh Authentic Iranian music
 https://stream.zeno.fm/9svfnobkrxrvv
-#EXTINF:0,caltexmusic country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" stream_type="generic" tags="classical",caltexmusic
 http://n13.radiojar.com/cp13r2cpn3quv?rj-ttl=5&rj-tok=AAABeB5OHJQA07FIiDdZAZNHWw
-#EXTINF:0,Iran On Air country="Iran" countrycode="IR" language="persian" codec="AAC+"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="AAC+" bitrate="24" stream_type="generic" homepage="http://www.iranonair.com/",Iran On Air
 http://ice41.securenetsystems.net/KIRN
-#EXTINF:0,Radio Sarcheshme country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="96" stream_type="generic" homepage="http://sarcheshmeh.icdndhcp.com:18452/stream",Radio Sarcheshme
 http://sarcheshmeh.icdndhcp.com:18452/stream
-#EXTINF:0,hamsafar country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" stream_type="generic" homepage="https://www.hamsafarradio.se/",hamsafar
 http://n11.radiojar.com/pyea7q9h5ehvv
-#EXTINF:0,Radio Mojdeh - Iranian Farsi/Persian Christian music and talk country="Iran" countrycode="IR" language="faroese,iranian,persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="faroese,iranian,persian" tvg-logo="https://radiomojdeh.com/favicon.ico" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="christian,music,talk,world" homepage="https://radiomojdeh.com/",Radio Mojdeh - Iranian Farsi/Persian Christian music and talk
 https://ic2326.c1261.fastserv.com/rm128
-#EXTINF:0,Radio ZZA (Zan Zendegi Azadi) country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://image.radioking.io/radios/526993/logo/0586ce95-5dac-4996-ba76-2a051f3dffe4.jpeg" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiozza.com/",Radio ZZA (Zan Zendegi Azadi)
 https://listen.radioking.com/radio/526993/stream/585379
-#EXTINF:0,Radio Mojahed - رادیو مجاهد country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="https://assets.mojahedin.org/assets/images/fav.png" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="iran,mek,mko,mojahed,pmoi,radio mojahed, ," homepage="https://radio.mojahedin.org/",Radio Mojahed - رادیو مجاهد
 https://s2.radio.co/s830691c74/listen
-#EXTINF:0,Radio Gachsaran country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-logo="https://radio.gachsaran.org" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.gachsaran.org/",Radio Gachsaran
 https://radio.gachsaran.org/gach
-#EXTINF:0,Radio Mojdeh country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" tvg-logo="http://www.radiomojdeh.com/favicon.ico" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="adventista,christian,persian" homepage="http://www.radiomojdeh.com/",Radio Mojdeh
 http://ic2326.c1261.fast-serv.com/rm128
-#EXTINF:0,enationFM country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="house,electronic,techno" homepage="https://www.enation.fm/#",enationFM
 http://dal4.ir.enationfm.stream:8308/;
-#EXTINF:0,امبدد country="Iran" countrycode="IR" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-language="persian" country="Iran" codec="MP3" bitrate="128" stream_type="generic" homepage="http://auds1.intacs.com/adorationgospelfm",امبدد
 http://auds1.intacs.com/adorationgospelfm
-#EXTINF:0,uploadkon country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" tvg-logo="https://uploadkon.ir/images/favicon.ico" country="Iran" codec="MP3" homepage="https://uploadkon.ir/",uploadkon
 https://uploadkon.ir/uploads/eb9812_26Highrise-grab-diva.mp3

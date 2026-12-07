@@ -1,96 +1,96 @@
 #EXTM3U
 # PACK: 黎巴嫩电台包
-#EXTINF:0,Radio Delta Lebanon country="Lebanon" countrycode="LB" codec="AAC+"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://radiodelta.fm/images/Delta-2019.png" country="Lebanon" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://radiodelta.fm/home.html",Radio Delta Lebanon
 https://radiodelta.fm/mp3
-#EXTINF:0,One FM country="Lebanon" countrycode="LB" language="arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.mtv.com.lb/Content/images/onefm-logo.png" country="Lebanon" codec="AAC" bitrate="480" hls="1" stream_type="hls" tags="music" homepage="https://www.mtv.com.lb/OneFM/Live",One FM
 https://hms.pfs.gdn/v1/broadcast/onefmaudio/playlist.m3u8
-#EXTINF:0,Voice of Grace Radio country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://antiochpatriarchate.org/img/radio.png" country="Lebanon" codec="MP3" bitrate="64" stream_type="generic" tags="christian orthodox,christian,orthodox church,orthodoxy" homepage="https://antiochpatriarchate.org/radio.php",Voice of Grace Radio
 https://securestreams5.reliastream.com:1820/;
-#EXTINF:0,فيروز country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/9vrahqqfuuhvv",فيروز
 https://stream.zeno.fm/9vrahqqfuuhvv
-#EXTINF:0,راديو عالبال country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.albalradio.com/favicon.ico" country="Lebanon" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000's,80s,90s,oldies" homepage="https://www.albalradio.com/",راديو عالبال
 https://albal-lbnet2.radioca.st/stream.mp3
-#EXTINF:0,sancta maria radio country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" homepage="http://streaming.radio.co/sa7e0251a2/listen",sancta maria radio
 http://streaming.radio.co/sa7e0251a2/listen
-#EXTINF:0,Sawt El Ghad country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.sawtelghad.com/seg.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://www.sawtelghad.com/",Sawt El Ghad
 https://l3.itworkscdn.net/itwaudio/9030/stream
-#EXTINF:0,رحبانيات country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="rhb" homepage="https://stream.zeno.fm/4g8xck48kfhvv",رحبانيات
 https://stream.zeno.fm/4g8xck48kfhvv
-#EXTINF:0,Adeem country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://cdn-profiles.tunein.com/s251693/images/logod.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://tunein.com/radio/ADEEM-s251693",Adeem
 https://usa19.fastcast4u.com/adeem
-#EXTINF:0,ذكريات country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="misic" homepage="https://stream.zeno.fm/ctmapun6ot5vv",ذكريات
 https://stream.zeno.fm/ctmapun6ot5vv
-#EXTINF:0,radio maria arabic country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="64" stream_type="generic" tags="christ" homepage="http://dreamsiteradiocp4.com:8014/stream",radio maria arabic
 http://dreamsiteradiocp4.com:8014/stream
-#EXTINF:0,Voice of Lebanon (Sawtlebnan) Radio country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.vdl.me/wp-content/uploads/2020/12/images.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.vdl.me/",Voice of Lebanon (Sawtlebnan) Radio
 https://l3.itworkscdn.net/itwaudio/9054/stream
-#EXTINF:0,Al Bal Radio country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://i.ibb.co/HT3zGP3/cover.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://lbiradio.com/albal/",Al Bal Radio
 https://albal-lbnet2.radioca.st/stream
-#EXTINF:0,lbi Radio country="Lebanon" countrycode="LB" language="arabic,english,french" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic,english,french" country="Lebanon" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="arabic,arabic music,hits,lebanon" homepage="http://lbiradio.com/",lbi Radio
 http://andromeda.shoutca.st:8192/;stream.mp3
-#EXTINF:0,Radio Liban Libre country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" stream_type="generic" tags="arabic music,news,talk" homepage="https://www.rll.com.lb/",Radio Liban Libre
 https://edge.mixlr.com/channel/qtqeb
-#EXTINF:0,Radio Voice of Van country="Lebanon" countrycode="LB" language="armenian" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="armenian" tvg-logo="https://www.voiceofvan.net/backend/uploads/setting/1723180428.png" country="Lebanon" codec="MP3" bitrate="32" tags="armenian" homepage="https://www.voiceofvan.net/",Radio Voice of Van
 https://vovan.s3ming.com/vovan.mp3
-#EXTINF:0,Fairouz country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic",Fairouz
 https://stream-155.zeno.fm/9vrahqqfuuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5dnJhaHFxZnV1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlJWZ1h0SmNZUlZxUm9XeTd6amlkTVEiLCJpYXQiOjE3NDg2Nzg2NTksImV4cCI6MTc0ODY3ODcxOX0.JUJKFflQ3A2RrO_QB-EmeqGocncaUaCXOs_tSTYAqAA
-#EXTINF:0,91.7FM Al Nour Radio - 91.9 / 92.2    إذاعة النور :: رائدة الصوت والكلمة :: بيروت - لبنان country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.alnour.com.lb/",91.7FM Al Nour Radio - 91.9 / 92.2    إذاعة النور :: رائدة الصوت والكلمة :: بيروت - لبنان
 http://audiostreaming.itworkscdn.com:9066/
-#EXTINF:0,Radio Liban country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="64" stream_type="generic" tags="arabic music,info,variety" homepage="https://radioliban.gov.lb/",Radio Liban
 https://media2.streambrothers.com:2020/stream/8194
-#EXTINF:0,Tripoli FM Lebanon country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/7e/ac/df/7eacdf46-e659-b98b-7811-74c0ef4f2aed/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/540x540bb.jpg" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://tripolifm.org/",Tripoli FM Lebanon
 https://cast4.my-control-panel.com/proxy/tripolifm/stream
-#EXTINF:0,Aghani Aghani 87.9 FM country="Lebanon" countrycode="LB" language="arabic" codec="AAC+"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://aghaniaghani.com/wp-content/uploads/2025/08/logoc@2x.png" country="Lebanon" codec="AAC+" bitrate="128" stream_type="generic" tags="music" homepage="https://aghaniaghani.com/",Aghani Aghani 87.9 FM
 https://streaming.nrjaudio.fm/ou6pfgxp336f
-#EXTINF:0,Radio Rama country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://radioramalb.com/favicon.ico" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://radioramalb.com/",Radio Rama
 https://radiorama-lbnet2.radioca.st/rama
-#EXTINF:0,Virgin Radio Lebanon country="Lebanon" countrycode="LB" language="arabic,english" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic,english" tvg-logo="https://virginradiolb.com/favicon-32x32.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://virginradiolb.com/lebanon/",Virgin Radio Lebanon
 https://stream.zeno.fm/dwxw3p9vea0uv
-#EXTINF:0,3j Radio country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://i.ibb.co/7xsv5XHJ/pic-180-172.jpg" country="Lebanon" codec="MP3" bitrate="128" tags="oldies" homepage="https://3jradio.com/",3j Radio
 https://de1.streamingpulse.com/ssl/9085
-#EXTINF:0,Sawt El Mada country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="http://www.sawtelmada.com/assets/themes/sawt%20al%20mada/images/logo.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.sawtelmada.com/livestream/",Sawt El Mada
 http://audiostreaming.itworkscdn.com:9018/stream
-#EXTINF:0,Sawt El Shaeb country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://sawtachaab.com/web/images/profile.jpg" country="Lebanon" codec="MP3" bitrate="96" stream_type="generic" homepage="https://sawtachaab.com/web/",Sawt El Shaeb
 https://audio.osina.cloud:9320/stream
-#EXTINF:0,Fairuz فيروز country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQr4HTxQsMCxIOU3RhdGlvblByb2ZpbGUYgICw9euSvggMogEEemVubw/image/?u=166170323300" country="Lebanon" codec="MP3" bitrate="128" tags="arabic,classics,music,oriental" homepage="https://zeno.fm/radio/faerowz/",Fairuz فيروز
 https://stream.zeno.fm/xkhnk4vee18uv
-#EXTINF:0,lbi Zaman country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.lbiradio.com/images/lbi-zaman.png" country="Lebanon" codec="MP3" bitrate="128" tags="oldies,tarab" homepage="https://www.lbiradio.com/station/2",lbi Zaman
 http://dione.shoutca.st:8165/;
-#EXTINF:0,Jabal Lebnan Radio Station country="Lebanon" countrycode="LB" codec="AAC+"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://jaballebnan.com/assets/img/icns/android-chrome-192x192.png" country="Lebanon" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://jaballebnan.com/",Jabal Lebnan Radio Station
 https://streaming.nrjaudio.fm/ousra9m4z85f
-#EXTINF:0,Radio Liban 96.2FM country="Lebanon" countrycode="LB" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="French" tvg-logo="https://fr.radioliban.gov.lb/media/0p2iyzcn/logo.svg" country="Lebanon" codec="MP3" bitrate="96" tags="armenien,francais,italien,jazz,radio nationale en francais,varietes" homepage="https://fr.radioliban.gov.lb/",Radio Liban 96.2FM
 https://media2.streambrothers.com:8202/stream
-#EXTINF:0,Anghamy country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://play-lh.googleusercontent.com/ujF6XWh2xUPiqk5XUeFxA0r0VLCmqZky9KBhIco2xjWBIKcpwsp1G7Fbsn0ONc5YamKj=w240-h480-rw" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" tags="arabic,folk,pop" homepage="http://www.angamy.com/",Anghamy
 https://radio.avazfarsi.com:8010/radio.mp3
-#EXTINF:0,Aghani Aghani TV country="Lebanon" countrycode="LB" language="arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://aghaniaghani.com/wp-content/uploads/2025/08/logoc@2x.png" country="Lebanon" codec="AAC" bitrate="3013" hls="1" tags="music" homepage="https://aghaniaghani.com/",Aghani Aghani TV
 https://cdn.streamlane.tv/hls/aghanitv/master.m3u8
-#EXTINF:0,Beirut Nights country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="MP3" bitrate="256" stream_type="generic" tags="dance" homepage="http://beirutnights.com/",Beirut Nights
 http://byblosnights.com:443/
-#EXTINF:0,Fame FM Lebanon country="Lebanon" countrycode="LB" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.instagram.com/famefmlb",Fame FM Lebanon
 https://l3.itworkscdn.net/itwaudio/9044/stream
-#EXTINF:0,Naim Halawe country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-logo="https://www.radionaim.com/favicon.ico" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radionaim.com/",Naim Halawe
 https://streamer.radio.co/sf2fa6ce9d/listen
-#EXTINF:0,mfm country="Lebanon" countrycode="LB" language="arabic" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" country="Lebanon" codec="AAC" bitrate="300" hls="1" tags="music" homepage="https://www.mtv.com.lb/ar/mfm/live",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2jtth90njc1/playlist.m3u8
-#EXTINF:0,Beirut Nights Radio (AAC) country="Lebanon" countrycode="LB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="english" country="Lebanon" codec="MP3" bitrate="256" stream_type="generic" tags="dance,european,mediterranean,trance" homepage="http://beirutnights.com/",Beirut Nights Radio (AAC)
 http://byblosnights.com:6190/
-#EXTINF:0,Nidaa FM country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="classical",Nidaa FM
 http://nidaa.fm:8811/stream.mp3
-#EXTINF:0,Byblos Radio country="Lebanon" countrycode="LB" codec="AAC+"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="AAC+" bitrate="64" stream_type="icecast" tags="world" homepage="http://byblosradio.com/",Byblos Radio
 http://byblosnights.com:8000/byblosaac
-#EXTINF:0,Byblos Radio (AAC) country="Lebanon" countrycode="LB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="english" country="Lebanon" codec="MP3" bitrate="256" stream_type="generic" tags="dance,european,mediterranean,trance" homepage="http://byblosradio.com/",Byblos Radio (AAC)
 http://byblosnights.com:8360/
-#EXTINF:0,Yeridasartoutian Tsayne country="Lebanon" countrycode="LB" language="armenian" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="armenian" country="Lebanon" codec="MP3" bitrate="128" tags="armenian" homepage="https://yeridasartoutiantsayne.com/",Yeridasartoutian Tsayne
 http://65.108.98.93:8123/stream
-#EXTINF:0,Virgin Radio Lebanon Stars country="Lebanon" countrycode="LB" language="arabic,english" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="arabic,english" tvg-logo="https://virginradiolb.com/assets/themes/TriTheme/images/logo-stars.png" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://virginradiolb.com/stars",Virgin Radio Lebanon Stars
 https://stream.zeno.fm/h66yxnapga0uv
-#EXTINF:0,Ibi Radio country="Lebanon" countrycode="LB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="LB" tvg-language="english" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="https://ibirradio.com/",Ibi Radio
 http://andromeda.shoutca.st:8192/;
-#EXTINF:0,BeirutNights.com country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="MP3" bitrate="256" stream_type="generic" homepage="https://beirutnights.com/",BeirutNights.com
 http://byblosnights.com:6190/;
-#EXTINF:0,Radio Reve Lebanon country="Lebanon" countrycode="LB" codec="MP3"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiorevelebanon.com/",Radio Reve Lebanon
 http://eu9.fastcast4u.com:5072/
-#EXTINF:0,Light FM 90.5 & 90.7 Beirut country="Lebanon" countrycode="LB" language="english,french" codec="AAC+"
+#EXTINF:-1 tvg-country="LB" tvg-language="english,french" country="Lebanon" codec="AAC+" bitrate="48" stream_type="generic" tags="beirut,pop,world" homepage="http://www.lightfmlebanon.com/",Light FM 90.5 & 90.7 Beirut
 http://28573.live.streamtheworld.com/LIGHTFMAAC_SC
-#EXTINF:0,Radio Delta Lebanon - 128 kbit/s country="Lebanon" countrycode="LB"
+#EXTINF:-1 tvg-country="LB" country="Lebanon" tags="arabic",Radio Delta Lebanon - 128 kbit/s
 http://198.100.145.187:18408/stream/1/

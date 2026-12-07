@@ -1,314 +1,314 @@
 #EXTM3U
 # PACK: 瑞典电台包
-#EXTINF:0,Sveriges Radio P2 flac country="Sweden" countrycode="SE" language="swedish" codec="OGG"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="OGG" bitrate="128" stream_type="generic" tags="classical,jazz" homepage="https://www.sverigesradio.se/p2",Sveriges Radio P2 flac
 https://edge1.sr.se/p2-flac
-#EXTINF:0,NRJ Sweden country="Sweden" countrycode="SE" language="Swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="Swedish" tvg-logo="https://radioplay.se/tesla/static/favicons/radioplay-se/favicon.ico" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="top 40" homepage="http://www.nrj.se/",NRJ Sweden
 http://tx-bauerse.sharp-stream.com/http_live.php?i=nrj_instreamtest_se_mp3
-#EXTINF:0,Sveriges Radio - P2 Klassiskt country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p2.png" country="Sweden" codec="AAC" bitrate="312" tags="sveriges radio" homepage="https://sverigesradio.se/p2",Sveriges Radio - P2 Klassiskt
 https://live1.sr.se/p2-aac-320
-#EXTINF:0,Sveriges Radio - P3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p3.png" country="Sweden" codec="MP3" bitrate="164" tags="public radio,sveriges radio,youth" homepage="https://sverigesradio.se/p3",Sveriges Radio - P3
 https://live1.sr.se/p3-mp3-96
-#EXTINF:0,Sveriges Radio P4 Stockholm country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" country="Sweden" codec="AAC" bitrate="312" tags="local radio" homepage="https://www.sverigesradio.se/stockholm",Sveriges Radio P4 Stockholm
 https://edge1.sr.se/p4sth-aac-320
-#EXTINF:0,ZERGAN RADYO  (47an) country="Sweden" countrycode="SE" language="kurdi,kurdish,turkçe" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="kurdi,kurdish,turkçe" tvg-logo="http://radio.radyozergan.com/images/logobanner.png" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="kurdish,turkish music" homepage="http://www.radyozergan.com/",ZERGAN RADYO  (47an)
 https://sslyayin.netyayin.net/radyozergan/;
-#EXTINF:0,Rock country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="rock" homepage="https://madmix.se/",Rock
 https://mml1.prostream.se/listen/rock/radio.mp3
-#EXTINF:0,Back to the 80s country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="80s,hits,pop,retro" homepage="https://madmix.se/",Back to the 80s
 https://mml1.prostream.se/listen/back_to_the_80s/radio.mp3
-#EXTINF:0,24/7 Cotinuous Music country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC" bitrate="128" tags="2000s,90s,pop,rock" homepage="https://cuelightsmedia.com.au/stations/247-continuous-music",24/7 Cotinuous Music
 https://securestream.cuelightsmedia.com.au/listen/247_continuous_music/radio.mp3
-#EXTINF:0,Country Rocks Radio country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="http://www.countryrocksradio.com/images/CRR_web.png" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="country" homepage="http://www.countryrocksradio.com/",Country Rocks Radio
 http://stream.dbmedia.se/crr96
-#EXTINF:0,Stockholm Närradio FM 101.1 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music" homepage="http://www.narradio.se/",Stockholm Närradio FM 101.1
 http://live.narradio.se:8030/;stream.mp3
-#EXTINF:0,The ERICADE Radio Network country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://radio.ericade.net/favicon.png" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="electronic" homepage="https://radio.ericade.net/",The ERICADE Radio Network
 https://radio.ericade.net/sc/stream/1/
-#EXTINF:0,Blues country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="blues,soul" homepage="https://madmix.se/",Blues
 https://mml1.prostream.se/listen/blues/radio.mp3
-#EXTINF:0,House country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="dance,electronic,house" homepage="https://madmix.se/",House
 https://mml1.prostream.se/listen/house/radio.mp3
-#EXTINF:0,P4 Värmland country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC" bitrate="280" stream_type="generic" homepage="https://www.sverigesradio.se/",P4 Värmland
 https://live1.sr.se/p4vrml-aac-320
-#EXTINF:0,Stocholm Närradio FM 95.3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="http://www.narradio.se/logo_205.gif" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music" homepage="http://www.narradio.se/",Stocholm Närradio FM 95.3
 http://live.narradio.se:8020/;stream.mp3
-#EXTINF:0,SR P4 Malmöhus country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="152" stream_type="generic" homepage="https://sverigesradio.se/tabla.aspx?programid=207",SR P4 Malmöhus
 https://live1.sr.se/p4malm-mp3-96
-#EXTINF:0,Borås Närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.borasnarradio.se/",Borås Närradio
 http://lyssna.fnf.nu:8080/radioboras.mp3
-#EXTINF:0,Svensk Folkmusik - AkkA radio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="folk,folkmusik,svensk,svensk folkmusik,swedish,traditional" homepage="http://www.svenskfolkmusik.nu/",Svensk Folkmusik - AkkA radio
 http://mediaserv38.live-streams.nl:8107/stream
-#EXTINF:0,SR P2 country="Sweden" countrycode="SE" codec="OGG"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="OGG" bitrate="128" stream_type="generic" tags="classical,jazz" homepage="https://sverigesradio.se/p2",SR P2
 https://live1.sr.se/p2-flac
-#EXTINF:0,Polushon country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/300x300/profile/5/d/0/1/aa1b-e4e6-48e8-9128-75506e38dd92.jpg" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="experimental,jazz,world" homepage="http://polushon.com/",Polushon
 https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream
-#EXTINF:0,SDX synthetic experience - EBM， Synth and Industrial country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="icecast" tags="ebm,electronic,synth" homepage="http://radio.dawnshadow.se/sdxradio.html",SDX synthetic experience - EBM, Synth and Industrial
 http://radio.dawnshadow.se:8000/stream
-#EXTINF:0,Oldies FM country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="320" tags="80s,90s,oldies" homepage="https://oldiesfm.se/",Oldies FM
 https://stream3.themediasite.co.uk:8030/
-#EXTINF:0,Guldkanalen (80-tal) country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://playnow.se/wp-content/uploads/gk_play.jpg" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://playnow.se/guldkanalen-webbradio/",Guldkanalen (80-tal)
 https://stream.dbmedia.se/gk80tal96
-#EXTINF:0,Radio Nostalgi country="Sweden" countrycode="SE" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1675257327/brand_manager/stations/lhx9kbonnysevy9wq7zx.svg" country="Sweden" codec="AAC+" bitrate="56" stream_type="generic" tags="80s" homepage="https://radioplay.se/radio-nostalgi/",Radio Nostalgi
 https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
-#EXTINF:0,Pirate Rock  Västkustens bästa rock country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://piraterock.se/favicon.ico" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="rock,hardrock" homepage="https://piraterock.se/",Pirate Rock  Västkustens bästa rock
 http://stream.piraterock.se:8101/webradio
-#EXTINF:0,Guldkanalen Malmö/Lund country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://guldkanalen.se/wp-content/uploads/2015/10/cropped-favoicon-180x180.gif" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="oldies" homepage="http://guldkanalen.se/",Guldkanalen Malmö/Lund
 http://stream.dbmedia.se/gk96
-#EXTINF:0,Radio Faceit FM country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://stream.zeno.fm/c6ufpty9w1ctv",Radio Faceit FM
 https://stream.zeno.fm/c6ufpty9w1ctv
-#EXTINF:0,Stockholm Närradio FM 88.0 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="talk" homepage="http://www.narradio.se/",Stockholm Närradio FM 88.0
 http://live.narradio.se:8010/;stream.mp3
-#EXTINF:0,Northern Metal Radio Extreme country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://usercontent.one/wp/www.northernmetalradio.com/wp-content/uploads/2023/05/NMR-Extreme-1.png?media=1686508177" country="Sweden" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.northernmetalradio.com/station/northern-metal-radio-extreme/",Northern Metal Radio Extreme
 https://s2.free-shoutcast.com/stream/18092
-#EXTINF:0,Best of ericade.radio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radio.ericade.net/best/",Best of ericade.radio
 https://radio.ericade.net/sc/stream/2/
-#EXTINF:0,Dansbandskanalen.se* country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="country" homepage="https://dansbandskanalen.se/",Dansbandskanalen.se*
 https://stream.dbmedia.se/dbkMP3
-#EXTINF:0,Radio Treby country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://www.radiotreby.se/wp-content/uploads/fbrfg/apple-touch-icon.png?v=yyx94lglyx" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiotreby.se/",Radio Treby
 http://streaming.943.se/treby878
-#EXTINF:0,Radio Rivendell country="Sweden" countrycode="SE" codec="OGG"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://www.radiorivendell.com/site-content/themes/rivendell-2k21/dist/images/logotype-radio-rivendell--horizontal--gold.png" country="Sweden" codec="OGG" bitrate="128" stream_type="ogg" tags="fantasy" homepage="https://www.radiorivendell.com/",Radio Rivendell
 https://play.radiorivendell.com/radio/8000/radio.ogg
-#EXTINF:0,Wolf FM country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://wolffmradio.se/wp-content/uploads/2026/01/logotype.webp" country="Sweden" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="country,rockabilly" homepage="https://wolffmradio.se/",Wolf FM
 https://sstream.ueteknik.se/listen/wolffm/radio.mp3
-#EXTINF:0,Radio45 (Dalsland Sweden) country="Sweden" countrycode="SE" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://radio45.se/webplayer/favicon-96x96.png" country="Sweden" codec="AAC+" bitrate="128" homepage="https://radio45.se/",Radio45 (Dalsland Sweden)
 https://streaming.943.se/radio45
-#EXTINF:0,Radio Nostalgi SE country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://radioplay.se/tesla/static/favicons/radioplay-se/apple-touch-icon.png" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioplay.se/radio-nostalgi/play/",Radio Nostalgi SE
 https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
-#EXTINF:0,Tjenamors Radio! country="Sweden" countrycode="SE" language="english,swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" tvg-logo="https://radio.tjenamors.se/static/uploads/tjenamors_radio/album_art.1781430542.jpg" country="Sweden" codec="MP3" tags="punk,reagge,rock,ska" homepage="https://tjenamors.se/",Tjenamors Radio!
 https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3
-#EXTINF:0,P4 Västernorrland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" country="Sweden" codec="MP3" bitrate="164" stream_type="generic" homepage="https://sverigesradio.se/",P4 Västernorrland
 https://live1.sr.se/p4vnrl-mp3-96
-#EXTINF:0,Pop Radio Stockholm country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://popradio.se/data/media/0/0/jrMediaPro_logo.png" country="Sweden" codec="AAC+" bitrate="96" stream_type="icecast" tags="rock" homepage="https://popradio.se/",Pop Radio Stockholm
 http://master.shoutcast.com:8000/popradio-stockholm
-#EXTINF:0,Northern Metal Radio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://usercontent.one/wp/www.northernmetalradio.com/wp-content/uploads/2021/08/cropped-northern-metal-hand-12-1-180x180.png?media=1686508177" country="Sweden" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.northernmetalradio.com/station/northern-metal-radio/",Northern Metal Radio
 https://dc5.serverse.com/proxy/lvzgnvcj/stream
-#EXTINF:0,Radio Haninge country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://www.radiohaninge.se/images/logo/rhdlogo01.png" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiohaninge.se/",Radio Haninge
 http://213.115.49.175:1157/;
-#EXTINF:0,Sveiges Radio - P4 Kristianstad country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="160" stream_type="generic" homepage="https://sverigesradio.se/kristianstad",Sveiges Radio - P4 Kristianstad
 https://live1.sr.se/p4krist-mp3-96
-#EXTINF:0,NRJ country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" homepage="http://www.radioplay.se/nrj",NRJ
 http://live-bauerse-fm.sharp-stream.com/nrj_instreamtest_se_mp3
-#EXTINF:0,All Watching Eye - Focus country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://hls.aweradio.app/stations/listen/avatar-256.png" country="Sweden" codec="MP3" bitrate="128" tags="ambient,electronic,focus,study" homepage="https://aweradio.app/@listen",All Watching Eye - Focus
 http://icy.aweradio.app/listen/focus
-#EXTINF:0,Auralis Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://auralis-radio.com/favicon.svg" country="Sweden" codec="MP3" bitrate="320" tags="ambient,chillout,downtempo,electronic,idm,lounge,relax,jazz" homepage="https://auralis-radio.com/",Auralis Radio
 https://auralis-radio.com/radio.mp3
-#EXTINF:0,Banjalučki Sevdah Radio Šeherčani country="Sweden" countrycode="SE" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="bosnian" tvg-logo="https://1fc37794eb.cbaul-cdnwnd.com/2c9019783c06142013565e2eaf54e92d/200000528-42732436c7/samir_logo%5B1%5D-8.png?ph=1fc37794eb" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="bosna,bosnia,sevdah,sevdah 24 sata" homepage="https://sevdah-radio-sehercani.webnode.se/",Banjalučki Sevdah Radio Šeherčani
 https://stream-172.zeno.fm/wazhcyi9ak5vv?zs=tApDLixiTGuqRhXqTfctZQ&1709234440014
-#EXTINF:0,Sveriges Radio P4 Dalarna country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC" bitrate="312" stream_type="generic" tags="local" homepage="https://www.sverigesradio.se/nyheter/p4-dalarna",Sveriges Radio P4 Dalarna
 https://live1.sr.se/p4dala-aac-320
-#EXTINF:0,Höganäs Närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://www.radio-kullabygden.se/wp-content/uploads/2016/04/hnfloggo_100px.png" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="50s,60s,blues,rock,country,jazz,pop,religion" homepage="https://radio-kullabygden.se/",Höganäs Närradio
 https://deb.patrikmalmgrenrask.se:10443/
-#EXTINF:0,Sveriges Radion P4 Östergötland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="news,talk,music,sport,ostergotland" homepage="https://sverigesradio.se/ostergotland",Sveriges Radion P4 Östergötland
 https://live1.sr.se/p4ostg-mp3-96
-#EXTINF:0,Radio 94，3 country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://radio943.se/Logotype.png" country="Sweden" codec="MP3" bitrate="192" tags="country,dansband,easy listening,pop,rock" homepage="https://radio943.se/",Radio 94,3
 https://stream.radio943.se/stream
-#EXTINF:0,Guldkanalen Helsingborg country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://guldkanalen.se/wp-content/uploads/2015/10/cropped-favoicon-180x180.gif" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="oldies" homepage="http://www.guldkanalen.se/",Guldkanalen Helsingborg
 http://stream.dbmedia.se/gkhbg96
-#EXTINF:0,Rocket FM Rock Home of Stockholm country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="http://www.rocket.fm/uploads/2/4/4/4/24446553/6026142.png?38" country="Sweden" codec="MP3" bitrate="140" stream_type="mp3_direct" homepage="http://www.rocket.fm/",Rocket FM Rock Home of Stockholm
 http://stream.thsradio.se:8000/rocket_hi.mp3
-#EXTINF:0,SLAY Radio [aac] country="Sweden" countrycode="SE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://is4-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b3/bd/2f/b3bd2f22-db36-34f1-1d43-4bb2b9b6e721/mza_1742503346299473318.jpg/1200x1200bb-75.jpg" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="c64,electronic,remixes" homepage="https://www.slayradio.org/",SLAY Radio [aac]
 http://relay1.slayradio.org:8300/
-#EXTINF:0,Sveriges Radio - P4 Blekinge country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://static-cdn.sr.se/images/105/6a0862c4-ed4b-4e04-b703-c73cd1067ac7.jpg?preset=100x100" country="Sweden" codec="MP3" bitrate="86" stream_type="generic" tags="local,music,talkshow" homepage="https://sverigesradio.se/blekinge",Sveriges Radio - P4 Blekinge
 https://live1.sr.se/p4blek-mp3-96
-#EXTINF:0,Kpop country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="k-pop,korean pop,kpop" homepage="https://madmix.se/",Kpop
 https://mml2.prostream.se/listen/kpop/radio.mp3
-#EXTINF:0,Classical country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="classical,orchestral,symphony" homepage="https://madmix.se/",Classical
 https://mml2.prostream.se/listen/classical/radio.mp3
-#EXTINF:0,Metal Mayhem country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="rock,metal" homepage="https://madmix.se/",Metal Mayhem
 https://mml2.prostream.se/listen/metal_mayhem/radio.mp3
-#EXTINF:0,Radio Båstad country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://impro.usercontent.one/appid/oneComWsb/domain/radiobastad.se/media/radiobastad.se/onewebmedia/256742-314242-gh757dh3xq.png?etag=%2215a98-64edeed2%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=576%2B576&extract=0%2B0%2B576%2B544" country="Sweden" codec="MP3" bitrate="128" homepage="https://radiobastad.se/",Radio Båstad
 https://audio-edge-hy4wy.blr.d.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
-#EXTINF:0,Radio Orinoco country="Sweden" countrycode="SE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="spanish" country="Sweden" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.radio-orinoco.com/",Radio Orinoco
 https://icecast.radio-orinoco.com/orinoco
-#EXTINF:0,VIBE Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="192" tags="chr,dance,dance classics,electronic,hits,old school,r&b/urban,rhythmic adult contemporary,rhythmic contemporary hits,throwbacks" homepage="https://viberadio.se/",VIBE Radio
 https://streamer.radio.co/s0c62f7351/listen
-#EXTINF:0,Vinylgodis country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://play-lh.googleusercontent.com/sjJ6efGC0YpjeT2ehVnVuIewLsEyf2SmqGTWr-wIxc12Ch4rJYBtxJnsedvVNLHTkDYYL8pxvoEgtT6vWm5btYo" country="Sweden" codec="MP3" bitrate="128" tags="70s" homepage="https://vinylgodis.se/?#",Vinylgodis
 https://fwd.autopo.st/runedervall
-#EXTINF:0,Redback Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="experimental,rock" homepage="https://redback.mywire.org/Radio/",Redback Radio
 https://redback.mywire.org/stream.mp3
-#EXTINF:0,Sveriges Radio P4 Malmöhus country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://image-proxy.clipsource.com/eyJidWNrZXQiOiJjbGlwc291cmNlLXNvdXJjZS1pbWFnZXMtYW5kLWZpbGVzIiwia2V5IjoiNjlhYWJkOWRlNmE5MFwvc3ZlLTY5YWFiZGI3MTgyYjVcLzIwMjZcLzA0XC8xN1wvNjllMjA1OTIyMmZjZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyODAsImhlaWdodCI6bnVsbH19fQ==?format=webp" country="Sweden" codec="AAC" bitrate="32" tags="public service" homepage="https://www.sverigesradio.se/kanaler",Sveriges Radio P4 Malmöhus
 https://live1.sr.se/p4malm-aac-32
-#EXTINF:0,Sveriges Radio P4 Uppland country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC" bitrate="312" tags="local radio,music" homepage="https://www.sr.se/",Sveriges Radio P4 Uppland
 https://live1.sr.se/p4uppl-aac-320
-#EXTINF:0,Tyresöradion country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://www.tyresoradion.se/images/favicon/apple-touch-icon.png" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.tyresoradion.se/",Tyresöradion
 https://s5.radio.co/s8ace52d32/listen
-#EXTINF:0,Sveriges Radio - P4 Sjuhärad country="Sweden" countrycode="SE" language="sv,swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="sv,swedish" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtosAvN4DU-pQuFNjv-DkYUobGoZnBrfsYdv-ZfWEHw&s" country="Sweden" codec="MP3" bitrate="164" homepage="https://www.sverigesradio.se/nyheter/p4-sjuharad",Sveriges Radio - P4 Sjuhärad
 https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
-#EXTINF:0,Sveriges Kristna Radio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="192" tags="gospel,talk" homepage="https://sverigeskristnaradio.se/",Sveriges Kristna Radio
 https://s2.radio.co/sfbf5f5b85/listen
-#EXTINF:0,Guldkanalen (90-tal) country="Sweden" countrycode="SE" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://playnow.se/guldkanalen-90tal-webbradio/",Guldkanalen (90-tal)
 https://stream.dbmedia.se/gk90tal96
-#EXTINF:0,Retro FM Sverige country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" country="Sweden" codec="AAC" tags="oldies" homepage="https://www.retrofm.se/",Retro FM Sverige
 https://stream.rcs.revma.com/25knctp5vepwv
-#EXTINF:0,Sveriges Radio - P3 Din gata country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" country="Sweden" codec="AAC" bitrate="312" stream_type="generic" tags="local radio,public radio,hip-hop,sveriges radio" homepage="https://sverigesradio.se/",Sveriges Radio - P3 Din gata
 https://live1.sr.se/dingata-aac-320
-#EXTINF:0,Magic Radio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://magicradio.se/logo.png" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="70s,80s,pop" homepage="https://www.magicradio.se/",Magic Radio
 http://stream.magicradio.se/magic
-#EXTINF:0,All Watching Eye — Chill country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://hls.aweradio.app/stations/listen/avatar-256.png" country="Sweden" codec="MP3" bitrate="128" homepage="https://aweradio.app/@listen",All Watching Eye — Chill
 http://icy.aweradio.app/listen/chill
-#EXTINF:0,Sauna Radio country="Sweden" countrycode="SE" language="english,swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" tvg-logo="https://cdn.prod.website-files.com/68299d95b4257010638944e5/6a95f1c5530f9b3492a55af3_sauna-radio-favicon-512.png" country="Sweden" codec="MP3" bitrate="128" tags="community radio,dj sets,electronic,live,stockholm" homepage="https://www.saunaradio.com/",Sauna Radio
 https://stream.saunaradio.com/live
-#EXTINF:0,Pop & Rock country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" stream_type="icecast" tags="local radio" homepage="http://www.poporock.se/",Pop & Rock
 http://62.101.46.15:8000/poporock
-#EXTINF:0,SlayRadio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="128" stream_type="icecast" tags="electronic" homepage="https://slay.radio/s",SlayRadio
 http://relay1.slayradio.org:8000/
-#EXTINF:0,Himlen TV7 country="Sweden" countrycode="SE" language="english,swedish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" country="Sweden" codec="AAC" bitrate="3137" hls="1" stream_type="hls" tags="kids,christian,family,news,youth" homepage="https://www.himlentv7.se/",Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
-#EXTINF:0,Guldkanalen 60-tal country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="AAC+" bitrate="128" stream_type="generic" tags="rock" homepage="https://stream.dbmedia.se/gk60tal96",Guldkanalen 60-tal
 https://stream.dbmedia.se/gk60tal96
-#EXTINF:0,BANANRADION country="Sweden" countrycode="SE" language="english,swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english,swedish" tvg-logo="https://lyssna.bananradion.se/static/uploads/bananradion/background.1740701637.png" country="Sweden" codec="AAC" bitrate="128" tags="caribbean,kids,tropical" homepage="https://www.bananradion.se/",BANANRADION
 https://lyssna.bananradion.se/listen/bananradion/128aac
-#EXTINF:0,Radio 163 country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="hits,pop,top 40" homepage="https://madmix.se/",Radio 163
 https://mml1.prostream.se/listen/radio_163/radio.mp3
-#EXTINF:0,MRS 90.5 Stockholm country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="dance,hip-hop,house,reggae,rnb,soul" homepage="http://www.mrs.se/",MRS 90.5 Stockholm
 http://radiostreamone.mine.nu/MRS9050one
-#EXTINF:0,Hello Africa country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="african,afrobeat,world" homepage="https://madmix.se/",Hello Africa
 https://mml1.prostream.se/listen/hello_africa/radio.mp3
-#EXTINF:0,Radio 789 country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="classics,hits,oldies,rock" homepage="https://madmix.se/",Radio 789
 https://mml1.prostream.se/listen/radio_789/radio.mp3
-#EXTINF:0,EDM country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="dance,electronic" homepage="https://madmix.se/",EDM
 https://mml2.prostream.se/listen/edm_/radio.mp3
-#EXTINF:0,American Truckers country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="country,rock" homepage="https://madmix.se/",American Truckers
 https://mml2.prostream.se/listen/american_truckers/radio.mp3
-#EXTINF:0,Swedish Truckers country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="country,folk,nordic,swedish" homepage="https://madmix.se/",Swedish Truckers
 https://mml1.prostream.se/listen/swedish_truckers/radio.mp3
-#EXTINF:0,PopBurst country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="hits,pop,top 40" homepage="https://madmix.se/",PopBurst
 https://mml1.prostream.se/listen/popburst/radio.mp3
-#EXTINF:0,Latin country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="latin,reggaeton,salsa" homepage="https://madmix.se/",Latin
 https://mml2.prostream.se/listen/latin/radio.mp3
-#EXTINF:0,Ivory Echoes country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="ambient,classical,instrumental,piano" homepage="https://madmix.se/",Ivory Echoes
 https://mml1.prostream.se/listen/ivory_echoes/radio.mp3
-#EXTINF:0,Mad Mix Main country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="hits,mixed,pop,rock,variety" homepage="https://madmix.se/",Mad Mix Main
 https://mml1.prostream.se/listen/mad_mix_main/radio.mp3
-#EXTINF:0,Bollywood Bangers country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="bhangra,world,indian" homepage="https://madmix.se/",Bollywood Bangers
 https://mml2.prostream.se/listen/bollywood_bangers/radio.mp3
-#EXTINF:0,Reggae country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="reggae,island,ska" homepage="https://madmix.se/",Reggae
 https://mml1.prostream.se/listen/reggae/radio.mp3
-#EXTINF:0,Party 247 country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="dance,electronic,party" homepage="https://madmix.se/",Party 247
 https://mml2.prostream.se/listen/party_247/radio.mp3
-#EXTINF:0,Radio Skövde country="Sweden" countrycode="SE" language="swedish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="AAC" bitrate="128" hls="1" stream_type="hls" homepage="https://radioskovde.se/",Radio Skövde
 http://video.webbplay.se:1935/liveradio/narradio/playlist.m3u8
-#EXTINF:0,Sveriges Radio P4 Halland country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" country="Sweden" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.sverigesradio.se/nyheter/p4-halland",Sveriges Radio P4 Halland
 https://live1.sr.se/p4hall-aac-128
-#EXTINF:0,P4 Västmanland country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="114" stream_type="generic" homepage="https://sverigesradio.se/",P4 Västmanland
 https://live1.sr.se/p4vstm-mp3-96
-#EXTINF:0,The ModStation - Amiga ProTracker Modules country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" tags="chiptune,chiptunes,electronic" homepage="https://modstation.scandinavianretro.eu/",The ModStation - Amiga ProTracker Modules
 https://broadcast.sonologic.net/modstation.mp3
-#EXTINF:0,SVT P1 192kps country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p1.png" country="Sweden" codec="MP3" bitrate="94" stream_type="generic" homepage="https://sverigesradio.se/p1#",SVT P1 192kps
 https://live1.sr.se/p1-mp3-96
-#EXTINF:0,Radio Gold Sweden country="Sweden" countrycode="SE" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC+" bitrate="128" homepage="https://www.radiogold.se/",Radio Gold Sweden
 https://streaming.943.se/radiogold
-#EXTINF:0,Hackerspace radio country="Sweden" countrycode="SE" codec="OGG"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://signal.hackerspaces.org/img/logo.jpg" country="Sweden" codec="OGG" homepage="http://signal.hackerspaces.org/",Hackerspace radio
 https://broadcast.sonologic.net/signal.ogg
-#EXTINF:0,Narradion Boden country="Sweden" countrycode="SE" language="swedish" codec="OGG"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="OGG" stream_type="icecast" homepage="https://www.bodensradio.se/",Narradion Boden
 http://radio.bodensradio.se:8000/stream.ogg
-#EXTINF:0,Sveriges Radio - P2 Språk och musik country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" country="Sweden" codec="AAC" bitrate="312" stream_type="generic" tags="music,public radio,sveriges radio" homepage="https://sverigesradio.se/",Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
-#EXTINF:0,Retreat Radio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://static.wixstatic.com/media/26a367_00d41c5bf97948a1b1d6cf122ffcc7eb%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/26a367_00d41c5bf97948a1b1d6cf122ffcc7eb%7emv2.png" country="Sweden" codec="MP3" bitrate="192" stream_type="icecast" tags="electronic" homepage="https://www.retreatradio.net/",Retreat Radio
 http://retreatradio.out.airtime.pro:8000/retreatradio_b
-#EXTINF:0,Radio Sotenäs country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="http://www.radiosotenas.se/favicon.png?509110" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="2000s,70s,80s,90s,pop,rock,top 40" homepage="http://www.radiosotenas.se/",Radio Sotenäs
 http://sc3.radiosotenas.se:8500/
-#EXTINF:0,FUN RADIO 95，3 Sweden country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://funradio.se/",FUN RADIO 95,3 Sweden
 http://stream.funradio.se:81/live192
-#EXTINF:0,Puls FM Borås country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" homepage="http://pulsfm.se/boras/",Puls FM Borås
 http://stream.pulsfm.se:8908/stream
-#EXTINF:0,Radio Gbg Sevdah country="Sweden" countrycode="SE" language="bosnian,macedonian" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="bosnian,macedonian" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="bosna,sevdah,sevdah 24 sata" homepage="https://radiogbg.se/",Radio Gbg Sevdah
 https://stream.radiogbg.se:8050/relay4
-#EXTINF:0,Sveriges Radio - Ekot sänder direkt country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" country="Sweden" codec="AAC" bitrate="312" stream_type="generic" tags="news,public radio,sveriges radio" homepage="https://sverigesradio.se/",Sveriges Radio - Ekot sänder direkt
 https://live1.sr.se/ekotdirekt-aac-320
-#EXTINF:0,Radio Laholm country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,80s,contemporary adult,local radio,news,pop,rock" homepage="http://radiolaholm.nu/",Radio Laholm
 http://stream.zeno.fm/tf8vczzxrg0uv
-#EXTINF:0,Stockholm FM 101，1 Sweden country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" tags="international,variety" homepage="http://www.narradio.se/",Stockholm FM 101,1 Sweden
 http://radiostreamtwo.mine.nu/18020
-#EXTINF:0,Lite FM 101.1 country="Sweden" countrycode="SE" language="swedish" codec="AAC+"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="http://www.litefm.se/apple-touch-icon.png" country="Sweden" codec="AAC+" bitrate="128" stream_type="icecast" homepage="http://www.litefm.se/",Lite FM 101.1
 http://live.litefm.se:8000/stream_mp3
-#EXTINF:0,Hitzfm 97，8 Sommenbygd country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://hitzfm.nu/wp-content/uploads/2022/08/nedladdning-4-170x168.jpeg" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://hitzfm.nu/#",Hitzfm 97,8 Sommenbygd
 https://s2.stationplaylist.com:7098/listen.mp3
-#EXTINF:0,Spinning Seal FM country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="128" stream_type="generic" homepage="https://spinning-seal-fm-home-website.hxkprogram.repl.co/",Spinning Seal FM
 https://stream.zeno.fm/9q3ez3k3fchvv
-#EXTINF:0,Sveriges Radio - P6 country="Sweden" countrycode="SE" language="swedish" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" country="Sweden" codec="AAC" bitrate="312" stream_type="generic" tags="public radio,sveriges radio" homepage="https://sverigesradio.se/",Sveriges Radio - P6
 https://live1.sr.se/p6-aac-320
-#EXTINF:0,Punk Classics country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="classic punk,punk" homepage="https://madmix.se/",Punk Classics
 https://mml2.prostream.se/listen/punk_classics/radio.mp3
-#EXTINF:0,Melancholy country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="alternative,emotional,sad" homepage="https://madmix.se/",Melancholy
 https://mml2.prostream.se/listen/melancholy/radio.mp3
-#EXTINF:0,Relax & Meditation country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="ambient,meditation,new age" homepage="https://madmix.se/",Relax & Meditation
 https://mml1.prostream.se/listen/relax_meditation/radio.mp3
-#EXTINF:0,Mad Mix Beats country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="classics,hits,mixed,pop" homepage="https://madmix.se/",Mad Mix Beats
 https://mml1.prostream.se/listen/mad_mix_beats/radio.mp3
-#EXTINF:0,Workout country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="electronic,fitness,motivation,workout" homepage="https://madmix.se/",Workout
 https://mml2.prostream.se/listen/workout/radio.mp3
-#EXTINF:0,Aftab country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="ambient,instrumental,meditation,world" homepage="https://madmix.se/",Aftab
 https://mml1.prostream.se/listen/aftab/radio.mp3
-#EXTINF:0,Radio 567 country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="rock,soul" homepage="https://madmix.se/",Radio 567
 https://mml1.prostream.se/listen/radio_567/radio.mp3
-#EXTINF:0,90s Rewind country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="90s,hits,pop,retro" homepage="https://madmix.se/",90s Rewind
 https://mml1.prostream.se/listen/90s_rewind/radio.mp3
-#EXTINF:0,Stars on 45 country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="60s,70s,classics,dance,oldies" homepage="https://madmix.se/",Stars on 45
 https://mml2.prostream.se/listen/stars_on_45/radio.mp3
-#EXTINF:0,Gen X country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="90s,alternative,hip-hop,rock" homepage="https://madmix.se/",Gen X
 https://mml1.prostream.se/listen/gen_x/radio.mp3
-#EXTINF:0,Mad Mix Curated country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="curated,hits,mixed,variety" homepage="https://madmix.se/",Mad Mix Curated
 https://mml2.prostream.se/listen/mad_mix_curated/radio.mp3
-#EXTINF:0,Epic Soundtracks Only country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="cinematic,film music,orchestral,soundtracks" homepage="https://madmix.se/",Epic Soundtracks Only
 https://mml2.prostream.se/listen/epic_soundtracks_only/radio.mp3
-#EXTINF:0,Country country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="country" homepage="https://madmix.se/",Country
 https://mml1.prostream.se/listen/country/radio.mp3
-#EXTINF:0,Urban Flow country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="hip-hop,urban" homepage="https://madmix.se/",Urban Flow
 https://mml2.prostream.se/listen/urban_flow/radio.mp3
-#EXTINF:0,Faith Beats Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="christian,gospel" homepage="https://madmix.se/",Faith Beats Radio
 https://mml2.prostream.se/listen/faith_beats_radio/radio.mp3
-#EXTINF:0,Alt Edge Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="alternative,rock" homepage="https://madmix.se/",Alt Edge Radio
 https://mml2.prostream.se/listen/alt_edge_radio/radio.mp3
-#EXTINF:0,Harmony Frequencies country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="ambient,healing,meditation,new age" homepage="https://madmix.se/",Harmony Frequencies
 https://mml2.prostream.se/listen/harmony_frequencies_radio/radio.mp3
-#EXTINF:0,Groove Revival Radio country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="dance,funk,soul" homepage="https://madmix.se/",Groove Revival Radio
 https://mml2.prostream.se/listen/groove_revival_radio/radio.mp3
-#EXTINF:0,Midnight Silk Eros country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="rnb,romantic,slow jams,soul" homepage="https://madmix.se/",Midnight Silk Eros
 https://mml1.prostream.se/listen/midnight_silk_eros/radio.mp3
-#EXTINF:0,Decades country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="60s,70s,classics,oldies,variety" homepage="https://madmix.se/",Decades
 https://mml1.prostream.se/listen/decades/radio.mp3
-#EXTINF:0,Helsinborgs närradio country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" bitrate="140" stream_type="generic" homepage="https://www.hnfradio.se/",Helsinborgs närradio
 http://deb.patrikmalmgrenrask.se:8010/
-#EXTINF:0,Göteborgs Närradio 103.1 MHz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" stream_type="mp3_direct" homepage="http://gnf.nu/",Göteborgs Närradio 103.1 MHz
 http://lyssna.fnf.nu:8080/gnf103.mp3
-#EXTINF:0,Radio Nacka country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radionacka.se/",Radio Nacka
 http://radiostreamone.mine.nu/9990MHz
-#EXTINF:0,Göteborgs Närradio 94.9 Mhz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" stream_type="mp3_direct" homepage="http://gnf.nu/",Göteborgs Närradio 94.9 Mhz
 http://lyssna.fnf.nu:8080/gnf094.mp3
-#EXTINF:0,P4 Jämtland country="Sweden" countrycode="SE" codec="AAC"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="AAC" bitrate="336" stream_type="generic" homepage="https://sr.se/",P4 Jämtland
 https://live1.sr.se/p4jmtl-aac-320
-#EXTINF:0,REPLAY NEWS - Svenska country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-SE.png" country="Sweden" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Svenska
 https://replaynewsse.ice.infomaniak.ch/replaynewsse-128.mp3
-#EXTINF:0,Göteborgs Närradio 102.6 MHz country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" stream_type="mp3_direct" homepage="http://gnf.nu/",Göteborgs Närradio 102.6 MHz
 http://lyssna.fnf.nu:8080/gnf102.mp3
-#EXTINF:0,Radio bubb.la country="Sweden" countrycode="SE" language="swedish" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="swedish" country="Sweden" codec="MP3" stream_type="mp3_direct" homepage="https://radio.bubb.la/",Radio bubb.la
 http://live.radio.bubb.la/stream.mp3
-#EXTINF:0,Sveriges Radio - P4 Väst country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://www.sverigesradio.se/default.aspx?programid=125" country="Sweden" codec="MP3" bitrate="114" stream_type="generic" homepage="https://www.sverigesradio.se/vast",Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
-#EXTINF:0,Roxette country="Sweden" countrycode="SE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="AAC" stream_type="generic" tags="discography" homepage="https://pcradio.ru/",Roxette
 https://stream.pcradio.ru/Roxette-hi
-#EXTINF:0,Pain country="Sweden" countrycode="SE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="AAC" stream_type="generic" tags="rock" homepage="https://pcradio.ru/",Pain
 https://stream.pcradio.ru/Pain-hi
-#EXTINF:0,Linköpings närradio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.linkopingsnarradio.se/",Linköpings närradio
 https://stream.linkopingsnarradio.se:8005/radioprogram
-#EXTINF:0,WLAF Radio country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-logo="https://azura.sparknewmedia.com/favicon.ico" country="Sweden" codec="MP3" bitrate="192" stream_type="aac_direct" tags="news" homepage="https://radioaf.se",WLAF Radio
 https://azura.sparknewmedia.com/listen/wlaf/radio.aac
-#EXTINF:0,Radio Solidarité country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="https://www.radiosol.se",Radio Solidarité
 http://ecmanager6.pro-fhi.net:1380/stream
-#EXTINF:0,BozRadio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="60s,70s,80s,best music" homepage="https://bozradio.com/",BozRadio
 http://streaming.live365.com/a80252
-#EXTINF:0,RadioGodis country="Sweden" countrycode="SE" codec="MP3"
+#EXTINF:-1 tvg-country="SE" country="Sweden" codec="MP3" bitrate="192" stream_type="generic" tags="80s" homepage="https://www.radiogodis.se/",RadioGodis
 http://radiogodis.org:8004/
-#EXTINF:0,Radio Svea country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="pop,rock,swedish" homepage="https://madmix.se/",Radio Svea
 https://mml2.prostream.se/listen/radio_svea/radio.mp3
-#EXTINF:0,Swarm Radio country="Sweden" countrycode="SE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="english" country="Sweden" codec="MP3" bitrate="128" homepage="https://swarmradio.ismyradio.com/",Swarm Radio
 https://stream.zeno.fm/d6ozvqgvrvktv
-#EXTINF:0,P1 country="Sweden" countrycode="SE"
+#EXTINF:-1 tvg-country="SE" country="Sweden" tags="talk",P1
 https://edge2.sr.se/p1-mp3-96
-#EXTINF:0,Guldkanalen 70-tal country="Sweden" countrycode="SE"
+#EXTINF:-1 tvg-country="SE" country="Sweden" tags="70s",Guldkanalen 70-tal
 http://stream.dbmedia.se/gk70talMP3
-#EXTINF:0,Guldkanalen country="Sweden" countrycode="SE"
+#EXTINF:-1 tvg-country="SE" country="Sweden" tags="70s",Guldkanalen
 https://stream.dbmedia.se/gkMP3
-#EXTINF:0,Pop och Rock - 128 kbit/s country="Sweden" countrycode="SE"
+#EXTINF:-1 tvg-country="SE" country="Sweden" tags="oldies",Pop och Rock - 128 kbit/s
 http://stream.ueteknik.se:8000/stream/10/

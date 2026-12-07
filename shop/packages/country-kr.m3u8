@@ -1,106 +1,106 @@
 #EXTM3U
 # PACK: 韩国电台包
-#EXTINF:0,CBS Std FM country="South Korea" countrycode="KR" language="Korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="Korean" tvg-logo="https://images2.imgbox.com/da/9b/4bV5pJxL_o.png" country="South Korea" codec="AAC" bitrate="101" hls="1" stream_type="generic" tags="classic" homepage="https://www.cbs.co.kr/",CBS Std FM
 https://radio.bsod.kr/stream/?stn=cbs&ch=sfm
-#EXTINF:0,올드팝카페 country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,pop,popular music" homepage="https://oldpopcafe.net/",올드팝카페
 http://cast.oldpopcafe.net:7080/
-#EXTINF:0,CBS 음악FM country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="97" hls="1" homepage="https://www.cbs.co.kr/",CBS 음악FM
 https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8
-#EXTINF:0,Listen.moe Kpop country="South Korea" countrycode="KR" language="korean" codec="OGG"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://listen.moe/favicon.ico" country="South Korea" codec="OGG" bitrate="192" stream_type="generic" tags="kpop" homepage="https://listen.moe/kpop",Listen.moe Kpop
 https://listen.moe/kpop/stream
-#EXTINF:0,Big B Radio - Kpop country="South Korea" countrycode="KR" language="korean" codec="AAC+"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC+" bitrate="64" stream_type="generic" tags="music,pop" homepage="https://bigbradio.net/kpop",Big B Radio - Kpop
 https://antares.dribbcast.com/proxy/kpop?mp=/s
-#EXTINF:0,YTN 라디오 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="143" hls="1" stream_type="generic" homepage="https://www.ytn.co.kr/",YTN 라디오
 https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
-#EXTINF:0,WOWCCM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://wowccm.net/img/m_logo.png" country="South Korea" codec="MP3" bitrate="128" stream_type="icecast" tags="christian-gospel,cristiana" homepage="https://wowccm.net/",WOWCCM
 http://wowccm.iptime.org:8000/stream/1/
-#EXTINF:0,Listen.moe Kpop (MP3) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://listen.moe/favicon.ico" country="South Korea" codec="MP3" bitrate="192" stream_type="generic" tags="kpop" homepage="https://listen.moe/",Listen.moe Kpop (MP3)
 https://listen.moe/kpop/fallback
-#EXTINF:0,REPLAY NEWS - 한국어   5분마다 뉴스 라디오 country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-KO.png" country="South Korea" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - 한국어   5분마다 뉴스 라디오
 https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
-#EXTINF:0,EBS TV-2 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1153" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-2
 http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:0,TBN 교통방송 country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="98" hls="1" stream_type="hls" tags="news",TBN 교통방송
 http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
-#EXTINF:0,경인방송 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="125" hls="1" stream_type="hls" homepage="https://www.ifm.kr/",경인방송
 https://stream.ifm.kr/live/aod1/playlist.m3u8
-#EXTINF:0,하늘호수24 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://sky24.inlive.co.kr/images/9.png" country="South Korea" codec="AAC" bitrate="125" hls="1" stream_type="hls" tags="entertainment" homepage="https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=24sky",하늘호수24
 https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8
-#EXTINF:0,Classic Odyssey country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="192" stream_type="generic" tags="classical" homepage="https://www.inlive.co.kr/",Classic Odyssey
 http://live07.inlive.co.kr:21110/
-#EXTINF:0,AFN GO HUMPHREYS The Eagle country="South Korea" countrycode="KR" language="american english" codec="AAC+"
+#EXTINF:-1 tvg-country="KR" tvg-language="american english" tvg-logo="https://afngo.net/static/media/Humphreys.80cba9f67149f1bf7018.png" country="South Korea" codec="AAC+" bitrate="32" stream_type="generic" tags="army,kpop,pop" homepage="https://afngo.net/afnpacific/Humphreys",AFN GO HUMPHREYS The Eagle
 http://14993.live.streamtheworld.com/AFNP_OSNAAC_SC
-#EXTINF:0,안동MBC AM country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="36" hls="1" stream_type="hls" tags="music,pop" homepage="http://www.andongmbc.co.kr/main/index.php",안동MBC AM
 http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
-#EXTINF:0,CBS 파워라디오 [Music FM] country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://pic.qtfm.cn/2024/0524/20240524014731.gif" country="South Korea" codec="MP3" stream_type="mp3_direct" tags="music" homepage="https://cbsfm.modoo.at/",CBS 파워라디오 [Music FM]
 https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
-#EXTINF:0,ARA FM country="South Korea" countrycode="KR" language="chinese,english,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="chinese,english,japanese,korean" country="South Korea" codec="MP3" bitrate="192" tags="ambient,pop,k-pop,lofi" homepage="http://141.164.38.238/public/ara_fm",ARA FM
 http://141.164.38.238/listen/ara_fm/radio.mp3
-#EXTINF:0,Gugak FM country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="194" hls="1" stream_type="hls" tags="classical,korean,korean music,traditional,world" homepage="https://www.igbf.kr/gugak_web/main/",Gugak FM
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
-#EXTINF:0,EBS TV-Kids country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1150" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-Kids
 http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-#EXTINF:0,Korean city pop country="South Korea" countrycode="KR" codec="MP3"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="MP3" bitrate="128" homepage="http://ntv.de/",Korean city pop
 http://65.21.61.215:8000/citypoptwo
-#EXTINF:0,TBS FM 95.1 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://zuiai.tv/zb_users/upload/2026/3/2026030564925917_mini.jpg" country="South Korea" codec="AAC" bitrate="414" hls="1" stream_type="hls" tags="full service" homepage="https://tbs.seoul.kr/fm/index.do",TBS FM 95.1
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
-#EXTINF:0,EBS TV-i country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1137" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-i
 http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
-#EXTINF:0,Arirang TV country="South Korea" countrycode="KR" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="UNKNOWN" bitrate="656" hls="1" stream_type="hls" tags="tv" homepage="http://www.arirang.co.kr/index.asp",Arirang TV
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:0,EBS TV-1 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1150" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-1
 http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
-#EXTINF:0,EBS TV-Plus 2 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1142" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-Plus 2
 http://ebsonairios.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
-#EXTINF:0,K-Meat country="South Korea" countrycode="KR" codec="AAC+"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC+" bitrate="128" tags="rock" homepage="http://kmeat.net/",K-Meat
 http://kmeathosting.com:8000/kmeat
-#EXTINF:0,MBC충북 표준FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.mbccb.co.kr/rb/",MBC충북 표준FM
 http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
-#EXTINF:0,TBS eFM 101.3 country="South Korea" countrycode="KR" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="chinese" tvg-logo="https://zuiai.tv/zb_users/upload/2026/3/2026030564925917_mini.jpg" country="South Korea" codec="AAC" bitrate="414" hls="1" stream_type="hls" tags="full service" homepage="https://tbs.seoul.kr/eFm/index.do",TBS eFM 101.3
 https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
-#EXTINF:0,EBS FM 104.5 country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="128" hls="1" stream_type="hls" homepage="https://www.ebs.co.kr/",EBS FM 104.5
 http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8
-#EXTINF:0,CBS JOY4U country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="97" hls="1" tags="ccm,christian,gospel,religious,worship" homepage="https://www.cbs.co.kr/radio/",CBS JOY4U
 https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
-#EXTINF:0,EBS TV-e country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="1157" hls="1" stream_type="hls" homepage="http://www.ebs.co.kr/",EBS TV-e
 http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:0,OBS 라디오 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://play-lh.googleusercontent.com/EQd7zsUgIsdtDSAldbre7DT0V2vsW-As6J51zcMnfycMpyJRgFIO311XvDExg-g-TA=w480-h960" country="South Korea" codec="AAC" bitrate="139" hls="1" stream_type="hls" homepage="https://www.obs.co.kr/radio/",OBS 라디오
 https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
-#EXTINF:0,Buddhist True Network TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC,H.264"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC,H.264" bitrate="1270" hls="1" stream_type="hls" homepage="http://www.btn.co.kr/",Buddhist True Network TV
 http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
-#EXTINF:0,FEBC Seoul 106.9 FM (서울극동방송) country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="66" hls="1" tags="christian,religious,talk" homepage="https://seoul.febc.net/",FEBC Seoul 106.9 FM (서울극동방송)
 http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
-#EXTINF:0,Buddhist Broadcasting System TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="2332" hls="1" stream_type="hls" homepage="http://www.bbsi.co.kr/",Buddhist Broadcasting System TV
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:0,국방FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="128" hls="1" stream_type="generic" homepage="https://radio.dema.mil.kr/web/radio/main.do",국방FM
 https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8
-#EXTINF:0,CBS 표준FM 98.1 country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="99" hls="1" homepage="https://www.cbs.co.kr/radio/",CBS 표준FM 98.1
 https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
-#EXTINF:0,JeonjuFM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/694/gongdongceradio-jeonjufm-935mhz.70bc301e.png" country="South Korea" codec="MP3" bitrate="128" stream_type="generic" homepage="https://jcfm.kr/",JeonjuFM
 http://radiostream.communityradio.kr/jcfm1
-#EXTINF:0,마포FM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="music,talk" homepage="https://mapofm.net/",마포FM
 http://115.85.182.39/mapofm?type=.mp3
-#EXTINF:0,ebs tune in country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="614" hls="1" stream_type="hls" tags="foreign languages" homepage="http://www.ebs.co.kr/",ebs tune in
 https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
-#EXTINF:0,TBN 울산교통방송 country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="98" hls="1" stream_type="hls" tags="traffic" homepage="https://tbn.or.kr/main.tbn?area_code=9",TBN 울산교통방송
 http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
-#EXTINF:0,SCN - Seongseo Community FM country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://cdn-images-3.listennotes.com/podcasts/scn-%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8F%99%EC%B2%B4fm-891mhz-%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8F%99%EC%B2%B4fm-NrySpdFHVJk-a9nswMfkelH.1400x1400.jpg" country="South Korea" codec="MP3" bitrate="192" stream_type="generic" homepage="http://scnfm.or.kr/",SCN - Seongseo Community FM
 http://115.85.182.39/scnfm
-#EXTINF:0,FEBC 제주극동방송 FM 104.7 country="South Korea" countrycode="KR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="AAC" bitrate="66" hls="1" homepage="https://jeju.febc.net/",FEBC 제주극동방송 FM 104.7
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
-#EXTINF:0,MapoFM country="South Korea" countrycode="KR" codec="MP3"
+#EXTINF:-1 tvg-country="KR" country="South Korea" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.mapofm.net/",MapoFM
 http://onair.mapofm.net/mapofm
-#EXTINF:0,MBC충북 FM4U country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.mbccb.co.kr/rb/",MBC충북 FM4U
 http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
-#EXTINF:0,K-RADIO country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.am1660.com/",K-RADIO
 https://s5.radio.co/s0a9796fe3/listen
-#EXTINF:0,SoneFM (SuwonFM) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://static-media.streema.com/media/cache/04/91/049137633fcae422618f5e45e770d603.jpg" country="South Korea" codec="MP3" bitrate="96" stream_type="generic" homepage="http://scnfm.or.kr/",SoneFM (SuwonFM)
 http://115.85.182.39/sonefm
-#EXTINF:0,AFN GO DAEGU country="South Korea" countrycode="KR" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="KR" tvg-language="English" tvg-logo="https://afngo.net/static/media/afn-go-logo.819b415046feba6d7000b1e9569d468c.svg" country="South Korea" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="hits" homepage="https://afngo.net/afnpacific/Daegu",AFN GO DAEGU
 https://22963.live.streamtheworld.com/AFNP_DGUAAC.aac?country=KR&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=11fdf19a-4184-4c11-f1ce-9c93ca088fa1
-#EXTINF:0,Gukak TV country="South Korea" countrycode="KR" language="korean" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="AAC" bitrate="4437" hls="1" stream_type="hls" homepage="https://www.gugakfm.co.kr/",Gukak TV
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:0,Floyd Server (Rock Ballad...From 09/25/05) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="64" stream_type="icecast" tags="rock ballads" homepage="http://online-radio.eu/radio/10169-floyd-server-rock-ballad-from-09-25-05",Floyd Server (Rock Ballad...From 09/25/05)
 http://1.uicl.co.kr:8000/;
-#EXTINF:0,JTV 매직FM country="South Korea" countrycode="KR" language="korean" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" tvg-logo="https://jtv.co.kr/2021/favicon.ico" country="South Korea" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://www.jtv.co.kr/",JTV 매직FM
 https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8

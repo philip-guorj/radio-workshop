@@ -1,44 +1,44 @@
 #EXTM3U
 # PACK: Ethiopia电台包
-#EXTINF:0,Ethio Oldies country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://www.ethioldies.com/static/uploads/browser_icon/192.1732350958.png" country="Ethiopia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="60s,70s,80s,90s,amharic,oldies" homepage="https://www.ethioldies.com/",Ethio Oldies
 https://www.ethioldies.com/listen/ethioldies/radio.mp3
-#EXTINF:0,DW Amharic country="Ethiopia" countrycode="ET" language="oromo amharic somali" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="oromo amharic somali" tvg-logo="https://www.wix.com/favicon.ico" country="Ethiopia" codec="MP3" bitrate="64" stream_type="generic" tags="news" homepage="https://yonaskassahun011.wixsite.com/selamcoffee-1",DW Amharic
 https://dw.audiostream.io/dw/1027/mp3/64/dw08
-#EXTINF:0,fm addis 97.1 country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://vymaps.com/ET/FM-Addis-97-1-Home-page-Addis-mereja-and-entertainment-1707077486098841/",fm addis 97.1
 http://stream.zeno.fm/7tzrhrap7yzuv
-#EXTINF:0,jazz Ethiopia world country="Ethiopia" countrycode="ET" language="amharic,engilsh" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic,engilsh" country="Ethiopia" codec="MP3" bitrate="320" tags="jazz" homepage="http://mediaserv38.live-streams.nl:8006/live",jazz Ethiopia world
 http://mediaserv38.live-streams.nl:8006/live
-#EXTINF:0,Sheger FM 102.1 country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-logo="https://static.wixstatic.com/media/b24dd6_6a29942fac4e4dbe808a5b20bd3732cc%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/b24dd6_6a29942fac4e4dbe808a5b20bd3732cc%7emv2.png" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.shegerfm.com/",Sheger FM 102.1
 https://stream.zenolive.com/y91n1vtbaw5tv
-#EXTINF:0,Halaal Radio country="Ethiopia" countrycode="ET" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="english" tvg-logo="https://stream.zeno.fm/rqx24qj7offvv" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="livestream" homepage="https://stream.zeno.fm/rqx24qj7offvv",Halaal Radio
 https://stream.zeno.fm/rqx24qj7offvv
-#EXTINF:0,Ethio FM 107.8 country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDgpIe5mgsMCxIOU3RhdGlvblByb2ZpbGUYgIDglIiptQsMogEEemVubw/image/" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="public radio" homepage="https://zeno.fm/radio/ethiofm107_8/",Ethio FM 107.8
 https://stream.zeno.fm/72y045deqeruv
-#EXTINF:0,Sheger FM country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-logo="https://static.wixstatic.com/media/b24dd6_2ef687e27c8a41ac84e14a7ff8849f83~mv2.png/v1/fill/w_175,h_175,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/W_o%20Background.png" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.shegerfm.com/",Sheger FM
 https://stream.zeno.fm/y91n1vtbaw5tv
-#EXTINF:0,TIRITA 97.6 FM country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream.zeno.fm/x751reg18zhvv",TIRITA 97.6 FM
 https://stream.zeno.fm/x751reg18zhvv
-#EXTINF:0,Amharic Live Sport የኳስ  ኮሜኔታተር country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="amharic,football,soccer,sports" homepage="https://zeno.fm/radio/Mereja/",Amharic Live Sport የኳስ  ኮሜኔታተር
 https://stream.zeno.fm/bqtruhn4q98uv
-#EXTINF:0,Taem Radio ጣዕም ሬድዮ country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDQ4cH5_woMCxIOU3RhdGlvblByb2ZpbGUYgIDQkcyS2QgMogEEemVubw/image/" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.taemmedia.com/",Taem Radio ጣዕም ሬድዮ
 https://stream.zeno.fm/ffg8htkh1k0uv
-#EXTINF:0,Tizta ትዝታ FM country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/7766189d-acbb-421a-ae31-20564c52dc76/images/logo" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,ethiopia,slow,tizta" homepage="https://zeno.fm/radio/tizita-fm/",Tizta ትዝታ FM
 https://stream.zeno.fm/55nlq5yzqlftv
-#EXTINF:0,Jano FM country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://forwardmystream.com/stations/500/janofm-5607.png" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://zeno.fm/radio/jano-fm/",Jano FM
 https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw
-#EXTINF:0,Addis Music country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://proxy.zeno.fm/content/stations/391ffb41-ab1e-4423-b936-720f68d27937/image/" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="ethiopia,music" homepage="https://zeno.fm/radio/addis-music/",Addis Music
 https://stream.zeno.fm/umguj2baxdctv
-#EXTINF:0,Ethiopian Orthodox Church Mezmur country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/fea86ed7-365e-4a74-8a62-653577898d5c/images/logo" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="orthodox,religion" homepage="https://zeno.fm/radio/orthodox/",Ethiopian Orthodox Church Mezmur
 https://stream.zeno.fm/pfaho9uockwuv
-#EXTINF:0,Ahadu Radio country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-logo="https://cdn.brandfetch.io/domain/ahaduradio.com/fallback/lettermark/theme/dark/h/400/w/400/icon?c=1bfwsmEH20zzEfSNTed" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.ahaduradio.com/",Ahadu Radio
 https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0
-#EXTINF:0,Bisrat FM 101.1 Addis Ababa · 101.1 FM country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" country="Ethiopia" codec="MP3" bitrate="128" homepage="https://radio-ethiopia.com/stations",Bisrat FM 101.1 Addis Ababa · 101.1 FM
 https://bisratfm-atunwadigital.streamguys1.com/bisratfm
-#EXTINF:0,Mirt Internet Radio country="Ethiopia" countrycode="ET" codec="MP3"
+#EXTINF:-1 tvg-country="ET" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.mirtmirt.com/mirt-internet-radio/",Mirt Internet Radio
 http://stream.zeno.fm/akmuznguawzuv
-#EXTINF:0,Voice of Ethiopia country="Ethiopia" countrycode="ET" language="amharic,english" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic,english" tvg-logo="https://zeno.fm/favicon.ico" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://zeno.fm/radio/voice-of-Ethiopia/",Voice of Ethiopia
 https://node-34.zeno.fm/hubm64kkr2zuv
-#EXTINF:0,Christian Mezmur Ethiopia country="Ethiopia" countrycode="ET" language="amharic" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="amharic" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICw_pudvwsMCxIOU3RhdGlvblByb2ZpbGUYgICw7resuAgMogEEemVubw/images/logo" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="christian,ethiopia,religion" homepage="https://zeno.fm/radio/christian-mez/",Christian Mezmur Ethiopia
 https://stream.zeno.fm/0bws6ct0ey8uv
-#EXTINF:0,EBC Radio 104.7 Addis Abeba country="Ethiopia" countrycode="ET" language="arabic,english,french" codec="MP3"
+#EXTINF:-1 tvg-country="ET" tvg-language="arabic,english,french" country="Ethiopia" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://ebc.et/",EBC Radio 104.7 Addis Abeba
 https://stream-25.zeno.fm/2xguamap7yzuv

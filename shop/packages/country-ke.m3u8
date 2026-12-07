@@ -1,88 +1,88 @@
 #EXTM3U
 # PACK: 肯尼亚电台包
-#EXTINF:0,Heaven FM Radio country="Kenya" countrycode="KE" language="Swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="Swahili" tvg-logo="https://zeno.fm/favicon.ico" country="Kenya" codec="MP3" stream_type="generic" tags="gospel/" homepage="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FjVwXjJnAN_TFwdnscjgzoRtEirCylumB5_sOFRQUbDM%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0lsdGlDbUFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lscWlLb0FnTW9nRUVlbVZ1YncvaW1hZ2UvP3Jlc2l6ZT0yNDB4MjQwJnVwZGF0ZWQ9MTY1NzYwMTQzNDAwMA.webp&w=750&q=75",Heaven FM Radio
 http://stream.zeno.fm/eequgfw72hhvv
-#EXTINF:0,NATION KENYA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" stream_type="generic" tags="classical" homepage="http://stream.radiojar.com/3by7s8eg65quv",NATION KENYA
 http://stream.radiojar.com/3by7s8eg65quv
-#EXTINF:0,RAS STYLE KENYA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream.zeno.fm/gf58b0pt5x8uv",RAS STYLE KENYA
 http://stream.zeno.fm/gf58b0pt5x8uv
-#EXTINF:0,AT254 Online Radio country="Kenya" countrycode="KE" codec="AAC"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="AAC" bitrate="192" stream_type="mp3_direct" homepage="https://s127.radiolize.com/public/appsumo__cj6khn_riclf3",AT254 Online Radio
 https://s127.radiolize.com/radio/8100/radio.mp3
-#EXTINF:0,IRIE FM JAMAICA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream.zeno.fm/6zszyw9tarzuv",IRIE FM JAMAICA
 http://stream.zeno.fm/6zszyw9tarzuv
-#EXTINF:0,CRI Kiswahili country="Kenya" countrycode="KE" language="kiswahili" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="KE" tvg-language="kiswahili" tvg-logo="https://so1.360tres.com/t01d42733f392b2585c.jpg" country="Kenya" codec="UNKNOWN" hls="1" stream_type="hls" tags="international" homepage="http://swahili.cri.cn/",CRI Kiswahili
 https://sk.cri.cn/kenya.m3u8
-#EXTINF:0,Radio Kaya country="Kenya" countrycode="KE" language="english,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="english,swahili" country="Kenya" codec="MP3" bitrate="112" stream_type="generic" tags="jazz,news,talk,tarab" homepage="https://radiokaya.co.ke/",Radio Kaya
 http://usa9-vn.mixstream.net:8084/;
-#EXTINF:0,ghett kenya country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream-27.zeno.fm/kvudezx1h2zuv?zs=hCl2Q4ZVSPykhlahMviRpQ",ghett kenya
 http://stream-27.zeno.fm/kvudezx1h2zuv?zs=hCl2Q4ZVSPykhlahMviRpQ
-#EXTINF:0,REGGAE ROOTS country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://relay5.181.fm:8096/",REGGAE ROOTS
 http://relay5.181.fm:8096/
-#EXTINF:0,GHETTOO KENYA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream.zeno.fm/cs4q33arb2zuv",GHETTOO KENYA
 http://stream.zeno.fm/cs4q33arb2zuv
-#EXTINF:0,KENYA1 FM country="Kenya" countrycode="KE" language="kikuyu swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="kikuyu swahili" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="comedy,music,news,talkshow" homepage="https://stream.zeno.fm/cmgkmed5u18uv",KENYA1 FM
 https://stream.zeno.fm/cmgkmed5u18uv
-#EXTINF:0,KBC country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical",KBC
 http://stream.zeno.fm/ud2u96xst5quv
-#EXTINF:0,Kustommediaradio country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="pepea show la kijanja 1-4pm" homepage="https://stream.zeno.fm/3zgc6zpfvorvv",Kustommediaradio
 https://stream.zeno.fm/3zgc6zpfvorvv
-#EXTINF:0,98.4 Capital FM country="Kenya" countrycode="KE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="english" tvg-logo="https://www.capitalfm.co.ke/apple-touch-icon.png" country="Kenya" codec="MP3" bitrate="128" tags="hits,news,pop,rock,urban" homepage="https://www.capitalfm.co.ke/fresh/",98.4 Capital FM
 https://atunwadigital.streamguys1.com/capitalfm
-#EXTINF:0,ghetto kenya country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="https://stream.zeno.fm/kvudezx1h2zuv",ghetto kenya
 https://stream.zeno.fm/kvudezx1h2zuv
-#EXTINF:0,RASSS KENYA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://stream-57.zeno.fm/gf58b0pt5x8uv?zs=_88r_Fp8TmC34vmgpzzmzQ",RASSS KENYA
 http://stream-57.zeno.fm/gf58b0pt5x8uv?zs=_88r_Fp8TmC34vmgpzzmzQ
-#EXTINF:0,JEMBE FM country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" tags="classical" homepage="https://cast3.asurahosting.com/proxy/jembemed/stream",JEMBE FM
 https://cast3.asurahosting.com/proxy/jembemed/stream
-#EXTINF:0,GHETTOKE KENYA country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical",GHETTOKE KENYA
 http://stream-47.zeno.fm/gf58b0pt5x8uv?zs=9Rb0nsM4TlCJ9aggk8nWAg
-#EXTINF:0,Radio Maria Kenya - Nyeri country="Kenya" countrycode="KE" codec="AAC+"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://www.radiomaria.co.ke/favicon.ico" country="Kenya" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radiomaria.co.ke/",Radio Maria Kenya - Nyeri
 http://57.129.49.167:8092/stream
-#EXTINF:0,KINGSTONE country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="140" stream_type="generic" tags="classical",KINGSTONE
 http://198.57.187.102:8080/kingston12
-#EXTINF:0,Radio Waumini 88.3FM country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://radiowaumini.co.ke/wp-content/uploads/2020/07/Logo-horizontal-large-light-1.png" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiowaumini.co.ke/",Radio Waumini 88.3FM
 http://stream.zeno.fm/gvk894g072quv
-#EXTINF:0,Flamingo Radio country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" tags="afro-rhumba,congolese rhumba,reggae,gospel,hip-hop,hits,pop",Flamingo Radio
 https://stream.zeno.fm/215bpympks8uv
-#EXTINF:0,Taach FM country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://taachfm.co.ke/wp-content/uploads/2021/02/cropped-c1-2.jpg" country="Kenya" codec="MP3" bitrate="128" homepage="https://taachfm.co.ke/",Taach FM
 https://pegasus.nucast.co.uk:8064/stream
-#EXTINF:0,Radio Generation Kenya 88.8 country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" homepage="https://radiogeneration.co.ke/",Radio Generation Kenya 88.8
 https://stream-158.zeno.fm/f3wvbbqmdg8uv
-#EXTINF:0,Radio Safari Kenya country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" tags="christian,hits,news,pop",Radio Safari Kenya
 https://stream.zeno.fm/t65cszbgunhvv
-#EXTINF:0,Easy FM 101.5 country="Kenya" countrycode="KE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="english" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="soul" homepage="https://zeno.fm/",Easy FM 101.5
 https://stream.zeno.fm/wvw02zaqpxquv
-#EXTINF:0,Aldai Radio country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" tags="afrobeat,news,pop,talk",Aldai Radio
 https://stream.zeno.fm/sojbskv8s10vv
-#EXTINF:0,Campus Radio Kenya country="Kenya" countrycode="KE" codec="AAC"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://i0.wp.com/www.campusradio.co.ke/wp-content/uploads/2019/09/2-CRK-Official-Logo-1.png?fit=307%2C138&ssl=1" country="Kenya" codec="AAC" bitrate="128" stream_type="aac_direct" homepage="https://www.campusradio.co.ke/",Campus Radio Kenya
 https://stream.zenolive.com/mayn36v1v8quv.aac
-#EXTINF:0,R MARIA KENYA country="Kenya" countrycode="KE" codec="AAC+"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="AAC+" bitrate="64" stream_type="generic" tags="classical" homepage="http://dreamsiteradiocp2.com:8092/",R MARIA KENYA
 http://dreamsiteradiocp2.com:8092/
-#EXTINF:0,Radio47 country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://yt3.googleusercontent.com/a3-veb-GPFI4o15P_DyjAXssVg_TTKGAjdgsWL_Iuvev83rzTB3xUfmoMxrMkbpNfO9IuFmT=s900-c-k-c0x00ffffff-no-rj" country="Kenya" codec="MP3" bitrate="128" homepage="https://www.radio47.fm/#!",Radio47
 https://streaming.shoutcast.com/radio-47?ver=690109
-#EXTINF:0,Mayian FM country="Kenya" countrycode="KE" codec="AAC"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="AAC" bitrate="128" tags="christian,music,news,politics",Mayian FM
 https://mayianfm-atunwadigital.streamguys1.com/mayianfm
-#EXTINF:0,Universal Health Radio (Kiswahili) country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" tvg-logo="https://universalhealthradio.org/favicon.png" country="Kenya" codec="MP3" tags="cdc,education,fda,health,news,public health,swahili,who" homepage="https://universalhealthradio.org/",Universal Health Radio (Kiswahili)
 https://radio.universalhealthradio.org/uhr-sw.mp3
-#EXTINF:0,Exclusive radio George Straight country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" homepage="https://exclusive.com/",Exclusive radio George Straight
 https://streaming.exclusive.radio/er/georgestrait/icecast.audio
-#EXTINF:0,Emmachev Radio country="Kenya" countrycode="KE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="KE" tvg-language="english" tvg-logo="https://emmachev.com/wp-content/uploads/2022/07/Emmachev-Radio-Logo-1.jpg" country="Kenya" codec="AAC" bitrate="128" stream_type="mp3_direct" tags="alternative,urban" homepage="https://emmachev.com/emmachev-radio/",Emmachev Radio
 https://radio.emmachev.com/listen/emmachev-radio/radio.mp3
-#EXTINF:0,FEEL JAH country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="http://solid9.streamupsolutions.com:8018/stream",FEEL JAH
 http://solid9.streamupsolutions.com:8018/stream
-#EXTINF:0,George Jones country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2021/02/Exclusively-Kylie-Minogue.jpg" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" homepage="https://play.exclusive.radio/",George Jones
 https://streaming.exclusive.radio/er/georgejones/icecast.audio
-#EXTINF:0,Juja FM country="Kenya" countrycode="KE" language="american english,english,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="american english,english,swahili" tvg-logo="http://repentandpreparetheway.org/favicon.ico" country="Kenya" codec="MP3" bitrate="192" stream_type="generic" homepage="http://repentandpreparetheway.org/",Juja FM
 http://node-10.zeno.fm/5w8y7wcf9x8uv?zs=xwoBg8DVTx2jYRhHsWgHXw&rj-ttl=5&rj-tok=AAABgnKqVSgAmEHnh12jXuZhAw
-#EXTINF:0,REPLAY NEWS - Kiswahili country="Kenya" countrycode="KE" language="swahili" codec="MP3"
+#EXTINF:-1 tvg-country="KE" tvg-language="swahili" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-SW.png" country="Kenya" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Kiswahili
 https://replaynewssw.ice.infomaniak.ch/replaynewssw-128.mp3
-#EXTINF:0,Radio Maria Kenya - Nairobi country="Kenya" countrycode="KE" codec="AAC+"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radiomaria.co.ke/",Radio Maria Kenya - Nairobi
 http://dreamsiteradiocp5.com:8069/stream
-#EXTINF:0,Radio Maria Kenya Kisumu country="Kenya" countrycode="KE" codec="AAC+"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radiomaria.co.ke/",Radio Maria Kenya Kisumu
 http://dreamsiteradiocp5.com:8129/stream
-#EXTINF:0,Radio BlueSky country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="192" stream_type="generic" tags="autodj mix" homepage="https://bluesradio.gr",Radio BlueSky
 http://server32622.streamplus.de:10778/stream
-#EXTINF:0,Radio Bluemoon country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://blueradio.co.ke",Radio Bluemoon
 http://cast1.torontocast.com:1290/stream
-#EXTINF:0,Radio44 Kenya country="Kenya" countrycode="KE" codec="MP3"
+#EXTINF:-1 tvg-country="KE" country="Kenya" codec="MP3" tags="folk",Radio44 Kenya
 https://main.smanelcast.com:8030/radio.mp3

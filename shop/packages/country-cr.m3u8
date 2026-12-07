@@ -1,84 +1,84 @@
 #EXTM3U
 # PACK: 哥斯达黎加电台包
-#EXTINF:0,95.5 Jazz country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/27408.v8.png" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="instrumental,jazz,latin jazz" homepage="https://www.facebook.com/955jazz",95.5 Jazz
 https://streaming.radio.co/s36bd2a451/listen
-#EXTINF:0,Radio Hit country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="64" tags="classical" homepage="https://1047hit.com/",Radio Hit
 https://live.turadio.stream:7004/stream?type=http&nocache=596
-#EXTINF:0,Teletica Radio country="Costa Rica" countrycode="CR" language="spanish" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,pop,pop rock" homepage="https://www.teletica.com/",Teletica Radio
 https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8
-#EXTINF:0,Radio Casino 98.3FM country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiocasino.net/",Radio Casino 98.3FM
 https://host.rowrigo.com/listen/radiocasino/radiocasino
-#EXTINF:0,Radio Musical 97.5 country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-logo="https://radiomusical.com/wp-content/uploads/2020/11/logo-musical.png" country="Costa Rica" codec="MP3" bitrate="64" stream_type="generic" homepage="https://radiomusical.com/",Radio Musical 97.5
 https://live.turadio.stream:7005/stream?type=http&nocache=596
-#EXTINF:0,Classics Pop & Rock country="Costa Rica" countrycode="CR" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CR" tvg-language="english,spanish" tvg-logo="https://static.wixstatic.com/media/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg/v1/fill/w_510,h_510,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg" country="Costa Rica" codec="AAC" bitrate="128" stream_type="generic" tags="70s,80s,90s,oldies,rock,pop,pop classic" homepage="https://www.classicspoprock.com/",Classics Pop & Rock
 http://c9.radioboss.fm:8035/stream
-#EXTINF:0,Planet 107.5 country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" homepage="https://planet1075.com/",Planet 107.5
 https://stream20.usastreams.com/8094/stream
-#EXTINF:0,103 (FM 103.1) country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://mmo.aiircdn.com/943/63d062c743beb.png" country="Costa Rica" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="hits,music,urban" homepage="https://www.crc.cr/crc103-1/",103 (FM 103.1)
 https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac
-#EXTINF:0,CLUB DANCE MUSIC country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FjzOzGtt3a2s_feaaAtASbR2wIxZEDnx6tYu91XxoAr0%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURncl9MWTZBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURnNzZLSHNRb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE3MTI3NjU4ODUwMDA.webp&w=1920&q=70" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,house,trance" homepage="https://zeno.fm/radio/ClubDanceMusic/",CLUB DANCE MUSIC
 https://stream.zeno.fm/5x4sda9kxtzuv
-#EXTINF:0,Radio Dos (2) Costa Rica country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://radiodos.com/assets/LogoRadio2.svg" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,80s,90s,blues,rock,country,hits" homepage="https://radiodos.com/",Radio Dos (2) Costa Rica
 https://s5.radio.co/sd515b7b34/listen
-#EXTINF:0,Faro del Caribe 97.1 FM y 1080 AM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://www.farodelcaribe.org/images/emisoras-cintillo.png" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,family,religion" homepage="https://www.farodelcaribe.org/",Faro del Caribe 97.1 FM y 1080 AM
 https://sp.unoredcdn.net/8032/stream
-#EXTINF:0,Urbano 106 - 105.9 FM - San José， Costa Rica country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://i0.wp.com/www.urbano106.com/wp-content/uploads/2018/10/LOGO-PARA-WEBS.png" country="Costa Rica" codec="AAC+" bitrate="64" stream_type="generic" tags="105.9 fm,centroamerica,costa rica,reggae,entertainment,spanish,hip-hop,youth,music,urban,rnb,r&b/urban,san jose,urban music,urbana,urbano 106" homepage="https://www.urbano106.com/",Urbano 106 - 105.9 FM - San José, Costa Rica
 https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
-#EXTINF:0,Radio María Costa Rica - 100.7 FM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" bitrate="64" stream_type="generic" tags="catholic,religion,talk" homepage="http://www.radiomaria.cr/",Radio María Costa Rica - 100.7 FM
 http://dreamsiteradiocp2.com:8044/stream
-#EXTINF:0,Influencia Positiva Radio country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-logo="https://nexotuner.net/wp-content/uploads/2026/05/NUEVOLOGORADIOINFUENCIA.jpg" country="Costa Rica" codec="MP3" bitrate="128" homepage="https://influenciapositivaradiocr.com/",Influencia Positiva Radio
 https://panel.gruponovaradial.com/listen/influencia_positiva_radio/radio.mp3
-#EXTINF:0,Tiquicia Rock country="Costa Rica" countrycode="CR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="english,spanish" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,rock,metal" homepage="https://tiquiciarock.com/",Tiquicia Rock
 https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
-#EXTINF:0,FRECUENCIA CCI country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://static.wixstatic.com/media/8b4d79_81c53da55c504638ab0a4fc8cdd084cb~mv2.png/v1/fill/w_513,h_326,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Naranja-blanco-1000x800-transparente.png" country="Costa Rica" codec="MP3" bitrate="192" tags="christian,gospel" homepage="https://www.frecuenciacci.com/",FRECUENCIA CCI
 https://streaming.radio.co/s6729aeaac/listen
-#EXTINF:0,Radio Sinfonola country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" bitrate="64" tags="80s,latin,oldies" homepage="https://radiosinfonola.com/",Radio Sinfonola
 https://live.turadio.stream:7006/
-#EXTINF:0,Azul 99.9 FM country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://mmo.aiircdn.com/943/63d062c6d0e2c.png" country="Costa Rica" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="ballads,entertainment,romantic,pop" homepage="https://www.crc.cr/crc999/",Azul 99.9 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
-#EXTINF:0,959 Conexion country="Costa Rica" countrycode="CR" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="Spanish" tvg-logo="https://mmo.aiircdn.com/943/63f52a962ce60.png" country="Costa Rica" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="alternative,rock,hits,pop" homepage="https://www.crc.cr/crc959/player/",959 Conexion
 https://29308.live.streamtheworld.com/CRC_959AAC.aac?_=
-#EXTINF:0,Radio Frecuencia Tierra country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://www.frecuenciatierra.com/wp-content/uploads/2012/11/cropped-cuadrado-125-x-1251-180x180.png" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="costa rica" homepage="http://www.frecuenciatierra.com/",Radio Frecuencia Tierra
 http://68.235.35.243:9008/stream
-#EXTINF:0,Colosal FM 88.3 country="Costa Rica" countrycode="CR" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://colosalstereo.com/IMG/BotonRadio.png" country="Costa Rica" codec="AAC" bitrate="5310" hls="1" stream_type="hls" tags="entertainment,latin,variety,pop en espanol e ingles,salsa,tropical" homepage="https://colosalstereo.com/#",Colosal FM 88.3
 https://5eac7b031d945.streamlock.net/canal3/canal3/playlist.m3u8
-#EXTINF:0,Super Radio 102.3 country="Costa Rica" countrycode="CR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="english,spanish" tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/159483f7bfc97d1739e349a93daa2baa.jpg" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="hits,jazz,rock" homepage="http://emisorascostarica.com/super-radio-1023-fm",Super Radio 102.3
 http://superradio.rtvhd.net:8010/stream/1/
-#EXTINF:0,IQ Radio country="Costa Rica" countrycode="CR" language="english,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="english,spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s50287q.png" country="Costa Rica" codec="AAC+" bitrate="112" stream_type="generic" tags="alternative,costa rica,pop,rock" homepage="http://www.iqmedios.com/",IQ Radio
 http://rtvhd.net:9942/;stream/1
-#EXTINF:0,Radio Revolución country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://zeno.fm/radio/radio-revolucion-maai/",Radio Revolución
 https://stream.zeno.fm/ftcx2988uwzuv
-#EXTINF:0,Dabar country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="192" stream_type="generic" homepage="https://dabarradio.org/",Dabar
 https://a1.asurahosting.com:8720/radio.mp3
-#EXTINF:0,Tamarindo Radio country="Costa Rica" countrycode="CR" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="Spanish" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="80s rock,rock,oldies" homepage="https://tamarindoradio.com/",Tamarindo Radio
 http://s1.voscast.com:11392/stream
-#EXTINF:0,Osa Radio Online country="Costa Rica" countrycode="CR" codec="AAC"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="AAC" bitrate="192" stream_type="generic" homepage="https://onlineosaradio.blogspot.com/",Osa Radio Online
 https://radioscr.digitaltvcr.xyz/listen/osaonline/osaradio
-#EXTINF:0,Mundo Rock Radio country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-logo="https://radio.mundorockcr.com/wp-content/uploads/2021/08/LogoLogout.png" country="Costa Rica" codec="MP3" bitrate="96" stream_type="generic" homepage="https://radio.mundorockcr.com/",Mundo Rock Radio
 https://as100.globalhost1.com/8046/stream
-#EXTINF:0,Columbia Estéreo 92.7 FM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://columbiaestereo.com/wp-content/uploads/2022/09/fndo-rosa-05-2-768x244.png" country="Costa Rica" codec="MP3" bitrate="96" stream_type="generic" tags="ballads,baladas en ingles,romantic" homepage="https://columbiaestereo.com/",Columbia Estéreo 92.7 FM
 https://s5.radio.co/sca838cc60/listen
-#EXTINF:0,IQ Radio 105.5 FM country="Costa Rica" countrycode="CR" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="AAC+" bitrate="112" stream_type="generic" homepage="http://www.iqmedios.com/",IQ Radio 105.5 FM
 http://rtvhd.net:9942/;
-#EXTINF:0,Nueve Cuatro Siete - 94.7 FM country="Costa Rica" countrycode="CR" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-logo="https://mmo.aiircdn.com/943/63d062c76c332.png" country="Costa Rica" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="international" homepage="https://www.crc.cr/crc947/",Nueve Cuatro Siete - 94.7 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140
-#EXTINF:0,1047hit country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="64" stream_type="generic" homepage="https://1047hit.com/",1047hit
 https://live.turadio.stream:7004/stream;
-#EXTINF:0,CRC 89.1 RADIO country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://mmo.aiircdn.com/943/63d05efc1bbc6.png" country="Costa Rica" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="news,sports,talk,varios" homepage="https://www.crc.cr/crc891/",CRC 89.1 RADIO
 https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
-#EXTINF:0,Dabar Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://dabarradio.org/wp-content/uploads/2017/12/cropped-favicon-90x90.png" country="Costa Rica" codec="MP3" bitrate="192" stream_type="generic" tags="christian,gospel,religion" homepage="https://dabarradio.org/",Dabar Radio
 https://a1.asurahosting.com:8720/radio.mp3/;
-#EXTINF:0,UNO RADIO country="Costa Rica" countrycode="CR" codec="MP3"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="http://radiouno.xyz",UNO RADIO
 http://ec6.yesstreaming.net:3460/stream
-#EXTINF:0,Avance Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://avanceradio.com/images/logo.svg" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="christian,biblia,familia,family,gospel,religion" homepage="https://avanceradio.com/",Avance Radio
 https://radios.solumedia.com:6512/;
-#EXTINF:0,RADIO 1075 country="Costa Rica" countrycode="CR" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-logo="http://www.radio1075.com/assets/img/basic/logo2.png" country="Costa Rica" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://www.radio1075.com/#",RADIO 1075
 http://65.60.45.74:8400/;stream/1;
-#EXTINF:0,Conexiones del Ayer country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" tags="classics,christian" homepage="http://conexionpositivaradio.com/",Conexiones del Ayer
 https://stream.conexionpositivaradio.com/listen/conexiones_del_ayer/radio.mp3
-#EXTINF:0,Radio María Costa Rica - 100.7 FM - 32 kbit/s country="Costa Rica" countrycode="CR"
+#EXTINF:-1 tvg-country="CR" country="Costa Rica" tags="various",Radio María Costa Rica - 100.7 FM - 32 kbit/s
 http://dreamsiteradiocp2.com:8044/stream/1/
-#EXTINF:0,Conexión Positiva Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" tags="christian,latina" homepage="http://conexionpositivaradio.com/",Conexión Positiva Radio
 https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
-#EXTINF:0,MCC Radio country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" country="Costa Rica" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://zeno.fm/radio/mcc-musica-cristiana-conservadora/",MCC Radio
 https://stream-178.surfernetwork.com/ufd5gasyvn0tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZmQ1Z2FzeXZuMHR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhNX212S084UUZDc2JORmFPcDVGWlEiLCJpYXQiOjE3OTA4MTUwMjIsImV4cCI6MTc5MDgxNTA4Mn0.rg582h_96ChvVXpoKiBx69HTzV3_YZXWvGngTGNwwQw

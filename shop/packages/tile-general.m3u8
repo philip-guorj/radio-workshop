@@ -1,346 +1,346 @@
 #EXTM3U
 # PACK: 综合电台包
-#EXTINF:0,RTL country="France" countrycode="FR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" country="France" codec="AAC" bitrate="64" hls="1" stream_type="hls" tags="generaliste" homepage="https://www.rtl.fr/",RTL
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
-#EXTINF:0,TOPradio Belgium country="Belgium" countrycode="BE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="English" tvg-logo="https://www.topradio.be/favicons/favicon-96x96.png" country="Belgium" codec="MP3" bitrate="192" tags="dance,mixed" homepage="https://www.topradio.be/",TOPradio Belgium
 http://str.topradio.be/topradio.mp3
-#EXTINF:0,RTBF La Première country="Belgium" countrycode="BE" language="French" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://assets.maradio.be/stationimages/1103_programme_image.png" country="Belgium" codec="AAC" stream_type="generic" tags="generaliste" homepage="https://www.rtbf.be/lapremiere",RTBF La Première
 https://redbeemedia.streamabc.net/redbm-lapremiere-aac-128-7561067
-#EXTINF:0,France inter icecast country="France" countrycode="FR" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="AAC" bitrate="192" stream_type="aac_direct" tags="generalist,news" homepage="https://www.radiofrance.fr/franceinter",France inter icecast
 https://icecast.radiofrance.fr/franceinter-hifi.aac?id=radiofrance
-#EXTINF:0,Radio Tunisia Med country="Tunisia" countrycode="TN" codec="MP3"
+#EXTINF:-1 tvg-country="TN" tvg-logo="https://www.wix.com/favicon.ico" country="Tunisia" codec="MP3" bitrate="128" stream_type="generic" tags="generaliste,monde" homepage="https://radiotunisiamed.wixsite.com/radiotunisiamed",Radio Tunisia Med
 https://azuracast.conceptradio.fr:8000/radio.mp3
-#EXTINF:0,Agaune Radio country="Switzerland" countrycode="CH" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="french" tvg-logo="https://www.agaune.radio/upload/design/69a67c2b9ba951.58189328.png" country="Switzerland" codec="MP3" bitrate="128" stream_type="generic" tags="general" homepage="https://www.agaune.radio/",Agaune Radio
 https://stream.zeno.fm/0r0xa792kwzuv
-#EXTINF:0,_Wawa Radio 101.2 FM country="China" countrycode="CN" language="chinese,english" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese,english" country="China" codec="MP3" bitrate="256" stream_type="generic" tags="dance,punk,mixed" homepage="https://xn--tmz.xn--6frz82g/",_Wawa Radio 101.2 FM
 https://xn--tmz.xn--6frz82g/streams
-#EXTINF:0,# RdMix Italo Disco 80s country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://static.wixstatic.com/media/f361b3_12e18c80af1f44a283eb3115b0ddd750~mv2.jpg" country="Canada" codec="MP3" bitrate="192" stream_type="generic" tags="1980,80s,1980s hits,anni 80,oldies,dance,club hits,pop,dj mix,electronic,hits,italo dance,italo-disco,italy,local radio,mixed,music,public radio,radio anni 80" homepage="https://radiodimensionemix.torontocast.stream/",# RdMix Italo Disco 80s
 https://cast1.torontocast.com:2130/stream
-#EXTINF:0,Bel RTL country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://rtlmedias.rtl.be/GED/webradios/logo_belrtl.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="generaliste" homepage="https://www.belrtl.be/index-bel-rtl.htm",Bel RTL
 http://broadcast.infomaniak.ch/belrtl-mp3-192.mp3
-#EXTINF:0,SWU FM country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://rinse.fm/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,mixed,techno,uk garage" homepage="https://rinse.fm/channels/swu/",SWU FM
 https://admin.stream.rinse.fm/proxy/swu/stream
-#EXTINF:0,MEGARADIOmix country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://megaradiomix.de/favicon.ico" country="Germany" codec="MP3" bitrate="192" tags="dance,house,mixed music,top 40" homepage="https://megaradiomix.de/",MEGARADIOmix
 http://stream.megaradiomix.de:5050/
-#EXTINF:0,Radio UNiCC country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png" country="Germany" codec="MP3" bitrate="128" tags="alternative,university radio,mixed,pop,rock" homepage="http://www.radio-unicc.de/",Radio UNiCC
 http://stream.radio-unicc.de:8000/unicc_hq.mp3
-#EXTINF:0,BesteFM Lounge country="Germany" countrycode="DE" language="English, German, Turkish" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English, German, Turkish" tvg-logo="https://bestefm.com/assets/favicon.ico' type='image/x-icon" country="Germany" codec="MP3" bitrate="192" tags="dance,hits,lounge,mixed,pop,remix,shisa-lounge" homepage="https://bestefm.com/",BesteFM Lounge
 http://stream.epic-lounge.com/shisha-lounge?ref=streema
-#EXTINF:0,Armin van Buuren (Record) country="Russia" countrycode="RU" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://www.radiobells.com/stations/recordarmin.webp" country="Russia" codec="AAC" stream_type="aac_direct" tags="club dance electronic house trance,club house trance dance,deejay remix,remixed,remixes,trance" homepage="https://www.radiorecord.ru/station/armin",Armin van Buuren (Record)
 https://radiorecord.hostingradio.ru/armin96.aacp
-#EXTINF:0,⁡⁡⁡建平综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2016/0406/20160406155909145.jpg" country="China" codec="MP3" tags="general" homepage="https://www.jprmt.cn/",⁡⁡⁡建平综合广播
 https://lhttp-hw.qtfm.cn/live/15318332/64k.mp3
-#EXTINF:0,章贡综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://www.fm160.com/201911/27/2019112716510747226.jpg" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://sj.qq.com/appdetail/com.jxmfkj.www.company.zgfb",章贡综合广播
 http://218.95.14.41:8030/ch0.m3u8
-#EXTINF:0,Kicks Fm country="United Kingdom" countrycode="GB" language="Polish" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Polish" country="United Kingdom" codec="MP3" bitrate="160" stream_type="generic" tags="general" homepage="https://www.kicks.fm/",Kicks Fm
 https://s6.citrus3.com:8452/stream
-#EXTINF:0,Multimedios Rincón FM 107.7 - Fray Bentos country="Uruguay" countrycode="UY" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="UY" tvg-language="english,spanish" tvg-logo="https://multimediosrincon.com.uy/wp-content/uploads/2023/03/cropped-cropped-Rs-32x32.png" country="Uruguay" codec="MP3" bitrate="128" stream_type="generic" tags="general" homepage="https://multimediosrincon.com.uy/",Multimedios Rincón FM 107.7 - Fray Bentos
 https://rincon2-zikoxweb.radioca.st/stream
-#EXTINF:0,Radio Social.net.ua country="Ukraine" countrycode="UA" language="ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" tvg-logo="https://radio.social.net.ua/static/favicon.png" country="Ukraine" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="mixed" homepage="https://radio.social.net.ua/",Radio Social.net.ua
 http://radio.social.net.ua/live.mp3
-#EXTINF:0,Radio Pulsar Katiola country="Ivory Coast" countrycode="CI" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="CI" tvg-language="french" tvg-logo="https://radiopulsarkatiola.vestaradio.eu/uploads/temp/logos/logo_2776_1030_1786630814_11fe93.jpg" country="Ivory Coast" codec="MP3" bitrate="320" tags="generalist,ivory coast,katiola" homepage="https://radiopulsarkatiola.vestaradio.eu/",Radio Pulsar Katiola
 https://stream10.vestaradio.com/RADIO-PULSAR-KATIOLA
-#EXTINF:0,双流综合广播·空港之声 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2018/0911/20180911032019.jpeg" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://www.sltv.net/",双流综合广播·空港之声
 http://222.209.86.154:1009/hls/main/playlist.m3u8
-#EXTINF:0,Republic Radio country="Greece" countrycode="GR" language="english,greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english,greek" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="g+i=,mixed" homepage="http://www.republicradio.gr/",Republic Radio
 http://netradio.live24.gr/republicthess
-#EXTINF:0,Global Sport SUISSE country="Switzerland" countrycode="CH" codec="AAC+"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://www.globalsport.ch/uploads/images/site/logo_global_2022.png" country="Switzerland" codec="AAC+" bitrate="96" stream_type="icecast" tags="rock 80s disco various mixed top40 radio" homepage="https://www.globalsport.ch/",Global Sport SUISSE
 http://live7.avf.ch:8000/globalfm
-#EXTINF:0,滦平综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://xlptyb.hebyun.com.cn/upload/app/image/32e8715d8d45470e81c8deb027851e30.png" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.hebyun.com.cn/html/download.html?siteId=877be038eb69416ab63fc62b1a1c8311",滦平综合广播
 https://jwplay.hebyun.com.cn/live/FM978/1500k/tzwj_video.m3u8
-#EXTINF:0,平顶山综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="general" homepage="http://www.pdsrtv.cn/",平顶山综合广播
 https://lhttp.qtfm.cn/live/5022420/64k.mp3
-#EXTINF:0,河北综合广播 高清 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/sso/198/1628754080641_zdI8Dh_mC.png" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.hebtv.com/",河北综合广播 高清
 https://satellitepull.cnr.cn/live/wxhebzhgb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174814184394876&wsIPSercert=302e928c9e06924943d63c021170d763
-#EXTINF:0,克拉玛依汉语综合广播 FM92.6 AM1179 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://news.kelamayi.com.cn/klmy-rmt-h5/assets/logo-Csc5nXGU.png" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://news.kelamayi.com.cn/klmy-rmt-h5/#/pages/index/index",克拉玛依汉语综合广播 FM92.6 AM1179
 https://live-news.kelamayi.com.cn/hls/k926/index.m3u8
-#EXTINF:0,FM Latidos 95.1 - General Pico country="Argentina" countrycode="AR" language="español argentina,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,spanish" tvg-logo="https://play-lh.googleusercontent.com/pi0zNBqKH8E-HykMkmCwXvx4TbQ3G2MaDS0frkSDqsKrzgayvkLiID_2ACv_ZJKf4A" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="argentina,general pico,la pampa,radios pampeanas" homepage="https://latidosnoticias.com.ar/",FM Latidos 95.1 - General Pico
 https://streamconex.com:8150/stream
-#EXTINF:0,Rewmi FM 97.5 Dakar country="Senegal" countrycode="SN" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="SN" tvg-language="french" country="Senegal" codec="MP3" bitrate="128" stream_type="generic" tags="general" homepage="https://www.rewmi.com/",Rewmi FM 97.5 Dakar
 https://stream-61.zeno.fm/nkzsqg16t8quv
-#EXTINF:0,永昌综合广播FM106.2 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://nginx-ycx.xgsyun.com/ycx/site1/resource/tv/ycx/202508/19/53f9e87f-77c0-4f0e-99d8-6d86c5e736c8.jpg" country="China" codec="UNKNOWN" bitrate="2560" hls="1" tags="general" homepage="https://nginx-ycx.xgsyun.com/ycx/site1/resource/app/template/router/index.html?data=eyJyb290VXJsIjoiaHR0cHM6Ly93YW4teWN4Lnhnc3l1bi5jb20vYXBwLyIsInR5cGUiOjAsImNoYW5uZWwiOjEsInR2U3R5bGUiOjIsImNvbElkIjoyNjUsImlzU2hhcmUiOjEsImFwcElkIjoxLCJzaXRlSUQiOjEsInNpdGVJZCI6MSwic3lzdGVtVHlwZSI6MCwiYXBwVmVyc2lvbiI6IjMuMi4xIiwid3hBcHBJZCI6Ind4OWYxM2EzZmIyZTQ3OWNiMiJ9",永昌综合广播FM106.2
 https://play.kankanlive.com/live/1770863457995110.m3u8
-#EXTINF:0,RTR | 32k AAC+ country="Switzerland" countrycode="CH" language="romansh" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="romansh" tvg-logo="https://download-media.srf.ch/world/image/audio/2020/07/45780e322f604be8973867ee03cf88e6.png" country="Switzerland" codec="AAC" bitrate="96" stream_type="generic" tags="alpine traditional music,commercial free,culture,graubunden regional folk music,mixed programming,romansh-language pop,swiss folk music" homepage="https://www.rtr.ch/audio",RTR | 32k AAC+
 https://stream.srg-ssr.ch/m/rr/aacp_32
-#EXTINF:0,Grooveline Radio country="Netherlands" countrycode="NL" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://grooveline.org/grooveline_logo.png" country="Netherlands" codec="OGG" bitrate="192" tags="ambient,dance,electronic,house,mixed,techno" homepage="https://grooveline.org/",Grooveline Radio
 http://radio.grooveline.org:8000/auto
-#EXTINF:0,RTL - France country="France" countrycode="FR" language="francaise,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="francaise,french" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" country="France" codec="MP3" bitrate="128" tags="generaliste" homepage="https://onlineradiofm.com/fr/station/rtl/",RTL - France
 https://icecast.funradio.fr/rtl-1-44-64
-#EXTINF:0,会宁综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/da/31/39da31f6-ef91-35b7-01ee-5533094d504e/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/400x400ia-75.webp" country="China" codec="UNKNOWN" bitrate="2560" hls="1" tags="general" homepage="https://apps.apple.com/cn/app/%E4%BC%9A%E5%AE%81%E8%9E%8D%E5%AA%92/id1492881278",会宁综合广播
 https://play.kankanlive.com/live/1721805639071291.m3u8
-#EXTINF:0,Cadena SER - Radio Zamora country="Spain" countrycode="ES" language="castilian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="castilian,spanish" tvg-logo="https://cadenaser.com/pf/resources/img/favicon.png?d=325" country="Spain" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="advertising,benavente,castilla y leon,culture,entertainment,espana,generalist,sports,news,politics,politics & current affairs,progressive,provincial,regional,regional radio,spain,talk,zamora" homepage="https://cadenaser.com/radio-zamora/",Cadena SER - Radio Zamora
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ZAMORA.mp3
-#EXTINF:0,Lofty Community Media country="Australia" countrycode="AU" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-logo="https://lofty.org.au/wp-content/uploads/2017/11/Loftyavatar-300x300.png" country="Australia" codec="AAC" bitrate="24" tags="adelaide hills,australian,christian,community access media,country,folk,football,funk,hfl,jazz,news,mixed genre,mount barker,music,pop,rock,south australia,sport,talk" homepage="https://lofty.org.au/",Lofty Community Media
 https://stream01.sigile.net/lofty-48-aac
-#EXTINF:0,InfoPico Radio 99.9 - General Pico country="Argentina" countrycode="AR" language="español argentina,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,spanish" tvg-logo="https://play-lh.googleusercontent.com/UVUAYYTmuoiVxEBXQuXgenelHFdScpeSFldgSl6uv0EHYFCqFaNO01OH55PhhoAN9FQ" country="Argentina" codec="MP3" bitrate="64" stream_type="generic" tags="argentina,general pico,la pampa,radios pampeanas" homepage="https://www.infopico.com/radio/",InfoPico Radio 99.9 - General Pico
 https://streaming3.locucionar.com/proxy/infopico999?mp=%2Fstream
-#EXTINF:0,湖南综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://www.hnradio.com/",湖南综合广播
 http://a.live.hnradio.com/xwpd/radio120k_xwpd.m3u8?auth_key=1588751187-0-0-f1675340b0cec8720747b81d8dfc9e99
-#EXTINF:0,梁山广播电视台综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1762742634211_Yk6s0fCvF.png" country="China" codec="MP3" tags="general" homepage="https://www.jnnews.tv/xianqu/liangshan/index.html",梁山广播电视台综合广播
 https://lhttp-hw.qtfm.cn/live/20500235/64k.mp3
-#EXTINF:0,崇礼综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2021/0408/20210408090016.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.qingting.fm/radios/20500100",崇礼综合广播
 https://lhttp-hw.qtfm.cn/live/20500100/64k.mp3
-#EXTINF:0,沧州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2015/0213/201502131524050.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.qingting.fm/radios/5022536",沧州综合广播
 https://lhttp-hw.qtfm.cn/live/5021901/64k.mp3
-#EXTINF:0,FM98.3如皋人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2017/0228/2017022811583045.jpg" country="China" codec="MP3" tags="general" homepage="https://top.chinaz.com/site_www.cpcrugao.cn.html",FM98.3如皋人民广播电台
 https://lhttp-hw.qtfm.cn/live/20207734/64k.mp3
-#EXTINF:0,吴江综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="general" homepage="https://www.wjdaily.com/",吴江综合广播
 https://lhttp.qtfm.cn/live/5022050/64k.mp3
-#EXTINF:0,Cairns FM 89.1 - Cairns - 89.1 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/Vj5VY7h/299859000-186312273786885-4195041568900575714-n.jpg" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="community radio,mixed" homepage="https://www.cairnsfm891.org.au/",Cairns FM 89.1 - Cairns - 89.1 FM (MP3)
 http://radio12.shoutcast.net.au:2020/stream/8008
-#EXTINF:0,Radio Couleur Sud country="France" countrycode="FR" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://www.radiocouleursud.fr/favicon.ico" country="France" codec="MP3" bitrate="320" tags="generaliste" homepage="https://www.radiocouleursud.fr/",Radio Couleur Sud
 http://ecmanager4.pro-fhi.net:2210/stream
-#EXTINF:0,Radio SRF 1 Graubünden | 32k AAC+ country="Switzerland" countrycode="CH" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" tvg-logo="https://download-media.srf.ch/world/image/audio/2015/07/f10f17ef7b4c4befbebe7f8f6b5dd943.png" country="Switzerland" codec="AAC" bitrate="128" stream_type="generic" tags="commercial free,culture,mixed programming,pop" homepage="https://www.srf.ch/audio/regionaljournal-graubuenden",Radio SRF 1 Graubünden | 32k AAC+
 https://stream.srg-ssr.ch/m/regi_gr/aacp_32
-#EXTINF:0,Radio Estrella Trujillo (102.7 Trujillo) country="Peru" countrycode="PE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="Peru" codec="AAC+" bitrate="64" stream_type="generic" tags="generalist" homepage="http://radioestrellaperu.com/Trujillo/",Radio Estrella Trujillo (102.7 Trujillo)
 https://radio.datahost.pe/9660/stream
-#EXTINF:0,Multimedios Rincón AM 1510 - Fray Bentos country="Uruguay" countrycode="UY" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="UY" tvg-language="spanish" tvg-logo="https://scontent.fmvd2-1.fna.fbcdn.net/v/t39.30808-6/337384218_1595585237572448_8701487168143709854_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oMl_JwxkgOQQ7kNvgFRKET9&_nc_ht=scontent.fmvd2-1.fna&oh=00_AYDVOWlfjxf-9fLoPFn84FIjQMOVEfvA0xykA6ut8bX05w&oe=66FE82EF" country="Uruguay" codec="MP3" bitrate="128" stream_type="generic" tags="general" homepage="https://multimediosrincon.com.uy/",Multimedios Rincón AM 1510 - Fray Bentos
 https://rinconam-zikoxweb.radioca.st/stream
-#EXTINF:0,Rete Uno | 32k AAC+ country="Switzerland" countrycode="CH" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="italian" tvg-logo="https://il.rsi.ch/rsi-api/resize/image/v2/public/channel/WEBVISUAL/rete-uno.png" country="Switzerland" codec="AAC" bitrate="88" stream_type="generic" tags="blues,classical,commercial free,culture,folk,hip-hop,italian singer-songwriter,jazz,mixed programming,pop,rock" homepage="https://www.rsi.ch/audio/rete-uno/",Rete Uno | 32k AAC+
 https://stream.srg-ssr.ch/m/reteuno/aacp_32
-#EXTINF:0,Radio Cristal country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.radiocristal.org/templates/sandal/favicon.ico" country="France" codec="MP3" bitrate="192" stream_type="generic" tags="generaliste" homepage="http://www.radiocristal.org/",Radio Cristal
 http://stream.inovacast.fr:8888/stream
-#EXTINF:0,Radio SRF 1 Zentralschweiz | 32k AAC+ country="Switzerland" countrycode="CH" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" tvg-logo="https://download-media.srf.ch/world/image/audio/2015/07/f10f17ef7b4c4befbebe7f8f6b5dd943.png" country="Switzerland" codec="AAC" bitrate="88" stream_type="generic" tags="commercial free,culture,mixed programming,pop" homepage="https://www.srf.ch/audio/regionaljournal-zentralschweiz",Radio SRF 1 Zentralschweiz | 32k AAC+
 https://stream.srg-ssr.ch/m/regi_zentr/aacp_32
-#EXTINF:0,定陶人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://m.yybnet.net/heze/dingtao/",定陶人民广播电台
 https://ls.qingting.fm/live/20211680/64k.m3u8
-#EXTINF:0,金州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://tieba.baidu.com/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="https://tieba.baidu.com/f?kw=%E9%87%91%E6%99%AE%E6%96%B0%E5%8C%BA%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0",金州综合广播
 https://ls.qingting.fm/live/15318307/64k.m3u8
-#EXTINF:0,池州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://www.chiznews.com/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.chiznews.com/",池州综合广播
 https://ls.qingting.fm/live/5022373/64k.m3u8
-#EXTINF:0,山西综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://www.sxrtv.com/favicon.ico" country="China" codec="UNKNOWN" bitrate="2560" hls="1" tags="general" homepage="http://www.sxrtv.com/radio/",山西综合广播
 http://radiolive.sxrtv.com/live/xinwen.m3u8
-#EXTINF:0,咸宁综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2015/0213/20150213155941313.png" country="China" codec="MP3" tags="general" homepage="https://m.hbxntv.cn/?ivk_sa=1024320u",咸宁综合广播
 https://lhttp-hw.qtfm.cn/live/5067/64k.mp3
-#EXTINF:0,Mad Mix Main country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="hits,mixed,pop,rock,variety" homepage="https://madmix.se/",Mad Mix Main
 https://mml1.prostream.se/listen/mad_mix_main/radio.mp3
-#EXTINF:0,瓦房店人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.wfdrtv.cn/",瓦房店人民广播电台
 https://ls.qingting.fm/live/20500094/64k.m3u8
-#EXTINF:0,Francais dans le monde country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" bitrate="192" tags="general" homepage="https://link.radioking.com/francaisdanslemonde",Francais dans le monde
 https://listen.radioking.com/radio/2079/stream/63043
-#EXTINF:0,寒亭人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.httv.cn/",寒亭人民广播电台
 https://ls.qingting.fm/live/4865/64k.m3u8
-#EXTINF:0,榆林综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" bitrate="2560" hls="1" tags="general" homepage="https://www.ylrb.com/2/2st/gb/index.shtml",榆林综合广播
 https://hplayer1.juyun.tv/camera/115987102.m3u8
-#EXTINF:0,开州综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://imagecdn.cqliving.com/images/app_22/cms/202204/6c4154fddfad453a9d2293c62388b899.jpg?x-oss-process=image/resize,m_fill,h_236,w_410" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.kxzc.cn/",开州综合广播
 http://183.64.174.171:10124/tlgb.m3u8
-#EXTINF:0,诸暨综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://bkimg.cdn.bcebos.com/pic/8326cffc1e178a82b90107a46a51648da9773912422e?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.zjrb.cn/",诸暨综合广播
 http://l.cztvcloud.com/channels/lantian/SXzhujiaud/128k.m3u8
-#EXTINF:0,FluxFM Listen To Berlin | 320k AAC country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/4581ce9c-54ed-47ed-9038-0e1faf8edc80_1725355133" country="Germany" codec="AAC" tags="culture,electronic,pop,mixed programming" homepage="https://www.fluxfm.de/channels/48b61669-0d2c-4620-b224-cf745c910ea1",FluxFM Listen To Berlin | 320k AAC
 https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.aac?quality=10
-#EXTINF:0,玛纳斯综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f07082838b33eba76af99a9014c0854c8?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://pcepaper.cjxww.cn/html/2025-02/14/content_1159_197335.htm",玛纳斯综合广播
 http://218.84.127.245:1027/hls/main0/playlist.m3u8
-#EXTINF:0,固镇人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1640338349240_eAOwXbvyQ.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.guzhen.gov.cn/gzdt/spxw/index.html",固镇人民广播电台
 https://lhttp-hw.qtfm.cn/live/20500125/64k.mp3
-#EXTINF:0,云霄综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2022/0323/20220323030008.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.zzyxxw.com/",云霄综合广播
 https://lhttp-hw.qtfm.cn/live/20500106/64k.mp3
-#EXTINF:0,盘锦综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://p6.itc.cn/q_70/images03/20210306/7288746bdad348c49cd2f97bf0d1e39f.png" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="general" homepage="https://www.panjin.gov.cn/",盘锦综合广播
 http://live.xmcdn.com/live/348/64.m3u8
-#EXTINF:0,沛县综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1678698590276_TBu3AmsAB.png" country="China" codec="MP3" tags="general" homepage="https://peixian.cm.jstv.com/index.html?topid=22678",沛县综合广播
 https://lhttp.qtfm.cn/live/20500173/64k.mp3
-#EXTINF:0,利津县融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1648107664963_bjTq_UCZC.png" country="China" codec="MP3" tags="general" homepage="https://shouyou.3dmgame.com/android/193465.html",利津县融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/20500138/64k.mp3
-#EXTINF:0,应城市融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1738824807903_BAyxGs1uy.jpeg" country="China" codec="MP3" tags="general" homepage="https://m.ycrmtzx.cn/",应城市融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/20500227/64k.mp3
-#EXTINF:0,Rete Tre | 32k AAC+ country="Switzerland" countrycode="CH" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="italian" tvg-logo="https://il.rsi.ch/rsi-api/resize/image/v2/public/channel/WEBVISUAL/rete-tre.png" country="Switzerland" codec="AAC" bitrate="128" stream_type="generic" tags="alternative,commercial free,culture,energetic,mixed programming,pop,upbeat" homepage="https://www.rsi.ch/audio/rete-tre/",Rete Tre | 32k AAC+
 https://stream.srg-ssr.ch/m/retetre/aacp_32
-#EXTINF:0,Radio SRF 1 Ostschweiz | 32k AAC+ country="Switzerland" countrycode="CH" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" tvg-logo="https://download-media.srf.ch/world/image/audio/2015/07/f10f17ef7b4c4befbebe7f8f6b5dd943.png" country="Switzerland" codec="AAC" bitrate="128" stream_type="generic" tags="commercial free,culture,mixed programming,pop" homepage="https://www.srf.ch/audio/regionaljournal-ostschweiz",Radio SRF 1 Ostschweiz | 32k AAC+
 https://stream.srg-ssr.ch/m/regi_ost/aacp_32
-#EXTINF:0,Radio SRF 1 Bern Freiburg Wallis | 96k AAC+ country="Switzerland" countrycode="CH" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" tvg-logo="https://download-media.srf.ch/world/image/audio/2015/07/f10f17ef7b4c4befbebe7f8f6b5dd943.png" country="Switzerland" codec="AAC" bitrate="128" stream_type="generic" tags="commercial free,culture,mixed programming,pop" homepage="https://www.srf.ch/audio/regionaljournal-bern-freiburg-wallis",Radio SRF 1 Bern Freiburg Wallis | 96k AAC+
 https://stream.srg-ssr.ch/m/regi_be_fr_vs/aacp_96
-#EXTINF:0,Radio Portales 1180 AM country="Chile" countrycode="CL" language="español chile" codec="AAC+"
+#EXTINF:-1 tvg-country="CL" tvg-language="español chile" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/263/radio-portales.59a5a520.png" country="Chile" codec="AAC+" bitrate="64" stream_type="generic" tags="generalist,news,sports" homepage="https://radioportales.cl/sitio/",Radio Portales 1180 AM
 http://audio3.tustreaming.cl:7350/stream
-#EXTINF:0,Radio 88miso country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" tvg-logo="http://radio88miso.gr/wp-content/uploads/2020/04/cropped-radio-88-miso-192x192.png" country="Greece" codec="MP3" bitrate="192" tags="mixed" homepage="http://radio88miso.gr/",Radio 88miso
 http://solid33.streamupsolutions.com:30000/stream
-#EXTINF:0,UK Hits - London (MP3) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://i.ibb.co/X5Drcgy/image.jpg" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="general programs,hits,music" homepage="http://www.ukhits.co.uk/",UK Hits - London (MP3)
 http://stream.zeno.fm/dpqrqe9nrv8uv
-#EXTINF:0,City Park Radio - Launceston - 103.7 FM / 96.5 FM (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/S35k3G5/622af1832c11ab8ba9319c86.jpg" country="Australia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="community radio,mixed" homepage="https://cityparkradio.com/",City Park Radio - Launceston - 103.7 FM / 96.5 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/7LTN.mp3
-#EXTINF:0,Radio SRF 1 Graubünden | 96k AAC+ country="Switzerland" countrycode="CH" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" tvg-logo="https://download-media.srf.ch/world/image/audio/2015/07/f10f17ef7b4c4befbebe7f8f6b5dd943.png" country="Switzerland" codec="AAC" bitrate="88" stream_type="generic" tags="commercial free,culture,mixed programming,pop" homepage="https://www.srf.ch/audio/regionaljournal-graubuenden",Radio SRF 1 Graubünden | 96k AAC+
 https://stream.srg-ssr.ch/m/regi_gr/aacp_96
-#EXTINF:0,Rete Due | 32k AAC+ country="Switzerland" countrycode="CH" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="CH" tvg-language="italian" tvg-logo="https://il.rsi.ch/rsi-api/resize/image/v2/public/channel/WEBVISUAL/rete-due.png" country="Switzerland" codec="AAC" bitrate="112" stream_type="generic" tags="classical,commercial free,culture,jazz,mixed programming,reflective,sophisticated,world" homepage="https://www.rsi.ch/audio/rete-due/",Rete Due | 32k AAC+
 https://stream.srg-ssr.ch/m/retedue/aacp_32
-#EXTINF:0,Radio Nowej Generacji country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.skladanki.net.pl/favicon.ico" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="mixed" homepage="http://www.skladanki.net.pl/",Radio Nowej Generacji
 https://s1.slotex.pl/shoutcast/7488/stream
-#EXTINF:0,安顺综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.gzastv.com/",安顺综合广播
 https://ls.qingting.fm/live/5022203/64k.m3u8
-#EXTINF:0,瑞安人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.66ruian.com/",瑞安人民广播电台
 https://ls.qingting.fm/live/1143/64k.m3u8
-#EXTINF:0,如东综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://m.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="https://m.qingting.fm/channels/20579/",如东综合广播
 https://ls.qingting.fm/live/20579/64k.m3u8
-#EXTINF:0,东营综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.hhek.cn/",东营综合广播
 https://ls.qingting.fm/live/20144/64k.m3u8
-#EXTINF:0,安康综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.aktv.com.cn/#/Login",安康综合广播
 https://ls.qingting.fm/live/5021861/64k.m3u8
-#EXTINF:0,临海人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://lhnews.zjol.com.cn/",临海人民广播电台
 https://ls.qingting.fm/live/5022437/64k.m3u8
-#EXTINF:0,黄岛综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.qwmedia.cn/web/index.html",黄岛综合广播
 https://ls.qingting.fm/live/20176/64k.m3u8
-#EXTINF:0,江宁人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="https://h5.3ch.net.cn/",江宁人民广播电台
 https://ls.qingting.fm/live/20500075/64k.m3u8
-#EXTINF:0,临汾综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://imagev2.xmcdn.com/group44/M08/7F/69/wKgKjFsHpkiCD96jAAKTVSbqo-A845.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.lfgdw.cn/",临汾综合广播
 https://live.ximalaya.com/radio-first-page-app/live/2514/64.m3u8?transcode=ts
-#EXTINF:0,Zak Radio Sicilia country="Italy" countrycode="IT" codec="MP3"
+#EXTINF:-1 tvg-country="IT" country="Italy" codec="MP3" bitrate="96" tags="mixed music,mixed programming" homepage="https://www.zakradio.ne/",Zak Radio Sicilia
 https://zakradiosicilia.radioca.st/stream#.mp3
-#EXTINF:0,六盘水综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://m.lpsntv.com/lps/index.shtml",六盘水综合广播
 https://ls.qingting.fm/live/20211616/64k.m3u8
-#EXTINF:0,永年人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.yongniannews.cn/",永年人民广播电台
 https://ls.qingting.fm/live/20212203/64k.m3u8
-#EXTINF:0,鄂州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.eznews.cn:3000/",鄂州综合广播
 https://ls.qingting.fm/live/21025/64k.m3u8
-#EXTINF:0,绍兴综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/sso/48/1689237317741_ssnuc4EFB.png!200" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.shaoxing.com.cn/",绍兴综合广播
 https://ls.qingting.fm/live/5052/64k.m3u8
-#EXTINF:0,怀来人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://zjk.hebei.com.cn/",怀来人民广播电台
 https://ls.qingting.fm/live/5022643/64k.m3u8
-#EXTINF:0,镇江综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/2012/0809/20120809031540810.jpg!200" country="China" codec="UNKNOWN" bitrate="169" hls="1" tags="general" homepage="https://www.zjmc.tv/",镇江综合广播
 https://zjtv-wshls.homecdn.com/live/64522.m3u8
-#EXTINF:0,红调频·九江综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.jjntv.cn/",红调频·九江综合广播
 https://ls.qingting.fm/live/5022729/64k.m3u8
-#EXTINF:0,朝阳县人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.cyx.gov.cn/",朝阳县人民广播电台
 https://ls.qingting.fm/live/20212211/64k.m3u8
-#EXTINF:0,City Park Radio - Launceston - 103.7 FM / 96.5 FM (AAC) country="Australia" countrycode="AU" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="English" tvg-logo="https://i.ibb.co/S35k3G5/622af1832c11ab8ba9319c86.jpg" country="Australia" codec="AAC+" bitrate="128" tags="community radio,mixed" homepage="https://cityparkradio.com/",City Park Radio - Launceston - 103.7 FM / 96.5 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/7LTNAAC.aac
-#EXTINF:0,Mad Mix Beats country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="classics,hits,mixed,pop" homepage="https://madmix.se/",Mad Mix Beats
 https://mml1.prostream.se/listen/mad_mix_beats/radio.mp3
-#EXTINF:0,温岭1036·温岭人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://wlnews.zjol.com.cn/",温岭1036·温岭人民广播电台
 https://ls.qingting.fm/live/4567/64k.m3u8
-#EXTINF:0,Mad Mix Curated country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="curated,hits,mixed,variety" homepage="https://madmix.se/",Mad Mix Curated
 https://mml2.prostream.se/listen/mad_mix_curated/radio.mp3
-#EXTINF:0,随州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.hbsztv.com/TV/szxw/",随州综合广播
 https://ls.qingting.fm/live/20853/64k.m3u8
-#EXTINF:0,珲春综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.baidu.com/favicon.ico" country="China" codec="UNKNOWN" bitrate="75" hls="1" tags="general" homepage="https://author.baidu.com/home?type=profile&action=profile&mthfr=box_share&context={%22from%22:%22dusite_sresults%22,%22uk%22:%22ASDfL6eiamqXrgnWMXo5Og%22,%22tab%22:%22video%22}",珲春综合广播
 http://stream9.jlntv.cn/hcgb/playlist.m3u8
-#EXTINF:0,柳河综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.baidu.com/favicon.ico" country="China" codec="UNKNOWN" bitrate="75" hls="1" tags="general" homepage="https://author.baidu.com/home?type=profile&action=profile&mthfr=box_share&context={%22from%22:%22dusite_sresults%22,%22uk%22:%22Yrac2l9AXG309UcwzwNIWA%22,%22tab%22:%22video%22}",柳河综合广播
 http://stream3.jlntv.cn/lhgb/playlist.m3u8
-#EXTINF:0,FluxFM Listen To Berlin | 64k MP3 country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/4581ce9c-54ed-47ed-9038-0e1faf8edc80_1725355133" country="Germany" codec="MP3" tags="culture,electronic,pop,mixed programming" homepage="https://www.fluxfm.de/channels/48b61669-0d2c-4620-b224-cf745c910ea1",FluxFM Listen To Berlin | 64k MP3
 https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.mp3?quality=1
-#EXTINF:0,遂宁综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://ls.qingting.fm/favicon.ico" country="China" codec="MP3" stream_type="hls" tags="general" homepage="http://www.snxw.com/",遂宁综合广播
 https://ls.qingting.fm/live/20182/64k.m3u8
-#EXTINF:0,永嘉综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://www.yjnet.cn/",永嘉综合广播
 http://l.cztvcloud.com/channels/lantian/SXyongjiaaud/128k.m3u8
-#EXTINF:0,Malva FM - General Pico country="Argentina" countrycode="AR" language="español argentina,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,spanish" tvg-logo="https://malvafm.com/img/icono_1656044844.png" country="Argentina" codec="AAC" bitrate="48" stream_type="generic" tags="general pico,la pampa,radios pampeanas" homepage="https://malvafm.com/",Malva FM - General Pico
 https://cdn.instream.audio/:9310/stream
-#EXTINF:0,张家口综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2024/0311/20240311125755.png" country="China" codec="MP3" tags="general" homepage="https://www.zjkgdcs.com/",张家口综合广播
 https://lhttp-hw.qtfm.cn/live/15318285/64k.mp3
-#EXTINF:0,广元综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2017/0319/20170319100642.jpeg" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://www.dzsm.com/",广元综合广播
 https://m3u8.channel.dzsm.com/nmip-media/audiolive/audio101953/playlist.m3u8
-#EXTINF:0,邹平市融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.xfdown.com/uploads/2020-5/20205251612443907.png" country="China" codec="MP3" tags="general" homepage="https://www.xfdown.com/soft/52962.html",邹平市融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/5022097/64k.mp3
-#EXTINF:0,ABC Deportes (Monterrey) - 92.1 FM / 660 AM - XHGBO-FM / XEFZ-AM - Grupo Radio Alegría - General Bravo / Monterrey， NL country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo400/13254543/13254543-1616171725832-bc089ec259eb3.jpg" country="Mexico" codec="MP3" bitrate="128" tags="92.1,92.1 fm,abc deportes,deporte,sports,general escobedo,grupo radio alegria,sport" homepage="https://www.abcdeportes.mx/",ABC Deportes (Monterrey) - 92.1 FM / 660 AM - XHGBO-FM / XEFZ-AM - Grupo Radio Alegría - General Bravo / Monterrey, NL
 https://playerservices.streamtheworld.com/api/livestream-redirect/ABC_NOTICIAS_660AM.mp3
-#EXTINF:0,Radio Libre 93.5 General Pico country="Argentina" countrycode="AR" language="español argentina,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,spanish" tvg-logo="https://streaminglocucionar.com/portal/images/logos/libre935.png" country="Argentina" codec="AAC+" bitrate="32" stream_type="generic" tags="argentina,general pico,la pampa,radios pampeanas" homepage="https://streaminglocucionar.com/portal/?p=14245",Radio Libre 93.5 General Pico
 https://streaming1.locucionar.com/proxy/libre935?mp=/stream
-#EXTINF:0,泽州广播电视台综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2018/1214/20181214100233.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.0356sh.com/news/sx/zzxw/",泽州广播电视台综合广播
 https://lhttp-hw.qtfm.cn/live/5021761/64k.mp3
-#EXTINF:0,郫都综合广播·川味965 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/sso/48/1663555515356_9bmtjuTLx.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="http://www.pdrmtzx.com/",郫都综合广播·川味965
 https://lhttp-hw.qtfm.cn/live/20500159/64k.mp3
-#EXTINF:0,九台区综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.baidu.com/favicon.ico" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://author.baidu.com/home?type=profile&action=profile&mthfr=box_share&context={%22from%22:%22dusite_sresults%22,%22uk%22:%22_p6zyab2dWY9MhITUAh-0g%22,%22tab%22:%22video%22}",九台区综合广播
 http://stream9.jlntv.cn/aac_jiutaigb/sd/live.m3u8
-#EXTINF:0,漳浦综合广播 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://pic.qtfm.cn/2016/0920/20160920114429.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.zpxww.cn/",漳浦综合广播
 https://lhttp-hw.qtfm.cn/live/5022658/64k.mp3
-#EXTINF:0,临江县综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="http://www.ljzhgd.com/index.shtml",临江县综合广播
 http://stream9.jlntv.cn/aac_linjianggb/sd/live.m3u8
-#EXTINF:0,富顺综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2021/0315/20210315012328.png" country="China" codec="MP3" tags="general" homepage="https://cbgc.scol.com.cn/channel_MTQ2T",富顺综合广播
 https://lhttp-hw.qtfm.cn/live/5022355/64k.mp3
-#EXTINF:0,宝鸡综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2017/1012/20171012035639.jpeg" country="China" codec="MP3" tags="general" homepage="http://www.baojinews.com/",宝鸡综合广播
 https://lhttp-hw.qtfm.cn/live/15318125/64k.mp3
-#EXTINF:0,赣榆综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/48/1716368234341__vnusXqXQ.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="http://www.gyxw.com/",赣榆综合广播
 https://lhttp-hw.qtfm.cn/live/20500216/64k.mp3
-#EXTINF:0,通辽汉语综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://tdrm-h5.tongliaowang.com/mio/tongliao-dev/uploads/picture/2024-11-25/a6d88098dbf833e710cc502d2599d3dd.png" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="general" homepage="https://m.liqucn.com/os/android/rj/76673.wml",通辽汉语综合广播
 https://video.tongliaowang.com:2443/live/cid2.m3u8
-#EXTINF:0,延安综合广播 country="China" countrycode="CN" language="Chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" country="China" codec="UNKNOWN" hls="1" tags="general" homepage="https://www.yanews.cn/fm/",延安综合广播
 https://srs.yanews.cn/audio/FM107-7/index.m3u8
-#EXTINF:0,赤峰综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2024/1120/20241120084356.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.hncj.com/sjrj/79227.html",赤峰综合广播
 https://lhttp-hw.qtfm.cn/live/1896/64k.mp3
-#EXTINF:0,烟台综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="general" homepage="http://radio.jiaodong.net/",烟台综合广播
 https://lhttp.qtfm.cn/live/1682/64k.mp3
-#EXTINF:0,城阳综合广播 青岛广播爱车940 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2015/0731/20150731171523884.jpg" country="China" codec="MP3" tags="general" homepage="https://app.mi.com/details?id=com.sobey.cloud.webtv.chengyang",城阳综合广播 青岛广播爱车940
 https://lhttp-hw.qtfm.cn/live/5022537/64k.mp3
-#EXTINF:0,辛集综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="general" homepage="https://www.qingting.fm/radios/5021959",辛集综合广播
 https://lhttp.qtfm.cn/live/5021959/64k.mp3
-#EXTINF:0,靖州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://lhttp.qtfm.cn/favicon.ico" country="China" codec="MP3" tags="general" homepage="https://www.qingting.fm/radios/20500011",靖州综合广播
 https://lhttp.qtfm.cn/live/20500011/64k.mp3
-#EXTINF:0,仁寿人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2016/0301/20160301150036648.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.qingting.fm/radios/5021453",仁寿人民广播电台
 https://lhttp-hw.qtfm.cn/live/5021453/64k.mp3
-#EXTINF:0,柳州综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2020/1016/20201016104442.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.lzgd.com.cn/",柳州综合广播
 https://lhttp-hw.qtfm.cn/live/21043/64k.mp3
-#EXTINF:0,大理综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/sso/198/1614907970518_TZNtYYlz9.jpeg" country="China" codec="MP3" tags="general" homepage="http://wlzb.dalitv.net/live/pc/index?liveId=234246175&shareuid=0",大理综合广播
 https://lhttp-hw.qtfm.cn/live/20207747/64k.mp3
-#EXTINF:0,巴彦淖尔综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qingting.fm/2019/0711/20190711040510.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://haokan.baidu.com/haokan/wiseauthor?app_id=1608400942284067&fr=aladdin_vid_cooperate",巴彦淖尔综合广播
 https://lhttp.qtfm.cn/live/1893/64k.mp3
-#EXTINF:0,衡阳综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/2016/0429/20160429165153303.jpg!200" country="China" codec="MP3" tags="general" homepage="http://www.hydst.com/hygdindex.html",衡阳综合广播
 https://lhttp.qtfm.cn/live/15318386/64k.mp3
-#EXTINF:0,常熟市融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2021/1008/20211008121015.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.csxww.com/",常熟市融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/2791/64k.mp3
-#EXTINF:0,常熟市融媒体中心综合广播 声动1008 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2021/1008/20211008121121.jpeg" country="China" codec="MP3" tags="general" homepage="https://www.csxww.com/",常熟市融媒体中心综合广播 声动1008
 https://lhttp-hw.qtfm.cn/live/2792/64k.mp3
-#EXTINF:0,周口综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/2023/0316/20230316045838.jpeg!200" country="China" codec="MP3" tags="general" homepage="http://www.zkxww.com/",周口综合广播
 https://lhttp.qtfm.cn/live/20212215/64k.mp3
-#EXTINF:0,FM104.7 澧县人民广播电台 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2015/1229/20151229082622360.jpg" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.lxxww.com.cn/",FM104.7 澧县人民广播电台
 https://lhttp-hw.qtfm.cn/live/15318178/64k.mp3
-#EXTINF:0,长垣广播电视台综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="http://pic.qtfm.cn/2016/1219/20161219142814871.jpg" country="China" codec="MP3" tags="general" homepage="https://www.zyjjw.cn/cy/",长垣广播电视台综合广播
 https://lhttp-hw.qtfm.cn/live/15318663/64k.mp3
-#EXTINF:0,万盛融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2023/0508/20230508021125.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://wansheng.cbg.cn/",万盛融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/15318480/64k.mp3
-#EXTINF:0,梁平融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2018/0504/20180504035705.png" country="China" codec="MP3" tags="general" homepage="https://liangping.cbg.cn/",梁平融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/20211646/64k.mp3
-#EXTINF:0,丹阳市融媒体中心综合广播 FM97.9 丹阳之声 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2021/0618/20210618110416.jpeg" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.dy001.cn/",丹阳市融媒体中心综合广播 FM97.9 丹阳之声
 https://lhttp-hw.qtfm.cn/live/20207749/64k.mp3
-#EXTINF:0,习水综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2016/0530/20160530115751500.png" country="China" codec="MP3" stream_type="mp3_direct" tags="general" homepage="https://www.zunyiol.cn/index.php?a=lists&catid=114",习水综合广播
 https://lhttp-hw.qtfm.cn/live/15318201/64k.mp3
-#EXTINF:0,庆云县融媒体中心综合广播 country="China" countrycode="CN" language="Chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="Chinese" tvg-logo="https://pic.qtfm.cn/2024/1018/20241018105820.jpeg" country="China" codec="MP3" tags="general" homepage="https://app.litenews.cn/download/R0hnK0NXS3VOK0ZyUGxRQjl3WHZaZz09",庆云县融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/5022403/64k.mp3
-#EXTINF:0,AvRack Radio :: Mixed Music countrycode="XX" codec="AAC"
+#EXTINF:-1 tvg-country="XX" codec="AAC" bitrate="256" stream_type="generic" tags="mixed alternative",AvRack Radio :: Mixed Music
 http://stream.avrackradio.com:15850/high
-#EXTINF:0,Radio Cristal Ouest Vosges countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="generic" tags="generaliste",Radio Cristal Ouest Vosges
 http://stream.inovacast.net:8888/save-ouest
-#EXTINF:0,VIB3INFORCE countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="generaliste",VIB3INFORCE
 http://manager.conceptradio.fr:2240/stream
-#EXTINF:0,Hilldene Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="mixed" homepage="http://www.radioe.net",Hilldene Radio
 http://ec2.yesstreaming.net:1630/stream
-#EXTINF:0,Radio 108 Web country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://static.wixstatic.com/media/10c032_313726babc364862a55f4a96bf36c38b%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/10c032_313726babc364862a55f4a96bf36c38b%7emv2.png" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="canale generale di intrattenimento" homepage="https://www.radio108web.com/",Radio 108 Web
 https://onair7.xdevel.com/proxy/xautocloud_ab42_890?mp=/;mp3/;
-#EXTINF:0,RADIO LAC WEB SEDAN country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" bitrate="320" stream_type="generic" tags="generaliste locale des" homepage="http://www.radiolac.ch/",RADIO LAC WEB SEDAN
 http://manager8.streamradio.fr:2220/stream
-#EXTINF:0,103.1 WMTN-LP country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="192" stream_type="generic" tags="mixed" homepage="http://sasweb.org/wmtn",103.1 WMTN-LP
 http://streams.radiomast.io/b3cfd01f-6c56-4941-9542-f17b9ac53acd
-#EXTINF:0,ENERGY Love countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streamonkey.net/favicon.ico" codec="MP3" stream_type="generic" tags="mixed variety pop",ENERGY Love
 http://frontend.streamonkey.net/energy-love/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ENERGY TikTok countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://frontend.streamonkey.net/favicon.ico" codec="MP3" stream_type="generic" tags="mixed variety",ENERGY TikTok
 http://frontend.streamonkey.net/energy-tiktokat/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radioparty.pl - DjMixes - 128 kbit/s country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="mixed",Radioparty.pl - DjMixes - 128 kbit/s
 http://s2.radioparty.pl:8000/djmixes
-#EXTINF:0,Reggae Mix Station - 192 kbit/s
+#EXTINF:-1 tags="mixed",Reggae Mix Station - 192 kbit/s
 http://france1.coollabel-productions.com:8142/stream/1/
-#EXTINF:0,popovradio country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" tags="amiga,atari,nintendo,pc,remix,remixed,retro games,sega,suno" homepage="https://popovradio.fr/",popovradio
 https://popovradio.fr/radio.mp3
-#EXTINF:0,Radio 5 100.5 - General Pico country="Argentina" countrycode="AR" language="español argentina,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="español argentina,spanish" tvg-logo="https://www.radio5fm.com/img/logo_1695051485.png" country="Argentina" codec="AAC" bitrate="32" stream_type="generic" tags="argentina,general pico,la pampa,radios pampeanas" homepage="https://www.radio5fm.com/",Radio 5 100.5 - General Pico
 https://streaming2.locucionar.com/proxy/radio5fm/stream
-#EXTINF:0,A-0 All Mixed Up - 128 kbit/s
+#EXTINF:-1 tags="mixed",A-0 All Mixed Up - 128 kbit/s
 http://ares5.radiochoice.net/1016_a0allmixedup64k
-#EXTINF:0,RADIO PASJA WARSZAWA - 128 kbit/s country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="mixed",RADIO PASJA WARSZAWA - 128 kbit/s
 http://91.232.4.33:8049/stream/2/
-#EXTINF:0,Radio Regenbogen in the Mix - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="mixed",Radio Regenbogen in the Mix - 128 kbit/s
 http://audiotainment-sw.streamabc.net/atsw-inthemix-mp3-128-6087759?sABC=6901sp28%230%232734r319n1331sp86602p728p4o3qq8p%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1761737768
-#EXTINF:0,Best Net Radio - The Mix - 128 kbit/s
+#EXTINF:-1 tags="mixed",Best Net Radio - The Mix - 128 kbit/s
 http://bigrradio-edge1.cdnstream.com/5169_128
-#EXTINF:0,bigFM DEEP & TECH HOUSE (nitroX DJ-MIX) - 320 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="mixed",bigFM DEEP & TECH HOUSE (nitroX DJ-MIX) - 320 kbit/s
 http://audiotainment-sw.streamabc.net/atsw-deeptechhouse-aacplus-64-6298003?sABC=6901sp28%230%232734r319n1331sp86602p728p4o3qq8p%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1761737768
-#EXTINF:0,Mix FM - 128 kbit/s
+#EXTINF:-1 tags="mixed",Mix FM - 128 kbit/s
 http://live3.istoikona.com:8127/stream/1/
-#EXTINF:0,Radioparty.pl - KANAL DJ MIXES - 128 kbit/s country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="mixed",Radioparty.pl - KANAL DJ MIXES - 128 kbit/s
 http://radioparty.pl:8035
-#EXTINF:0,Radio Mix Romania - 128 kbit/s country="Romania" countrycode="RO"
+#EXTINF:-1 tvg-country="RO" country="Romania" tags="mixed",Radio Mix Romania - 128 kbit/s
 http://live.mixcraiova.ro:8241/stream/1/
-#EXTINF:0,80&apos;s MIX - 128 kbit/s country="Croatia" countrycode="HR"
+#EXTINF:-1 tvg-country="HR" country="Croatia" tags="mixed",80&apos;s MIX - 128 kbit/s
 http://live.antenazagreb.hr:8015/stream/1/
-#EXTINF:0,bigFM URBAN CLUB BEATS (DJ-MIX) - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="mixed",bigFM URBAN CLUB BEATS (DJ-MIX) - 128 kbit/s
 https://audiotainment-sw.streamabc.net/atsw-bigfm-aac-128-8938364?sABC=6901sp28%230%239po5op60783n8s42pq247700r179s576%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1761737768
-#EXTINF:0,SKGLOBE.NET | CH1 MIXED EMOTIONS
+#EXTINF:-1 tags="mixed",SKGLOBE.NET | CH1 MIXED EMOTIONS
 https://audio-edge-cmc51.fra.h.radiomast.io/250444dd-d243-4490-8e34-168e6fdb83fc
-#EXTINF:0,Radio PARALAX - Chiptune- & Videogame Remixes - DSL Stream - 192 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="mixed",Radio PARALAX - Chiptune- & Videogame Remixes - DSL Stream - 192 kbit/s
 http://radio-paralax.de:8000
-#EXTINF:0,80s Mixed
+#EXTINF:-1 tags="mixed",80s Mixed
 https://a1.asurahosting.com:9380/radio.mp3#PLAYLIST:Online radio: MIXED Music (www.radio.pervii.com)
-#EXTINF:0,Bono/TD - 128 kbit/s
+#EXTINF:-1 tags="mixed",Bono/TD - 128 kbit/s
 https://edgex.audioxi.com/TD

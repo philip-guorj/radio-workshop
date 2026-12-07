@@ -1,610 +1,610 @@
 #EXTM3U
 # PACK: 匈牙利电台包
-#EXTINF:0,Rádió 1 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="https://radio1.hu/",Rádió 1
 https://icast.connectmedia.hu/5201/live.mp3
-#EXTINF:0,Retro Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/android-icon-192x192.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,rock,retro,80s,90s,2000s" homepage="http://www.retroradio.hu/",Retro Rádió
 https://icast.connectmedia.hu/5001/live.mp3
-#EXTINF:0,MegaMixer country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="dance" homepage="http://gamershouse.hu:8000/livemega.mp3",MegaMixer
 http://gamershouse.hu:8000/livemega.mp3
-#EXTINF:0,Best FM - Debrecen country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/best-fm/play_250_250.jpg" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="http://www.bestfmdebrecen.hu/",Best FM - Debrecen
 http://stream.webthings.hu:8000/fm95-x-128.mp3
-#EXTINF:0,Kossuth Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="duna media,news,public radio,talk" homepage="http://www.mediaklikk.hu/kossuth/",Kossuth Rádió
 http://mr-stream.mediaconnect.hu/4734/mr1.aac
-#EXTINF:0,Petőfi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://i1.sndcdn.com/artworks-000103658408-5g7ohr-t500x500.jpg" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="alternative,duna media,pop,public radio" homepage="http://www.petofilive.hu/",Petőfi Rádió
 https://icast.connectmedia.hu/4738/mr2.mp3
-#EXTINF:0,MegaDance Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.megadanceradio.hu/",MegaDance Rádió
 http://megadanceradio.hopto.org:8000/livemega.mp3
-#EXTINF:0,Klubrádió 95，3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="news" homepage="https://www.klubradio.hu/",Klubrádió 95,3
 https://a7.asurahosting.com:8160/radio.mp3
-#EXTINF:0,Oxygen The 80s Hits country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="80s,oldies" homepage="https://oxygenmusic.hu/",Oxygen The 80s Hits
 https://oxygenmusic.hu:8443/oxygenthe80shits
-#EXTINF:0,103.9 rock country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="classical",103.9 rock
 https://icast.connectmedia.hu/5301/live.mp3
-#EXTINF:0,Roxy Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://s2.audiostream.hu:9443/unsafe/500x0/smart/https://roxyradio.hu/Logok/Roxy_Logo_App.png" country="Hungary" codec="MP3" bitrate="192" tags="hits" homepage="https://roxyradio.hu/",Roxy Radio
 https://s2.audiostream.hu/roxy_192k
-#EXTINF:0,Danubius country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://danubiusradio.hu/assets/img/front/danubius_radio_album_cover_v2.png" country="Hungary" codec="MP3" bitrate="96" stream_type="generic" homepage="https://danubiusradio.hu/",Danubius
 https://stream.danubiusradio.hu/danubius_128k
-#EXTINF:0,Radio1 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies" homepage="https://radio1.hu/",Radio1
 https://icast.connectmedia.hu/5202/live.mp3
-#EXTINF:0,BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC) country="Hungary" countrycode="HU" language="english,hungarian" codec="OGG"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" tvg-logo="https://www.bdpstrock.hu/assets/img/front/favicon.ico" country="Hungary" codec="OGG" stream_type="generic" tags="rock,lossless,metal,pop rock" homepage="https://www.bdpstrock.hu/",BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)
 http://s2.audiostream.hu:8091/bdpstrock_FLAC
-#EXTINF:0,Folkrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://folkradio.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="128" tags="folk" homepage="https://folkradio.hu/",Folkrádió
 https://stream.folkradio.hu/folkradio.mp3
-#EXTINF:0,Sláger FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://i.imgur.com/rku29tm.png" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="80s,90s,oldies" homepage="http://www.slagerfm.hu/",Sláger FM
 http://92.61.114.159:7812/slagerfm256.mp3
-#EXTINF:0,Oxygen The 90s Hits country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="90s,oldies" homepage="https://oxygenmusic.hu/",Oxygen The 90s Hits
 https://oxygenmusic.hu:8443/oxygenthe90shits
-#EXTINF:0,Trend FM country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://trendfm.hu/",Trend FM
 https://radio.trendfm.hu/trendfm_192k
-#EXTINF:0,Oxygen Music country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="AAC" bitrate="160" stream_type="generic" tags="hits,top" homepage="https://oxygenmusic.hu/",Oxygen Music
 https://oxygenmusic.hu:8443/oxygenmusic_192
-#EXTINF:0,Dankó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="duna media,folk,operetta,public radio" homepage="http://www.mediaklikk.hu/danko/",Dankó Rádió
 http://mr-stream.mediaconnect.hu/4747/mr7.aac
-#EXTINF:0,Laza Rádió - Mulatós country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://lazaradio.com/wp-content/uploads/2024/09/laza_logo-2048x818.png" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="folk" homepage="https://lazaradio.com/",Laza Rádió - Mulatós
 https://stream.lazaradio.com/mulatos.mp3
-#EXTINF:0,Inforádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://infostart.hu/images/apple-icon-120x120.png" country="Hungary" codec="MP3" bitrate="96" stream_type="generic" tags="news,talk" homepage="https://infostart.hu/",Inforádió
 http://stream.infostart.hu/lejatszo/index.html?sid=1
-#EXTINF:0,Periszkóp Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="community radio,free radio" homepage="https://periszkopradio.hu/",Periszkóp Rádió
 https://mumia.periszkopradio.hu:8443/;stream.mp3
-#EXTINF:0,Rádió 1 - Sopron country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,hits,pop,top 40" homepage="https://radio1.hu/",Rádió 1 - Sopron
 http://icast.connectmedia.hu/5015/live.mp3
-#EXTINF:0,Bartók Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="classical,culture,duna media,jazz,public radio" homepage="http://www.mediaklikk.hu/bartok/",Bartók Rádió
 http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
-#EXTINF:0,Rádió Comedy country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://radiocomedy.net/wp-content/uploads/2024/10/radiocomedy_logo_feher-1-768x348.png" country="Hungary" codec="AAC" bitrate="128" stream_type="generic" tags="comedy,comedy radio,humor,humour" homepage="http://radiocomedy.net/",Rádió Comedy
 https://a7.asurahosting.com:8430/radio.mp3
-#EXTINF:0,Tilos Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://tilos.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="alternative,community radio,free radio,freeform,independent" homepage="http://tilos.hu/",Tilos Rádió
 http://stream.tilos.hu/tilos
-#EXTINF:0,Oxygen Magyar Zene country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="european,hungarian pop music,pop rock" homepage="https://oxygenmusic.hu/",Oxygen Magyar Zene
 https://oxygenmusic.hu:8443/oxygenmagyarzene
-#EXTINF:0,Red Rose Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://mmo.aiircdn.com/1552/6680100859da1.png" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="pop" homepage="http://www.radioe.net",Red Rose Radio
 http://stream3.themediasite.co.uk:8372/stream
-#EXTINF:0,Best FM - Székesfehérvár country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="https://www.facebook.com/bestfmszekesfehervar/",Best FM - Székesfehérvár
 http://icast.connectmedia.hu/5113/live.mp3
-#EXTINF:0,MixradioRetro country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="Hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://stream.phost.hu:8004/retro",MixradioRetro
 https://stream.phost.hu:8004/retro
-#EXTINF:0,Magic Disco Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="euro disco,hi-nrg,dance" homepage="http://www.magicdiscoradio.com/",Magic Disco Radio
 http://188.165.11.30:4420/live.mp3
-#EXTINF:0,Best FM - Budapest country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://bestfmbudapest.hu/wp-content/themes/bestfm/assets/dist/img/favicon/apple-icon-120x120.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="https://bestfmbudapest.hu/",Best FM - Budapest
 https://icast.connectmedia.hu/5101/live.mp3/;
-#EXTINF:0,Poptarisznya Oldies country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="oldies" homepage="http://www.poptarisznya.hu/",Poptarisznya Oldies
 http://adas.poptarisznya.hu:8200/oldies.mp3
-#EXTINF:0,Klubrádió - Zebrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://zebradio.klubradio.hu/static/frontend/icon/logo.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://zebradio.klubradio.hu/",Klubrádió - Zebrádió
 https://stream.zebradio.hu:8443/zebradio
-#EXTINF:0,Laza Rádió (OGG 320 Kbps) country="Hungary" countrycode="HU" language="hungarian" codec="OGG"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="OGG" bitrate="320" stream_type="ogg" tags="retro" homepage="https://lazaradio.com/",Laza Rádió (OGG 320 Kbps)
 http://stream.lazaradio.com:8100/live.ogg
-#EXTINF:0,StreamX Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" tvg-logo="https://kephost.net/p/MjM0MjAxNw.jpg" country="Hungary" codec="MP3" bitrate="192" tags="dance,electronic" homepage="https://streamxradio.live/public/streamx_radio",StreamX Radio
 https://streamxradio.live/listen/streamx_radio/radio.mp3
-#EXTINF:0,Poptarisznya country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="oldies" homepage="http://www.poptarisznya.hu/",Poptarisznya
 http://adas.poptarisznya.hu:8200/live.mp3
-#EXTINF:0,MR1 - Kossuth Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="news,propaganda,public radio,talk" homepage="https://mediaklikk.hu/kossuth/",MR1 - Kossuth Rádió
 https://mr-stream.connectmedia.hu/4736/mr1.mp3
-#EXTINF:0,Deja Vu Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" tvg-logo="https://mmo.aiircdn.com/1377/6669663b59417.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="2000s,90s,anthems,classics,dance,electronic,house" homepage="https://dejavuradio.hu/",Deja Vu Radio
 https://carina.streamerr.co:8178/dejavuradio?type=http&nocache=297
-#EXTINF:0,Klubrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png" country="Hungary" codec="MP3" bitrate="96" tags="news,music,talk,politics,progressive,progressive politics,progressive talk,talkshow" homepage="https://www.klubradio.hu/",Klubrádió
 https://hu-stream03.klubradio.hu:8443/bpstream
-#EXTINF:0,Forrás radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical",Forrás radio
 http://91.82.85.44:1630/forrasradio.mp3
-#EXTINF:0,Juventus country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="music" homepage="http://s2.audiostream.hu:8080/juventus_192k",Juventus
 http://s2.audiostream.hu:8080/juventus_192k
-#EXTINF:0,Nóta FM - 48k AAC+ country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="48" stream_type="generic" tags="folk" homepage="http://notafm.hu/",Nóta FM - 48k AAC+
 http://live.notafm.hu:8000/notafm
-#EXTINF:0,Hír FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="generic" homepage="https://hirfm.hu/",Hír FM
 https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw
-#EXTINF:0,Tilos Rádió 32 kbit/sec country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="32" stream_type="mp3_direct" tags="jazz rock" homepage="http://www.tilos.hu/",Tilos Rádió 32 kbit/sec
 http://stream.tilos.hu/tilos_32.mp3
-#EXTINF:0,Oxygen Oldies country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="oldies" homepage="https://oxygenmusic.hu/",Oxygen Oldies
 https://oxygenmusic.hu:8443/oxygenoldies
-#EXTINF:0,Oxygen Classic Rock country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="rock" homepage="https://oxygenmusic.hu/",Oxygen Classic Rock
 https://oxygenmusic.hu:8443/oxygenclassicrock
-#EXTINF:0,Argentine Tango Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.radio.net/300/argentinetango.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="tango" homepage="https://www.argentinetangoradio.com/",Argentine Tango Radio
 https://ais-edge94-nyc04.cdnstream.com/2202_128.mp3
-#EXTINF:0,Aktív Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://www.popularis.hu/radio/aktiv.png" country="Hungary" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="pop" homepage="http://www.aktivradio.hu/",Aktív Rádió
 http://aktivradio.hu:8000/aktiv.mp3
-#EXTINF:0,Csukás Meserádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://mediaklikk.hu/wp-content/plugins/hms-mediaklikk/common/styles/images/csukas_logo_horizontal_v2.svg" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="kids" homepage="https://mediaklikk.hu/csukas/",Csukás Meserádió
 https://mr-stream.connectmedia.hu/4611/mr10.mp3
-#EXTINF:0,OXYGEN LOVE SONGS country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/oxygen_music_logo_vignetta_2eqnxqmk.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" homepage="https://oxygenmusic.hu/",OXYGEN LOVE SONGS
 https://oxygenmusic.hu:8443/oxygenlovesongs
-#EXTINF:0,Nóta FM - 128k MP3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="folk" homepage="http://notafm.hu/",Nóta FM - 128k MP3
 http://live.notafm.hu:8000/notafm.mp3
-#EXTINF:0,Best FM - Pécs country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/pecs-fm/play_250_250.jpg" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="https://bestfmpecs.hu/",Best FM - Pécs
 https://icast.connectmedia.hu/5128/live.mp3
-#EXTINF:0,Röhej rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" homepage="https://rohej-radio.webnode.hu/",Röhej rádió
 https://listen.radioking.com/radio/641950/stream/704998
-#EXTINF:0,All-Star Radio 70's country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://all-star.eu/img/allstarlogo.png" country="Hungary" codec="MP3" bitrate="192" tags="70s,top 40" homepage="https://all-star.eu/",All-Star Radio 70's
 https://a2.asurahosting.com:7620/radio.mp3
-#EXTINF:0,Sunshine FM country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.sunshinefm.hu/favicon/apple-touch-icon.png" country="Hungary" codec="AAC+" bitrate="128" stream_type="generic" tags="news,top 40,hits" homepage="https://www.sunshinefm.hu/",Sunshine FM
 http://195.56.193.129:8100/;stream/1?icy=http
-#EXTINF:0,ONLY1 - Electro country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://only1.hu/assets/img/fav/favicon-196x196.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,electro house" homepage="https://only1.hu/",ONLY1 - Electro
 https://stream.only1.hu/electro
-#EXTINF:0,Youventus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.youventusradio.hu/logo192.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://www.youventusradio.hu/",Youventus Rádió
 http://s2.audiostream.hu/juventus_192k
-#EXTINF:0,Luxfunk Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.luxfunkradio.com/logos/luxfunk_radio_logo_black_r_400x400.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="breakbeat,funk,hip-hop,rnb,soul" homepage="https://www.luxfunkradio.com/",Luxfunk Radio
 https://luxfunkbroadcast.com/proxy/luxfunkradio/stream
-#EXTINF:0,SuperDj Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="dance" homepage="https://superdjradio.hu/",SuperDj Radio
 http://stream.diazol.hu:35150/autodj
-#EXTINF:0,disco diamond 2 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="classical",disco diamond 2
 http://discodiamond.radioca.st/stream
-#EXTINF:0,RadiOzora country="Hungary" countrycode="HU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english" country="Hungary" codec="MP3" bitrate="192" stream_type="icecast" tags="darkpsy,full-on,ozora,progressive psytrance,rock,psytrance,trance" homepage="https://radiozora.fm/",RadiOzora
 http://trance.out.airtime.pro:8000/trance_a
-#EXTINF:0,Magyar Evangéliumi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.mera.hu/templates/g5_helium/images/MERA_big_padding1_1.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="christian,culture,religion" homepage="https://www.mera.hu/",Magyar Evangéliumi Rádió
 http://stream.radio.co/s3fd8d173f/listen
-#EXTINF:0,Civil Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="community radio" homepage="http://civilradio.hu/",Civil Rádió
 http://civilradio.hu:8000/;stream
-#EXTINF:0,Nemzeti Sport Radio country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://netradio.online/files/styles/180/public/logo/nemzeti-sportradio.jpg?itok=kDexZ43P" country="Hungary" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="entertainment,pop,sport,sports,talk" homepage="https://www.nemzetisport.hu/",Nemzeti Sport Radio
 https://icast.connectmedia.hu/4656/mr11.aac
-#EXTINF:0,Club Dance Online - Retro country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://clubdance.online/ss_logo.png" country="Hungary" codec="MP3" bitrate="160" stream_type="icecast" homepage="https://clubdance.online/",Club Dance Online - Retro
 http://stream.clubdance.online:8000/retro
-#EXTINF:0,oxigen country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="160" stream_type="generic" tags="classical",oxigen
 https://oxygenmusic.hu:8443/oxygenmusic
-#EXTINF:0,Callisto country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.callistoradio.com/",Callisto
 http://188.165.11.30:4500/live.mp3
-#EXTINF:0,Bithang Yoo Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://bithang-yoo-radio.com/",Bithang Yoo Rádió
 http://stream.diazol.hu:35160/live.mp3
-#EXTINF:0,Balatonica country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.balatonica.hu/img/logo_color.png" country="Hungary" codec="MP3" bitrate="96" stream_type="icecast" homepage="https://www.balatonica.hu/",Balatonica
 http://balatonica.hu:8000/stream_low
-#EXTINF:0,Mixradio Retró country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="Hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.mixradio.hu/",Mixradio Retró
 http://45.67.156.157:18004/retro
-#EXTINF:0,Bridge Fm Hungary country="Hungary" countrycode="HU" language="angol,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="angol,hungarian" country="Hungary" codec="MP3" bitrate="96" tags="comedy,dance,instumentalis,pop" homepage="https://bridge-fmhungary-hu.webnode.hu/",Bridge Fm Hungary
 http://eu4.fastcast4u.com:1546/mp3
-#EXTINF:0,Korona Fm100 country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="Hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="http://82.141.165.6:8000/home.html?sid=1",Korona Fm100
 http://82.141.165.6:8000/
-#EXTINF:0,Rádió 1 Debrecen country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="generic" tags="pop" homepage="http://debrecenradiofm95.hu/",Rádió 1 Debrecen
 http://91.82.85.44:8080/debrecenradiofm95
-#EXTINF:0,CEU Medieval Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="classical,history,medieval" homepage="http://www.medievalradio.org/",CEU Medieval Radio
 http://137.74.85.85:7020/;stream
-#EXTINF:0,Rádió 1 Szeged country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" stream_type="mp3_direct" homepage="https://radio1.hu/",Rádió 1 Szeged
 http://icast.connectmedia.hu/5232/live.mp3
-#EXTINF:0,Balaton Rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" homepage="https://www.balatonfm.hu/",Balaton Rádió
 http://91.82.85.41:8200/;
-#EXTINF:0,Gong Rádió country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="Hungarian" tvg-logo="http://www.gong.hu/images2/apple-icon-120x120.png" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="http://www.gong.hu/",Gong Rádió
 http://stream.gongradio.hu:8000/gong-fm.mp3
-#EXTINF:0,RADIO INSIDE country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="club,dance,electronic,house,trance" homepage="https://www.radioinside.eu/",RADIO INSIDE
 https://radioinside.eu/live.mp3
-#EXTINF:0,H�r FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" tags="hirek,hungary,news" homepage="https://hirfm.hu/",H�r FM
 https://stream.rcs.revma.com/ar1n48k8b2uvv
-#EXTINF:0,OSDM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://cdn.onlineradiobox.com/img/l/4/128654.v5.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="old school death metal 80s 90s" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",OSDM Radio
 https://www.tuneintoradio1.com:8060/radio.mp3
-#EXTINF:0,Base FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://basefm.hu/wp-content/themes/basefm/assets/dist/img/favicon/apple-icon-120x120.png" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="hip-hop,rnb" homepage="https://basefm.hu/",Base FM
 https://icast.connectmedia.hu/5401/live.mp3
-#EXTINF:0,Tilos Rádió FM 90.3 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://tilos.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="256" stream_type="icecast" tags="independent" homepage="http://tilos.hu/",Tilos Rádió FM 90.3
 http://stream.tilos.hu:8000/tilos
-#EXTINF:0,BALATONICA RADIO country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://www.balatonica.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="160" stream_type="icecast" tags="chillout,lounge" homepage="http://www.balatonica.hu/",BALATONICA RADIO
 http://balatonica.hu:8000/stream_high
-#EXTINF:0,Radio Sunrise country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radiosunrise.hu/wp-content/uploads/2025/02/Sunrise_logo_full003.png" country="Hungary" codec="AAC" bitrate="192" stream_type="generic" tags="dance,house" homepage="https://www.radiosunrise.hu/",Radio Sunrise
 https://s03.diazol.hu:7172/stream
-#EXTINF:0,BDPST ROCK -  320 kbit/s country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://bdpstrock.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="rock" homepage="https://bdpstrock.hu/",BDPST ROCK -  320 kbit/s
 http://s2.audiostream.hu/bdpstrock_320k
-#EXTINF:0,Rádió 88 Szeged country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://onlinestream.live/logos/3601.png" country="Hungary" codec="AAC" bitrate="192" stream_type="mp3_direct" tags="adult contemporary,news,local radio,pop" homepage="https://www.radio88.hu/",Rádió 88 Szeged
 https://stream.radio88.hu/onair.mp3
-#EXTINF:0,99，4 SunshineFM country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://sunshinefm.hu/favicon/apple-touch-icon.png" country="Hungary" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://sunshinefm.hu/",99,4 SunshineFM
 http://195.56.193.129:8100/sunshine
-#EXTINF:0,Szent Korona Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://szentkoronaradio.com/wp-content/uploads/2024/06/cropped-szkrlogo-270x270.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="metal,rock" homepage="https://szentkoronaradio.com/",Szent Korona Rádió
 https://szkrcast.ddns.net/radio/8000/radio.mp3
-#EXTINF:0,Rádió Dikh country="Hungary" countrycode="HU" language="hungarian,romani" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian,romani" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="gypsy" homepage="https://radiodikh.hu/",Rádió Dikh
 http://icast.connectmedia.hu/6121/live.mp3
-#EXTINF:0,Ozonefm country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="classical",Ozonefm
 https://oxygenmusic.hu:8443/ozonefm_320
-#EXTINF:0,MR7 - Dankó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="folk,music,oldies,public radio" homepage="https://mediaklikk.hu/danko/",MR7 - Dankó Rádió
 https://mr-stream.connectmedia.hu/4748/mr7.mp3
-#EXTINF:0,Zalan Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" tvg-logo="https://i.ibb.co/v42kKN9X/Photo-Funia-1743466896.jpg" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="house" homepage="https://stream.zeno.fm/kvqrsxeeafctv",Zalan Radio
 https://stream.zeno.fm/kvqrsxeeafctv
-#EXTINF:0,SuperDJ Rádió - Magyar country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="256" homepage="https://superdjradio.hu/",SuperDJ Rádió - Magyar
 https://s03.diazol.hu:35152/stream3
-#EXTINF:0,Lahmacun Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic" homepage="https://www.lahmacun.hu/",Lahmacun Radio
 https://streaming.lahmacun.hu/radio/8000/radio.mp3
-#EXTINF:0,Nemzetiségi adások country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/archive/8/8e/20120820103558!Mr4-Nemzetis%C3%A9gi.png" country="Hungary" codec="AAC+" bitrate="40" stream_type="aac_direct" tags="duna media,minority,public radio,talk" homepage="http://www.mediaklikk.hu/nemzetisegiradio/",Nemzetiségi adások
 http://mr-stream.mediaconnect.hu/4743/mr4.aac
-#EXTINF:0,Oxygen Kids country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="kids,soundtrack" homepage="https://oxygenmusic.hu/",Oxygen Kids
 https://oxygenmusic.hu:8443/oxygenkids
-#EXTINF:0,Oxygen Indie country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="alternative,indie music,rock" homepage="https://oxygenmusic.hu/",Oxygen Indie
 https://oxygenmusic.hu:8443/oxygenindie
-#EXTINF:0,All-Star Radio 80's country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://a3.asurahosting.com/static/uploads/all-star_radio_80s_disco/background.1771604217.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="http://all-star.eu/",All-Star Radio 80's
 https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
-#EXTINF:0,Oxygen Classics country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="classical,classics" homepage="https://oxygenmusic.hu/",Oxygen Classics
 https://oxygenmusic.hu:8443/Classic_128
-#EXTINF:0,FM90 Campus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="alternative,rock,university radio" homepage="http://www.fm90.hu/",FM90 Campus Rádió
 http://stream.fm90.hu:8000/;
-#EXTINF:0,Bias Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://biasradio.com/wp-content/uploads/2024/06/Radio-Bias150.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" homepage="https://biasradio.com/",Bias Radio
 https://admin.biasradio.com/listen/bias_radio/live
-#EXTINF:0,Manna FM 98.6 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="christian,community radio,positive" homepage="https://mannafm.hu/",Manna FM 98.6
 http://icast.connectmedia.hu/4780/live.mp3
-#EXTINF:0,AdventNet rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio.adventnet.hu/wp-content/uploads/2013/05/copy-adnradio_logo_s.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="christian,culture,religion" homepage="https://radio.adventnet.hu/",AdventNet rádió
 https://radio.adventnet.hu:8443/stream
-#EXTINF:0,TOP FM max country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="hits" homepage="http://topfm.hu/",TOP FM max
 http://live.topfm.hu:8000/max.mp3
-#EXTINF:0,Rábaköz Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="160" stream_type="generic" tags="local,pop,poprock" homepage="https://molnarkft.hu/rabakoz-radio",Rábaköz Rádió
 https://radio.molnarkft.hu/rabakozradio
-#EXTINF:0,FM 103.9 A Rock country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://rockradio.hu/wp-content/themes/rockradio/assets/dist/img/favicon/apple-icon-120x120.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="rock" homepage="https://rockradio.hu/",FM 103.9 A Rock
 https://stream.rockradio.hu/
-#EXTINF:0,Droid Radio country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.dropbox.com/scl/fi/c4d5cx0ln4anyosv5szrn/DOD-FAVICON031326-3.001.jpeg?rlkey=wn0llvylw8cnpfh12m9hw750m&st=un0gotk4&dl=0" country="Hungary" codec="AAC" bitrate="64" stream_type="mp3_direct" tags="rock,prog rock" homepage="http://dreamofdroid.com/",Droid Radio
 https://s41.radiolize.com/radio/8140/radio.mp3
-#EXTINF:0,Momó Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="kids,music" homepage="https://momoradio.hu/",Momó Rádió
 https://stream.diazol.hu:7092/zene.mp3
-#EXTINF:0,Momó Rádió Mese country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="kids,fairytales" homepage="https://momoradio.hu/meset-hallgatok/",Momó Rádió Mese
 https://stream.diazol.hu:7092/mese.mp3
-#EXTINF:0,Nemzeti Sportrádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="sports" homepage="https://m4sport.hu/musor",Nemzeti Sportrádió
 https://icast.connectmedia.hu/4657/mr11.mp3
-#EXTINF:0,Rádió Bézs 2 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radiobezs.hu/wp-content/uploads/2022/03/cropped-favicon-180x180.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiobezs.hu/",Rádió Bézs 2
 http://195.210.29.82:8002/bezs2
-#EXTINF:0,radiocafé - 98 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://radiocafe98.hu/wp-content/uploads/2023/10/radiocafe98.png" country="Hungary" codec="MP3" bitrate="192" homepage="https://radiocafe98.hu/",radiocafé - 98
 https://radio.radiocafe98.hu/radiocafe98_192k
-#EXTINF:0,Ez az a nap! rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.ezazanap.hu/",Ez az a nap! rádió
 https://listen.radioking.com/radio/320174/stream/367817
-#EXTINF:0,Sunshine FM POP country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://sunshine.hu/images/channels/17002219246970.svg" country="Hungary" codec="AAC+" bitrate="128" stream_type="generic" tags="pop" homepage="https://sunshine.hu/",Sunshine FM POP
 https://sunshine2.stream.composeit.hu/sunshine
-#EXTINF:0,Rádió Dabas country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128",Rádió Dabas
 http://stream3.virtualisan.net:7040/;
-#EXTINF:0,BDPST ROCK -  96 kbit/s; country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://bdpstrock.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="rock" homepage="https://bdpstrock.hu/",BDPST ROCK -  96 kbit/s;
 http://s2.audiostream.hu/bdpstrock_96k
-#EXTINF:0,Szabadkai Magyar Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://pannonrtv.com/szabadkai-magyar-radio",Szabadkai Magyar Radio
 http://stream2.nmih.hu:4110/live.mp3
-#EXTINF:0,BDPST ROCK country="Hungary" countrycode="HU" language="hungarian" codec="OGG"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://bdpstrock.hu/assets/img/front/favicon.ico" country="Hungary" codec="OGG" stream_type="mp3_direct" tags="rock" homepage="https://bdpstrock.hu/",BDPST ROCK
 http://s2.audiostream.hu/bdpstrock_FLAC
-#EXTINF:0,DomBRádiÓ-Online-Dombrád country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://dombradio.dyndns.tv/",DomBRádiÓ-Online-Dombrád
 http://dombradio.dyndns.tv:8000/live.mp3
-#EXTINF:0,Oxygen Music Győr country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="AAC" bitrate="160" homepage="https://oxygenmusic.hu/",Oxygen Music Győr
 https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd
-#EXTINF:0,Magyar Katolikus Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="catholic,religion" homepage="http://www.katolikusradio.hu/",Magyar Katolikus Rádió
 http://katolikusradio.hu:9000/live_hi.mp3
-#EXTINF:0,Luxfunk Dance country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.luxfunkradio.com/wp-content/uploads/2017/01/cropped-luxfunk_logo_icon-180x180.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.luxfunkradio.com/",Luxfunk Dance
 https://luxfunkbroadcast.com/proxy/luxfunkdance/stream
-#EXTINF:0,Diveky-radio-klasszikusok country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://radio-d.hu/",Diveky-radio-klasszikusok
 http://178.238.223.39:8000/klasszikusok
-#EXTINF:0,Kpop Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" tags="dance,kpop" homepage="https://s5.radio.co/",Kpop Radio
 https://s5.radio.co/s078df1838/listen
-#EXTINF:0,Mixradio fresh country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="fresh" homepage="http://www.mixradio.hu/",Mixradio fresh
 http://adas.adasszerver.hu/live
-#EXTINF:0,Rádió ICE country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.radioice.hu/wp-content/uploads/2024/09/cropped-cropped-logo_circle-3-1-300x300.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioice.hu/",Rádió ICE
 https://streaming4u.synology.me:8444/ice
-#EXTINF:0,Youventus Rádió FLAC country="Hungary" countrycode="HU" codec="OGG"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="OGG" stream_type="generic" homepage="https://danubiusradio.hu/",Youventus Rádió FLAC
 http://s2.audiostream.hu:8090/juventus_FLAC
-#EXTINF:0,radiocafé 98.0 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://radiocafe98.hu/",radiocafé 98.0
 https://radio.radiocafe98.hu/radiocafe98_192k.mp3
-#EXTINF:0,Hír FM - Eger / Gyöngyös country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://hirfm.hu/favicon.ico" country="Hungary" codec="MP3" tags="news,talk" homepage="https://hirfm.hu/",Hír FM - Eger / Gyöngyös
 https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
-#EXTINF:0,MNEWS Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://magyarnews.online/wp-content/uploads/2026/01/mnewsradio.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="news,hits" homepage="https://magyarnews.online/",MNEWS Rádió
 https://a5.asurahosting.com:6680/radio.mp3
-#EXTINF:0,Rádió 88 Club country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" country="Hungary" codec="AAC+" bitrate="160" stream_type="generic" tags="dance" homepage="http://www.radio88.hu/",Rádió 88 Club
 http://stream2.radio88.hu:8400/;stream
-#EXTINF:0,Sunshine Dance country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="dance,party" homepage="https://www.sunshinefm.hu/",Sunshine Dance
 http://195.56.193.129:8120/;stream/1?icy=http
-#EXTINF:0,Oxygen Italo Hits country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="oldies,dance,italo,pop" homepage="https://oxygenmusic.hu/",Oxygen Italo Hits
 https://oxygenmusic.hu:8443/oxygenitalohits
-#EXTINF:0,Enying FM Hungary country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="variety" homepage="http://www.enyingfm.com/",Enying FM Hungary
 http://radioe.net:8080/efm_hd
-#EXTINF:0,Oxygen Spencer-Hill country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://oxygenmusic.hu/logo192.png" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="easy listening,italo,pop,soundtrack" homepage="https://oxygenmusic.hu/",Oxygen Spencer-Hill
 https://oxygenmusic.hu:8443/oxygenspencerhillzenek
-#EXTINF:0,Rádió 88 Retro country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" country="Hungary" codec="AAC+" bitrate="160" stream_type="generic" tags="hits,retro" homepage="http://www.radio88.hu/",Rádió 88 Retro
 http://stream1.radio88.hu:8300/;stream
-#EXTINF:0,Szent István Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.szentistvanradio.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="christian,katholic,katoliski" homepage="https://www.szentistvanradio.hu/",Szent István Rádió
 http://online.szentistvanradio.hu:7000/adas
-#EXTINF:0,BDPST ROCK -  192 kbit/s country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://bdpstrock.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="rock" homepage="https://bdpstrock.hu/",BDPST ROCK -  192 kbit/s
 http://s2.audiostream.hu/bdpstrock_192k
-#EXTINF:0,Cegléd Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" tags="local radio" homepage="http://cegledradio.com/",Cegléd Rádió
 http://stream.cegledradio.hu:4387/mp3
-#EXTINF:0,MR8 - Duna World Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/5/56/DW_radio.png" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="news,public radio,talk" homepage="https://mediaklikk.hu/dunaworldradio/",MR8 - Duna World Rádió
 https://mr-stream.connectmedia.hu/4761/dwr.mp3
-#EXTINF:0,MR3 - Bartók Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="classical,culture,music,public radio" homepage="https://mediaklikk.hu/bartok/",MR3 - Bartók Rádió
 https://mr-stream.connectmedia.hu/4741/mr3.mp3
-#EXTINF:0,Chiqui Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" tvg-logo="https://i.ibb.co/vsgsYL0/83bff39a-7521-4c9f-b9ad-ba9104d110e4.jpg" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="breakbeat,breakbeat hardcore,happy hardcore,punk,trance" homepage="https://facebook.com/laszlo.csikos.758",Chiqui Radio
 https://stream.zeno.fm/gvz27wezgghtv
-#EXTINF:0,SunshineFM DANCE country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://sunshine.hu/images/channels/17002219173501.svg" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="dance,party" homepage="https://sunshine.hu/",SunshineFM DANCE
 https://sunshine3.stream.composeit.hu/sunshine
-#EXTINF:0,Mustár Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="local radio,non-profit" homepage="http://www.mustarhaz.hu/mustarhaz/mustar-fm/",Mustár Rádió
 http://193.138.125.14:8500/;
-#EXTINF:0,Buddha FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.buddhafm.hu/wp-content/uploads/2021/07/cropped-android-chrome-512x512-1-180x180.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="buddhism,religion,spirituality" homepage="https://www.buddhafm.hu/",Buddha FM
 http://libretime.buddhafm.hu:4000/buddhafm
-#EXTINF:0,ONLY1 - Xtra country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://play-lh.googleusercontent.com/aBdQ7Vtb5kVtzl73gzKxbydMUBL0yfwuA5zxEWSTvKvul9jcd-TCXTniR5S8rMZrKeQOXlR1XEx8nN6cGp4iUQ=w240-h480" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,pop" homepage="https://only1.hu/",ONLY1 - Xtra
 https://stream.only1.hu/xtra
-#EXTINF:0,Super DJ Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="80s,euro disco,dance,oldies" homepage="http://superdjradio.hu/",Super DJ Radio
 http://s03.diazol.hu:35150/live
-#EXTINF:0,magic disco country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="classical",magic disco
 http://stream1.virtualisan.net:4420/live.mp3
-#EXTINF:0,Oxygen Lounge country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,easy listening,lounge" homepage="https://oxygenmusic.hu/",Oxygen Lounge
 https://oxygenmusic.hu:8443/oxygenlounge
-#EXTINF:0,FluxWave Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="variety" homepage="https://www.fluxwave.fm/",FluxWave Radio
 https://www.live.fluxwaveradio.com/main-mp3
-#EXTINF:0,DFM Rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://v2.vrapro.hu/beta/api/radio/83c97f1b02c9d67c01c89fb8bcd0e62e/img/avatar/1732382531.png" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" homepage="https://dfmradio.hu/",DFM Rádió
 https://s03.diazol.hu:7042/stream
-#EXTINF:0,Spirit FM country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://spiritfm.hu/assets/img/spiritfm/icons/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="192" homepage="https://spiritfm.hu/",Spirit FM
 http://s01.diazol.hu:10050/spweb1.mp3
-#EXTINF:0,Power FM - Rock FM country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="rock,metal" homepage="http://www.powerfm.hu/rockfm.html",Power FM - Rock FM
 http://s39.myradiostream.com:11590/listen/;.mp3
-#EXTINF:0,Rádió Antritt country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/befkzjuwpcsw.png" country="Hungary" codec="MP3" bitrate="192" stream_type="icecast" tags="2000s,80s,90s,adult contemporary,top 40" homepage="http://www.radioantritt.hu/",Rádió Antritt
 http://stream.radioantritt.hu:8000/Antritt
-#EXTINF:0,MR5 - Parlamenti Adások country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3d/Parlamenti_logo_150.png/revision/latest?cb=20160602193644" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="jazz,news,politics,public radio" homepage="https://mediaklikk.hu/parlamentiradio/",MR5 - Parlamenti Adások
 https://mr-stream.connectmedia.hu/4746/mr5.mp3
-#EXTINF:0,Next FM country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://nextfm.hu/wp-content/uploads/2021/11/cropped-nextfm70-1-1-180x180.png" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://nextfm.hu/",Next FM
 https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039
-#EXTINF:0,Szent Korona Rádió - Forrás country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://szentkoronaradio.com/wp-content/uploads/2024/06/cropped-szkrlogo-270x270.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hungarian ethno music,hungarian folk music" homepage="https://szentkoronaradio.com/",Szent Korona Rádió - Forrás
 https://szkrcast.ddns.net/radio/8010/radio.mp3
-#EXTINF:0,RADIO MARIA HUNGARY country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,religion" homepage="https://www.mariaradio.hu/",RADIO MARIA HUNGARY
 http://dreamsiteradiocp.com:8032/stream
-#EXTINF:0,Rádió 88 country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://www.radio88.hu/favicon.ico" country="Hungary" codec="AAC+" bitrate="192" stream_type="icecast" homepage="http://www.radio88.hu/",Rádió 88
 http://stream.radio88.hu:8000/;
-#EXTINF:0,Diveky-radio-táncdalok country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="https://radio-d.hu/",Diveky-radio-táncdalok
 http://178.238.223.39:8000/tancdalok
-#EXTINF:0,Táska Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,university radio" homepage="http://www.taskaradio.com/",Táska Rádió
 http://live.taskaradio.com:7070/;stream.nsv#.mp3
-#EXTINF:0,Oxygen Happy country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/oxygen_happy_logo%20(1)_xficzsf8.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="happy music,hits" homepage="https://oxygenmusic.hu/csatorna/oxygen-happy",Oxygen Happy
 https://oxygenmusic.hu:8443/oxygenhappy_128
-#EXTINF:0,Rádió 1 - Gyöngyös country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radio1.hu/",Rádió 1 - Gyöngyös
 https://icast.connectmedia.hu/5039/live.mp3
-#EXTINF:0,club dance 2 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="96" stream_type="generic" tags="various music" homepage="http://xat.com/",club dance 2
 http://stream.zeno.fm/pssclobh1rhuv
-#EXTINF:0,Diveky-radio-swing country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="jazz" homepage="https://radio-d.hu/",Diveky-radio-swing
 http://178.238.223.39:8000/swing
-#EXTINF:0,Pécs Aktuál Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://pecsaktual.hu/wp-content/uploads/2020/03/cropped-favicon-300x300.gif" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://pecsaktual.hu/",Pécs Aktuál Rádió
 https://stream.pecsaktual.hu/paradio.mp3
-#EXTINF:0,SunshineFM Debrecen country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://sunshine.hu/images/channels/17319995152263.png" country="Hungary" codec="MP3" stream_type="generic" tags="local radio,hits" homepage="https://sunshine.hu/",SunshineFM Debrecen
 https://sundeb.stream.composeit.hu/SunshineDebrecen
-#EXTINF:0,Callisto Radio country="Hungary" countrycode="HU" language="english,hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english,hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="90s,90s hits,oldies" homepage="http://https//www.facebook.com/callistoradio",Callisto Radio
 http://adas.poptarisznya.hu:4500/live.mp3
-#EXTINF:0,Park FM country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://parkfm.hu/wp-content/themes/park-fm/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="192" homepage="https://parkfm.hu/",Park FM
 https://s03.diazol.hu:7142/stream.mp3
-#EXTINF:0,Diveky-radio-madeinhungary country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://radio-d.hu/",Diveky-radio-madeinhungary
 http://178.238.223.39:8000/madeinhungary
-#EXTINF:0,Disco Diamond Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://discodiamondradio.eu/m/",Disco Diamond Radio
 https://ddr2020.radioca.st/stream
-#EXTINF:0,Diveky-radio-könnyűzene country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="pop" homepage="https://radio-d.hu/",Diveky-radio-könnyűzene
 http://178.238.223.39:8000/konnyuzene
-#EXTINF:0,DANCEable Radio country="Hungary" countrycode="HU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="english" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="adult album alternative,dance,electronic,edm podcast,hits,new releases,pop" homepage="https://myradiostream.com/station/flashplayer.php?s=s9&p=35944",DANCEable Radio
 http://s9.myradiostream.com:35944/;
-#EXTINF:0,Sárvár Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="hits,news,pop" homepage="http://www.sarvarradio.hu/",Sárvár Rádió
 https://stream.42netmedia.com:8443/sarvar
-#EXTINF:0,SunshineFM Nyíregyháza country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://sunshine.hu/images/channels/17272655064863.png" country="Hungary" codec="AAC+" bitrate="128" stream_type="generic" tags="local radio,hits" homepage="https://sunshine.hu/",SunshineFM Nyíregyháza
 https://sunshine1.stream.composeit.hu/sunshine
-#EXTINF:0,Shine FM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.shinefmradio.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.shinefmradio.hu/",Shine FM Radio
 https://s01.diazol.hu:10042/stream/;
-#EXTINF:0,Rádió Most country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="http://kaposvarmost.hu/radio/",Rádió Most
 http://stream.radiomost.hu:8200/live.mp3
-#EXTINF:0,Radiopod Fediverse country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radiopod.top/radiopod.png" country="Hungary" codec="MP3" tags="jazz,easy listening,talk,variety" homepage="https://radiopod.top/",Radiopod Fediverse
 https://radiopod.top/radio.mp3
-#EXTINF:0,Duna World Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/thumb/5/56/DW_radio.png/250px-DW_radio.png" country="Hungary" codec="AAC+" bitrate="40" stream_type="aac_direct" tags="duna media,news,public radio,talk" homepage="http://www.mediaklikk.hu/dunaworldradio/",Duna World Rádió
 http://mr-stream.mediaconnect.hu/4760/dwr.aac
-#EXTINF:0,Oxygen Black Music country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,rnb" homepage="https://oxygenmusic.hu/",Oxygen Black Music
 https://oxygenmusic.hu:8443/blackmusic_128
-#EXTINF:0,Diveky-radio-gramofon country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://radio-d.hu/",Diveky-radio-gramofon
 http://178.238.223.39:8000/gramofon
-#EXTINF:0,Euphonic Moments country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m2M8stb2L_OLmi4fhIKalcjwO2pXXfHSuizY8Fukjc4Q=s900-c-k-c0x00ffffff-no-rj" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" homepage="https://euphonicmoments.com/radio/",Euphonic Moments
 http://5.189.174.137:8000/Euphonicmoments_radio256kbps.mp3
-#EXTINF:0,Radiobrand country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="classical",Radiobrand
 http://radiobrand.es:8084/
-#EXTINF:0,Best FM - Zalaegerszeg country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="https://www.facebook.com/bestfmzalaegerszeg/",Best FM - Zalaegerszeg
 http://icast.connectmedia.hu/5111/live.mp3/;
-#EXTINF:0,Európa Rádió Miskolc country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/europa-radio/play_250_250.webp" country="Hungary" codec="AAC+" bitrate="96" stream_type="generic" tags="christian,protestant,religion" homepage="https://europaradio.hu/",Európa Rádió Miskolc
 https://europaradio.hu/miskolc
-#EXTINF:0,Rádió Bézs country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radiobezs.hu/wp-content/uploads/2022/03/cropped-favicon-180x180.png" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiobezs.hu/",Rádió Bézs
 http://195.210.29.82:8001/bezs
-#EXTINF:0,Rádió 1 - Békéscsaba country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="dance,pop,top 40" homepage="https://radio1.hu/",Rádió 1 - Békéscsaba
 https://icast.connectmedia.hu/5233/live.mp3
-#EXTINF:0,Luxfunk Blackmix country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.luxfunkradio.com/logos/luxfunk_radio_blackmix_logo_black_r_400x400.jpg" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="breakbeat,funk,hip-hop,rnb,soul" homepage="https://www.luxfunkradio.com/",Luxfunk Blackmix
 https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
-#EXTINF:0,Friss FM 93.4 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://frissfm.hu/favicon/apple-touch-icon.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://frissfm.hu/",Friss FM 93.4
 http://stream.frissfm.hu:10050/;
-#EXTINF:0,MR4 - Nemzetiségi Adások country="Hungary" countrycode="HU" language="croatian,german,hungarian,romani" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="croatian,german,hungarian,romani" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="folk,minority,music,news,pop,public radio,talk" homepage="https://mediaklikk.hu/nemzetisegiradio/",MR4 - Nemzetiségi Adások
 https://mr-stream.connectmedia.hu/4744/mr4.mp3
-#EXTINF:0,Youventus Rádió (96 Kbps) country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.youventusradio.hu/APPLIKACIO/Youventus_Medium_Logo.png" country="Hungary" codec="MP3" bitrate="96" stream_type="generic" homepage="https://www.youventusradio.hu/",Youventus Rádió (96 Kbps)
 http://s2.audiostream.hu/juventus_96k
-#EXTINF:0,MR2 - Petőfi Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="hungarian pop music,music,pop,public radio" homepage="https://mediaklikk.hu/petofi/",MR2 - Petőfi Rádió
 https://mr-stream.connectmedia.hu/4738/mr2.mp3
-#EXTINF:0,Zugrádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://zugradio.hu/favicon.ico" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" homepage="http://zugradio.hu/",Zugrádió
 http://zuglofm.netregator.hu:7812/zuglofm128.mp3
-#EXTINF:0,Rádió 88 Top country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" country="Hungary" codec="AAC+" bitrate="160" stream_type="generic" tags="hits,top 40" homepage="http://www.radio88.hu/",Rádió 88 Top
 http://stream3.radio88.hu:8500/;stream
-#EXTINF:0,Best FM - Nyíregyháza country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="news,hits" homepage="https://bestfmnyiregyhaza.hu/",Best FM - Nyíregyháza
 https://icast.connectmedia.hu/5115/live.mp3
-#EXTINF:0,Lépés Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" tags="news,pop,retro,hits" homepage="https://lepesradio.hu/",Lépés Rádió
 http://stream.lepesradio.hu:4000/live.mp3
-#EXTINF:0,Megadance country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.megadance.hu/",Megadance
 https://gamershouse.hu:8080/livemega.mp3
-#EXTINF:0,Parlamenti adások country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="duna media,news,parliament,public radio" homepage="http://www.mediaklikk.hu/parlamentiradio/",Parlamenti adások
 http://mr-stream.mediaconnect.hu/4745/mr5.aac
-#EXTINF:0,Hobby Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="70s,80s,90s,talk" homepage="http://www.hobbyradio.hu/",Hobby Rádió
 http://www.hobbyradio.hu:8000/hobbyradio.mp3
-#EXTINF:0,Best FM - Szolnok country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="adult contemporary,news,hits" homepage="https://www.facebook.com/bestfmszolnok",Best FM - Szolnok
 http://icast.connectmedia.hu/5112/live.mp3/;
-#EXTINF:0,Rádió 1 Miskolc country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="pop",Rádió 1 Miskolc
 https://icast.connectmedia.hu/5211/live.mp3
-#EXTINF:0,RADIO SMILE country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.radiosmile.hu/design/images/logo.png" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radiosmile.hu/",RADIO SMILE
 https://smile.str.42net.hu/stream/;
-#EXTINF:0,KORONAfm100 country="Hungary" countrycode="HU" language="Hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="Hungarian" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://www.koronaradio.hu/",KORONAfm100
 http://82.141.165.6:8000/;stream
-#EXTINF:0,Rádió 7 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="http://4.bp.blogspot.com/-IX-c5PaKy8A/VYnOJXxzUlI/AAAAAAAAAGQ/mzmfSQG3tAc/s420/r2.png" country="Hungary" codec="MP3" stream_type="mp3_direct" homepage="http://radio7.hu/",Rádió 7
 http://netradio.radio7.hu:8300/stream.mp3
-#EXTINF:0,Lakihegy Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC" stream_type="generic" homepage="http://lakihegyradio.hu/",Lakihegy Rádió
 http://lakihegyradio.hu/player/stream.php
-#EXTINF:0,Mária Rádió country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="icecast" tags="catholic,religion" homepage="http://www.mariaradio.hu/",Mária Rádió
 http://honlap.mariaradio.hu:8000/mr
-#EXTINF:0,Rádió 47 country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" tvg-logo="https://radio47.hu/downloads/r47logo.jpg" country="Hungary" codec="MP3" stream_type="generic" tags="pop",Rádió 47
 https://s01.diazol.hu:9102/live.mp3
-#EXTINF:0,Szakcsi rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="https://mediaklikk.hu/szakcsi",Szakcsi rádió
 https://mr-stream.connectmedia.hu/4691/mr9.mp3
-#EXTINF:0,insane country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="https://newinsane.info/ochi/insane.m3u",insane
 http://radio.newinsane.info/
-#EXTINF:0,Tamási Radio country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" stream_type="generic" homepage="http://www.tamasiradio.hu/",Tamási Radio
 https://stream.42netmedia.com:8443/sc_tamas
-#EXTINF:0,RADIO METROPOLIS country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://s2.digitalstream.it/favicon.ico" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="various" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",RADIO METROPOLIS
 https://s2.digitalstream.it/listen/radio_metropolis/hq
-#EXTINF:0,Reference Music Store Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="http://www.radioe.net",Reference Music Store Radio
 http://ec6.yesstreaming.net:3840/stream
-#EXTINF:0,Tempomax Rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="misc",Tempomax Rádió
 http://94.23.169.250:2060/live.mp3
-#EXTINF:0,Convergente Radio country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="192" stream_type="generic" tags="religion" homepage="http://www.radioe.net",Convergente Radio
 http://usa10.fastcast4u.com:1410/stream
-#EXTINF:0,Zappa Stream Radio country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="256" stream_type="aac_direct" tags="zappa" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Zappa Stream Radio
 http://streams.norbert.de:8000/zappa.aac
-#EXTINF:0,Central FM Radio Saarschleifenland country="Hungary" countrycode="HU" codec="APPLICATION/MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="APPLICATION/MP3" bitrate="192" stream_type="icecast" tags="pop rock" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Central FM Radio Saarschleifenland
 http://stream.radiorsl.de:8000/radiorsl192
-#EXTINF:0,RMP - RADIO MEDLEY PROD country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="Misc" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",RMP - RADIO MEDLEY PROD
 http://hosting.radiomedia.fr:2640/stream
-#EXTINF:0,Radio MusicStar. Region Rhein-Ruhr (DAB+) country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="pop dance rnb soul funk rock" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio MusicStar. Region Rhein-Ruhr (DAB+)
 http://s13.streamingcloud.online:34138/digitalradio.mp3
-#EXTINF:0,Dance Premiere Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="pop" homepage="http://www.radioe.net",Dance Premiere Radio
 http://puma.streemlion.com:3550/stream
-#EXTINF:0,Get Loose Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="Funk House R &amp;amp; B Hip Hop Reggae  and everything else in between" homepage="http://www.radioe.net",Get Loose Radio
 http://radio.streemlion.com:2300/stream
-#EXTINF:0,Reference Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="alternative Indie electronic experimental" homepage="http://www.radioe.net",Reference Radio
 http://listen3.streamaudio.co:9414/stream
-#EXTINF:0,CM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="Various" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",CM Radio
 http://cast.accessweb.be:4430/stream
-#EXTINF:0,: Radio MARCA MA : country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="sport radio" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",: Radio MARCA MA :
 http://cdn-peer032.streaming-pro.com:8130/malagafmmobile
-#EXTINF:0,Caribbean Praise Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="reggae soca hip hop dance" homepage="http://www.radioe.net",Caribbean Praise Radio
 http://c30.radioboss.fm:8795/autodj
-#EXTINF:0,Radio Manila - www.radiomanila.it - sms in diretta: 3385038908 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="www.radiomanila.it sms in diretta 3385038908" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Manila - www.radiomanila.it - sms in diretta: 3385038908
 http://icecast.top-ix.org:80/radiomanila
-#EXTINF:0,RGG Online Radio2 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="instrumental" homepage="http://www.radioe.net",RGG Online Radio2
 http://ec1.yesstreaming.net:1590/stream
-#EXTINF:0,Hilldene Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="mixed" homepage="http://www.radioe.net",Hilldene Radio
 http://ec2.yesstreaming.net:1630/stream
-#EXTINF:0,Radio Mama Hilda country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="christian hip-hop urbano" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Mama Hilda
 http://radio.produccionescasaverde.com:8607/autodj
-#EXTINF:0,Radio Margherita Giovane country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="varied" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Margherita Giovane
 http://streaming.radiomargherita.com:8002/stream
-#EXTINF:0,Radio Matrix country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="rock" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Matrix
 http://nr12.newradio.it:8850/stream
-#EXTINF:0,Radio Estudio 80 country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="128" stream_type="generic" tags="oldies" homepage="http://www.radioe.net",Radio Estudio 80
 http://everest.servercast.com.br:1520/stream
-#EXTINF:0,OAM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="pop rock" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",OAM Radio
 http://ecmanager.pro-fhi.net:1590/stream
-#EXTINF:0,ALLIANCE RADIO country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="chretienne" homepage="http://www.radioe.net",ALLIANCE RADIO
 http://manager11.streamradio.fr:1370/stream
-#EXTINF:0,ARCADE RADIO (MP3) country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="video game anime" homepage="http://www.radioe.net",ARCADE RADIO (MP3)
 http://server10.reliastream.com:9000/stream2_autodj
-#EXTINF:0,Gospel Music Motifs Online Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="Contemporary Traditional Gospel / Inspirational" homepage="http://www.radioe.net",Gospel Music Motifs Online Radio
 http://usa19.fastcast4u.com:4620/stream
-#EXTINF:0,La Grosse Radio Metal - Hard Heavy - From Paris - www.LaGrosseRadio.com country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="hard rock heavy" homepage="https://www.metal-radio.at",La Grosse Radio Metal - Hard Heavy - From Paris - www.LaGrosseRadio.com
 http://hd.lagrosseradio.info:8000/lagrosseradio-metal-192.mp3
-#EXTINF:0,LoveRadio EN country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="http://www.radioe.net",LoveRadio EN
 http://radio.singcity3d.com:1120/stream
-#EXTINF:0,Online Radio voor jou muziek die JIJ wilt horen country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="various" homepage="http://www.radioe.net",Online Radio voor jou muziek die JIJ wilt horen
 http://radio.streampanel.nl:1095/stream
-#EXTINF:0,DFM RADIO VIBER: +36-70-274-46-46 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="house retro rock" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",DFM RADIO VIBER: +36-70-274-46-46
 http://s03.diazol.hu:7040/stream
-#EXTINF:0,Only Doom Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="icecast" tags="Metal Doom Metal Death Doom Metal Funeral Doom Metal" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Only Doom Radio
 http://onlydoomradio.com:8000/Music
-#EXTINF:0,Online Radio de vrije vogel frl country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="http://www.radioe.net",Online Radio de vrije vogel frl
 http://everestcastprohostingbudget.nl:4080/stream
-#EXTINF:0,RADIO MASTER country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",RADIO MASTER
 http://ec7.yesstreaming.net:3000/stream
-#EXTINF:0,Passage radio country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="128" stream_type="generic" tags="dance club" homepage="http://www.radioe.net",Passage radio
 http://s10.citrus3.com:8478/stream
-#EXTINF:0,Radio MUZIKA KLASIKA - Revija koja se cuje country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="classical" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio MUZIKA KLASIKA - Revija koja se cuje
 http://s3.voscast.com:11454/stream
-#EXTINF:0,Radio Miraya country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="talk" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Miraya
 http://s3.myradiostream.com:15918/stream
-#EXTINF:0,Can and More Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="hits" homepage="https://radiomore.co",Can and More Radio
 http://server36032.streamplus.de:11818/stream
-#EXTINF:0,Insane Realm Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Insane Realm Radio
 http://radio.streemlion.com:3670/stream
-#EXTINF:0,Shalom Radio - Te Bendice country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="contemporaneo" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Shalom Radio - Te Bendice
 http://tecnoservix.stream:8007/stream
-#EXTINF:0,Triple Threat FM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="generic" tags="we have it all" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Triple Threat FM Radio
 http://s1.citrus3.com:18114/stream
-#EXTINF:0,Pravilnoe radio/ĞŸÑ€Ğ°Ğ²Ğ¸Ğ»ÑŒĞ½Ğ¾Ğµ Ñ€Ğ°Ğ´Ğ¸Ğ¾ country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="256" stream_type="icecast" tags="adult contemporary" homepage="http://www.radioe.net",Pravilnoe radio/ĞŸÑ€Ğ°Ğ²Ğ¸Ğ»ÑŒĞ½Ğ¾Ğµ Ñ€Ğ°Ğ´Ğ¸Ğ¾
 http://pravilnoeradio.ru:8000/pr_mpeg
-#EXTINF:0,Radio E country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="house" homepage="http://www.radioe.net/",Radio E
 http://radioe.net:8080/efm_high
-#EXTINF:0,Online Radio1 country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" tags="various" homepage="http://www.radioe.net",Online Radio1
 http://everestcastprohostingbudget.nl:5610/stream
-#EXTINF:0,Radio Espoir country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="64" stream_type="generic" tags="religion" homepage="http://www.radioe.net",Radio Espoir
 http://dc1.serverse.com:7000/stream
-#EXTINF:0,1234.gr Radio Mobile country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="64" stream_type="generic" tags="rock pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",1234.gr Radio Mobile
 http://proxima.shoutca.st:8456/mobile_autodj
-#EXTINF:0,MIX FM RADIO - Somos LA RADIO de la COMARCA. country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="Various" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",MIX FM RADIO - Somos LA RADIO de la COMARCA.
 http://server10.emitironline.com:8064/stream
-#EXTINF:0,Vision 100 IM Radio， New Zealand country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="vision 100 nz" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Vision 100 IM Radio, New Zealand
 http://us.everestcast.com:1190/stream
-#EXTINF:0,Radio Movida country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Movida
 http://ice09.fluidstream.net:80/movida.mp3
-#EXTINF:0,AIR RADIO mobil country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="icecast" tags="ac chr" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",AIR RADIO mobil
 http://streamsrv-airradio.kechit.eu:80/mobil
-#EXTINF:0,radio mania country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",radio mania
 http://ice09.fluidstream.net:80/fluid0913.mp3
-#EXTINF:0,radio Mancomunidad de Municipios REGIÃ“N YUNGAS country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="unspecified" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",radio Mancomunidad de Municipios REGIÃ“N YUNGAS
 http://emiteradio.com:8251/autodj
-#EXTINF:0,HolyFire Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.radioe.net",HolyFire Radio
 http://audio.livecastnet.com:2890/stream
-#EXTINF:0,Passion Radió Hungary country="Hungary" countrycode="HU" language="hungarian" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop,reggae,rock" homepage="https://www.passionradiohungary.hu/",Passion Radió Hungary
 https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3
-#EXTINF:0,MrBenidorm Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="country" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",MrBenidorm Radio
 http://ec3.yesstreaming.net:1600/stream
-#EXTINF:0,Online Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radioe.net",Online Radio
 http://live.ionradios.com:8809/stream
-#EXTINF:0,RADIO GROOVE country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://www.radiogroove.hu/art/radio-groove.png" country="Hungary" codec="AAC" bitrate="96" stream_type="generic" homepage="https://www.radiogroove.hu/",RADIO GROOVE
 https://s03.diazol.hu:35112/mobil.aac
-#EXTINF:0,Sous Vide Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.radioe.net",Sous Vide Radio
 http://i6.streams.ovh:16082/autodj
-#EXTINF:0,Radio MJ country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="various" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio MJ
 http://ecmanager2.pro-fhi.net:1040/stream
-#EXTINF:0,Radio Emscher Lippe country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Hungary" codec="MP3" stream_type="generic" tags="pop" homepage="http://www.radioemscherlippe.de/",Radio Emscher Lippe
 http://frontend.streamonkey.net/wf-radiorel/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,LowBPM Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="electronic" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",LowBPM Radio
 http://vectra.psybrazil.com.br:9000/lowbpm
-#EXTINF:0,DANCE & TRANCE Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="dance trance eurolatin" homepage="http://www.radioe.net",DANCE & TRANCE Radio
 http://topradio.us:8030/autodj
-#EXTINF:0,CGM UK DemoScene Radio - 8 & 16bit retro chip & module music country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="generic" tags="electronic" homepage="http://www.radioe.net",CGM UK DemoScene Radio - 8 & 16bit retro chip & module music
 http://lmp.d2g.com:8050/stream
-#EXTINF:0,Radio Musica Television country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC+" bitrate="96" stream_type="generic" tags="pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Musica Television
 http://nrf1.newradio.it:10354/stream
-#EXTINF:0,Radio Monaco Night Mood country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="96" stream_type="icecast" tags="various" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Monaco Night Mood
 http://streaming502.radionomy.com:80/radio-monaco-nightmood-aac
-#EXTINF:0,Csillagpont Rádió country="Hungary" countrycode="HU" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" tvg-language="hungarian" country="Hungary" codec="AAC+" bitrate="96" stream_type="generic" tags="local radio" homepage="https://www.csillagpontradio.hu/",Csillagpont Rádió
 http://streamer1.borsodweb.hu:48000/csillagpont
-#EXTINF:0,Obchodne radio - DEMO country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radioe.net",Obchodne radio - DEMO
 http://radioserver.online:8809/instore_autodj
-#EXTINF:0,Whapade Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="http://www.radioe.net",Whapade Radio
 http://vectra.psybrazil.com.br:9000/whapade
-#EXTINF:0,Radio Messina Quartiere inBlu (MB RECASTER) country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Messina Quartiere inBlu (MB RECASTER)
 http://s1.voscast.com:9192/;stream.mp3
-#EXTINF:0,Jamm FM Radio Costa del Sol country="Hungary" countrycode="HU" codec="OGG"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="OGG" bitrate="128" stream_type="icecast" tags="and urban" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Jamm FM Radio Costa del Sol
 http://stream.jammfmradio.com:8000/stream.ogg
-#EXTINF:0,REDE SÃƒO JOSÃ‰ DE RADIO country="Hungary" countrycode="HU" codec="AAC+"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://www.radioe.net",REDE SÃƒO JOSÃ‰ DE RADIO
 http://paineldj6.com.br:8680/live
-#EXTINF:0,Radio Monaco Dj country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="96" stream_type="icecast" tags="house" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Monaco Dj
 http://streaming502.radionomy.com:80/radio-monaco-mixdj-aac
-#EXTINF:0,Radio Mision Carisma country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="AAC" bitrate="128" stream_type="generic" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Mision Carisma
 http://panel.lifestreammedia.net:8164/stream
-#EXTINF:0,Rock Paradicsom country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="rock",Rock Paradicsom
 http://stream1.virtualisan.net:6590/live.mp3
-#EXTINF:0,Kossuth Radio - 64 kbit/s country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" tags="talk",Kossuth Radio - 64 kbit/s
 http://mr-stream.mediaconnect.hu/4736/mr1.mp3
-#EXTINF:0,Paks fm country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://paksfm.hu/",Paks fm
 http://str2.42net.hu:8000/paks_fm
-#EXTINF:0,Radio MeerHits.nl country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio MeerHits.nl
 http://ams-pioneer02.dedicateware.com:2670/stream
-#EXTINF:0,Magyar Rádió Zrt. - Dankó Rádió country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" tags="opera",Magyar Rádió Zrt. - Dankó Rádió
 http://mr-stream.mediaconnect.hu/4748/mr7.mp3
-#EXTINF:0,Sirius country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" tags="college",Sirius
 https://icast.connectmedia.hu/5034/live.mp3
-#EXTINF:0,PsyBrazil Progressive Radio Station country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="progressive" homepage="http://www.radioe.net",PsyBrazil Progressive Radio Station
 http://vectra.psybrazil.com.br:9000/progressive
-#EXTINF:0,Cruise Radio Stream country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" stream_type="icecast" tags="Radio" homepage="http://www.radioe.net",Cruise Radio Stream
 http://138.201.57.124:8000/cruiseradio/live
-#EXTINF:0,G-Radio MP3 - 32kbps country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="32" stream_type="generic" tags="christian" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",G-Radio MP3 - 32kbps
 http://88.212.34.18:8050/mp3lowband
-#EXTINF:0,Radio1 - Paks country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" stream_type="mp3_direct" tags="popular" homepage="https://radio1.hu/",Radio1 - Paks
 http://icast.connectmedia.hu/5222/live.mp3
-#EXTINF:0,Schlager und Oldie Radio Olbersdorf country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="http://www.radioe.net",Schlager und Oldie Radio Olbersdorf
 http://162.244.80.106:8004/stream
-#EXTINF:0,RADIO MIX BG-96 country="Hungary" countrycode="HU" codec="RADIO MIX BG-96"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="RADIO MIX BG-96" bitrate="128" stream_type="generic" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",RADIO MIX BG-96
 http://g5.turbohost.eu:8008/autodj
-#EXTINF:0,Club 88 country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="dance",Club 88
 http://stream2.radio88.hu:8400/
-#EXTINF:0,Radio 88 - Club 88 country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="club",Radio 88 - Club 88
 http://stream2.radio88.hu:8400/;
-#EXTINF:0,Radio Mülheim country="Hungary" countrycode="HU" codec="AAC"
+#EXTINF:-1 tvg-country="HU" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Hungary" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Radio Mülheim
 http://frontend.streamonkey.net/wf-radiomuelheim/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Trippin N Rhythm Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="64" stream_type="generic" tags="jazz" homepage="https://www.rtvutrecht.nl/radio/radio-m-utrecht/live",Trippin N Rhythm Radio
 https://s25.ssl-stream.com:8030/TrippinNRhythm.mp3
-#EXTINF:0,Radio 88 - Retro 88 country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="retro",Radio 88 - Retro 88
 http://stream1.radio88.hu:8300/;
-#EXTINF:0,Periszkóp country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="alternative",Periszkóp
 http://sztrim.periszkopradio.hu:8088/;
-#EXTINF:0,ZX Spectrum Chiptune Radio country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" stream_type="icecast" tags="chiptune demoscene retro game pc" homepage="http://www.radioe.net",ZX Spectrum Chiptune Radio
 http://wirelesspt.net:8000/zxspectrum
-#EXTINF:0,Opera Radio Budapest country="Hungary" countrycode="HU"
+#EXTINF:-1 tvg-country="HU" country="Hungary" tags="opera",Opera Radio Budapest
 https://oxygenmusic.hu:8443/oxygenclassicrock_128
-#EXTINF:0,Shake And Wake Radio Network country="Hungary" countrycode="HU" codec="MP3"
+#EXTINF:-1 tvg-country="HU" country="Hungary" codec="MP3" bitrate="48" stream_type="generic" tags="talk" homepage="http://www.radioe.net",Shake And Wake Radio Network
 http://s9.voscast.com:9302/stream

@@ -1,112 +1,112 @@
 #EXTM3U
 # PACK: 危地马拉电台包
-#EXTINF:0,Exa FM Guatemala country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://i.ibb.co/Wsr8kn2/Exa-FM-Guatemala.jpg" country="Guatemala" codec="MP3" bitrate="96" stream_type="generic" tags="101.7 fm,centroamerica,hits,entertainment,spanish,grupo alius,guatemala,youth,latin,music,pop,pop rock,top,top 40" homepage="https://exafm.com/guatemala/",Exa FM Guatemala
 https://stream.zeno.fm/czdkk32qduhvv
-#EXTINF:0,Actitud 100.9 country="Guatemala" countrycode="GT" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="english,spanish" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKbGOrZMbz2DoH0SGUd1pe2xLQ4R1IQeX5VG7RJ0Bg=s176-c-k-c0x00ffffff-no-rj" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="\,christian,christian praise&worship" homepage="https://actitud.fm/",Actitud 100.9
 https://ss.redradios.net:8002/stream?type=.mp3
-#EXTINF:0,Juventud Palabra Miel country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://juventudpalabramiel.org/images/radiojuventud.jpg" country="Guatemala" codec="MP3" bitrate="128" tags="university radio" homepage="https://juventudpalabramiel.org/",Juventud Palabra Miel
 http://juventudpalabramiel.org:8000/radio
-#EXTINF:0,Radio Infinita country="Guatemala" countrycode="GT" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="english,spanish" tvg-logo="https://i0.wp.com/radioinfinita.com/wp-content/uploads/2023/10/infinita-logo-blanco.png?fit=192%2c58&#038;ssl=1" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioinfinita.com/",Radio Infinita
 https://streams.radio.co/see730c7ab/listen
-#EXTINF:0,EMAUS RADIO country="Guatemala" countrycode="GT" codec="AAC"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="AAC" bitrate="64" tags="catholic,christian" homepage="https://emausradio.net/",EMAUS RADIO
 https://sh2.radioonlinehd.com:8141/;
-#EXTINF:0,Radio Viva 95.3 Guatemala country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s163514d.png" country="Guatemala" codec="MP3" bitrate="96" stream_type="generic" tags="95.3 fm,spanish,guatemala,guatemala city,music,cristiana,religiosa,radio cristiana,radio viva" homepage="https://www.grupoalius.com/",Radio Viva 95.3 Guatemala
 https://stream.zeno.fm/uus2ugdadkhvv
-#EXTINF:0,Emisoras Unidas 89.7 country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://emisorasunidas.com/favicon.ico" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="https://emisorasunidas.com/",Emisoras Unidas 89.7
 https://stream.zenolive.com/z96sq8tndseuv
-#EXTINF:0,Gaiteros de Guatemala country="Guatemala" countrycode="GT" language="español - latinoamerica,español internacional,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español - latinoamerica,español internacional,spanish" tvg-logo="https://www.forensedigital.gt/gaita.png" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="folk,latin,radio educativa de venezuela" homepage="https://venezuela.gt/",Gaiteros de Guatemala
 https://radio.forensedigital.gt:8030/stream
-#EXTINF:0,Radio Universidad country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="MP3" bitrate="192" tags="la plata,radio universidad,unlp" homepage="https://radiou.usac.edu.gt/",Radio Universidad
 https://stream.zeno.fm/xqbz7b86a0quv
-#EXTINF:0,Kiss FM 97.7 country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://emisorasunidas.com/favicon.ico" country="Guatemala" codec="MP3" bitrate="192" stream_type="generic" tags="70s,80s,90s" homepage="https://emisorasunidas.com/kiss977/",Kiss FM 97.7
 https://stream.zenolive.com/1sgzkhhm8ueuv
-#EXTINF:0,Globo 98.9 Guatemala country="Guatemala" countrycode="GT" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="98.9 fm,centroamerica,entertainment,globo,guatemala,guatemala city,music,oldies,spanish,variety" homepage="https://globo989.com/",Globo 98.9 Guatemala
 https://playerservices.streamtheworld.com/api/livestream-redirect/GLOBO_989AAC.aac
-#EXTINF:0,Mas Musica-92-5 FM country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-gt/mas-musica-92-5.png" country="Guatemala" codec="MP3" bitrate="96" homepage="https://nuevomundo.gt/mas-musica-radio/",Mas Musica-92-5 FM
 https://s4.radio.co/s42a526595/listen
-#EXTINF:0,Radio Punto 90.5 Guatemala country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s83606d.png" country="Guatemala" codec="MP3" bitrate="96" stream_type="generic" tags="90.5 fm,centroamerica,entertainment,spanish,guatemala,guatemala city,music,news,noticias en espanol,sports" homepage="https://www.grupoalius.com/",Radio Punto 90.5 Guatemala
 http://stream.zeno.fm/qzhqyu07dkhvv
-#EXTINF:0,Rhema Stereo country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://rhemastereo.fm/wp-content/uploads/2023/05/logo.png" country="Guatemala" codec="MP3" bitrate="256" stream_type="generic" homepage="https://rhemastereo.fm/",Rhema Stereo
 https://radio.fiberstreams.com:2000/stream/8710
-#EXTINF:0,Más Música FM Radio country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="MP3" bitrate="128" homepage="https://nuevomundo.gt/mas-musica-radio/",Más Música FM Radio
 https://vivo.miradio.in/8110/stream
-#EXTINF:0,RADIO ORLA - CAMINO ROJO country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://radioorlacaminorojo.com/assets/images/radioorla-121x121.jpg" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioorlacaminorojo.com/",RADIO ORLA - CAMINO ROJO
 https://dj91.hostingnuclear.com/8080/stream
-#EXTINF:0,Felicidad Stereo country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://felicidadstereo.com/wp-content/uploads/2023/08/cropped-104.5-FM-192x192.png" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" homepage="https://felicidadstereo.com/",Felicidad Stereo
 http://radio.produccionescasaverde.com:8720/stream
-#EXTINF:0,Caribean FM 105.1 country="Guatemala" countrycode="GT" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://caribean.rcdn.com.gt/wp-content/uploads/2021/08/Logo-1024.png" country="Guatemala" codec="AAC+" bitrate="96" stream_type="generic" tags="entertainment,latin,merengue,music,reggaeton,salsa,urban" homepage="https://caribean.rcdn.com.gt/",Caribean FM 105.1
 https://sh4.radioonlinehd.com:8547/stream
-#EXTINF:0,La Grande 99.3 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://static.emisorasunidas.com/uploads/2023/10/emisoras-unidas-inicio-la-grande-desktop.png" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,latin,music,pop,reggaeton,urban" homepage="https://emisorasunidas.com/radios/la-grande/",La Grande 99.3 FM
 https://stream.zeno.fm/f1bgph3ve0quv
-#EXTINF:0,CARACOL RADIO 105.1 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,community radio,religion" homepage="https://caracolquiche.com/",CARACOL RADIO 105.1 FM
 https://stream.zeno.fm/u844q3w08mwtv
-#EXTINF:0,Emisoras Unidas 91.1 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="MP3" bitrate="128" tags="sports,entertainment,news,talk,variety" homepage="https://emisorasunidas.com/",Emisoras Unidas 91.1 FM
 https://stream.zeno.fm/0zashcvc9zquv
-#EXTINF:0,FeLove Biblia en Quiché country="Guatemala" countrycode="GT" language="quiché" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="quiché" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="bibel,biblia,christian" homepage="https://radiofelove.com/",FeLove Biblia en Quiché
 http://radio.produccionescasaverde.com:8788/autodj
-#EXTINF:0,Nueva Fabuestéreo 88.1FM y Quetzaltenango 89.5FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://static.emisorasunidas.com/uploads/2023/10/emisoras-unidas-nueva-fabuestereo-desktop-2x.webp" country="Guatemala" codec="MP3" bitrate="160" stream_type="generic" tags="amor,ballads,romantic,spanish" homepage="https://emisorasunidas.com/radios/nueva-fabuestereo/",Nueva Fabuestéreo 88.1FM y Quetzaltenango 89.5FM
 https://stream.zeno.fm/vs325dhm8ueuv
-#EXTINF:0,Radio Romance country="Guatemala" countrycode="GT" language="español internacional" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español internacional" country="Guatemala" codec="AAC" bitrate="128" stream_type="generic" tags="romantic" homepage="https://arcangelvoiceover.blogspot.com/?m=1",Radio Romance
 https://stream.zeno.fm/gnkysrxv3a0uv
-#EXTINF:0,Criollisima GT country="Guatemala" countrycode="GT" language="español - latinoamerica,español internacional,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español - latinoamerica,español internacional,spanish" tvg-logo="https://www.forensedigital.gt/criollisima.png" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="folk,guatemala,local radio,venezuela" homepage="https://venezuela.gt/",Criollisima GT
 https://radio.forensedigital.gt:8060/stream
-#EXTINF:0,Radio 107 Exito - 107.1 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/27023.v6.png" country="Guatemala" codec="MP3" bitrate="96" stream_type="generic" tags="banda,grupera,music,variety,norteño,reggaeton,regional mexican" homepage="https://www.facebook.com/107.1exito",Radio 107 Exito - 107.1 FM
 http://play10.tikast.com:8159/stream
-#EXTINF:0,Josy Music Latin country="Guatemala" countrycode="GT" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://www.josymusiclive.com/assets/images/logojosymusiclive-121x121.png" country="Guatemala" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://josymusiclive.com/",Josy Music Latin
 https://dj91.hostingnuclear.com/8144/stream
-#EXTINF:0,Josy Music PLUS country="Guatemala" countrycode="GT" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://www.josymusiclive.com/assets/images/logojosymusiclive-121x121.png" country="Guatemala" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://josymusiclive.com/",Josy Music PLUS
 https://dj91.hostingnuclear.com/8116/stream
-#EXTINF:0,Radio Mesiánica country="Guatemala" countrycode="GT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="english" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="christian,messianic" homepage="https://radiomesianica.com/",Radio Mesiánica
 https://felovemesianica-radiofelove.radioca.st/stream
-#EXTINF:0,Computer Forensic Radio country="Guatemala" countrycode="GT" language="español internacional,inglés/portugués/español,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español internacional,inglés/portugués/español,spanish" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="educacion,education,jazz,local radio,technology" homepage="https://www.forensedigital.gt/",Computer Forensic Radio
 https://radio.forensedigital.gt:8020/stream
-#EXTINF:0,Josy Music Swing country="Guatemala" countrycode="GT" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://www.josymusiclive.com/assets/images/logojosymusiclive-121x121.png" country="Guatemala" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://josymusiclive.com/",Josy Music Swing
 https://dj91.hostingnuclear.com/8146/stream
-#EXTINF:0,Hacker por Cristo Network country="Guatemala" countrycode="GT" language="#spanish,español internacional,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="#spanish,español internacional,spanish" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="christian-gospel,education,educativa,evangelical christian,gospel,gospel evangelica,gospel music,guatemala,guatemala city,mensajes cristianos,cristiana,radio cristiana,radio educacion,radio evangelica" homepage="https://hxcn.org/",Hacker por Cristo Network
 https://radio.forensedigital.gt:8010/stream
-#EXTINF:0,Radio Guate digital country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioguatedigital.com/",Radio Guate digital
 https://radioguatedigital.com/live/
-#EXTINF:0,Stereo 100， Quetzaltenango country="Guatemala" countrycode="GT" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="AAC" bitrate="64" stream_type="generic" tags="latin,news,traditional music" homepage="https://stereo100.com.gt/",Stereo 100, Quetzaltenango
 https://sh1.radioonlinehd.com:8056/stream?type=.mp3
-#EXTINF:0,Eventos Catolicos Radio 940 AM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://eventoscatolicos.org/wp-content/uploads/2024/01/cropped-Logo-Eventos-Site.png" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="christian,catholic,catolica,gospel,religion" homepage="https://eventoscatolicos.org/",Eventos Catolicos Radio 940 AM
 https://stream.zeno.fm/1g9cduy10bruv
-#EXTINF:0,Estéreo Alegre 101.5 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fr-qJkir8FI607bbfLEmcuoa8sLSOJYsaN020F4bQazY%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRc2ZxWXpRb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNROGFYWWpBa01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2NjE2OTgzMzIwMDA.webp&w=1920&q=70" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="banda,cumbia,grupera,music,regional mexican" homepage="https://zeno.fm/radio/estereo-alegre-toto/",Estéreo Alegre 101.5 FM
 https://stream.zeno.fm/597dgr66e2zuv
-#EXTINF:0,TGW La Voz de Guatemala country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://radiotgw.gob.gt/wp-content/uploads/2018/11/cropped-TGW-POST-A-192x192.jpg" country="Guatemala" codec="MP3" bitrate="320" stream_type="generic" homepage="https://radiotgw.gob.gt/",TGW La Voz de Guatemala
 https://stream.radiotgw.gob.gt/8002/stream
-#EXTINF:0,SINAI WORKSHOP country="Guatemala" countrycode="GT" language="español internacional,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español internacional,spanish" tvg-logo="https://forensedigital.gt/sinai.png" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="90s,80s en espanol,90s dance,90s y mas,jazz,80s" homepage="https://venezuela.gt/",SINAI WORKSHOP
 https://radio.forensedigital.gt:8070/stream
-#EXTINF:0,RADIO MARIA GUATEMALA country="Guatemala" countrycode="GT" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,religion" homepage="https://www.radiomaria.org.gt/",RADIO MARIA GUATEMALA
 http://dreamsiteradiocp.com:8072/stream
-#EXTINF:0,Radio Amiga 93.3 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/rZq3pt23v9.jpg" country="Guatemala" codec="MP3" bitrate="48" stream_type="generic" tags="2000s,90s,amor,ballads,romantic,retro" homepage="http://radiolatina.live:8072/",Radio Amiga 93.3 FM
 http://radiolatina.live:8072/;
-#EXTINF:0,Radio Ixchel country="Guatemala" countrycode="GT" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-1/301523467_518363903427039_6706220393167430379_n.jpg?stp=c100.0.300.300a_dst-jpg_s200x200&_nc_cat=108&ccb=1-7&_nc_sid=f4b9fd&_nc_ohc=4oCQa0FlsMwQ7kNvgG_0qcS&_nc_ht=scontent-den2-1.xx&_nc_gid=AP2EObevBQQrIIigmt_4Tf_&oh=00_AYCkZqB4AyUyyCEGJlfHGK1peUA6xOtDfyRIl1Kjn25BBQ&oe=670DCECA" country="Guatemala" codec="AAC" bitrate="48" stream_type="generic" tags="community radio" homepage="https://www.facebook.com/radixchel/",Radio Ixchel
 https://stream-153.zeno.fm/p5fpudbtguquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwNWZwdWRidGd1cXV2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkhQQ0hFUkhUUUcyYVg1aXAyZ2R2M2ciLCJpYXQiOjE3Mjg1NzAzNTIsImV4cCI6MTcyODU3MDQxMn0.VvFIl3Nw_mS-gU9NqWTn58XakUv8FxUjIGavl6lfqcA
-#EXTINF:0,Maranatha Stereo Amen country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://cdn-radiotime-logos.tunein.com/s201805q.png" country="Guatemala" codec="MP3" bitrate="128" homepage="https://tunein.com/radio/Maranatha-Stereo-Amen-s201805/",Maranatha Stereo Amen
 https://server.radiogs.net:7042/;
-#EXTINF:0,Observatorio OGDI Guatemala country="Guatemala" countrycode="GT" language="#spanish,español internacional,espaňol,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="#spanish,español internacional,espaňol,spanish" tvg-logo="https://www.forensedigital.gt/ogdi.png" country="Guatemala" codec="AAC" bitrate="96" stream_type="icecast" tags="90s y mas,education,radio educacion,techno,technology,80s" homepage="https://ogdi.org/",Observatorio OGDI Guatemala
 https://radio.forensedigital.gt:8000/stream
-#EXTINF:0,FeLove Clásica country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://clasica.radiofelove.com/wp-content/uploads/2020/04/cropped-feloveclasica.jpg" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" homepage="https://clasica.radiofelove.com/",FeLove Clásica
 https://feloveclasica-radiofelove.radioca.st/stream?1741424230037
-#EXTINF:0,Astro Radio country="Guatemala" countrycode="GT" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://i0.wp.com/astroradiogt.com/wp-content/uploads/2021/08/cropped-cropped-Banner-1.jpg?fit=180%2C180&ssl=1" country="Guatemala" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://astroradiogt.com/",Astro Radio
 https://sonicpanel.streamsolutions.us:10945/stream
-#EXTINF:0,Atmósfera 96.5 country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="MP3" bitrate="192" stream_type="generic" homepage="https://emisorasunidas.com/atmosfera965/",Atmósfera 96.5
 https://stream.zenolive.com/wbqp37gm8ueuv
-#EXTINF:0,RADIO ESLA country="Guatemala" countrycode="GT" codec="AAC"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="AAC" bitrate="128" stream_type="generic" homepage="http://radio-esla.blogspot.com/",RADIO ESLA
 http://stream.zeno.fm/wdr15uyuezzuv
-#EXTINF:0,Dinámica 89.9 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://www.corporacionradialfm.com/assets/img/logo.png" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,latin,spanish,pop,reggaeton" homepage="https://www.corporacionradialfm.com/dinamicafm",Dinámica 89.9 FM
 https://cloudstream2032.conectarhosting.com/8312/stream
-#EXTINF:0,Oriòn Stereo country="Guatemala" countrycode="GT" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://www.orionstereo.org/_nuxt/icons/icon_512.62c0d3.png" country="Guatemala" codec="AAC" bitrate="64" stream_type="generic" homepage="https://www.orionstereo.org/",Oriòn Stereo
 https://ss.redradios.net:8046/stream
-#EXTINF:0,La Red 106.1 Guatemala country="Guatemala" countrycode="GT" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" country="Guatemala" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="106.1 fm,centroamerica,sports,entertainment,guatemala,guatemala city,la red,news,noticias en espanol,talk" homepage="https://www.lared1061.com/",La Red 106.1 Guatemala
 https://playerservices.streamtheworld.com/api/livestream-redirect/LA_REDAAC.aac
-#EXTINF:0,Estéreo Santa Sion country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://www.estereosantasionlive.com/contenido-estatico/uploads/sites/76/2023/05/logo-150x150.jpg.webp" country="Guatemala" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="christian,gospel,religion" homepage="https://www.estereosantasionlive.com/",Estéreo Santa Sion
 https://radio015.gt.gt/radio/8000/live.mp3
-#EXTINF:0,Stereo Impacto 101.5 FM country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="MP3" bitrate="96" stream_type="generic" tags="religion" homepage="https://ministeriosimpactocristiano.org",Stereo Impacto 101.5 FM
 http://radio.produccionescasaverde.com:8703/puertobarrios
-#EXTINF:0,Radio FeLove country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" codec="MP3" bitrate="128" stream_type="generic" tags="chtistian" homepage="https://www.radiofelove.com",Radio FeLove
 http://radio.produccionescasaverde.com:8487/rfl
-#EXTINF:0,La Sanjuanera La Mera Mera radio country="Guatemala" countrycode="GT" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-logo="https://radio014.gt.gt/favicon.ico" country="Guatemala" codec="MP3" tags="folk",La Sanjuanera La Mera Mera radio
 http://radio014.gt.gt/radio/8290/radio.mp3
-#EXTINF:0,RADIO MARIA GUATEMALA - 24 kbit/s country="Guatemala" countrycode="GT"
+#EXTINF:-1 tvg-country="GT" country="Guatemala" tags="talk",RADIO MARIA GUATEMALA - 24 kbit/s
 http://dreamsiteradiocp2.com:8066/stream/1/

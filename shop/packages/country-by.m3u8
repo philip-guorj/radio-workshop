@@ -1,84 +1,84 @@
 #EXTM3U
 # PACK: Belarus电台包
-#EXTINF:0,Radius FM country="Belarus" countrycode="BY" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="AAC+" bitrate="192" stream_type="generic" tags="belteleradiocompany" homepage="https://www.radiusfm.by/",Radius FM
 https://stream2.datacenter.by/radiusfm_main
-#EXTINF:0,Народное Радио country="Belarus" countrycode="BY" language="rus" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-language="rus" country="Belarus" codec="AAC+" stream_type="generic" tags="pop" homepage="https://narodnoeradio.by/",Народное Радио
 https://live.novoeradio.by:444/live/narodnoeradio_aac128/icecast.audio
-#EXTINF:0,Душевное радио Минск 105.7 FM country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250120_160050339.jpg?alt=media&token=0cb3377d-b899-487d-ab2c-cb89fbcc771b" country="Belarus" codec="MP3" bitrate="128" tags="belarus,different songs,minsk,music" homepage="https://top-radio.ru/minsk/dushevnoe-radio",Душевное радио Минск 105.7 FM
 https://stream2.datacenter.by/dushevnoe
-#EXTINF:0,Legendy FM country="Belarus" countrycode="BY" language="belarusian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,russian" country="Belarus" codec="MP3" bitrate="192" tags="hits,top 40" homepage="https://legendy.by/",Legendy FM
 http://live.legendy.by:8000/legendyfm
-#EXTINF:0,Мелодии Века 96.2fm country="Belarus" countrycode="BY" language="english,russian" codec="AAC"
+#EXTINF:-1 tvg-country="BY" tvg-language="english,russian" tvg-logo="https://wwv.zvuch.com/img/radio/323617_big.jpg" country="Belarus" codec="AAC" stream_type="aac_direct" tags="70-90-" homepage="https://wwv.zvuch.com/radio-online/melodii-veka",Мелодии Века 96.2fm
 https://radiorecord.hostingradio.ru/sd9096.aacp
-#EXTINF:0,Компас FM country="Belarus" countrycode="BY" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="Russian" tvg-logo="https://vayar.mil.by/favicon.ico" country="Belarus" codec="MP3" bitrate="160" stream_type="generic" tags="music" homepage="https://vayar.mil.by/radio/",Компас FM
 https://radio.mil.by/live
-#EXTINF:0,Русское радио Минск 98.9 FM country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250120_155040731.jpg?alt=media&token=1375f7a9-e767-4e88-aed9-0c833ceedba3" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="belarus,minsk,music,pop,russkoe radio" homepage="https://radiobitva.ru/gorod/russkoe-radio-minsk-98-9-fm",Русское радио Минск 98.9 FM
 https://stream.rusradio.by:8443/live128
-#EXTINF:0,Love Is Radio Belarus country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" homepage="http://loveisradio.by/",Love Is Radio Belarus
 https://myradio24.org/3355
-#EXTINF:0,Радио Минская Волна 97.4 FM country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250120_155239659.jpg?alt=media&token=06e37193-75e0-416b-95b1-d0e2484c9d02" country="Belarus" codec="MP3" bitrate="160" stream_type="generic" tags="belarus,minskaya volna,music,pop,wave" homepage="https://top-radio.ru/minsk/mv-radio",Радио Минская Волна 97.4 FM
 https://stream2.datacenter.by/mvradio
-#EXTINF:0,Радыё Relax country="Belarus" countrycode="BY" language="belarusian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian" tvg-logo="http://radiorelax.by//apple-touch-icon.png" country="Belarus" codec="MP3" bitrate="160" stream_type="icecast" tags="music,music non stop,relax" homepage="http://radiorelax.by/",Радыё Relax
 http://live.humorfm.by:8000/radiorelax
-#EXTINF:0,Радые Марыя country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://www.radiomaria.by/images/icons/icon-128.png" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.radiomaria.by/",Радые Марыя
 https://server.radiorm.by:8443/live
-#EXTINF:0,Radio Alesia country="Belarus" countrycode="BY" language="belarusian,moldovian,polish,russian,ukrainian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,moldovian,polish,russian,ukrainian" country="Belarus" codec="UNKNOWN" hls="1" tags="folk,folk rock" homepage="https://alesia.live/",Radio Alesia
 https://hls.alesia.live/alesia/aac_hifi.m3u8
-#EXTINF:0,Авторадио Минск country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="MP3" bitrate="160" stream_type="generic" tags="rock" homepage="https://live.humorfm.by:8443/avtoradio",Авторадио Минск
 https://live.humorfm.by:8443/avtoradio
-#EXTINF:0,Радио ROKS country="Belarus" countrycode="BY" language="belarusian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,russian" country="Belarus" codec="MP3" bitrate="160" tags="rock,russian,shanson" homepage="https://roks.com/onlajn",Радио ROKS
 https://stream.roks.com:8443/live256
-#EXTINF:0,Новое радио - MegaMix country="Belarus" countrycode="BY" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://www.novoeradio.by/uploads/images/settings/314c6f5a-0e1c-4ace-aa91-aba0ca3e2599_logo.svg" country="Belarus" codec="AAC+" stream_type="generic" tags="dance,hits,pop" homepage="https://www.novoeradio.by/",Новое радио - MegaMix
 https://live.novoeradio.by:444/live/novoeradio_megamix_aac128/icecast.audio
-#EXTINF:0,Aplus One (aac， 16 kb/s) country="Belarus" countrycode="BY" language="russian" codec="AAC"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="AAC" bitrate="32" stream_type="aac_direct" homepage="http://aplus.fm/",Aplus One (aac, 16 kb/s)
 http://s.aplus.fm:9000/aplus_16.aac
-#EXTINF:0,Zefir FM country="Belarus" countrycode="BY" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://www.phonostar.de/images/auto_created/zefir_fm184x184.png" country="Belarus" codec="AAC+" bitrate="192" stream_type="generic" tags="dance,news,pop" homepage="https://www.zefir-fm.by/",Zefir FM
 https://stream2.datacenter.by/zefirfm
-#EXTINF:0,Еўрарадыё BY country="Belarus" countrycode="BY" language="belarusian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian" tvg-logo="https://euroradio.fm/themes/custom/euroradio/favicon.ico" country="Belarus" codec="MP3" bitrate="160" stream_type="icecast" tags="news,talk,politics" homepage="https://euroradio.fm/",Еўрарадыё BY
 http://stream1.euroradio.fm:8000/euroradio1
-#EXTINF:0,Новое радио - Fresh country="Belarus" countrycode="BY" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://www.novoeradio.by/favicon.ico" country="Belarus" codec="AAC+" stream_type="generic" tags="dance,fresh,pop,top" homepage="https://www.novoeradio.by/",Новое радио - Fresh
 https://live.novoeradio.by:444/live/novoeradio_fresh_aac128/icecast.audio
-#EXTINF:0,Radio Unistar country="Belarus" countrycode="BY" language="belarusian,english,russian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,english,russian" country="Belarus" codec="UNKNOWN" hls="1" tags="hits,pop,rock,top 40" homepage="https://unistar.by/",Radio Unistar
 https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8
-#EXTINF:0,Радио витебск country="Belarus" countrycode="BY" codec="AAC"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="AAC" bitrate="160" stream_type="generic" tags="pop" homepage="https://radiovitebsk.by/",Радио витебск
 https://stream2.datacenter.by/vtvby
-#EXTINF:0,Барановичи FM country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="MP3" bitrate="128" stream_type="icecast" tags="adult contemporary" homepage="https://100fm.by/",Барановичи FM
 http://radio.100fm.by:8000/100fm128
-#EXTINF:0,Радио Могилёв country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://www.tvrmogilev.by/_img/logo-radio.svg" country="Belarus" codec="MP3" bitrate="320" stream_type="generic" homepage="https://www.tvrmogilev.by/ru/radio/",Радио Могилёв
 https://stream2.datacenter.by/tvrmogilev
-#EXTINF:0,TEPLOE RADIO NETOP FM country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://cdn-profiles.tunein.com/s167335/images/logod.png?t=636196552593670000" country="Belarus" codec="MP3" bitrate="256" homepage="https://teploe.net/",TEPLOE RADIO NETOP FM
 https://listen.teploe.net:8001/netopfm
-#EXTINF:0,Радио Брест 104.8 Fm country="Belarus" countrycode="BY" language="belarusian,russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian,russian" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiobrestfm.by/",Радио Брест 104.8 Fm
 http://178.124.131.35:8012/trkbrest
-#EXTINF:0,Европа Плюс Полоцк country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://sammit.tv/wp-content/uploads/2025/10/Plus-scaled.png" country="Belarus" codec="MP3" stream_type="generic" tags="chr,dance,hits,pop,top 40" homepage="https://sammit.tv/",Европа Плюс Полоцк
 https://ep128.hostingradio.ru:8030/ep128
-#EXTINF:0,Aplus.FM Rock country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" homepage="https://aplus.fm/",Aplus.FM Rock
 https://shoutcast.aplus.fm/aplus_rock_256
-#EXTINF:0,WGFM-Trance country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://top-radio.ru/assets/image/radio/180/wgfm.png" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" homepage="https://top-radio.ru/web/wargaming-fm",WGFM-Trance
 https://sv.netradio.by/1/128
-#EXTINF:0,Радио 123 country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://radio123.by/favicon.ico" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://radio123.by/",Радио 123
 http://de1.internet-radio.com:8173/stream
-#EXTINF:0,Открытое Слово Инструментальная музыка country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://radioslovo.net/assets/css/img/favicon.ico" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://radioslovo.net/",Открытое Слово Инструментальная музыка
 https://rt.radioslovo.net:4275/stream
-#EXTINF:0,Zефир FM country="Belarus" countrycode="BY" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="AAC+" bitrate="192" stream_type="generic" tags="news,top 40" homepage="http://bobrlife.by/radio",Zефир FM
 http://178.124.152.212:8008/Zefir
-#EXTINF:0,Retro Belarus country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="MP3" bitrate="256" stream_type="generic" tags="oldies" homepage="https://air.sammit.tv:8443/retro",Retro Belarus
 https://air.sammit.tv:8443/retro
-#EXTINF:0,Открытое Слово Братские встречи country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" tvg-logo="https://radioslovo.net/assets/css/img/favicon.ico" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://radioslovo.net/",Открытое Слово Братские встречи
 https://rt.radioslovo.net:4135/stream
-#EXTINF:0,Radio Skif country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="MP3" bitrate="256" stream_type="generic" tags="pop" homepage="https://skif.by/",Radio Skif
 http://178.172.150.248:2530/
-#EXTINF:0,Радыё Рацыя country="Belarus" countrycode="BY" language="belarusian" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-language="belarusian" country="Belarus" codec="AAC+" bitrate="160" stream_type="icecast" homepage="http://www.racyja.com/",Радыё Рацыя
 http://air.racyja.com:8000/racja128
-#EXTINF:0,Another Music Project country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-logo="https://anothermusicproject.com/gfx/tx.favicon.ico" country="Belarus" codec="MP3" bitrate="16" tags="electronic,experimental,glitch,idm" homepage="https://anothermusicproject.com/radio",Another Music Project
 https://radio.anothermusicproject.com:8443/idm
-#EXTINF:0,Aplus Beat country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.aplus.fm/",Aplus Beat
 http://107.173.210.247:9000/aplus_beat_128
-#EXTINF:0,http://ice-the.musicradio.com/CapitalXTRANationalM country="Belarus" countrycode="BY" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="MP3" bitrate="128" stream_type="generic" tags="http://ice-the.musicradio.com/capitalxtranationalm" homepage="http://ice-the.musicradio.com/CapitalXTRANationalMP3",http://ice-the.musicradio.com/CapitalXTRANationalM
 http://ice-the.musicradio.com/CapitalXTRANationalMP3
-#EXTINF:0,MFM Belarus country="Belarus" countrycode="BY" codec="MP3"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="MP3" bitrate="192" stream_type="generic" homepage="https://105fm.by/",MFM Belarus
 https://radio.105fm.by/radio.105.0mfm
-#EXTINF:0,Свое Радио (Пинск) country="Belarus" countrycode="BY" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="BY" tvg-language="russian" country="Belarus" codec="AAC+" bitrate="160" stream_type="generic" homepage="https://svoyoradio.by/",Свое Радио (Пинск)
 https://live.svoyoradio.by:8443/svoyoradio
-#EXTINF:0,Easy Listening BLR country="Belarus" countrycode="BY" codec="OGG"
+#EXTINF:-1 tvg-country="BY" country="Belarus" codec="OGG" stream_type="generic",Easy Listening BLR
 http://178.172.235.5:8001/10

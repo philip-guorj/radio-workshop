@@ -1,732 +1,732 @@
 #EXTM3U
 # PACK: 比利时电台包
-#EXTINF:0,JOE country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://cdn-profiles.tunein.com/s25741/images/logog.jpg?t=1" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies" homepage="https://joe.be/",JOE
 https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3
-#EXTINF:0,Radio Nova country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://usercontent.one/wp/www.radionova.be/wp-content/uploads/2023/03/cropped-2-180x180.png?media=1699536891" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="hollands,nederlandstalig,oldies,pop" homepage="https://www.radionova.be/",Radio Nova
 https://nova.dzradio.nl/nova
-#EXTINF:0,Studio Brussel country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/Studio_Brussel_logo_%282023-%29.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="alternative,pop,rock,vrt" homepage="https://www.stubru.be/",Studio Brussel
 http://icecast.vrtcdn.be/stubru-high.mp3
-#EXTINF:0,One World Radio country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.tomorrowland.com/home/apple-touch-icon.png" country="Belgium" codec="AAC+" bitrate="256" stream_type="aac_direct" tags="dance" homepage="https://www.tomorrowland.com/home/radio",One World Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.aac
-#EXTINF:0,Qmusic Belgium country="Belgium" countrycode="BE" language="Dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://qmusic.be/assets/favicon/default-67977c4f518d45d3a639958e1c6c072532dd2e05cbef9e42cb9f8ecde1964c97.ico" country="Belgium" codec="AAC+" bitrate="95" stream_type="aac_direct" tags="music" homepage="https://qmusic.be/",Qmusic Belgium
 https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac
-#EXTINF:0,VRT - Klara country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Klara_Logo_Black_Screen.jpg/150px-Klara_Logo_Black_Screen.jpg" country="Belgium" codec="MP3" tags="classical,culture,jazz,vrt" homepage="http://www.klara.be/",VRT - Klara
 http://icecast.vrtcdn.be/klara-high.mp3
-#EXTINF:0,TOPradio Belgium country="Belgium" countrycode="BE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="English" tvg-logo="https://www.topradio.be/favicons/favicon-96x96.png" country="Belgium" codec="MP3" bitrate="192" tags="dance,mixed" homepage="https://www.topradio.be/",TOPradio Belgium
 http://str.topradio.be/topradio.mp3
-#EXTINF:0,MNM country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/MNM_logo_2024.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="pop,vrt" homepage="https://www.mnm.be/",MNM
 http://icecast.vrtcdn.be/mnm-high.mp3
-#EXTINF:0,VRT Radio 1 country="Belgium" countrycode="BE" language="dutch" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/yeD5X7FMM5.png" country="Belgium" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://radio1.be/",VRT Radio 1
 https://f8e0a3fc90d142e68cd424a56b220f0d.mediatailor.us-east-1.amazonaws.com/v1/manifest/7c1b669ef36eb1e845184b6345b06cd264fc4eb7/5bzs1cW9_vrt-audio-only-v1/d65e4279-e3bc-4151-af02-02ffe699135d/0.m3u8
-#EXTINF:0,De Tijdloze country="Belgium" countrycode="BE" language="dutch,flammish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flammish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/De_Tijdloze.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="alternative indie rock,metal,vrt" homepage="https://www.stubru.be/",De Tijdloze
 http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3
-#EXTINF:0,Radio 2 Bene Bene country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="http://www.radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="belgian,pop" homepage="http://www.radio2.be/",Radio 2 Bene Bene
 http://icecast.vrtcdn.be/radio2_benebene-high.mp3
-#EXTINF:0,Classic21 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="classical" homepage="http://www.rtbf.be/",Classic21
 http://radios.rtbf.be/classic21-128.mp3
-#EXTINF:0,RTBF La Première country="Belgium" countrycode="BE" language="French" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://assets.maradio.be/stationimages/1103_programme_image.png" country="Belgium" codec="AAC" stream_type="generic" tags="generaliste" homepage="https://www.rtbf.be/lapremiere",RTBF La Première
 https://redbeemedia.streamabc.net/redbm-lapremiere-aac-128-7561067
-#EXTINF:0,Willy country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-profiles.tunein.com/s308770/images/logod.jpg" country="Belgium" codec="AAC+" bitrate="96" stream_type="generic" tags="rock" homepage="https://www.willy.radio/",Willy
 https://streams.radio.dpgmedia.cloud/redirect/willy_be/aac
-#EXTINF:0,Pure FM - 128 country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://www.rtbf.be/pure/",Pure FM - 128
 http://radios.rtbf.be/pure-128.mp3
-#EXTINF:0,Nostalgie Vlaanderen country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://nl.nostalgie.be/icons/icon-144x144.png?v=f2b073e495322d52deec159c8bdcaf20" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="70s,80s,90s,oldies" homepage="https://nl.nostalgie.be/",Nostalgie Vlaanderen
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWHATAFEELING.mp3?dist=radiobrowser
-#EXTINF:0,Joe 80's & 90's country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/x7fzbddfxjqy.jpg" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="80s,90s,hits" homepage="https://joe.be/",Joe 80's & 90's
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.mp3
-#EXTINF:0,MNM Hits country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/mnm-hits/v3/color.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="pop,vrt" homepage="https://www.mnm.be/mnmbighits",MNM Hits
 http://icecast.vrtcdn.be/mnm_hits-high.mp3
-#EXTINF:0,VRT - Klara Continuo country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/klara-continuo/v2/color.svg" country="Belgium" codec="MP3" tags="classical,vrt" homepage="https://www.klara.be/",VRT - Klara Continuo
 http://icecast.vrtcdn.be/klaracontinuo-high.mp3
-#EXTINF:0,Q-Foute Radio country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://qmusic.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://qmusic.be/kanalen/q-foute-radio",Q-Foute Radio
 https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
-#EXTINF:0,VRT Radio 2 Antwerpen - AAC country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="AAC" stream_type="aac_direct" homepage="https://radio2.be/regios/antwerpen",VRT Radio 2 Antwerpen - AAC
 http://icecast.vrtcdn.be/ra2ant.aac
-#EXTINF:0,MyNoise Rainy Day country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Rainy Day
 http://rainyday.radio.mynoise.net/
-#EXTINF:0,VRT Radio 2 West-Vlaanderen country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" stream_type="mp3_direct",VRT Radio 2 West-Vlaanderen
 http://icecast.vrtcdn.be/ra2wvl-high.mp3
-#EXTINF:0,Radio contact country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://www.radiocontact.be/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.radiocontact.be/",Radio contact
 http://radiocontact.ice.infomaniak.ch/radiocontact-mp3-192.mp3
-#EXTINF:0,Willy Class X country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-profiles.tunein.com/s322560/images/logod.jpg" country="Belgium" codec="AAC+" bitrate="95" stream_type="generic" tags="rock" homepage="https://www.willy.radio/",Willy Class X
 https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/aac
-#EXTINF:0,Slow Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://nl.slowradio.be/img/favicons/favicon-32x32.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://nl.slowradio.be/",Slow Radio
 http://stream1.slowradio.com/
-#EXTINF:0,Tomorrowland - Daybreak Sessions country="Belgium" countrycode="BE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://www.tomorrowland.com/home/favicon.ico" country="Belgium" codec="AAC+" bitrate="256" stream_type="aac_direct" tags="dance,electronic,house" homepage="https://www.tomorrowland.com/home/one-world-radio/",Tomorrowland - Daybreak Sessions
 http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK_ADP.aac
-#EXTINF:0,joe easy country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="smoothest songs" homepage="https://streams.radio.dpgmedia.cloud/redirect/joe_easy/aac",joe easy
 https://streams.radio.dpgmedia.cloud/redirect/joe_easy/mp3
-#EXTINF:0,100% Retro country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.starradio.online/favicon-194x194.png?v=0.3.0" country="Belgium" codec="MP3" bitrate="256" stream_type="generic" homepage="https://www.starradio.online/",100% Retro
 https://server.musicstars.online/radio/8000/listen
-#EXTINF:0,Joe Gold country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://cdn-radio.dpgmedia.net/7/32/78/a4/113/JOE_GOLD-7-WEBSITE-220x220.png" country="Belgium" codec="AAC+" bitrate="96" stream_type="generic" tags="oldies" homepage="https://www.joe.be/",Joe Gold
 https://streams.radio.dpgmedia.cloud/redirect/joe_gold/aac
-#EXTINF:0,Musiq3 Baroque country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" tags="baroque" homepage="https://www.rtbf.be/radio/liveradio/musiq3-baroque",Musiq3 Baroque
 https://radios.rtbf.be/wr-m3-baroque-128.mp3
-#EXTINF:0,VRT Radio 2 Vlaams-Brabant country="Belgium" countrycode="BE" language="Dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="AAC" stream_type="aac_direct" tags="pop,vrt" homepage="https://radio2.be/",VRT Radio 2 Vlaams-Brabant
 http://icecast.vrtcdn.be/ra2vlb.aac
-#EXTINF:0,Radio Victoria country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.radiovictoria.be/wp-content/uploads/2025/08/cropped-Victoria_RGB_Kat_Blauw-scaled-1-192x192.png" country="Belgium" codec="MP3" bitrate="320" tags="80s,90s,happy music,pop" homepage="https://www.radiovictoria.be/",Radio Victoria
 https://streamer1.radiovictoria.be/
-#EXTINF:0,Radio 2 Limburg country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://radio2.be/",Radio 2 Limburg
 http://icecast.vrtcdn.be/ra2lim-high.mp3
-#EXTINF:0,top radio retro country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.topradio.be/favicons/favicon-96x96.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.topradio.be/",top radio retro
 https://str.topradio.be/topradioretroarena.mp3
-#EXTINF:0,Classic 21 80's New Wave country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/m4US9L9A3g.jpg" country="Belgium" codec="MP3" stream_type="generic" tags="1980's,new wave" homepage="https://www.rtbf.be/radio/liveradio/classic21_80_new_wave",Classic 21 80's New Wave
 https://redbeemedia.streamabc.net/redbm-c2180snw-mp3-128-2391383?sABC=65084369%230%232qqpnss01895rqr0s8oq129o03s183o0%23zr&aw_0_1st.playerid=me&amsparams=playerid:me;skey:1695040361
-#EXTINF:0,MyNoise Zen Garden country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Zen Garden
 http://zengarden.radio.mynoise.net/
-#EXTINF:0,Radio 2 Oost-Vlaanderen country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="http://www.radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="pop,vrt" homepage="http://www.radio2.be/",Radio 2 Oost-Vlaanderen
 http://icecast.vrtcdn.be/ra2ovl-high.mp3
-#EXTINF:0,VRT NWS country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.vrt.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="nieuws" homepage="https://www.vrt.be/nl",VRT NWS
 http://progressive-audio.vrtcdn.be/content/fixed/11_11niws-snip_hi.mp3
-#EXTINF:0,Q-music België country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://images.ctfassets.net/765y2hpj99ul/2uCTS3b1HUbwUKoFO7t2Jp/5d180f2fd667e917156df6194db05511/Qmusic-logo.png?w=640&q=70&fm=webp" country="Belgium" codec="AAC+" bitrate="96" tags="hits" homepage="https://qmusic.be/",Q-music België
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/aac
-#EXTINF:0,MyNoise Space Odyssey country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,ambient techno" homepage="https://mynoise.net/",MyNoise Space Odyssey
 http://spaceodyssey-mynoise.radioca.st/stream
-#EXTINF:0,Bel RTL country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://rtlmedias.rtl.be/GED/webradios/logo_belrtl.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="generaliste" homepage="https://www.belrtl.be/index-bel-rtl.htm",Bel RTL
 http://broadcast.infomaniak.ch/belrtl-mp3-192.mp3
-#EXTINF:0,Studio Brussel - Vuurland country="Belgium" countrycode="BE" language="dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/stubru-vuurland/v3/color.svg" country="Belgium" codec="AAC" stream_type="aac_direct" tags="easy listening,melancholic,ambient,pop,rock,vrt" homepage="https://www.stubru.be/",Studio Brussel - Vuurland
 http://icecast.vrtcdn.be/stubru_tgs.aac
-#EXTINF:0,100，5 Das Hitradio country="Belgium" countrycode="BE" language="German" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="German" tvg-logo="http://www.dashitradio.de/favicon.ico" country="Belgium" codec="AAC+" bitrate="48" stream_type="mp3_direct" tags="hits,lederland,news,pop,rock" homepage="http://www.dashitradio.de/",100,5 Das Hitradio
 http://stream.dashitradio.de/dashitradio/aac-48/stream.mp3
-#EXTINF:0,FamilyRadio - Bij ons ben je thuis country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i0.wp.com/www.family-radio.be/wp-content/uploads/2019/10/cropped-familyradio.jpg?fit=180%2c180" country="Belgium" codec="MP3" bitrate="128" tags="family" homepage="http://www.familyradio.be/",FamilyRadio - Bij ons ben je thuis
 http://www.clubfmserver.be:8000/family.mp3
-#EXTINF:0,Radio 2 Antwerpen country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="http://www.radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="pop,vrt" homepage="http://www.radio2.be/",Radio 2 Antwerpen
 http://icecast.vrtcdn.be/ra2ant-high.mp3
-#EXTINF:0,RTBF Classic 21 - Metal country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="metal,rtbf" homepage="http://www.rtbf.be/radio/liveradio/webradio-classic21-metal",RTBF Classic 21 - Metal
 https://radios.rtbf.be/wr-c21-metal-128.mp3
-#EXTINF:0,Nostalgie 80's country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop" homepage="http://www.nostalgie.be/",Nostalgie 80's
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAF80.mp3
-#EXTINF:0,Qmusic Q-Allstars country="Belgium" countrycode="BE" language="dutch,flemish" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flemish" tvg-logo="https://qmusic.be/assets/favicon/default-67977c4f518d45d3a639958e1c6c072532dd2e05cbef9e42cb9f8ecde1964c97.ico" country="Belgium" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="00's,10's,80s,90s" homepage="https://qmusic.be/",Qmusic Q-Allstars
 https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac
-#EXTINF:0,MyNoise Ocean Waves country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Ocean Waves
 http://oceanwaves.radio.mynoise.net/
-#EXTINF:0,Nostalgie Belgique country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.nostalgie.be/build/images/favicon.png" country="Belgium" codec="AAC" stream_type="generic" tags="64kbps,belgium,chanson francaise,oldies" homepage="https://www.nostalgie.be/",Nostalgie Belgique
 https://stream.rcs.revma.com/5gd04cwptg0uv
-#EXTINF:0,PINK country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.pinkradio.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="female vocalists,female voices,femalevocals,pink,pinkradio,woman" homepage="http://www.pinkradio.be/",PINK
 https://www.clubfmserver.be/pink.mp3
-#EXTINF:0,Studio Brussel UNTZ country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/stubru-untz/v3/color.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="dance,electronic,vrt" homepage="https://www.stubru.be/",Studio Brussel UNTZ
 http://icecast.vrtcdn.be/stubru_untz-high.mp3
-#EXTINF:0,Radio 2 Vlaams-Brabant country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="http://www.radio2.be/resources/favicon-radio2/apple-touch-icon-76x76.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="pop,vrt" homepage="http://www.radio2.be/",Radio 2 Vlaams-Brabant
 http://icecast.vrtcdn.be/ra2vlb-high.mp3
-#EXTINF:0,Joe - All the way country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.joe.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.joe.be/",Joe - All the way
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3
-#EXTINF:0,Nostalgie_Love country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://stream.rcs.revma.com/favicon.ico" country="Belgium" codec="AAC" homepage="https://www.nostalgie.be/radioplayer/love",Nostalgie_Love
 https://stream.rcs.revma.com/53zabb43ehuvv
-#EXTINF:0,Mint country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://assets.radioplayer.org/056/0567/600/600/kz4elh2i.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="belgiqie,mint" homepage="http://player.mint.be/",Mint
 https://mint.ice.infomaniak.ch/mint-mp3-128.mp3
-#EXTINF:0,Nostalgie Extra (What a Feeling) country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://nl.nostalgie.be/icons/icon-144x144.png?v=afcbc45fada5babe32741403f76fa06c" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="192kbps,easy listening,pop" homepage="https://nl.nostalgie.be/radio-player/nostalgie-classics-top-2021",Nostalgie Extra (What a Feeling)
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3
-#EXTINF:0,Radio Seven 105.84FM， Costa Brava country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" country="Belgium" codec="MP3" bitrate="128" homepage="http://www.radioseven.eu/",Radio Seven 105.84FM, Costa Brava
 http://s1.voscast.com:10584/stream
-#EXTINF:0,Klara Continuo country="Belgium" countrycode="BE" language="dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/klara-continuo/v2/color.svg" country="Belgium" codec="AAC" tags="classical,vrt" homepage="https://www.klara.be/",Klara Continuo
 http://icecast.vrtcdn.be/klaracontinuo.aac
-#EXTINF:0,Instrumentals Forever country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://instrumentalsforever.eu/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="big band,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals Forever
 http://quincy.torontocast.com:1910/stream
-#EXTINF:0,Accent Radio country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://www.radioaccent.be/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="electronic,pop" homepage="https://www.radioaccent.be/",Accent Radio
 https://www.clubfmserver.be/accent.mp3
-#EXTINF:0,Qmusic country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://cdn-profiles.tunein.com/s87683/images/logod.png" country="Belgium" codec="MP3" bitrate="128" tags="pop" homepage="https://qmusic.be/",Qmusic
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3
-#EXTINF:0,VRT Radio 2 Relax country="Belgium" countrycode="BE" language="dutch,flemish" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flemish" tvg-logo="https://images.vrt.be/orig/2025/10/03/Relax_RadioCover.jpg" country="Belgium" codec="AAC" tags="pop,relax" homepage="https://www.vrt.be/vrtmax/livestream/audio/radio2-relax/",VRT Radio 2 Relax
 http://icecast.vrtcdn.be/radio2_relax.aac
-#EXTINF:0,Boo 105.1 FM - Bilzen， be country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://stream03.level27.be/favicon.ico" country="Belgium" codec="MP3" bitrate="320" tags="music" homepage="http://www.radioboo.be/",Boo 105.1 FM - Bilzen, be
 http://stream03.level27.be/;stream.mp3
-#EXTINF:0,depechemode.be country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="depeche mode" homepage="https://www.depechemode.be/webradio",depechemode.be
 https://c2.radioboss.fm:8494/stream
-#EXTINF:0,Radio Pallieter Lier， Be country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://radiopallieter.eu/",Radio Pallieter Lier, Be
 http://s39.myradiostream.com:14494/listen.mp3
-#EXTINF:0,"name": "'undefined' -> 'AFN 360 Benelux'"， country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="96" stream_type="generic" tags="american forces network" homepage="http://playerservices.strhttp//www.afneurope.net/AFN-360/","name": "'undefined' -> 'AFN 360 Benelux'",
 http://27793.live.streamtheworld.com:3690/AFNE_BLX_SC
-#EXTINF:0,Radio Campus Bruxelles 92.1 country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="AAC" bitrate="64" stream_type="aac_direct" tags="jazz" homepage="https://www.radiocampus.be/",Radio Campus Bruxelles 92.1
 http://164.15.252.129:8000/stream.aacplus
-#EXTINF:0,RTBF Classic 21 - 90's country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.allzicradio.com/media/radios/classic21-90-allzicradio.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="rock" homepage="http://www.rtbf.be/radio/liveradio/webradio-classic21-90",RTBF Classic 21 - 90's
 https://radios.rtbf.be/wr-c21-90-128.mp3
-#EXTINF:0,Topradio TopRetroArena country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.topradio.be/favicons/favicon-196x196.png" country="Belgium" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="90s,dance,electronic,house,retro,techno,trance" homepage="https://www.topradio.be/player/topretroarena",Topradio TopRetroArena
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac
-#EXTINF:0,NRJ+ (Belgique) country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.nrj.be/build/images/favicon.ico" country="Belgium" codec="AAC" stream_type="generic" tags="2000s,64kbps,90s,hits,dance,pop" homepage="https://www.nrj.be/",NRJ+ (Belgique)
 https://stream.rcs.revma.com/1a6hdnzbebuvv
-#EXTINF:0,The Funky Channel country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://thefunkychannel.com/wp-content/uploads/2022/06/TFC-favicon-1.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="dance,funk,rnb,soul" homepage="https://thefunkychannel.com/",The Funky Channel
 http://cast3.my-control-panel.com:8170/stream
-#EXTINF:0,BEST OLDIES RADIO (BOR) country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://impro.usercontent.one/appid/oneComWsb/domain/bestoldiesstation.com/media/bestoldiesstation.com/onewebmedia/BOR%20radio%20%20transparant%20favicon.png?etag=%222260-66d60cec%22&sourceContentType=image%2Fpng" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.bestoldiesstation.com/",BEST OLDIES RADIO (BOR)
 https://a8.asurahosting.com:8090/radio.mp3
-#EXTINF:0,Radio Yujen Briag - Power Station country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://www.google.com/interests/saved?hl=bg-BE" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="house,electronic" homepage="https://yujenbriag.be/",Radio Yujen Briag - Power Station
 https://play.radioking.io/iujenbriagburgas/524027
-#EXTINF:0,RTBF Classic 21 - 80's country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="80s,rtbf" homepage="http://www.rtbf.be/radio/liveradio/webradio-classic21-80",RTBF Classic 21 - 80's
 https://radios.rtbf.be/wr-c21-80-128.mp3
-#EXTINF:0,Joe - Top 2000 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://streams.radio.dpgmedia.cloud/redirect/top2000/mp3",Joe - Top 2000
 https://streams.radio.dpgmedia.cloud/redirect/top2000/mp3
-#EXTINF:0,MyNoise Drone Zone country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient" homepage="https://mynoise.net/",MyNoise Drone Zone
 http://dronezone-mynoise.radioca.st/stream
-#EXTINF:0,Radio Minerva country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radiominerva.be/radio/assets/img/Logo.png" country="Belgium" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://www.radiominerva.be/",Radio Minerva
 http://streaming.radiominerva.be/minerva
-#EXTINF:0,Qmusic Maximum Hits country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-profiles.tunein.com/s348071/images/logod.jpg" country="Belgium" codec="AAC+" bitrate="95" stream_type="aac_direct" tags="dpgmedia,pop" homepage="https://qmusic.be/",Qmusic Maximum Hits
 https://audio-streaming.qmusic.be/q-maximum-hits.aac
-#EXTINF:0,VRT Radio 1 Classics country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/radio-1-classics/v1/color.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="rock,vrt" homepage="https://radio1.be/",VRT Radio 1 Classics
 http://icecast.vrtcdn.be/radio1_classics-high.mp3
-#EXTINF:0,Classic 21 80’s Hits country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="80s,pop,rock" homepage="https://www.rtbf.be/classic21",Classic 21 80’s Hits
 https://radio.rtbf.be/c21-80s/mp3-128/me
-#EXTINF:0,Radio Campus BXL 92.1 [Ogg HQ] country="Belgium" countrycode="BE" codec="OGG"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="OGG" stream_type="ogg" tags="alternative,electronic,experimental,folk,hip-hop,jazz,progressive,rock" homepage="https://www.radiocampus.be/",Radio Campus BXL 92.1 [Ogg HQ]
 https://www.radiocampus.be/stream/stream_hi.ogg
-#EXTINF:0,RTBF VivaCité Bruxelles country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Bruxelles
 https://radios.rtbf.be/vivabxl-64.aac
-#EXTINF:0,BRF1 country="Belgium" countrycode="BE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="german" tvg-logo="https://1.brf.be/wp-content/themes/pixelpress/dist/assets/images/2/icons/apple-icon-120x120.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="regional" homepage="http://1.brf.be/",BRF1
 http://streaming.brf.be/brf1-high.mp3
-#EXTINF:0,MyNoise Pure Nature country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,nature" homepage="https://mynoise.net/",MyNoise Pure Nature
 https://purenature-mynoise.radioca.st/stream
-#EXTINF:0,Willy Classix country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.willy.radio/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="classics" homepage="https://www.willy.radio/",Willy Classix
 https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/mp3
-#EXTINF:0,AudioDrama Radio country="Belgium" countrycode="BE" codec="OGG"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://media.audiodrama.com/2026/01/10142806/cropped-Copy-of-AUDIODRAMA-1000-x-1000-px_20260123_171114_0000-180x180.png" country="Belgium" codec="OGG" bitrate="67" tags="fantasy cyberpunk short story" homepage="https://www.audiodrama.com/",AudioDrama Radio
 https://fritske.be:8000/stream
-#EXTINF:0,Fun Radio country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.funradio.be/wp-content/themes/rise/assets/img/fav/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="128" homepage="http://funradio.be/",Fun Radio
 https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3
-#EXTINF:0,Willy Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.willy.radio/" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.willy.radio/",Willy Radio
 https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3
-#EXTINF:0,Joe Lage Landen country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://joe.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://joe.be/luister/joe_lage_landen",Joe Lage Landen
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3
-#EXTINF:0,La Première - Bruxelles country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://www.rtbf.be/lapremiere",La Première - Bruxelles
 http://radios.rtbf.be/laprem1erebxl-128.mp3
-#EXTINF:0,VRT Radio 2 Oost-Vlaanderen country="Belgium" countrycode="BE" language="dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="AAC" homepage="https://radio2.be/regios/oost-vlaanderen",VRT Radio 2 Oost-Vlaanderen
 http://icecast.vrtcdn.be/ra2ovl.aac
-#EXTINF:0,RTBF-Musiq3 Jazz country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/107862.v1.png" country="Belgium" codec="MP3" tags="jazz" homepage="https://www.rtbf.be/radio/liveradio/musiq3-jazz",RTBF-Musiq3 Jazz
 https://radios.rtbf.be/wr-m3-jazz-128.mp3
-#EXTINF:0,Radio Plus Gent country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="70s,80s,90s,dance,funk" homepage="http://www.radioplusgent.be/",Radio Plus Gent
 http://live.radiostudio.be/plus
-#EXTINF:0,Instrumentals forever (64kbp) country="Belgium" countrycode="BE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://instrumentalsforever.eu/favicon.ico" country="Belgium" codec="AAC" bitrate="64" stream_type="generic" tags="big band,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals forever (64kbp)
 http://quincy.torontocast.com:1920/stream
-#EXTINF:0,Rowyna Music country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="pop",Rowyna Music
 http://server5.radio-streams.net:8048/stream
-#EXTINF:0,De Geluidsfabriek country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" tags="blues,rock,dutch music,jazz,pop,r&b soul,singer-songwriter" homepage="https://www.degeluidsfabriek.com/",De Geluidsfabriek
 https://s5.radio.co/s4674a3b1c/listen
-#EXTINF:0,Equinoxe， La Radio Découverte country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="192" tags="country,jazz,rock,talk" homepage="https://www.equinoxenamur.be/",Equinoxe, La Radio Découverte
 https://stream.equinoxenamur.be/Equinoxe.mp3
-#EXTINF:0,Studio Brussel Zware Gitaren country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/stubru-bruut/v4/color.svg" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="rock,metal,vrt" homepage="https://www.stubru.be/",Studio Brussel Zware Gitaren
 http://icecast.vrtcdn.be/stubru_bruut-high.mp3
-#EXTINF:0,Komilfoo FM - 106.9 FM Aarschot country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,oldies" homepage="http://www.komifoo.be/",Komilfoo FM - 106.9 FM Aarschot
 http://komilfoo.radioca.st:8195/stream
-#EXTINF:0,ZOE.radio country="Belgium" countrycode="BE" language="dutch,english" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,english" tvg-logo="https://zoe.radio/zoeradio/images/logo-vierkant-512.png" country="Belgium" codec="AAC+" bitrate="48" tags="oldies" homepage="https://www.zoe.radio/",ZOE.radio
 http://shoutcast.movemedia.eu/zoe80s64
-#EXTINF:0,JOE 80s & 90s country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-radio.dpgmedia.net/c/7e/12/49/87/JOE_80s___90s-4-WEBSITE-220x220.png" country="Belgium" codec="MP3" bitrate="128" tags="80s & 90s" homepage="https://joe.be/",JOE 80s & 90s
 https://streams.radio.dpgmedia.cloud/redirect/joe_80s_90s/mp3
-#EXTINF:0,NRJ België country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="hits,top 40" homepage="https://nl.nrj.be/",NRJ België
 https://playerservices.streamtheworld.com/api/livestream-redirect/NRJBELGIE.mp3?dist=radiobrowser
-#EXTINF:0,Nostalgie New Wave country="Belgium" countrycode="BE" language="english,flemish,french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="english,flemish,french" tvg-logo="https://uk.radio.net/300/nostalgiebenewwave.png?version=1f972569565aa614589625271462bc2f" country="Belgium" codec="AAC" stream_type="generic" tags="new wave,non stop music,rock" homepage="https://www.nostalgie.be/radioplayer/newwave",Nostalgie New Wave
 https://n03.rcs.revma.com/52g2hx43ehuvv
-#EXTINF:0,TOPradio TOPschaamteloos country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://topradio.be/_next/image?url=https%3A%2F%2Fapi.topradio.be%2Fimages%2F7251.cd99757.1-1.128.90.webp&w=64&q=75" country="Belgium" codec="MP3" bitrate="128" homepage="https://topradio.be/",TOPradio TOPschaamteloos
 https://27793.live.streamtheworld.com/TOPSCHAAMTELOZE.mp3
-#EXTINF:0,Radio1 Lage Landenlijst country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://radio1.be/resources/favicon-radio1/favicon-32x32.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="nederlandstalig" homepage="https://radio1.be/",Radio1 Lage Landenlijst
 http://icecast.vrtcdn.be/radio1_lagelanden-high.mp3
-#EXTINF:0,Vienna FM country="Belgium" countrycode="BE" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english,french" tvg-logo="https://radio.ministry.fr/static/uploads/vienna/album_art.1788600534.png" country="Belgium" codec="MP3" bitrate="192" tags="jazz,lounge,oldies,smooth jazz" homepage="https://vienna.fr/",Vienna FM
 https://radio.ministry.fr/listen/vienna/radio.mp3
-#EXTINF:0,Radio Mol country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radiomol.be/images/logo/radiomol-logo@2x.png" country="Belgium" codec="MP3" bitrate="192" homepage="https://www.radiomol.be/",Radio Mol
 https://radiomol.ice.infomaniak.ch/radiomol-192.mp3
-#EXTINF:0,Radio Expres Belgium country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.radioexpres.be/wp-content/uploads/2021/10/cropped-REX_logo.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="http://www.radioexpres.be/",Radio Expres Belgium
 http://www.clubfmserver.be:8000/expres.mp3
-#EXTINF:0,VRT NWS HQ country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" tags="news" homepage="https://icecast.vrtcdn.be/vrtnws-high.mp3",VRT NWS HQ
 https://icecast.vrtcdn.be/vrtnws-high.mp3
-#EXTINF:0,RTBF VivaCité Liège country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Liège
 https://radios.rtbf.be/vivaliege-64.aac
-#EXTINF:0,RTBF Classic 21 - Live country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="blues,rock,concert,live concert,metal,pop rock" homepage="https://www.rtbf.be/radio/liveradio/webradio-classic21-live",RTBF Classic 21 - Live
 https://radios.rtbf.be/wr-c21-live-128.mp3
-#EXTINF:0,VRT Nieuws country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC" tags="nieuwe nederlandse" homepage="https://www.vrt.be/vrtnws/",VRT Nieuws
 http://icecast.vrtcdn.be/radio1.aac
-#EXTINF:0,VRT - Studio Brussel country="Belgium" countrycode="BE" language="Dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/Studio_Brussel_logo_%282023-%29.svg" country="Belgium" codec="AAC" tags="alternative,pop,rock,vrt" homepage="https://www.stubru.be/",VRT - Studio Brussel
 http://icecast.vrtcdn.be/stubru.aac
-#EXTINF:0,Warm FM 104.2 country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.warm.fm/favicon.ico" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="electronic" homepage="http://www.warm.fm/",Warm FM 104.2
 http://stream05.warm.fm:9002/warm
-#EXTINF:0,MelindaFM country="Belgium" countrycode="BE" language="Dutch, English" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch, English" tvg-logo="https://melindafm.be/wp-content/uploads/2022/03/cropped-android-chrome-512x512-2-192x192.png" country="Belgium" codec="MP3" bitrate="192" stream_type="icecast" tags="classics,hits,pop" homepage="https://melindafm.be/",MelindaFM
 http://stream.decibelhuis.be:8000/1
-#EXTINF:0,Instrumentals Forever [AAC 64 kbit] country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://instrumentalsforever.eu/wp-content/uploads/2018/03/Instrumentals-Forever.png" country="Belgium" codec="AAC" bitrate="64" stream_type="generic" tags="beautiful music,easy listening,instrumental" homepage="https://instrumentalsforever.eu/",Instrumentals Forever [AAC 64 kbit]
 https://quincy.torontocast.com:1925/stream
-#EXTINF:0,Radio Appolo， Wiekevorst， be country="Belgium" countrycode="BE" language="Dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://www.radioapollo.be/wp-content/uploads/2020/05/cropped-voorsite-1-192x192.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="oldies" homepage="http://www.radioapollo.be/",Radio Appolo, Wiekevorst, be
 https://radioapollo.beheerstream.nl/8004/stream
-#EXTINF:0,Radio Monza - 106.5FM Kinrooi， Be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="256" tags="community radio" homepage="http://www.radiomonza.be/",Radio Monza - 106.5FM Kinrooi, Be
 http://uplink.intronic.nl/radiomonza
-#EXTINF:0,GothVille Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://gothville.radio/static/uploads/gothville/album_art.1709762064.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="darkwave,ebm,gothic,gothic rock" homepage="https://gothville.radio/public/gothville",GothVille Radio
 http://streams.radio.co/s62583474c/listen
-#EXTINF:0,MUSI.BE country="Belgium" countrycode="BE" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english,french" tvg-logo="http://45.13.239.248/static/uploads/musi/album_art.1787755577.jpg" country="Belgium" codec="MP3" bitrate="192" tags="alternative,experimental" homepage="https://musi.be/",MUSI.BE
 http://45.13.239.248/listen/musi/radio.mp3
-#EXTINF:0,Radio Alma country="Belgium" countrycode="BE" language="French, Greek, Italian, Portuguese, Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="French, Greek, Italian, Portuguese, Spanish" tvg-logo="http://www.radioalma.be/static/images/ico/favicon.png" country="Belgium" codec="AAC+" bitrate="112" stream_type="mp3_direct" tags="community radio,international,social,social activist programming" homepage="http://www.radioalma.be/",Radio Alma
 http://shoutcast2.wirelessbelgie.be:8310/;stream.mp3
-#EXTINF:0,Contact MAX country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://contactmax.be&size=256" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="2000's,80s,90s" homepage="http://contactmax.be/",Contact MAX
 https://contactmax.ice.infomaniak.ch/contactmax-192.mp3
-#EXTINF:0,Radio RGR Dance Rotselaar， Be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" tags="dance" homepage="http://www.rgrfm.be/",Radio RGR Dance Rotselaar, Be
 https://stream2.rgrfm.be/
-#EXTINF:0,Radio Parkies - Meise， be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radioparkies.com/",Radio Parkies - Meise, be
 https://stream.radioparkies.com/listen/parkies/stream.mp3
-#EXTINF:0,Studio Jessa country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.vrto-2.be/studio-jessa-avatar.png" country="Belgium" codec="MP3" bitrate="128" homepage="https://www.studiojessa.be/",Studio Jessa
 https://caster05.streampakket.com/proxy/8692/stream
-#EXTINF:0,VRT Radio 1 (low) country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/VRT_Radio_1_logo.svg/158px-VRT_Radio_1_logo.svg.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="news,vrt" homepage="https://radio1.be/",VRT Radio 1 (low)
 http://icecast.vrtcdn.be/radio1-mid.mp3
-#EXTINF:0,Radio Sud country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radiosud.be/favicon/android-icon-192x192.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radiosud.be/",Radio Sud
 https://streaming.domainepublic.net/radiosud.mp3
-#EXTINF:0,RGR Classic Hits country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.rgrfm.be/img/logo/rgrfm_logo_cover_big.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="oldies" homepage="https://www.rgrfm.be/rgr-classic-hits",RGR Classic Hits
 https://stream1.rgrfm.be/
-#EXTINF:0,Radio FG Antwerpen country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://radiofg.be/wp-content/uploads/2021/09/LOGO-FG-GLOBAL-cropped.png" country="Belgium" codec="MP3" tags="house" homepage="https://radiofg.be/",Radio FG Antwerpen
 https://stream.rcs.revma.com/5wesqhfap98uv
-#EXTINF:0,Islam en français country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radio.fr/images/broadcasts/f2/12/132128/2/c300.png" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="international" homepage="https://www.radio.fr/s/radioislamenfrancais",Islam en français
 http://104.7.66.64:8099/stream/1/
-#EXTINF:0,Radio Salamandre ASBL country="Belgium" countrycode="BE" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.mixcloud.com/media/client/www/f4da1f12b502ec0a7c63.png" country="Belgium" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="folk,wallonia" homepage="https://www.mixcloud.com/radiosalamandre/",Radio Salamandre ASBL
 http://radiosalamandre.ice.infomaniak.ch/radiosalamandre.aac
-#EXTINF:0,Radio Christina 106.1 FM - Heist o/d Berg ， Be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="http://www.christina.be/img/favicon.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="adult contemporary,pop" homepage="http://www.christina.be/",Radio Christina 106.1 FM - Heist o/d Berg , Be
 http://shoutcast2.wirelessbelgie.be:8100/;
-#EXTINF:0,CityMusic country="Belgium" countrycode="BE" language="dutch,flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flemish" tvg-logo="https://citymusic.be/wp-content/uploads/2024/12/City_music_logo-hr-150.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="aalst,local radio,pop" homepage="https://citymusic.be/",CityMusic
 http://play.citymusic.be/citymusic.mp3
-#EXTINF:0,MyNoise Siren Songs country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient" homepage="https://mynoise.net/",MyNoise Siren Songs
 http://sirensongs-mynoise.radioca.st/stream
-#EXTINF:0,Goldies Radio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.goldiesradio.be///templates/urbanlife/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://www.goldiesradio.be/",Goldies Radio
 http://eu1.reliastream.com:7064/stream
-#EXTINF:0,ONIB Dj RADIO country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://onibradio.com/wp-content/uploads/2023/10/onib-radio-dj-radio-170x170.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://onibradio.com/#",ONIB Dj RADIO
 https://listen.radioking.com/radio/583019/stream/643364?ver=699277
-#EXTINF:0,Radio Paloma  Poppel，be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.radiopaloma.com/",Radio Paloma  Poppel,be
 http://ex52.voordeligstreamen.nl/8054/stream
-#EXTINF:0,Sport FM Hoeselt country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" homepage="https://sportfmcontinu.be/",Sport FM Hoeselt
 https://s11.ssl-stream.com/ssl/sportfm/stream
-#EXTINF:0,radio qui chifel country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="256" stream_type="generic" homepage="https://rqc.be/",radio qui chifel
 http://5.39.80.55:8000/
-#EXTINF:0,Star FM Belgium country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" tags="dance" homepage="https://starfm.be/",Star FM Belgium
 https://shoutcast2.wirelessbelgie.be/starfm
-#EXTINF:0,Best Oldies Radio 2 THC country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" homepage="https://www.bestoldiesradio.net/",Best Oldies Radio 2 THC
 https://custom-azura1.asurahosting.com/listen/best_oldies_radio_2/radio.mp3
-#EXTINF:0,RockFM Online country="Belgium" countrycode="BE" language="dutch,french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,french" tvg-logo="https://cdn-profiles.tunein.com/s355127/images/logod.jpg" country="Belgium" codec="MP3" bitrate="128" tags="metal,rock" homepage="https://www.rockfmonline.be/page.php?id=1",RockFM Online
 http://streams.movemedia.eu:8440/
-#EXTINF:0,Métropole Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.metropoleradio.be/upload/design/60ae576e470173.54313154.jpeg" country="Belgium" codec="MP3" bitrate="192" homepage="http://metropoleradio.be/",Métropole Radio
 http://metropoleradio.ice.infomaniak.ch/metropoleradio-192.mp3
-#EXTINF:0,ZZRock country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://static.wixstatic.com/media/4e31c3_ede9d3a6d2844853ac326447082428c2~mv2.png/v1/fill/w_238,h_118,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ZZROCK.png" country="Belgium" codec="MP3" bitrate="128" homepage="https://www.zzrock.be/",ZZRock
 https://axtran.radioca.st/stream
-#EXTINF:0,BRF2 Radio country="Belgium" countrycode="BE" language="dutch,flemish,french,german" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flemish,french,german" tvg-logo="https://2.brf.be/wp-content/themes/pixelpress/dist/assets/images/3/icons/apple-icon-120x120.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://2.brf.be/",BRF2 Radio
 https://streaming.brf.be/brf2-high.mp3
-#EXTINF:0,WRadio country="Belgium" countrycode="BE" language="dutch,flemish" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch,flemish" tvg-logo="https://www.wradio.be/apple.png" country="Belgium" codec="AAC+" bitrate="192" stream_type="generic" tags="dance,electronic,hits,pop" homepage="https://www.wradio.be/",WRadio
 http://stream.wradio.es:9000/;stream/1
-#EXTINF:0,Radio 4910 country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://usercontent.one/wp/radio4910.be/wp-content/uploads/2024/01/Radio-4910-logo-new-big.png?media=1705857804" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="culture,jazz,news,local radio" homepage="https://radio4910.be/",Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
-#EXTINF:0,Radio Noordzee (192k) country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://image.jimcdn.com/app/cms/image/transf/dimension=330x10000:format=png/path/s9e6a3346d3e8a31d/image/icae1bd052ee3dde8/version/1607257621/image.png" country="Belgium" codec="MP3" bitrate="192" stream_type="icecast" tags="live radio,music,news" homepage="https://www.radionoordzee105.be/",Radio Noordzee (192k)
 http://stream.noordzee105.be:8000/noordzee_192
-#EXTINF:0,Radio Forest country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" homepage="http://www.radioforest.be/",Radio Forest
 http://15424.cloudrad.io:9182/live
-#EXTINF:0,Radio Tx country="Belgium" countrycode="BE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="spanish" country="Belgium" codec="MP3" homepage="http://www.radiotx.es/",Radio Tx
 http://janus.shoutca.st:8675/stream
-#EXTINF:0,RTBF Mix country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC" stream_type="generic" homepage="https://www.rtbf.be/rtbfmix/",RTBF Mix
 http://radio.rtbf.be/mix/aac-128/fl
-#EXTINF:0,Toptechno country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://topradio.be/player/toptechno",Toptechno
 https://27913.live.streamtheworld.com/TOPSPINNING.mp3
-#EXTINF:0,RTBF VivaCité Charleroi country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Charleroi
 https://radios.rtbf.be/vivacharleroi-64.aac
-#EXTINF:0,RTBF VivaCité Namur & Brabant Wallon country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Namur & Brabant Wallon
 https://radios.rtbf.be/vivanamurbw-64.aac
-#EXTINF:0,RTBF Jam. country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="alternative,electronic,folk,nu-jazz,pop,rock,urban,world" homepage="https://www.rtbf.be/jam",RTBF Jam.
 https://radios.rtbf.be/jam-128.mp3
-#EXTINF:0,Chérie Belgique country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.cheriebelgique.be/build/images/favicon.png" country="Belgium" codec="AAC" stream_type="generic" tags="64kbps,lovesongs,soft pop" homepage="https://www.cheriebelgique.be/",Chérie Belgique
 https://stream.rcs.revma.com/r3cprzsqtg0uv
-#EXTINF:0,Radio Ruby  - Gent， be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" homepage="http://www.radioruby.be/",Radio Ruby  - Gent, be
 https://ruby.stream.laut.fm/ruby
-#EXTINF:0,VRT Radio 2 Unwind country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/nl/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://www.vrt.be/",VRT Radio 2 Unwind
 http://icecast.vrtcdn.be/radio2_unwind-high.mp3
-#EXTINF:0,Radio Centraal 106.7FM country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.radiocentraal.be/favicon.ico" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="avante-garde,community,experimental,independent,situationist" homepage="https://www.radiocentraal.be/",Radio Centraal 106.7FM
 http://streams.movemedia.eu:8530/
-#EXTINF:0,La Cible country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.lacibleradio.net/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,music,oldies,pop,slow,easy listening,rock" homepage="http://www.lacibleradio.net/",La Cible
 https://quincy.torontocast.com:3195/stream
-#EXTINF:0,Noordzee Gold country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://kerst.noordzee105.be/img/Noordzee_Gold78x.png" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="oldies" homepage="https://www.radionoordzee105.be/gold/",Noordzee Gold
 http://stream.noordzee105.be:8000/gold
-#EXTINF:0,RCF Sud Belgique country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://rcf.fr/favicon.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christian" homepage="https://rcf.fr/",RCF Sud Belgique
 http://rcf.streamakaci.com/rcfsudbe.mp3
-#EXTINF:0,radio campus country="Belgium" countrycode="BE" language="french,persian" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french,persian" tvg-logo="http://www.radiocampus.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="alternative,community radio,free radio,university radio" homepage="http://www.radiocampus.be/",radio campus
 http://streamer.radiocampus.be/stream.mp3
-#EXTINF:0,Radio M FM country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="hits,pop" homepage="http://ip75.ip-149-202-22.eu:8248/;",Radio M FM
 http://149.202.22.75:8248/;
-#EXTINF:0,Radio Wfm 105.4 - Westerlo， be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="256" tags="variety" homepage="https://wfm.be/",Radio Wfm 105.4 - Westerlo, be
 https://mcp-2.mm-stream.nl:8126/WFM
-#EXTINF:0,Jouw Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.jouwradio.be/images/layout/jouwradio-logo-wit23.png" country="Belgium" codec="MP3" bitrate="192" homepage="http://www.jouwradio.be/",Jouw Radio
 http://luister.jouwradio.be/
-#EXTINF:0,Vibration.FM Be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://vibration.fm/wp-content/uploads/2022/12/cropped-logo-radio-1-180x180.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.vibration.fm/",Vibration.FM Be
 http://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high
-#EXTINF:0,Radio Eurodance Classic country="Belgium" countrycode="BE" language="english" codec="MP3"
-http:quincy.torontocast.com:2380/stream
-#EXTINF:0,YOLO - Life is like a dance country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="90s,dance" homepage="http://www.radio-euro-classic.eu/",Radio Eurodance Classic
+http://quincy.torontocast.com:2380/stream
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.yoloradio.be/uploads/3/9/6/3/3963899/editor/logo.png?1652812395" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="dance" homepage="https://www.yoloradio.be/",YOLO - Life is like a dance
 https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance
-#EXTINF:0,48FM country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://48fm.com/wp-content/uploads/48FM_Logo_header-site.png" country="Belgium" codec="MP3" bitrate="192" stream_type="icecast" homepage="https://48fm.com/",48FM
 https://stream.48fm.com:8000/listen
-#EXTINF:0,Goeiedag Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.goeiedagradio.be%2F" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.goeiedagradio.be/",Goeiedag Radio
 https://stream.goeiedagradio.be/
-#EXTINF:0,Tomorrowland One World Radio - Anthems country="Belgium" countrycode="BE" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://www.tomorrowland.com/home/apple-touch-icon.png" country="Belgium" codec="AAC+" bitrate="128" tags="dance,electronic" homepage="https://www.tomorrowland.com/home/radio",Tomorrowland One World Radio - Anthems
 https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac
-#EXTINF:0,Radio BOO country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" tags="hits,news,pop,regional" homepage="https://www.radioboo.be/",Radio BOO
 https://stream03.level27.be/;stream.mp3https://stream03.level27.be/;stream.mp3
-#EXTINF:0,Boutersem On Air country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" tags="oldies,dance,nederlandstalig,pop,rock" homepage="https://www.boutersemonair.be/",Boutersem On Air
 https://135.125.183.109/listen/boutersemonair/radio.mp3
-#EXTINF:0,Radio VRW 104.9 FM -Wellen， be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" tags="community" homepage="http://www.vrw.be/",Radio VRW 104.9 FM -Wellen, be
 http://mediaserv38.live-streams.nl:8009/stream
-#EXTINF:0,RADIO MARIA BELGIUM country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,christian,religion,talk" homepage="http://www.radiomaria.be/",RADIO MARIA BELGIUM
 http://dreamsiteradiocp.com:8042/stream
-#EXTINF:0,Ajoin Music country="Belgium" countrycode="BE" language="oilsjters" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="oilsjters" tvg-logo="https://www.ajoinmusic.be/" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="carnaval" homepage="https://www.ajoinmusic.be/",Ajoin Music
 https://play.ajoinmusic.be/ajoinmusic.mp3
-#EXTINF:0,Radio Rand country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.radiorand.be/",Radio Rand
 http://s44.myradiostream.com:8612/listen.m4a
-#EXTINF:0,Webradio Atlantis - Zandvliet， BE country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" tags="community,oldies,pop" homepage="http://www.webradioatlantis.be/",Webradio Atlantis - Zandvliet, BE
 https://zyrmuuzd.beheerstream.nl:8048/stream
-#EXTINF:0,Radio Tamara country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,90s,hits,oldies" homepage="http://www.radiotamara.be/",Radio Tamara
 http://audiostreamen.nl:8006/
-#EXTINF:0,Opsinjoor Volksradio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="dutch,flemish" homepage="https://www.opsinjoor.be/volksradio",Opsinjoor Volksradio
 https://media2.hostin.cc/volksradio.mp3
-#EXTINF:0,Radio Vintage Plus country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="128" tags="oldies" homepage="https://www.rvplus.be/",Radio Vintage Plus
 https://radio2.pro-fhi.net/radio/9039/stream.mp3
-#EXTINF:0,Radio Kamiel country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.radiokamiel.be%2F" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radiokamiel.be/",Radio Kamiel
 http://live.radiostudio.be/kamiel
-#EXTINF:0,Radio Memory country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radiomemory.be/img/logo/memory-transparant-wit.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radiomemory.be/index.html",Radio Memory
 https://live.radiostudio.be/radiomemory
-#EXTINF:0,Radio LRL country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" tags="hits,oldies,regional,pop" homepage="https://lrl.radio/",Radio LRL
 https://s2.ssl-stream.com/radio/8070/live.mp3
-#EXTINF:0,Charleking Radio country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="adult contemporary,hits,pop" homepage="http://radiocharleking.be/",Charleking Radio
 http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
-#EXTINF:0,Radio TRL country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="http://radiotrl.be/wp-content/uploads/2023/04/logo.png" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="90s 00s retro retro house dance" homepage="https://radiotrl.be/",Radio TRL
 http://stream.radiotrl.be:8000/RadioTRL
-#EXTINF:0,Kiosk Radio country="Belgium" countrycode="BE" language="english,french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="english,french" tvg-logo="https://kioskradio.com/favicon.png" country="Belgium" codec="AAC" bitrate="192" stream_type="generic" tags="independent,music,variety,dj sets,electronic" homepage="https://kioskradio.com/",Kiosk Radio
 https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b
-#EXTINF:0,Radio Noorderkempen 106.2 - 107.8 FM country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" homepage="http://liquidsoap.fm/",Radio Noorderkempen 106.2 - 107.8 FM
 http://streams.movemedia.eu:8350/;
-#EXTINF:0,Trendy FM country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" homepage="http://trendyfm.be/",Trendy FM
 http://stream.trendyfm.be/
-#EXTINF:0,BNL country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://bnlradio.be/wp-content/uploads/2025/11/logo_trans_vierkant.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="alternative,culture,rock" homepage="https://bnlradio.be/",BNL
 https://stream.bnlradio.be/stream.mp3
-#EXTINF:0,Mooi Radio 106.6 FM   Mechelen，be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.opsinjoor.be/img/favicons/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.opsinjoor.be/",Mooi Radio 106.6 FM   Mechelen,be
 http://mooiradio.live-streams.nl/
-#EXTINF:0,Radio Quartz country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.radioquartz.be/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.radioquartz.be/",Radio Quartz
 http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
-#EXTINF:0,MooyZo country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://mooyzo.be/wp-content/uploads/2018/06/mooyzo-favicon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://mooyzo.be/",MooyZo
 http://play.mooyzo.be/mooyzo.mp3
-#EXTINF:0,Radio Demerstad country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" homepage="https://radiodemerstad.be/",Radio Demerstad
 https://stream.radiodemerstad.be/radiodemerstad.mp3
-#EXTINF:0,VBRO Evergreen country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.vbro.be/",VBRO Evergreen
 http://stream.vbro.be:9400/evergreen
-#EXTINF:0,Radio Utopia  Baal， be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" homepage="http://www.radioutopia.be/",Radio Utopia  Baal, be
 http://radioutopia.beheerstream.nl:8030/stream
-#EXTINF:0,Nostalgie Plus country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://nostalgieplus.eu/images/favicon/favicon-32x32.png" country="Belgium" codec="MP3" bitrate="192" tags="60s,70s,80s" homepage="https://nostalgieplus.eu/",Nostalgie Plus
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEPLUS.mp3
-#EXTINF:0,Radio Studio 22 Gullegem， be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" homepage="http://www.luister22.be/",Radio Studio 22 Gullegem, be
 http://stream.twinmedia.be:8010/;.pls
-#EXTINF:0,Radio Meteor AALTER.be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" tags="pop" homepage="https://radiometeor.com/",Radio Meteor AALTER.be
 http://streams.movemedia.be/meteor
-#EXTINF:0,Radio Ninove Non-Stop Hits country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" tags="hits" homepage="https://www.radioninove.be/",Radio Ninove Non-Stop Hits
 https://nonstophits.streamer.radioninove.be/
-#EXTINF:0,CK Deejay country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://radio-pub.be/CKDJ/CK%20DJ'smix.png" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="club house trance dance,deejay remix,dance,electronic" homepage="https://www.ckradio.be/",CK Deejay
 https://radio-pub.be/CKDJ/ckdjmix.mp3
-#EXTINF:0,ClubFM Oost-Vlaanderen country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.clubfm.be/",ClubFM Oost-Vlaanderen
 http://www.clubfmserver.be:8000/radioclubfm.mp3
-#EXTINF:0,BX1 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://bx1.be/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="128" homepage="https://bx1.be/",BX1
 https://bx1radio.ice.infomaniak.ch/bx1radio.mp3?4376
-#EXTINF:0,RGR FM 106.5Fm Heist op den Berg， Be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rgrfm.be/",RGR FM 106.5Fm Heist op den Berg, Be
 http://uplink.intronic.nl/rgrfm
-#EXTINF:0,VBRO Radio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.vbro.be/",VBRO Radio
 http://stream.vbro.be:9100/vbro
-#EXTINF:0,Radyo Gar country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radyogar.com/",Radyo Gar
 https://gargara.net/listen/zana/radio.mp3
-#EXTINF:0,Stadsradio Vlaanderen country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="224" stream_type="mp3_direct" tags="oldies" homepage="http://www.stadsradiovlaanderen.be/",Stadsradio Vlaanderen
 http://randstad.wirelessbelgie.be:8330/stream.mp3
-#EXTINF:0,VRT - Studio Brussel - UNTZ country="Belgium" countrycode="BE" language="Dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="Dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/stubru-untz/v3/color.svg" country="Belgium" codec="AAC" tags="dance,electronic,vrt" homepage="https://www.stubru.be/",VRT - Studio Brussel - UNTZ
 http://icecast.vrtcdn.be/stubru_untz.aac
-#EXTINF:0,Radio Stars 98.5 FM country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC+" bitrate="64" homepage="http://radiostars.be/",Radio Stars 98.5 FM
 http://ks393340.kimsufi.com:8000/RadioStars-Ant
-#EXTINF:0,Nostalgie Cinema country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.nostalgie.be/favicon.ico" country="Belgium" codec="AAC" tags="cinema,classics,french,movie,ost,soundtracks" homepage="https://www.nostalgie.be/radioplayer/cinema",Nostalgie Cinema
 https://stream.rcs.revma.com/urds0v43ehuvv
-#EXTINF:0,R.O.L Oldies Jukebox Radio - Lanaken， be country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="128" tags="oldies" homepage="https://rolradio.eu/",R.O.L Oldies Jukebox Radio - Lanaken, be
 http://listen.openstream.co/4628/audio
-#EXTINF:0,Top Retro country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://api.topradio.be/images/7249.9571f36.16-9.1000.90.jpg" country="Belgium" codec="MP3" bitrate="128" homepage="http://www.topradio.be/",Top Retro
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
-#EXTINF:0,Radio Reflex country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioreflex.be/",Radio Reflex
 http://shoutcast2.wirelessbelgie.be:8510/
-#EXTINF:0,RTBF Classic 21 - Underground country="Belgium" countrycode="BE" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="French" tvg-logo="https://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="underground" homepage="https://www.rtbf.be/radio/liveradio/webradio-classic21-underground",RTBF Classic 21 - Underground
 https://radios.rtbf.be/wr-c21-underground-128.mp3
-#EXTINF:0,RBL country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://www.static.rtbf.be/radio/lapremiere/m3u/lapremiere-mp3.m3u",RBL
 https://radios.rtbf.be/laprem1ere-128.mp3
-#EXTINF:0,LN Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" stream_type="generic" homepage="https://lnradio.be/",LN Radio
 http://stream.rcs.revma.com/th89pet3pzzuv
-#EXTINF:0,Radio Land Van Waas (Stream) country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" stream_type="generic" tags="all ages" homepage="https://www.rlvw.be/",Radio Land Van Waas (Stream)
 http://stream.rlvw.be:8480/stream
-#EXTINF:0,Radio Valencia 105 FM - Meer， Be country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC+" bitrate="32" stream_type="generic" homepage="https://www.radiovalencia.be/",Radio Valencia 105 FM - Meer, Be
 https://stream.radiovalencia.be/
-#EXTINF:0,VRT Radio 1 Classics | AAC country="Belgium" countrycode="BE" language="dutch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.vrt.be/content/dam/vrtvideo/branding/logos/radio-1-classics/v1/color.svg" country="Belgium" codec="AAC" stream_type="aac_direct" tags="rock,vrt" homepage="https://radio1.be/",VRT Radio 1 Classics | AAC
 http://icecast.vrtcdn.be/radio1_classics.aac
-#EXTINF:0,Maximum FM country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.maximumfm.be/images/logo/logo_maximum_color.png" country="Belgium" codec="MP3" stream_type="generic" tags="liege,pop" homepage="https://www.maximumfm.be/",Maximum FM
 http://stream.rcs.revma.com/vnmbzemrmm0uv
-#EXTINF:0,RCF Bruxelles country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://rcf.be/favicon.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="christian" homepage="http://rcf.be/category/bruxelles",RCF Bruxelles
 http://rcf.streamakaci.com/rcfbruxelles.mp3
-#EXTINF:0,Instrumental Radio， Be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://instrumentalradio.eu/wp-content/uploads/2017/10/favicon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="entertainment" homepage="http://www.instrumentalradio.eu/",Instrumental Radio, Be
 http://streams.shoutcastsolutions.com:8599/stream
-#EXTINF:0,radio centraal country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="http://www.radiocentraal.be/favicon.ico" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="alternative,world" homepage="http://www.radiocentraal.be/Realescape/",radio centraal
 http://streams.movemedia.eu/centraal
-#EXTINF:0,Radio Park FM country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://parkfm.be/favicon.ico" country="Belgium" codec="MP3" bitrate="192" tags="pop" homepage="http://parkfm.be/",Radio Park FM
 http://streams.movemedia.eu:8054/
-#EXTINF:0,Radio Gompel  105，6 FM ， Mol， be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/SyCVuT4L8f.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="local radio" homepage="https://www.radiogompel.be/",Radio Gompel  105,6 FM , Mol, be
 http://caster05.streampakket.com:8916/stream.mp3
-#EXTINF:0,Kerstradio Noordzee country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="christmas" homepage="https://www.radionoordzee105.be/",Kerstradio Noordzee
 http://stream.noordzee105.be:8000/krn
-#EXTINF:0,Gold FM country="Belgium" countrycode="BE" language="turkish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="turkish" tvg-logo="http://www.goldfm.be/favicon.ico" country="Belgium" codec="MP3" bitrate="256" homepage="http://www.goldfm.be/v2/",Gold FM
 http://stream.goldfm.be:1061/station.mp3
-#EXTINF:0,RBS Radio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,regional" homepage="https://www.rbsradio.be/",RBS Radio
 http://streams.movemedia.eu/rbs
-#EXTINF:0,Lehabs Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="world,dance,hip-hop" homepage="https://lehabsradio.netlify.app/",Lehabs Radio
 https://stream.zeno.fm/v4ney0hn5z3uv
-#EXTINF:0,TradCan country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.canardfolk.be/tradcan/",TradCan
 https://dc1.serverse.com/proxy/wiupfvnu?mp=/TradCan
-#EXTINF:0,Radio Noordzee Info country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://image.jimcdn.com/app/cms/image/transf/dimension=330x10000:format=png/path/s9e6a3346d3e8a31d/image/ida3ab4b07e0a9493/version/1607257617/image.png" country="Belgium" codec="MP3" bitrate="128" stream_type="icecast" tags="news" homepage="https://www.radionoordzee105.be/info/",Radio Noordzee Info
 http://stream.noordzee105.be:8000/noordzee_info
-#EXTINF:0,urgent.fm country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" homepage="https://urgent.fm/",urgent.fm
 http://urgentstream.radiostudio.be:8000/live
-#EXTINF:0,Radio Ninove country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://usercontent.one/wp/www.radioninove.be/wp-content/uploads/2021/03/cropped-RadioNinove_Logo_Instagram-192x192.png?media=1768646972" country="Belgium" codec="MP3" bitrate="192" tags="pop" homepage="https://www.radioninove.be/",Radio Ninove
 https://radioninove.streamer.radioninove.be/
-#EXTINF:0,Radio Continu - the original country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://radiocontinu.com/favicon.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="70,80,oldies,news,regional news" homepage="https://radiocontinu.com/",Radio Continu - the original
 https://streams.dutchmediacenter.nl/listen/radiocontinu/live
-#EXTINF:0,DooBeeSummer country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="320" stream_type="icecast" tags="summer" homepage="http://stream.noordzee105.be:8000/",DooBeeSummer
 http://stream.noordzee105.be:8000/zomer
-#EXTINF:0,Vlaamse Wonderjaren country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://vlaamsewonderjaren.be/wp-content/uploads/2018/11/cropped-vlaamse-wonderjaren-logo-transparant-180x180.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="folk,oldies,nederlandstalig" homepage="https://vlaamsewonderjaren.be/",Vlaamse Wonderjaren
 https://cast1.torontocast.com:3305/stream
-#EXTINF:0,PHARE FM Belgique country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://pharefm.com/wp-content/uploads/2017/08/slider-2017-08-24-pharefm_rentree-logo.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://pharefm.com/",PHARE FM Belgique
 https://str0.creacast.com/pharefm_mons
-#EXTINF:0,Radio Appolo country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://usercontent.one/wp/www.radioapollo.be/wp-content/uploads/2023/10/radioapollo.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="news" homepage="https://www.radioapollo.be/",Radio Appolo
 https://loa.beheerstream.nl:8004/stream
-#EXTINF:0,Radio Magic Europ country="Belgium" countrycode="BE" language="french,german" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french,german" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="international" homepage="https://radio-magic-europ.hpage.com/",Radio Magic Europ
 http://s4.yesstreaming.net:7162/stream
-#EXTINF:0,Candie country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://candie.eu/wp-content/uploads/2023/07/candie_logo_trans@4x-768x333.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://candie.eu/",Candie
 https://clubfmserver.be/pink.mp3
-#EXTINF:0,Studio Grensstad country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://studiogrensstad.nl/wp-content/uploads/2020/12/logo-grensstad.jpg" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" homepage="https://studiogrensstad.nl/",Studio Grensstad
 https://caster.hosting078.nl:1175/stream
-#EXTINF:0,ONIB Disco country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://onibradio.com/wp-content/uploads/2024/03/01-ONIB-DISCO-400X400-copie-170x170.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://onibradio.com/#",ONIB Disco
 https://play.radioking.io/onib-disco/698749?ver=487018
-#EXTINF:0,Gaveromroep country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="local radio" homepage="http://gaveromroep.be/",Gaveromroep
 http://s43.myradiostream.com:18192/
-#EXTINF:0,Radio Bonheur (BE) country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="chansons francaises,local radio,variety" homepage="https://www.radiobonheur.be/",Radio Bonheur (BE)
 https://france1.coollabel-productions.com/proxy/radiobonheur317/stream
-#EXTINF:0,Radio Opsinjoor country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.opsinjoor.be/player/img/logos/opsinjoor.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.opsinjoor.be/",Radio Opsinjoor
 https://icecast.movemedia.be/opsinjoor
-#EXTINF:0,Radio Bingo - Roeselaere， Be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiobingo.be/",Radio Bingo - Roeselaere, Be
 http://audiostreamen.nl:8044/stream/1/
-#EXTINF:0,Oilsjt Mjoezik country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.oilsjtmjoezik.be%2F" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.oilsjtmjoezik.be/",Oilsjt Mjoezik
 https://stream.oilsjtmjoezik.be/?1739170252723
-#EXTINF:0,Lokale Radio Lanaken country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="pop" homepage="http://www.lokaleradiolanaken.be/",Lokale Radio Lanaken
 http://s2.ssl-stream.com:8070/1;
-#EXTINF:0,Fréquence Plus Andenne country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.frequenceplus.be/images/LogoBlanc_2.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="andenne" homepage="https://www.frequenceplus.be/index.html",Fréquence Plus Andenne
 http://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
-#EXTINF:0,RTBF Tarmac country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbfradioplayer.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="hip-hop,rtbf,urban" homepage="http://www.rtbfradioplayer.be/radio/liveradio/tarmac",RTBF Tarmac
 https://radios.rtbf.be/tarmac-128.mp3
-#EXTINF:0,stadradio Tienen country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop" homepage="http://stadsradiotienen.be/",stadradio Tienen
 http://shoutcast2.wirelessantwerpen.be:8414/;stream.mp3
-#EXTINF:0,c-dance retro country="Belgium" countrycode="BE" language="belge" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="belge" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="90" homepage="https://s45.myradiostream.com/:18304/;",c-dance retro
 https://s45.myradiostream.com/:18304/;
-#EXTINF:0,Frequence Eghezee country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="AAC" bitrate="96" stream_type="generic" tags="variety" homepage="https://www.fr-eghezee.be/",Frequence Eghezee
 http://stream.fr-eghezee.be:8054/FE
-#EXTINF:0,TrudoFM country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="http://www.trudofm.be/",TrudoFM
 http://45.85.191.114:8073/stream
-#EXTINF:0,Mélodie FM country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.melodiefm.be/templates/rt_vermilion/favicon.ico" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.melodiefm.be/",Mélodie FM
 http://188.165.35.60:8008/;
-#EXTINF:0,Radio Eagle country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.radioeagle.be/wp-content/uploads/2018/04/favicon-32x32.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="nederlandstalig,oldies" homepage="http://www.radioeagle.be/",Radio Eagle
 http://centova1.dribbcast.com:4438/stream
-#EXTINF:0,Radio 100% country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="128" stream_type="icecast" tags="oldies,hits" homepage="http://radiostudio.be/",Radio 100%
 http://live2.radiostudio.be:8000/pros
-#EXTINF:0,Mixx FM Charleroi country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://mixxfm.be/assets/favicon.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://mixxfm.be/",Mixx FM Charleroi
 https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
-#EXTINF:0,ULTRASON country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.ultrason.be/upload/5f14b27346a606.67925291.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.ultrason.be/",ULTRASON
 http://broadcast.infomaniak.ch/ultrason-high.mp3
-#EXTINF:0,De Jukebox country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.dejukebox.com/de%20jukebox2.ico" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.dejukebox.com/",De Jukebox
 http://s35.myradiostream.com:14472/
-#EXTINF:0,Classic 21 Metal country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://assets.maradio.be/stationimages/29_programme_image.png" country="Belgium" codec="AAC" stream_type="generic" tags="metal" homepage="http://www.rtbf.be/radio/",Classic 21 Metal
 http://radio.rtbf.be/c21-metal/aac-128/fl
-#EXTINF:0,Be One - Xmas country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.xmasfm.be/",Be One - Xmas
 http://live.radiostudio.be/beonexmas
-#EXTINF:0,Radio Noordzee (48k) country="Belgium" countrycode="BE" language="flemish" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" tvg-logo="https://image.jimcdn.com/app/cms/image/transf/dimension=330x10000:format=png/path/s9e6a3346d3e8a31d/image/icae1bd052ee3dde8/version/1607257621/image.png" country="Belgium" codec="AAC+" bitrate="48" stream_type="icecast" tags="live radio" homepage="https://www.radionoordzee105.be/",Radio Noordzee (48k)
 http://stream.noordzee105.be:8000/noordzee_48
-#EXTINF:0,Tipik à l'ancienne (RTBF) country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="2000s,hits 90's,pop" homepage="http://www.rtbf.be/tipik",Tipik à l'ancienne (RTBF)
 http://radio.rtbf.be/tipik-al/mp3-128/rb
-#EXTINF:0,Radio Maria country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="96" homepage="http://www.radiomaria.be/",Radio Maria
 http://stream.radiomaria.be:8000/RadioMaria-96
-#EXTINF:0,Radio Music Sambre country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="70s,80s,folk,pop" homepage="http://www.radiomusicsambre.be/",Radio Music Sambre
 http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
-#EXTINF:0,Omroep Neteland country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="variety" homepage="https://www.omroepneteland.be/nl/home/",Omroep Neteland
 http://media1.hostin.cc/omroepneteland.mp3
-#EXTINF:0,Radio FM Gold country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop" homepage="http://fmgold.be/",Radio FM Gold
 http://fmgold.mvserver.be:3181/;
-#EXTINF:0,Radio Internazionale country="Belgium" countrycode="BE" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="italian" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop" homepage="http://www.radiointernazionale.be/",Radio Internazionale
 http://str01.fluidstream.net/fluid06.mp3
-#EXTINF:0,Villa Bota country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://villabota.be/",Villa Bota
 https://caster04.streampakket.com/proxy/8186/stream
-#EXTINF:0,Emotion country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://www.radioemotion.be/",Emotion
 http://stream.radioemotion.be/;stream.mp3
-#EXTINF:0,RadioSpinner - Atmospheric Breaks country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC" stream_type="generic" tags="atmospheric,breakbeat,chillout" homepage="https://radiospinner.com/stations/atmospheric-breaks-102756/",RadioSpinner - Atmospheric Breaks
 https://tower.hayva.ru/5jwuo-96
-#EXTINF:0,Radio Stars 98.5 FM & DAB+ (Belgium) country="Belgium" countrycode="BE" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="AAC+" bitrate="64" stream_type="generic" tags="pop,pop rock,pop-rock,rock" homepage="http://radiostars.be/",Radio Stars 98.5 FM & DAB+ (Belgium)
 http://stream.radiostars.be:9850/RadioStars.mka
-#EXTINF:0,Stadsradio Halle country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://sites.google.com/view/stadsradiohalle2/homepage?authuser=0",Stadsradio Halle
 https://mscp2.live-streams.nl:8132/live
-#EXTINF:0,scorpio country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="http://radioscorpio.be/",scorpio
 https://stream.radioscorpio.be/stream
-#EXTINF:0,RTBF VivaCité Luxembourg country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Luxembourg
 https://radios.rtbf.be/vivalux-64.aac
-#EXTINF:0,Geel fm country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.geelfm.be/",Geel fm
 http://geelfm.nsupdate.info:8080/geelfm.mp3
-#EXTINF:0,Elisa FM， Brugge， be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream.vbro.be/",Elisa FM, Brugge, be
 http://stream.vbro.be:9200/ElisaFM
-#EXTINF:0,PROS country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://radiopros.be/wp-content/uploads/2020/07/logo-PROS.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="https://radiopros.be/",PROS
 https://stream4.audiostreamen.nl/radiopros
-#EXTINF:0,Radio Oost-West country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://www.radiooostwest.be/wp-content/uploads/2018/01/cropped-Logo-enkel-32x32.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="dutch music,french music,local music,local radio,rock" homepage="https://www.radiooostwest.be/",Radio Oost-West
 https://icecast.movemedia.be/oostwest
-#EXTINF:0,Radio STAR 70-80's country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiostar.be/",Radio STAR 70-80's
 http://stream.radiostar.be:7080/stream
-#EXTINF:0,Top 2 country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://api.topradio.be/images/34337.961abf7.16-9.1000.90.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="dance" homepage="https://www.topradio.be/",Top 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZILLION.mp3
-#EXTINF:0,Radio AKTIEF! country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="pop,rock" homepage="http://www.aktiefgold.be/",Radio AKTIEF!
 http://www.clubfmserver.be:8000/aktief.mp3
-#EXTINF:0,CK Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.ck-radio.com/upload/design/65e9f581394a33.38466363.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="charleking,charleroi,dance,house,pop,techno" homepage="http://www.ck-radio.com/",CK Radio
 https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
-#EXTINF:0,FM Goud Limburg country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.fmgoud.be/uploads/3/9/6/3/3963899/logopngtransparant.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.fmgoud.be/",FM Goud Limburg
 https://stream.fmgoud.be/fm-goud-noord-limburg
-#EXTINF:0,Fiësta Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.fiestaradio.be/wp-content/uploads/2020/05/fiesta_radio_logo.png" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.fiestaradio.be/",Fiësta Radio
 https://media1.hostin.cc/fiestaradio.mp3
-#EXTINF:0,FM Goud Maasland country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.fmgoud.be/uploads/3/9/6/3/3963899/logopngtransparant.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.fmgoud.be/",FM Goud Maasland
 https://stream.fmgoud.be/fm-goud-maasland
-#EXTINF:0,Zen Garden (myNoise Radio) country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" homepage="https://mynoise.net/",Zen Garden (myNoise Radio)
 https://zengarden-mynoise.radioca.st/stream
-#EXTINF:0,RTBF Pure FM country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="http://www.rtbf.be/purefm/",RTBF Pure FM
 https://radios.rtbf.be/pure-64.aac
-#EXTINF:0,familieradio enjoy fm country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" homepage="http://www.familieradio-enjoy.be/",familieradio enjoy fm
 http://live.radiostudio.be/enjoyfm
-#EXTINF:0,Qmusic Foute Radio country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-profiles.tunein.com/s308757/images/logod.jpg" country="Belgium" codec="AAC+" bitrate="95" stream_type="aac_direct" tags="pop" homepage="https://qmusic.be/",Qmusic Foute Radio
 https://audio-streaming.qmusic.be/q-foute-radio.aac
-#EXTINF:0,FM Goud Tenerife country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.fmgoud.be/uploads/3/9/6/3/3963899/logopngtransparant.png" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.fmgoud.be/",FM Goud Tenerife
 https://stream.fmgoud.be/fm-goud-tenerife
-#EXTINF:0,RTBF VivaCité Hainaut country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" country="Belgium" codec="MP3" stream_type="aac_direct" tags="rtbf" homepage="https://www.rtbf.be/vivacite/",RTBF VivaCité Hainaut
 https://radios.rtbf.be/vivahainaut-64.aac
-#EXTINF:0,RBS gold radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://play-lh.googleusercontent.com/1ZNe9Da6T9YJ2GQljgViXjYlk2F6_Woo7EG4i_-WEN1kpC6kMbSjouHP3rNzB7oH2A" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" homepage="https://www.rbsradio.be/radiochannel/rbs-gold/",RBS gold radio
 https://caster04.streampakket.com/proxy/8090/stream
-#EXTINF:0,Omroep Voeren - Vroenhoven， Be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="https://www.omroepvoeren.be/",Omroep Voeren - Vroenhoven, Be
 http://stream.omroepvoeren.be/radio/8000/radio.mp3
-#EXTINF:0,Radio Campus BXL 92.1 [AAC+] country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC" bitrate="64" tags="alternative,bruxelles,electronic,experimental,folk,hip-hop,jazz,progressive,punk,rock" homepage="https://www.radiocampus.be/",Radio Campus BXL 92.1 [AAC+]
 https://www.radiocampus.be/stream/stream.aacplus
-#EXTINF:0,Radio Emotion Belgique country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radioemotion.be/",Radio Emotion Belgique
 https://stream1.dgnet.be/1
-#EXTINF:0,Top Techno country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://api.topradio.be/images/8178.91fb06c.16-9.1000.90.jpg" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.topradio.be/",Top Techno
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
-#EXTINF:0,Radio BaHeNa - Baarle-Hertog， Be country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://radiobahena.be/",Radio BaHeNa - Baarle-Hertog, Be
 http://stream.bahena.be:8000/bahena.mp3
-#EXTINF:0,BUZZ RADIO country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.buzzradio.be/wp-content/uploads/2015/04/Buzzban.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.buzzradio.be/",BUZZ RADIO
 https://buzzradio.ice.infomaniak.ch/buzzradio-128.mp3?ua=Buzz%20Radio%20-%20audio%20player%201
-#EXTINF:0,Q-Allstars country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://cdn-radio.dpgmedia.net/6/98/d5/1a/111/Q-ALL_STARS-7-WEBSITE-220x220.png" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://qmusic.be/",Q-Allstars
 https://streams.radio.dpgmedia.cloud/redirect/qbe_allstars/mp3
-#EXTINF:0,galaxiebelgium.com country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" homepage="https://galaxiebelgium.com/",galaxiebelgium.com
 https://listen.radioking.com/radio/309647/stream/356660
-#EXTINF:0,RTBF Classic 21 - Route 66 country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbfradioplayer.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="country,rtbf" homepage="http://www.rtbfradioplayer.be/radio/liveradio/webradio-classic21-66",RTBF Classic 21 - Route 66
 https://radios.rtbf.be/wr-c21-route66-128.mp3
-#EXTINF:0,RTBF Classic 21 - Soul Power country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbfradioplayer.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="rtbf,soul" homepage="http://www.rtbfradioplayer.be/radio/liveradio/webradio-classic21-soul",RTBF Classic 21 - Soul Power
 https://radios.rtbf.be/wr-c21-soul-128.mp3
-#EXTINF:0,RTBF Classic 21 - 60's country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="60s,rtbf" homepage="http://www.rtbf.be/radio/liveradio/webradio-classic21-60",RTBF Classic 21 - 60's
 https://radios.rtbf.be/wr-c21-60-128.mp3
-#EXTINF:0,RTBF Classic 21 - Reggae country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="http://www.rtbf.be/favicon.ico" country="Belgium" codec="MP3" stream_type="mp3_direct" tags="reggae,roots reggae,rtbf" homepage="http://www.rtbf.be/radio/liveradio/wr-eventradio",RTBF Classic 21 - Reggae
 https://radios.rtbf.be/wr-eventradio-128.mp3
-#EXTINF:0,CK Bleu country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.ck-radio.com/upload/5fd8b3b7c4c2b2.18853261.ico" country="Belgium" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="rock,pop rock,popular" homepage="https://www.ck-radio.com/",CK Bleu
 https://mixmyday.ice.infomaniak.ch/ckbleu.mp3
-#EXTINF:0,Radio Italia Charleroi country="Belgium" countrycode="BE" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="italian" tvg-logo="http://players.fluidstream.it/RadioItaliaCharleroi/images/cover_default.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="http://www.radioitaliacharleroi.com/",Radio Italia Charleroi
 http://str01.fluidstream.net:7170/listen.pls
-#EXTINF:0,Grandprix Radio - BE country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" tvg-logo="https://grandprixradio.be/themes/flixi/favicons/apple-touch-icon.png?v=2" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="classics,pop,sports" homepage="https://grandprixradio.be/",Grandprix Radio - BE
 https://playerservices.streamtheworld.com/api/livestream-redirect/GPRDANCE.mp3
-#EXTINF:0,Radio STAR country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiostar.be/",Radio STAR
 https://stream.radiostar.be/
-#EXTINF:0,Versuz country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" country="Belgium" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://www.versuzradio.com/",Versuz
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3
-#EXTINF:0,K I F country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://kif.be/assets/img/logo@2x.png" country="Belgium" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://kif.be/#",K I F
 https://broadcast.sksgroup.com/kif_aac
-#EXTINF:0,ZenFm country="Belgium" countrycode="BE" language="flemish" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="flemish" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://zenfm.be/#home",ZenFm
 http://str.topradio.be/zenfm.mp3
-#EXTINF:0,TOPschaamteloos country="Belgium" countrycode="BE" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="AAC+" bitrate="96" homepage="https://topradio.be/zenders/topschaamteloos",TOPschaamteloos
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSCHAAMTELOZEAAC.aac
-#EXTINF:0,Impact FM country="Belgium" countrycode="BE" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" country="Belgium" codec="AAC+" bitrate="64" homepage="http://www.impact-fm.be/fr/impact.htm",Impact FM
 https://impactfm.ice.infomaniak.ch/impactfm-64.aac
-#EXTINF:0,ONIB Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://onibradio.com/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" homepage="https://onibradio.com/",ONIB Radio
 https://www.radioking.com/play/galaxieradio-belgium-1/356660
-#EXTINF:0,VRT Verkeer country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" stream_type="mp3_direct" homepage="https://www.vrt.be/",VRT Verkeer
 https://progressive-audio.vrtcdn.be/content/fixed/11verk_ondemand_128.mp3
-#EXTINF:0,Radio Benelux  Beringen， be country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" stream_type="generic" homepage="http://www.radiobenelux.be/",Radio Benelux  Beringen, be
 http://remote.radiobenelux.be/MP3
-#EXTINF:0,Inside Radio country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://static.radioplayer.be/v1/image/station/1011/logo_600x600.png" country="Belgium" codec="MP3" stream_type="generic" tags="must fm,namur" homepage="https://inside-radio.com/",Inside Radio
 https://n19a-eu.rcs.revma.com/cm96zpmrmm0uv
-#EXTINF:0,WWW.FWNHAGRAFWN.TOP 1440 AM MW KHZ country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="256" stream_type="icecast" tags="greek" homepage="https://www.topradio.be",WWW.FWNHAGRAFWN.TOP 1440 AM MW KHZ
 http://webinternetradio.eu:8000/autodj
-#EXTINF:0,Radio Judaïca Bruxelles country="Belgium" countrycode="BE" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://radiojudaica.be/upload/627a3c3487fde4.41724569.ico" country="Belgium" codec="MP3" bitrate="128" tags="news,israel,jewish culture,podcasts,special programs" homepage="https://radiojudaica.be/",Radio Judaïca Bruxelles
 http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
-#EXTINF:0,FM 92.5 WWW.RADIOGAMMANOSTOP.IT country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="AAC+" bitrate="192" stream_type="generic" tags="pop" homepage="https://www.topradio.be",FM 92.5 WWW.RADIOGAMMANOSTOP.IT
 http://cast1.forstream.it:8240/stream
-#EXTINF:0,102 FM Club country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="dance house electro pop dance" homepage="https://www.102fm.net.br/",102 FM Club
 http://ecmanager4.pro-fhi.net:1770/stream
-#EXTINF:0,iZOTOP-Sweet Music country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="various" homepage="https://www.topradio.be",iZOTOP-Sweet Music
 http://ecmanager3.pro-fhi.net:1380/stream
-#EXTINF:0,Energy FM - Non-Stop Mixes country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="house trance dance" homepage="https://www.topradio.be",Energy FM - Non-Stop Mixes
 http://radio.streemlion.com:2360/stream
-#EXTINF:0,TOPDISCO RADIO HQ country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" tags="italo disco pop funky rock" homepage="https://www.topradio.be",TOPDISCO RADIO HQ
 http://centova1.dribbcast.com:5099/autodj
-#EXTINF:0,Top 50 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="top 50 e-radio" homepage="https://www.topradio.be",Top 50
 http://mnlvmradio1.pro-fhi.net:2280/stream
-#EXTINF:0,Nonstop Drentspiratenteam country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="320" stream_type="generic" tags="Piraten" homepage="https://www.topradio.be",Nonstop Drentspiratenteam
 http://everestcastprohostingbudget.nl:5310/stream
-#EXTINF:0,Jouwradio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="192" stream_type="icecast" homepage="http://www.jouwradio.be",Jouwradio
 http://45.85.191.108:80/live
-#EXTINF:0,Family Radio Foundations country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="various" homepage="http://www.familyradio.be/",Family Radio Foundations
 http://ais-edge92-lax02.cdnstream.com:80/10483_128.mp3
-#EXTINF:0,Top Hits Zouk country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="generic" tags="top hits zouk" homepage="https://www.topradio.be",Top Hits Zouk
 http://dynstreamgradioflux.fr:1200/stream
-#EXTINF:0,Be One country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="160" stream_type="icecast" tags="pop" homepage="http://www.radiobeone.be",Be One
 http://live.radiostudio.be:8000/beone
-#EXTINF:0,Family Radio Worship country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="religous" homepage="http://www.familyradio.be/",Family Radio Worship
 http://ais-edge92-lax02.cdnstream.com:80/2878_128.mp3
-#EXTINF:0,TOP 80 RADIO - Le meilleur des annees 70s， 80s， 90s country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="icecast" tags="80s 70s 90s rock pop new-wave disco" homepage="https://www.radio80.it",TOP 80 RADIO - Le meilleur des annees 70s, 80s, 90s
 http://stream.top80radio.com:8000/live
-#EXTINF:0,radio TOP 40 CLUB SOUND country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Belgium" codec="AAC" stream_type="generic" tags="dance electro" homepage="https://www.topradio.be",radio TOP 40 CLUB SOUND
 http://frontend.streamonkey.net/antthue-radiotop40clubsound/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,radio TOP 40 CHARTS country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Belgium" codec="AAC" stream_type="generic" tags="charts" homepage="https://www.topradio.be",radio TOP 40 CHARTS
 http://frontend.streamonkey.net/antthue-radiotop40charts/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,95.5 Charivari Top40 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://live.stream.charivari.de/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.charivari.de",95.5 Charivari Top40
 http://live.stream.charivari.de/955charivari-top40/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Up Radio country="Belgium" countrycode="BE" language="franch" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="franch" country="Belgium" codec="AAC" bitrate="96" tags="poprock" homepage="https://www.upradio.be/",Up Radio
 http://upradio.ovh:8054/up-low
-#EXTINF:0,.113FM Zen country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://www.zenfm.be/",.113FM Zen
 http://113fm.cdnstream1.com:80/1870_128?fromyp=true
-#EXTINF:0,HITRADIO RTL Top40 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://web.radio.hitradio-rtl.de/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="pop" homepage="https://radio-r.ch/",HITRADIO RTL Top40
 http://web.radio.hitradio-rtl.de/hrrtl-top40/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,EGO.fm - non-stop country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" bitrate="128" stream_type="icecast" tags="Various" homepage="https://www.topradio.be",EGO.fm - non-stop
 http://sim.md:8000/egofm-nonstop
-#EXTINF:0,DTA TV Î”Î™Î‘Î”Î™ÎšÎ¤Î¥Î‘ÎšÎ— Î¤Î—Î›Î•ÎŸÎ¡Î‘Î£Î— Î‘Î™Î“Î™Î�Î‘Î£ WWW.DTATV.TOP country="Belgium" countrycode="BE" codec="VIDEO/WEBM"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="VIDEO/WEBM" bitrate="2" stream_type="generic" tags="Greek Greece Tv Television Videos Movies Music Live Hellas" homepage="https://www.topradio.be",DTA TV Î”Î™Î‘Î”Î™ÎšÎ¤Î¥Î‘ÎšÎ— Î¤Î—Î›Î•ÎŸÎ¡Î‘Î£Î— Î‘Î™Î“Î™Î�Î‘Î£ WWW.DTATV.TOP
 http://webinternetradio.eu:9820/dta.webm
-#EXTINF:0,Radio Paradise country="Belgium" countrycode="BE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="dutch" country="Belgium" codec="MP3" bitrate="320" homepage="https://www.radioparadise.eu/",Radio Paradise
 https://phoebe.streamerr.co:3445/stream
-#EXTINF:0,RADIO MARIA BELGIUM - 24 kbit/s country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="talk",RADIO MARIA BELGIUM - 24 kbit/s
 http://dreamsiteradiocp2.com:8072/stream/1/
-#EXTINF:0,ENERGY Top 40 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.topradio.be",ENERGY Top 40
 http://frontend.streamonkey.net/energy-top40/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,I.R.O. - 128 kbit/s country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="hardrock",I.R.O. - 128 kbit/s
 http://stadsradio-iro.be:3001/stream/1/
-#EXTINF:0,Radio Dresden - TopHits country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://web.radio.radiodresden.de/favicon.ico" country="Belgium" codec="AAC" stream_type="generic" homepage="https://www.radiodresden.de",Radio Dresden - TopHits
 http://web.radio.radiodresden.de/radiodresden-tophits/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Radio Prima country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" country="Belgium" codec="MP3" tags="sport",Radio Prima
 https://live.radioprima.be:8000/web.mp3
-#EXTINF:0,Radio IRO country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="techno",Radio IRO
 http://www.stadsradio-iro.be:3001
-#EXTINF:0,TWR België country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="various",TWR België
 http://twrbe.out.airtime.pro:8000/twrbe_a
-#EXTINF:0,Radio STAR FM Belgium country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="electronic",Radio STAR FM Belgium
 http://mvserver.be:3191/;
-#EXTINF:0,Radio Stad country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="rnb",Radio Stad
 https://shoutcast2.wirelessantwerpen.be/stad/live
-#EXTINF:0,WabiSabi radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.wabisabiradio.com/wp-content/uploads/2023/09/cropped-JPEG-file-04-2-192x192.jpg" country="Belgium" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.wabisabiradio.com/",WabiSabi radio
 https://s4.radio.co/sd1a7a0223/listen
-#EXTINF:0,radio TOP 40 country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="hits top40 charts" homepage="https://www.topradio.be",radio TOP 40
 http://frontend.streamonkey.net/antthue-radiotop40/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radio Chemnitz - TopHits country="Belgium" countrycode="BE" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://web.radio.radiochemnitz.de/favicon.ico" country="Belgium" codec="AAC" stream_type="generic" tags="top 40" homepage="https://www.radiochemnitz.de",Radio Chemnitz - TopHits
 http://web.radio.radiochemnitz.de/radiochemnitz-tophits/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Radio Lausitz - TopHits country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://web.radio.radiolausitz.de/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="top 40" homepage="https://www.radiolausitz.de",Radio Lausitz - TopHits
 http://web.radio.radiolausitz.de/radiolausitz-tophits/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radio Leipzig - TopHits country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://web.radio.radioleipzig.de/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="top 40" homepage="https://www.radioleipzig.de",Radio Leipzig - TopHits
 http://web.radio.radioleipzig.de/radioleipzig-tophits/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Absolut TOP 2000er country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://absolut-top2000er.live-sm.absolutradio.de/favicon.ico" country="Belgium" codec="MP3" stream_type="generic" tags="rock rnb" homepage="https://absolutradio.de/top",Absolut TOP 2000er
 http://absolut-top2000er.live-sm.absolutradio.de/absolut-top2000er/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Radio Randstad country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="various",Radio Randstad
 http://randstad.wirelessbelgie.be:8330/
-#EXTINF:0,Notélé Live country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="smooth_jazz",Notélé Live
 http://streaming01.divercom.be:1935/notele_live/_definst_/direct.stream/playlist.m3u8
-#EXTINF:0,RGR FM 107.7 Oostkamp/Brugge country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="urban",RGR FM 107.7 Oostkamp/Brugge
 http://www.mvserver.be:3191
-#EXTINF:0,KEYITRADIO country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="easy_listening",KEYITRADIO
 https://www.hitgolf.be/gallery/De%20Schoenen-org.wav

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>使用帮助 · 电台工坊</title>
+<style>
+  :root { --brand:#b0472f; --text:#2c3138; --muted:#6b7280; --line:#e5e7eb; --bg:#fff; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Noto Sans SC", sans-serif; margin:0; color:var(--text); background:var(--bg); line-height:1.8; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:18px; margin-top:32px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; }
+  a { color:var(--brand); text-decoration:none; }
+  .en { display:none; }
+  body.en .en { display:block; }
+  body.en .zh { display:none; }
+  .lang-toggle { position:fixed; top:20px; right:20px; z-index:9; }
+  .lang-toggle button { padding:8px 14px; border:1px solid var(--line); background:#fff; color:var(--text); border-radius:8px; font-size:13px; cursor:pointer; }
+  .lang-toggle button.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+  details { margin-bottom:12px; border:1px solid var(--line); border-radius:8px; padding:10px 14px; }
+  summary { font-weight:600; color:var(--text); cursor:pointer; }
+  details p { margin:10px 0 0; }
+</style>
+</head>
+<body class="zh">
+<div class="lang-toggle">
+  <button id="zhBtn" class="active" onclick="setLang('zh')">中文</button>
+  <button id="enBtn" onclick="setLang('en')">EN</button>
+</div>
+<div class="wrap">
+  <h1 class="zh">使用帮助</h1>
+  <h1 class="en">User Help</h1>
+  <div class="meta zh">电台工坊 · 更新日期：2026 年 12 月 5 日</div>
+  <div class="meta en">RadioWorkshop · Updated: December 5, 2026</div>
+
+  <div class="zh">
+    <h2>快速开始</h2>
+    <p>电台工坊是一个本地电台库收音 App：先导入一份电台清单（M3U / M3U8 / JSON / CSV），导入后即可开始收听。没有内置电台，空库状态下会显示导入引导。</p>
+
+    <h2>导入电台清单</h2>
+    <details>
+      <summary>在哪里导入？</summary>
+      <p>「我的」页顶部「📥 导入电台清单」卡片，点按选择文件；iOS 会调用系统文件选择器，Android 调用系统文档选择器。支持 M3U / M3U8 / JSON / CSV 格式。</p>
+    </details>
+    <details>
+      <summary>导入后在哪里看？</summary>
+      <p>导入成功后本地库计数会刷新，「猜你喜欢 / 场景歌单 / 附近电台」三栏根据本机数据自动筛选。清空本地库后引导层会重新出现。</p>
+    </details>
+
+    <h2>三栏推荐</h2>
+    <details>
+      <summary>猜你喜欢</summary>
+      <p>基于本机已收藏、最近播放与质量分综合排序，纯本地计算，不上传数据。</p>
+    </details>
+    <details>
+      <summary>场景歌单</summary>
+      <p>按当前时间自动匹配场景（如下午、夜间、周末），并严格用标签匹配本地电台；无匹配时显示空状态，不做全库兜底。</p>
+    </details>
+    <details>
+      <summary>附近电台</summary>
+      <p>使用设备 GPS 定位到国家/省份，再结合系统语言筛选本国同语种电台。定位失败或无匹配时，副标题会明确说明原因。</p>
+    </details>
+
+    <h2>播放控制</h2>
+    <details>
+      <summary>迷你播放条能做什么？</summary>
+      <p>底部迷你播放条提供播放/暂停、收藏、定时关闭；没有全屏播放页，控制入口已收敛到该条。</p>
+    </details>
+    <details>
+      <summary>定时关闭</summary>
+      <p>点击播放条右侧时钟按钮，选择 15 / 30 / 45 / 60 分钟；到点自动停止，熄屏同样生效。再点一次取消。</p>
+    </details>
+
+    <h2>关于与支持</h2>
+    <details>
+      <summary>在哪里看法律条款？</summary>
+      <p>「我的 → 关于与支持」里有「📜 用户协议」和「🔒 隐私政策」入口，分别跳转到 <a href="/user-agreement.html">用户协议</a> 与 <a href="/privacy-policy.html">隐私政策</a>。</p>
+    </details>
+    <details>
+      <summary>如何更新 App？</summary>
+      <p>版本更新请通过官方渠道进行：iOS 用户在 <strong>App Store</strong> 中更新；安卓用户可在 <strong>Google Play</strong> 或 <a href="https://radioworkshop.ccbreeze.cloud" target="_blank">官方网站</a> 下载最新 APK；网页版会提示你刷新页面。</p>
+    </details>
+    <details>
+      <summary>反馈或投诉</summary>
+      <p>发邮件至 <a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>。</p>
+    </details>
+  </div>
+
+  <div class="en">
+    <h2>Quick Start</h2>
+    <p>RadioWorkshop is a local-library radio app: import a station list (M3U / M3U8 / JSON / CSV) first, then start listening. There are no built-in stations; an empty library shows an import onboarding layer.</p>
+
+    <h2>Import Station Lists</h2>
+    <details>
+      <summary>Where to import?</summary>
+      <p>On the "Me" page, tap the "📥 Import Station List" card. iOS uses the system file picker, Android uses the document picker. M3U / M3U8 / JSON / CSV are supported.</p>
+    </details>
+    <details>
+      <summary>Where to see them after import?</summary>
+      <p>The local library count updates, and the "For You / Scene Playlists / Nearby" sections auto-filter from your local data. Clearing the library brings back the onboarding layer.</p>
+    </details>
+
+    <h2>Three Recommendation Sections</h2>
+    <details>
+      <summary>For You</summary>
+      <p>Ranks by local favorites, recent plays, and quality scores. Everything is computed on-device; no data is uploaded.</p>
+    </details>
+    <details>
+      <summary>Scene Playlists</summary>
+      <p>Auto-matches the current time to scenes (afternoon, night, weekend, etc.) using strict tag filtering. Shows an empty state when nothing matches instead of falling back to the full library.</p>
+    </details>
+    <details>
+      <summary>Nearby Stations</summary>
+      <p>Uses GPS to resolve your country/state and filters by system language. The subtitle explains exactly why the list is empty when location or language matching fails.</p>
+    </details>
+
+    <h2>Playback Controls</h2>
+    <details>
+      <summary>What does the mini player bar do?</summary>
+      <p>The bottom mini player bar provides play/pause, favorite, and sleep timer. There is no full-screen player; controls are consolidated here.</p>
+    </details>
+    <details>
+      <summary>Sleep timer</summary>
+      <p>Tap the clock button on the player bar and choose 15 / 30 / 45 / 60 minutes. Playback stops automatically and the timer works with the screen off. Tap again to cancel.</p>
+    </details>
+
+    <h2>About &amp; Support</h2>
+    <details>
+      <summary>Where are the legal pages?</summary>
+      <p>"Me → About &amp; Support" contains "📜 Terms of Service" and "🔒 Privacy Policy" links to <a href="/user-agreement.html">Terms</a> and <a href="/privacy-policy.html">Privacy</a>.</p>
+    </details>
+    <details>
+      <summary>How do I update the app?</summary>
+      <p>Update through official channels only: iOS users via the <strong>App Store</strong>; Android users via <strong>Google Play</strong> or the <a href="https://radioworkshop.ccbreeze.cloud" target="_blank">official website</a> (download the latest APK); the web version will ask you to refresh the page.</p>
+    </details>
+    <details>
+      <summary>Feedback</summary>
+      <p>Email <a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>.</p>
+    </details>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.body.className = l;
+  document.getElementById('zhBtn').classList.toggle('active', l==='zh');
+  document.getElementById('enBtn').classList.toggle('active', l==='en');
+}
+</script>
+</body>
+</html>

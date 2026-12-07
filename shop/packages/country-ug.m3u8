@@ -1,208 +1,208 @@
 #EXTM3U
 # PACK: Uganda电台包
-#EXTINF:0,CAPITAL FM country="Uganda" countrycode="UG" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="English" tvg-logo="http://capitalradio.com/assets_v4r/capital/img/favicon-196x196.png" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="fresh hits for uganda" homepage="http://capitalradio.com/",CAPITAL FM
 http://5229.cloudrad.io:8316/;
-#EXTINF:0,BUSOGA ONE FM country="Uganda" countrycode="UG" language="lusoga" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="lusoga" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" country="Uganda" codec="MP3" bitrate="112" stream_type="generic" tags="🌴🌴🌴" homepage="https://www.livescore.cz/",BUSOGA ONE FM
 https://stream.zeno.fm/xna2aad7gc9uv
-#EXTINF:0,talkRADIO country="Uganda" countrycode="UG" language="english uk" codec="AAC"
+#EXTINF:-1 tvg-country="UG" tvg-language="english uk" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" country="Uganda" codec="AAC" bitrate="63" stream_type="generic" tags="🗺️🌐🏴󠁧󠁢󠁥󠁮󠁧󠁿" homepage="https://www.livescore.cz/",talkRADIO
 https://radio.talkradio.co.uk/stream
-#EXTINF:0,96.3 Beat Fm country="Uganda" countrycode="UG" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="English" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_224959180.jpg?alt=media&token=5b42d674-4fe4-46e8-a1e7-13e7eb2b6c37" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="http://5230.cloudrad.io:8354/",96.3 Beat Fm
 http://5230.cloudrad.io:8354/
-#EXTINF:0,98.8 Buddu Fm country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" tvg-logo="https://radiobuddufm.com/images/favicon.png" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" tags="rock" homepage="https://radiobuddufm.com/",98.8 Buddu Fm
 https://dc4.serverse.com/proxy/ccmxrgub/stream
-#EXTINF:0,Akaboozi FM 87.9 country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" tvg-logo="https://akaboozi.com/wp-content/uploads/2022/03/cropped-site-logo-180x180.png" country="Uganda" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="news,talk" homepage="https://www.akaboozi.com/",Akaboozi FM 87.9
 http://162.244.80.52:8732/stream.mp3
-#EXTINF:0,SEN Sports country="Uganda" countrycode="UG" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="English" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240812_020755669.jpg?alt=media&token=5a0eb8e0-4939-40d5-ae2e-12ffcfca5c32" country="Uganda" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="sports" homepage="http://13.54.221.214:8000/sen.mp3",SEN Sports
 http://13.54.221.214:8000/sen.mp3
-#EXTINF:0,88.2 Sanyu Fm country="Uganda" countrycode="UG" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_230827656.jpg?alt=media&token=74ae2676-d017-457e-bf98-f5481ad246fb" country="Uganda" codec="AAC+" bitrate="48" stream_type="generic" tags="music" homepage="http://s44.myradiostream.com:8138/stream",88.2 Sanyu Fm
 http://s44.myradiostream.com:8138/stream
-#EXTINF:0,Bible 24/7 country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_200452239.jpg?alt=media&token=8ef5c084-50cf-4071-9ca2-cb1dd52a4da9" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="http://c28.radioboss.fm:8335/stream",Bible 24/7
 http://c28.radioboss.fm:8335/stream
-#EXTINF:0,107.3 BBC Radio Uganda country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="56" tags="news" homepage="https://www.bbc.co.uk/",107.3 BBC Radio Uganda
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_west_africa
-#EXTINF:0,Capital FM - 91.3 FM (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,pop,r&b/urban,top 40,world" homepage="https://capitalradio.co.ug/",Capital FM - 91.3 FM (MP3)
 http://capitalfm.cloudrad.io/stream
-#EXTINF:0,SKY NEWS country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://news.sky.com/resources/apple-touch-icon-180x180.png?v&#x3d;2" country="Uganda" codec="MP3" stream_type="mp3_direct" tags="news" homepage="https://news.sky.com/info/radio",SKY NEWS
 https://video.news.sky.com/snr/news/snrnews.mp3
-#EXTINF:0,KIIS 100.9 - Kampala - 100.9 FM (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://i.ibb.co/xq6pTwv/302142045-131711916253380-781783264782417610-n.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="hot hits" homepage="http://www.kiis1009.co.ug/",KIIS 100.9 - Kampala - 100.9 FM (MP3)
 http://14867.cloudrad.io:9224/live
-#EXTINF:0,Country Music country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_035230349.jpg?alt=media&token=cc52e3a6-6e5c-4c72-a90b-cc5e0848163b" country="Uganda" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="country" homepage="http://ais-sa2.cdnstream1.com/2365_128.mp3",Country Music
 http://ais-sa2.cdnstream1.com/2365_128.mp3
-#EXTINF:0,RADIO MARIA UGANDA country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="48" tags="catholic,religion,talk" homepage="http://www.radiomaria.ug/",RADIO MARIA UGANDA
 http://dreamsiteradiocp.com:8052/stream
-#EXTINF:0,Jewish Music country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240129_230035014.jpg?alt=media&token=306a3ca9-44ca-4e12-9b09-4839bb92b594" country="Uganda" codec="MP3" bitrate="128" stream_type="icecast" tags="music" homepage="https://stream.jewishmusicstream.com:8000/",Jewish Music
 https://stream.jewishmusicstream.com:8000/
-#EXTINF:0,106.1 Next Radio country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" tvg-logo="https://nextradio.co.ug/wp-content/uploads/2018/09/cropped-logo-1-180x180.gif" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://nextradio.co.ug/",106.1 Next Radio
 https://stream-154.zeno.fm/lbca7zintcnuv?zs=P9UBEqoSSr69riqZniMYMw
-#EXTINF:0,107.9 Pearl Fm country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_215046925.jpg?alt=media&token=bf172eb6-577e-4f36-b025-68e36f614765" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" tags="religion" homepage="https://dc4.serverse.com/proxy/pearlfm/stream/1/",107.9 Pearl Fm
 https://dc4.serverse.com/proxy/pearlfm/stream/1/
-#EXTINF:0,Radio one country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" tags="music" homepage="http://radioone.com/",Radio one
 http://162.244.80.52:8740/stream
-#EXTINF:0,97.0 Radio City country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="128" tags="world" homepage="https://www.radiocity.ug/",97.0 Radio City
 https://cast1.asurahosting.com/proxy/richar16/stream
-#EXTINF:0,Kitintale Christian Fellowship country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" tags="christian",Kitintale Christian Fellowship
 https://c24.radioboss.fm:18185/stream
-#EXTINF:0,88.2 Sanyu FM - Kampala - 88.2 FM (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="AAC+"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" country="Uganda" codec="AAC+" bitrate="48" stream_type="mp3_direct" tags="culture,news,music" homepage="https://sanyufm.com/",88.2 Sanyu FM - Kampala - 88.2 FM (MP3)
 http://s44.myradiostream.com/8138/listen.mp3
-#EXTINF:0,88.6 Kiira Fm country="Uganda" countrycode="UG" language="english,luganda,lusoga" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,lusoga" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240130_184334083.jpg?alt=media&token=4bca77d4-a15c-47e2-90ba-2d832e3c8fc7" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="news" homepage="http://stream.zeno.fm/iydttapi8rguv",88.6 Kiira Fm
 http://stream.zeno.fm/iydttapi8rguv
-#EXTINF:0,Joy hits channel country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" stream_type="mp3_direct" tags="music" homepage="https://joyhits.online/",Joy hits channel
 http://joyhits.online/joyhitshq.mp3
-#EXTINF:0,NRG Uganda 106.5 country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/1449/66d36cdd8c650.png" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,pop,youth" homepage="https://www.nrgug.radio/",NRG Uganda 106.5
 https://dc4.serverse.com/proxy/nrgugstream/stream
-#EXTINF:0,Prayer Tower Radio (MP3) country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="128" tags="christian,gospel,religion,talk" homepage="http://www.prayertowerradio.co.ug/",Prayer Tower Radio (MP3)
 http://stream.zeno.fm/ymapb78yznhvv
-#EXTINF:0,87.9 Kaboozi Fm country="Uganda" countrycode="UG" language="lumasaba luganda english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="lumasaba luganda english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_232749086.jpg?alt=media&token=d3ec7f4f-b1e0-469c-9cd7-fdae3b81f2d2" country="Uganda" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="news" homepage="http://162.244.80.52:8732/;stream.mp3",87.9 Kaboozi Fm
 http://162.244.80.52:8732/;stream.mp3
-#EXTINF:0,90.1 Discovery fm Jamaica country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="320" tags="music" homepage="http://www.ggfmja.org/",90.1 Discovery fm Jamaica
 http://usa14.fastcast4u.com:5192/;
-#EXTINF:0,Galaxy FM 100.2 FM ZZinna! country="Uganda" countrycode="UG" language="africa" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="africa" tvg-logo="https://www.galaxyfm.co.ug/wp-content/uploads/2018/01/Galaxy-FM-Logo.png" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="african,african hip hop,reggae" homepage="https://www.galaxyfm.co.ug/",Galaxy FM 100.2 FM ZZinna!
 https://stream.zeno.fm/ahtmyttw5mftv
-#EXTINF:0,Dema Radio - Gospel Promotions (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://i.ibb.co/S5XYRs3/demagpwhite.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="gospel music" homepage="https://demagospel.com/",Dema Radio - Gospel Promotions (MP3)
 http://stream.zeno.fm/m96foqqk7bxuv
-#EXTINF:0,Uganda DJs country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="hip-hop,rnb,rumba,soul" homepage="http://ugandadjs.com/",Uganda DJs
 https://stream.zeno.fm/muzrp86994zuv
-#EXTINF:0,Trace Urban country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_041442262.jpg?alt=media&token=6b3702b5-225f-4eaa-af7e-b661d347b99f" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="today's hits" homepage="http://hydra.cdnstream.com/1531_backup",Trace Urban
 http://hydra.cdnstream.com/1531_backup
-#EXTINF:0,CBN Christian country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240205_211217900.jpg?alt=media&token=924374ee-399b-4f6a-b8b3-a71b19eddd6f" country="Uganda" codec="MP3" bitrate="56" stream_type="generic" tags="religion" homepage="http://cbnradio.streamguys1.com/news-128K?app=cbnplayer",CBN Christian
 http://cbnradio.streamguys1.com/news-128K?app=cbnplayer
-#EXTINF:0,Nup Radio 91.4 country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="112" stream_type="generic" tags="adult contemporary,politics & current affairs" homepage="https://blockfmuganda.websites.co.in.websites.co.in/",Nup Radio 91.4
 https://stream.zeno.fm/gxjhbloltwluv
-#EXTINF:0,Akaboozi 87.9 FM country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://akaboozi.com/wp-content/uploads/2024/06/favicon-150x150.png" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.akaboozi.com/",Akaboozi 87.9 FM
 http://162.244.80.52:8732/stream
-#EXTINF:0,104.1 Favour FM - Gulu - 104.1 FM country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/P6b03Fx/image.webp" country="Uganda" codec="MP3" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.favourfm.org/",104.1 Favour FM - Gulu - 104.1 FM
 http://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream
-#EXTINF:0,Turn Radio - Revive Your Soul (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0Z0r_fTaC4st26J4Hvd9Z3RoI74nn5lQdEIfgsLNex2fovbiP1JQ8a0WLoq3PUz8UHLrsPMfvN7kg6o6CeEJAnUUBdYY2pL4-WZVc_cihQ2XvDy3Fza_VX3v8QRXvpKzoKB205xarDncSFp2TU2aSVSWbumg8sGyYjdoS1ZMKbu1_c-r7hiOKVniRhA/s1240/Turn-Radio.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.turnradio.live/",Turn Radio - Revive Your Soul (MP3)
 http://stream.zeno.fm/cuejngegi8btv
-#EXTINF:0,91.3 Lift Worship US country="Uganda" countrycode="UG" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="AAC" bitrate="128" stream_type="generic" tags="christian" homepage="https://myliftworship.com/",91.3 Lift Worship US
 https://emg.streamguys1.com/lift-website
-#EXTINF:0,Sound City country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_042200676.jpg?alt=media&token=4c28f790-ffe6-4120-9e78-610412ef61be" country="Uganda" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music" homepage="https://24503.live.streamtheworld.com/977_HITSAAC_SC",Sound City
 http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRu
-#EXTINF:0,Canton News Radio China country="Uganda" countrycode="UG" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="UG" tvg-language="chinese" country="Uganda" codec="UNKNOWN" hls="1" stream_type="hls" tags="rock" homepage="http://www.gztv.com/",Canton News Radio China
 http://ls.qingting.fm/live/4848.m3u8
-#EXTINF:0,Beat FM - Kampala - 96.3 FM (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://beatradio.co.ug/",Beat FM - Kampala - 96.3 FM (MP3)
 http://5230.cloudrad.io:8354/live
-#EXTINF:0,Trace Gospel country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_043324215.jpg?alt=media&token=f234a106-84cf-4a3a-aa79-afcc92fa4813" country="Uganda" codec="MP3" bitrate="192" stream_type="generic" tags="religion" homepage="https://c25.radioboss.fm:8130/4rm8tzo7qirtv",Trace Gospel
 https://c25.radioboss.fm:8130/4rm8tzo7qirtv
-#EXTINF:0,crooze fm country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream-159.zeno.fm/vyxwdk08apxtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2eXh3ZGswOGFweHR2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imt4VUtoZGRnU0dLRGdSc0NkOE1CRHciLCJpYXQiOjE",crooze fm
 https://stream-159.zeno.fm/vyxwdk08apxtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2eXh3ZGswOGFweHR2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imt4VUtoZGRnU0dLRGdSc0NkOE1CRHciLCJpYXQiOjE
-#EXTINF:0,VICTORS RADIO country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://www.radio.net/300/victorsradio.png?version=d9521b26aaddfd7e5e35d063c680d69a84802b1b" country="Uganda" codec="MP3" homepage="https://www.victorsradio.com/",VICTORS RADIO
 https://a13.asurahosting.com/listen/victors_radio_/radio.mp3
-#EXTINF:0,91.6 Christ Fm country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="variety" homepage="https://www.holycityentebbe.org/page/916-christ-fm",91.6 Christ Fm
 http://5.135.154.69:15664/;
-#EXTINF:0,Christ FM 91.6 - Kampala - 91.6 FM (AAC) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="http://www.christfm.co.ug/",Christ FM 91.6 - Kampala - 91.6 FM (AAC)
 http://s39.myradiostream.com/:15664/;
-#EXTINF:0,Christian music channel country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://docradio.org/",Christian music channel
 http://streaming.live365.com/a08828
-#EXTINF:0,SANCTUARY FM country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" tags="religion" homepage="https://www.sanctuaryfm.co.ug/",SANCTUARY FM
 http://stream.zeno.fm/vyx334hsbphvv
-#EXTINF:0,Buyinza Fm country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" tags="music" homepage="https://buyinzafm.co.ug/",Buyinza Fm
 http://stream.zeno.fm/wcancipcbrevv
-#EXTINF:0,Sport Fm country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" tags="sports" homepage="http://n0b.radiojar.com/yb7bcbkfewzuv?rj-ttl=5&rj-tok=AAABhE8OfscAWLZ-gC5hhZqxPA",Sport Fm
 http://n0b.radiojar.com/yb7bcbkfewzuv?rj-ttl=5&rj-tok=AAABhE8OfscAWLZ-gC5hhZqxPA
-#EXTINF:0,Enjiri Radio (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://images.zeno.fm/Ul6bCR7O_skhKp8i0XZo40RCJPV82us0PbqQYpWYYvE/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FkYTJlNDI3LTdlMmItNDIzNS05ZDNmLTllNjExOTk0NWMzNy9pbWFnZS8_dXBkYXRlZD0xNzA4MDg4NzU1MDAw.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,talk" homepage="http://www.enjiriradio.co.ug/",Enjiri Radio (MP3)
 http://stream.zeno.fm/xdb8nazajqcvv
-#EXTINF:0,94.8 XFM Kampala country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://i.ibb.co/VBfTj1z/xfm.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop" homepage="http://xfm.co.ug/",94.8 XFM Kampala
 http://stream.hydeinnovations.com:2020/stream/xfm/stream
-#EXTINF:0,My Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://econews.digital/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-14-at-15.21.28_a76b6284.jpg" country="Uganda" codec="MP3" bitrate="192" tags="christian-gospel,gospel,gospel pop,smoothest songs,urban gospel" homepage="https://econews.digital/home/myradio/",My Radio
 http://myradioug.duckdns.org:8000/radio.mp3
-#EXTINF:0,KFM - Kampala - 93.3 FM (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://i.ibb.co/PZXM2c1C/517718440-10162980039425138-9078622882750722647-n.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="icecast" tags="electronic,entertainment,music,news,talk" homepage="https://www.kfm.co.ug/",KFM - Kampala - 93.3 FM (MP3)
 http://radio.kfm.co.ug:8000/stream
-#EXTINF:0,Skynet Radio country="Uganda" countrycode="UG" language="luganda english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="kadongo kamu" homepage="https://stream-44.zeno.fm/1uhqawtfk5zuv",Skynet Radio
 https://stream-44.zeno.fm/1uhqawtfk5zuv
-#EXTINF:0,Gospel Radio East Africa country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian-gospel" homepage="http://www.gospelradioeastafrica.org/index.html",Gospel Radio East Africa
 https://c32.radioboss.fm:18451/stream?1641237600584
-#EXTINF:0,Street Deejays Radio - Mbarara (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://images.zeno.fm/psoaqXYCmiMezzEGvnQMZ79oLFbyP29TsIyimZh13E8/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnck92Y2tRa01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURReUplSnh3b01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2NzcxNjUwMDA.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://www.streetdeejaysradio.co.ug/",Street Deejays Radio - Mbarara (MP3)
 http://stream.zeno.fm/nbwdnxz7na0uv
-#EXTINF:0,Rock FM Uganda - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://i.ibb.co/h1d0xd1/107725-v8.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,music,news" homepage="http://www.rockfm.co.ug/",Rock FM Uganda - Kampala (MP3)
 http://titan.shoutca.st:8341/;
-#EXTINF:0,BUSOGA ROYAL RADIO country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://cast5.my-control-panel.com/proxy/busogaroyalradio/stream",BUSOGA ROYAL RADIO
 https://cast5.my-control-panel.com/proxy/busogaroyalradio/stream
-#EXTINF:0,Radio Pacis country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://www.radiopacis.org/wp-content/uploads/2025/11/logo_ris.jpg" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.radiopacis.org/",Radio Pacis
 http://148.251.43.231:8308/stream
-#EXTINF:0,Radio Pacis 90.9 country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" tags="christian,english" homepage="https://www.radiopacis.org/",Radio Pacis 90.9
 https://radiopacisuganda.radioca.st/stream
-#EXTINF:0,Radio Sinza (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/hKkgYFP/image-3.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="http://www.radiosinza.co.ug/",Radio Sinza (MP3)
 http://stream.zeno.fm/raoopfak6k2vv
-#EXTINF:0,Gospel Kingz (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/1Rwx7GC/image-1.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://gospelkingz.com/",Gospel Kingz (MP3)
 http://stream.zeno.fm/vstzctms6rhvv
-#EXTINF:0,Chosen Radio Uganda (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://images.zeno.fm/oz1IPtaIFHHKzr7iRZQfBMTHFvIoHUs4GyQ0q0CmTdc/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJdTd6bGdRb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJLThhNXR3b01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjIwMTMwNzMwMDA.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://chosenradio.co.ug/",Chosen Radio Uganda (MP3)
 http://stream.zeno.fm/6uxwuag3srhvv
-#EXTINF:0,UgOnlineMedia - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://i.ibb.co/M2HDS4N/image.jpg" country="Uganda" codec="MP3" bitrate="128" tags="business,entertainment,news,music,politics,sports,technology" homepage="https://www.ugonlinemedia.com/",UgOnlineMedia - Kampala (MP3)
 http://stream.zeno.fm/8t4dtkxfgkuuv
-#EXTINF:0,Exodus Comfort Radio country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://mynoise.net/",Exodus Comfort Radio
 http://stream.zeno.fm/k2zma0qewtjvv
-#EXTINF:0,Foundation of Truth Christian Church - Online Radio (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/dsftncpL/u-1736320192000.avif" country="Uganda" codec="MP3" bitrate="128" tags="christian,gospel,religion,talk" homepage="https://fot-churches.org/",Foundation of Truth Christian Church - Online Radio (MP3)
 http://r1.comcities.com/proxy/fotonline/stream
-#EXTINF:0,Nakawa Online Radio - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/4Knx6nq/image-1.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,talk" homepage="https://www.radio.nakawapentecostal.org/",Nakawa Online Radio - Kampala (MP3)
 http://stream.zeno.fm/6hs5suuvqfhvv
-#EXTINF:0,Jubilee Radio - Fort Portal - 105.6 FM (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://jubileeradiouganda.com/",Jubilee Radio - Fort Portal - 105.6 FM (MP3)
 http://stream.zeno.fm/f3y3up2k07zuv
-#EXTINF:0,Christian fm country="Uganda" countrycode="UG" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="AAC" bitrate="128" stream_type="generic" tags="christian" homepage="https://www.christianhits.net/",Christian fm
 http://stream.dar.fm/27203
-#EXTINF:0,Jesus radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="https://jesusradiofm.com/",Jesus radio
 https://streaming.radio.co/s1dc8ab02e/listen
-#EXTINF:0,VU Radio country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://vu.ac.ug/_nuxt/vu-radio-logo.DxA6imYj.png" country="Uganda" codec="MP3" bitrate="96" homepage="https://vu.ac.ug/vu-radio",VU Radio
 https://s5.radio.co/sdf8bf7e2a/listen
-#EXTINF:0,Infinity Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://legenduganda.com/wp-content/uploads/2026/09/og-legenduganda.jpg" country="Uganda" codec="MP3" bitrate="128" tags="kampala,online radio,uganda,urban" homepage="https://legenduganda.com/",Infinity Radio
 https://radio.legenduganda.com/live
-#EXTINF:0,Bugwere Fm country="Uganda" countrycode="UG" language="lugwere" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="lugwere" tvg-logo="https://stream-174.zeno.fm/favicon.ico" country="Uganda" codec="MP3" bitrate="96" stream_type="generic" tags="news" homepage="https://stream-174.zeno.fm/jddn0e0z9f0uv?zt",Bugwere Fm
 https://stream-174.zeno.fm/jddn0e0z9f0uv?zt
-#EXTINF:0,EJAZZ Xtra country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://extra.ejazzug.com/favicon.ico" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" homepage="https://extra.ejazzug.com/",EJAZZ Xtra
 https://c32.radioboss.fm:18320/stream
-#EXTINF:0,CHENNAI LIVE country="Uganda" countrycode="UG" language="indian" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="indian" country="Uganda" codec="MP3" bitrate="24" stream_type="generic" tags="music" homepage="http://www.chennailive.fm/",CHENNAI LIVE
 http://216.55.178.11:8008/
-#EXTINF:0,Heavenly Altar Church Radio - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="http://www.heavenlyaltarchurch.co.ug/",Heavenly Altar Church Radio - Kampala (MP3)
 http://stream.zeno.fm/6s8719ctbphvv
-#EXTINF:0,Radio Pacis 94.5 country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://www.radiopacis.org/wp-content/uploads/2025/11/logo_ris.jpg" country="Uganda" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.radiopacis.org/",Radio Pacis 94.5
 http://136.243.44.41:8182/stream
-#EXTINF:0,Bible Indepth Radio country="Uganda" countrycode="UG" language="afrikaans" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="afrikaans" country="Uganda" codec="MP3" stream_type="generic" tags="christian" homepage="https://bibleindepth.com/radio",Bible Indepth Radio
 https://stream.radiojar.com/n6c576nrga0uv
-#EXTINF:0,Christ Radio - Lira (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://images.zeno.fm/e7wHxzwNw5tapurdmFopRIkL4ygwXvGg38HUqOX8x4g/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzdiOWQ2ZWQ3LWY1Y2YtNGE3YS04MThkLWU3YWQ3ODY5YzExMy9pbWFnZS8_dXBkYXRlZD0xNjc5OTgyNTY5MDAw.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="http://www.christradio.co.ug/",Christ Radio - Lira (MP3)
 http://stream.zeno.fm/zupkzgrj4dauv
-#EXTINF:0,Glory FM Maganjo - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/fnTZJLC/image-2.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="http://www.gloryfmmaganjo.co.ug/",Glory FM Maganjo - Kampala (MP3)
 http://stream.zeno.fm/bn7dbg8w0nhvv
-#EXTINF:0,Good News Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="http://www.goodnewsradio.org.au/apple-touch-icon-120x120.png" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian" homepage="http://www.goodnewsradio.org.au/site/",Good News Radio
 http://node-01.zeno.fm/km203bn6qnruv
-#EXTINF:0,Way To God Radio (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://images.zeno.fm/WZoX_AarzsL-ubF-VgFKQu5HZqjWjRlRujPZmVvt53o/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRNEthUjdBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNRa1AyamhRc01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NTAxODg3MjQwMDA.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="http://www.waytogodradio.co.ug/",Way To God Radio (MP3)
 http://stream.zeno.fm/g876nxxz8vzuv
-#EXTINF:0,Teshuvah radio country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-logo="https://stream.zeno.fm/3qpkku63z5quv" country="Uganda" codec="MP3" bitrate="192" stream_type="generic" tags="afrobeat,christian-gospel,gospel music" homepage="https://stream.zeno.fm/3qpkku63z5quv",Teshuvah radio
 https://stream.zeno.fm/3qpkku63z5quv
-#EXTINF:0,Kyoga Veritas Radio - Soroti - 91.5 FM (MP3) country="Uganda" countrycode="UG" language="ateso,english,kupsabiny,ngakarimojong" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="ateso,english,kupsabiny,ngakarimojong" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="community radio,urban" homepage="https://kvr.ssoccom.ug/",Kyoga Veritas Radio - Soroti - 91.5 FM (MP3)
 http://stream.zeno.fm/hyyzuphrsg0uv
-#EXTINF:0,RX Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://static.wixstatic.com/media/d258bf_9ee2ce20728d4cf48214cf55c12914de~mv2.png/v1/crop/x_0,y_168,w_600,h_278/fill/w_140,h_67,al_c,q_85,usm_0.66_1.00_0.01/reckless%20logo%20black%20clear.webp" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="afro-pop,entertainment,pop" homepage="https://www.rxradio.ug/",RX Radio
 https://c14.radioboss.fm:18223/stream?1615807421100=
-#EXTINF:0,SDA Missions radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="variety" homepage="https://sdamissionug.com/",SDA Missions radio
 https://stream-57.zeno.fm/mkkr2bcgkf9uv
-#EXTINF:0,Voice Of Heaven - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/Kz9VR9n/119909.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.voiceofheaven.co.ug/",Voice Of Heaven - Kampala (MP3)
 http://stream.zeno.fm/s961sfesdmntv
-#EXTINF:0,Promise Radio UG (MP3) country="Uganda" countrycode="UG" language="english,luganda,swahili" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda,swahili" tvg-logo="https://i.ibb.co/YFBWs4tp/images-1.jpg" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="christian,gospel,religion,talk" homepage="https://christsheart.org/",Promise Radio UG (MP3)
 http://stream.zeno.fm/hkzgeqlcjoxuv
-#EXTINF:0,Church Radio (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="128" tags="christian,gospel,religion" homepage="http://thechurchradio.co.ug/",Church Radio (MP3)
 http://stream.zeno.fm/k0weys53f78uv
-#EXTINF:0,Heathafro FM country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" homepage="http://stream.zeno.fm/rdf0qac95p8uv",Heathafro FM
 http://stream.zeno.fm/rdf0qac95p8uv
-#EXTINF:0,Voice of Kyankwanzi - Kiboga - 89.7 FM (MP3) country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary" homepage="http://www.kyankwanzifm.net/",Voice of Kyankwanzi - Kiboga - 89.7 FM (MP3)
 http://stream.zeno.fm/eyzf4ddwqcmvv
-#EXTINF:0,Prayer Alter Radio country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://theafricanvoiceradio.com/",Prayer Alter Radio
 https://node-33.zeno.fm/1gfmyttkephvv
-#EXTINF:0,StreamUG Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" tvg-logo="https://play-lh.googleusercontent.com/QCubFoSjKzUtPRKNacVo11rDcgqdsIeG2dNMLdGy5i9ywl4Cr41DuhD50ioMqtxzLPsyjhD4ox7cIybhnBSgWBk=w240-h480-rw" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.streamugradio.com/",StreamUG Radio
 https://c22.radioboss.fm:8814/stream
-#EXTINF:0,Christ Love Radio (MP3) country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="48" stream_type="generic" tags="christian,gospel,religion" homepage="https://christloveug.org/",Christ Love Radio (MP3)
 http://stream.zeno.fm/orioba9siustv
-#EXTINF:0,EJAZZ Radio country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" bitrate="96" stream_type="generic" homepage="https://radio.ejazzug.com/",EJAZZ Radio
 https://eu1.reliastream.com/proxy/ejazzug?mp=/stream
-#EXTINF:0,old Christmas hit channel country="Uganda" countrycode="UG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english" country="Uganda" codec="MP3" stream_type="generic" tags="music" homepage="http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy",old Christmas hit channel
 http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy
-#EXTINF:0,Open Gate FM 103.2 country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.opengatefmmbale.com/",Open Gate FM 103.2
 https://139.162.195.139:8010/radio.mp3?1722393699669
-#EXTINF:0,Radio Yoo (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://images.zeno.fm/bm9Qljp5KBGgX-jj3APC401Q1f3LUvLWUJpACYAXseY/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJby1MT3hBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJNDh6eGlnb01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2ODk3NjkxNzYwMDA.webp" country="Uganda" codec="MP3" bitrate="192" stream_type="generic" tags="christian,entertainment,gospel,hits,news,religion,talk" homepage="http://www.radioyoo.co.ug/",Radio Yoo (MP3)
 http://stream.zeno.fm/v73tc5gwaphvv
-#EXTINF:0,US Local News country="Uganda" countrycode="UG" language="luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="luganda" country="Uganda" codec="MP3" bitrate="96" stream_type="generic" tags="rock" homepage="https://theafricanvoiceradio.com/",US Local News
 http://usa8.fastcast4u.com:5168/1/
-#EXTINF:0,Uturn Radio: Electro House Music country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="192" stream_type="generic" tags="house" homepage="https://turnradio.live",Uturn Radio: Electro House Music
 http://listen.uturnradio.com:7000/electro_house
-#EXTINF:0,Uturn Radio: Dubstep Music country="Uganda" countrycode="UG" codec="MP3"
+#EXTINF:-1 tvg-country="UG" country="Uganda" codec="MP3" bitrate="192" stream_type="generic" tags="chillstep trap" homepage="https://turnradio.live",Uturn Radio: Dubstep Music
 http://listen.uturnradio.com:7000/dubstep_64
-#EXTINF:0,RADIO MARIA UGANDA - 64 kbit/s country="Uganda" countrycode="UG"
+#EXTINF:-1 tvg-country="UG" country="Uganda" tags="talk",RADIO MARIA UGANDA - 64 kbit/s
 http://dreamsiteradiocp2.com:8060/stream/1/

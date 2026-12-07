@@ -1,312 +1,312 @@
 #EXTM3U
 # PACK: 日语电台包
-#EXTINF:0,Free FM country="Spain" countrycode="ES" language="english,japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,japanese,spanish" tvg-logo="https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg" country="Spain" codec="MP3" bitrate="320" stream_type="generic" tags="80s,90s,rock,free fm,free radio,oldies,pop" homepage="http://freefmradio.net/",Free FM
 https://rocafmadrid.radioca.st/
-#EXTINF:0,Shonan Beach FM 78.9 country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://www.beachfm.co.jp/favicon.ico" country="Japan" codec="MP3" bitrate="128" stream_type="icecast" tags="classic jazz,hawaiian music,pop,jazz" homepage="https://www.beachfm.co.jp/",Shonan Beach FM 78.9
 http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
-#EXTINF:0,NHKワールド・ラジオ日本 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png" country="Japan" codec="AAC+" bitrate="96" hls="1" stream_type="hls" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/ja/",NHKワールド・ラジオ日本
 https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
-#EXTINF:0,Radio Campursari Yogyakarta country="Indonesia" countrycode="ID" language="javanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="javanese" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjlY09jZpYPa_oCLIqnhZN0v6bfyA8fQbOVmUqscL5tbITpgxUQiagIQr_Tm6rCh_Fz4Qr4yHUxmbQA4Ob_br_p-fT3s1Ml0xji7tZTi58hPxSZz3SNS55YHm-mPzPr-f12385EAASMmnj/w320-h240-rw/Radio_Campursarii_Jogjakarta.jpg" country="Indonesia" codec="AAC" bitrate="48" stream_type="generic" homepage="https://radiomaya.blogspot.com/2018/08/streaming-radio-campursari-jogjakarta.html?m=1",Radio Campursari Yogyakarta
 https://a8.siar.us/listen/campursari/stream
-#EXTINF:0,幻想乡电台Gensokyo Radio country="China" countrycode="CN" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="japanese" tvg-logo="https://gensokyoradio.net/images/gr8_logo.png" country="China" codec="MP3" bitrate="128" stream_type="generic" tags="anime,anime radio,music,touhou" homepage="https://gensokyoradio.net/",幻想乡电台Gensokyo Radio
 https://stream.gensokyoradio.net/1
-#EXTINF:0,Japan Hits - asia DREAM radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/japanhits188.jpg" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,japanese,japanese idols" homepage="https://asiadreamradio.com/",Japan Hits - asia DREAM radio
 http://quincy.torontocast.com:2020/stream.mp3
-#EXTINF:0,J-Pop Sakura (asia DREAM radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/natsukashii.jpeg" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop,japanese,oldies" homepage="https://asiadreamradio.com/",J-Pop Sakura (asia DREAM radio)
 https://quincy.torontocast.com:2070/stream.mp3
-#EXTINF:0,BOX : Japan City Pop - 日本のシティポップ country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg" country="Japan" codec="MP3" tags="city pop,japanese" homepage="https://boxradio.net/",BOX : Japan City Pop - 日本のシティポップ
 https://play.streamafrica.net/japancitypop
-#EXTINF:0,FM 100 Pakistan Jhelum country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu/punjabi/seraiki" country="Pakistan" codec="MP3" bitrate="32" homepage="http://fm100pakistan.com/",FM 100 Pakistan Jhelum
 http://162.244.80.118:4900/stream.mp3
-#EXTINF:0,102.1 Arabeskin Merkezi Fm country="Turkey" countrycode="TR" language="azerbaijani,turkish,turkmen" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="azerbaijani,turkish,turkmen" tvg-logo="https://images.keepone.net/1376-2022-10-17.png" country="Turkey" codec="MP3" bitrate="128" stream_type="generic" tags="arabesk,arabesk fantazi,arabic,pop" homepage="https://www.arabeskinmerkezi.com/",102.1 Arabeskin Merkezi Fm
 http://canli.arabeskinmerkezi.com:9180/stream
-#EXTINF:0,Jazz Sakura (asia dream radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="japanese,japanese music,jazz" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",Jazz Sakura (asia dream radio)
 http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
-#EXTINF:0,J-Pop Powerplay Kawaii country="Canada" countrycode="CA" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="japanese" country="Canada" codec="MP3" bitrate="128" tags="japanese,japanese idols,pop" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",J-Pop Powerplay Kawaii
 https://kathy.torontocast.com:3060/;
-#EXTINF:0,FM Kahoku 78.7 (FMかほく， JOZZ5AM-FM， 78.7 MHz， Kahoku City， Ishikawa) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="96" stream_type="icecast" tags="enka,japan,japanese,pop,kayokyoku,talk" homepage="http://fm.kahoku.net/",FM Kahoku 78.7 (FMかほく, JOZZ5AM-FM, 78.7 MHz, Kahoku City, Ishikawa)
 http://radio.kahoku.net:8000/;
-#EXTINF:0,Campursari FM Jakarta country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/Campursari_FM_892.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="campursari,dangdut,koplo" homepage="https://www.campursarifm.com/",Campursari FM Jakarta
 https://streaming.campursarifm.com/listen/campursari/campursari892
-#EXTINF:0,AshiyaRadio〜アシヤ・ラヂヲ〜 country="Japan" countrycode="JP" language="japanese" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://static.wixstatic.com/media/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png/v1/fill/w_1070,h_1080,al_c/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png" country="Japan" codec="AAC" bitrate="192" stream_type="generic" tags="bossa nova,jazz,piano jazz" homepage="https://ashiya.radio/",AshiyaRadio〜アシヤ・ラヂヲ〜
 https://s3.radio.co/sc8d895604/listen
-#EXTINF:0,Vocaloid Radio (320kbps) country="United States" countrycode="US" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="japanese" tvg-logo="https://vocaloidradio.com/favicon.ico" country="United States" codec="MP3" bitrate="320" tags="anime,vocaloid" homepage="https://vocaloidradio.com/",Vocaloid Radio (320kbps)
 https://vocaloid.radioca.st/stream
-#EXTINF:0,stereo anime country="Japan" countrycode="JP" language="english,japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese,spanish" tvg-logo="https://www.stereoanime.com/favicon.ico" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="anime,anime endings,anime openings,anime radio,pop,j-rock,japonese anime soundtracks,video game music,video games,videogame music" homepage="https://www.stereoanime.com/",stereo anime
 https://radio.stereoanime.com/listen/stereoanime/128
-#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/CJRK_EastFM102.7_logo.png/220px-CJRK_EastFM102.7_logo.png" country="Canada" codec="MP3" bitrate="128" tags="multicultural,multilingual" homepage="http://www.eastfm.ca/",CJRK-FM 102.7 "East FM" Toronto, ON
 https://centova.radioservers.biz/proxy/eastfmc1/stream
-#EXTINF:0,Chifuru! country="Japan" countrycode="JP" language="japanese" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://cdn.comic.studio/avatars/37112.3f07b3e0a35911883b8180c5658acbe0.png" country="Japan" codec="OGG" tags="anime radio,japanese music,pop" homepage="https://157.254.194.202/rajio/nanahira/",Chifuru!
 https://157.254.194.202/stream/nanahira@256
-#EXTINF:0,All India Radio AIR Punjabi country="India" countrycode="IN" language="punjabi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="india,punjabi" homepage="https://prasarbharati.gov.in/homepage-air/",All India Radio AIR Punjabi
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8
-#EXTINF:0,FM AIR Punjabi country="India" countrycode="IN" language="punjabi" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/all-india-radio.jpg" country="India" codec="MP3" bitrate="126" hls="1" stream_type="hls",FM AIR Punjabi
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
-#EXTINF:0,desi world radio (USA) country="United States" countrycode="US" language="Punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="Punjabi" tvg-logo="https://radiosindia.com/images/desiworld.jpg" country="United States" codec="MP3" homepage="http://desiworldradio.com/",desi world radio (USA)
 https://stream.zeno.fm/4mbfcn4mf24tv
-#EXTINF:0,Azerbaycan Radiosu 105.0 FM country="Azerbaijan" countrycode="AZ" language="Azerbaijani" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://images.keepone.net/1678714997-2023-03-13.png" country="Azerbaijan" codec="AAC" bitrate="220" hls="1" stream_type="hls" homepage="https://aztv.az/",Azerbaycan Radiosu 105.0 FM
 http://str.yodacdn.net/radio_respublica/video.m3u8
-#EXTINF:0,Mettaswara Koplo country="Indonesia" countrycode="ID" language="javanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="javanese" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/4kU6XKQHap.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="koplo" homepage="https://mettaswara.com/",Mettaswara Koplo
 https://mettaswara.com:8700//koplo
-#EXTINF:0,Bol Punjabi Radio country="India" countrycode="IN" language="Punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/bol-punjabi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Bol Punjabi Radio
 https://bolpunjabi-ekamsoftware.radioca.st/stream
-#EXTINF:0,REPLAY NEWS - 日本語 5分ごとのニュースラジオ country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO REPLAY NEWS-JA.png" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - 日本語 5分ごとのニュースラジオ
 https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
-#EXTINF:0,Radio Mast Japanese country="United States" countrycode="US" language="Japanese" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="Japanese" tvg-logo="https://bbn1.bbnradio.org/favicon.ico" country="United States" codec="AAC" bitrate="64" tags="christian" homepage="https://bbn1.bbnradio.org/japanese/",Radio Mast Japanese
 https://streams.radiomast.io/a622d414-52a6-4426-b3b8-ed2a4dbb704b
-#EXTINF:0,Gotanno FM 89.2 country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://stcat.com/",Gotanno FM 89.2
 https://radio.gotanno.love/;
-#EXTINF:0,Radio Pak Filmi country="Pakistan" countrycode="PK" language="punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="punjabi,urdu" tvg-logo="https://hpanel.hostinger.com/favicons/hostinger.png" country="Pakistan" codec="MP3" bitrate="128" stream_type="generic" tags="lollywood,radio pak filmi,urdu" homepage="https://www.pakfilmi.com/",Radio Pak Filmi
 http://s17.ssl-stream.com:8214/stream
-#EXTINF:0,Radio Maharani country="India" countrycode="IN" language="haryanvi,hindi,punjabi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="haryanvi,hindi,punjabi" country="India" codec="AAC" bitrate="128" stream_type="aac_direct" tags="added by shivam,hindi,music,talk" homepage="https://m.facebook.com/Radio-Maharani-C-Dass-Group-102936268231393/?wtsid=rdr_00juu3ciMq2TeesvK",Radio Maharani
 https://streamasiacdn.atc-labs.com/radiomaharani.aac
-#EXTINF:0,R/a/dio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="http://r-a-d.io/assets/images/logo_image_small.png" country="Japan" codec="MP3" stream_type="mp3_direct" tags="anime,pop" homepage="http://r-a-d.io/",R/a/dio
 https://relay0.r-a-d.io/main.mp3
-#EXTINF:0,Radio Central 24 country="United Kingdom" countrycode="GB" language="English, Punjabi, Urdu" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English, Punjabi, Urdu" tvg-logo="http://radiocentral24.com/assets/images/transparent-121x64.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="bhangra,world,pakistani" homepage="http://radiocentral24.com/",Radio Central 24
 https://casper.radioca.st/;
-#EXTINF:0,Media Fm 105.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" homepage="https://icecast.livetv.az/mediafm",Media Fm 105.5
 https://icecast.livetv.az/mediafm
-#EXTINF:0,Sikhnet Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://www.sikhnet.com/files/styles/social-sharing/public/icons/logos/sikhnet-logo-wide-social-share.jpg?itok=5vgOhuyx" country="India" codec="MP3" bitrate="24" stream_type="generic" tags="music" homepage="https://www.sikhnet.com/radio",Sikhnet Radio
 http://radio2.sikhnet.com:8010/stream
-#EXTINF:0,Anison动漫音乐台 country="China" countrycode="CN" language="chinese,english,japanese,russian" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese,english,japanese,russian" country="China" codec="MP3" bitrate="320" stream_type="generic" tags="anime,pop,russia" homepage="https://cn.anison.fm/",Anison动漫音乐台
 http://pool.anison.fm:9000/AniSonFM(320)?
-#EXTINF:0,Wave Anime Radio country="Russia" countrycode="RU" language="english,japanese,russian" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,japanese,russian" tvg-logo="https://www.waveani.fun/favicon.ico" country="Russia" codec="AAC" bitrate="320" tags="animation,anime,pop,ost,trance,trance progressive,trance uplifting" homepage="https://t.me/waveanime",Wave Anime Radio
 https://channel_3.waveani.fun/stream
-#EXTINF:0,Media fm jazz country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" tags="jazz fusion" homepage="https://mediafm.az/",Media fm jazz
 http://icecast.livetv.az/mediajazz
-#EXTINF:0,Yurd FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="folk" homepage="http://www.yurdfm.az/",Yurd FM
 https://icecast.livetv.az/yurdfm
-#EXTINF:0,Retro PC GAME MUSIC Streaming Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="256" stream_type="icecast" tags="chiptune,retro games,soundtracks,video game" homepage="http://gyusyabu.ddo.jp/MP3/MP3.html",Retro PC GAME MUSIC Streaming Radio
 http://gyusyabu.ddo.jp:8000/
-#EXTINF:0,CKYR-FM 106.7 "Red FM" Calgary， AB country="Canada" countrycode="CA" language="17 addtional languages,hindi,punjabi,urdu" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="17 addtional languages,hindi,punjabi,urdu" tvg-logo="https://calgary.redfm.ca/wp-content/uploads/2019/07/redfm_logo_cal_155.png" country="Canada" codec="AAC" bitrate="32" stream_type="generic" tags="20 languages,multicultural,multilingual" homepage="https://calgary.redfm.ca/",CKYR-FM 106.7 "Red FM" Calgary, AB
 https://ice10.securenetsystems.net/CKYR
-#EXTINF:0,Galau Jikan FM - Indonesia country="Indonesia" countrycode="ID" language="english,indonesian,japanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian,japanese" tvg-logo="https://gjfm.my.id/logo.png" country="Indonesia" codec="AAC" bitrate="80" tags="talks and music" homepage="https://gjfm.my.id/",Galau Jikan FM - Indonesia
 https://radio.gjfm.my.id/listen/gjfm/siaran
-#EXTINF:0,Akash Radio leeds country="India" countrycode="IN" language="Punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/akash-radio-leeds.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="asian,punjabi" homepage="https://akashradioleeds.co.uk/",Akash Radio leeds
 https://c2.radioboss.fm:8276/stream
-#EXTINF:0,J-Rock Powerplay(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="music,pop" homepage="http://asiadreamradio.torontocast.stream/stations/en/index.html",J-Rock Powerplay(Asia DREAM Radio)
 https://kathy.torontocast.com:3340/;?shoutcast
-#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://listenonlineradio.com/wp-content/uploads/All4Masti.jpg" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" tags="beats,jazz,rock,easy listening" homepage="https://all4masti.com/",All4Masti
 http://stream.zeno.fm/bahhkuge5zhvv
-#EXTINF:0,J-Club Powerplay HipHop country="Canada" countrycode="CA" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="japanese" country="Canada" codec="MP3" bitrate="128" tags="club,hip-hop,j-hiphop" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",J-Club Powerplay HipHop
 https://kathy.torontocast.com:3350/
-#EXTINF:0,Singh naad country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="punjabi" country="United Kingdom" codec="MP3" bitrate="32" stream_type="generic" tags="ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ ਦੀ ਪੜਚੋਲ ਕਰੋ" homepage="https://singhnaad.com/",Singh naad
 https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1
-#EXTINF:0,Ottava country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://ottava.jp/img/common/touch_icon.png" country="Japan" codec="MP3" bitrate="128" stream_type="icecast" tags="classical" homepage="https://ottava.jp/",Ottava
 http://ottava2.out.airtime.pro:8000/ottava2_a
-#EXTINF:0,LISTEN.moe Jpop (Opus) language="Japanese" codec="OGG"
+#EXTINF:-1 tvg-language="Japanese" tvg-logo="https://listen.moe/favicon.ico" codec="OGG" tags="anime,pop,japanese music" homepage="https://listen.moe/",LISTEN.moe Jpop (Opus)
 https://listen.moe/opus
-#EXTINF:0,IA Music & News - Japanese country="France" countrycode="FR" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="japanese" country="France" codec="MP3" bitrate="128" tags="aimusic,info,news" homepage="https://iaradio.eu/",IA Music & News - Japanese
 https://ianewsja.ice.infomaniak.ch/ianewsja-128.mp3
-#EXTINF:0,Yumi Co. Radio country="France" countrycode="FR" language="english,french,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french,japanese" tvg-logo="https://i.imgur.com/cVC439t.png" country="France" codec="MP3" bitrate="256" stream_type="generic" tags="anime groove,city pop,future funk,nu disco,synthwave,vaporwave" homepage="https://yumicoradio.net/",Yumi Co. Radio
 https://yumicoradio.net/stream
-#EXTINF:0,Xezer FM country="Azerbaijan" countrycode="AZ" language="azerbaijani,russian" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,russian" tvg-logo="http://xezerfm.az/favicon.ico" country="Azerbaijan" codec="MP3" bitrate="160" stream_type="generic" tags="oldies,hits" homepage="http://xezerfm.az/",Xezer FM
 https://s40.myradiostream.com/:22546/listen.mp3?
-#EXTINF:0,Caspian Business Radio BOSS country="Azerbaijan" countrycode="AZ" language="azerbaijani,azeri,english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,azeri,english,russian" tvg-logo="https://boss.com.az/wp-content/uploads/2018/04/BOSS-MAGAZINE-LOGO.png" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="rock,baku,business,easy listening,hip-hop and rap oldies,motivational,pop,rap hiphop rnb,hits" homepage="https://boss.com.az/radio",Caspian Business Radio BOSS
 https://myradio24.org/bosscomaz
-#EXTINF:0,Nusa FM Yogyakarta country="Indonesia" countrycode="ID" language="javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="javanese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx1ax2t21LXJm9bjsYPOgrKqCgK6-dJ3kygUEmzm0yBv5pJWNbSrg_Np8w&s=10" country="Indonesia" codec="MP3" bitrate="64" tags="religion" homepage="https://nusafm.weebly.com/",Nusa FM Yogyakarta
 https://stream.zeno.fm/n5tergcf4v8uv
-#EXTINF:0,RED FM Toronto 88.9 FM country="India" countrycode="IN" language="Punjabi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/redfm-punjabi.jpg" country="India" codec="AAC+" bitrate="32" stream_type="generic" tags="classical",RED FM Toronto 88.9 FM
 https://ice9.securenetsystems.net/CIRVFM
-#EXTINF:0,RADIO CLUB DJ country="Poland" countrycode="PL" language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="chinese,english,french,german,indian,italian,japanese,polish,romanian,spanish" tvg-logo="https://radioclubdj.prv.pl/rcd.png" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance" homepage="https://radioclubdj.prv.pl/",RADIO CLUB DJ
 http://4stream.pl:18272/stream
-#EXTINF:0,Neuro 21 Station country="United States" countrycode="US" language="chinese,english,japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="chinese,english,japanese,spanish" tvg-logo="https://radio.twinskaraoke.com/static/uploads/browser_icon/192.1771687137.png" country="United States" codec="MP3" bitrate="320" tags="rock,anime,electronic,pop,pop rock,vocaloid" homepage="https://radio.twinskaraoke.com/public/neuro_21",Neuro 21 Station
 https://radio.twinskaraoke.com/listen/neuro_21/radio.mp3
-#EXTINF:0,SBS PopAsia country="Australia" countrycode="AU" language="cantonese,english,japanese,korean,mandarin" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="cantonese,english,japanese,korean,mandarin" tvg-logo="https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png" country="Australia" codec="AAC+" bitrate="97" stream_type="generic" tags="c-pop,cantonese,chinese pop,cpop,hong kong music,pop,japanese music,k-pop,korean music,kpop,multicultural,taiwanese pop" homepage="https://www.sbs.com.au/popasia/",SBS PopAsia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
-#EXTINF:0,Asan Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="112" stream_type="generic" homepage="http://www.asanradio.az/",Asan Radio
 http://94.20.74.206:4448/stream1
-#EXTINF:0,RadioNev (24x Hits Music Station) country="India" countrycode="IN" language="english,hindi,punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi,punjabi" tvg-logo="https://www.liveradio.uk/files/images/501591/resized/180x172c/radionev.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic" tags="90s,forever,hits,pop,rock" homepage="https://a7.asurahosting.com/public/radionev",RadioNev (24x Hits Music Station)
 https://a7.asurahosting.com:8140/radio.mp3
-#EXTINF:0,Phate country="Taiwan, Province of China" countrycode="TW" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="TW" tvg-language="japanese" tvg-logo="https://i.imgur.com/8bomhbn.jpg" country="Taiwan, Province of China" codec="MP3" bitrate="192" stream_type="generic" homepage="http://phate.io/",Phate
 http://phate.io/listen
-#EXTINF:0,Otaku MusicRadio country="Spain" countrycode="ES" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="japanese" country="Spain" codec="MP3" bitrate="192" stream_type="generic" tags="anime,japanese,otaku" homepage="https://www.otakumusicradio.com/",Otaku MusicRadio
 http://kathy.torontocast.com:2880/;
-#EXTINF:0,J1 Gold (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://en.j1fm.tokyo/",J1 Gold (HTTP)
 http://jenny.torontocast.com:8062/
-#EXTINF:0,Radio Anime Nexus country="Mexico" countrycode="MX" language="japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="japanese,spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="anime,pop,kpop" homepage="https://www.animenexusla.com/",Radio Anime Nexus
 https://cast.animenexusla.com/radio/8000/animenexus
-#EXTINF:0,Eden Radio country="United States" countrycode="US" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,japanese" tvg-logo="https://www.edenofthewest.com/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="anime,pop" homepage="https://www.edenofthewest.com/public/eden-radio",Eden Radio
 https://edenofthewest.com/listen/eden-radio/radio.mp3
-#EXTINF:0,Radio Panj country="United Kingdom" countrycode="GB" language="Punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Punjabi" tvg-logo="https://radiopanj.org/wp-content/uploads/2023/12/logo.png" country="United Kingdom" codec="MP3" bitrate="192" tags="asian,punjabi" homepage="https://radiopanj.org/",Radio Panj
 http://s3.voscast.com:11264/stream
-#EXTINF:0,JPHiP Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="http://jphip.com/jphip.ico" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop,japanese,japanese music" homepage="http://jphip.com/radio.html",JPHiP Radio
 http://radio.jphip.com:8800/
-#EXTINF:0,AutoLife Radio Azerbaijan country="Azerbaijan" countrycode="AZ" language="azerbaijani,english,russian,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani,english,russian,turkish" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="generic" tags="pop" homepage="https://autoliferadio.com/",AutoLife Radio Azerbaijan
 http://radio.autoliferadio.com:8090/radio
-#EXTINF:0,Only Hits Japan country="United States" countrycode="US" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,japanese" tvg-logo="https://cdn.onlyhitsradio.net/logo/japan.png" country="United States" codec="MP3" bitrate="128" tags="anime,j-pop,j-rock,japanese,jpop" homepage="https://onlyhit.us/en/radio/japan",Only Hits Japan
 https://cdn.onlyhitsradio.net/japan
-#EXTINF:0,Naxçıvan Radiosu country="Azerbaijan" countrycode="AZ" language="Azerbaijani" codec="AAC+"
+#EXTINF:-1 tvg-country="AZ" tvg-language="Azerbaijani" tvg-logo="https://radio.ntv.az/images/logo.png?v=2" country="Azerbaijan" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="music" homepage="https://radio.ntv.az/",Naxçıvan Radiosu
 http://s33.myradiostream.com:12782/listen.mp3
-#EXTINF:0,Gurbani Kirtan country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct",Gurbani Kirtan
 https://gurbanikirtan.radioca.st/start.mp3
-#EXTINF:0,ARA FM country="South Korea" countrycode="KR" language="chinese,english,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="chinese,english,japanese,korean" country="South Korea" codec="MP3" bitrate="192" tags="ambient,pop,k-pop,lofi" homepage="http://141.164.38.238/public/ara_fm",ARA FM
 http://141.164.38.238/listen/ara_fm/radio.mp3
-#EXTINF:0,Radio Risham Punjabi country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/rasdio-risham-punjabi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Radio Risham Punjabi
 https://stream.zeno.fm/4pd041xv1a0uv
-#EXTINF:0,neverland country="Argentina" countrycode="AR" language="#spanish,español argentina,japanese,japones" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="#spanish,español argentina,japanese,japones" tvg-logo="https://discord.do/wp-content/uploads/2023/08/Neverland-Fandub.jpg" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="anime,anime radio,jazz,lofi" homepage="https://www.facebook.com/NeverlandFandub/",neverland
 https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY
-#EXTINF:0,trixfm country="Canada" countrycode="CA" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,japanese" tvg-logo="https://fm.trix.quest/icon" country="Canada" codec="MP3" bitrate="320" tags="breakcore,electronic" homepage="https://fm.trix.quest/",trixfm
 https://fm.trix.quest/desu
-#EXTINF:0,JPop Powerplay Kawaii country="United States" countrycode="US" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="japanese" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="idol,idols,japanese,japanese idols,japanese music,pop" homepage="https://asiadreamradio.torontocast.stream/stations/jp.html",JPop Powerplay Kawaii
 http://kathy.torontocast.com:3060/stream/1/?esPlayer&cb=221391.mp3
-#EXTINF:0,İctimai Radio – 90 FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="AAC" bitrate="322" hls="1" stream_type="hls" homepage="https://90fm.az/",İctimai Radio – 90 FM
 https://stream.itv.az/rtmp:/radio/playlist.m3u8
-#EXTINF:0,Glenwood Gurudwara Live Sydney Australia country="Australia" countrycode="AU" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="punjabi" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="sikh religion" homepage="http://radio2.sikhnet.com:8047/live",Glenwood Gurudwara Live Sydney Australia
 http://radio2.sikhnet.com:8047/live
-#EXTINF:0,DankFM country="United States" countrycode="US" language="English, Japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English, Japanese" tvg-logo="https://radio.dankassassin368.com/favicon.ico" country="United States" codec="MP3" tags="oldies,rock,nu metal" homepage="https://radio.dankassassin368.com/",DankFM
 http://internetradio.dankassassin368.com/DankFM.mp3
-#EXTINF:0,RADIO PANJABI country="New Zealand" countrycode="NZ" language="english,punjabi" codec="AAC+"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english,punjabi" country="New Zealand" codec="AAC+" bitrate="64" tags="folk,hip-hop,news,podcast,pop,punjabi" homepage="http://www.radiopanjabi.com/",RADIO PANJABI
 https://s20.reliastream.com/stream/8134
-#EXTINF:0,Live Gurbani - Sri Darbar Sahib (SGPC) country="India" countrycode="IN" language="punjabi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://sgpc.net/wp-content/uploads/2014/05/logo.png" country="India" codec="AAC+" bitrate="96" stream_type="generic" tags="amritsar,gurbani,religion,sikhism" homepage="https://sgpc.net/",Live Gurbani - Sri Darbar Sahib (SGPC)
 https://live.sgpc.net:8443/;stream.mp3
-#EXTINF:0,Radio AnimKLATU country="Russia" countrycode="RU" language="japanese,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="japanese,russian" country="Russia" codec="MP3" bitrate="128" tags="anime,dance,pop,hip-hop,rock,trance" homepage="https://radio90s.ru/351-radio-animklatu.html",Radio AnimKLATU
 https://animklatu.stream.laut.fm/animklatu?t302=2026-01-15_03-06-18&uuid=83763dab-adb7-4922-8071-74e8c595673b
-#EXTINF:0,MILCpod country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://booth.pximg.net/1b3b1730-3c83-47fb-bb90-5043af605d63/i/8135483/4636d6a4-f95b-45b3-abd8-cad490173211_base_resized.jpg" country="Japan" codec="AAC" bitrate="211" hls="1" tags="music,video games" homepage="https://radio.milradio.info/",MILCpod
 https://radio.milradio.info:9000/milcpod.m3u8
-#EXTINF:0,Stylz FM country="Jamaica" countrycode="JM" language="english,jamaican" codec="MP3"
+#EXTINF:-1 tvg-country="JM" tvg-language="english,jamaican" tvg-logo="https://stylzfm.com/sites/default/files/favicon.ico" country="Jamaica" codec="MP3" bitrate="192" stream_type="generic" tags="love,reggae" homepage="http://www.stylzfm.com/",Stylz FM
 https://stream.zeno.fm/0d1hpcmqqy5tv
-#EXTINF:0,J-Pop Christmas country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/jc512.jpeg" country="Japan" codec="MP3" bitrate="128" tags="christmas,pop,japanese" homepage="https://asiadreamradio.com/",J-Pop Christmas
 https://cast3.torontocast.com:1170/;
-#EXTINF:0,AnimeNfo Radio country="United States" countrycode="US" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,japanese" tvg-logo="https://listenonlineradio.com/wp-content/uploads/cropped-icon-180x180.png" country="United States" codec="MP3" bitrate="192" tags="anime,anime radio" homepage="https://www.listenonlineradio.com/japan/animenfo-radio",AnimeNfo Radio
 https://stream.zenolive.com/xwa8ckz7mzzuv
-#EXTINF:0,Mendhut FM country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa jawa" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,bahasa jawa" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/wDE3HuFQQz.jpg" country="Indonesia" codec="AAC+" bitrate="48" tags="campursari,dangdut,koplo" homepage="http://c4.siar.us:8790/index.html?sid=1",Mendhut FM
 http://c4.siar.us:8790/;
-#EXTINF:0,AVTO FM country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="icecast" tags="oldies" homepage="http://avtofm.az/",AVTO FM
 http://5.191.241.101:8000/avtofm
-#EXTINF:0,Вокалоид радио (Vocaloid Radio on mikupa.ru) country="Russia" countrycode="RU" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="japanese" country="Russia" codec="MP3" bitrate="256" tags="spanish,vocaloid" homepage="https://vocaloidradio.mikupa.ru/",Вокалоид радио (Vocaloid Radio on mikupa.ru)
 http://aska.ru-hoster.com:8093/mikuparu
-#EXTINF:0,Desi World Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/desi-world-radio.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic",Desi World Radio
 https://stream.zenolive.com/4mbfcn4mf24tv
-#EXTINF:0,Araz Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://www.arazmarket.az/",Araz Supermarket Radio
 http://5.191.241.101:8000/arazmarket
-#EXTINF:0,NAZ RADIO country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="music,pop" homepage="https://www.nazradio.com/",NAZ RADIO
 https://s2.myradiostream.com/5286/listen.mp3
-#EXTINF:0,Radio Punjabi USA country="United States" countrycode="US" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="punjabi" country="United States" codec="MP3" bitrate="96" tags="music" homepage="http://punjabiradiousa.com/",Radio Punjabi USA
 http://s2.voscast.com:7016/
-#EXTINF:0,VRC放送局 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vrctv.jp/&size=128" country="Japan" codec="AAC" bitrate="1352" hls="1" stream_type="generic" tags="video games" homepage="https://vrctv.jp/",VRC放送局
 https://vrc.gate.vrtv.jp/live?p=g&u=d
-#EXTINF:0,Radio Caprice - J-Pop country="Russia" countrycode="RU" language="Japanese" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Japanese" tvg-logo="http://radcap.ru/favicon.ico" country="Russia" codec="AAC+" bitrate="320" tags="pop,japanese" homepage="http://radcap.ru/jpop.html",Radio Caprice - J-Pop
 http://79.111.119.111:8000/jpop
-#EXTINF:0,Nur FM Rembang country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa jawa,indonesian,java,javanese,jawa" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,bahasa jawa,indonesian,java,javanese,jawa" tvg-logo="https://www.nurfmrembang.com/wp-content/uploads/2020/01/logo.png" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://live.nurfmrembang.com/",Nur FM Rembang
 https://ssi.streamingmurah.com:8002/live
-#EXTINF:0,Akash Radio (London) country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="punjabi" tvg-logo="https://static.wixstatic.com/media/0d1189_37acfc40875f4e0e9eb3b0d7420b85b8~mv2.jpg/v1/fill/w_140,h_154,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Hijau%20Gelap%20Modern%20Podcast%20Studio%20Logo_edited.jpg" country="United Kingdom" codec="MP3" bitrate="320" tags="asian,punjabi" homepage="https://www.akashradio.co.uk/",Akash Radio (London)
 http://radio.canstream.co.uk:8161/stream
-#EXTINF:0,Amandit 93.9 FM country="Indonesia" countrycode="ID" language="banjar,indonesian" codec="OGG"
+#EXTINF:-1 tvg-country="ID" tvg-language="banjar,indonesian" tvg-logo="https://s3-id-jkt-1.kilatstorage.id/ssnet/partners/e0fd6e5d697dea5eb9903e41441e07a2.jpeg" country="Indonesia" codec="OGG" bitrate="320" tags="dangdut,pop dangdut ethnic,pop,pop rock,talkshow,top 40" homepage="https://amanditmedia.id/",Amandit 93.9 FM
 https://b.alhastream.com:5035/radio
-#EXTINF:0,ADBT Radio country="Germany" countrycode="DE" language="chinese,english,german,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="chinese,english,german,japanese,korean" tvg-logo="https://adbt.it.cx/favicon.ico" country="Germany" codec="MP3" bitrate="128" tags="classical,pop,kpop,rock,techno" homepage="https://adbt.it.cx/",ADBT Radio
 http://217.79.181.61:8000/;
-#EXTINF:0,shadowfr69 Radio country="France" countrycode="FR" language="english,french,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french,japanese" country="France" codec="MP3" bitrate="256" tags="japanese anime soundtracks game jpop vgm ost" homepage="https://shadowfr69.eu/",shadowfr69 Radio
 https://radio.shadowfr69.eu/mp3
-#EXTINF:0,Gulshan Radio country="United Kingdom" countrycode="GB" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://gulshanradio.co.uk/GulshanRadio-UPDATE3-03(1).png" country="United Kingdom" codec="MP3" bitrate="128" tags="asian,community radio" homepage="https://gulshanradio.co.uk/",Gulshan Radio
 http://s3.voscast.com:11510/;.mp3
-#EXTINF:0,Culture Failure country="United States" countrycode="US" language="chinese,english,french,german,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="chinese,english,french,german,japanese,korean" country="United States" codec="MP3" bitrate="128" tags="ambient,electronic,noise" homepage="https://culturefailure.com/",Culture Failure
 http://culturefailure.com:8000/;
-#EXTINF:0,Koplo FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://seed-mix-image.spotifycdn.com/v6/img/desc/Dangdut%20Koplo/en/default" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="dangdut,koplo" homepage="https://www.radio-browser.info/add",Koplo FM
 https://stream.zeno.fm/uvlmugvqrnkvv
-#EXTINF:0,J-Club Powerplay HipHop(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://asiadreamradio.torontocast.stream/stations/en/index.html",J-Club Powerplay HipHop(Asia DREAM Radio)
 https://kathy.torontocast.com:3350/;?shoutcast
-#EXTINF:0,Sri Harmandir Sahib Live Kirtan country="India" countrycode="IN" language="punjabi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/kirtan.jpg" country="India" codec="AAC+" bitrate="96",Sri Harmandir Sahib Live Kirtan
 https://radio.sikhnet.com/proxy/channel9/live
-#EXTINF:0,Real FM 107 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="256" stream_type="generic" homepage="https://realfm.az/",Real FM 107
 http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
-#EXTINF:0,Radio Swara Semarang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbO3GhqbU6aFrxog5dD_oSs-8f-G-ovTSJamwgi0WANW_DK9EFaALIko&s=10" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,local radio,talk" homepage="https://radioswarasemarangfm.co.id/",Radio Swara Semarang
 https://server.radioimeldafm.co.id/radio/8010/swarasemarang
-#EXTINF:0,Moon Mission Recordings country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="house,techno" homepage="https://www.moonmission.jp/",Moon Mission Recordings
 http://uk5.internet-radio.com:8306/
-#EXTINF:0,CHAH "My Radio 580" Edmonton， AB country="Canada" countrycode="CA" language="english,hindi,mandarin,punjabi,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,hindi,mandarin,punjabi,tagalog" country="Canada" codec="MP3" bitrate="70" stream_type="mp3_direct" tags="multicultural,multilingual" homepage="https://www.myradio580.com/",CHAH "My Radio 580" Edmonton, AB
 https://ais-sa1.streamon.fm/7681_64k.mp3
-#EXTINF:0,WREP country="Japan" countrycode="JP" language="english,japanese" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" country="Japan" codec="AAC" bitrate="48" stream_type="generic" tags="hip-hop" homepage="https://wrep.jp/",WREP
 http://c13.radioboss.fm:8200/stream
-#EXTINF:0,NFRS Radio country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://static.wixstatic.com/media/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg" country="Japan" codec="MP3" bitrate="96" stream_type="generic" tags="country,dj sets,pop" homepage="https://www.nfrsradio.com/",NFRS Radio
 https://securestreams.autopo.st:2592/stream?t=1769818665235
-#EXTINF:0,dreamzzpunjabiradio country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="128" stream_type="generic",dreamzzpunjabiradio
 https://c7.radioboss.fm/stream/52
-#EXTINF:0,Rahat Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://rahatmarket.az/",Rahat Supermarket Radio
 http://5.191.241.101:8000/rahatmarket
-#EXTINF:0,Bravo Supermarket Radio country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="64" stream_type="icecast" homepage="https://www.bravosupermarket.az/",Bravo Supermarket Radio
 http://5.191.241.101:8000/bravo
-#EXTINF:0,RadiCro (レディクロ) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="192" homepage="https://www.radicro.com/",RadiCro (レディクロ)
 https://radicrojapan.out.airtime.pro/radicrojapan_a
-#EXTINF:0,Damu Lumajang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://radiodakwahmustofa.com/wp-content/uploads/2022/11/Logo-Radio-Warna-Plong-Emboss-Cloudradio-150x150@2x.png" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="islamic,religion" homepage="https://radiodakwahmustofa.com/",Damu Lumajang
 https://stream.radiodakwahmustofa.com:8724/damu
-#EXTINF:0,Radio Chann Pardesi country="United States" countrycode="US" language="Punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="Punjabi" tvg-logo="http://channpardesi.com/wp-content/uploads/2015/08/ic_launcher.png" country="United States" codec="MP3" bitrate="128" tags="chann,desi,pardesi,punjabi,radio chann pardesi" homepage="https://channpardesi.com/",Radio Chann Pardesi
 http://mehramedia.com:8021/;
-#EXTINF:0,Animecol Radio country="Colombia" countrycode="CO" language="japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="japanese,spanish" tvg-logo="https://i.ibb.co/m8LHZby/Logo-Redondo-radio-expreso-2025-fw.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="anime,music,soundtracks" homepage="https://www.radioexpresolatino.com/animecolradio.html",Animecol Radio
 https://stream.zeno.fm/6bfysacxc6quv
-#EXTINF:0,Panjab Radio UK country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/punjab-radio-uk.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic",Panjab Radio UK
 http://s1.voscast.com:7918/;
-#EXTINF:0,85.1 WAHH country="United States" countrycode="US" language="English, Japanese" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English, Japanese" country="United States" codec="MP3" bitrate="192" tags="metal,rock" homepage="https://radio.coolbirds.cc/",85.1 WAHH
 https://radio.coolbirds.cc/listen/85.1_wahh/radio.mp3
-#EXTINF:0,Panjab Radio London country="United Kingdom" countrycode="GB" language="english,punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english,punjabi" tvg-logo="https://www.panjabradio.co.uk/wp-content/uploads/2021/03/pr-flag-244x248-1-150x150.png" country="United Kingdom" codec="MP3" bitrate="64" homepage="https://panjabradio.co.uk/",Panjab Radio London
 http://s1.voscast.com:7918/stream
-#EXTINF:0,Raaj FM country="United Kingdom" countrycode="GB" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="punjabi" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMexJa_B8lx-RGlu22U9DNUtjolrmrrcOC4cRjNLYvHyZ5OakyI5sPCeM&s=10" country="United Kingdom" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="asian,asian pop,punjabi" homepage="https://raajfm.com/",Raaj FM
 http://live.canstream.co.uk:8000/raajfm.mp3
-#EXTINF:0,Free FM X-Mas country="Spain" countrycode="ES" language="english,french,italian,japanese,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,french,italian,japanese,spanish" country="Spain" codec="AAC" bitrate="112" stream_type="generic" tags="christmas,free fm,free radio,x-mas,xmas" homepage="http://freefmradio.net/",Free FM X-Mas
 http://stream.zeno.fm/h60er015v68uv
-#EXTINF:0,MDK Space Radio country="Mexico" countrycode="MX" language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="deutch,deutsch fränkisch,english,español mexico,german,japanese,polish,russian,spanish,ukrainian" country="Mexico" codec="MP3" bitrate="160" tags="ambient,drone,electronic,experimental,experimental electronic music,glitch,idm,noise" homepage="http://mdkband.com/",MDK Space Radio
 https://radio.mdkband.com/stream.mp3
-#EXTINF:0,Trangkil FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVsPlfF14llRw3JLf9RskjvpKjXlvKLoMud7AO-QsM9_RLFh2J5FbZ5xcXe3qW_WvU8GEPGJbvb9f12P_QL0W4NMylEQiWz9RyPVJc1i0vjHnaDY9uYSWAFtfj1wiN6JX7ToqY4DoiyTJX/s200/lambang+pondok+temboro.jpg" country="Indonesia" codec="MP3" bitrate="48" stream_type="generic" tags="islamic,religion" homepage="https://trangkilfm.net/",Trangkil FM
 https://i.klikhost.com/8228/;radio
-#EXTINF:0,Radio Punjabi Virsa country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/radio-punjabi-virsa.jpg" country="India" codec="MP3" bitrate="96" stream_type="generic",Radio Punjabi Virsa
 https://node-15.zeno.fm/vpak30btzwzuv
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (AAC+) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="AAC+" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
-#EXTINF:0,Jap Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="64" stream_type="generic" homepage="http://www.japradio.com/",Jap Radio
 http://stream.zeno.fm/r3m0whh0kxquv
-#EXTINF:0,J1 Hits (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://en.j1fm.tokyo/",J1 Hits (HTTP)
 http://jenny.torontocast.com:8056/
-#EXTINF:0,Kharisma FM Kediri country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" country="Indonesia" codec="AAC+" bitrate="32" stream_type="generic" homepage="http://kharismafm.com/",Kharisma FM Kediri
 http://stream.kharismafm.com:9550/kharismafm
-#EXTINF:0,Rádio Nikey country="Brazil" countrycode="BR" language="brazilian portuguese,japanese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,japanese" tvg-logo="https://www.radionikkeyweb.com.br/public/18419-2023-12-27.png" country="Brazil" codec="AAC+" bitrate="64" homepage="https://www.radionikkeyweb.com.br/",Rádio Nikey
 https://stm8.voxhd.com.br:7996/stream%22
-#EXTINF:0,Mera FM 107.4 Lahore country="Pakistan" countrycode="PK" language="urdu/punjabi/seraiki" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="urdu/punjabi/seraiki" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.merafm.com/radio-stations/",Mera FM 107.4 Lahore
 https://samaalhr107-itelservices.radioca.st/stream
-#EXTINF:0,Radio Enerji 101.1 FM country="Azerbaijan" countrycode="AZ" language="azer,azerbaijani,azr" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azer,azerbaijani,azr" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://enerjifm.az/",Radio Enerji 101.1 FM
 https://icecast.livetv.az/antennfm
-#EXTINF:0,Kaizen Live Radio country="Peru" countrycode="PE" language="brazilian portuguese,english,japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="brazilian portuguese,english,japanese,spanish" country="Peru" codec="MP3" bitrate="128" homepage="https://radio.kaizenlive.pe/",Kaizen Live Radio
 https://radiostreaming.pro/8386/stream
-#EXTINF:0,Radio Linguas country="Spain" countrycode="ES" language="Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="Chinese, English, French, Galician, German, Italian, Japanese, Portuguese, Spanish" tvg-logo="https://radiolinguas.eu/wp-content/uploads/2024/03/radiolinguas.jpg" country="Spain" codec="MP3" bitrate="128" tags="community radio,education,languages" homepage="https://radiolinguas.eu/",Radio Linguas
 https://radiolinguas.eu:8001/radiolinguas
-#EXTINF:0,Free FM Love country="Spain" countrycode="ES" language="english,japanese,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,japanese,spanish" tvg-logo="https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="free fm,free radio,love,love song,romantic,lovesongs" homepage="http://freefmradio.net/",Free FM Love
 http://stream.zeno.fm/umsptm6rvy8uv
-#EXTINF:0,Khalsa FM country="Canada" countrycode="CA" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="punjabi" tvg-logo="http://khalsafm.com/favicon.ico" country="Canada" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="gurbani" homepage="http://khalsafm.com/",Khalsa FM
 http://198.178.123.8:7798/;stream.mp3
-#EXTINF:0,SHER E PUNJAB AM 600 country="Canada" countrycode="CA" language="english,punjab,punjabi" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,punjab,punjabi" tvg-logo="https://www.sherepunjabradio.ca/wp-content/uploads/2020/03/Shep-Logo-Final-Blue.png" country="Canada" codec="AAC" bitrate="96" stream_type="aac_direct" tags="abbotsford,punjab,punjabi,sher,surrey" homepage="https://www.sherepunjabradio.ca/",SHER E PUNJAB AM 600
 https://ais-sa1.streamon.fm/7676_48k.aac
-#EXTINF:0,Sebayu FM Tegal country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://sebayufm.tegalkota.go.id/wp-content/uploads/2020/07/sebayu.png" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="pop" homepage="https://sebayufm.tegalkota.go.id/",Sebayu FM Tegal
 https://radio-streaming.tegalkota.go.id/stream.mp3
-#EXTINF:0,Radioroins country="Chile" countrycode="CL" language="espaňol,japanese" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="espaňol,japanese" country="Chile" codec="AAC" bitrate="80" stream_type="generic" tags="pop,rock" homepage="https://mystreamroin.blogspot.com/2019/12/radio-experimental.html",Radioroins
 https://stream.zeno.fm/dd3rxeuxznhvv
-#EXTINF:0,96.1 FM - Radio Bravo FM Kebumen country="Indonesia" countrycode="ID" language="indonesian,jawa" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,jawa" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.swadesifm.com/",96.1 FM - Radio Bravo FM Kebumen
 https://stream.swadesifm.com/radio/8090/radio.mp3
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (MP3) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3
-#EXTINF:0,Radio Doki country="Mexico" countrycode="MX" language="japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="japanese,spanish" tvg-logo="https://www.radiodoki.net/favicon.ico" country="Mexico" codec="MP3" bitrate="128" tags="anime,anime radio,pop" homepage="https://www.radiodoki.net/",Radio Doki
 https://kuronegai.radioca.st/stream
-#EXTINF:0,J-Rock Powerplay country="Canada" countrycode="CA" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="japanese" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="j-rock" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",J-Rock Powerplay
 https://kathy.torontocast.com:3340/
-#EXTINF:0,Punjab Rocks Radio country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://punjabrocksradio.com/",Punjab Rocks Radio
 http://radio.punjabrocks.com:9988/;
-#EXTINF:0,DalğaFM 92.5 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://dalgafm.az/",DalğaFM 92.5
 https://live.dinle.az/dalgafm
-#EXTINF:0,Parwaz Radio Punjabi country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/04/parwaz-radio.jpg" country="India" codec="MP3" bitrate="32" stream_type="generic",Parwaz Radio Punjabi
 http://mehramedia.com:8081/;
-#EXTINF:0,Harman Radio Australia HQ country="Australia" countrycode="AU" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="punjabi" country="Australia" codec="MP3" bitrate="48" tags="punjabi,sikh" homepage="https://podcast.harmanradio.com/all/show",Harman Radio Australia HQ
 http://harmanradio.net:8000/channel1_HQ.mp3
-#EXTINF:0,VocaloPlus! Vocaloid & More country="Chile" countrycode="CL" language="japanese" codec="OGG"
+#EXTINF:-1 tvg-country="CL" tvg-language="japanese" country="Chile" codec="OGG" stream_type="generic" tags="anime,anime radio,pop,music,vocaloid" homepage="https://vocaloplus.isla.ovh/",VocaloPlus! Vocaloid & More
 http://play.isla.ovh/vocaloplus
-#EXTINF:0,PlanetFM 88.7 country="Azerbaijan" countrycode="AZ" language="azerbaijani" codec="MP3"
+#EXTINF:-1 tvg-country="AZ" tvg-language="azerbaijani" country="Azerbaijan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://planetfm.az/",PlanetFM 88.7
 https://live.dinle.az/planetfm
-#EXTINF:0,Radio Punjabi Mehak country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="32" stream_type="generic",Radio Punjabi Mehak
 http://stream.zenolive.com/0xsvm1nr7a5tv
-#EXTINF:0,Radio Punjab Today country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2022/01/radio-panjab-today.jpg" country="India" codec="MP3" bitrate="32" stream_type="generic",Radio Punjab Today
 http://stream.zenolive.com/019324w4ez4tv
-#EXTINF:0,radiopunjabitoday country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="32" stream_type="generic",radiopunjabitoday
 http://stream.zeno.fm/019324w4ez4tv
-#EXTINF:0,Radio Spice (Auckland， New Zealand) country="New Zealand" countrycode="NZ" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="punjabi" tvg-logo="https://cdn.webrad.io/images/brand/icon_192x192.png" country="New Zealand" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music" homepage="http://radio.org.nz/spice",Radio Spice (Auckland, New Zealand)
 http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
-#EXTINF:0,CINZ NET Radio country="Canada" countrycode="CA" language="english,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,japanese,korean" tvg-logo="https://cinz.net/apple-touch-icon.png" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,gay,pop,j-rock,k-pop,k-rock,lgbt" homepage="https://cinz.net/",CINZ NET Radio
 https://stream.cinz.net/
-#EXTINF:0,KRPI Ferndale 1550 AM country="India" countrycode="IN" language="punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="punjabi" country="India" codec="MP3" bitrate="64" stream_type="generic",KRPI Ferndale 1550 AM
 https://playerservices.streamtheworld.com/api/livestream-redirect/KRPIAM_SC

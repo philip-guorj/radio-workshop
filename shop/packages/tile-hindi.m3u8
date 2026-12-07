@@ -1,460 +1,460 @@
 #EXTM3U
 # PACK: 印地语电台包
-#EXTINF:0,RADIO BOLLYWOOD 90s country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/9fKKkfbJKE.png" country="India" codec="MP3" stream_type="generic" tags="bollywood, 90s, retro, hindi" homepage="https://www.radioindia.in/radio-retro-bollywood-90s",RADIO BOLLYWOOD 90s
 https://stream.zeno.fm/rm4i9pdex3cuv
-#EXTINF:0,Red Fm country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="320" tags="music" homepage="https://funasia.streamguys1.com/live9",Red Fm
 https://funasia.streamguys1.com/live9
-#EXTINF:0,Hindi Retro country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/05/mirchi-retro-hindi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music",Hindi Retro
 https://stream.zeno.fm/v2zfmxef798uv
-#EXTINF:0,Radio Mirchi masti country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="music" homepage="http://162.244.80.118:9460/stream.mp3",Radio Mirchi masti
 http://162.244.80.118:9460/stream.mp3
-#EXTINF:0,Mirchi Top 20 country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="http://mirchi.in/favicon-196x196.png" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,hindi,mirchi,pop" homepage="http://mirchi.in/",Mirchi Top 20
 https://drive.uber.radio/uber/bollywoodnow/icecast.audio
-#EXTINF:0,Mixify 90's Hits country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/11/mixify-radio.jpg" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://mixify.in/",Mixify 90's Hits
 https://server.mixify.in/listen/listen/radio.mp3
-#EXTINF:0,Radio Madhuban country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://stream.zeno.fm/g95zm67prfhvv",Radio Madhuban
 http://stream.zeno.fm/g95zm67prfhvv
-#EXTINF:0,Radio Mirchi Hindi country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/05/radio-mirchi-hindi-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="hindi, indian, music",Radio Mirchi Hindi
 https://eu8.fastcast4u.com/proxy/clyedupq/stream
-#EXTINF:0,AIR Delhi FM Gold country="India" countrycode="IN" language="English, Hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="English, Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/fm-gold-delhi.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls" tags="drama,music,news,songs,talk" homepage="https://prasarbharati.gov.in/",AIR Delhi FM Gold
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio005_Auto.m3u8
-#EXTINF:0,All India Radio News 24X7 country="India" countrycode="IN" language="hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/air-radio-news-24-7.jpg" country="India" codec="AAC+" bitrate="32" hls="1" tags="infotainment,news,radio drama",All India Radio News 24X7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8
-#EXTINF:0,Radio Mirchi USA country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/radio-mirchi-usa-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Radio Mirchi USA
 https://streams.radio.co/s8d06d0298/listen
-#EXTINF:0,MY RADIO DJ country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="http://zeno.fm/favicon.ico" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="http://zeno.fm/myradiodj",MY RADIO DJ
 http://stream.zeno.fm/84h97t3ewg0uv
-#EXTINF:0,latamangeshkarradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/latamangeshkarradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="classical, indian music, hindi",latamangeshkarradio
 https://stream.zeno.fm/87xam8pf7tzuv
-#EXTINF:0,Bollywood_Dance country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="dance,music" homepage="http://drive.uber.radio/uber/bollywooddance/icecast.audio",Bollywood_Dance
 http://drive.uber.radio/uber/bollywooddance/icecast.audio
-#EXTINF:0,HARMAN BEATS country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,hindi bollywood" homepage="https://zeno.fm/radio/desisong/",HARMAN BEATS
 https://stream.zeno.fm/jmi0hwxrgmauv
-#EXTINF:0,Mohobbat Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/t2ekq8zsgtzuv",Mohobbat Radio
 https://stream.zeno.fm/t2ekq8zsgtzuv
-#EXTINF:0,Madhur Sangeet Radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/madhur-sangeet-radio.jpg" country="India" codec="MP3" tags="madhur radio" homepage="https://stream.zeno.fm/yv2k0dp18vzuv",Madhur Sangeet Radio
 https://stream.zeno.fm/yv2k0dp18vzuv
-#EXTINF:0,MixiFy Hindi Hits country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://server.mixify.in/favicon.ico" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="world" homepage="http://www.mixify.in/",MixiFy Hindi Hits
 https://server.mixify.in/listen/new_hits/radio.mp3
-#EXTINF:0,Hindi Gold Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music",Hindi Gold Radio
 https://azuracast.vibesounds.in:8010/radio.mp3
-#EXTINF:0,Layka Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://listen-lycaradio.sharp-stream.com/1035.mp3",Layka Radio
 https://listen-lycaradio.sharp-stream.com/1035.mp3
-#EXTINF:0,Fnf.Fm Hindi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="world" homepage="http://hi.fnf.fm/?m=1",Fnf.Fm Hindi
 http://192.99.8.192:5032/;stream
-#EXTINF:0,Mirchi Love Hindi country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/05/mirchilove-hindi-radio.jpg" country="India" codec="MP3" tags="pop" homepage="https://loveradio.love/",Mirchi Love Hindi
 https://drive.uber.radio/uber/lrbollywood/icecast.audio
-#EXTINF:0,Radio BollyFm country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radiobollyfm.in/",Radio BollyFm
 http://stream.radiobollyfm.in:8201/hd?t=1526570335
-#EXTINF:0,Bolly102.9 fm country="United States" countrycode="US" language="Hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="Hindi" country="United States" codec="AAC+" bitrate="32" tags="music" homepage="https://ice6.securenetsystems.net/INTRADIO?type=.mp3",Bolly102.9 fm
 https://ice6.securenetsystems.net/INTRADIO?type=.mp3
-#EXTINF:0,arijitsingh country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://radiosindia.com/images/arijitsingh.jpg" country="India" codec="MP3" tags="music" homepage="https://drive.uber.radio/uber/bollywoodaruitsingh/icecast.audio",arijitsingh
 https://nl4.mystreaming.net/uber/bollywoodaruitsingh/icecast.audio
-#EXTINF:0,bollywood 90s radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",bollywood 90s radio
 https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE
-#EXTINF:0,kishorekumarradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/kishorekumarradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",kishorekumarradio
 https://stream.zeno.fm/0ghtfp8ztm0uv
-#EXTINF:0,Rafi hit songs country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="classic hits 60s 70a 80s" homepage="http://www.hitsofbollywood.com/",Rafi hit songs
 https://stream-143.zeno.fm/0zkr7x8ztm0uv?zs=WTPQx8TiQXSo11XU0iyTAQ
-#EXTINF:0,Hits Of Mohammed Rafi country="India" countrycode="IN" language="english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,desi,hindi" homepage="http://www.hitsofbollywood.com/",Hits Of Mohammed Rafi
 http://stream.zeno.fm/0zkr7x8ztm0uv
-#EXTINF:0,MY CLUB REMIX country="India" countrycode="IN" language="bengali,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="bengali,hindi" tvg-logo="http://zeno.fm/favicon.ico" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,club,hindi bollywood,hindi songs" homepage="http://zeno.fm/myremix",MY CLUB REMIX
 http://stream.zeno.fm/u7eee0hyzp8uv
-#EXTINF:0,NP 24 Radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/np24-radio.jpg" country="India" codec="MP3" tags="music" homepage="https://newsposts24.com/",NP 24 Radio
 https://stream.zeno.fm/8wk1s0pt008uv
-#EXTINF:0,2B! Radio Sangam Shiva country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="48" stream_type="icecast" tags="mantra,spiritual" homepage="http://www.2bradioindia.com/",2B! Radio Sangam Shiva
 http://hot.out.airtime.pro:8000/hot_a
-#EXTINF:0,Radio 24 country="India" countrycode="IN" language="english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" country="India" codec="MP3" bitrate="128" tags="world,bollywood music,hindi bollywood" homepage="https://radio24.in/",Radio 24
 https://s7.everestcast.com:1155/stream
-#EXTINF:0,Bollywood classic songs country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://node-12.zeno.fm/60ef4p33vxquv?rj-ttl=5&rj-tok=AAABc-OCFngAs_AvDsY_StEpMg",Bollywood classic songs
 https://node-12.zeno.fm/60ef4p33vxquv?rj-ttl=5&rj-tok=AAABc-OCFngAs_AvDsY_StEpMg
-#EXTINF:0,Radio Ishara country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://a8.asurahosting.com:7030/radio.mp3",Radio Ishara
 https://a8.asurahosting.com:7030/radio.mp3
-#EXTINF:0,60sforever country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/60sforever.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",60sforever
 https://stream.zeno.fm/btrks671ynhvv
-#EXTINF:0,Radio Hungama Bollywood Dil Se country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Radio Hungama Bollywood Dil Se
 https://stream.zeno.fm/143d7gty24zuv
-#EXTINF:0,MBC Taal FM country="Mauritius" countrycode="MU" language="English, Hindi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MU" tvg-language="English, Hindi" tvg-logo="https://mbcradio.tv/streaming/img/cover_taalfm.png" country="Mauritius" codec="UNKNOWN" hls="1" stream_type="hls" tags="indian music,oldies" homepage="https://mbcradio.tv/",MBC Taal FM
 https://radio.mbconline.xyz/hls/tallfm.m3u8
-#EXTINF:0,4lobos bollywood radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://puma.streemlion.com:4130/stream",4lobos bollywood radio
 http://puma.streemlion.com:4130/stream
-#EXTINF:0,Sangeet Fm country="Trinidad and Tobago" countrycode="TT" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="TT" tvg-language="hindi" country="Trinidad and Tobago" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809",Sangeet Fm
 https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809
-#EXTINF:0,abeeradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com//images/abeeradio.jpg" country="India" codec="MP3" bitrate="320" stream_type="generic",abeeradio
 https://abee.radioca.st/stream
-#EXTINF:0,Radio asikakana country="India" countrycode="IN" language="Hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://static.mytuner.mobi/media/radios-150px/886/radio-aashiqanaa.581964b8.png" country="India" codec="AAC+" bitrate="192" tags="music" homepage="https://google.com/",Radio asikakana
 https://mars.streamerr.co/8154/stream
-#EXTINF:0,Fm Rainbow Delhi country="India" countrycode="IN" language="Hindi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="talk" homepage="https://liveradios.in/fm-rainbow-delhi.html",Fm Rainbow Delhi
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8
-#EXTINF:0,Aaj Tak News Radio Live country="India" countrycode="IN" language="hindi" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/aaj-tak-radio.jpg" country="India" codec="AAC" bitrate="255" hls="1" stream_type="hls",Aaj Tak News Radio Live
 https://feeds.intoday.in/aajtak/api/master.m3u8
-#EXTINF:0,mixify country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="jjk" homepage="https://server.mixify.in/listen/evergreen/radio.mp3",mixify
 https://server.mixify.in/listen/evergreen/radio.mp3
-#EXTINF:0,2B! Radio Sangam Shri Ram country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="48" stream_type="icecast" tags="mantra,spiritual" homepage="http://www.2bradioindia.com/",2B! Radio Sangam Shri Ram
 http://dard.out.airtime.pro:8000/dard_a
-#EXTINF:0,Xpression FM Bollywood country="United Kingdom" countrycode="GB" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Hindi" country="United Kingdom" codec="MP3" bitrate="128" tags="music" homepage="https://casper.radioca.st/",Xpression FM Bollywood
 https://casper.radioca.st/
-#EXTINF:0,Luminous Radio Hindi country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="music" homepage="http://patmos.cdnstream.com:8601/app",Luminous Radio Hindi
 http://patmos.cdnstream.com:8601/app
-#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/CJRK_EastFM102.7_logo.png/220px-CJRK_EastFM102.7_logo.png" country="Canada" codec="MP3" bitrate="128" tags="multicultural,multilingual" homepage="http://www.eastfm.ca/",CJRK-FM 102.7 "East FM" Toronto, ON
 https://centova.radioservers.biz/proxy/eastfmc1/stream
-#EXTINF:0,shreyaghosal country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://radiosindia.com/images/shreyaghosal.jpg" country="India" codec="MP3" tags="music" homepage="https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio",shreyaghosal
 https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio
-#EXTINF:0,Himal Radio country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/himal-radio-hindi-filmy-songs.jpg" country="India" codec="AAC+" bitrate="72" stream_type="generic",Himal Radio
 https://streaming.webhostnepal.com/8020/stream
-#EXTINF:0,bollywoodmuziq country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/bollywoodmuziq.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",bollywoodmuziq
 https://stream.zeno.fm/uy91e749fv8uv
-#EXTINF:0,Sangeet Radio FM 95.1 AM 1460 Houston， TX， US country="United States" countrycode="US" language="english,hindi,urdu" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english,hindi,urdu" tvg-logo="https://i0.wp.com/sangeetradio.com/wp-content/uploads/2020/05/cropped-512x512-1.png?fit=180%2c180&#038;ssl=1" country="United States" codec="AAC+" bitrate="32" tags="hindi,music,sangeet radio fm 95.1 am 1460 houston,talks,tx,urdu,us" homepage="https://sangeetradio.com/",Sangeet Radio FM 95.1 AM 1460 Houston, TX, US
 https://ice8.securenetsystems.net/SGTRADIO
-#EXTINF:0,Fever 104 FM country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/fever-fm-107_3.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Fever 104 FM
 https://radio.canstream.co.uk:8115/live.mp3
-#EXTINF:0,sangeetmalaradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/sangeetmala.jpg" country="India" codec="MP3" bitrate="128" tags="music",sangeetmalaradio
 https://rs.suricloud.com/radio/8030/radio.mp3
-#EXTINF:0,Radio Sangam country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/radio-sangam.jpg" country="India" codec="MP3" bitrate="128" tags="world,dutch,hindi,music,surinam,urdu" homepage="https://www.radiosangam.nl/",Radio Sangam
 https://streaming.radio.co/s58948a3f0/listen
-#EXTINF:0,Cina radio country="Canada" countrycode="CA" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="AAC" bitrate="32" stream_type="generic" tags="music" homepage="https://ice8.securenetsystems.net/CINA",Cina radio
 https://ice8.securenetsystems.net/CINA
-#EXTINF:0,Radio90fm country="India" countrycode="IN" language="Hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="AAC+" bitrate="32" stream_type="mp3_direct" tags="music" homepage="https://ice42.securenetsystems.net/CR90?type=.mp3",Radio90fm
 https://ice42.securenetsystems.net/CR90?type=.mp3
-#EXTINF:0,Raagam AIR 24*7 country="India" countrycode="IN" language="Hindi, Kannada, Malayalam, Tamil, Telugu, Urdu" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi, Kannada, Malayalam, Tamil, Telugu, Urdu" tvg-logo="https://radiosindia.com/images/raagam.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls" tags="carnatic,hindustani" homepage="https://newsonair.com/live/",Raagam AIR 24*7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8
-#EXTINF:0,sitarafm country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/sitarafm.jpg" country="India" codec="MP3" bitrate="160",sitarafm
 https://server6.radio-streams.net:18048/stream
-#EXTINF:0,Radio Retro Bollywood 90s country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,hindi bollywood" homepage="https://radioretrobollywood.com/",Radio Retro Bollywood 90s
 https://stream-143.zeno.fm/fdgs82xkzhhvv
-#EXTINF:0,2B! Radio Sangam Devi Maa country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="64" stream_type="icecast" tags="mantra,spiritual" homepage="http://www.2bradioindia.com/",2B! Radio Sangam Devi Maa
 http://ibadat.out.airtime.pro:8000/ibadat_a
-#EXTINF:0,Radio Udaan country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radioudaan.com/sites/default/files/Radioudaan%20small%202_0.png" country="India" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="world,culture,hindi,news,infotainment,music,talk" homepage="https://www.radioudaan.com/",Radio Udaan
 https://stream.radioudaan.com/listen/radio_udaan/radio.mp3
-#EXTINF:0,Vividh Bharti Mumbai country="India" countrycode="IN" language="hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/vividh-bharathi-mumbai.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls",Vividh Bharti Mumbai
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8
-#EXTINF:0,Gurgaon Ki Awaaz 107.8 country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/gurgiuan-ki-awaaz.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="added by shivam" homepage="https://www.gurgaonkiawaaz.in/",Gurgaon Ki Awaaz 107.8
 https://gurgaonradio.out.airtime.pro/gurgaonradio_a
-#EXTINF:0,Radio Caravan country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/radio-caravan-hindi.jpg" country="India" codec="MP3" stream_type="mp3_direct",Radio Caravan
 https://stream.voxx.pro/radio/8260/radio.mp3
-#EXTINF:0,Amlisten country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://stream-164.zeno.fm/favicon.ico" country="India" codec="MP3" bitrate="96" stream_type="generic" tags="music" homepage="https://stream-164.zeno.fm/yf5p1bya1feuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZjVwMWJ5YTFmZXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InY5ZFhGRklhUTN5U1VFOFYtOEhOSlEiLCJpYXQiOjE",Amlisten
 https://stream-164.zeno.fm/yf5p1bya1feuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZjVwMWJ5YTFmZXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InY5ZFhGRklhUTN5U1VFOFYtOEhOSlEiLCJpYXQiOjE
-#EXTINF:0,radiodil country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/radiodil.jpg" country="India" codec="MP3" bitrate="128",radiodil
 https://us3.streamingpulse.com/ssl/radiodil2
-#EXTINF:0,Radio SBS country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" tvg-logo="https://radiosbs.nl/wp-content/uploads/2020/05/cropped-radioSBS2020logoCP.png" country="Netherlands" codec="MP3" bitrate="128" stream_type="generic" tags="world,dutch,hindi,music,surinam,urdu" homepage="https://radiosbs.nl/",Radio SBS
 http://live.radiosbs.nl:8272/radiosbs
-#EXTINF:0,Bollywood 2010's country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world,hindi" homepage="https://drive.uber.radio/",Bollywood 2010's
 https://drive.uber.radio/uber/bollywood2010s/icecast.audio
-#EXTINF:0,Mohammed Rafi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/mohammed-rafi/",Mohammed Rafi
 https://stream.zeno.fm/6yqvumgfxtzuv
-#EXTINF:0,Spice FM country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/spice-fm-uk.png" country="India" codec="MP3" bitrate="320" tags="pop,talk" homepage="https://spicefmbd.com/",Spice FM
 https://spice988fm.radioca.st/stream
-#EXTINF:0,BIG 92.7 FM country="India" countrycode="IN" language="hindi,kashmiri,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi,kashmiri,urdu" tvg-logo="https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://bigfmindia.com/",BIG 92.7 FM
 https://stream.zeno.fm/dbstwo3dvhhtv
-#EXTINF:0,J U RADIO country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://stream.zeno.fm/60ef4p33vxquv",J U RADIO
 http://stream.zeno.fm/60ef4p33vxquv
-#EXTINF:0,Radio Maharani country="India" countrycode="IN" language="haryanvi,hindi,punjabi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="haryanvi,hindi,punjabi" country="India" codec="AAC" bitrate="128" stream_type="aac_direct" tags="added by shivam,hindi,music,talk" homepage="https://m.facebook.com/Radio-Maharani-C-Dass-Group-102936268231393/?wtsid=rdr_00juu3ciMq2TeesvK",Radio Maharani
 https://streamasiacdn.atc-labs.com/radiomaharani.aac
-#EXTINF:0,Free FM Top 100 India country="India" countrycode="IN" language="english,hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" tvg-logo="https://cdn.instant.audio/images/logos/emisora-org-es/free-top-100.png" country="India" codec="AAC" bitrate="128" stream_type="generic" tags="#freefm,#top100,top 40,hits" homepage="http://www.freefmworld.com/",Free FM Top 100 India
 https://stream.zeno.fm/a5h7vfret68uv
-#EXTINF:0,Radio SBS country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/radio-sbs-bollywood.jpg" country="India" codec="MP3" bitrate="128",Radio SBS
 https://solid48.streamupsolutions.com/proxy/radiosbs/radiosbs
-#EXTINF:0,FM Gold Mumbai country="India" countrycode="IN" language="hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/fmgold-mumbai.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls",FM Gold Mumbai
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8
-#EXTINF:0,Bolly radio.com country="Canada" countrycode="CA" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="MP3" bitrate="128" tags="music" homepage="https://carina.streamerr.co/stream/8206",Bolly radio.com
 https://carina.streamerr.co/stream/8206
-#EXTINF:0,Hitsbollywood country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream-164.zeno.fm/rqqps6cbe3quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycXFwczZjYmUzcXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik92MjllQWlLUjd1ZU9YU1hmYXZhX3ciLCJpYXQiOjE",Hitsbollywood
 https://stream-164.zeno.fm/rqqps6cbe3quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycXFwczZjYmUzcXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik92MjllQWlLUjd1ZU9YU1hmYXZhX3ciLCJpYXQiOjE
-#EXTINF:0,Sunrise Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/sunrise-radio.jpg" country="India" codec="MP3" bitrate="320",Sunrise Radio
 https://stream1.themediasite.co.uk/8070/stream
-#EXTINF:0,Classic Radio Bhakti Sangeet country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioindia.in/classic-radio-bhakti-sangeet",Classic Radio Bhakti Sangeet
 https://stream.zeno.fm/epylmeu4zf7vv
-#EXTINF:0,Bharat FM country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/bharat-fm.jpg" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct",Bharat FM
 https://s2.radio.co/s44bb88930/listen#.mp3?ver=997168
-#EXTINF:0,Kishore Kumar Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://onlineradiofm.in/stations/city-kishore-kumar",Kishore Kumar Radio
 https://stream-48.zeno.fm/0ghtfp8ztm0uv?zs=Kr_rJK1kSsKPKeUo9zgTxw&rj-ttl=5&rj-tok=AAABefQSIpIAGxcgV3Wv5gK8Kg
-#EXTINF:0,AIR Kolhapur country="India" countrycode="IN" language="english,hindi,marathi" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi,marathi" country="India" codec="AAC" bitrate="93" hls="1" stream_type="hls" tags="infotainment,news,radio drama" homepage="https://prasarbharati.gov.in/",AIR Kolhapur
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8
-#EXTINF:0,Radio Rang country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://cdn3.dan.com/assets/icons/touch-icon-iphone-retina-bdd5112764b4900705e85f7845ca32c42ae1bbefea7e6da068d8c85973fa199c.png" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="bhojpuri radio,deoria,hindi" homepage="https://radiorang.com/",Radio Rang
 http://stream.zeno.fm/44r9x09cqchvv
-#EXTINF:0,Radio Madhoshi country="India" countrycode="IN" language="hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi,urdu" tvg-logo="https://i.imgur.com/A63NmLk.png" country="India" codec="MP3" bitrate="128" tags="world,bollywood hits,bollywood music,hindi bollywood,romantic" homepage="https://madhoshi.vercel.app/",Radio Madhoshi
 https://stream.zeno.fm/7rsl8fsccf8uv
-#EXTINF:0,Bollywood Shahrukh khan country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio",Bollywood Shahrukh khan
 https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio
-#EXTINF:0,Sangeet 106.1 FM country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/sangeet-106_1-FM.jpg" country="India" codec="MP3" bitrate="128",Sangeet 106.1 FM
 https://www.radiomast.io/stream/22e2c991-fc0c-4242-8cba-0a64d0aea809/listen?_=1
-#EXTINF:0,2B! Radio Sangam Ganesha country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="48" stream_type="icecast" tags="mantra,spiritual" homepage="http://www.2bradioindia.com/",2B! Radio Sangam Ganesha
 http://radio2bindia.out.airtime.pro:8000/radio2bindia_a
-#EXTINF:0,Radio SD 90.8 FM country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="96" stream_type="generic" tags="added by shivam,world,bollywood music,talk" homepage="https://radiosd.com/",Radio SD 90.8 FM
 http://uk2.internet-radio.com:8066/stream?listening-from-radio-garden=1657423901
-#EXTINF:0,radioolive country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://radiosindia.com/images/radioolive.jpg" country="India" codec="MP3" bitrate="128",radioolive
 https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3
-#EXTINF:0,Radio DS mumbai country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="music" homepage="https://streamasiacdn.atc-labs.com/radiods.aac",Radio DS mumbai
 https://streamasiacdn.atc-labs.com/radiods.aac
-#EXTINF:0,CKYR-FM 106.7 "Red FM" Calgary， AB country="Canada" countrycode="CA" language="17 addtional languages,hindi,punjabi,urdu" codec="AAC"
+#EXTINF:-1 tvg-country="CA" tvg-language="17 addtional languages,hindi,punjabi,urdu" tvg-logo="https://calgary.redfm.ca/wp-content/uploads/2019/07/redfm_logo_cal_155.png" country="Canada" codec="AAC" bitrate="32" stream_type="generic" tags="20 languages,multicultural,multilingual" homepage="https://calgary.redfm.ca/",CKYR-FM 106.7 "Red FM" Calgary, AB
 https://ice10.securenetsystems.net/CKYR
-#EXTINF:0,Am  Listen radio country="Australia" countrycode="AU" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="hindi" country="Australia" codec="MP3" bitrate="96" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/yf5p1bya1feuv",Am  Listen radio
 https://stream.zeno.fm/yf5p1bya1feuv
-#EXTINF:0,bollywoodandbeyond country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://radiosindia.com/images/bollywoodandbeyond.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",bollywoodandbeyond
 https://s6.yesstreaming.net/proxy/john1237?mp=/live
-#EXTINF:0,AIR News 24/7 country="India" countrycode="IN" language="hindi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="news" homepage="https://liveradios.in/all-india-radio-news-24x7.html",AIR News 24/7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio00264kbps.m3u8
-#EXTINF:0,Taal radio country="United States" countrycode="US" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="hindi" country="United States" codec="MP3" bitrate="128" tags="music" homepage="http://radio.punjabrocks.com:9998/",Taal radio
 http://radio.punjabrocks.com:9998/
-#EXTINF:0,Radio Faza country="United Kingdom" countrycode="GB" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Hindi" tvg-logo="https://radiofaza.co.uk/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" homepage="https://radiofaza.co.uk/",Radio Faza
 https://radiocast.cr8tive-digital.com/radiofaza
-#EXTINF:0,Exclusively bollywood country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" tags="music" homepage="https://nl4.mystreaming.net/er/bollywood/icecast.audio",Exclusively bollywood
 https://nl4.mystreaming.net/er/bollywood/icecast.audio
-#EXTINF:0,All4Masti country="Pakistan" countrycode="PK" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://listenonlineradio.com/wp-content/uploads/All4Masti.jpg" country="Pakistan" codec="MP3" bitrate="64" stream_type="generic" tags="beats,jazz,rock,easy listening" homepage="https://all4masti.com/",All4Masti
 http://stream.zeno.fm/bahhkuge5zhvv
-#EXTINF:0,2B! Radio Sangam Guruvar country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="64" stream_type="icecast" tags="mantra,spiritual" homepage="http://www.2bradioindia.com/",2B! Radio Sangam Guruvar
 http://iskon2b.out.airtime.pro:8000/iskon2b_a
-#EXTINF:0,Bhaktisudha country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/bhakthisudha-hindi.jpg" country="India" codec="MP3" stream_type="generic",Bhaktisudha
 https://n0a.radiojar.com/cfqyfcspcv8uv
-#EXTINF:0,Mellow Bangla country="Bangladesh" countrycode="BD" language="bengali,english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="BD" tvg-language="bengali,english,hindi" tvg-logo="https://www.mellowbangla.com/icon.png" country="Bangladesh" codec="MP3" bitrate="192" stream_type="generic" tags="bangla,bangla fm,bangla music,bangla radio,bangladesh,bengali,bengali music,folk,romantic" homepage="https://www.mellowbangla.com/",Mellow Bangla
 https://radio.mellowbangla.com/stream
-#EXTINF:0,Ujala Radio country="Netherlands" countrycode="NL" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="hindi" tvg-logo="https://ujala.nl/wp-content/uploads/2017/02/cropped-ujala-logo_los-180x180.png" country="Netherlands" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="amsterdam-zuidoost,world" homepage="http://www.ujala.nl/",Ujala Radio
 http://stream2.ujala.nl/stream/2/listen.mp3
-#EXTINF:0,BOLLYWOOD SHAHARUKH KHAN country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" tags="music" homepage="https://2.mystreaming.net/uber/bollywoodshahrukhkhan/icecast.audio",BOLLYWOOD SHAHARUKH KHAN
 https://2.mystreaming.net/uber/bollywoodshahrukhkhan/icecast.audio
-#EXTINF:0,MixiFy Evergreen Hits country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/mixiFy-evergreen-hits.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",MixiFy Evergreen Hits
 https://server.mixify.in:8010/
-#EXTINF:0,Sabras Radio country="United Kingdom" countrycode="GB" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Hindi" tvg-logo="https://mmo.aiircdn.com/232/6460ea059133d.png" country="United Kingdom" codec="MP3" bitrate="128" homepage="https://www.sabrasradio.com/",Sabras Radio
 https://radio.canstream.co.uk:8025/live.mp3?_=596083
-#EXTINF:0,retrobollywood country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/retrobollywood.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",retrobollywood
 https://stream.zeno.fm/g372rxef798uv
-#EXTINF:0,Filmy Mirchi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Filmy Mirchi
 https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg
-#EXTINF:0,HawaMahal Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="added by shivam,world,hindi,music" homepage="https://www.agraradio.com/",HawaMahal Radio
 https://stream-154.zeno.fm/csw7fv7sz1zuv?zs=ABfIaXh5T-65UHo9uTNoAQ
-#EXTINF:0,Mukesh Radio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="128" stream_type="generic" homepage="https://radiosindia.com/mukeshradio.html",Mukesh Radio
 https://stream-014.zeno.fm/mrcz5sus1p8uv
-#EXTINF:0,Radio Deewana country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/radio-deewana.jpg" country="India" codec="MP3" bitrate="96" stream_type="generic",Radio Deewana
 https://stream.zeno.fm/x1q3r3qdxy8uv
-#EXTINF:0,Sangeet Samvaad country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/sangeet-samvaad-radio.jpg" country="India" codec="MP3" stream_type="mp3_direct" homepage="https://onlineradiofm.in/stations/sangeet-samvaad",Sangeet Samvaad
 https://n08.radiojar.com/7mh06pa8uwzuv.mp3
-#EXTINF:0,Anbu FM Hindi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/anbu-fm-hindi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Anbu FM Hindi
 https://stream.zeno.fm/u7yaqq493v8uv
-#EXTINF:0,Radio Vivid Voice country="Bangladesh" countrycode="BD" language="bengali,english,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="BD" tvg-language="bengali,english,hindi,urdu" country="Bangladesh" codec="MP3" bitrate="128" stream_type="generic" tags="pop,rock,talk" homepage="https://radiovv.wapka.club/",Radio Vivid Voice
 https://stream.zeno.fm/xuin6ocdc2juv
-#EXTINF:0,Bhajans Radio Guyana country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/bhajan-radio-guyana.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",Bhajans Radio Guyana
 https://s5.citrus3.com:8148/stream
-#EXTINF:0,AmorFM country="Netherlands" countrycode="NL" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="hindi" country="Netherlands" codec="MP3" bitrate="128" tags="music" homepage="http://media155.streampartner.nl:8068/live",AmorFM
 http://media155.streampartner.nl:8068/live
-#EXTINF:0,Radio wow bollywood country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="music" homepage="https://stream.zeno.fm/d22wrdbst5quv.mp3",Radio wow bollywood
 https://stream.zeno.fm/d22wrdbst5quv.mp3
-#EXTINF:0,Radio Bolly Bop country="New Zealand" countrycode="NZ" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="hindi" country="New Zealand" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="http://s3.radio.co/s2f19d44d0/listen",Radio Bolly Bop
 http://s3.radio.co/s2f19d44d0/listen
-#EXTINF:0,Nila Fm HD  bollywood country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="320" stream_type="generic" tags="music" homepage="http://comet.shoutca.st:8074/",Nila Fm HD  bollywood
 http://comet.shoutca.st:8074/
-#EXTINF:0,Radio Rimjhim country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="music" homepage="https://streamasiacdn.atc-labs.com/radiorimjhim.aac",Radio Rimjhim
 https://streamasiacdn.atc-labs.com/radiorimjhim.aac
-#EXTINF:0,radionamkin country="India" countrycode="IN" language="Hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://radiosindia.com/images/radionamkin.jpg" country="India" codec="AAC" stream_type="generic",radionamkin
 https://stream.zeno.fm/yg1qhsbaqv5tv
-#EXTINF:0,goldenvoiceradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/goldenvoicefm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",goldenvoiceradio
 https://stream.zeno.fm/s3sqemewrg0uv
-#EXTINF:0,Bollywood Workout country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodworkout/icecast.audio",Bollywood Workout
 https://drive.uber.radio/uber/bollywoodworkout/icecast.audio
-#EXTINF:0,Ujala Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/ujala-radio.jpg" country="India" codec="MP3" bitrate="192",Ujala Radio
 https://stream.ujala.nl/ujala
-#EXTINF:0,Bhakti World - Hanuman country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="64" stream_type="icecast" homepage="http://2bhanuman.out.airtime.pro:8000/2bhanuman_a",Bhakti World - Hanuman
 http://2bhanuman.out.airtime.pro:8000/2bhanuman_a
-#EXTINF:0,Dance Asia Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" tags="music" homepage="https://s1.citrus3.com:8124/stream",Dance Asia Radio
 https://s1.citrus3.com:8124/stream
-#EXTINF:0,RadioNev (24x Hits Music Station) country="India" countrycode="IN" language="english,hindi,punjabi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi,punjabi" tvg-logo="https://www.liveradio.uk/files/images/501591/resized/180x172c/radionev.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic" tags="90s,forever,hits,pop,rock" homepage="https://a7.asurahosting.com/public/radionev",RadioNev (24x Hits Music Station)
 https://a7.asurahosting.com:8140/radio.mp3
-#EXTINF:0,Agra Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/07/agra-radio-hindi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Agra Radio
 https://stream.zeno.fm/m1krtxpk11zuv
-#EXTINF:0,Gazal Radio London country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/gazal-radio-london-uk.png" country="India" codec="AAC+" bitrate="64" stream_type="generic",Gazal Radio London
 https://streaming.webhostnepal.com/8018/stream
-#EXTINF:0,radio wow country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/d22wrdbst5quv",radio wow
 https://stream.zeno.fm/d22wrdbst5quv
-#EXTINF:0,indianlinkradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/indianlinkradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",indianlinkradio
 https://indianlink1.radioca.st/;
-#EXTINF:0,Radio Bula Masti country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/radio-bula-masti.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Radio Bula Masti
 https://c7.radioboss.fm:18052/stream
-#EXTINF:0,FnF Hindi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://hi.fnf.fm/favicon.ico" country="India" codec="MP3" bitrate="64" stream_type="generic" homepage="https://hi.fnf.fm/",FnF Hindi
 https://usa1.fastcast4u.com/proxy/qrekthei?mp=/
-#EXTINF:0,Bolly vibes radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="320" stream_type="generic" tags="music" homepage="https://bollyvibes.radioca.st/stream",Bolly vibes radio
 https://bollyvibes.radioca.st/stream
-#EXTINF:0,MBC Radio Mauritius country="Mauritius" countrycode="MU" language="english,hindi" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MU" tvg-language="english,hindi" tvg-logo="https://mbcradio.tv/sites/default/files/favicon.ico" country="Mauritius" codec="UNKNOWN" hls="1" stream_type="hls" tags="talk" homepage="https://mbcradio.tv/",MBC Radio Mauritius
 https://radio.mbconline.xyz/hls/radiomauritus.m3u8
-#EXTINF:0,aakashvani country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/aakashvani.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",aakashvani
 https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837
-#EXTINF:0,Radio S D 90.8 FM country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="96" stream_type="generic" tags="music" homepage="https://uk2.internet-radio.com/proxy/radiosdapp?mp=/stream",Radio S D 90.8 FM
 https://uk2.internet-radio.com/proxy/radiosdapp?mp=/stream
-#EXTINF:0,Antara Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/rzuke118e3quv",Antara Radio
 https://stream.zeno.fm/rzuke118e3quv
-#EXTINF:0,Suno Sharda - 90.8FM country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="added by shivam,hindi,noida,talk" homepage="https://www.sharda.ac.in/connect/radiofm",Suno Sharda - 90.8FM
 https://streamasiacdn.atc-labs.com/shardaradio.aac
-#EXTINF:0,Goldy Bhal country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="112" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/rfxzab5h3p8uv",Goldy Bhal
 https://stream.zeno.fm/rfxzab5h3p8uv
-#EXTINF:0,Hits FM 91.2 country="Nepal" countrycode="NP" language="english,hindi,nepali" codec="MP3"
+#EXTINF:-1 tvg-country="NP" tvg-language="english,hindi,nepali" country="Nepal" codec="MP3" bitrate="64" stream_type="generic" tags="music" homepage="http://www.hitsfm.com.np/",Hits FM 91.2
 https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1
-#EXTINF:0,Radio Hotstar country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiohotstar.com/logo.png" country="India" codec="MP3" bitrate="128" tags="90s,love" homepage="https://radiohotstar.com/",Radio Hotstar
 https://leo.streamerr.co/8004/stream
-#EXTINF:0,Radio Manpasand country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/radio-manpasand-hindi.jpg" country="India" codec="MP3" bitrate="256" stream_type="generic",Radio Manpasand
 https://c5.radioboss.fm:18125/stream
-#EXTINF:0,Bollywood Alka yagnik country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio",Bollywood Alka yagnik
 https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio
-#EXTINF:0,hitsofbollywood country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/hitsofbollywood.jpg" country="India" codec="MP3" bitrate="128" stream_type="aac_direct",hitsofbollywood
 https://node-08.zeno.fm/a2gyqzwpwfeuv.aac?rj-ttl=5&rj-tok=AAABc6yhYroA-BQkZAca7Yj0jA
-#EXTINF:0,radiocentral country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/radiocentral.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",radiocentral
 https://casper.radioca.st/stream
-#EXTINF:0,bhakti Sagar durga maa country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241003_181756353.jpg?alt=media&token=175d1625-9225-4539-99d0-56481348eb18" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="bhakti sagar durga maa" homepage="https://stream.zeno.fm/syu0rdutvxhvv",bhakti Sagar durga maa
 https://stream.zeno.fm/syu0rdutvxhvv
-#EXTINF:0,bbcasiannetwork country="India" countrycode="IN" language="hindi" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/bbcasiannetwork.jpg" country="India" codec="AAC+" bitrate="101" hls="1" stream_type="hls",bbcasiannetwork
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_asian_network.m3u8
-#EXTINF:0,Jaipur radio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="128" stream_type="aac_direct" tags="music" homepage="https://streamasiacdn.atc-labs.com/jaipurradio.aac",Jaipur radio
 https://streamasiacdn.atc-labs.com/jaipurradio.aac
-#EXTINF:0,Hindvani FM country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/hindvani-fm.jpg" country="India" codec="AAC" stream_type="aac_direct",Hindvani FM
 https://edge.iono.fm/xice/129_medium.aac
-#EXTINF:0,AIR Ujjain country="India" countrycode="IN" language="hindi" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="148" hls="1" homepage="http://akashvani.gov.in/",AIR Ujjain
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8
-#EXTINF:0,Tune India Radio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/09/tune-india-radio.jpg" country="India" codec="AAC" bitrate="96" stream_type="mp3_direct",Tune India Radio
 https://s2.radio.co/se5e166e2f/listen#.mp3
-#EXTINF:0,VahonFM - Vahon Hindustani Radio country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" tvg-logo="https://vahonfm.nl/wp-content/uploads/2019/04/favicon-196x196.png" country="Netherlands" codec="AAC+" bitrate="192" stream_type="generic" tags="world,dutch,hindi,music,surinam,urdu,vahon broadcasting,vahon hindustani radio,vahonfm" homepage="https://vahonfm.nl/",VahonFM - Vahon Hindustani Radio
 https://onlineradio.websoftitnepal.com/8030/stream
-#EXTINF:0,Radio Hulchul country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" tvg-logo="https://radiohulchul.nl/wp-content/uploads/2021/05/cropped-logo-1-192x192.png" country="Netherlands" codec="MP3" bitrate="320" stream_type="generic" tags="world,dutch,hindi,music,surinam,urdu" homepage="https://radiohulchul.nl/",Radio Hulchul
 https://everestcast.live-streams.nl:18015/stream
-#EXTINF:0,Bhagavad Gita Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241003_183400998.jpg?alt=media&token=a3960a7e-039e-498c-905e-2b1faa63195e" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="bhagvadgita radio" homepage="https://stream.zeno.fm/pg7cf4xyw8quv",Bhagavad Gita Radio
 https://stream.zeno.fm/pg7cf4xyw8quv
-#EXTINF:0,SunriseFM country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" tvg-logo="https://www.sunrisefm.eu/wp-content/uploads/2020/07/SunriseFM_Logo_orgineel.png" country="Netherlands" codec="MP3" bitrate="131" stream_type="generic" tags="world,dutch,hindi,music,surinam,urdu" homepage="https://www.sunrisefm.eu/",SunriseFM
 http://stream.sunrisefm.nl:9600/
-#EXTINF:0,Gulshan Radio country="United Kingdom" countrycode="GB" language="english,hindi,punjabi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english,hindi,punjabi,urdu" tvg-logo="https://gulshanradio.co.uk/GulshanRadio-UPDATE3-03(1).png" country="United Kingdom" codec="MP3" bitrate="128" tags="asian,community radio" homepage="https://gulshanradio.co.uk/",Gulshan Radio
 http://s3.voscast.com:11510/;.mp3
-#EXTINF:0,Lyca Dil se radio country="United Kingdom" countrycode="GB" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="Hindi" country="United Kingdom" codec="MP3" bitrate="192" tags="music" homepage="https://edge-ads-03-gos2.sharp-stream.com/1035.mp3",Lyca Dil se radio
 https://edge-ads-03-gos2.sharp-stream.com/1035.mp3
-#EXTINF:0,Bollywood 2000's Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="world" homepage="https://drive.uber.radio/uber/bollywood2000s/icecast.audio",Bollywood 2000's Radio
 https://drive.uber.radio/uber/bollywood2000s/icecast.audio
-#EXTINF:0,GunjanRadio country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" tags="music" homepage="https://streamasiacdn.atc-labs.com/gunjanradio.aac",GunjanRadio
 https://streamasiacdn.atc-labs.com/gunjanradio.aac
-#EXTINF:0,Supreme Master TV country="Taiwan, Province of China" countrycode="TW" language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" codec="MP3"
+#EXTINF:-1 tvg-country="TW" tvg-language="arabic,chinese,english,hindi,korean,mandarin,russian,spanish,thai,vietnamese" country="Taiwan, Province of China" codec="MP3" bitrate="128" tags="animal,art,culture,education,entertainment,environment,health,international,spiritual,worldpeace" homepage="https://suprememastertv.com/",Supreme Master TV
 https://radio.suprememastertv.com/128K
-#EXTINF:0,Sportify bollywood workout country="United Arab Emirates" countrycode="AE" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="hindi" country="United Arab Emirates" codec="MP3" bitrate="128" tags="music" homepage="https://drive.uber.radio/uber/sportifybollywood/icecast.audio",Sportify bollywood workout
 https://drive.uber.radio/uber/sportifybollywood/icecast.audio
-#EXTINF:0,Pew Hits Desi country="India" countrycode="IN" language="bollywood,desi,english,hindi,pew,pewhits,pewhitsdesi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="bollywood,desi,english,hindi,pew,pewhits,pewhitsdesi" country="India" codec="MP3" bitrate="128" tags="world" homepage="http://130.210.5.45:8002/pewhitsdesi",Pew Hits Desi
 https://pewhits.duckdns.org/stream/pewhitsdesi
-#EXTINF:0,Sportify bollywood workout radio country="United Arab Emirates" countrycode="AE" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="hindi" country="United Arab Emirates" codec="MP3" bitrate="128" tags="music" homepage="https://2.mystreaming.net/uber/sportifybollywood/icecast.audio",Sportify bollywood workout radio
 https://2.mystreaming.net/uber/sportifybollywood/icecast.audio
-#EXTINF:0,Radio Khushi country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="64" tags="music" homepage="https://stream.zeno.fm/etf3x2h5rrhvv",Radio Khushi
 https://stream.zeno.fm/etf3x2h5rrhvv
-#EXTINF:0,Radio Saptarang country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC" bitrate="64" stream_type="generic" homepage="https://stream-58.zeno.fm/ttcsc4tf8yzuv",Radio Saptarang
 https://stream-58.zeno.fm/ttcsc4tf8yzuv
-#EXTINF:0,CHAH "My Radio 580" Edmonton， AB country="Canada" countrycode="CA" language="english,hindi,mandarin,punjabi,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english,hindi,mandarin,punjabi,tagalog" country="Canada" codec="MP3" bitrate="70" stream_type="mp3_direct" tags="multicultural,multilingual" homepage="https://www.myradio580.com/",CHAH "My Radio 580" Edmonton, AB
 https://ais-sa1.streamon.fm/7681_64k.mp3
-#EXTINF:0,Radio sgmasti country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="music" homepage="https://streamasiacdn.atc-labs.com/radiosgmasti.aac",Radio sgmasti
 https://streamasiacdn.atc-labs.com/radiosgmasti.aac
-#EXTINF:0,Papa John's Pizza Pakistan country="Pakistan" countrycode="PK" language="english,hindi,sindhi,spanish,tamil,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,sindhi,spanish,tamil,urdu" tvg-logo="https://media.licdn.com/dms/image/C4D0BAQEI7mldY8HjDQ/company-logo_200_200/0/1646142095845/papajohnspk_logo?e=2147483647&v=beta&t=RFodNsVeiGcT4jU520HdsgjnHcfRiyJMk0WoLbBQ4XY" country="Pakistan" codec="MP3" bitrate="48" stream_type="generic" homepage="https://www/papajohns.com.pk",Papa John's Pizza Pakistan
 http://162.252.85.85:7086/
-#EXTINF:0,Easy 96 Radio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/06/easy-96-radio.jpg" country="India" codec="AAC" bitrate="64" stream_type="generic",Easy 96 Radio
 https://ice8.securenetsystems.net/EASY96
-#EXTINF:0,Shripad Radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" tvg-logo="https://liveradios.in/wp-content/uploads/shripad-radio.jpg" country="India" codec="MP3" bitrate="48" stream_type="generic" homepage="https://liveradios.in/shripad-radio.html",Shripad Radio
 http://shripadradio.radioca.st:8020/stream
-#EXTINF:0,Rajeev Dixit Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241003_175531382.jpg?alt=media&token=a0854e5e-7d99-4967-81a8-dbe725c88d79" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="rajeev dixit" homepage="https://stream.zeno.fm/heqderzet68uv",Rajeev Dixit Radio
 https://stream.zeno.fm/heqderzet68uv
-#EXTINF:0,radiorang country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/radiorang.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",radiorang
 https://stream.zeno.fm/n58tt09cqchvv
-#EXTINF:0,Akashvani Dharamshala 103.4 FM country="India" countrycode="IN" language="hindi" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/02/air-dharmasala.jpg" country="India" codec="MP3" bitrate="127" hls="1" stream_type="hls",Akashvani Dharamshala 103.4 FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio165/playlist.m3u8
-#EXTINF:0,bollywood Sonu nigam country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://streaming.exclusive.radio/uber/bollywoodsonunigam/icecast.audio",bollywood Sonu nigam
 https://streaming.exclusive.radio/uber/bollywoodsonunigam/icecast.audio
-#EXTINF:0,Asian Star Radio country="United Kingdom" countrycode="GB" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="hindi" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://radio.canstream.co.uk:9067/live.mp3",Asian Star Radio
 https://radio.canstream.co.uk:9067/live.mp3
-#EXTINF:0,Bollywood Diwali party country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywooddiwali/icecast.audio",Bollywood Diwali party
 https://drive.uber.radio/uber/bollywooddiwali/icecast.audio
-#EXTINF:0,Radio Dhwani country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/radio-dhwani.jpg" country="India" codec="MP3" stream_type="mp3_direct",Radio Dhwani
 https://static.s123-cdn-static-c.com/uploads/2568273/normal_5d8ba39d1261c.mp3
-#EXTINF:0,Jesus Alive Radio country="India" countrycode="IN" language="english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" tvg-logo="https://2.bp.blogspot.com/--Sf8_YR_-1g/W0wmoSHSHMI/AAAAAAAAABw/CMaNnJnUrcIg-u1p6CT2AcUbowJ8vWFKQCK4BGAYYCw/s1600/IMG-20180715-WA0000.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="english worship radio,jesus alive radio,jesus hindi,online christian radio,punjabi" homepage="http://stream.zenolive.com/qyb8s75nsceuv",Jesus Alive Radio
 http://stream.zenolive.com/qyb8s75nsceuv
-#EXTINF:0,AIR Alwar country="India" countrycode="IN" language="english,hindi" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" tvg-logo="https://prasarbharati.gov.in/wp-content/uploads/2020/04/cropped-pblogo-180x180.png" country="India" codec="MP3" bitrate="126" hls="1" stream_type="hls" tags="drama,infotainment,music,news" homepage="https://prasarbharati.gov.in/",AIR Alwar
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8
-#EXTINF:0,Universal Health Radio (हिन्दी) country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://universalhealthradio.org/favicon.png" country="India" codec="MP3" tags="cdc,education,fda,health,hindi,news,public health,who" homepage="https://universalhealthradio.org/",Universal Health Radio (हिन्दी)
 https://radio.universalhealthradio.org/uhr-hi.mp3
-#EXTINF:0,brisvaani country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/brisvaani.jpg" country="India" codec="MP3" bitrate="96" stream_type="generic",brisvaani
 http://centova71.instainternet.com/proxy/brisvaaniradio?mp=/stream
-#EXTINF:0,anantradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/anantradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",anantradio
 https://node-27.zeno.fm/rzuke118e3quv?rj-ttl=5&rj-tok=AAABcTlCgAwAy6eEPdjo1Hgv7g
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (AAC+) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="AAC+" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
-#EXTINF:0,Radio Sangam country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" tvg-logo="https://www.radiosangam.nl/wp-content/uploads/2016/02/260pxlogo.png" country="Netherlands" codec="MP3" bitrate="128" tags="bollywood,dutch,hindi,music,surinam,urdu" homepage="https://www.radiosangam.nl/",Radio Sangam
 https://mediaserv68.live-streams.nl:8067/stream
-#EXTINF:0,radiozindagi country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/radiozindagi.jpg" country="India" codec="MP3" bitrate="48" stream_type="generic",radiozindagi
 https://us9.maindigitalstream.com/ssl/RadioZindagi
-#EXTINF:0,Sripad Radio country="India" countrycode="IN" language="Hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi" country="India" codec="MP3" bitrate="48" tags="music" homepage="https://shripadradio.radioca.st/",Sripad Radio
 https://shripadradio.radioca.st/
-#EXTINF:0,ujalaradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/ujalaradio.jpg" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct",ujalaradio
 https://server4.ujala.nl/stream/2/listen.mp3
-#EXTINF:0,tuneindiaradio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/tuneindiaradio.jpg" country="India" codec="AAC" bitrate="96" stream_type="generic",tuneindiaradio
 https://s2.radio.co/se5e166e2f/listen
-#EXTINF:0,Radio Olive Kids country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/Radio-Olive-Kids.png" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct",Radio Olive Kids
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_CLUB_S04AAC.aac
-#EXTINF:0,Radio XL 1296 country="United Kingdom" countrycode="GB" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="hindi" country="United Kingdom" codec="MP3" bitrate="128" stream_type="icecast" tags="music" homepage="https://xlradio.co.uk:8000/",Radio XL 1296
 https://xlradio.co.uk:8000/
-#EXTINF:0,Indian link radio country="Australia" countrycode="AU" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="hindi" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://indianlink1.radioca.st/",Indian link radio
 https://indianlink1.radioca.st/
-#EXTINF:0,Radio Active 90.4 FM country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/05/radio-active-90-4-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Radio Active 90.4 FM
 https://stream.zeno.fm/xwhhyc5nyk8uv
-#EXTINF:0,indifun country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/indiafun.jpg" country="India" codec="MP3" bitrate="128",indifun
 http://indifun.net:7000/;
-#EXTINF:0,Radio Srinagar country="Netherlands" countrycode="NL" language="dutch,hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,hindi,urdu" country="Netherlands" codec="MP3" bitrate="128" stream_type="icecast" tags="world,dutch,hindi,music,surinam,urdu" homepage="https://www.radiosrinagar.nl/",Radio Srinagar
 http://streaming01.x-6.nl:8000/
-#EXTINF:0,Suno FM country="United Arab Emirates" countrycode="AE" language="hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="hindi,urdu" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="1024,suno fm" homepage="https://suno1024.com/",Suno FM
 http://51.255.235.165:5476/
-#EXTINF:0,Radio Shruti country="Suriname" countrycode="SR" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="SR" tvg-language="hindi" country="Suriname" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="music" homepage="https://rs.suricloud.com/radio/8000/radio.mp3",Radio Shruti
 https://rs.suricloud.com/radio/8000/radio.mp3
-#EXTINF:0,bolly923fm country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/bolly923fm.jpg" country="India" codec="AAC" bitrate="256" stream_type="generic",bolly923fm
 https://stream.zeno.fm/k4hwu4qa4qzuv
-#EXTINF:0,Bradford Asian Radio country="United Kingdom" countrycode="GB" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="hindi" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://cast1.asurahosting.com/proxy/bradford/stream",Bradford Asian Radio
 https://cast1.asurahosting.com/proxy/bradford/stream
-#EXTINF:0,Bollywood Armaan malik country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio",Bollywood Armaan malik
 https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio
-#EXTINF:0,Radio Audio country="Nepal" countrycode="NP" language="hindi,nepali" codec="MP3"
+#EXTINF:-1 tvg-country="NP" tvg-language="hindi,nepali" country="Nepal" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,music,pop" homepage="https://www.aradioaudio.com/",Radio Audio
 https://stream.zeno.fm/fvrx47wpg0quv
-#EXTINF:0,Taal Radio country="Canada" countrycode="CA" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="MP3" bitrate="128" tags="music" homepage="http://radio.punjabrocks.com:9998/taal",Taal Radio
 http://radio.punjabrocks.com:9998/taal
-#EXTINF:0,Bollywood Vishal Shekhar country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodvishalandshekhar/icecast.audio",Bollywood Vishal Shekhar
 https://drive.uber.radio/uber/bollywoodvishalandshekhar/icecast.audio
-#EXTINF:0,Bollywood Neha kakkar country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music" homepage="https://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio",Bollywood Neha kakkar
 https://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio
-#EXTINF:0,Roq Raw Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/roq-raw-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct",Roq Raw Radio
 https://mystation.micast.media/radio/8090/radio.mp3
-#EXTINF:0,Mantras Radio Art country="India" countrycode="IN" language="english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="english,hindi" country="India" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="http://air.radioart.online/",Mantras Radio Art
 http://air.radioart.online/hMantras.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
-#EXTINF:0,Rangeela Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="192" stream_type="generic" homepage="http://rangeelaradio.net/",Rangeela Radio
 https://rangeelaradio.radioca.st/;
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (MP3) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3
-#EXTINF:0,Radio Gyansthali 89.6 FM country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="added by shivam,world,community radio,music" homepage="http://ngmgonda.org/",Radio Gyansthali 89.6 FM
 https://streamasiacdn.atc-labs.com/gyansthali.aac
-#EXTINF:0,Radio Azad country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/radio-azad.jpg" country="India" codec="MP3" bitrate="320" stream_type="generic",Radio Azad
 https://usa2.fastcast4u.com/proxy/jgivvimk?mp=/1
-#EXTINF:0,Radio Kalighat fm country="Canada" countrycode="CA" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="MP3" bitrate="128" tags="music" homepage="https://stream-166.zeno.fm/60ef4p33vxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGVmNHAzM3Z4cXV2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjNINXZicmozVFY2Uy1iTU5oS3h4anciLCJpYXQiOjE",Radio Kalighat fm
 https://stream-166.zeno.fm/60ef4p33vxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGVmNHAzM3Z4cXV2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjNINXZicmozVFY2Uy1iTU5oS3h4anciLCJpYXQiOjE
-#EXTINF:0,Golden Voice Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzM3NxZW1ld3JnMHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9Rd195TnIyUjVXa3JWVlV5TjNLV3ciLCJpYXQiOjE",Golden Voice Radio
 https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzM3NxZW1ld3JnMHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9Rd195TnIyUjVXa3JWVlV5TjNLV3ciLCJpYXQiOjE
-#EXTINF:0,Radio Virsa country="Canada" countrycode="CA" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="MP3" bitrate="96" stream_type="generic" tags="music" homepage="https://stream.zeno.fm/25h82wv629duv",Radio Virsa
 https://stream.zeno.fm/25h82wv629duv
-#EXTINF:0,aasmanradio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/aasmanradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct",aasmanradio
 https://aasman_radio.ice.infomaniak.ch/aasmanradio.mp3
-#EXTINF:0,Radio Khushkhabri country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/radio-khushkhabri.jpg" country="India" codec="MP3" bitrate="128",Radio Khushkhabri
 http://edge-audio-03-gos2.sharp-stream.com/khushkhabri.mp3
-#EXTINF:0,Masalabeats Toronto country="Canada" countrycode="CA" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="hindi" country="Canada" codec="MP3" bitrate="128" tags="music" homepage="http://usa10.fastcast4u.com:7070/",Masalabeats Toronto
 http://usa10.fastcast4u.com:7070/
-#EXTINF:0,Shuddh Desi Radio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/shuddh-desi-radio.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic",Shuddh Desi Radio
 https://streamer.radio.co/se30891e37/listen
-#EXTINF:0,West Indian Vibes Radio country="India" countrycode="IN" language="hindi" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/west-Indian-Vibes.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",West Indian Vibes Radio
 https://s6.citrus3.com:8396/stream
-#EXTINF:0,unity101 country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/unity101.jpg" country="India" codec="MP3",unity101
 https://ssl.canstream.co.uk:8701/live.mp3
-#EXTINF:0,suvidharadio country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/suvidharadio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",suvidharadio
 https://my.ssl-stream.com/Suvidha_Radio
-#EXTINF:0,ebcradio country="India" countrycode="IN" language="hindi" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/ebcradio.jpg" country="India" codec="AAC+" bitrate="64",ebcradio
 https://ice7.securenetsystems.net/WWTR?
-#EXTINF:0,amorfm country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/amorfm.jpg" country="India" codec="MP3" bitrate="192",amorfm
 https://amorfm_192.streampartner.nl/stream
-#EXTINF:0,funasia country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/funasia.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",funasia
 https://funasia.streamguys1.com/live-1?_=1596332823914
-#EXTINF:0,Puerile awaz 107.8FM country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="174" stream_type="mp3_direct" tags="music" homepage="https://icecast.bkwsu.eu/radio-awaz-pune.mp3",Puerile awaz 107.8FM
 https://icecast.bkwsu.eu/radio-awaz-pune.mp3
-#EXTINF:0,Radio Welcome 90.8fm country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" country="India" codec="MP3" bitrate="96" stream_type="generic" homepage="https://radiowelcomecrs.blogspot.com/",Radio Welcome 90.8fm
 https://stream.zeno.fm/2tm4yz0pvxhvv
-#EXTINF:0,radioazad country="India" countrycode="IN" language="hindi" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com/images/radioazad.jpg" country="India" codec="MP3",radioazad
 https://edge.mixlr.com/channel/uaphi
-#EXTINF:0,radiomadhuban country="India" countrycode="IN" language="hindi" codec="OGG"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi" tvg-logo="https://radiosindia.com//images/radiomadhuban.jpg" country="India" codec="OGG" stream_type="ogg",radiomadhuban
 https://icecast.bkwsu.eu:8443/radiomadhuban.ogg

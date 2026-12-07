@@ -766,20 +766,9 @@
                 if (e.target.closest && e.target.closest('.spp-mini-timerbtn')) {
                     return;
                 }
-                // 展开箭头单击：1572 起优先「进入分栏形态」；1575 起两个方向都由
-                // enterMainSplit() 接管 —— h 方向是左栏主界面 + 右栏极简页，
-                // v 方向是全屏极简页的 pl-fold-split 上下分栏（旋转时不经过满屏）。
-                // 只有「几何放不下 / 未登录」才返回 false，此时退回打开普通全屏极简页。
-                if (e.target.closest('.spp-mini-expand')) {
-                    if (window.PureListen && typeof window.PureListen.enterMainSplit === 'function'
-                        && window.PureListen.enterMainSplit()) {
-                        return;
-                    }
-                    if (_sppState.station) window.openStationPlayerPage(_sppState.station, _sppState.index);
-                    return;
-                }
-                // 主体单击直接进播放页：去掉双击判定和 300ms 延迟（播放键/台标/收藏/定时各有独立分支）
-                if (_sppState.station) window.openStationPlayerPage(_sppState.station, _sppState.index);
+                // 展开箭头 / 主体单击：播放页已移除，迷你条只保留播放/收藏/定时控制。
+                if (e.target.closest('.spp-mini-expand')) return;
+                return;
             });
             // 监听 playIcon 的 playing 状态，同步到迷你条
             var _playIcon = document.getElementById('playIcon');
@@ -934,12 +923,9 @@
     };
 
 
-    // 1394（用户插入）：浮动播放页已移除——「呼出」动作全部由极简播放页（PureListen）接管。
-    // 原调用点（迷你条双击/展开箭头、分类卡片、历史直连等）统一走此入口，改为打开极简播放页；
-    // VIP 门控移到极简页内容层（AI 简介 / 相似电台推荐），呼出本身不再设 VIP 闸门。
-    window.openStationPlayerPage = function(station, index) {
-        if (window.PureListen && typeof window.PureListen.open === 'function') window.PureListen.open();
-    };
+    // 浮动播放页与极简三页（封面/信息/相似）均已移除。
+    // 原调用点（迷你条、分类卡片、历史直连等）统一走此入口，现为空实现，仅保留兼容。
+    window.openStationPlayerPage = function(station, index) { /* 播放页已移除，控制留在迷你条 */ };
 
     window.closeStationPlayerPage = function() {
         // 浮动播放页已移除；保留空实现兼容旧调用方（gesture-handler 下滑收起等）

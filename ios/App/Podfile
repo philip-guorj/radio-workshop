@@ -12,7 +12,7 @@ def capacitor_pods
   pod 'Capacitor', :path => '../../node_modules/@capacitor/ios'
   pod 'CapacitorCordova', :path => '../../node_modules/@capacitor/ios'
   pod 'CapacitorCommunitySqlite', :path => '../../node_modules/@capacitor-community/sqlite'
-
+  pod 'CapacitorGeolocation', :path => '../../node_modules/@capacitor/geolocation'
 end
 
 target 'App' do
@@ -27,6 +27,9 @@ post_install do |installer|
   installer.pods_project.targets.each do |target|
     target.build_configurations.each do |config|
       config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      # 真机安装校验：内嵌 framework 的 Bundle ID 必须与主 App 不同，
+      # 否则 iOS 17+ 会拒绝安装（DuplicateIdentifier / MIInstallerErrorDomain 57）。
+      config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = "org.cocoapods.#{target.name}"
     end
   end
 end

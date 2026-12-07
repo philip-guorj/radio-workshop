@@ -38,8 +38,8 @@
     gwLabel: { zh: '当前通道', en: 'Gateway' },
     introTitle: { zh: '按类型整理的电台清单', en: 'Radio lists, curated by type' },
     introDesc: {
-      zh: '电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率等元数据）。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。',
-      en: 'Station packs are M3U / JSON lists (name, country, language, tags, bitrate...). Add packs to the cart, check out once, download each file and import under Me → Import Stations. Stations come from broadcasters’ own public endpoints, not hosted.'
+      zh: '电台清单包是 M3U / JSON 文件（含台名/国家/语言/标签/码率/台标等元数据）。M3U 采用标准 IPTV 扩展属性（tvg-country / tvg-language / tvg-logo），除导入 App 外，也能直接拖进 VLC、Kodi、IPTVnator 播放。选好需要的包加入购物车，一次结算后逐个下载，在 App「我的 → 导入清单」导入即可收听。台目来自电台自身公开端点，非托管。',
+      en: 'Station packs are M3U / JSON lists (name, country, language, tags, bitrate, logo...). The M3U files use standard IPTV attributes (tvg-country / tvg-language / tvg-logo), so they also open directly in VLC, Kodi or IPTVnator. Add packs to the cart, check out once, download each file and import under Me → Import Stations. Stations come from broadcasters’ own public endpoints, not hosted.'
     },
     pricingNote: {
       zh: '按电台数定价：全库 ¥99 · 5000 台 ¥10 · 2000 台 ¥5 · 200–500 台 ¥1 · 100–200 台 ¥0.5 · 不足 100 台 ¥0.1（免费包除外）。音乐类包 ≥¥1。每包标注普通 / 无损电台数量。',
@@ -112,8 +112,8 @@
     bundleJson: { zh: '合并下载 .json', en: 'Combined .json' },
     bundleNote: { zh: '已按流地址去掉重复电台；原有逐包下载仍可用。', en: 'Duplicate streams removed by URL; per-pack downloads still available.' },
     dlHint: {
-      zh: '导入方法：把文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入清单」→ 选此文件。字幕码在「我的 → 激活字幕」输入。',
-      en: 'Save the file to your phone’s Files app → open RadioWorkshop → Me → Import Stations. Enter subtitle codes under Me → Activate Subtitles.'
+      zh: '导入方法：把文件存入手机「文件」App → 打开电台工坊 → 「我的 → 导入清单」→ 选此文件。字幕码在「我的 → 激活字幕」输入。M3U 与 JSON 内容等价，下一种即可（M3U 体积更小、VLC / Kodi 也能直接打开）。',
+      en: 'Save the file to your phone’s Files app → open RadioWorkshop → Me → Import Stations. Enter subtitle codes under Me → Activate Subtitles. M3U and JSON carry the same stations — grab either one (M3U is smaller and opens directly in VLC / Kodi).'
     },
     dlGenerated: { zh: '✅ 下载已解锁', en: '✅ Downloads unlocked' },
     gatewayNotConfig: { zh: '⏳ 支付通道未配置', en: '⏳ Payment gateway not configured' },
@@ -703,6 +703,47 @@
       applyStatic(); buildChips(); buildSubSelect(); render(); renderCart();
     };
   });
+
+  // ── 明暗主题切换 ──
+  // 未手动选过时跟随系统（靠 CSS 的 prefers-color-scheme），点了才写 data-theme 覆盖，
+  // 并存 localStorage；首帧套用逻辑在 index.html 的 <head> 内联脚本里（防闪）。
+  (function initTheme() {
+    var mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+    function systemIsLight() { return !!(mql && mql.matches); }
+    function current() {
+      return document.documentElement.getAttribute('data-theme') || (systemIsLight() ? 'light' : 'dark');
+    }
+    function paint() {
+      var isLight = current() === 'light';
+      var btn = $('theme-toggle');
+      if (!btn) return;
+      var icon = btn.querySelector('.theme-icon');
+      if (icon) icon.textContent = isLight ? '☀️' : '🌙';
+      btn.setAttribute('aria-label', isLight ? '切换到暗色主题' : '切换到浅色主题');
+      btn.setAttribute('title', isLight ? '切换到暗色主题' : '切换到浅色主题');
+      // 同步浏览器地址栏/顶栏配色，避免与页面撞色
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', isLight ? '#f4f5f8' : '#0d0f14');
+    }
+    var btn = $('theme-toggle');
+    if (btn) {
+      btn.onclick = function () {
+        var next = current() === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('rw-theme', next); } catch (e) {}
+        paint();
+      };
+    }
+    // 用户没手动选过时，系统切换主题要跟着变
+    if (mql && mql.addEventListener) {
+      mql.addEventListener('change', function () {
+        var saved = null;
+        try { saved = localStorage.getItem('rw-theme'); } catch (e) {}
+        if (!saved) paint();
+      });
+    }
+    paint();
+  })();
 
   loadCart(); loadRecentOrders(); applyStatic();
   var initial = document.querySelector('#lang-toggle button[data-lang="' + lang + '"]');

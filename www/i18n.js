@@ -1,6 +1,6 @@
 /**
  * RadioWorkshop · 界面文案（zh / en）
- * 独立项目，不复用寰宇听风 i18n-manager。
+ * 独立项目，不复用上游项目 i18n-manager。
  */
 (function (global) {
   'use strict';

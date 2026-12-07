@@ -1,50 +1,50 @@
 #EXTM3U
 # PACK: 越南电台包
-#EXTINF:0,KALI SAIGON country="Vietnam" countrycode="VN" codec="AAC+"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="AAC+" bitrate="32" stream_type="icecast" tags="news",KALI SAIGON
 https://ice5.securenetsystems.net:80/KALI
-#EXTINF:0,VOV Giao thông Hà Nội country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" tvg-language="vietnamese" tvg-logo="https://sf.ex-cdn.com/vovgiaothong.vn/v0.1.1/templates/themes/images/logo.svg" country="Vietnam" codec="UNKNOWN" bitrate="233" hls="1" stream_type="hls" tags="music,news,talk,traffic,traffic information,traffic news" homepage="https://vovgiaothong.vn/",VOV Giao thông Hà Nội
 https://play.vovgiaothong.vn/live/gthn/playlist.m3u8
-#EXTINF:0,VIET WASHINGTON DC country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="96" stream_type="generic" tags="news",VIET WASHINGTON DC
 http://varadio.serverroom.net:7968/
-#EXTINF:0,VOV GT HCM country="Vietnam" countrycode="VN" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="UNKNOWN" bitrate="253" hls="1" stream_type="hls" tags="news",VOV GT HCM
 https://play.vovgiaothong.vn/live/gthcm/playlist.m3u8
-#EXTINF:0,VOV1 country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="VN" tvg-language="vietnamese" country="Vietnam" codec="AAC" bitrate="256" hls="1" stream_type="hls" tags="government,news" homepage="https://vov1.vov.gov.vn/",VOV1
 https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
-#EXTINF:0,ZING BOLERO country="Vietnam" countrycode="VN" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="UNKNOWN" hls="1" stream_type="hls" tags="pop",ZING BOLERO
 https://vnno-ne-3-tf-multi-playlist-zmp3.zmdcdn.me/BJ7DyJjfG_E/zhls/playback-realtime/audio/5bace800d4453d1b6454/audio.m3u8
-#EXTINF:0,RFI Tiếng Việt country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="news",RFI Tiếng Việt
 https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3
-#EXTINF:0,FM HANOI 90 MHz country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="320" stream_type="icecast" homepage="http://e.mytuner-radio.com/embed/hanoi90-495426",FM HANOI 90 MHz
 http://14.162.146.90:8000/HANOI90
-#EXTINF:0,M Radio Vietnam country="Vietnam" countrycode="VN" codec="AAC"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="AAC" bitrate="64" stream_type="generic" tags="pop",M Radio Vietnam
 https://stream-155.zeno.fm/4q7y9hvkp2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0cTd5OWh2a3AyenV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImlpeGFsbUNWVE51cGxub1h2eE9NTmciLCJpYXQiOjE3MzE1NTExNjIsImV4cCI6MTczMTU1MTIyMn0.RQUqatQ8CtSaIcvH9kT1xRfeuptGIM13jzFd-2SehU0&aw_0_req_lsid=8196d2c78a734f244852a3f8bbbecbcb
-#EXTINF:0,FM HANOI 96 MHz country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="320" stream_type="icecast" homepage="http://e.mytuner-radio.com/embed/hanoi96-495538",FM HANOI 96 MHz
 http://222.252.21.96:8000/HANOI96
-#EXTINF:0,Vietnamese National People country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" country="Vietnam" codec="MP3" bitrate="48" stream_type="generic" tags="news",Vietnamese National People
 http://c13.radioboss.fm:8127/stream
-#EXTINF:0,Cherry Radio Music 247 country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="128" stream_type="generic" tags="pop",Cherry Radio Music 247
 https://stream-176.zeno.fm/umt5gqmg3reuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1bXQ1Z3FtZzNyZXV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkNZUXVUREM3VGNtTjEyblNnR0x4UkEiLCJpYXQiOjE3Mjk3NDI5MzAsImV4cCI6MTcyOTc0Mjk5MH0.nXD9Wgj-wiNAqBZ-Pdh_3sfnI3b-Nsa4DwbcZgO1o5I&adtonosListenerId=01JAYBBMWV0MGTJKRSBW480E4Z
-#EXTINF:0,KC Radio Asia 80s & 90s country="Vietnam" countrycode="VN" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="VN" tvg-language="english" country="Vietnam" codec="MP3" bitrate="128" homepage="https://kcradio.asia/",KC Radio Asia 80s & 90s
 https://kcradio.asia/stream/80s90s
-#EXTINF:0,CHẠM RADIO country="Vietnam" countrycode="VN" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="UNKNOWN" hls="1" stream_type="hls" tags="pop",CHẠM RADIO
 https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/j20SDlO5EQk/zhls/playback-realtime/audio/59a2ee0ed24b3b15625a/audio.m3u8
-#EXTINF:0,Hà Nội Community Radio country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" tvg-logo="https://images.squarespace-cdn.com/content/v1/601bd240e83c0b6ba8b2b046/48b08f2f-c433-4c60-9f6e-e079c1f3d128/HCR+Logo+White+Background.png" country="Vietnam" codec="MP3" bitrate="160" stream_type="generic" tags="community radio,live music" homepage="https://www.hanoicommunityradio.com/",Hà Nội Community Radio
 https://ha-noi-community-radio.radiocult.fm/stream
-#EXTINF:0,99.8 Radio country="Vietnam" countrycode="VN" language="vietnamese" codec="MP3"
+#EXTINF:-1 tvg-country="VN" tvg-language="vietnamese" country="Vietnam" codec="MP3" bitrate="128" tags="news,oldies,pop,talk",99.8 Radio
 https://stream.zeno.fm/jxniabwipmhtv
-#EXTINF:0,VIET RADIO 1560 country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="256" stream_type="generic" tags="news",VIET RADIO 1560
 http://71.4.56.20/3rdout/radio.hou.std2/icecast.audio
-#EXTINF:0,Saigon Houston AM900 country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="32" stream_type="generic" tags="news",Saigon Houston AM900
 http://142.4.215.82:8070/stream?type=http&nocache=151
-#EXTINF:0,TNT Atlanta Radio country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="64" stream_type="generic" tags="news",TNT Atlanta Radio
 https://cast4.servcast.net/proxy/longpham2/stream
-#EXTINF:0,VOV2 (HD + for copyrighted contents) country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" tvg-language="vietnamese" country="Vietnam" codec="UNKNOWN" bitrate="72" hls="1" tags="music,sports" homepage="https://vov2.vov.vn/",VOV2 (HD + for copyrighted contents)
 https://audio-lss.vov.vn/live/vov2.m3u8
-#EXTINF:0,VOV GTHN (HD + for copyrighted contents) country="Vietnam" countrycode="VN" language="vietnamese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="VN" tvg-language="vietnamese" country="Vietnam" codec="UNKNOWN" bitrate="72" hls="1" tags="music,sports,traffic news" homepage="https://vovgiaothong.vn/",VOV GTHN (HD + for copyrighted contents)
 https://tfx70gr4nhct1gwzdrcttfa5urmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8
-#EXTINF:0,RVA Vietnamese country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" tvg-logo="https://livestream.rvasia.org:8443/rvalogo.png" country="Vietnam" codec="MP3" bitrate="64" homepage="https://livestream.rvasia.org:8443/",RVA Vietnamese
 https://livestream.rvasia.org:8443/Vietnamese.mp3
-#EXTINF:0,Little Saigon Radio country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="128" stream_type="generic" tags="news",Little Saigon Radio
 https://stream-148.zeno.fm/kxynzu2qe7duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJreHluenUycWU3ZHV2IiwiaG9zdCI6InN0cmVhbS0xNDguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IklCSlYyMXNuVC02QUFEWTVhQTUxWmciLCJpYXQiOjE3Mjk4MzExMTcsImV4cCI6MTcyOTgzMTE3N30.MnLyarUeN7gD-e-g1fZiD0UQWGzpIaPx7o3vYOhQCfk
-#EXTINF:0,L0ves0n9scafe country="Vietnam" countrycode="VN" codec="MP3"
+#EXTINF:-1 tvg-country="VN" country="Vietnam" codec="MP3" bitrate="128" stream_type="generic" tags="pop",L0ves0n9scafe
 http://listen.57fm.com/lscafe

@@ -1,1020 +1,1020 @@
 #EXTM3U
 # PACK: 科技电台包
-#EXTINF:0,📻 Radio Reccord Deep country="France" countrycode="FR" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqA_WHPybhM-WdsX_Qk-rdHqf9-UyfviwFTPx1mdag-c9R8M_l4M_yHFjysmB0MVBikiKBYCZCAAP-k-Lyin7TPsrcVo4WS4yfgFUgm4DaIg9rbIQ13D75a6oKRnPkhGJJSUWoiC8ECIC9pXKopdWMLBiIJy_Azm-OVmKx-10dE68lk3LJFhGrSYL4/s1600/Capture%20d%E2%80%99%C3%A9cran_2024-11-20_09-31-58.png" country="France" codec="AAC" stream_type="aac_direct" tags="deep,house,deep techno" homepage="https://multimedias.karibshebdo.info/radios-web/record-deep",📻 Radio Reccord Deep
 http://radiorecord.hostingradio.ru/deep96.aacp
-#EXTINF:0,ROminimal Radio country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://rominimal.club/images/logo.png" country="United Kingdom" codec="AAC" bitrate="320" stream_type="generic" tags="deep minimal,electronic,microhouse,minimal techno,minimal techno mixes,rominimal" homepage="https://rominimal.club/",ROminimal Radio
 https://r4.rominimal.club/listen/rominimal.club/radio2.m4a
-#EXTINF:0,📻 Reccord Techno country="France" countrycode="FR" language="Russian" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="Russian" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiI5_Myi5uOecneUImHJK8q-e0Io_-5O-gV_OnFXXNqLUgmNsSFvXsopp4uVR78Xiwo2vaQNk8EU8Z7LO-rKfES0PaKMs-JIxUTtGa2U1DzGnJHFYl_xE46dh5XEekozg0QLbzZHKRWbLMNqh7-gIBUSWsZE-GayFYEv5tIApyEkBPf4rAUntjFT2n9/s1600/Capture%20d%E2%80%99%C3%A9cran_2024-12-08_09-03-57.png" country="France" codec="AAC" stream_type="aac_direct" tags="techno" homepage="https://radiosweb.karibshebdo.info/radios-web/reccord-techno",📻 Reccord Techno
 https://radiorecord.hostingradio.ru/techno96.aacp
-#EXTINF:0,Laurent DINE IGLESIAS country="France" countrycode="FR" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" tvg-logo="https://milleniumfm.fr/wp-content/uploads/2023/01/Millenium-Vinyl-1280x768-3-e1673027437588.jpg" country="France" codec="MP3" bitrate="128" tags="dance,electronic,electro latino,electro pop,french touch,hits,house,techno" homepage="https://milleniumfm.fr/",Laurent DINE IGLESIAS
 https://radio7.pro-fhi.net:19141/milleniumfm.mp3
-#EXTINF:0,pure fm - berlins electronic radio country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" tags="electronic,house,techno" homepage="https://pure-fm.de/",pure fm - berlins electronic radio
 http://purefm.radionetz.de/purefm-bln.mp3
-#EXTINF:0,Radio Disco Party - Club country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,techno,trance" homepage="https://discoparty.pl/",Radio Disco Party - Club
 https://s3.slotex.pl/shoutcast/7354/stream
-#EXTINF:0,Music Radio country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://musicradio.ai/wp-content/uploads/2025/03/logo_musicradio.jpg" country="France" codec="MP3" bitrate="192" tags="chillout,chillout+lounge,club house,cool jazz,disco funk,easy listening,easy music,electronic,entertainment,funk,funky,funky house,hits,house,jazz,música pop,new releases,nu-jazz,piano jazz,pop dance,pop en español e inglés,pop en inglés,pop music,pop rock,popular,smooth jazz,soulful house,tech house,top hits" homepage="https://musicradio.ai/",Music Radio
 https://radio.musicradio.ai/listen/musicradio.ai/radio.mp3
-#EXTINF:0,Rinse UK country="United Kingdom" countrycode="GB" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://i1.sndcdn.com/avatars-HFUM5iVBOYInWEED-oro7Vg-t200x200.jpg" country="United Kingdom" codec="AAC+" bitrate="128" stream_type="generic" tags="dance,electronic,garage,grime,house,techno,uk funky,uk garage,uk grime" homepage="https://www.rinse.fm/channels/uk/",Rinse UK
 https://admin.stream.rinse.fm/proxy/rinse_uk/stream
-#EXTINF:0,1.FM - Deep House Radio country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="house,techno" homepage="http://www.1.fm/",1.FM - Deep House Radio
 http://strm112.1.fm/deephouse_mobile_mp3
-#EXTINF:0,Модель для сборки country="Russia" countrycode="RU" language="Russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="https://cdn-profiles.tunein.com/s144846/images/logog.jpg" country="Russia" codec="MP3" stream_type="icecast" tags="fantastic,fantasy,mds,science fiction," homepage="http://mds-station.com/",Модель для сборки
 http://mds-station.com:8000/mds
-#EXTINF:0,dr_dick's dub shack country="Bermuda" countrycode="BM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BM" tvg-language="english" tvg-logo="http://drdicksdubshack.com/favicon.ico" country="Bermuda" codec="MP3" bitrate="192" stream_type="generic" tags="bass,downtempo,electronic,dub reggae,dub techno,dubtechno,future bass" homepage="http://drdicksdubshack.com/",dr_dick's dub shack
 https://streamer.radio.co/s0635c8b0d/listen
-#EXTINF:0,Radio Caprice - Electro Techno [2] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="electronic,electro techno,techno" homepage="http://radcap.ru/electrotech.html",Radio Caprice - Electro Techno [2]
 http://213.141.131.10:8000/electrotechno
-#EXTINF:0,# RdMix DJSET 70s 80s 90s country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://static.wixstatic.com/media/f361b3_ee09b4fc28354c5287c3be2392e0b1e3~mv2.png" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,90s,70s disco,anni 70,anni 80,anni 90,classic hip hop,oldies,classic hits 60s 70a 80s,club house,dance,pop,dancefloor,disco funk,discomusic 70,discomusic 80,dj mix,dj sets,electronic,euro disco,funk,funky 70,high quality audio,hip-hop and rap oldies,hits,house,music,music 70s 80s 90s,oldschool,public radio,hip-hop,studio 54,techno,vintage music,vintage radio" homepage="https://radiodimensionemix.torontocast.stream/",# RdMix DJSET 70s 80s 90s
 https://cast1.torontocast.com:4560/stream
-#EXTINF:0,1.FM - Deep Techno & Deep House country="Switzerland" countrycode="CH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="english" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="house,techno" homepage="http://www.1.fm/",1.FM - Deep Techno & Deep House
 http://strm112.1.fm/deeptech_mobile_mp3
-#EXTINF:0,Radio ENTER country="Slovenia" countrycode="SI" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="SI" tvg-language="english" tvg-logo="https://enter.radio/images/icons/icon_192x192.png" country="Slovenia" codec="AAC+" bitrate="128" stream_type="generic" tags="dance,house,techno" homepage="https://enter.radio/",Radio ENTER
 https://stream.nextmedia.si/proxy/enter_1?mp=/enter
-#EXTINF:0,Radio Caprice - Minimal Techno country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.postimg.cc/fW54PgvB/wjptkypawv5t.png" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="minimal techno" homepage="http://radcap.ru/",Radio Caprice - Minimal Techno
 http://79.120.39.202:8000/mintechno
-#EXTINF:0,DNBRadio Main channel 192k country="Germany" countrycode="DE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english" tvg-logo="https://dnbradio.com/apple-touch-icon.png" country="Germany" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="electronic,neurofunk,tech step" homepage="https://dnbradio.com/",DNBRadio Main channel 192k
 http://ildnb1.dnbradio.com:8000/dnbradio_main.mp3
-#EXTINF:0,- 0 N - Electro on Radio country="Germany" countrycode="DE" language="german" codec="AAC+"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-electro_600x600.jpg" country="Germany" codec="AAC+" bitrate="64" tags="dance,deephouse,electronic,techhouse,techno" homepage="http://www.0nradio.com/",- 0 N - Electro on Radio
 https://0n-electro.radionetz.de/0n-electro.aac
-#EXTINF:0,Sunshine Live - Techno country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" stream_type="generic" tags="dance,electronic,techno" homepage="http://www.sunshine-live.de/",Sunshine Live - Techno
 http://stream.sunshine-live.de/techno/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,90s90s Techno HQ country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" stream_type="generic" tags="90s,techno" homepage="http://www.90s90s.de/",90s90s Techno HQ
 http://streams.90s90s.de/techno/mp3-192/radiode/
-#EXTINF:0,Ai Radio TAIWAN 台灣AI電台 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+#EXTINF:-1 tvg-country="TW" tvg-language="chinese" tvg-logo="https://cdn.airadiotaiwan.com/stable/Web_logo.svg" country="Taiwan, Province of China" codec="AAC" stream_type="generic" tags="culture,news,science" homepage="https://www.airadiotaiwan.com/",Ai Radio TAIWAN 台灣AI電台
 https://n10.rcs.revma.com/h4ta80hbqwuvv
-#EXTINF:0,Ibiza X Radio country="Spain" countrycode="ES" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" country="Spain" codec="AAC" stream_type="generic" tags="dance,dance anthems,house,electronic,ibiza classics,melodic techno,trance" homepage="https://www.ibizaxradio.com/player/",Ibiza X Radio
 https://stream.radiojar.com/p1f2vpv37reuv
-#EXTINF:0,РАДИО ГУСЬ country="Russia" countrycode="RU" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://radiogoose.ru/res/logo/radiogoose.png" country="Russia" codec="AAC" bitrate="128" stream_type="generic" tags="bigroom,dance,dancecore,deep,electronic,punk,house,metal,midtempo,phonk,pop,radio hit,rave,rock,techno,trance" homepage="https://radiogoose.ru/",РАДИО ГУСЬ
 https://stream4.radiogoose.ru/listen/radiogoose/play
-#EXTINF:0,RES FM country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://resfmradio.com/wp-content/uploads/2021/09/Logo_RES-FM_Verde_2.png" country="Switzerland" codec="MP3" bitrate="128" tags="dance,deep,electronic,house,techno,underground music" homepage="https://resfmradio.com/",RES FM
 https://jamesfm.ice.infomaniak.ch/jamesfm.mp3
-#EXTINF:0,UK Bass Radio country="United Kingdom" countrycode="GB" language="british english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="british english" tvg-logo="https://www.ukbassradio.com/wp-content/uploads/2021/03/cropped-thumbnail_ukbass-radio5.png" country="United Kingdom" codec="MP3" bitrate="192" stream_type="generic" tags="breakbeat hardcore,electronic,drumfunk,garage,punk,house,jump-up,liquid funk,neurofunk,old skool,rollers,techno,techstep,trance,uk bass,uk funky,uk garage,ukedm,ukg" homepage="https://www.ukbassradio.com/",UK Bass Radio
 https://www.ukbassradio.com/stream
-#EXTINF:0,Labyrinth | NTS country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.nts.live/apple-touch-icon.png?v=47re43rrzb" country="United Kingdom" codec="MP3" bitrate="256" stream_type="generic" tags="breaks,techno" homepage="https://www.nts.live/infinite-mixtapes/labyrinth",Labyrinth | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape31
-#EXTINF:0,Techno - FM - Channel country="United Kingdom" countrycode="GB" language="romania" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="romania" tvg-logo="https://techno.fm/favicon.ico" country="United Kingdom" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="techno" homepage="https://techno.fm/",Techno - FM - Channel
 https://stream.techno.fm/radio1-320k.mp3
-#EXTINF:0,Techno.FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://techno.fm/favicon.ico" country="United Kingdom" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="techno" homepage="https://techno.fm/",Techno.FM
 http://stream.techno.fm/radio.mp3
-#EXTINF:0,ElectroDanceWorld Radio country="Spain" countrycode="ES" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,spanish" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="big room,club house,dance,house,electronic,dutch house,electro house,future house,melbourne bounce,remember,techno,trance,tropical house" homepage="https://linktr.ee/electrodanceworldradio",ElectroDanceWorld Radio
 http://stream.zeno.fm/s70bvdgqks8uv
-#EXTINF:0,Best Pro Electronic country="Albania" countrycode="AL" language="albanian,english" codec="MP3"
+#EXTINF:-1 tvg-country="AL" tvg-language="albanian,english" tvg-logo="https://bestproradio.com/wp-content/uploads/2021/05/cropped-bpr-bmp-180x180.png" country="Albania" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,techno" homepage="https://bestproradio.com/",Best Pro Electronic
 https://az1.sednastream.com/radio/8150/Live?1582297952
-#EXTINF:0,WeRave Music Radio 01 - Dark and Underground country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://werave.com.br/wp-content/uploads/cropped-weravemusic-180x180.png" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="dance,house,electronic,iconyc,indie dance,melodic house,melodic house & techno,new york,polyptych,techno,underground,werave music" homepage="https://werave.com.br/en",WeRave Music Radio 01 - Dark and Underground
 https://stream.zeno.fm/pjktyby8dn5tv
-#EXTINF:0,Electronica Vibes - Pirate Radio GR country="Greece" countrycode="GR" language="egnlish" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="egnlish" tvg-logo="https://piratefm.net/electronica-vibes-pirate-radio-gr/wp-content/uploads/2024/10/cropped-electronica.jpg" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="deep progressive house,focus trance,melodic techno,house" homepage="https://piratefm.net/electronica-vibes-pirate-radio-gr/",Electronica Vibes - Pirate Radio GR
 https://live.piratefm.net/electronica_vibes
-#EXTINF:0,MyNoise Space Odyssey country="Belgium" countrycode="BE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-language="english" tvg-logo="https://mynoise.net/apple-touch-icon.png" country="Belgium" codec="MP3" bitrate="160" stream_type="generic" tags="ambient,ambient techno" homepage="https://mynoise.net/",MyNoise Space Odyssey
 http://spaceodyssey-mynoise.radioca.st/stream
-#EXTINF:0,PCR.FM (Parnu Club Radio) country="Estonia" countrycode="EE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="EE" tvg-language="english" tvg-logo="https://pcr.fm/favicon.png" country="Estonia" codec="MP3" bitrate="320" tags="dance,electronic,house,techno" homepage="https://pcr.fm/",PCR.FM (Parnu Club Radio)
 https://pcrfm.radiocult.fm/stream
-#EXTINF:0,La Noventera country="Peru" countrycode="PE" language="español - latinoamerica,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="español - latinoamerica,spanish" tvg-logo="https://static-media.streema.com/media/cache/8b/d3/8bd399b199aaed5951244fd124dab993.jpg" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="90s,rock,oldies,pop,techno" homepage="https://www.facebook.com/radiolanoventera/",La Noventera
 https://host.gometri.com/proxy/lanoventera/stream/
-#EXTINF:0,Mantinho Dance Pulse FM country="Australia" countrycode="AU" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-logo="https://mantinhodancepulsefm.com/wp-content/uploads/2020/06/download.png" country="Australia" codec="AAC" bitrate="256" stream_type="aac_direct" tags="dance electronic house techno trance" homepage="http://www.pulsefmtas.com.au",Mantinho Dance Pulse FM
 https://mira.streamerr.co/listen/mantinhodancepulsefm/radio.aac
-#EXTINF:0,Radio Caprice - Techno country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.postimg.cc/fW54PgvB/wjptkypawv5t.png" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="techno" homepage="http://radcap.ru/",Radio Caprice - Techno
 http://79.120.77.11:8000/techno
-#EXTINF:0,Point Blank Radio country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://pointblankradio.com/pointdab/wp-content/uploads/2022/12/Player_logo.png" country="United Kingdom" codec="MP3" bitrate="320" stream_type="generic" tags="deep techno,drum 'n' bass,house,jazz,soul" homepage="https://www.pointblankradio.com/",Point Blank Radio
 http://pointblankradio.co.uk:9002/stream
-#EXTINF:0,Hardcore Radio country="Netherlands" countrycode="NL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://www.hardcoreradio.nl/wp-content/themes/hardcore-radio/static/images/favicon/apple-touch-icon.png" country="Netherlands" codec="MP3" bitrate="256" stream_type="generic" tags="frenchcore,hard techno,punk,hardcore techno,electronic,terrorcore" homepage="http://www.hardcoreradio.nl/",Hardcore Radio
 http://shoutcast1.hardcoreradio.nl/
-#EXTINF:0,4 To The Floor | NTS country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.nts.live/apple-touch-icon.png?v=47re43rrzb" country="United Kingdom" codec="MP3" bitrate="256" stream_type="generic" tags="dance,house,techno" homepage="https://www.nts.live/infinite-mixtapes/4-to-the-floor",4 To The Floor | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape5
-#EXTINF:0,Patrisamato Radio country="Bosnia and Herzegovina" countrycode="BA" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english,russian" tvg-logo="https://patrisamato.com/cover.png" country="Bosnia and Herzegovina" codec="MP3" tags="80s synth,ambient,breakbeat,breaks,chillout,house,electronic,ethnic,hip-hop,instrumental,metal,punk,reggae,rock,techno,trip-hop" homepage="https://patrisamato.com/",Patrisamato Radio
 https://patrisamato.com/listen/live/radio.mp3
-#EXTINF:0,UZIC.CH :: TECHNO - MINIMAL :: best of electronic with techno minimal electro house and progressive country="Switzerland" countrycode="CH" codec="AAC+"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://uzic.ch/wp-content/uploads/2025/06/logo_uzic-150x150.png" country="Switzerland" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="electronic,house,minimal techno,techno" homepage="https://uzic.ch/",UZIC.CH :: TECHNO - MINIMAL :: best of electronic with techno minimal electro house and progressive
 https://uzic.ice.infomaniak.ch/uzic-128.aac
-#EXTINF:0,SUNSHINE LIVE - Time Warp country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://images.sunshine-live.de/files/2025-05/timewarp_1x1_hg.jpg?width=360" country="Germany" codec="AAC" tags="electronic,festival,germany,techno,time warp" homepage="https://www.sunshine-live.de/",SUNSHINE LIVE - Time Warp
 https://stream.sunshine-live.de/timewarp/aac-64/utm_source=radio.menu/
-#EXTINF:0,The Indie Beat Radio - Ambient Channel country="United States" countrycode="US" language="english,french,german,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,french,german,spanish" tvg-logo="https://theindiebeat.fm/wp-content/uploads/2025/01/cropped-Catellite-TIBR-lime-1500x1500-1-192x192.png" country="United States" codec="MP3" bitrate="128" tags="ambient,ambient techno,dark ambient,deep ambient" homepage="https://theindiebeat.fm/ambient/",The Indie Beat Radio - Ambient Channel
 https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_ambient/radio.mp3
-#EXTINF:0,SWU FM country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://rinse.fm/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,house,mixed,techno,uk garage" homepage="https://rinse.fm/channels/swu/",SWU FM
 https://admin.stream.rinse.fm/proxy/swu/stream
-#EXTINF:0,Radio Sputnik country="Netherlands" countrycode="NL" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="http://www.radiosputnik.nl/assets/images/apple-icon-120x120.png" country="Netherlands" codec="OGG" stream_type="generic" tags="electronic,house,techno,underground" homepage="http://www.radiosputnik.nl/",Radio Sputnik
 http://radiosputnik.nl:8002/flac
-#EXTINF:0,Kool FM country="United Kingdom" countrycode="GB" language="English" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://pbs.twimg.com/profile_images/1638236080674578434/Hbww_nFm_400x400.jpg" country="United Kingdom" codec="AAC+" bitrate="128" stream_type="generic" tags="breakbeat,dancefloor,electronic,jump up,jungle hardcore,liquid funk,neurofunk,old skool,ragga jungle,rollers,techstep" homepage="https://rinse.fm/channels/kool/",Kool FM
 https://admin.stream.rinse.fm/proxy/kool/stream
-#EXTINF:0,Catholic Tamil Radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="MP3" bitrate="128" tags="24/7 catholic radio featuring holy mass,and catechism in tamil and english.,bible reflections,catholic tamil music,christian,divine mercy chaplet,family programs,gospel readings,rosary,youth programs" homepage="https://divinewisdomministries.com/mmicatholicradio/",Catholic Tamil Radio
 https://165.22.217.209:8010/radio.mp3
-#EXTINF:0,TranceBase.FM - AAC HD 256k country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png" country="Germany" codec="AAC" bitrate="256" stream_type="generic" tags="electronic,techno,trance" homepage="https://www.trancebase.fm/",TranceBase.FM - AAC HD 256k
 http://listen.trancebase.fm/tunein-aac-hd-pls
-#EXTINF:0,FluxFM - Techno Underground country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" country="Germany" codec="MP3" stream_type="generic" tags="techno" homepage="http://www.fluxfm.de/",FluxFM - Techno Underground
 http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=69687sp6%230%23r30o443r1929r059s085628511796n57%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1768456134
-#EXTINF:0,Radio FG Techno country="France" countrycode="FR" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/874/fg-techno.f21527ee.jpg" country="France" codec="MP3" tags="techno" homepage="https://www.radiofg.com/radios/fg-techno",Radio FG Techno
 http://stream.rcs.revma.com/1z19ak79n98uv
-#EXTINF:0,Deep Radio country="Netherlands" countrycode="NL" language="dutch,english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,english" country="Netherlands" codec="MP3" bitrate="320" stream_type="generic" tags="ambient,dance,house,downtempo,electronic,nu-jazz,progressive,techno" homepage="https://deep.radio/",Deep Radio
 http://stream.deep.radio/hd
-#EXTINF:0,Technolovers.fm  - Techhouse country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://i.postimg.cc/wvPtVX5h/technoloverstechhouse.jpg" country="Germany" codec="MP3" bitrate="192" tags="house,techno" homepage="https://technolovers.fm/",Technolovers.fm  - Techhouse
 https://stream.technolovers.fm/techhouse
-#EXTINF:0,ROKit Radio Science Fiction country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://rokitradio.com/images/channels/scifi.jpg" country="United Kingdom" codec="MP3" bitrate="48" stream_type="generic" tags="action,drama,oldies,radio shows,science fiction,scifi" homepage="https://rokitradio.com/",ROKit Radio Science Fiction
 https://streaming05.liveboxstream.uk/proxy/roksta12/stream
-#EXTINF:0,N10.AS country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://n10.as/favicon.ico" country="Canada" codec="MP3" bitrate="320" stream_type="generic" tags="ambient,blues,classical,country,dance,electronic,experimental,soul,metal,hip-hop,house,alternative,jazz,lifestyle,pop,post-punk,rock,reggae,rnb,special broadcast,talk,techno,world" homepage="https://n10.as/",N10.AS
 https://n10as.radiocult.fm/stream
-#EXTINF:0,313live.org country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://313live.org/uploads/artwork/20260805-1b7595f356856fcb.jpg" country="United States" codec="MP3" bitrate="192" tags="detroit,electronic,house,local music,local radio,techno" homepage="https://313live.org/",313live.org
 https://a9.asurahosting.com/listen/3_1_3_live.org/radio.mp3
-#EXTINF:0,Red7.pl - Kanał Główny country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://red7.pl/img/clubdj-app.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="club,dance,electronic,house,muzyka do pracy,muzyka klubowa,polskie radio,radio internetowe,techno" homepage="https://red7.pl/",Red7.pl - Kanał Główny
 https://s.red7.pl/stream256
-#EXTINF:0,90s90s Techno country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" tags="90s,techno" homepage="http://www.90s90s.de/",90s90s Techno
 http://streams.90s90s.de/techno/mp3-128/radiode/
-#EXTINF:0,- 0 N - Dance on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-dance_600x600.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,house techno" homepage="http://www.0nradio.com/",- 0 N - Dance on Radio
 https://0n-dance.radionetz.de/0n-dance.mp3
-#EXTINF:0,Radio Caprice - Dark Techno country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://www.radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="darktechno,electronic,techno" homepage="http://www.radcap.ru/",Radio Caprice - Dark Techno
 http://79.111.14.76:9139/
-#EXTINF:0,PulseEDM Dance Music Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,pop,techno,trance" homepage="http://www.pulseedm.com/",PulseEDM Dance Music Radio
 http://pulseedm.cdnstream1.com:8124/1373_128
-#EXTINF:0,Sunyfun radio country="France" countrycode="FR" language="francaise" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="francaise" country="France" codec="MP3" bitrate="256" tags="80s,90s,news talents,rock,techno,electronic" homepage="https://sunyfunradio.fr/",Sunyfun radio
 http://serveur2.wanastream.com:25000/stream?fbclid=IwY2xjawJWfg1leHRuA2FlbQIxMQABHWEZvrZJFc1lgz4SjVi4poZjq89TsGf7uJFRptsil3KsX1QaigFkZZSgDw_aem_tI4D7Q3E5WUK9VJ4ja5R7w
-#EXTINF:0,Topradio TopRetroArena country="Belgium" countrycode="BE" codec="AAC+"
+#EXTINF:-1 tvg-country="BE" tvg-logo="https://www.topradio.be/favicons/favicon-196x196.png" country="Belgium" codec="AAC+" bitrate="96" stream_type="aac_direct" tags="90s,dance,electronic,house,retro,techno,trance" homepage="https://www.topradio.be/player/topretroarena",Topradio TopRetroArena
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac
-#EXTINF:0,Radio Boom Boom country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://i.ibb.co/9sVFjX6/boomboom400.png" country="France" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="classical,electronic,jazz,pop,reggae,rock,techno" homepage="https://www.radioboomboom.com/",Radio Boom Boom
 https://listen.radioboomboom.com/listen/rbb/radio.mp3
-#EXTINF:0,Deep Mix Radio country="Portugal" countrycode="PT" codec="MP3"
+#EXTINF:-1 tvg-country="PT" country="Portugal" codec="MP3" bitrate="320" tags="house,electronic,techno" homepage="https://www.deepmix.net/",Deep Mix Radio
 https://stream-new.deepmix.net/deep-mix-radio-320.mp3
-#EXTINF:0,enationFM country="Iran" countrycode="IR" codec="MP3"
+#EXTINF:-1 tvg-country="IR" country="Iran" codec="MP3" bitrate="128" stream_type="generic" tags="house,electronic,techno" homepage="https://www.enation.fm/#",enationFM
 http://dal4.ir.enationfm.stream:8308/;
-#EXTINF:0,TechLiveRadio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://hitradiod1.de/wp-content/uploads/2023/06/192.png" country="Germany" codec="MP3" bitrate="128" tags="charts,news,pop,tech,technews,technik,technology" homepage="https://techliveradio.de/",TechLiveRadio
 https://stream.laut.fm/techliveradio
-#EXTINF:0,bigFM Dance Radio country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://image.atsw.de/atsw/production/2024-07/bigfm_danceradio_600x600_px.jpg" country="Germany" codec="MP3" stream_type="generic" tags="club,dance,house,pop,techno,tomorrowland" homepage="https://www.bigfm.de/",bigFM Dance Radio
 https://stream.bigfm.de/dance/mp3-128/radio-browser
-#EXTINF:0,Techno Trance Techtrance country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://www.radcap.ru/favicon.ico" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="techno,trance" homepage="http://www.radcap.ru/techtrance.html",Techno Trance Techtrance
 http://213.141.131.10:8000/techtrance
-#EXTINF:0,dinamo.fm locodyno country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" stream_type="generic" tags="dj sets,electronic,house,nu disco,techno" homepage="http://www.dinamo.fm/",dinamo.fm locodyno
 http://channels.dinamo.fm/locodyno-mp3
-#EXTINF:0,technoszene.com Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.technoszene.com/core/wp-content/uploads/2015/09/cropped-icon512-180x180.png" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="house,ebm,electronic,punk,industrial techno,rave,techno,tekkno" homepage="https://www.technoszene.com/radio/",technoszene.com Radio
 http://technoszene.stream.laut.fm/technoszene?pl=m3u&t302=2026-01-14_23-31-43&uuid=5245fa8b-66f2-48a3-961a-8144c2c936f9
-#EXTINF:0,Exclusively Moby country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,ambient techno,club,dance,electronic,house,techno,trance" homepage="https://pcradio.ru/radio/moby",Exclusively Moby
 https://streaming.exclusive.radio/er/moby/icecast.audio
-#EXTINF:0,loop country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://fastcast4u.com/player/loopradiostation/_user/logo/l/loopradiostation.png" country="Greece" codec="MP3" bitrate="128" tags="deep,melodic,techno" homepage="https://loop.fm2.gr/",loop
 http://eu2.fastcast4u.com/proxy/loopradiostation?mp=/;
-#EXTINF:0,Evosonic Radio country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://www.evosonic.de/wp-content/uploads/2021/08/favicon.png" country="Germany" codec="MP3" bitrate="256" tags="acid,ambient,electronic,hard techno,house,rock,techno,trance" homepage="https://www.evosonic.de/",Evosonic Radio
 https://stream.evosonic.de/
-#EXTINF:0,dinamo.fm legacy country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-legacy-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" stream_type="generic" tags="chillout,house,downtempo,electronic,nu disco,remixes,techno" homepage="http://www.dinamo.fm/",dinamo.fm legacy
 http://channels.dinamo.fm/legacy-mp3
-#EXTINF:0,WeRave Music Radio 02 - Study and Chillout country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://werave.com.br/wp-content/uploads/2020/09/vinyl.png" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,best music for you,chill house,chillout,dance,house,melodic house,melodic house & techno,music for study,organic house,underground music" homepage="https://werave.com.br/en",WeRave Music Radio 02 - Study and Chillout
 https://stream.zeno.fm/cpnv07rjvp0vv
-#EXTINF:0,ToXoRs minimalRADIO (320k) country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="320" stream_type="icecast" tags="320 kbps,electronic,minimal techno,podcast,techno" homepage="https://www.toxor.de/podcast/",ToXoRs minimalRADIO (320k)
 http://95.216.245.239:8000/stream/1/
-#EXTINF:0,Minimal Mix Radio country="Poland" countrycode="PL" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-logo="https://minimalmix.com/wp-content/uploads/2022/04/favicon.jpg" country="Poland" codec="MP3" bitrate="320" stream_type="generic" tags="electronic,techno" homepage="https://minimalmix.com/",Minimal Mix Radio
 http://orion.shoutca.st:8750/
-#EXTINF:0,Radio Ibizing country="Spain" countrycode="ES" language="English, Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="English, Spanish" tvg-logo="http://radioibizing.com/wp-content/uploads/2024/06/cropped-3.png" country="Spain" codec="MP3" bitrate="128" tags="afro house,djs,ibiza,ibiza radio,ibizing,latin tech house,radio ibiza,radio ibizing,house" homepage="https://radioibizing.com/",Radio Ibizing
 https://a8.asurahosting.com:6850/radio.mp3
-#EXTINF:0,Frisky Classics country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.pnghttps://s3.amazonaws.com/media.friskyradio.com/favicon.png" country="United States" codec="MP3" bitrate="96" tags="electronic,house,progressive,techno,trance" homepage="https://frisky.fm/radio/classics",Frisky Classics
 https://stream.classics.friskyradio.com/classics_mp3_high
-#EXTINF:0,Sunshine Live werbefrei country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://crossvertise.blob.core.windows.net/radio-images/683275.jpg" country="Germany" codec="MP3" stream_type="generic" tags="techno" homepage="https://www.sunshine-live.de/",Sunshine Live werbefrei
 http://stream.sunshine-live.de/premium/mp3-192/stream.sunshine-live.de
-#EXTINF:0,ambient.fm country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,ambient easy listening,ambient lounge,ambient techno,deep ambient,easy music,electronic,light,meditate,meditation,nevada,peace,relaxation music,tonopah,yoga,zen ambient" homepage="https://ambient.fm/",ambient.fm
 https://ambient.fm/live/
-#EXTINF:0,Sunshine Live - Hardtechno country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" stream_type="generic" tags="hardtechno" homepage="https://www.sunshine-live.de/",Sunshine Live - Hardtechno
 https://sunsl.streamabc.net/sunsl_w4pk5n9ou_0dfk-mp3-192-4232604
-#EXTINF:0,Club Sabroso Radio country="Dominican Republic" countrycode="DO" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="english" tvg-logo="https://www.clubsabrosoradioshow.com/favicon.ico" country="Dominican Republic" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,house,latin urban,techno" homepage="https://www.clubsabrosoradioshow.com/",Club Sabroso Radio
 http://s5.radio.co/s688b80b65/listen
-#EXTINF:0,Radio Caprice - Dub Techno [2] country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="dub techno,electronic" homepage="http://radcap.ru/dubtech.html",Radio Caprice - Dub Techno [2]
 http://79.120.39.202:8000/dubtechno
-#EXTINF:0,Le Bon Mix Dynamic - AAC192LC country="France" countrycode="FR" language="french" codec="AAC+"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://static.wixstatic.com/media/8f2aad_dcbd6c98b6d541609e600ae3d73de849~mv2.png" country="France" codec="AAC+" bitrate="192" stream_type="generic" tags="electronic,house music,techno" homepage="https://www.lebonmix.radio/",Le Bon Mix Dynamic - AAC192LC
 https://stream10.xdevel.com/audio15s976748-2112/stream/icecast.audio
-#EXTINF:0,Breaking Bass Air country="Russia" countrycode="RU" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="https://breaking-bass.ru/wp-content/uploads/2024/05/bb-air-logo-1.png" country="Russia" codec="MP3" bitrate="320" stream_type="generic" tags="atmospheric,darkstep,electronic,dram&bass,drumandbass,hardstep,intelligent,jazzstep,jumpup,liquid,neurofunk,sambass,techstep" homepage="https://breaking-bass.ru/",Breaking Bass Air
 https://aircast.breaking-bass.ru:8443/air
-#EXTINF:0,PartyFM country="Denmark" countrycode="DK" language="danish" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish" country="Denmark" codec="MP3" bitrate="320" stream_type="generic" tags="90s,club,deejay,house,party,party hits,remixes,techno" homepage="https://www.partyfm.dk/",PartyFM
 http://stream.partyfm.dk/Party320/
-#EXTINF:0,Hirschmilch Radio Techno country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="techno" homepage="https://www.hirschmilch.de/",Hirschmilch Radio Techno
 https://hirschmilch.de:7501/techno.mp3
-#EXTINF:0,ISEKOI Radio country="France" countrycode="FR" language="english,french" codec="OGG"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://i.postimg.cc/BQZXKJnh/LOGO-3-2-bg1.png" country="France" codec="OGG" bitrate="128" tags="dance,electronic,hip-hop,house,techno" homepage="https://isekoi-radio.com/",ISEKOI Radio
 https://public.isekoi-radio.com/listen/isekoi/radio.flac
-#EXTINF:0,Dance Wave Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="90s,dance,dance music,edm,eurodance,hits,nonstop,techno,trance" homepage="https://laut.fm/dance-wave-radio",Dance Wave Radio
 http://dance-wave-radio.stream.laut.fm/dance-wave-radio?t302=2026-08-31_21-05-04&uuid=8d9fc52a-187e-48e1-a5ea-8f459fb96c57
-#EXTINF:0,Dice Radio country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://diceradio.gr/favicon.ico" country="Greece" codec="MP3" bitrate="128" tags="house,techno" homepage="https://diceradio.gr/Home",Dice Radio
 https://s2.radio.co/s4648f1c61/listen
-#EXTINF:0,Sunshine Live - Afterhour country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="electronic,techno,trance" homepage="http://www.sunshine-live.de/",Sunshine Live - Afterhour
 http://stream.sunshine-live.de/sp7/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,radio caprice dark Techno HQ country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="dark techno,techno" homepage="http://radcap.ru/",radio caprice dark Techno HQ
 http://79.111.14.76:8000/darktechno
-#EXTINF:0,Jam progressive country="Ukraine" countrycode="UA" codec="MP3"
+#EXTINF:-1 tvg-country="UA" country="Ukraine" codec="MP3" bitrate="320" tags="house,progressive,progressive trance,techno" homepage="https://jam5.uk/",Jam progressive
 https://jam5.uk/listen/progressiveua/radio.mp3
-#EXTINF:0,Club FM GR country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F1_VuaWf-x0NqMtgdnI3cfYNddylU1cHVFL_pnISaw3o%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnZ2FQcW9nc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURnd1pLNzlRb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9MjQweDI0MCZ1cGRhdGVkPTE2NjIwNDc2MTMwMDA.webp&w=1920&q=75" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="dark progressive,electronic,house,progressive trance,techno" homepage="https://zeno.fm/radio/club-fm/",Club FM GR
 https://stream-32.zeno.fm/z8cp1nqwhnruv?zs=sUtan8GnTDGarEqChfudfg&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:0,MABU Beatz Radio - Minimal country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://i.postimg.cc/vHDM8brn/OIP.jpg" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,minimal techno" homepage="https://mabu-beatz-radio.com/streams/minimal/",MABU Beatz Radio - Minimal
 https://audio.mabu-beatz-radio.com:8003/minimal
-#EXTINF:0,Technolovers FM - HYPERTECHNO country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/qj4zjZ7/Technolovers-HYPERTECHNO-LOGO.png" country="Germany" codec="MP3" bitrate="192" tags="#techno,dark techno,electro techno,hard techno,hits,house techno,hypertechno,techno,technology" homepage="https://technolovers.fm/",Technolovers FM - HYPERTECHNO
 http://stream.technolovers.fm/hypertechno?ref=radiobrowser
-#EXTINF:0,We Get Lifted Radio (WGLR) 192k mp3 country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.wegetliftedradio.com/wp-content/uploads/2020/03/cropped-WGLR-HEADER-1-1-1-600x343.png" country="United Kingdom" codec="MP3" bitrate="192" tags="house,deep techno,electronic" homepage="https://wegetliftedradio.com/",We Get Lifted Radio (WGLR) 192k mp3
 https://s3.radio.co/sa80d22794/listen
-#EXTINF:0,GX Radio country="Argentina" countrycode="AR" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="Spanish" country="Argentina" codec="AAC+" bitrate="128" stream_type="generic" tags="2000s,1980's,1980s hits,90s,2000s dance,2000s hits,2000s rock,80s rock,80s soft rock,90s dance,90s eurodance,90s rock,adult contemporary,hits,adulto contemporaneo,oldies,classic rock oldies,dance,electro house,electro techno,electronic,new classics,new classics 80 s,pop,pop rock,rock classics,80s,the best of 90's" homepage="https://turadioeninternet.com.ar/GXRADIO/",GX Radio
 https://streaming01.radiosenlinea.com.ar:10961/;
-#EXTINF:0,Zocker-FM country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://assets.laut.fm/9721c8d3b2da107f0341ce2e5c01bc9a?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="beats,charts,club,dance,deep-house,electronic,game,gamemusic,gamer,gaming,hard beats,house,lo-fi,lofi,mashup,retro electro,slow beats,technik,techno,trance,zocken,zocker" homepage="https://www.anmacha.de/zocker-fm",Zocker-FM
 https://zockerfm.stream.laut.fm/zockerfm?t302=2026-08-27_06-16-41&uuid=be6ed17a-7c9c-420e-9e64-c3da4f3be9c7
-#EXTINF:0,109FM country="Ukraine" countrycode="UA" language="ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="UA" tvg-language="ukrainian" country="Ukraine" codec="MP3" bitrate="320" stream_type="generic" tags="house,progressive,techno,trance" homepage="https://www.109fm.net/",109FM
 https://solid48.streamupsolutions.com/proxy/cfujtbgw/109fm
-#EXTINF:0,Signal City — HX College country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://signalcity.tv/icons/icon-192.png" country="United States" codec="MP3" tags="ai,ai radio,coding,education,python,signal city,tech" homepage="https://signalcity.tv/",Signal City — HX College
 https://signalcity.tv/edu.mp3
-#EXTINF:0,PlayTrance Radio-TV (Main Channel Normal Quality) country="Spain" countrycode="ES" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-logo="https://www.playtrance.com/player/static/logo.png" country="Spain" codec="AAC" bitrate="64" stream_type="icecast" tags="Music Electronic Trance Uplifting Techno Tech Hard Progressive Melodic Psy Psychedelic Remember Classics" homepage="https://www.playtrance.com",PlayTrance Radio-TV (Main Channel Normal Quality)
 http://s1.pprj.link:8000/playtrance-main-low
-#EXTINF:0,laut.fm Katzenpuff country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="house,deep techno" homepage="http://laut.fm/katzenpuff",laut.fm Katzenpuff
 http://stream.laut.fm/katzenpuff
-#EXTINF:0,RadCap - Technical Death Metal (48) country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="metal,technical death metal" homepage="http://radcap.ru/techdeathmetal.html",RadCap - Technical Death Metal (48)
 http://79.120.77.11:8002/techdeathmetal
-#EXTINF:0,Radio Techno Zagreb country="Croatia" countrycode="HR" codec="MP3"
+#EXTINF:-1 tvg-country="HR" country="Croatia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="techno" homepage="https://www.kapital3.org/",Radio Techno Zagreb
 http://mercury.reliastream.com:8085/stream.mp3
-#EXTINF:0,1000 Techno country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="deep techno,hard techno,techno" homepage="http://rsn.li/",1000 Techno
 https://1000techno.stream.laut.fm/1000techno?pl=m3u&t302=2026-01-15_05-44-54&uuid=6755f28b-3f75-4762-916c-484df706ef7d
-#EXTINF:0,TECHNO country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://assets.laut.fm/e837bb137d5e31a048d55632f3f84394?t=_120x120" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="deutschrap,electronic,techno" homepage="https://laut.fm/techno",TECHNO
 https://stream.laut.fm/techno
-#EXTINF:0,Sunshine Live - Hard country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="hard techno,punk,electronic,techno" homepage="http://www.sunshine-live.de/",Sunshine Live - Hard
 http://stream.sunshine-live.de/hard/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,Sunshine Live - Bunker country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" tags="beats,dark techno,deep" homepage="http://www.sunshine-live.de/",Sunshine Live - Bunker
 http://stream.sunshine-live.de/amsterdam/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,674FM country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://674.fm/favicon.ico" country="Germany" codec="MP3" bitrate="320" tags="alternative,breakbeat,house,dance,electronic,funk,hip-hop,minimal techno,soul,techno" homepage="http://674.fm/",674FM
 http://audio.674.fm/stream
-#EXTINF:0,Chunt FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://chunt.org/images/logo_fishe_calm_256.png" country="United Kingdom" codec="MP3" bitrate="320" tags="ambient,dance,electronic,house,soul,techno,trip hop,uk garage" homepage="https://chunt.org/",Chunt FM
 https://fm.chunt.org/stream
-#EXTINF:0,EdmColorado.com Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://edmcolorado.com/uploads/monthly_2025_08/apple-touch-icon-180x180.png?v=1754952080" country="United States" codec="MP3" bitrate="320" tags="bass,dance,electronic,house,mixes,progressive,riddem,techno,trance,vocal" homepage="https://edmcolorado.com/",EdmColorado.com Radio
 https://azura.entelcore.com/listen/edmco1/edmco1.mp3
-#EXTINF:0,AIthropology Lab FM country="Spain" countrycode="ES" language="english,french,portuguese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,french,portuguese,spanish" tvg-logo="https://aithropologylab.org/fm/aithropology-lab-fm.png" country="Spain" codec="MP3" bitrate="128" tags="anthropology,artificial intelligence,culture,education,society,talk,technology" homepage="https://aithropologylab.org/fm/",AIthropology Lab FM
 https://it.tail7acb88.ts.net/aithropology.mp3
-#EXTINF:0,Dancevibes Radio country="Netherlands" countrycode="NL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://dancevibesradio.eu/wp-content/uploads/2021/11/DANCEVIBES-LOGO-2.png" country="Netherlands" codec="MP3" bitrate="320" stream_type="generic" tags="dance,electronic,house,techno,trance" homepage="https://dancevibesradio.eu/",Dancevibes Radio
 https://everestcast.live-streams.nl:8025/stream
-#EXTINF:0,MABU Beatz Radio - Techno country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://i.postimg.cc/vHDM8brn/OIP.jpg" country="Germany" codec="MP3" bitrate="128" tags="techno" homepage="https://mabu-beatz-radio.com/streams/techno/",MABU Beatz Radio - Techno
 https://audio.mabu-beatz-radio.com:8003/techno
-#EXTINF:0,Chat-Fire country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="Germany" codec="MP3" bitrate="128" tags="60s,70s,80s,90s,charts,dance,metal,house,low bandwidth,oldies,party,pop,rock,techno" homepage="http://www.chat-fire.de/",Chat-Fire
 http://stream.laut.fm/chat-fire
-#EXTINF:0,ProgressiveUA country="Ukraine" countrycode="UA" codec="MP3"
+#EXTINF:-1 tvg-country="UA" country="Ukraine" codec="MP3" bitrate="320" tags="house,progressive,progressive trance,techno" homepage="http://92.5.38.24/public/progressiveua",ProgressiveUA
 http://92.5.38.24:8000/radio.mp3
-#EXTINF:0,Back2Noize Radio country="Switzerland" countrycode="CH" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="french" tvg-logo="https://back2noize.com/wp-content/uploads/2019/08/back2noize-logo-round-300x300.jpg" country="Switzerland" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance,electronic,drum 'n' bass,hard dance,house,techno,trance" homepage="https://back2noize.com/",Back2Noize Radio
 https://securestreams4.autopo.st:1558/Back2Noize
-#EXTINF:0,181.FM - Techno Club country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="techno" homepage="http://www.181.fm/",181.FM - Techno Club
 http://listen.181fm.com/181-technoclub_128k.mp3
-#EXTINF:0,The Indie Beat Radio - Audio Interface Channel country="United States" countrycode="US" language="english,french,german" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,french,german" tvg-logo="https://theindiebeat.fm/wp-content/uploads/2025/01/cropped-Catellite-TIBR-lime-1500x1500-1-192x192.png" country="United States" codec="MP3" bitrate="128" tags="ambient,downtempo,electronic,experimental,techno" homepage="https://theindiebeat.fm/audiointerface/",The Indie Beat Radio - Audio Interface Channel
 https://azura.theindiebeat.fm/listen/audiointerface/radio.mp3
-#EXTINF:0,Italian Dance Network country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" country="Italy" codec="MP3" bitrate="192" tags="dance,techno" homepage="https://italiandancenetwork.com/",Italian Dance Network
 https://italiandancenetwork.com/stream.mp3
-#EXTINF:0,NRJ Extra Vadance France country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" bitrate="128" tags="techno" homepage="https://nrj.fr/",NRJ Extra Vadance France
 https://streaming.nrjaudio.fm/ousrnpm4z85f?origine=fluxradios&aw_0_1st.station=NRJ-Extravadance
-#EXTINF:0,Balearic FM country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="house,deep tech house,jazzy house,techno" homepage="https://balearic-fm.com/",Balearic FM
 https://radio.balearic-fm.com:8000/radio.mp3
-#EXTINF:0,CCTV-9纪录伴音 country="China" countrycode="CN" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31be570624b9118367adab444dd?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20" country="China" codec="UNKNOWN" hls="1" stream_type="hls" tags="culture,documentary,science" homepage="https://tv.cctv.com/cctv9/",CCTV-9纪录伴音
 https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8
-#EXTINF:0,Strange Radio - Pumpkin FM country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="64" tags="horror stories,mystery,sci-fi,science fiction,scifi,space" homepage="https://pumpkinfm.com/",Strange Radio - Pumpkin FM
 https://cast2.asurahosting.com/proxy/strangeradio/stream
-#EXTINF:0,WSSR Sector Seven Radio country="United States" countrycode="US" language="english,french,haitian creole,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english,french,haitian creole,spanish" country="United States" codec="MP3" bitrate="128" tags="house,deep techno,electronic,dub reggae,r&b/urban,techno" homepage="https://wssr.stream/",WSSR Sector Seven Radio
 https://broadcast.wssr.stream/radio/8000/radio.mp3
-#EXTINF:0,Techno Revival country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" country="Germany" codec="MP3" bitrate="128" tags="90s,techno" homepage="https://laut.fm/techno-revival",Techno Revival
 http://stream.laut.fm/techno-revival
-#EXTINF:0,SUEDSTADT TECHNO country="Germany" countrycode="DE" language="deutsch fränkisch" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="deutsch fränkisch" tvg-logo="https://assets.laut.fm/bd951c3cd672db98f8c3240bd4b8a8b9?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="house,electronic,techno" homepage="https://laut.fm/suedstadt-techno",SUEDSTADT TECHNO
 https://stream.laut.fm/suedstadt-techno
-#EXTINF:0,ByteFM | HH-UKW country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.byte.fm/static/favicon/favicon-96x96.png?v=2023.10.06.3159-4afa829" country="Germany" codec="MP3" bitrate="128" tags="afrobeat,beats,classical,dream-pop,electronic,folk,french chansons,hip-hop,alternative,jazz,krautrock,music journalistic topics,pop,reggae,rock,shoegaze,singer/songwriter,song premieres,synth-pop,techno" homepage="https://www.byte.fm/",ByteFM | HH-UKW
 http://bytefm-hamburg.cast.addradio.de/bytefm/hamburg/mp3/mid
-#EXTINF:0,chronisch_elektronisch-laut-fm country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="minimal techno" homepage="https://laut.fm/chronisch_elektronisch",chronisch_elektronisch-laut-fm
 http://chronischelektronisch.stream.laut.fm/chronisch_elektronisch?pl=m3u&t302=2026-01-15_03-56-19&uuid=f65bbedb-d025-4610-b988-677a7406ba91
-#EXTINF:0,Khaos FM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://i.ibb.co/d0tGXnLV/IMG-20260228-153259.png" country="Spain" codec="AAC" bitrate="96" tags="2000s,90s,chillout,electronic,punk,hardtechno,makina,techno,trance" homepage="https://sites.google.com/view/khaosfm",Khaos FM
 https://streaming0103.sonicpanelradio.com:8050/stream
-#EXTINF:0,AkroRadio country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://www.akroradio.com/wp-content/uploads/2020/11/cropped-icone-1-180x180.png" country="France" codec="MP3" stream_type="generic" tags="80s,90s,dance,hits,techno,top 40" homepage="https://www.akroradio.com/",AkroRadio
 http://stream.akroradio.com:10012/AkroRadio
-#EXTINF:0,RADIO PSR 90er country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://upload.radiopsr.de/production/static/1699276561931/icons/icon_64.cawac0w0200.png" country="Germany" codec="MP3" tags="90s,backstreet boys,britpop,dance,hits,radio psr,radiocharts,take that,techno" homepage="https://www.radiopsr.de/",RADIO PSR 90er
 https://regiocast.streamabc.net/regc-psr90er3200690-mp3-192-1068091?sABC=69689978%230%23q280o0r09ns9qpq3889p9qqn13p5753s%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1768462712
-#EXTINF:0,FluxFM Techno Underground | 64k MP3 country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/84bd1f17-aec2-451f-bb1b-55bf741b95cb?type=medium" country="Germany" codec="MP3" tags="clubbing,dark,energetic,music only,techno" homepage="https://www.fluxfm.de/channels/39773beb-7f28-4c18-9b8b-2bad32190ce9",FluxFM Techno Underground | 64k MP3
 https://fluxmusic.api.radiosphere.io/channels/techno-underground/stream.mp3?quality=1
-#EXTINF:0,Radio Caprice - Dark Electro / Aggrotech country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="aggrotech,dark,dark electro,music" homepage="https://radcap.ru/darkelectro.html",Radio Caprice - Dark Electro / Aggrotech
 http://79.120.39.202:8002/darkelectro
-#EXTINF:0,Technotune country="Germany" countrycode="DE" language="English, German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English, German" tvg-logo="https://static.twitchcdn.net/assets/favicon-32-e29e246c157142c94346.png" country="Germany" codec="MP3" bitrate="128" tags="house,electronic,techno,trance" homepage="http://clubnightfm.de/",Technotune
 http://stream.laut.fm/technotune
-#EXTINF:0,Radio Vilasound Ibiza 92.7 FM country="Spain" countrycode="ES" codec="AAC"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="dance,electronic,house,techno" homepage="https://www.facebook.com/radiovilasound/",Radio Vilasound Ibiza 92.7 FM
 https://s9.citrus3.com:8174/stream
-#EXTINF:0,WDR 5 [aac] country="Germany" countrycode="DE" language="german" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,talk,science" homepage="https://www1.wdr.de/radio/wdr5/index.html",WDR 5 [aac]
 https://wdrhf.akamaized.net/hls/live/2027996-b/wdr5/192/seglist.m3u8
-#EXTINF:0,GalaxieTek country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="http://www.galaxieradio.fr/upload/578f3bce151616.43092430.ico" country="France" codec="MP3" bitrate="128" stream_type="generic" tags="electronic,techno" homepage="http://www.galaxieradio.fr/",GalaxieTek
 https://fr.radioking.com/play/galaxietek
-#EXTINF:0,TECHNOTHORIUM country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://assets.laut.fm/9658828545e209b495a0f7594937e470?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="dark techno,techno" homepage="https://laut.fm/technothorium",TECHNOTHORIUM
 https://stream.laut.fm/technothorium
-#EXTINF:0,Laut.FM SciFi country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="science fiction" homepage="http://laut.fm/scifi/",Laut.FM SciFi
 http://stream.laut.fm/scifi
-#EXTINF:0,Techno Classics country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" tags="techno classics" homepage="https://laut.fm/techno_classics",Techno Classics
 https://stream.laut.fm/techno_classics
-#EXTINF:0,Best Of Techno country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="2000er,2000s,classics,deep techno,dub techno,electronic,minimal techno,techno" homepage="https://laut.fm/best-of-techno",Best Of Techno
 http://stream.laut.fm/best-of-techno
-#EXTINF:0,techno bunker country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="128" stream_type="generic" tags="techno" homepage="https://laut.fm/technobunkerfm",techno bunker
 https://stream.laut.fm/technobunkerfm
-#EXTINF:0,Sunshine Live (aac 64 kbps) country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sunshine_live_Logo_2022.svg/220px-Sunshine_live_Logo_2022.svg.png" country="Germany" codec="AAC" tags="dance,house,pop,techno" homepage="http://www.sunshine-live.de/",Sunshine Live (aac 64 kbps)
 http://stream.sunshine-live.de/live/aac-64/stream.sunshine-live.de
-#EXTINF:0,Techno Live Sets country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.techno-livesets.com/wp-content/uploads/2021/09/Techno-Live-Sets-Technols-Logo-400px.png" country="Colombia" codec="MP3" bitrate="256" tags="tech" homepage="https://www.techno-livesets.com/radio/",Techno Live Sets
 https://streamlive1.hearthis.at:8000/1329668.ogg?time=1783357004
-#EXTINF:0,40.200 Radio Villa country="Spain" countrycode="ES" language="castellano. español" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="castellano. español" tvg-logo="https://www.40200radiovilla.es/images/logo_original.jpg" country="Spain" codec="MP3" bitrate="320" tags="dance,electronic,pop,techno" homepage="https://www.40200radiovilla.es/",40.200 Radio Villa
 https://sonic.sistemahost.es/40200radiovilla/stream
-#EXTINF:0,MANIATICARADIO country="Ecuador" countrycode="EC" language="english,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="EC" tvg-language="english,spanish" tvg-logo="https://maniaticaradio.com/logo.png" country="Ecuador" codec="AAC" bitrate="192" tags="electronic,house,music,podcast,techno,traditional,trance" homepage="https://maniaticaradio.com/",MANIATICARADIO
 https://a7.asurahosting.com/listen/maniaticaradio/radio.mp3
-#EXTINF:0,euer-radio (www.Euer - Radio.DE) country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.euer-radio.de/images/Logo6.Erde.png" country="Germany" codec="MP3" bitrate="320" tags="dance,house,techno,trance" homepage="http://www.euer-radio.de/",euer-radio (www.Euer - Radio.DE)
 http://s2.euer.tv/audio320
-#EXTINF:0,ADBT Radio country="Germany" countrycode="DE" language="chinese,english,german,japanese,korean" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="chinese,english,german,japanese,korean" tvg-logo="https://adbt.it.cx/favicon.ico" country="Germany" codec="MP3" bitrate="128" tags="classical,pop,kpop,rock,techno" homepage="https://adbt.it.cx/",ADBT Radio
 http://217.79.181.61:8000/;
-#EXTINF:0,FM Okey Valparaiso country="Chile" countrycode="CL" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://www.fmokey.cl/favicon.ico" country="Chile" codec="AAC" bitrate="160" stream_type="mp3_direct" tags="90s,pop,regaeton,techno" homepage="https://www.fmokey.cl/",FM Okey Valparaiso
 http://streaming.fmokey.cl/FmOkValpo.mp3
-#EXTINF:0,Radio Caprice - Electroclash / Synthcore / Tech Pop / Nouveau Disco [2] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="320" tags="electroclash,electronic,nouveau disco,synthcore,tech pop" homepage="http://radcap.ru/electroclash.html",Radio Caprice - Electroclash / Synthcore / Tech Pop / Nouveau Disco [2]
 http://79.120.39.202:8000/electroclash
-#EXTINF:0,Vibe Central Radio country="United Kingdom" countrycode="GB" language="british english,english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="british english,english" tvg-logo="https://i.ibb.co/vxN1qDN/IMG-4533.jpg" country="United Kingdom" codec="MP3" bitrate="320" stream_type="generic" tags="club,dance,electronic,house,melbourne bounce,techno" homepage="https://www.vibecentral.uk/",Vibe Central Radio
 https://a4.asurahosting.com:8240/radio.mp3
-#EXTINF:0,UgOnlineMedia - Kampala (MP3) country="Uganda" countrycode="UG" language="english,luganda" codec="MP3"
+#EXTINF:-1 tvg-country="UG" tvg-language="english,luganda" tvg-logo="https://i.ibb.co/M2HDS4N/image.jpg" country="Uganda" codec="MP3" bitrate="128" tags="business,entertainment,news,music,politics,sports,technology" homepage="https://www.ugonlinemedia.com/",UgOnlineMedia - Kampala (MP3)
 http://stream.zeno.fm/8t4dtkxfgkuuv
-#EXTINF:0,Offworld Radio country="The Marshall Islands" countrycode="MH" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="MH" tvg-language="english" tvg-logo="https://a4.asurahosting.com/static/uploads/clubfoot/album_art.1770961147.jpg" country="The Marshall Islands" codec="MP3" bitrate="128" tags="house,techno" homepage="https://a4.asurahosting.com:7310/radio.mp3",Offworld Radio
 https://a4.asurahosting.com:7310/radio.mp3
-#EXTINF:0,Remember Vip Techno country="Spain" countrycode="ES" language="castellano. español,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="castellano. español,spanish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibV9pYnEabVR6GlnZKa4FUlFCM1Pt9ak26YCKncCohqDgq8_9gl_71ELh1ccHa5ChALsP2WLkprYZzKusvxROrASELi4UaEjhs6JZe-i9BlVWF9KR841zc3QR5SMkSzgOZ5FtmBeSiq7pZeGK-pfnkv1SAEeAIEoidYxUM9R3jt7M4U8ZbRQiWjQOQmrE/s176/channels4_profile.jpg" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="dark techno,deep techno,hard techno,minimal techno,techno" homepage="https://remembervip.com/",Remember Vip Techno
 https://stream-153.zeno.fm/xilwjn4t17qvv
-#EXTINF:0,Grooveline Radio country="Netherlands" countrycode="NL" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://grooveline.org/grooveline_logo.png" country="Netherlands" codec="OGG" bitrate="192" tags="ambient,dance,electronic,house,mixed,techno" homepage="https://grooveline.org/",Grooveline Radio
 http://radio.grooveline.org:8000/auto
-#EXTINF:0,Classica by Kondarte country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://kondarte.com/classica/favicons/favicon-32x32.png" country="United States" codec="MP3" bitrate="128" tags="cello,classical guitar,classical,classical piano,moda de viola,technology,viola,violin" homepage="https://kondarte.com/classica",Classica by Kondarte
 https://sonoxis.com:8443/classica
-#EXTINF:0,Distinct Energy country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="320" tags="downtempo,electronic,hard house,punk,techno,trance" homepage="http://distinctenergy.net/",Distinct Energy
 http://solid33.streamupsolutions.com:8144/stream
-#EXTINF:0,dj exxx country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://laut.fm/assets/images/touch-icons/apple-touch-icon.png" country="Germany" codec="MP3" bitrate="128" tags="techno" homepage="https://laut.fm/djex-tc",dj exxx
 https://laut.fm/djex-tc
-#EXTINF:0,DJ Tekness country="Germany" countrycode="DE" language="Dutch, English, German, Polish" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="Dutch, English, German, Polish" tvg-logo="https://images.zeno.fm/fCS9fWGewb82lLTkE3SysLabZf5XxM7VSNt3NGvwA-g/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUN3Z0tIRi1Rb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJcExUZTZnc01vZ0VFZW1WdWJ3L2ltYWdlLw.webp?u=Fri%20Aug%2026%2021:11:44%20UTC+0000%202022" country="Germany" codec="MP3" tags="house,techno" homepage="https://youtube.com/user/youness666b?sub_confirmation=1",DJ Tekness
 http://stream.zeno.fm/xcmv558wquhvv
-#EXTINF:0,RES: Rewind country="Russia" countrycode="RU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://res.lirz.ru/static/uploads/rewind/album_art.1781974361.png" country="Russia" codec="MP3" tags="atmospheric,breakbeat,breaks,classics,darkstep,electronic,drum 'n' bass,intelligent,intelligent drum and bass,intelligent drum&bass,rave,techstep,uk" homepage="https://res.ad/",RES: Rewind
 https://cst.res.ad/rw320
-#EXTINF:0,Radio Caprice - Electroclash / Synthcore / Tech Pop / Nouveau Disco [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="48" tags="electroclash,electronic,nouveau disco,synthcore,tech pop" homepage="http://radcap.ru/electroclash.html",Radio Caprice - Electroclash / Synthcore / Tech Pop / Nouveau Disco [1]
 http://79.120.39.202:8002/electroclash
-#EXTINF:0,Dark Star Radio country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="128" tags="goth,electronic,metal,techno" homepage="https://darkstarradio.com/",Dark Star Radio
 http://s4.radio.co/s21ae5f2ee/listen
-#EXTINF:0,Sub FM country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://www.sub.fm/wp-content/uploads/2017/07/cropped-black-sub-180x180.png" country="New Zealand" codec="MP3" bitrate="192" stream_type="generic" tags="house,drum 'n' bass,electronic,garage,grime,student,techno" homepage="https://www.sub.fm/",Sub FM
 https://fmsub.radioca.st/stream?type=http&nocache=140
-#EXTINF:0,Radio Romeo & Juliet country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://static3.inonda.com/2030/RES/player/5ViwscqTCV-cover-600,600.png" country="Italy" codec="MP3" bitrate="192" stream_type="generic" tags="electronic,house,techno" homepage="https://radioromeoandjuliet.it/",Radio Romeo & Juliet
 https://onair7.xdevel.com/proxy/xautocloud_vovi_2030?mp=/;1/
-#EXTINF:0,ARHEA ORG country="Bulgaria" countrycode="BG" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BG" tvg-language="english" tvg-logo="http://arhea.org/favicon.ico" country="Bulgaria" codec="MP3" bitrate="32" stream_type="generic" tags="advertising,dance,minimal techno" homepage="http://arhea.org/",ARHEA ORG
 http://stream.zeno.fm/na6nbx6qqwzuv
-#EXTINF:0,Deecibel One Radio country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://stream.deecibel.com/one_logo.png" country="Czechia" codec="MP3" bitrate="160" tags="2000s,90s,dance,dancefloor,electronic,house,techno" homepage="https://deecibel.com/",Deecibel One Radio
 https://stream.deecibel.com/one
-#EXTINF:0,WREK 91.1 Atlanta， GA country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" tags="atlanta,university radio,georgia,georgia tech,jazz" homepage="http://www.wrek.org/",WREK 91.1 Atlanta, GA
 http://streaming.wrek.org:8000/main/128kb.mp3
-#EXTINF:0,Mixadance Fm country="Spain" countrycode="ES" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="English" tvg-logo="https://radiosamui.online/album/logo_mxd.png" country="Spain" codec="MP3" bitrate="192" tags="dj mix,indie dance,melodic house & techno,organic house,house" homepage="https://mixadance.fm/",Mixadance Fm
 http://stream.mixadance.fm:8000/mixadance
-#EXTINF:0,Systrum Sistum - SSR2 country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" country="Australia" codec="MP3" bitrate="256" stream_type="generic" tags="electronic,idm,techno" homepage="https://www.systrum.net/",Systrum Sistum - SSR2
 https://systrum.net:8443/SSR2
-#EXTINF:0,Frisky Deep [http] country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" country="United States" codec="MP3" bitrate="96" tags="electronic,house,progressive,techno,trance" homepage="https://www.friskyradio.com/",Frisky Deep [http]
 http://stream.deep.friskyradio.com/deep_mp3_high
-#EXTINF:0,RetroStrange Radio1 country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" tvg-logo="https://retrostrange.com/wp-content/uploads/2021/01/cropped-RS-MINI-ALT-192x192.png" country="United States" codec="MP3" bitrate="96" tags="oldies,science fiction" homepage="https://retrostrange.com/radio1/",RetroStrange Radio1
 https://icecast.retrostrange.com:8443/retrostrange-radio1-mp3
-#EXTINF:0,Moon Mission Recordings country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="house,techno" homepage="https://www.moonmission.jp/",Moon Mission Recordings
 http://uk5.internet-radio.com:8306/
-#EXTINF:0,Hacker-X College — Signal City country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://signalcity.tv/web/sc_logo_1200.png" country="United States" codec="MP3" tags="ai,coding,education,tech,tts" homepage="https://signalcity.tv/",Hacker-X College — Signal City
 https://signalcity.tv/radio/edu.mp3
-#EXTINF:0,Globalstar 3 country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="64" tags="patriot,pseudoscience,talk" homepage="https://www.gsradio.net/schedule/star-3.htm",Globalstar 3
 http://67.225.254.37:2146/
-#EXTINF:0,Sunshine Live - Festival country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" stream_type="generic" tags="electronic,events,house,techno" homepage="http://www.sunshine-live.de/",Sunshine Live - Festival
 http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,Narratus Mythic Computing — Signal City country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://signalcity.tv/web/sc_logo_1200.png" country="United States" codec="MP3" tags="ai,experimental,narrative,tech,tts" homepage="https://signalcity.tv/",Narratus Mythic Computing — Signal City
 https://signalcity.tv/radio/mythic.mp3
-#EXTINF:0,Ghost Wire — Signal City country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://signalcity.tv/favicon.ico" country="United States" codec="MP3" tags="ai,ambient,electronic,experimental,haunted,techno" homepage="https://signalcity.tv/",Ghost Wire — Signal City
 https://signalcity.tv/ghost_wire.mp3
-#EXTINF:0,Jupiter Broadcasting Live country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://www.jupiterbroadcasting.com/images/favicon/apple-touch-icon.png" country="United States" codec="MP3" tags="news,podcast,talk,technology" homepage="https://www.jupiterbroadcasting.com/1030/jblive/",Jupiter Broadcasting Live
 http://n09.radiojar.com/0uk94cu0xrquv
-#EXTINF:0,Sunshine Live - Afro House country="Germany" countrycode="DE" language="english,german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="AAC" tags="afro house,afrobeat,minimal techno" homepage="https://www.sunshine-live.de/afrohouse-channel",Sunshine Live - Afro House
 https://sunsl.streamabc.net/sunsl-sslafrohouse-aacplus-64-6818223
-#EXTINF:0,MOSCOW MADNESS country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://radiogoose.ru/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="320" tags="frenchcore,gabber,punk,electronic,madness,rave,raw hardstyle,rawstyle,techno,uptempo hardcore" homepage="https://radiogoose.ru/",MOSCOW MADNESS
 https://stream3.radiogoose.ru/listen/hardcore/play
-#EXTINF:0,RauteMusik Club | AAC 48 kbps country="Germany" countrycode="DE" language="German" codec="AAC+"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.rm.fm/favicon.ico" country="Germany" codec="AAC+" bitrate="48" tags="48 kbps,dance,electronic,handsup,hits,techno" homepage="https://www.rautemusik.fm/",RauteMusik Club | AAC 48 kbps
 https://club-aacp.rautemusik.fm/
-#EXTINF:0,SHAMANU country="Romania" countrycode="RO" language="english,romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" country="Romania" codec="MP3" tags="deep techno,microhouse,minimal,minimal techno,rominimal" homepage="https://shamanu.live/",SHAMANU
 https://shamanu.live/stream
-#EXTINF:0,Maxximum 90's country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" country="France" codec="MP3" stream_type="generic" tags="dance,electronic,house,techno" homepage="https://www.radiofg.com/maxximum",Maxximum 90's
 http://stream.rcs.revma.com/maygqbdap98uv
-#EXTINF:0,Slam! The Boom Room country="Netherlands" countrycode="NL" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-logo="https://www.slam.nl/favicon.ico" country="Netherlands" codec="AAC+" bitrate="96" stream_type="generic" tags="dance,dj sets,techno" homepage="https://www.slam.nl/digitalestations",Slam! The Boom Room
 http://stream.radiocorp.nl/web12_aac
-#EXTINF:0,FluxFM - Eclectic Electric country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" country="Germany" codec="MP3" tags="electronic,idm,techno" homepage="https://www.fluxfm.de/",FluxFM - Eclectic Electric
 http://streams.fluxfm.de/freak/mp3-128/audio/play.m3
-#EXTINF:0,Wired FM - FM 99.9 - Limerick， Ireland country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="college,education,science,technology" homepage="http://www.wiredfm.ie/",Wired FM - FM 99.9 - Limerick, Ireland
 https://s2.radio.co/sf0986595a/listen
-#EXTINF:0,dewoq Radio country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" country="Russia" codec="MP3" bitrate="128" tags="chillout,house,electronic,techno" homepage="https://dewoq.ru/dewoq-radio/",dewoq Radio
 https://radio.dewoq.ru/listen/dewoq_radio/radio.mp3
-#EXTINF:0,Sunshine Live - Focus country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="dance,electronic,focus radio,techno" homepage="https://www.sunshine-live.de/",Sunshine Live - Focus
 https://stream.sunshine-live.de/focus/mp3-192/stream.sunshine-live.de/
-#EXTINF:0,EDM Sessions country="United States" countrycode="US" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="English" country="United States" codec="MP3" bitrate="192" tags="house,techno,trance" homepage="https://edmsessions.com/",EDM Sessions
 https://stream.edmsessions.com/
-#EXTINF:0,Abusia Radio country="United States" countrycode="US" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://abusiaradio.com/wp-content/uploads/2024/06/cropped-abusia-radio_new-site-logo_pro-radio-180x180.png" country="United States" codec="AAC+" bitrate="32" tags="afro,house,dance,funk,jazz,techno,underground" homepage="http://www.abusiaradio.com/",Abusia Radio
 https://ice66.securenetsystems.net/ABUSIA
-#EXTINF:0,Radio Regenbogen 90er country="Germany" countrycode="DE" language="German" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://cdn.regenbogen.de/sites/default/files/scald/image/90er_AG_600x600.jpg" country="Germany" codec="AAC" tags="90s,minimal techno,pop" homepage="https://www.regenbogen.de/",Radio Regenbogen 90er
 https://stream.regenbogen.de/90er/mp3-128/radiobrowser
-#EXTINF:0,Radio Caprice - Minimal Tech House [3] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="electronic,minimal tech house,minimal techno,house" homepage="http://radcap.ru/mintechhouse.html",Radio Caprice - Minimal Tech House [3]
 http://79.111.119.111:8004/mintechhouse
-#EXTINF:0,La Antiradio country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://laantiradio.com/icon-512.png" country="Spain" codec="MP3" bitrate="192" tags="ai music,metal,pop,post-punk,rock,techno" homepage="https://laantiradio.com/",La Antiradio
 https://radio.laantiradio.com/listen/la_antiradio/laantiradio.mp3
-#EXTINF:0,Jaus90 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/Ador4J7gxbsyAxD2z-rJ9DqS1h-tPWtDxtO-e_PojjU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNTU4M2VjOGMtNjk1NS00Mzg1LWI0YzAtODNhYzVhYWNmNGRkL2ltYWdlLz91PTE3NTgwMTcxNjQwMDA.webp" country="Argentina" codec="MP3" bitrate="128" tags="80s,90s,dance90s,electronic,dance,eurohouse,house,electronica,recuerdos de fm z95 y fm nrg 101.1,retrodance,synth-pop,techno,trance" homepage="https://zeno.fm/radio/jaus90/",Jaus90
 https://stream.zeno.fm/e1th9vchbvxuv
-#EXTINF:0,Radio Strefa Muzy country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="culture,pop,science,talk" homepage="https://radiostrefamuzy.pl/",Radio Strefa Muzy
 https://radiosm.pl:8000/radio.mp3
-#EXTINF:0,16Bit.FM B.T.M. country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" tvg-logo="https://16bitfm.com/images/logo.png" country="Russia" codec="MP3" bitrate="192" tags="dnd,electronic,house,old school,techno" homepage="https://16bitfm.com/",16Bit.FM B.T.M.
 http://16bitfm.com:8000/btm_mp3_128
-#EXTINF:0,Red7 - Kanał EDM country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="https://red7.pl/img/edmdj-app.png" country="Poland" codec="MP3" bitrate="256" stream_type="generic" tags="house,muzyka klubowa,polskie radio,techno,trance" homepage="https://red7.pl/",Red7 - Kanał EDM
 https://s.red7.pl/edm256
-#EXTINF:0,Remember4U country="Spain" countrycode="ES" language="espanish,español colombia" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="espanish,español colombia" tvg-logo="https://remember4u.alwaysdata.net/assets/icons/favicon-32x32.png" country="Spain" codec="AAC" bitrate="192" stream_type="generic" tags="2000s,90s,90s eurodance,dance,italo dance,italo dance anni 90,remember,techno" homepage="https://remember4u.es/",Remember4U
 https://radio.remember4u.es/live
-#EXTINF:0,RadioMix AQP (Dj Ethamx) country="Peru" countrycode="PE" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="PE" tvg-language="english" tvg-logo="https://i.imgur.com/2EGfhhh.png" country="Peru" codec="AAC" bitrate="128" stream_type="generic" tags="12,alternative pop,pop,pop rock,techno" homepage="https://aqpvirtual.wixsite.com/aqpradios",RadioMix AQP (Dj Ethamx)
 https://stream-174.zeno.fm/qa5aurigvoivv
-#EXTINF:0,Radio Caprice - Experimental Techno [3] country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="http://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="electronic,experimental,experimental techno,techno" homepage="http://radcap.ru/exptechno.html",Radio Caprice - Experimental Techno [3]
 http://213.141.131.10:8004/experimentaltechno
-#EXTINF:0,ROBOTARIIS RADIO country="France" countrycode="FR" language="english,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english,french" tvg-logo="https://robotariis.com/static/icon.png" country="France" codec="MP3" bitrate="192" tags="ai generated,ambient,downtempo,electronic,netradio,synthwave,techno" homepage="https://robotariis.com/",ROBOTARIIS RADIO
 https://subwave.robotariis.com/stream.mp3
-#EXTINF:0,TEKNO1 country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://tekno1.fr/wp-content/uploads/2019/12/cropped-favi2020-192x192.png" country="France" codec="MP3" bitrate="320" stream_type="generic" tags="techno" homepage="https://tekno1.fr/",TEKNO1
 http://cressida.shoutca.st:8591/stream/1/
-#EXTINF:0,PrideNation Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://image.live365.com/download/93a6f211-ec35-4219-bc88-b17a2074f0e6.png/400/image.webp" country="United States" codec="MP3" bitrate="128" tags="club hits,dance,electronic,house,techno,trance" homepage="https://live365.com/station/PrideNation-Radio-a80041",PrideNation Radio
 https://streaming.live365.com/a80041
-#EXTINF:0,Radio Techno Chile country="Chile" countrycode="CL" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="AAC" bitrate="192" tags="technology" homepage="https://www.radios-chilenas.com/radio-techno-chile",Radio Techno Chile
 https://stream.zeno.fm/lsiyqroai88uv
-#EXTINF:0,M40 Makina country="France" countrycode="FR" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://cdn.m40radio.fr/wp-content/uploads/radio-m40-makina-370x370.webp" country="France" codec="AAC" bitrate="128" tags="techno" homepage="https://m40radio.fr/",M40 Makina
 https://live.m40radio.fr/listen/m40-makina/m40-makina-128.mp3
-#EXTINF:0,MixCult country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" country="Russia" codec="MP3" bitrate="320" stream_type="icecast" tags="house,dub techno,electronic" homepage="http://mixcult.net/#",MixCult
 http://radio.mixcult.net:8000/MixCult_256kbps
-#EXTINF:0,KWSX country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://radio.cock.institute/assets/favicon/android-chrome-512x512.png" country="United States" codec="MP3" bitrate="320" tags="dank,electronic,leftfield,techno,underground,vaporwave" homepage="https://radio.cock.institute/",KWSX
 https://radioadmin.kwsx.online/listen/kwsx/radio.mp3
-#EXTINF:0,KCRW Danse 24 country="United States" countrycode="US" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="US" country="United States" codec="AAC" bitrate="255" hls="1" tags="club dance,disco,electronic,experimental electronic music,techno" homepage="https://www.kcrw.com/",KCRW Danse 24
 https://streams.kcrw.com/10466_256.aac/playlist.m3u8
-#EXTINF:0,RadCap - Technical Death Metal country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="320" tags="metal,technical death metal" homepage="http://radcap.ru/techdeathmetal.html",RadCap - Technical Death Metal
 http://79.120.77.11:9095/;
-#EXTINF:0,Rádio Dance Music Anos 2000 country="Brazil" countrycode="BR" language="brazilian portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese" tvg-logo="https://gerador.cdnseguro.com/uploads/a47db5e2840d0a3d0a6280c0356bf1e2-1613775519.jpg" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="2000s,dance,electronic,techno,trance" homepage="https://www.dancemusic2000.com/",Rádio Dance Music Anos 2000
 https://cloud1.cdnseguro.com:2190/;
-#EXTINF:0,The Void – Underground Music Radio country="United Kingdom" countrycode="GB" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://thevoidrad.io/favicon.ico" country="United Kingdom" codec="AAC" bitrate="128" tags="dub techno,microhouse,electronic,rominimal" homepage="https://thevoidrad.io/",The Void – Underground Music Radio
 https://thevoidrad.io/stream320
-#EXTINF:0,Cavo Paradiso country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="http://resources.live24.gr/resources/images/stations/36339559-c23f-40b7-85c6-e694a4c1ed49.jpg" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,hip-hop,techno" homepage="https://www.cavoparadiso.gr/",Cavo Paradiso
 http://s5.onweb.gr:8488/;
-#EXTINF:0,Action Radio 98.2 country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="dance,house,techno,top 40" homepage="https://actionfm.webs.com/",Action Radio 98.2
 http://solid1.streamupsolutions.com:11026/stream?1585721674694
-#EXTINF:0,Modular-Station country="France" countrycode="FR" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://modular-station.com/app/themes/modular-station/dist/images/modular-station-192_3bcbc4e6.png" country="France" codec="AAC" bitrate="192" stream_type="aac_direct" tags="ambient,electronic,experimental,modular synthesis,soundscape,techno" homepage="https://modular-station.com/",Modular-Station
 https://broadcast.modular-station.com/radio/8000/radio.aac
-#EXTINF:0,TranceBase.FM - AAC 96k country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png" country="Germany" codec="AAC" bitrate="96" stream_type="generic" tags="electronic,progressive trance,techno,trance" homepage="https://www.trancebase.fm/",TranceBase.FM - AAC 96k
 http://listen.trancebase.fm/tunein-aacplus-pls
-#EXTINF:0,Techno.FM (CA) 96k MP3 country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://techno.fm/images/logos/logo_80px.png" country="Canada" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="techno" homepage="https://techno.fm/",Techno.FM (CA) 96k MP3
 http://stream.techno.fm/radio1-96k.mp3
-#EXTINF:0,7000FM country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://7000fm.gr/images/favicon.ico" country="Greece" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="techno" homepage="https://7000fm.gr/",7000FM
 https://stream.7000fm.gr/radio/8000/radio.mp3
-#EXTINF:0,Fly 88.1 country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/5a9741d1-94dc-4fd9-ab34-69d5ffdab74e.png" country="Greece" codec="MP3" bitrate="128" tags="pop,techno,trance" homepage="https://flyfm.gr/",Fly 88.1
 https://eco.onestreaming.com/proxy/flykriti/stream
-#EXTINF:0,SlaveFM country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://slavefm.duckdns.org/badge.png" country="United Kingdom" codec="MP3" bitrate="128" tags="ai dj,creative commons,electronic,house,pirate radio,techno" homepage="https://slavefm.duckdns.org/",SlaveFM
 http://slavefm.duckdns.org/radio
-#EXTINF:0,OpenLab Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" tvg-logo="https://openlab.fm/apple-touch-icon.png" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="beats,electronic,hip-hop,house,jazz,rnb,soul,techno" homepage="https://openlab.fm/",OpenLab Radio
 https://ice04.fluidstream.net/openlab.mp3
-#EXTINF:0,Trancetechnic Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="acid house,techno,trance,trancetechnic,trancetechnic radio" homepage="http://www.trancetechnic.uk/",Trancetechnic Radio
 https://s11.ssl-stream.com/ssl/trancete?mp=/stream
-#EXTINF:0,scooter fan country="Germany" countrycode="DE" language="dutch" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="dutch" country="Germany" codec="MP3" bitrate="128" tags="bass,dance,electronic,hands up,party,techno" homepage="https://laut.fm/scooterfanradio",scooter fan
 https://laut.fm/scooterfanradio
-#EXTINF:0,Radio Caprice - Dub Techno [1] country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="48" tags="dub techno,electronic" homepage="http://radcap.ru/dubtech.html",Radio Caprice - Dub Techno [1]
 http://79.120.39.202:8002/dubtechno
-#EXTINF:0,Radio Caprice - Experimental Techno [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/graf2/rclogo.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="electronic,techno" homepage="http://radcap.ru/exptechno.html",Radio Caprice - Experimental Techno [1]
 http://213.141.131.10:8002/experimentaltechno
-#EXTINF:0,Los Bandoleros Radio country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="192" tags="dance,deep house,dj,electronic,house,tech house" homepage="https://losbandoleros.ro/radio",Los Bandoleros Radio
 https://radio.losbandoleros.ro/listen/losbandoleros/radio.mp3
-#EXTINF:0,CDE Affiliated Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="192" tags="world,christanrap,electronic,hip-hop,jazz,pop,punkrock,rnb,reggae gospel,rock,socca,softrock,soul,techno" homepage="https://cderadio.com/",CDE Affiliated Radio
 https://s2.netradiostation.com/proxy/cderadio?mp=/
-#EXTINF:0,Radio Caprice - Electro Techno [3] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="320" stream_type="generic" tags="electronic,electro techno,techno" homepage="http://radcap.ru/electrotech.html",Radio Caprice - Electro Techno [3]
 http://213.141.131.10:8004/electrotechno
-#EXTINF:0,16Bit.FM I.D.E.A. country="Russia" countrycode="RU" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-language="english,russian" tvg-logo="https://16bitfm.com/images/logo.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="ambient,click&cuts,idm,minimal techno,modern classical" homepage="https://16bitfm.com/",16Bit.FM I.D.E.A.
 http://16bitfm.com:8000/idea_mp3_192
-#EXTINF:0,Phever Dublin country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="192" stream_type="generic" tags="dance,house,techno" homepage="https://www.phever.ie/",Phever Dublin
 http://uk1.internet-radio.com:8200/live
-#EXTINF:0,XRaydio 1 – Your Kaleidoscope Of Sounds country="Bulgaria" countrycode="BG" codec="AAC"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="AAC" bitrate="160" stream_type="generic" tags="acid house,country,dance,dream pop,electronic,garage punk,alternative,noise rock,post punk,rock,shoegaze,synthwave,techno,vaporwave,yacht rock" homepage="https://xraydio.net/",XRaydio 1 – Your Kaleidoscope Of Sounds
 https://xraydio.ddns.net/live
-#EXTINF:0,Radio Caprice - Electro Techno [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="electronic,electro techno,techno" homepage="http://radcap.ru/electrotech.html",Radio Caprice - Electro Techno [1]
 http://213.141.131.10:8002/electrotechno
-#EXTINF:0,Radio Caprice - Minimal Tech House [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="electronic,minimal tech house,minimal techno,house" homepage="http://radcap.ru/mintechhouse.html",Radio Caprice - Minimal Tech House [1]
 http://79.111.119.111:8002/mintechhouse
-#EXTINF:0,WUVT 90.7 Virginia Tech University - Blacksburg， VA country="United States" countrycode="US" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="OGG" bitrate="128" stream_type="icecast" tags="blacksburg,college - virginia tech,university radio" homepage="https://www.wuvt.vt.edu/",WUVT 90.7 Virginia Tech University - Blacksburg, VA
 http://engine.wuvt.vt.edu:8000/wuvt.ogg
-#EXTINF:0,Radio Caprice - ACID HOUSE / TRANCE / TECHNO country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="acid,acid house,techno,trance" homepage="http://radcap.ru/acid.html",Radio Caprice - ACID HOUSE / TRANCE / TECHNO
 http://79.111.119.111:8002/acid
-#EXTINF:0,Ossido country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" tags="electronic,techno" homepage="https://radio.celodex.com/",Ossido
 https://radio.celodex.com/stream/ossido.mp3
-#EXTINF:0,Kaaosradio - 24h country="Finland" countrycode="FI" language="finnish" codec="MP3"
+#EXTINF:-1 tvg-country="FI" tvg-language="finnish" tvg-logo="http://www.kaaosradio.fi/favicon.ico" country="Finland" codec="MP3" stream_type="icecast" tags="electronic,punk,techno" homepage="http://www.kaaosradio.fi/",Kaaosradio - 24h
 http://stream.kaaosradio.fi:8000/stream
-#EXTINF:0,Laut.fm Housebomb country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" tags="electronic,house,techno" homepage="http://laut.fm/housebomb-fn",Laut.fm Housebomb
 http://housebomb-fn.stream.laut.fm/housebomb-fn?t302=2018-02-10_16-10-52&uuid=bff87322-9a02-49f3-9ac6-a2c1457286dc
-#EXTINF:0,Celodex AI Renaissance country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" tags="ai,electronic,house,techno" homepage="https://radio.celodex.com/",Celodex AI Renaissance
 https://radio.celodex.com/stream/renaissance.mp3
-#EXTINF:0,Newtown Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://newtownradio.flywheelstaging.com/wp-content/uploads/2019/07/favicon.ico" country="United States" codec="MP3" bitrate="192" tags="dance,electronic,experimental,hip-hop,house,metal,pop,techno,world" homepage="https://newtownradio.com/",Newtown Radio
 https://streaming.radio.co/s0d090ee43/listen
-#EXTINF:0,Traxx FM - Tech Minimal country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic,minimal techno,tech minimal,techno" homepage="http://www.traxx.fm/",Traxx FM - Tech Minimal
 http://traxx020.ice.infomaniak.ch/traxx020-low.mp3
-#EXTINF:0,Computer Forensic Radio country="Guatemala" countrycode="GT" language="español internacional,inglés/portugués/español,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español internacional,inglés/portugués/español,spanish" country="Guatemala" codec="AAC" bitrate="96" stream_type="generic" tags="educacion,education,jazz,local radio,technology" homepage="https://www.forensedigital.gt/",Computer Forensic Radio
 https://radio.forensedigital.gt:8020/stream
-#EXTINF:0,Tsugi Radio country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://i.tsugi.fr/moyenne/aHR0cHM6Ly9kZXYudHN1Z2kuZnIvd3AtY29udGVudC91cGxvYWRzLzIwMTcvMDEvdHN1Z2ktcmFkaW8ucG5n/static/tsugi-radio.jpg" country="France" codec="MP3" bitrate="128" tags="electro house techno indie hiphop" homepage="http://www.tsugiradio.fr/",Tsugi Radio
 https://listen.radioking.com/radio/1906/stream/6029
-#EXTINF:0,LCLHST R1 country="Bahamas" countrycode="BS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BS" tvg-language="english" country="Bahamas" codec="MP3" stream_type="generic" tags="electro sets,electronic,techno" homepage="http://radio.lclhst.net/",LCLHST R1
 http://s1.radio.lclhst.net:1437/r1
-#EXTINF:0,Xanthi Dee Jay 94.6 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="160" tags="electronic,hip-hop,pop,rnb,techno" homepage="http://www.xanthiradiodj.gr/",Xanthi Dee Jay 94.6
 http://onairmediagroup.live24.gr/radiodeejay946xanthi
-#EXTINF:0,Radio Alpa country="France" countrycode="FR" language="french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="french" tvg-logo="https://radioalpa.com/wp-content/uploads/2022/09/fav.jpg" country="France" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="house,electronic,techno" homepage="https://radioalpa.com/",Radio Alpa
 https://radioalpa1073.ice.infomaniak.ch/radioalpa.mp3
-#EXTINF:0,FREERAVE.CZ country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://freerave.cz/imgz/favicon32.png" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="hardtechno,techno" homepage="https://freerave.cz/",FREERAVE.CZ
 http://164.68.122.137:8061/
-#EXTINF:0,RaveFM country="Poland" countrycode="PL" language="english,polish" codec="AAC"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" country="Poland" codec="AAC" stream_type="generic" tags="rave,techno,trance" homepage="https://facebook.com/RaveFM/",RaveFM
 http://ravefm.org:9850/ravefm
-#EXTINF:0,The Engineered Network country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://engineered.network/favicon/favicon.ico" country="Australia" codec="MP3" stream_type="generic" tags="education,news,podcast,ridwan,talk,technology" homepage="https://engineered.network/",The Engineered Network
 https://stream.engineered.network:8002/stream
-#EXTINF:0,TranceBase.FM - AAC+ 40k country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png" country="Germany" codec="AAC" bitrate="48" stream_type="generic" tags="electronic,progressive trance,techno,trance" homepage="https://www.trancebase.fm/",TranceBase.FM - AAC+ 40k
 http://listen.trancebase.fm/tunein-aacisdn-pls
-#EXTINF:0,AkroRadio - www.akroradio.com country="France" countrycode="FR" language="francaise,french" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="francaise,french" tvg-logo="https://akroradio.com/wp-content/uploads/2023/09/cropped-icone.png" country="France" codec="MP3" tags="80s,90s,dance,hits,techno,top 40" homepage="https://www.akroradio.com/",AkroRadio - www.akroradio.com
 https://stream.akroradio.com/listen/akroradio/AkroRadio
-#EXTINF:0,Hopsain Radio country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="192" tags="afro house,world,afrofusion,amapiano,ambient,classical,dance,reggae,electronic,gqom,house,jazz,techno" homepage="https://www.hopsain.live/",Hopsain Radio
 https://stream.radio.co/sb4fa1aec1/listen
-#EXTINF:0,Liquid Radio 1670 country="United States" countrycode="US" codec="MP3"
+#EXTINF:-1 tvg-country="US" country="United States" codec="MP3" bitrate="128" tags="house,electronic,techno,trip hop" homepage="https://liquidradio.godaddysites.com/",Liquid Radio 1670
 http://splatterbox.us/liquid
-#EXTINF:0,Radio Caprice - Minimal Techno [1] country="Russia" countrycode="RU" language="russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="russian" country="Russia" codec="AAC+" bitrate="48" tags="electronic,minimal techno" homepage="http://radcap.ru/mintech.html",Radio Caprice - Minimal Techno [1]
 http://79.120.39.202:8002/mintechno
-#EXTINF:0,Netil Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" tags="ambient,beats,breaks,dance,electronic,hip-hop,house,reggae,techno" homepage="http://netilradio.com/",Netil Radio
 https://netilradio.out.airtime.pro/netilradio_a
-#EXTINF:0,LIKE FM country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.hitradiogermany.net/wp-content/uploads/2019/02/Logo-LIKE-FM-Icon-300x300.png" country="Germany" codec="MP3" bitrate="128" tags="charts,dance,edm,electronic,techno,trance" homepage="https://www.hitradiogermany.net/",LIKE FM
 http://stream.laut.fm/radiolikefm
-#EXTINF:0,Rocket Radio 1 country="Italy" countrycode="IT" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english" tvg-logo="https://images.squarespace-cdn.com/content/v1/53d6c3efe4b07a1cdbbae414/1520288879144-STBAF8R3I9C523AUA4LS/favicon.ico?format=100w" country="Italy" codec="MP3" tags="ambient,downtempo,electronic,experimental,funk,hip-hop,house,techno,world" homepage="https://rocketradiolive.com/",Rocket Radio 1
 https://stream.radiojar.com/nvvyes7gud5tv
-#EXTINF:0,Techno.FM (CA) 192k MP3 country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://techno.fm/images/logos/logo_80px.png" country="Canada" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="techno" homepage="https://techno.fm/",Techno.FM (CA) 192k MP3
 http://stream.techno.fm/radio1-192k.mp3
-#EXTINF:0,Esoterica Radio S3 country="Bosnia and Herzegovina" countrycode="BA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="BA" tvg-language="english" tvg-logo="https://esoterica.live/images/favicon.ico" country="Bosnia and Herzegovina" codec="MP3" bitrate="192" stream_type="generic" tags="bass house,dark electro,dark techno,electronic,house" homepage="https://esoterica.live/",Esoterica Radio S3
 https://esoterica.servemp3.com:444/listen/darkclubbing_darkelectro/radio.mp3
-#EXTINF:0,Techno.FM (320 kbit) country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://techno.fm/images/logos/logo_80px.png" country="United Kingdom" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="techno" homepage="https://techno.fm/",Techno.FM (320 kbit)
 http://stream.techno.fm/radio320.mp3
-#EXTINF:0,Radio Freedom (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://i.ibb.co/KhdBgvJ/image.jpg" country="Australia" codec="MP3" bitrate="128" stream_type="generic" tags="ambient electronic,downtempo,electronic,house,music,hip-hop,techno,trance" homepage="http://www.radiofreedom.com.au/",Radio Freedom (MP3)
 http://stream.zeno.fm/sbm7c72dbkhvv
-#EXTINF:0,Radio SAR - Studencka Agencja Radiowa country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://stream.radiosar.pl/logo.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="blues,gdansk,jazz,metal,poland,polish,politechnika gdanska,pop,rock,student,university radio,world" homepage="https://radiosar.pl/",Radio SAR - Studencka Agencja Radiowa
 https://stream.radiosar.pl/hdmain.mp3
-#EXTINF:0,Mykonos Live Radio country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://resources.live24.gr/resources/images/stations/d0b7331a-96c0-46fd-b928-f5cdc67042ec.png" country="Greece" codec="MP3" bitrate="320" tags="house,techno" homepage="https://mykonosliveradio.com/",Mykonos Live Radio
 https://solid55.streamupsolutions.com/proxy/lsdmuqhb?mp=/stream
-#EXTINF:0,Pyro-Tec Retro country="Netherlands" countrycode="NL" language="dutch,english" codec="AAC"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch,english" tvg-logo="https://zeno.fm/favicon.ico" country="Netherlands" codec="AAC" bitrate="128" stream_type="generic" tags="dance,electronic,house,techno" homepage="https://zeno.fm/radio/pyro-tec-retro/",Pyro-Tec Retro
 http://stream.zeno.fm/nqtl8hjdqzxvv
-#EXTINF:0,Apocalypse Radio country="United Kingdom" countrycode="GB" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="AAC+" bitrate="192" stream_type="generic" tags="dance,house,techno,trance" homepage="https://apocalypse-radio.co.uk/",Apocalypse Radio
 https://radiopanel.scoobynetworks.uk:10990/stream?type=http&nocache=28
-#EXTINF:0,ARP Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="320" stream_type="generic" tags="electronic,dub techno,house,techno" homepage="https://arpradio.com/",ARP Radio
 https://arpradio.com:8443/listen/arp_radio/arp.mp3
-#EXTINF:0,Piestream country="United Kingdom" countrycode="GB" codec="AAC"
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://psymusic.co.uk/images/alien-head32.png" country="United Kingdom" codec="AAC" bitrate="320" tags="techno psychill dub chillout" homepage="https://www.psymusic.co.uk/",Piestream
 https://radio.psymusic.co.uk/listen/piestream/hifi.mp3
-#EXTINF:0,Radio Caprice - Experimental Techno [2] country="Russia" countrycode="RU" language="Russian" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" tvg-logo="http://radcap.ru/apple-touch-icon.png" country="Russia" codec="AAC+" bitrate="320" stream_type="icecast" tags="electronic,experimental,experimental techno,techno" homepage="http://radcap.ru/exptechno.html",Radio Caprice - Experimental Techno [2]
 http://213.141.131.10:8000/experimentaltechno
-#EXTINF:0,MFM Dance (Muntenia FM) - Albeștii de Argeș 105，7 FM country="Romania" countrycode="RO" language="românä" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="românä" tvg-logo="http://www.mfmdance.ro/data/uploads/logo-mfmdance.png" country="Romania" codec="MP3" bitrate="192" stream_type="generic" tags="dance,house,pop,techno" homepage="http://mfmdance.ro/",MFM Dance (Muntenia FM) - Albeștii de Argeș 105,7 FM
 https://ssl.radios.show/8012/stream
-#EXTINF:0,KIDS RAVE RADIO country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://www.kidsraveradio.co.uk/web/image/website/1/logo/kidsraveradio?unique=ea5fb83" country="United Kingdom" codec="MP3" bitrate="192" stream_type="generic" tags="acid,afro house,dance,electronic,freestyle,hard techno,punk,house,jumpstyle,latin house,melodic,melodic techno,schranz,techno,trance" homepage="https://www.kidsraveradio.co.uk/",KIDS RAVE RADIO
 http://s3.radio.co/se1c4cc1fb/listen
-#EXTINF:0,SomaFM SF in SF country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/sfinsf-400.jpg" country="United States" codec="MP3" bitrate="128" tags="author readings,discussions,fantasy,horror,science fiction" homepage="https://somafm.com/sfinsf/",SomaFM SF in SF
 https://ice5.somafm.com/sfinsf-128-mp3
-#EXTINF:0,DejaVuMusic -MG Kollyma country="Romania" countrycode="RO" language="românä" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="românä" tvg-logo="https://cdn.onlineradiobox.com/img/logo/6/133126.png" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="deephouse,house,techno" homepage="https://xat.com/dejavumusic",DejaVuMusic -MG Kollyma
 https://stream.zeno.fm/yrs7fychej9vv
-#EXTINF:0,Digital 80s Radio country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="128" tags="hi nrg,high energy,dance,new beat,technoi" homepage="http://digital80sradio.com/",Digital 80s Radio
 http://5.79.86.158:8059/;
-#EXTINF:0,ГУСЬ.Хардденс country="Russia" countrycode="RU" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://radiogoose.ru/res/logo/harddance.png" country="Russia" codec="AAC" bitrate="128" tags="darktekk,darkwave,hard dance,harddance,psy,rave,techno" homepage="https://radiogoose.ru/",ГУСЬ.Хардденс
 https://stream1.radiogoose.ru/listen/harddance/play
-#EXTINF:0,28.2 GoodVibes Fm country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" country="Philippines" codec="MP3" bitrate="128" stream_type="generic" tags="alternative country,redbullet28,technoypi" homepage="https://onlineradiobox.com/ph/282goodvibe/?cs=ph.282goodvibe&played=1",28.2 GoodVibes Fm
 https://stream.zeno.fm/fu24r3f24c9uv
-#EXTINF:0,Radio todamax country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" tags="covers,electronic,guitar,metal,ndw,pop,punk,techno,thrash metal" homepage="http://laut.fm/todamax",Radio todamax
 http://stream.laut.fm/todamax
-#EXTINF:0,Radio Elmag Party country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="house - electro - club music - techno" homepage="https://www.elmag.me/",Radio Elmag Party
 https://radio.elmag.me/party.mp3
-#EXTINF:0,F-Radio GR country="Greece" countrycode="GR" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" country="Greece" codec="AAC" bitrate="128" tags="dance,house,progressive,techno" homepage="https://www.fradiogr.com/",F-Radio GR
 http://stream.zeno.fm/78pga7pvwk8uv
-#EXTINF:0,Observatorio OGDI Guatemala country="Guatemala" countrycode="GT" language="#spanish,español internacional,espaňol,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="#spanish,español internacional,espaňol,spanish" tvg-logo="https://www.forensedigital.gt/ogdi.png" country="Guatemala" codec="AAC" bitrate="96" stream_type="icecast" tags="90s y mas,education,radio educacion,techno,technology,80s" homepage="https://ogdi.org/",Observatorio OGDI Guatemala
 https://radio.forensedigital.gt:8000/stream
-#EXTINF:0,Radio Gold Live country="Poland" countrycode="PL" language="polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" country="Poland" codec="MP3" bitrate="128" stream_type="generic" tags="dance,handsup,techno" homepage="http://radiogoldlive.cba.pl/",Radio Gold Live
 http://s1.slotex.pl:7062/;
-#EXTINF:0,IC之音竹科廣播 country="Taiwan, Province of China" countrycode="TW" language="chinese" codec="AAC"
+#EXTINF:-1 tvg-country="TW" tvg-language="chinese" tvg-logo="https://s3.ic975.com/assets/images/about/banner-1.jpg" country="Taiwan, Province of China" codec="AAC" stream_type="generic" tags="education,science" homepage="https://www.ic975.com/",IC之音竹科廣播
 http://n01a-eu.rcs.revma.com/7mnq8rt7k5zuv
-#EXTINF:0,mr.chem fm country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://ptpimg.me/25mrpr.jpg" country="Serbia" codec="MP3" stream_type="generic" tags="chillout,downtempo,electronic,house,techno" homepage="https://www.mrchem-fm.com/",mr.chem fm
 https://e20.yesstreaming.net:6217/stream
-#EXTINF:0,Australian Digital Radio Network - Techno (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="techno" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Techno (MP3)
 http://abm22.com.au:8000/CONTAINER19
-#EXTINF:0,Sunrise Dance country="Chile" countrycode="CL" codec="AAC+"
+#EXTINF:-1 tvg-country="CL" country="Chile" codec="AAC+" bitrate="64" stream_type="generic" tags="dance,electronic,house,pop,techno" homepage="https://sunrisedancemix.blogspot.com/",Sunrise Dance
 https://sonic-cl.arkeo.cl/8054/stream
-#EXTINF:0,XHSON "Beat" 100.9 FM Mexico City， DF country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="48" tags="ciudad mexico,lounge,techno,trance" homepage="http://beat1009.com.mx/",XHSON "Beat" 100.9 FM Mexico City, DF
 http://14223.live.streamtheworld.com:3690/XHSONFM_SC
-#EXTINF:0,Black Rhino Radio country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="192" stream_type="generic" tags="ambient,electronic,experimental,hip-hop,house,alternative,jazz,reggae,soul,techno" homepage="https://blackrhinoradio.com/",Black Rhino Radio
 https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a
-#EXTINF:0,CK Radio country="Belgium" countrycode="BE" codec="MP3"
+#EXTINF:-1 tvg-country="BE" tvg-logo="http://www.ck-radio.com/upload/design/65e9f581394a33.38466363.png" country="Belgium" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="charleking,charleroi,dance,house,pop,techno" homepage="http://www.ck-radio.com/",CK Radio
 https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
-#EXTINF:0,Texto Plano country="Chile" countrycode="CL" codec="OGG"
+#EXTINF:-1 tvg-country="CL" country="Chile" codec="OGG" stream_type="icecast" tags="music,podcast,retro computing,technology" homepage="https://texto-plano.xyz/radio.html",Texto Plano
 http://texto-plano.xyz:8000/live.ogg
-#EXTINF:0,Coldstar Radio (high quality) country="Kyrgyzstan" countrycode="KG" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="KG" tvg-language="english,russian" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" country="Kyrgyzstan" codec="MP3" stream_type="ogg" tags="deep,house,tech,trance" homepage="https://coldstar.online/",Coldstar Radio (high quality)
 https://ice.coldstar.online/high.ogg
-#EXTINF:0,Coldstar Radio (low quality) country="Kyrgyzstan" countrycode="KG" language="english,russian" codec="MP3"
+#EXTINF:-1 tvg-country="KG" tvg-language="english,russian" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" country="Kyrgyzstan" codec="MP3" stream_type="mp3_direct" tags="deep,house,psy,tech,trance" homepage="https://coldstar.online/",Coldstar Radio (low quality)
 https://ice.coldstar.online/low.mp3
-#EXTINF:0,Maxximixx Play Clubbing countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="techhouse deep house",Maxximixx Play Clubbing
 http://maxximixx-server.com:8299/stream
-#EXTINF:0,BlogHaus Radio countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://a9.asurahosting.com/favicon.ico" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="bloghaus bloghouse blog haus blog house electro nu disco b-more glitch hop indie dance electronica techno fidget breakbeat mashups edm hip hop rap",BlogHaus Radio
 https://a9.asurahosting.com/listen/bloghaus_radio/radio.mp3
-#EXTINF:0,Techno Club Life countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="techno",Techno Club Life
 http://radio-online.fr:1080/stream
-#EXTINF:0,Mabu Beatz Techno countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="techno",Mabu Beatz Techno
 http://audio.mabu-beatz-radio.com:8002/techno
-#EXTINF:0,DanceVibesRadio country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="MP3" bitrate="320" stream_type="generic" tags="dance house trance techno hardstyle" homepage="https://esradio.libertaddigital.com/directo.html",DanceVibesRadio
 http://everestcast.live-streams.nl:8020/stream
-#EXTINF:0,Jujufree [f][256k][ogg] countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" bitrate="256" stream_type="icecast" tags="electronic techno teuf hardcore drum hardtek speedcore",Jujufree [f][256k][ogg]
 http://jujufree.fr:8000/juju-256K.ogg
-#EXTINF:0,Jujufree [f][128k][mp3] countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="electronic techno teuf hardcore drum hardtek speedcore",Jujufree [f][128k][mp3]
 http://jujufree.fr:8000/juju-128K.mp3
-#EXTINF:0,BlogHaus Archive countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="generic" tags="electro nu disco b-more glitch hop indie dance electronica techno fidget breakbeat mashups edm hip hop rap",BlogHaus Archive
 https://a11.asurahosting.com:7060/radio.mp3
-#EXTINF:0,Radioparty.pl - Dance， Club， Hands Up， House， Trance， Techno country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="128" stream_type="icecast" tags="club hits techno handsup house" homepage="https://radioparty.godaddysites.com",Radioparty.pl - Dance, Club, Hands Up, House, Trance, Techno
 http://s2.radioparty.pl:8000/stream
-#EXTINF:0,001 .:. U L Y O T .:. 11:00-23:00 UTC UlYoT RaDiO https://ulyot.my1.ru ulyot@hotmail.com countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="90s World Ethnic Electronic Epic Uplifting Trance Techno Hardcore Acid Rave Goa Psy Psychedelic Psytrance Dub Deep House Chill Neural AI Female Russian Child Voice",001 .:. U L Y O T .:. 11:00-23:00 UTC UlYoT RaDiO https://ulyot.my1.ru ulyot@hotmail.com
 http://ulyot.sytes.net:10000/mp3
-#EXTINF:0,JR.FM GuestMix countrycode="XX" codec="AAC+"
+#EXTINF:-1 tvg-country="XX" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="dj dance house techno electronica edm",JR.FM GuestMix
 http://s2.stationplaylist.com:7106/listen.mp3
-#EXTINF:0,Techno - NoSystem (nosystem.giize.com) countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="techno hardtek tribe darktechno",Techno - NoSystem (nosystem.giize.com)
 http://nosystem.giize.com:2086/techno
-#EXTINF:0,SOUNDEALERS DJ JAYKEY countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="tech house classics house 2000 s",SOUNDEALERS DJ JAYKEY
 http://radio.hoarstream.com:2500/stream
-#EXTINF:0,Maxximixx Discovery countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="techno melodic house deep trance",Maxximixx Discovery
 http://maxximixx-server.com:7763/stream
-#EXTINF:0,THE RAVE ZONE 24h (Listen DE) (MP3 192 kbps) countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="192" stream_type="icecast" tags="Dance EDM Electronic Techno Trance Happy Hardcore Breakbeat 90s 00s 10s 20s",THE RAVE ZONE 24h (Listen DE) (MP3 192 kbps)
 http://stream.radio-zone.ru:8000/rz_de_mid_mp3_192
-#EXTINF:0,HBR1 - Tronic Lounge countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" bitrate="128" stream_type="ogg" tags="Tech House Progressive House Electro Minimal",HBR1 - Tronic Lounge
 http://radio.hbr1.com:19800/tronic.ogg
-#EXTINF:0,Hog Radio2000 countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" tvg-logo="https://mira.streamerr.co/favicon.ico" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock hard rock elictro techno talk",Hog Radio2000
 https://mira.streamerr.co/listen/hog_radio2000/radio.mp3
-#EXTINF:0,tonausstrom.de countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="TECHNO AND HOUSE LiVE RECORDED DJ MiXSETS SPiNNiNG 24x7 ONLiNE SiNCE 1999",tonausstrom.de
 http://92.205.163.53:8800/relay.mp3
-#EXTINF:0,Digital Sonic Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="edm techno trance" homepage="http://www.icradio.com/",Digital Sonic Radio
 http://cast5.asurahosting.com:7510/autodj
-#EXTINF:0,Radio ABF - The DJs' Frequency (128kbps) country="Bosnia and Herzegovina" countrycode="BA" codec="MP3"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="house techno electronic" homepage="https://www.atvbl.rs/radio",Radio ABF - The DJs' Frequency (128kbps)
 http://stream.radioabf.com:8000/abf-sd.mp3
-#EXTINF:0,Tracksaudio - Dance Music codec="MP3"
+#EXTINF:-1 tvg-logo="https://radiospromo.com/favicon.ico" codec="MP3" tags="techno",Tracksaudio - Dance Music
 https://radiospromo.com/listen/tracksaudio.com_-_dance_music/radio.mp3
-#EXTINF:0,Vibe 99.7 Radio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="techno",Vibe 99.7 Radio
 https://a8.asurahosting.com:7440/radio.mp3
-#EXTINF:0,[BunkerTV] countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="techno club",[BunkerTV]
 http://bunkertv.org:8001/bunkertv
-#EXTINF:0,THE RAVE ZONE 24h (Listen VIE) (VORBIS 256 kbps) countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" bitrate="256" stream_type="icecast" tags="music dance edm electronic techno trance",THE RAVE ZONE 24h (Listen VIE) (VORBIS 256 kbps)
 http://stream-vie.radio-zone.ru:8000/rz_vie_ogg_256
-#EXTINF:0,Scientific Sound Asia Radio country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" tags="techno",Scientific Sound Asia Radio
 http://carol.epichosts.co.uk:8270/live.mp3
-#EXTINF:0,Double XX country="France" countrycode="FR"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://manager.conceptradio.fr/favicon.ico" country="France" tags="techno",Double XX
 https://manager.conceptradio.fr/doublexx1443
-#EXTINF:0,Радио 1 Listen live
+#EXTINF:-1 tvg-logo="https://play.global.audio/favicon.ico" tags="techno",Радио 1 Listen live
 https://play.global.audio/radio1.opus
-#EXTINF:0,Radio Dancefloor - 90's country="Romania" countrycode="RO" codec="MP3"
+#EXTINF:-1 tvg-country="RO" country="Romania" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="dance trance techno house handsup anni90 90s annees90 disco club eurodance" homepage="https://www.radioda.ro",Radio Dancefloor - 90's
 http://streaming.radiodancefloor.it:8000/dab320.mp3
-#EXTINF:0,dOs.gr â€“ WebM Video VP9/Vorbis 1080p@2Mbps â€“ https://rdst.win:59000/dos.webm < Watch Live! > Stream like this? Guide: https://webm.win countrycode="XX" codec="VIDEO/WEBM"
+#EXTINF:-1 tvg-country="XX" codec="VIDEO/WEBM" bitrate="2" stream_type="generic" tags="Video Movie Cinema Film Dance House Trance Techno Television Tv",dOs.gr â€“ WebM Video VP9/Vorbis 1080p@2Mbps â€“ https://rdst.win:59000/dos.webm < Watch Live! > Stream like this? Guide: https://webm.win
 http://168.119.74.185:9000/dos.webm
-#EXTINF:0,Rumba Music 106.9 Fm &quot;Esta Buenaza&quot; Radio
+#EXTINF:-1 tvg-logo="https://radio.sistemasandinos.org/favicon.ico" tags="techno",Rumba Music 106.9 Fm &quot;Esta Buenaza&quot; Radio
 https://radio.sistemasandinos.org/7516/stream
-#EXTINF:0,OnlineDJRadio64 country="Bulgaria" countrycode="BG" codec="MP3"
+#EXTINF:-1 tvg-country="BG" country="Bulgaria" codec="MP3" bitrate="64" stream_type="icecast" tags="Dance EDM Tech Progressive Big Room Deep Electro Future House Hits Mix Mixes Remixes Various" homepage="https://onlinedjradio.com",OnlineDJRadio64
 http://play.onlinedjradio.com:8000/stream64_autodj
-#EXTINF:0,Radio Club Party country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" tvg-logo="https://s.red7.pl/favicon.ico" country="Poland" tags="techno",Radio Club Party
 https://s.red7.pl/stream192
-#EXTINF:0,Techno Radio - TECHNORADIO.EU
+#EXTINF:-1 tvg-logo="https://technoradioeuhq.radioca.st/favicon.ico" tags="techno",Techno Radio - TECHNORADIO.EU
 https://technoradioeuhq.radioca.st/stream
-#EXTINF:0,Web Radio Le Mosquitos
+#EXTINF:-1 tags="techno",Web Radio Le Mosquitos
 https://ecmanager.pro-fhi.net:1970/stream
-#EXTINF:0,Maxximum country="Denmark" countrycode="DK"
+#EXTINF:-1 tvg-country="DK" tvg-logo="https://stream1.partyfm.dk/favicon.ico" country="Denmark" tags="techno",Maxximum
 https://stream1.partyfm.dk/Party256
-#EXTINF:0,Radio Virus radio
+#EXTINF:-1 tvg-logo="https://sp.onliveperu.com/favicon.ico" tags="techno",Radio Virus radio
 https://sp.onliveperu.com/8158/stream
-#EXTINF:0,Digital Play FM radio
+#EXTINF:-1 tvg-logo="https://dpfmadmin.radioca.st/favicon.ico" tags="techno",Digital Play FM radio
 https://dpfmadmin.radioca.st/stream
-#EXTINF:0,radiobestmusic country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",radiobestmusic
 http://radiobestmusic.stream.laut.fm/radiobestmusic
-#EXTINF:0,Arctic Dub (Sursumcorda)
+#EXTINF:-1 tags="techno",Arctic Dub (Sursumcorda)
 http://philae.shoutca.st:8133/stream
-#EXTINF:0,Experimental Tv Radio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="techno",Experimental Tv Radio
 https://s44.myradiostream.com/:8890/listen.mp3
-#EXTINF:0,202.FM - Techno Club codec="MP3"
+#EXTINF:-1 codec="MP3" tags="techno",202.FM - Techno Club
 http://listen.livestreamingservice.com/181-technoclub_128k.mp3
-#EXTINF:0,Limbik Frequencies Radio codec="MP3"
+#EXTINF:-1 tvg-logo="https://limbikfreq.com/favicon.ico" codec="MP3" tags="techno",Limbik Frequencies Radio
 https://limbikfreq.com/listen/limbik_frequencies/128.mp3
-#EXTINF:0,Radio BassLover country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" tags="techno",Radio BassLover
 https://relay-basslover.de:8000/basslover.mp3
-#EXTINF:0,recklessrecords country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",recklessrecords
 http://recklessrecords.stream.laut.fm/recklessrecords
-#EXTINF:0,eventarena hells gate country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",eventarena hells gate
 http://eventarena-hellsgate.stream.laut.fm/eventarena-hells_gate?t302=2026-08-09_17-54-40&uuid=20cf4412-7a5f-9142-510b-492a7e0102e8
-#EXTINF:0,johnfmradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",johnfmradio
 http://johnfmradio.stream.laut.fm/johnfmradio?t302=2026-08-09_15-56-00&uuid=5bb42b30-5c1b-4974-bd26-267b2ba14084
-#EXTINF:0,dj nik party pur country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",dj nik party pur
 http://djnik-partypur.stream.laut.fm/dj_nik-party_pur?t302=2026-08-09_17-56-08&uuid=f9494466-e38d-f905-db1e-eb4ca5c2ef7e
-#EXTINF:0,hitradio5 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",hitradio5
 http://hitradio5.stream.laut.fm/hitradio5
-#EXTINF:0,Pulse 87
+#EXTINF:-1 tags="techno",Pulse 87
 https://s2.yesstreaming.net:17039/PULSE-87
-#EXTINF:0,Midi Underground
+#EXTINF:-1 tags="techno",Midi Underground
 http://protostar.shoutca.st:8122/autodj
-#EXTINF:0,yello time country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",yello time
 http://yello-time.stream.laut.fm/yello-time
-#EXTINF:0,p b r2020 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",p b r2020
 http://p-b-r2020.stream.laut.fm/p-b-r2020
-#EXTINF:0,houseaffair country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",houseaffair
 http://houseaffair.stream.laut.fm/houseaffair
-#EXTINF:0,djmarcel radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",djmarcel radio
 http://djmarcelradio.stream.laut.fm/djmarcel_radio?uuid=49258895-4909-16a3-bca2-0c5efce1f730&t302=2026-08-09_17-54-50
-#EXTINF:0,Soundlarge country="Austria" countrycode="AT"
+#EXTINF:-1 tvg-country="AT" tvg-logo="https://www.soundlarge.at/favicon.ico" country="Austria" tags="techno",Soundlarge
 https://www.soundlarge.at/wirliebenmusik/stream
-#EXTINF:0,RauteMusik Club country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream43.radiohost.de/favicon.ico" country="Germany" tags="techno",RauteMusik Club
 http://rautemusik.stream43.radiohost.de/club?upd-meta&upd-scheme=http&_art=dD0xNzg2MjkxMjQxJmQ9MGUwZDU5Njk0ODk2NTIxZTcxNzc
-#EXTINF:0,Look FM Radio
+#EXTINF:-1 tvg-logo="https://odin.radioca.st/favicon.ico" tags="techno",Look FM Radio
 https://odin.radioca.st/stream
-#EXTINF:0,Best Beats - BRG Radio country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="techno",Best Beats - BRG Radio
 https://das-edge11-live365-dal03.cdnstream.com/a19203
-#EXTINF:0,FataMorgana country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",FataMorgana
 https://fatamorgana.stream.laut.fm/fatamorgana
-#EXTINF:0,aditum country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",aditum
 http://aditum.stream.laut.fm/aditum
-#EXTINF:0,MJS Club Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",MJS Club Radio
 https://mjsclubradio.stream.laut.fm/mjsclubradio?t302=2026-08-09_15-55-57&uuid=fd1dbcc6-1c7f-47d4-a185-eef575344c76
-#EXTINF:0,techno1980 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",techno1980
 http://techno1980.stream.laut.fm/techno1980
-#EXTINF:0,In My House Radio country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="techno",In My House Radio
 https://das-edge12-live365-dal02.cdnstream.com/a53070
-#EXTINF:0,Å�rsÃ©g RÃ¡diÃ³ countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="96" stream_type="generic" tags="pop r&amp;b techno",Å�rsÃ©g RÃ¡diÃ³
 http://s01.diazol.hu:9030/mobil
-#EXTINF:0,Area 3000
+#EXTINF:-1 tags="techno",Area 3000
 https://area-3000.radiocult.fm/stream
-#EXTINF:0,revolution-of-sounds country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",revolution-of-sounds
 http://revolution-of-sounds.stream.laut.fm/revolution-of-sounds?t302=2026-08-09_15-55-51&uuid=0d289158-4f05-4d3f-a499-4fc91043f872
-#EXTINF:0,frankonair country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",frankonair
 http://frankonair.stream.laut.fm/frankonair
-#EXTINF:0,sophisticatedculture country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",sophisticatedculture
 http://sophisticatedculture.stream.laut.fm/sophisticatedculture
-#EXTINF:0,S-Dance live
+#EXTINF:-1 tags="techno",S-Dance live
 https://hello.citrus3.com:2020/stream/sdancelive
-#EXTINF:0,djtechno country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",djtechno
 http://djtechno.stream.laut.fm/djtechno
-#EXTINF:0,mchommer country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",mchommer
 http://mchommer.stream.laut.fm/mchommer?t302=2026-08-09_15-55-13&uuid=2b0a11c8-9a51-4919-82c4-51520d3226f1
-#EXTINF:0,lixmusik country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",lixmusik
 http://lixmusik.stream.laut.fm/lixmusik
-#EXTINF:0,Technoszene FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Technoszene FM
 http://technoszene.stream.laut.fm/technoszene?t302=2026-08-09_15-55-05&uuid=5b24a71d-26ca-4bdc-9c85-b9423a3c7a37
-#EXTINF:0,bigFM House Beats Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",bigFM House Beats Radio
 https://audiotainment-sw.streamabc.net/atsw-deeptechhouse-mp3-128-3635448?sABC=6n78n2q7%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786290903
-#EXTINF:0,techno paradize - 128 - Germany - deep - edm - house - minimal - techno country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",techno paradize - 128 - Germany - deep - edm - house - minimal - techno
 https://techno-paradize.stream.laut.fm/techno-paradize?t302=2021-12-12 09-00-32&uuid=8fb20a49-0aa6-427a-b0ff-2f65e43898b4
-#EXTINF:0,dbFM Radio - 96 kbit/s
+#EXTINF:-1 tags="techno",dbFM Radio - 96 kbit/s
 http://51.38.39.244:8010/stream/1/
-#EXTINF:0,biglivefm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",biglivefm
 http://biglivefm.stream.laut.fm/biglivefm
-#EXTINF:0,UZIC - Techno-Minimal Radio
+#EXTINF:-1 tags="techno",UZIC - Techno-Minimal Radio
 https://uzic.radiohls.infomaniak.com/uzic/manifest.m3u8
-#EXTINF:0,Radio bigFM Deep & Tech House country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio bigFM Deep & Tech House
 https://audiotainment-sw.streamabc.net/atsw-deeptechhouse-mp3-128-3635448?sABC=6n78n2pq%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1786290893
-#EXTINF:0,tac fm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",tac fm
 http://tac-fm.stream.laut.fm/tac-fm
-#EXTINF:0,Dream Gamer Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Dream Gamer Radio
 https://dreamgamer.stream.laut.fm/dreamgamer
-#EXTINF:0,HIT FM Radio Sarajevo country="Bosnia and Herzegovina" countrycode="BA"
+#EXTINF:-1 tvg-country="BA" country="Bosnia and Herzegovina" tags="techno",HIT FM Radio Sarajevo
 https://slusaj.off.ba:8010/hit
-#EXTINF:0,DEEREDRADIO Yellow-Zone country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",DEEREDRADIO Yellow-Zone
 http://esounds.stream.laut.fm/esounds?t302=2026-08-09_15-55-39&uuid=fa889101-0895-4377-a7ed-1a695dce6a8c
-#EXTINF:0,R.SH Dance country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",R.SH Dance
 https://regiocast.streamabc.net/regc-rsh2000er8000492-mp3-128-2727996?sABC=6n78n308%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1786290952
-#EXTINF:0,radio-crazy-one country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",radio-crazy-one
 https://radio-crazy-one.stream.laut.fm/radio-crazy-one?ref=radiode&t302=2026-08-09_15-56-08&uuid=d90c50d9-1136-4e1a-8a25-ba2f4d9353d6
-#EXTINF:0,TECHNO4EVER MAIN country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream38.radiohost.de/favicon.ico" country="Germany" tags="techno",TECHNO4EVER MAIN
 http://rautemusik.stream38.radiohost.de/club?upd-meta&upd-scheme=http&_art=dD0xNzg2MjkxMjU1JmQ9MWFjYTExY2RlNTIwZWM1MDg1ODM
-#EXTINF:0,Radio Sunshine-Focus country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio Sunshine-Focus
 https://sunsl.streamabc.net/sunsl-sunslxzzupaaj5xv63-mp3-192-2213578
-#EXTINF:0,Techno4ever Radio - Main country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream17.radiohost.de/favicon.ico" country="Germany" tags="techno",Techno4ever Radio - Main
 https://rautemusik.stream17.radiohost.de/rautemusik-techno_mp3-192
-#EXTINF:0,BluesBeat country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",BluesBeat
 http://bluesbeat.stream.laut.fm/bluesbeat
-#EXTINF:0,Radio Sunshine-Live - Mix Mission country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio Sunshine-Live - Mix Mission
 https://sunsl.streamabc.net/sunsl-mixmission-mp3-192-2059291
-#EXTINF:0,Frosch Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Frosch Radio
 https://frosch-radio.stream.laut.fm/frosch-radio?t302=2026-08-09_15-54-56&uuid=07420601-c1e8-4bee-b3af-f828ae891b19
-#EXTINF:0,jupp radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",jupp radio
 http://jupp-radio.stream.laut.fm/jupp-radio
-#EXTINF:0,disco techno radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="disco, techno",disco techno radio
 http://disco-techno-radio.stream.laut.fm/disco-techno-radio
-#EXTINF:0,7fmberlin country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",7fmberlin
 http://7fmberlin.stream.laut.fm/7fmberlin
-#EXTINF:0,Lounge Radio Morocco country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Lounge Radio Morocco
 http://edendeeply.stream.laut.fm/edendeeply?t302=2017-10-13_14-39-40&uuid=b9f93376-4a97-4a07-bf33-d0d71001f9ed
-#EXTINF:0,One FM 100.6 radio
+#EXTINF:-1 tags="techno",One FM 100.6 radio
 https://streamcdnb2-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8
-#EXTINF:0,RauteMusik TRANCE country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream43.radiohost.de/favicon.ico" country="Germany" tags="techno",RauteMusik TRANCE
 http://rautemusik.stream43.radiohost.de/trance?upd-meta&upd-scheme=http&_art=dD0xNzg2MjkxMjE1JmQ9OTk5ZGI5Zjg0MTI4M2U4MTYyZWU
-#EXTINF:0,La Poderosa Radio Online 90s
+#EXTINF:-1 tvg-logo="https://sonicpanel.totalstreaming.net/favicon.ico" tags="techno",La Poderosa Radio Online 90s
 https://sonicpanel.totalstreaming.net/8026/stream
-#EXTINF:0,Bauer FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Bauer FM
 https://bauer-fm.stream.laut.fm/bauer-fm?ref=radiode&t302=2026-08-09_15-55-19&uuid=212bc4dc-d958-4286-b4d8-8adef396cae9
-#EXTINF:0,I Love Mainstage Madness country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://ilm.stream27.radiohost.de/favicon.ico" country="Germany" tags="techno",I Love Mainstage Madness
 https://ilm.stream27.radiohost.de/ilm_ilovemainstagemadness_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzg2MjkxMjYxJmQ9ZDk4MzQ1ZjZlMGM5MzA3YjE3OTk
-#EXTINF:0,Radio IRO country="Belgium" countrycode="BE"
+#EXTINF:-1 tvg-country="BE" country="Belgium" tags="techno",Radio IRO
 http://www.stadsradio-iro.be:3001
-#EXTINF:0,Eletrônica Mix Brasil country="Brazil" countrycode="BR"
+#EXTINF:-1 tvg-country="BR" country="Brazil" tags="techno",Eletrônica Mix Brasil
 https://hts01.brascast.com:9752/live
-#EXTINF:0,todamax country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",todamax
 http://todamax.stream.laut.fm/todamax
-#EXTINF:0,VIVA Germany country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",VIVA Germany
 https://viva-deutschland.stream.laut.fm/viva-deutschland?ref=radiode&t302=2026-08-09_15-56-04&uuid=4febb6db-a1a4-48a4-aa6a-b09656b202d5
-#EXTINF:0,Night Hoodie country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Night Hoodie
 https://nighthoodie.stream.laut.fm/nighthoodie
-#EXTINF:0,WeLoveMusic Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",WeLoveMusic Radio
 http://streamplus14.leonex.de:16116/369762081557631
-#EXTINF:0,Space country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Space
 https://space.stream.laut.fm/space?ref=radiode&t302=2026-08-09_15-56-11&uuid=8af78d03-f7fa-4ad7-988d-d012f1e18b53
-#EXTINF:0,RPR1 - Maximal country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",RPR1 - Maximal
 https://audiotainment-sw.streamabc.net/atsw-2000erpop-mp3-128-5224126?sABC=6n78n309%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1786290953
-#EXTINF:0,Letsmusic country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Letsmusic
 https://letsmusic.stream.laut.fm/letsmusic?ref=radiode&t302=2026-08-09_15-56-12&uuid=d4c70074-43e5-46d8-a1cb-f358792f37b0
-#EXTINF:0,grazybeats country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",grazybeats
 http://grazybeats.stream.laut.fm/grazybeats
-#EXTINF:0,Neko-Network Radio: Vision Electronica country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" stream_type="mp3_direct" tags="electronica techno" homepage="http://www.0nradio.com",Neko-Network Radio: Vision Electronica
 http://listen.neko-network.net:8400/techno-radio.mp3
-#EXTINF:0,Radio MRS - 192 kbit/s
+#EXTINF:-1 tags="techno",Radio MRS - 192 kbit/s
 http://play.radiomrs.com:7494/stream/1/
-#EXTINF:0,Radio Dance Music Italy country="Italy" countrycode="IT"
+#EXTINF:-1 tvg-country="IT" country="Italy" tags="techno",Radio Dance Music Italy
 http://188.165.206.81:8130
-#EXTINF:0,Radio Sunshine-Live - Clubsound Berlin country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio Sunshine-Live - Clubsound Berlin
 https://sunsl.streamabc.net/sunsl-playlist1-mp3-192-2595213
-#EXTINF:0,sound of ffm country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",sound of ffm
 http://sound-of-ffm.stream.laut.fm/sound-of-ffm
-#EXTINF:0,bigFM Deep and Tech House country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",bigFM Deep and Tech House
 http://audiotainment-sw.streamabc.net/atsw-deeptechhouse-aac-128-7334137?sABC=6n78n2r1%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1786290913
-#EXTINF:0,HARDTECHO AND SCHRANZ SETS AT HTTP://SCHRANZ.IN country="India" countrycode="IN"
+#EXTINF:-1 tvg-country="IN" country="India" tags="techno",HARDTECHO AND SCHRANZ SETS AT HTTP://SCHRANZ.IN
 http://schranz.in:8000/schranz
-#EXTINF:0,ENTER MP3 96 - 96 kbit/s country="Croatia" countrycode="HR"
+#EXTINF:-1 tvg-country="HR" country="Croatia" tags="techno",ENTER MP3 96 - 96 kbit/s
 http://live.enterzagreb.hr:8025/stream/1/
-#EXTINF:0,Moon Mission
+#EXTINF:-1 tags="techno",Moon Mission
 http://uk5.internet-radio.com:8306/stream
-#EXTINF:0,Planet Frequency Radio
+#EXTINF:-1 tags="techno",Planet Frequency Radio
 http://s2.yesstreaming.net:7204/stream?n=553b484876e3e7a95fca
-#EXTINF:0,THE RAVE ZONE 24h (Listen VIE) (MP3 256 kbps) countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" stream_type="icecast" tags="Music Dance EDM Electronic Techno Trance Happy Hardcore Breakbeat 90s 00s 10s 20s",THE RAVE ZONE 24h (Listen VIE) (MP3 256 kbps)
 http://stream-vie.radio-zone.ru:8000/rz_vie_hight_mp3_256
-#EXTINF:0,_poweredbyclubmarketing_ country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",_poweredbyclubmarketing_
 https://poweredbyclubmarketing.stream.laut.fm/_poweredbyclubmarketing_?ref=radiode&t302=2026-08-09_15-55-11&uuid=8a6c524f-2780-45e4-825e-ab4988f642e2
-#EXTINF:0,Inspiration Of Sounds country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Inspiration Of Sounds
 https://inspirationofsounds.stream.laut.fm/inspirationofsounds
-#EXTINF:0,radio-maxxit country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",radio-maxxit
 http://radio-maxxit.stream.laut.fm/radio-maxxit?t302=2026-08-09_15-55-20&uuid=2a7c0932-5c72-4951-b829-dd2ea00a2f7c
-#EXTINF:0,Sound Of Berlin country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Sound Of Berlin
 https://fluxfm.streamabc.net/flx-soundofberlin-mp3-320-9689589?sABC=6n78n2pn%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1786290890
-#EXTINF:0,soundbar country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",soundbar
 https://soundbar.stream.laut.fm/soundbar?ref=radiode&t302=2026-08-09_15-54-59&uuid=b0e9e52a-fbdd-4210-9a7c-bbfc8f5fb33a
-#EXTINF:0,schneckenmcking country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",schneckenmcking
 https://schneckenmcking.stream.laut.fm/schneckenmcking?ref=radiode&t302=2026-08-09_15-54-46&uuid=62f0cc0e-3c5f-4182-b470-4b2a84defa91
-#EXTINF:0,Gewc Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Gewc Listen live
 https://gewc.stream.laut.fm/gewc?t302=2026-08-09_15-55-12&uuid=4073f615-dc5d-49ca-a63f-a992f8d9adf4
-#EXTINF:0,beatzz country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",beatzz
 http://beatzz.stream.laut.fm/beatzz
-#EXTINF:0,Sonnenscheinquartett country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Sonnenscheinquartett
 https://sonnenscheinquartett.stream.laut.fm/sonnenscheinquartett?t302=2026-08-09_15-55-32&uuid=6e31418f-d3ad-48e2-81d8-17a567c3b1eb
-#EXTINF:0,Xerife-81-FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Xerife-81-FM
 https://xerife-81-fm.stream.laut.fm/xerife-81-fm?t302=2026-08-09_15-55-37&uuid=e477e46f-92b9-40ff-8727-d23270df0e8a
-#EXTINF:0,radio finja country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",radio finja
 http://radio-finja.stream.laut.fm/radio-finja
-#EXTINF:0,cafeteria country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",cafeteria
 http://cafeteria.stream.laut.fm/cafeteria?t302=2026-08-09_15-55-45&uuid=31222c71-21a9-4e80-8c02-30d404e3c0ba
-#EXTINF:0,project country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",project
 http://project.stream.laut.fm/project
-#EXTINF:0,Germany FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Germany FM
 https://germanfm.stream.laut.fm/germanfm
-#EXTINF:0,Drem country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Drem
 https://drem.stream.laut.fm/drem
-#EXTINF:0,Tekkzilla FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Tekkzilla FM
 https://tekkzilla-fm.stream.laut.fm/tekkzilla-fm?ref=radiode&t302=2026-08-09_15-55-15&uuid=fc442b28-f45d-4d95-ba61-f0badaa3f23f
-#EXTINF:0,Dresden1 FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Dresden1 FM
 https://dresden1-fm.stream.laut.fm/dresden1-fm
-#EXTINF:0,morksrohlingen country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",morksrohlingen
 https://morksrohlingen.stream.laut.fm/morksrohlingen?ref=radiode&t302=2026-08-09_15-56-06&uuid=91f11428-6c9b-4ca3-a410-53c6488422af
-#EXTINF:0,voltinghits country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",voltinghits
 http://voltinghits.stream.laut.fm/voltinghits
-#EXTINF:0,Il covo dei pirati
+#EXTINF:-1 tags="techno",Il covo dei pirati
 https://sp2.server89.com:7019/
-#EXTINF:0,Dance Party Radio Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Dance Party Radio Listen live
 https://dancepartyradio.stream.laut.fm/dancepartyradio?t302=2026-08-09_15-54-53&uuid=ba6a7988-0f3b-4cb7-b427-51fb98f9e775
-#EXTINF:0,Additan Music country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Additan Music
 https://additan.stream.laut.fm/additan?t302=2026-08-09_15-56-11&uuid=f9afe09a-8b57-4cfe-bcae-02c949bd263d
-#EXTINF:0,electri-c-ity-studios country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",electri-c-ity-studios
 http://electri-c-ity-studios.stream.laut.fm/electri-c-ity-studios?t302=2026-08-09_15-54-37&uuid=f326997e-f963-40c9-9636-8193c9d0b9e6
-#EXTINF:0,beatworkclub country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",beatworkclub
 https://beatworkclub.stream.laut.fm/beatworkclub?ref=radiode&t302=2026-08-09_15-55-40&uuid=1f4f06b3-2e17-49c2-a29c-f6ea97c2a643
-#EXTINF:0,herbstein country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",herbstein
 https://herbstein.stream.laut.fm/herbstein?ref=radiode&t302=2026-08-09_15-54-31&uuid=a22af2bf-ee66-4781-b484-128636c196cf
-#EXTINF:0,DanceRadio NRW - Clubstream country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",DanceRadio NRW - Clubstream
 https://clubradio.stream.laut.fm/clubradio?t302=2026-08-09_15-55-12&uuid=02eaaab4-59a0-4569-be41-68b60a3678c4
-#EXTINF:0,technoszene.com country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",technoszene.com
 https://technoszene.stream.laut.fm/technoszene?ref=radiode&t302=2026-08-09_15-56-10&uuid=8ee6ab38-8cd4-4676-a0aa-c80ecd54489d
-#EXTINF:0,ClassixTechno Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",ClassixTechno Radio
 http://classixtechno.stream.laut.fm/classixtechno?t302=2026-08-09_15-55-31&uuid=08da4e9b-4936-4d78-a9ab-1f5978fee8a6
-#EXTINF:0,r s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",r s
 http://r-s.stream.laut.fm/r-s
-#EXTINF:0,Takko Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Takko Radio
 https://takko-radio.stream.laut.fm/takko-radio?ref=radiode&t302=2026-08-09_15-55-31&uuid=bac174e1-a3d5-4200-be38-c25ed82874a2
-#EXTINF:0,One dance Radio
+#EXTINF:-1 tags="techno",One dance Radio
 https://s9.myradiostream.com/:14296/
-#EXTINF:0,Lightparty country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Lightparty
 https://lightparty.stream.laut.fm/lightparty?ref=radiode&t302=2026-08-09_15-55-16&uuid=946b5781-ef1c-49b5-92b8-1f15b85b3a10
-#EXTINF:0,sachsen country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",sachsen
 http://sachsen.stream.laut.fm/sachsen
-#EXTINF:0,BDJoy - Oldschool Dance Tunes country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",BDJoy - Oldschool Dance Tunes
 https://bdjoy.stream.laut.fm/bdjoy?t302=2026-08-09_15-55-14&uuid=e9a6ab9e-26d1-4633-b65a-770bc22d5490
-#EXTINF:0,Enter Zagreb - 96 kbit/s country="Croatia" countrycode="HR"
+#EXTINF:-1 tvg-country="HR" country="Croatia" tags="techno",Enter Zagreb - 96 kbit/s
 http://live.enterzagreb.hr:8025/stream
-#EXTINF:0,thetimeradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",thetimeradio
 http://thetimeradio.stream.laut.fm/thetimeradio
-#EXTINF:0,chronisch_elektronisch country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",chronisch_elektronisch
 https://chronischelektronisch.stream.laut.fm/chronisch_elektronisch?ref=radiode&t302=2026-08-09_15-54-38&uuid=8a0f6a82-4a87-49e4-a92c-e4415f45ebea
-#EXTINF:0,Flash Sound (LV) radio
+#EXTINF:-1 tags="techno",Flash Sound (LV) radio
 https://listen7.myradio24.com/65462
-#EXTINF:0,LDC country="United Kingdom" countrycode="GB"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" tags="techno",LDC
 http://stream.ldcradio.co.uk:8000/aac1?n=5dbd2cab5c880cba8e96
-#EXTINF:0,Rv1 - Genova Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Rv1 - Genova Listen live
 https://rv1-superhit.stream.laut.fm/rv1-superhit?t302=2026-08-09_15-54-31&uuid=41a60d82-3ccb-4984-a311-7bc1e245c1a7
-#EXTINF:0,Power Dance Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Power Dance Radio
 http://powerdanceradio.stream.laut.fm/powerdanceradio?t302=2026-08-09_15-54-50&uuid=b3ff7a16-4647-4b80-813f-3b87063cdd94
-#EXTINF:0,htd-radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",htd-radio
 http://htd-radio.stream.laut.fm/htd-radio?t302=2026-08-09_15-55-59&uuid=9c410ae8-c3e1-4bba-a707-1bfb8d8a4472
-#EXTINF:0,radio66grad country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",radio66grad
 http://radio66grad.stream.laut.fm/radio66grad
-#EXTINF:0,awiydisco country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",awiydisco
 http://awiydisco.stream.laut.fm/awiydisco
-#EXTINF:0,Radio-crazy.de country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio-crazy.de
 https://radio-crazy.stream.laut.fm/radio-crazy?t302=2026-08-09_15-54-29&uuid=e10d689a-e122-4ca6-a79b-ba65ac079430
-#EXTINF:0,DecoderFM Listen live country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",DecoderFM Listen live
 https://decoderfm.stream.laut.fm/decoderfm?t302=2026-08-09_15-55-02&uuid=c9b10a29-b2a0-41a5-afca-d2cf8c52ce34
-#EXTINF:0,DJ Dennis-S country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",DJ Dennis-S
 https://djds.stream.laut.fm/dj_ds?t302=2026-08-09_15-54-58&uuid=b2a4fc88-3fa7-4edc-98ae-3484f09b46fb
-#EXTINF:0,Hardstylerz country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Hardstylerz
 https://hardstylerz.stream.laut.fm/hardstylerz?ref=radiode&t302=2026-08-09_15-54-32&uuid=527f8cc5-5f62-4dac-85f8-be86248150ec
-#EXTINF:0,knalltrauma country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",knalltrauma
 http://knalltrauma.stream.laut.fm/knalltrauma
-#EXTINF:0,Meridian 6 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Meridian 6
 https://meridian6.stream.laut.fm/meridian6?ref=radiode&t302=2026-08-09_15-55-16&uuid=c2a3bbb5-0845-47f0-8f04-ce71ca25f6dc
-#EXTINF:0,Pyro-Tec Retro - 0 - The Netherlands - club dance - dance - electro - electronic - eurodance - house - techno country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Pyro-Tec Retro - 0 - The Netherlands - club dance - dance - electro - electronic - eurodance - house - techno
 https://sunsl.streamabc.net/sunsl-technoqueens-mp3-128-5953511?sABC=6n78n2o6%230%2316npr9r80rr2r351n21r3rq273o4s2r6%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786290870
-#EXTINF:0,maxxelectro82 country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",maxxelectro82
 https://maxxelectro82.stream.laut.fm/maxxelectro82?ref=radiode&t302=2026-08-09_15-56-06&uuid=c7f52b96-2a09-49da-9003-85ee811730fe
-#EXTINF:0,chart tipps country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",chart tipps
 http://chart-tipps.stream.laut.fm/chart-tipps
-#EXTINF:0,DECODER FM country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",DECODER FM
 https://decoderfm.stream.laut.fm/decoderfm
-#EXTINF:0,chefsessel country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",chefsessel
 http://chefsessel.stream.laut.fm/chefsessel
-#EXTINF:0,base music country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",base music
 http://base-music.stream.laut.fm/base-music
-#EXTINF:0,rave satellite country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",rave satellite
 http://rave_satellite.stream.laut.fm/rave_satellite
-#EXTINF:0,Radio Flash Hits
+#EXTINF:-1 tags="techno",Radio Flash Hits
 https://servidor37.brlogic.com:7078/live
-#EXTINF:0,Shouting Fire
+#EXTINF:-1 tvg-logo="http://bmir-ice.streamguys.com/favicon.ico" tags="techno",Shouting Fire
 http://bmir-ice.streamguys.com/live
-#EXTINF:0,MDR SPUTNIK Firstplay Radio codec="MP3"
+#EXTINF:-1 codec="MP3" tags="techno",MDR SPUTNIK Firstplay Radio
 https://f121.rndfnk.com/ard/mdr/284331/3/mp3/128/stream.mp3?cid=01FBQ179H3G9MYR25JTR3TZHXV&sid=3HgY0IGYNqmjeaMpgrRNcsjgY4h&token=mKrjbqH05bmxKk1ThXREIUGHwpipELFj-fHxlMlhzlM&tvf=LW7D8c1ByhhmMTIxLnJuZGZuay5jb20
-#EXTINF:0,Radio Vibration country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" tags="techno",Radio Vibration
 https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3?
-#EXTINF:0,technofrequencyradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",technofrequencyradio
 https://technofrequencyradio.stream.laut.fm/technofrequencyradio?ref=radiode&t302=2026-08-09_15-55-15&uuid=462d7cdf-385f-42bc-9a65-7f177edb4a7a
-#EXTINF:0,MINIMALRADIO.DE - 128 kbit/s country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",MINIMALRADIO.DE - 128 kbit/s
 https://minimalradio.de:7000/stream/1/
-#EXTINF:0,Euer Radio [24k aacp] country="Switzerland" countrycode="CH" codec="AAC+"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="AAC+" bitrate="24" stream_type="icecast" tags="dance house trance techno" homepage="https://radio-r.ch/",Euer Radio [24k aacp]
 http://s3.euer.tv:80/audio24
-#EXTINF:0,Selected EDM Works \ 1000+ Tracks \ Opus 128 kbps countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" stream_type="generic" tags="Electronic Dance Music IDM Techno   Breakbeat Nu-disco",Selected EDM Works \ 1000+ Tracks \ Opus 128 kbps
 http://srv.tsmod.net:8008/edm
-#EXTINF:0,Radio Sunshine-Live - Bunker country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Radio Sunshine-Live - Bunker
 https://sunsl.streamabc.net/sunsl-amsterdam-mp3-192-9011779
-#EXTINF:0,RauteMusik JAM Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream43.radiohost.de/favicon.ico" country="Germany" tags="techno",RauteMusik JAM Radio
 https://rautemusik.stream43.radiohost.de/jam?upd-meta&upd-scheme=https&_art=dD0xNzg2MjkxMjA1JmQ9NDNmNzczOGY1ZTIxZjNmNjdkZmY
-#EXTINF:0,RauteMusik TECHHOUSE Radio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://rautemusik.stream43.radiohost.de/favicon.ico" country="Germany" tags="techno",RauteMusik TECHHOUSE Radio
 https://rautemusik.stream43.radiohost.de/techhouse?upd-meta&upd-scheme=https&_art=dD0xNzg2MjkxMjYzJmQ9YmNjMGVlZmQ0ZTNjODMzMDZhMTU
-#EXTINF:0,eNFX Radio HD
+#EXTINF:-1 tvg-logo="https://enfxradio.radioca.st/favicon.ico" tags="techno",eNFX Radio HD
 https://enfxradio.radioca.st/
-#EXTINF:0,NRJ Norge Listen live country="Norway" countrycode="NO"
+#EXTINF:-1 tvg-country="NO" country="Norway" tags="techno",NRJ Norge Listen live
 https://nrj.p4groupaudio.com/NRJ_MM?args=other_01&ampdistributor=radionet
-#EXTINF:0,Nova FM Beats country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="techno",Nova FM Beats
 https://23153.live.streamtheworld.com/NOVA_969_AAC320.aac
-#EXTINF:0,JDK Radio country="United Kingdom" countrycode="GB"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" tags="techno",JDK Radio
 https://broadcast.shoutstream.co.uk:8008/stream
-#EXTINF:0,Los 40 Ontinyent country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="techno",Los 40 Ontinyent
 https://23553.live.streamtheworld.com:443/LOS40_ASO_ONTIYENT_SC
-#EXTINF:0,Mixx FM Radio country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="MP3" tags="techno",Mixx FM Radio
 https://mixxfm2.ice.infomaniak.ch/mixxfmnet.mp3
-#EXTINF:0,Radio FG Tech House country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://stream.rcs.revma.com/favicon.ico" country="The United States Of America" tags="tech house, electronic",Radio FG Tech House
 https://stream.rcs.revma.com/007e1v9f772vv
-#EXTINF:0,Radio FG Remix country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://stream.rcs.revma.com/favicon.ico" country="The United States Of America" tags="techno",Radio FG Remix
 https://stream.rcs.revma.com/w1psqtmd342vv
-#EXTINF:0,Radio FG Mix Star DJs country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://stream.rcs.revma.com/favicon.ico" country="The United States Of America" tags="techno",Radio FG Mix Star DJs
 https://stream.rcs.revma.com/ffn7zkskca3vv
-#EXTINF:0,Radio Pro Music 90s country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" country="The United States Of America" tags="techno",Radio Pro Music 90s
 https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D4573%26stationId%3D4573%26publisherId%3D1445%26k%3D1786290911
-#EXTINF:0,FG. AVANT GARDE country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://n09.rcs.revma.com/favicon.ico" country="The United States Of America" tags="techno",FG. AVANT GARDE
 https://n09.rcs.revma.com/02s8zcv9898uv?rj-ttl=5&rj-tok=AAABh7LuHJUARtBAjTB7JDCSZQ
-#EXTINF:0,Euer Radio [512k AV1 1080p] country="Switzerland" countrycode="CH" codec="VIDEO/WEBM"
+#EXTINF:-1 tvg-country="CH" country="Switzerland" codec="VIDEO/WEBM" stream_type="icecast" tags="house trance techno" homepage="https://radio-r.ch/",Euer Radio [512k AV1 1080p]
 http://s2.euer.tv:80/av1live.webm
-#EXTINF:0,Side B Electronic Station Radio
+#EXTINF:-1 tvg-logo="https://sc.host-live.com/favicon.ico" tags="techno",Side B Electronic Station Radio
 https://sc.host-live.com/8124/stream
-#EXTINF:0,Prysm EDM - Big Room Radio country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://stream.rcs.revma.com/favicon.ico" country="The United States Of America" tags="techno",Prysm EDM - Big Room Radio
 http://stream.rcs.revma.com/qv7hsf1a0mzuv
-#EXTINF:0,videria country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",videria
 https://videria.stream.laut.fm/videria?ref=radiode&t302=2026-08-09_15-55-22&uuid=6db6fdca-65be-4121-8aae-dbce4700cb7e
-#EXTINF:0,DEEP ONE - deep house radio country="Russia" countrycode="RU"
+#EXTINF:-1 tvg-country="RU" country="Russia" tags="techno",DEEP ONE - deep house radio
 http://stream.deep1.ru:8000/deep1app
-#EXTINF:0,rawlovers country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",rawlovers
 https://rawlovers.stream.laut.fm/rawlovers?ref=radiode&t302=2026-08-09_15-56-01&uuid=7a8bd5fa-6003-4bd5-80bb-a1b00d045b7a
-#EXTINF:0,Cadena Dance Spain country="Spain" countrycode="ES"
+#EXTINF:-1 tvg-country="ES" country="Spain" tags="techno",Cadena Dance Spain
 https://sonic.streamingchilenos.com:8138/;
-#EXTINF:0,RMF MAXXX country="Poland" countrycode="PL"
+#EXTINF:-1 tvg-country="PL" country="Poland" tags="techno",RMF MAXXX
 https://rs8-krk2.rmfstream.pl/RMFMAXXX48
-#EXTINF:0,Freedom Rádio Brasil country="Brazil" countrycode="BR"
+#EXTINF:-1 tvg-country="BR" country="Brazil" tags="techno",Freedom Rádio Brasil
 http://sv11.hdradios.net:7264
-#EXTINF:0,screamlezz country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",screamlezz
 https://screamlezz.stream.laut.fm/screamlezz?ref=radiode&t302=2026-08-09_15-55-22&uuid=7c4fef80-ff1c-4161-adea-d7bbd3ddee29
-#EXTINF:0,Radio Altura de Ancash
+#EXTINF:-1 tags="techno",Radio Altura de Ancash
 https://stream.mediatexcomunicaciones.com:7030/?n=5146820c55a59c34ed47
-#EXTINF:0,OpenLab
+#EXTINF:-1 tvg-logo="https://ice09.fluidstream.net/favicon.ico" tags="techno",OpenLab
 https://ice09.fluidstream.net/openlab.aac?FLID=7
-#EXTINF:0,FluxFM - Klubradio country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",FluxFM - Klubradio
 https://fluxfm.streamabc.net/flx-klubradio-mp3-128-6339004
-#EXTINF:0,WeHouse Digital Radio Network country="The United States Of America" countrycode="US"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://ice23.securenetsystems.net/favicon.ico" country="The United States Of America" tags="techno",WeHouse Digital Radio Network
 https://ice23.securenetsystems.net/WHOS?playSessionID=41CBDD16-4505-4F09-8BC8B897DC6BDF18
-#EXTINF:0,Fidel Nath The Lord of Machines - 0 - Mexico - deep house - hard techno - house - melodic house & techno - minimal techno - progressive house - psytrance - techno - trance country="Germany" countrycode="DE"
+#EXTINF:-1 tvg-country="DE" country="Germany" tags="techno",Fidel Nath The Lord of Machines - 0 - Mexico - deep house - hard techno - house - melodic house & techno - minimal techno - progressive house - psytrance - techno - trance
 http://fluxfm.streamabc.net/flx-technounderground-mp3-320-8625752?sABC=6n78n318%230%232qpn85rrp88p28s3519pnqn6o21rsrp3%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1786290968
-#EXTINF:0,50f.ru - Festival radio uzel
+#EXTINF:-1 tags="techno",50f.ru - Festival radio uzel
 https://listen7.myradio24.com/paradise

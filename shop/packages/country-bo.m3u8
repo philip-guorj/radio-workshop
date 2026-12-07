@@ -1,102 +1,102 @@
 #EXTM3U
 # PACK: Bolivia电台包
-#EXTINF:0,ZoyTV RADIO country="Bolivia" countrycode="BO" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-logo="https://scontent.fvvi1-1.fna.fbcdn.net/v/t39.30808-6/326184832_6670007056347086_1873436069090927339_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=09cbfe&_nc_ohc=i7XApMS563kAX_fiRdV&_nc_ht=scontent.fvvi1-1.fna&oh=00_AfC9UUre585H1gamHEmuaJQnybTFc-WDjHYH0OZDhQgdoA&oe=6470D51A" country="Bolivia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://zoy.tv/",ZoyTV RADIO
 https://icepool.silvacast.com/GAYFM.mp3
-#EXTINF:0,Radio Cumbia 90s country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="90s,bailable,cumbia,latin" homepage="https://cumbia90.emisora.info/",Radio Cumbia 90s
 https://emiteradio.com/proxy/cumbia90s?mp=/stream
-#EXTINF:0,Radio Panamericana country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="192" tags="cultura,deportes,noticias,variedades" homepage="https://www.panamericana.bo/",Radio Panamericana
 http://stream.zeno.fm/pnwpbyfambruv
-#EXTINF:0,Radio Chacaltaya country="Bolivia" countrycode="BO" codec="MP3"
+#EXTINF:-1 tvg-country="BO" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiochacaltayafm.com.bo/",Radio Chacaltaya
 https://cast6.asurahosting.com/proxy/irfradio/stream
-#EXTINF:0,Radio Gigante Bolivia country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="cumbia,folk,music,nacional,tropical" homepage="https://radiogigantebolivia.com.bo/",Radio Gigante Bolivia
 https://cloudstream2032.conectarhosting.com:7311/;
-#EXTINF:0,ZetaxWorld Radio country="Bolivia" countrycode="BO" language="espaňol" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="espaňol" tvg-logo="https://i.postimg.cc/mkfcGX9K/Radio-ZWlogo.jpg" country="Bolivia" codec="MP3" bitrate="128" tags="adult contemporary,jazz,pop rock,rock,soul" homepage="https://radio.zetaxworld.xyz/",ZetaxWorld Radio
 https://radio.zetaxworld.xyz/stream.mp3
-#EXTINF:0,RadioSat FM - Bolivia country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://i.imgur.com/AbYNwYZ.jpeg" country="Bolivia" codec="MP3" bitrate="128" tags="variedad,world" homepage="https://radiosatbolivia.com/",RadioSat FM - Bolivia
 https://mira.streamerr.co/listen/radiosatbolivia/radio.mp3
-#EXTINF:0,Radio Pop - Red Uyuni country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://red.uyuni.org/wp-content/uploads/2023/04/pop_logo.jpg" country="Bolivia" codec="MP3" bitrate="80" stream_type="generic" tags="spanish,ingles,latin,music,pop" homepage="https://red.uyuni.org/station/radio-pop-bolivia/",Radio Pop - Red Uyuni
 https://emiteradio.com/proxy/boliviapop?mp=/stream
-#EXTINF:0,ATB Radio country="Bolivia" countrycode="BO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="AAC+" bitrate="64" stream_type="generic" tags="news" homepage="https://www.atb.com.bo/atbradio/",ATB Radio
 https://streamingenbolivia.com/8006/stream
-#EXTINF:0,Fm La Paz 96.7 country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="music,news" homepage="https://fmlapaz.bo/",Fm La Paz 96.7
 https://spanel.gcomstreaming.com/8018/stream
-#EXTINF:0,Big Radio Bolivia country="Bolivia" countrycode="BO" language="quechua,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="quechua,spanish" country="Bolivia" codec="AAC" bitrate="64" stream_type="generic" tags="caporal,cueca,huayno,saya,taquirari" homepage="https://www.bigradio.top/",Big Radio Bolivia
 http://stream.zeno.fm/cb4zhgss538uv
-#EXTINF:0,Diana D 102.1 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/120323.v2.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000s,80s,90s,oldies,rock,classics,latin,popular,romantic,spanish,pop,pop en espanol e ingles" homepage="https://dianadfm.com/",Diana D 102.1 FM
 https://cesarradio.realserver.es/listen/diana_d_/radio.mp3
-#EXTINF:0,radio centro cochabamba country="Bolivia" countrycode="BO" language="español - latinoamerica" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="español - latinoamerica" country="Bolivia" codec="MP3" bitrate="128" homepage="https://grupocentro.com.bo/",radio centro cochabamba
 https://radio.yoemito.net/listen/centrofm/stream
-#EXTINF:0,Atlántida FM 903 country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://atlantidafm903.com/logo-atlantida.png" country="Bolivia" codec="MP3" bitrate="320" tags="2000 la otra música,80s,90s" homepage="https://atlantidafm903.com/",Atlántida FM 903
 https://radio.atlantidafm903.com:8020/atlantida_radio.mp3
-#EXTINF:0,Radio Aymara country="Bolivia" countrycode="BO" language="aymara,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="aymara,spanish" tvg-logo="https://www.radioaymara.com/wp-content/uploads/2021/01/cropped-AYMARA-270x270.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="culture,music,news" homepage="https://www.radioaymara.com/",Radio Aymara
 http://stream.zeno.fm/du0x9skxum0uv
-#EXTINF:0,Emet 441 country="Bolivia" countrycode="BO" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-logo="https://emet441.com/logo-emet441.png" country="Bolivia" codec="MP3" bitrate="192" homepage="https://emet441.com/",Emet 441
 https://radio.atlantidafm903.com:8010/emet441_radio.mp3
-#EXTINF:0,Quechua FM country="Bolivia" countrycode="BO" language="quechua,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="quechua,spanish" tvg-logo="https://img.webme.com/pic/q/quechuafm/FB_IMG_1656200719278.jpg" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,culture,entertainment,folk,latin" homepage="https://quechuafm.es.tl/",Quechua FM
 https://stream-174.zeno.fm/e78z1h3drd0uv?zs=ikWueaMmSDeduBx58DWGtQ
-#EXTINF:0,Red Uyuni: Radio Recuerdos country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="latina,music,recuerdo" homepage="https://radiorecuerdo.uyuni.org/",Red Uyuni: Radio Recuerdos
 https://emiteradio.com/proxy/uyuni2?mp=/stream
-#EXTINF:0,Stereo97 country="Bolivia" countrycode="BO" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" country="Bolivia" codec="AAC+" bitrate="128" stream_type="generic" tags="alternativo,music,pop,rock" homepage="https://stereo97.fm/",Stereo97
 https://stream.consultoradas.com/8340/stream
-#EXTINF:0,Radio Supermix country="Bolivia" countrycode="BO" language="español - latinoamerica" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="español - latinoamerica" tvg-logo="https://imgur.com/a/OI2hByQ" country="Bolivia" codec="AAC" bitrate="96" stream_type="generic" tags="news,music" homepage="https://zeno.fm/radio/radio-supermixj/",Radio Supermix
 https://stream.zeno.fm/v93yq4bmpm0uv
-#EXTINF:0,Estelar Fm country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" stream_type="generic" tags="entertainment,futbol,music,news,variedades" homepage="https://estelarfm.com/",Estelar Fm
 https://a3.asurahosting.com:6080/radio.mp3
-#EXTINF:0,Radio Éxito (Bolivia) country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://exitonoticias.com.bo/wp-content/uploads/2024/04/radio_exito.jpg" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://exitonoticias.com.bo/",Radio Éxito (Bolivia)
 https://cast6.my-control-panel.com/proxy/radiostr/;
-#EXTINF:0,Radio Ciudad country="Bolivia" countrycode="BO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="AAC+" bitrate="36" stream_type="generic" tags="latin,music,pop" homepage="https://ciudad91.net/",Radio Ciudad
 http://streamingenbolivia.com/8002/stream
-#EXTINF:0,Maritima fm country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="24" stream_type="generic" tags="news" homepage="https://www.maritimafm.com/",Maritima fm
 https://spanel.gcomstreaming.com/8004/stream
-#EXTINF:0,Radio Ritmo 97.3 FM country="Bolivia" countrycode="BO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://radioritmobolivia.com/wp-content/uploads/2019/01/1024x500.png" country="Bolivia" codec="AAC" bitrate="128" stream_type="aac_direct" tags="80s,90s,oldies,rock,classics,culture,entertainment,folk,interviews,latin,spanish,news,podcast,pop,pop en espanol e ingles,sports" homepage="https://radioritmobolivia.com/",Radio Ritmo 97.3 FM
 https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac
-#EXTINF:0,Radio Oldies - Red Uyuni country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://red.uyuni.org/wp-content/uploads/2023/04/oldies-logo.jpg" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="classics,music,oldies,recuerdos" homepage="https://red.uyuni.org/station/radio-oldies/",Radio Oldies - Red Uyuni
 https://emiteradio.com/proxy/clasicosingles?mp=/stream
-#EXTINF:0,Stereo 97 country="Bolivia" countrycode="BO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://www.stereo97.fm/templates/rt_antares/custom/images/logo/Logo-transparente-website.png" country="Bolivia" codec="AAC+" bitrate="128" tags="classics,english music" homepage="https://www.stereo97.fm/",Stereo 97
 https://stream.consultoradas.com:8340/stream
-#EXTINF:0,RADIO MARIA BOLIVIA country="Bolivia" countrycode="BO" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" country="Bolivia" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,religion,talk" homepage="https://www.radiomaria.org.bo/",RADIO MARIA BOLIVIA
 http://dreamsiteradiocp4.com:8022/stream
-#EXTINF:0,esLatino Radio country="Bolivia" countrycode="BO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="AAC+" bitrate="128" stream_type="generic" tags="entertainment,farandula,music" homepage="https://eslatinoradio.com/",esLatino Radio
 https://spanel.gcomstreaming.com/8030/stream
-#EXTINF:0,Eres Radio 98.5 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="80s,90s,ballads,oldies,rock,classics,commentary,culture,interviews,latin,live show,spanish,pop,pop en espanol e ingles,sports" homepage="https://eresradio.bo/",Eres Radio 98.5 FM
 https://sp5.servidorrprivado.com/8789/stream
-#EXTINF:0,Radio Folklorica Uyuni country="Bolivia" countrycode="BO" language="castilian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="castilian,spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="bolivia,folk,music" homepage="https://www.uyuni.org/",Radio Folklorica Uyuni
 https://emiteradio.com/proxy/uyuni?mp=/stream
-#EXTINF:0,Melodía country="Bolivia" countrycode="BO" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" country="Bolivia" codec="AAC+" bitrate="128" stream_type="generic" tags="actualidad,entertainment,music,variedades" homepage="https://radiomelodia.fm/",Melodía
 https://stream.consultoradas.com/8244/stream
-#EXTINF:0,Radio Pueblo country="Bolivia" countrycode="BO" language="español - latinoamerica,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="español - latinoamerica,spanish" tvg-logo="https://i.ibb.co/N2W67qXv/pueblo26.png" country="Bolivia" codec="MP3" bitrate="128" homepage="https://rtvpueblo.blogspot.com/",Radio Pueblo
 https://stream.zeno.fm/dinhdjwdjeltv
-#EXTINF:0,El Derribador Radio country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" country="Bolivia" codec="MP3" bitrate="96" stream_type="generic" tags="futbol,music,rock,the strongest" homepage="http://elderribadorradio.disweb.top/",El Derribador Radio
 http://sc10.conectarhosting.com/proxy/derribadorradio/;
-#EXTINF:0,Ciudad Radio 101.5 FM country="Bolivia" countrycode="BO" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="Spanish" tvg-logo="https://ciudadradiofm.com/imagenes/radio-ciudad-montero.jpg" country="Bolivia" codec="MP3" bitrate="72" stream_type="generic" tags="adult contemporary,oldies,entertainment,hits,music,spanish,pop" homepage="https://ciudadradiofm.com/",Ciudad Radio 101.5 FM
 https://emiteradio.com/proxy/monteroradio?mp=/stream
-#EXTINF:0,El Fin del Silencio country="Bolivia" countrycode="BO" language="español internacional" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="español internacional" country="Bolivia" codec="MP3" bitrate="192" stream_type="generic" tags="punk,hip-hop,metal,pop,rock" homepage="https://www.elfindelsilencio.com/",El Fin del Silencio
 https://servidor24-1.brlogic.com:7302/live
-#EXTINF:0,Radio Monumental Bolivia country="Bolivia" countrycode="BO" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-language="Spanish" country="Bolivia" codec="AAC+" bitrate="32" stream_type="generic" tags="deporte,music" homepage="https://www.radiomonumental.com.bo/index",Radio Monumental Bolivia
 http://streaming2.locucionar.com:9149/stream
-#EXTINF:0,Sucremanta Tv country="Bolivia" countrycode="BO" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-logo="https://sucremantatv.com/wp-content/uploads/2022/10/cropped-logo-Sucremanta-192x192.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,music,news" homepage="https://sucremantatv.com/",Sucremanta Tv
 https://stream.zeno.fm/gli54dgn5kwuv
-#EXTINF:0,Tuti internacional (cliza) country="Bolivia" countrycode="BO" language="castellano. español" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="castellano. español" tvg-logo="https://img.webme.com/pic/v/vavizacli/tuti.jpg" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="spanish,recuerdos" homepage="https://vavizacli.es.tl/RADIO-TUTI-EN-VIVO.htm",Tuti internacional (cliza)
 https://stream.zeno.fm/nplf6hpufi5uv
-#EXTINF:0,RADIO 24 DE JULIO 97.1 FM VILLA MONTES - TRAIJA country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/K4T08EedRAKq4nVUYZq0dHJSGv88dS-RiODufJeEth8/rs:fill:2048:512/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1F5T2k5ekFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1FxS2ZEdGdvTW9nRUVlbVZ1YncvbWljcm9zaXRlL2JhY2tncm91bmRfaW1hZ2UvP3U9MTc0NDIyNjc0MjAwMA.webp" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,latin,music,pop" homepage="https://zeno.fm/radio/24dejulio/",RADIO 24 DE JULIO 97.1 FM VILLA MONTES - TRAIJA
 https://stream.zeno.fm/tu8weq69fwzuv
-#EXTINF:0,Radio Estrella 93.1 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/4382ymgqkex8.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000s,70s,80s,90s,rock,ballads,oldies,classics,entertainment,latin,spanish,pop,pop en espanol e ingles,pop latino,pop rock" homepage="https://www.facebook.com/RadioEstrella93",Radio Estrella 93.1 FM
 https://cesarradio.realserver.es/listen/lne_93.1/radio.mp3
-#EXTINF:0,Radio Qhana FM98.5 country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://qhana.com.bo/wp-content/uploads/2024/03/logo_nav.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://qhana.com.bo/",Radio Qhana FM98.5
 https://cast6.asurahosting.com/proxy/radiost4/stream
-#EXTINF:0,Radio Wiracocha country="Bolivia" countrycode="BO" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-logo="https://images.app.goo.gl/HYF8eBmKqrDNNxap8" country="Bolivia" codec="MP3" bitrate="112" stream_type="generic" homepage="https://www.radio.wiracocha.bo/",Radio Wiracocha
 https://stream.zeno.fm/rtui1p0xscetv
-#EXTINF:0,Radio Activa Guanay 105.4 Fm country="Bolivia" countrycode="BO" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="Spanish" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnRlY25pY29tcHVzZWJhc2VyaS5yYWRpb2FjdGl2YWd1YW5heV9zY3JlZW5fMF8xNzMwMjI3ODkwXzA0OQ/screen-0.webp?h=200&fakeurl=1&type=.webp" country="Bolivia" codec="AAC" bitrate="128" stream_type="generic" tags="sports,news,latin,salsa,social" homepage="https://www.tiktok.com/@radio.activa.guan/",Radio Activa Guanay 105.4 Fm
 https://sonic.dattassd.com:10902/stream
-#EXTINF:0,Radio San Rafael 92.5 FM country="Bolivia" countrycode="BO" language="quechua,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="quechua,spanish" tvg-logo="https://radiosanrafael.com.bo/wp-content/uploads/2022/06/logo-san-rafael-simple.jpg" country="Bolivia" codec="AAC" bitrate="48" stream_type="generic" tags="ballads,cumbia,folkloric,news,pop" homepage="https://radiosanrafael.com.bo/",Radio San Rafael 92.5 FM
 https://guri.tepuyserver.net:7098/stream
-#EXTINF:0,Cristo Viene La Red country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/kjxabnz92vvu.png" country="Bolivia" codec="MP3" bitrate="96" stream_type="generic" tags="christian,gospel,religion" homepage="https://www.radios-bolivia.com/cristo-viene-la-red",Cristo Viene La Red
 https://stream20.usastreams.com:7000/stream
-#EXTINF:0,Radio Constelación country="Bolivia" countrycode="BO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://www.radioconstelacionbolivia.com/wp-content/uploads/2023/06/ogo-1536x765.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioconstelacionbolivia.com/",Radio Constelación
 https://stream-289.surfernetwork.com/ks1tsgndvp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrczF0c2duZHZwOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlI3LXF1b2FmUi1XZTdIVzR2VzhsNWciLCJpYXQiOjE3OTA0MTc0NDcsImV4cCI6MTc5MDQxNzUwN30.Q2msJsKsx_0pzAenun_-UZB0yOoTUngCwM62WCABnxI
-#EXTINF:0,RKC RADIO country="Bolivia" countrycode="BO" codec="AAC+"
+#EXTINF:-1 tvg-country="BO" tvg-logo="https://kawsachuncoca.com/assets/img/logo.png" country="Bolivia" codec="AAC+" bitrate="32" homepage="https://kawsachuncoca.com/radio",RKC RADIO
 https://sonic.dattassd.com/8198/stream
-#EXTINF:0,Radio Kollasuyo FM country="Bolivia" countrycode="BO" codec="AAC"
+#EXTINF:-1 tvg-country="BO" country="Bolivia" codec="AAC" bitrate="96" stream_type="generic" homepage="https://radiokollasuyo.bo/",Radio Kollasuyo FM
 https://azura2.bitstreaming.net:8000/radio128.aac
-#EXTINF:0,Animax Radio country="Bolivia" countrycode="BO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="spanish" tvg-logo="https://www.animaxradio.com/favicon-32x32.png" country="Bolivia" codec="AAC" bitrate="128" tags="dance,electronic,pop" homepage="https://www.animaxradio.com/",Animax Radio
 https://sc.host-live.com:8150/stream

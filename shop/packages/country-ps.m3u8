@@ -1,78 +1,78 @@
 #EXTM3U
 # PACK: Palestine电台包
-#EXTINF:0,Radio alHara country="Palestine" countrycode="PS" language="Arabic, English" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-language="Arabic, English" tvg-logo="https://yamakan.place/palestine/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="community radio" homepage="https://yamakan.place/palestine/",Radio alHara
 http://n02.radiojar.com/78cxy6wkxtzuv?1634328730=&rj-tok=AAABfIWfHK4AlWz8Q03vJJQdWw&rj-ttl=5
-#EXTINF:0,راديو الناس country="Palestine" countrycode="PS" language="العربية" codec="AAC+"
+#EXTINF:-1 tvg-country="PS" tvg-language="العربية" tvg-logo="https://nasradio.fm/images/logo.png" country="Palestine" codec="AAC+" bitrate="64" stream_type="generic" tags="culture,music,news,talk" homepage="https://nasradio.fm/",راديو الناس
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
-#EXTINF:0,Quran Radio Station-Nablus country="Palestine" countrycode="PS" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-language="arabic" country="Palestine" codec="MP3" bitrate="48" stream_type="generic" tags="arabic,islamic,nablus,quran," homepage="http://www.quran-radio.com/",Quran Radio Station-Nablus
 http://www.quran-radio.org:8002/
-#EXTINF:0,Sawt El Ghad - Tarab country="Palestine" countrycode="PS" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-language="arabic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bT8sxvjzHGaSGYnFogkr7zWi0Fjubf_E-lKsH42c7g&s=10" country="Palestine" codec="MP3" bitrate="128" tags="oldies,tarab",Sawt El Ghad - Tarab
 https://sawtelghad.org:7007/;
-#EXTINF:0,Raya FM country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://static-roov.rctiplus.id/images/radio/raya-fm-1753330916.jpg" country="Palestine" codec="MP3" bitrate="128" tags="news" homepage="https://radiostream.novawap.com/",Raya FM
 https://rstream.hadara.ps/proxy/raya/stream
-#EXTINF:0,seba country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="icecast" tags="classical",seba
 http://213.6.93.254:8000/sebafm
-#EXTINF:0,CAMP Radio country="Palestine" countrycode="PS" codec="OGG"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="OGG" homepage="https://listen.camp/",CAMP Radio
 https://listen.camp:9000/campradio.ogg
-#EXTINF:0,A Country Christmas Mix country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="192" stream_type="icecast" tags="christmas holiday office" homepage="https://hr.ps/live/sound",A Country Christmas Mix
 http://ais-edge148-pit01.cdnstream.com:80/1833_192?fromyp=true
-#EXTINF:0,Channel 27 Christmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="192" stream_type="generic" tags="christmas" homepage="https://hr.ps/live/sound",Channel 27 Christmas
 http://cast1.torontocast.com:4850/stream
-#EXTINF:0,Throwback Radio country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="generic" tags="80s 90s top 40 pop rock rnb dance new jack new wave alternative rock adult hits classic hits" homepage="https://hr.ps/live/sound",Throwback Radio
 https://www.tuneintoradio1.com:8110/320k.mp3
-#EXTINF:0,Christmas Hits 1 country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="generic" tags="christmas pop hits noel" homepage="https://hr.ps/live/sound",Christmas Hits 1
 http://pollux.shoutca.st:8262/christmas_autodj
-#EXTINF:0,wunschradio.fm country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="pop rock dance top100" homepage="https://hr.ps/live/sound",wunschradio.fm
 http://radiostreamserver.de:80/wunschradio.mp3
-#EXTINF:0,POWERHITZ.COM - BacKBounce (Throwback Hip Hop And RnB) country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="icecast" tags="old school" homepage="https://hr.ps/live/sound",POWERHITZ.COM - BacKBounce (Throwback Hip Hop And RnB)
 http://live.powerhitz.com:80/backbounce?fromyp=true
-#EXTINF:0,RuChristmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="256" stream_type="generic" tags="holiday" homepage="https://hr.ps/live/sound",RuChristmas
 http://s.ruworship.ru:4010/stream
-#EXTINF:0,wunschradio.fm Schlager country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="schlager party-schlager pop-schlager" homepage="https://hr.ps/live/sound",wunschradio.fm Schlager
 http://radiostreamserver.de:80/wunschradio-schlager.mp3
-#EXTINF:0,Wave Radio 101 country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="and blues" homepage="http://www.radio10.nl/",Wave Radio 101
 http://ec3.yesstreaming.net:1480/stream
-#EXTINF:0,Violent Forces Radio: '80s Thrash country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="AAC" bitrate="64" stream_type="generic" tags="Thrash Metal Crossover Thrash Speed Metal Heavy Metal Metal Rock 80s" homepage="https://hr.ps/live/sound",Violent Forces Radio: '80s Thrash
 https://www.tuneintoradio1.com:8010/64kbps.aac
-#EXTINF:0,Chrome Radio Live country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="underground hiphop" homepage="http://www.radioe.net",Chrome Radio Live
 http://s3.voscast.com:11498/stream
-#EXTINF:0,HITRADIO OHR - 90er country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="90s" homepage="https://www.hitradio-ohr.de",HITRADIO OHR - 90er
 http://frontend.streamonkey.net/fho-hitradioohr90er/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,BCHR Westside country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="icecast" homepage="https://hr.ps/live/sound",BCHR Westside
 http://ic2.war1-ga.13c.tel:8000/BCHR
-#EXTINF:0,Malayalam English Christian Radio country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="gospel" homepage="https://mecradio.com",Malayalam English Christian Radio
 http://138.201.198.218:8586/autodj
-#EXTINF:0,Powerhitz.com - Classic Christmas Hits country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="icecast" tags="christmas" homepage="https://hr.ps/live/sound",Powerhitz.com - Classic Christmas Hits
 http://live.powerhitz.com:80/millennium?fromyp=true
-#EXTINF:0,HITRADIO OHR - Spezial country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.hitradio-ohr.de",HITRADIO OHR - Spezial
 http://frontend.streamonkey.net/fho-hitradioohrspezial/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Deutschrock country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="deutsch-rock" homepage="https://deutschrock.eu",Deutschrock
 http://deutschrock.stream.laut.fm/deutschrock
-#EXTINF:0,HITRADIO OHR - Live country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="AAC" stream_type="generic" tags="pop" homepage="https://www.hitradio-ohr.de",HITRADIO OHR - Live
 http://frontend.streamonkey.net/fho-hitradioohrlive/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,BHR 1 country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="192" stream_type="generic" tags="dance" homepage="https://www.hr1.de/index.html",BHR 1
 http://radio.streemlion.com:1690/stream
-#EXTINF:0,HITRADIO OHR - 80er country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="80s" homepage="https://www.hitradio-ohr.de",HITRADIO OHR - 80er
 http://frontend.streamonkey.net/fho-hitradioohr80er/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,ibizabeachradio country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="electronic" homepage="https://hr.ps/live/sound",ibizabeachradio
 http://manager7.streamradio.fr:2550/stream
-#EXTINF:0,Club ChrissyXCX country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="320" stream_type="generic" homepage="https://hr.ps/live/sound",Club ChrissyXCX
 http://radio.hoarstream.com:19390/stream
-#EXTINF:0,CHRISCUTT RADIO country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="AAC" bitrate="128" stream_type="generic" tags="reggae dancehall soul rnb" homepage="https://hr.ps/live/sound",CHRISCUTT RADIO
 http://rascast.podzone.org:8014/chriscuttstudio
-#EXTINF:0,Christmas-MP3 country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://hr.ps/live/sound",Christmas-MP3
 http://thassos.cdnstream.com:5001/5432_128.mp3
-#EXTINF:0,Peaceful Currents Christmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" homepage="https://hr.ps/live/sound",Peaceful Currents Christmas
 http://cast1.torontocast.com:4190/stream
-#EXTINF:0,ENERGY Christmas Hits country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="AAC" stream_type="generic" tags="season" homepage="https://hr.ps/live/sound",ENERGY Christmas Hits
 http://frontend.streamonkey.net/energy-christmashits/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,ENERGY Deutschrap country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="hip-hop" homepage="https://laut.fm/deutschrap",ENERGY Deutschrap
 http://frontend.streamonkey.net/energy-deutschrap/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,HITRADIO OHR - Beatbox country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Palestine" codec="MP3" stream_type="generic" tags="pop" homepage="https://www.hitradio-ohr.de",HITRADIO OHR - Beatbox
 http://frontend.streamonkey.net/fho-hitradioohrbeatbox/stream/mp3?aggregator=icecastdirectory
-#EXTINF:0,Word of Truth Radio: Acoustic Christmas country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="128" stream_type="generic" tags="holiday folk" homepage="https://hr.ps/live/sound",Word of Truth Radio: Acoustic Christmas
 http://wotrstream.com:8025/christmas2
-#EXTINF:0,Arabella Christmas country="Palestine" countrycode="PS" codec="AAC"
+#EXTINF:-1 tvg-country="PS" tvg-logo="https://frontend.streams.arabella.at/favicon.ico" country="Palestine" codec="AAC" stream_type="generic" tags="holiday music" homepage="https://hr.ps/live/sound",Arabella Christmas
 http://frontend.streams.arabella.at/arabella-christmas/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Na vlne Novohradu country="Palestine" countrycode="PS" codec="MP3"
+#EXTINF:-1 tvg-country="PS" country="Palestine" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="Various" homepage="https://hr.ps/live/sound",Na vlne Novohradu
 http://radioserver.online:8002/novohradLQ.mp3

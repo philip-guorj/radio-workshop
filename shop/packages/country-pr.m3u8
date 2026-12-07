@@ -1,82 +1,82 @@
 #EXTM3U
 # PACK: Puerto Rico电台包
-#EXTINF:0,RADIO TROPICAL PR country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://static.wixstatic.com/media/474154_e286efc4ce8848d49778dfeb297fbaa7~mv2.png/v1/fill/w_490,h_259,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/image000000.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiotropicalpr.net/",RADIO TROPICAL PR
 https://cast.miradio.in/proxy/radiotropical/stream
-#EXTINF:0,Radio Costa country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://radio.archipielago.uno/radio-sola.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="fusion,latin,latina" homepage="https://radio.archipielago.uno/",Radio Costa
 https://radio.archipielago.uno/radiocosta
-#EXTINF:0,Pura Gracia Radio | WRPG-DB country="Puerto Rico" countrycode="PR" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="Spanish" tvg-logo="https://raw.githubusercontent.com/arios71/puragracia.com/refs/heads/main/assets/icons/logo-512.png" country="Puerto Rico" codec="MP3" bitrate="128" tags="christian,christian talk,cristiano" homepage="https://puragracia.com/",Pura Gracia Radio | WRPG-DB
 https://26343.live.streamtheworld.com:443/SAM05AAC459_SC
-#EXTINF:0,CNN en Español country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://cdn-radiotime-logos.tunein.com/s20409d.png" country="Puerto Rico" codec="MP3" bitrate="96" tags="news,spanish talk,us news,world news" homepage="http://cnnespanol.cnn.com/",CNN en Español
 https://tunein.cdnstream1.com/3517_96_nn.mp3
-#EXTINF:0,La Mega 106.9 country="Puerto Rico" countrycode="PR" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://lamusica-assets.nyc3.cdn.digitaloceanspaces.com/artworks/6883cbbda996b4d0ca105ca9-mdpi.jpg" country="Puerto Rico" codec="AAC+" bitrate="96" hls="1" homepage="https://www.lamusica.com/en/stations/wmeg",La Mega 106.9
 https://liveaudio.lamusica.com/PR_WMEG/playlist.m3u8
-#EXTINF:0,Zeta 93 country="Puerto Rico" countrycode="PR" codec="AAC+"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://www.lamusica.com/icons/apple-icon-120x120.png" country="Puerto Rico" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://www.lamusica.com/stations/wznt",Zeta 93
 https://liveaudio.lamusica.com/PR_WZNT_icy
-#EXTINF:0,Cumbre 1470 AM - 106.3 FM country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://cumbre1470am.com/wp-content/uploads/2021/12/avatar.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="entertainment,latin,music,variety,salsa,tropical" homepage="https://cumbre1470am.com/",Cumbre 1470 AM - 106.3 FM
 https://sp.unoredcdn.net/8158/stream
-#EXTINF:0,WUNO 630 "Noti Uno" San Juan country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://bloximages.newyork1.vip.townnews.com/notiuno.com/content/tncms/custom/image/1910fac6-b6a6-11e8-bedc-73fa7469f5d8.png?resize=200%2c200" country="Puerto Rico" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="news,san juan,talk,weather" homepage="https://notiuno.com/",WUNO 630 "Noti Uno" San Juan
 http://68.235.35.243:9027/;stream.mp3
-#EXTINF:0,Hot 102 country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="english,spanish" tvg-logo="https://hot102pr.com/favicon.ico" country="Puerto Rico" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="pop" homepage="https://hot102pr.com/",Hot 102
 https://server7.servistreaming.com/proxy/hot?mp=%2Fstream%3Ftype%3D.mp3&_=1
-#EXTINF:0,Fidelity 95.7 fm PR country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://fidelitypr.com/favicon.ico" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://fidelitypr.com/",Fidelity 95.7 fm PR
 https://server7.servistreaming.com/proxy/fidelity?mp=%2Fstream%3Ftype%3D.mp3&_=1
-#EXTINF:0,Radio Pozo de la Salsa country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://elpozodelasalsa.com/",Radio Pozo de la Salsa
 https://cast4.my-control-panel.com/proxy/elpozosalsa/;
-#EXTINF:0,WPAB 550 PONCE country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s21849q.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="spanish pop,spanish talk" homepage="http://www.pab550.com/",WPAB 550 PONCE
 http://68.235.35.243:9059/stream
-#EXTINF:0,Catolica Radio country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening" homepage="https://www.catolicaradiopr.com/",Catolica Radio
 https://live.turadio.stream:7017/catolicaradiopr
-#EXTINF:0,PR Radio Oro country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" homepage="https://empiezatudia.com/",PR Radio Oro
 https://streams.proftsc.com/listen/woro/woro.mp3
-#EXTINF:0,Rockabilly Radio country="Puerto Rico" countrycode="PR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="English" country="Puerto Rico" codec="MP3" bitrate="32" stream_type="icecast" tags="rockabilly" homepage="https://rockaonline.com",Rockabilly Radio
 http://rradio.fastserv.com:80/lowfi
-#EXTINF:0,Radio Casa Pueblo country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s21779q.png" country="Puerto Rico" codec="MP3" bitrate="48" stream_type="generic" tags="community news,environment,spanish talk,variety" homepage="http://casapueblo.org/",Radio Casa Pueblo
 http://s1.voscast.com:9906/;stream1523840050300/1
-#EXTINF:0,OldiVille country="Puerto Rico" countrycode="PR" language="american english" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="american english" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="70 80 hits,70s disco,90s y mas,oldies" homepage="https://radio.wowzahosting.com/public/my_oldies_station_today",OldiVille
 https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3
-#EXTINF:0,La Onda Caribe Jazz country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://zeno.fm/radio/la-onda-caribe-jazz/",La Onda Caribe Jazz
 http://panel.laondatropikal.com/listen/la_onda_caribe_jazz/radio.mp3
-#EXTINF:0,Batanga Radio country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="english,spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://batangaclassics.casa/",Batanga Radio
 https://radio.wowzahosting.com/listen/batanga_radio/radio.mp3
-#EXTINF:0,WUPR Éxitos 1530 country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="185" stream_type="generic" tags="misc",WUPR Éxitos 1530
 https://exitos1530.radioca.st/stream
-#EXTINF:0,PR Magic 97.3 country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" homepage="https://www.magic973.com/",PR Magic 97.3
 https://a4.asurahosting.com:6760/radio.mp3
-#EXTINF:0,WABA country="Puerto Rico" countrycode="PR" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="AAC" bitrate="32" hls="1" stream_type="hls" homepage="https://stream.eleden.com/waba.aac/waba.aac.stream/playlist.m3u8",WABA
 https://stream.eleden.com/waba.aac/waba.aac.stream/playlist.m3u8
-#EXTINF:0,104.1 FM Redentor country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="english,spanish" tvg-logo="https://listenonlineradio.com/wp-content/uploads/2019/12/104.1-Redentor.jpg" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="gospel,religion" homepage="https://facebook.com/104.1Redentor",104.1 FM Redentor
 https://livestreamcdn.net:2000/stream/Redentor104.1FM/stream
-#EXTINF:0,Spot Radio country="Puerto Rico" countrycode="PR" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="english,spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary" homepage="https://c9.radioboss.fm/stream/141",Spot Radio
 https://c9.radioboss.fm/stream/141
-#EXTINF:0,AZ Rock country="Puerto Rico" countrycode="PR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="english" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="alfa,alfa rock,rock,cobians,dog,new rock,santurce" homepage="https://azrockradio.com/",AZ Rock
 http://cassini.shoutca.st:9300/stream
-#EXTINF:0,Vid 90 country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="http://www.vid90.com/images/logo_vid_sm.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.vid90.com/#",Vid 90
 http://s3.voscast.com:7720/;stream1726930102886/1
-#EXTINF:0,Fuzed Club Radio country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://fuzedclubradio.com/wp-content/uploads/2019/11/cropped-icon-3-192x192.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://fuzedclubradio.com/",Fuzed Club Radio
 https://radio.fuzedclubradio.com/listen/fuzed_club_radio/stream
-#EXTINF:0,La Nueva 94 (WODA FM) country="Puerto Rico" countrycode="PR" codec="AAC+"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/902/la-nueva-94.41a122ec.png" country="Puerto Rico" codec="AAC+" bitrate="96" stream_type="generic" homepage="https://www.lamusica.com/en/stations/woda",La Nueva 94 (WODA FM)
 https://liveaudio.lamusica.com/PR_WODA_icy
-#EXTINF:0,Amor 90.9 country="Puerto Rico" countrycode="PR" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" tvg-logo="https://img1.wsimg.com/isteam/ip/9a9f59d3-eabd-4c6a-a9ec-755cd4d68af2/LOGO%20AMOR.png" country="Puerto Rico" codec="AAC" bitrate="32" stream_type="generic" tags="latin,pop,spanish" homepage="https://amoradiofm.com/",Amor 90.9
 https://stream.eleden.com:8360/amor909.aac
-#EXTINF:0,Isla Rock country="Puerto Rico" countrycode="PR" language="spanol" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanol" tvg-logo="https://cdn-profiles.tunein.com/s341888/images/logod.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.salseoradio.com/radios",Isla Rock
 https://listen.radioking.com/radio/418162/stream/471250?n=1
-#EXTINF:0,Radio Paraiso 92.9 FM country="Puerto Rico" countrycode="PR" language="castellano. español,español - latinoamerica,espaňol" codec="AAC+"
+#EXTINF:-1 tvg-country="PR" tvg-language="castellano. español,español - latinoamerica,espaňol" tvg-logo="https://static.wixstatic.com/media/40af02_89e36a03a4e14aa385dab6105615ed24~mv2.png/v1/fill/w_105,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo-dig_1.png" country="Puerto Rico" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="christian,christmas" homepage="https://www.wtpm.org/",Radio Paraiso 92.9 FM
 http://stream.eleden.com:8240/wtpm.aac
-#EXTINF:0,Yunque93 country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://yunque93.com/",Yunque93
 http://server7.servistreaming.com:10021/stream?type=.mp3
-#EXTINF:0,Radio Isla 1320 AM (WSKN 1320 AM) country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://radioisla.tv/wp-content/uploads/2019/07/cropped-favicon-32x32.png" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radioisla.tv/",Radio Isla 1320 AM (WSKN 1320 AM)
 https://server7.servistreaming.com/proxy/radioisla?mp=/stream?type=.mp3&_=1
-#EXTINF:0,WALO 1240 "Radio Oriental" Humacao country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news,music,variety" homepage="http://waloradio.com/",WALO 1240 "Radio Oriental" Humacao
 http://68.235.35.243:9031/stream?type=.mp3
-#EXTINF:0,WIAC 740 AM country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="https://wiac740.com/wp-content/uploads/2021/02/cropped-PHOTO-2021-02-18-12-18-50-192x192.jpg" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://wiac740.com/",WIAC 740 AM
 https://sp.unoredcdn.net:8044/stream
-#EXTINF:0,Caribe Clásico country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://caribeclasico.org/#contacto",Caribe Clásico
 https://das-edge12-live365-dal02.cdnstream.com/a59816
-#EXTINF:0,Samui Island Radio country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-logo="http://new.samuiislandradio.com/wp-content/uploads/2022/02/round-logo-1_2-with-transparency-1.png" country="Puerto Rico" codec="MP3" stream_type="generic" homepage="https://new.samuiislandradio.com/",Samui Island Radio
 https://us2new.listen2myradio.com:2199/listen.php?port=10040&type=s2&mount=/stream
-#EXTINF:0,Radio Atenas 1500 AM country="Puerto Rico" countrycode="PR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PR" tvg-language="spanish" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radioatenas-webctgena.radioca.st/stream",Radio Atenas 1500 AM
 https://radioatenas-webctgena.radioca.st/stream
-#EXTINF:0,WMDD 1480 AM EL 1480 country="Puerto Rico" countrycode="PR" codec="MP3"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.el1480.net/",WMDD 1480 AM EL 1480
 https://audio.livecastnet.com:2105/stream
-#EXTINF:0,Radio Cosmos Fm San Juan country="Puerto Rico" countrycode="PR"
+#EXTINF:-1 tvg-country="PR" country="Puerto Rico" tags="pop",Radio Cosmos Fm San Juan
 https://s28.myradiostream.com/:28240/;

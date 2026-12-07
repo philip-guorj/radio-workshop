@@ -1,10 +1,10 @@
 /**
  * RadioWorkshop · 本地 SQLite 库（原生端）
  *
- * 字段结构全面对齐寰宇听风 radiobreeze.stations / radio-browser.info：
+ * 字段结构全面对齐上游项目 radiobreeze.stations / radio-browser.info：
  *  - 标准电台字段（stationuuid / changeuuid / votes / clickcount / 各时间戳 / geo_* 等）全量建列
- *  - 寰宇听风服务端分析产物列（loudness_* / audio_* / ai_hint 等）一并建列，
- *    保证寰宇听风导出的电台包可「原样」转入，不丢任何字段
+ *  - 上游项目服务端分析产物列（loudness_* / audio_* / ai_hint 等）一并建列，
+ *    保证上游项目导出的电台包可「原样」转入，不丢任何字段
  *  - 电台工坊自有列（source / import_file / updated_at_ms 等）保留
  *
  * 关键：MIGRATIONS 用于老版本数据库升级。init() 先查 PRAGMA table_info，
@@ -67,7 +67,7 @@
     ['has_extended_info',        'INTEGER', '0',     ''],
     ['ssl_error',                'INTEGER', '0',     ''],
 
-    // ── 寰宇听风服务端分析产物（完整转存，导入时原样保留）──
+    // ── 上游项目服务端分析产物（完整转存，导入时原样保留）──
     ['loudness_db',              'REAL',    '0',     ''],
     ['loudness_measured_at',     'TEXT',    "''",    ''],
     ['gain_db',                  'REAL',    '0',     ''],
@@ -126,11 +126,11 @@
     'CREATE INDEX IF NOT EXISTS idx_stations_quality ON stations (quality_score DESC)',
     'CREATE INDEX IF NOT EXISTS idx_stations_lastcheckok ON stations (lastcheckok)',
     'CREATE INDEX IF NOT EXISTS idx_stations_source ON stations (source)',
-    // FTS5 全文检索（替代 Postgres tsvector + gin_trgm）
-    'CREATE VIRTUAL TABLE IF NOT EXISTS stations_fts USING fts5 (name, tags, country, language, url)',
-    'CREATE TRIGGER IF NOT EXISTS trg_fts_ins AFTER INSERT ON stations BEGIN INSERT INTO stations_fts(rowid, name, tags, country, language, url) VALUES (new.id, new.name, new.tags, new.country, new.language, new.url_resolved); END',
-    'CREATE TRIGGER IF NOT EXISTS trg_fts_del AFTER DELETE ON stations BEGIN DELETE FROM stations_fts WHERE rowid = old.id; END',
-    'CREATE TRIGGER IF NOT EXISTS trg_fts_upd AFTER UPDATE OF name, tags, country, language ON stations BEGIN UPDATE stations_fts SET name=new.name, tags=new.tags, country=new.country, language=new.language, url=new.url_resolved WHERE rowid=new.id; END',
+    // 说明：FTS5 虚拟表 + 3 个 TRIGGER 已移除。
+    // CapacitorSQLite 的 execute({statements}) 按分号切分多语句提交，
+    // 触发器体内的 ';'（BEGIN ... ; END）会被切断，导致 "incomplete input"，
+    // 全新安装时整段建库脚本失败（表现为导入/计数全部报错）。
+    // 业务层搜索走 SQL LIKE（见 rw-local-db.js 的 keyword 过滤），未使用 stations_fts。
   ];
 
   var COLS = FIELDS.map(function (f) { return f[0]; });

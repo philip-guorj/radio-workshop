@@ -1,146 +1,146 @@
 #EXTM3U
 # PACK: 日本电台包
-#EXTINF:0,Shonan Beach FM 78.9 country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://www.beachfm.co.jp/favicon.ico" country="Japan" codec="MP3" bitrate="128" stream_type="icecast" tags="classic jazz,hawaiian music,pop,jazz" homepage="https://www.beachfm.co.jp/",Shonan Beach FM 78.9
 http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
-#EXTINF:0,NHKワールド・ラジオ日本 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png" country="Japan" codec="AAC+" bitrate="96" hls="1" stream_type="hls" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/ja/",NHKワールド・ラジオ日本
 https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
-#EXTINF:0,Japan Hits - asia DREAM radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/japanhits188.jpg" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,japanese,japanese idols" homepage="https://asiadreamradio.com/",Japan Hits - asia DREAM radio
 http://quincy.torontocast.com:2020/stream.mp3
-#EXTINF:0,J-Pop Sakura (asia DREAM radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/natsukashii.jpeg" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop,japanese,oldies" homepage="https://asiadreamradio.com/",J-Pop Sakura (asia DREAM radio)
 https://quincy.torontocast.com:2070/stream.mp3
-#EXTINF:0,BOX : Japan City Pop - 日本のシティポップ country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg" country="Japan" codec="MP3" tags="city pop,japanese" homepage="https://boxradio.net/",BOX : Japan City Pop - 日本のシティポップ
 https://play.streamafrica.net/japancitypop
-#EXTINF:0,ALR Jazz Radio country="Japan" countrycode="JP" codec="AAC+"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www.alrjazz.com/favicon.ico" country="Japan" codec="AAC+" bitrate="32" stream_type="generic" tags="jazz" homepage="https://www.alrjazz.com/",ALR Jazz Radio
 http://195.154.79.204:8638/stream
-#EXTINF:0,Jazz Sakura (asia dream radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="japanese,japanese music,jazz" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",Jazz Sakura (asia dream radio)
 http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
-#EXTINF:0,FM Kahoku 78.7 (FMかほく， JOZZ5AM-FM， 78.7 MHz， Kahoku City， Ishikawa) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="96" stream_type="icecast" tags="enka,japan,japanese,pop,kayokyoku,talk" homepage="http://fm.kahoku.net/",FM Kahoku 78.7 (FMかほく, JOZZ5AM-FM, 78.7 MHz, Kahoku City, Ishikawa)
 http://radio.kahoku.net:8000/;
-#EXTINF:0,AshiyaRadio〜アシヤ・ラヂヲ〜 country="Japan" countrycode="JP" language="japanese" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://static.wixstatic.com/media/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png/v1/fill/w_1070,h_1080,al_c/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png" country="Japan" codec="AAC" bitrate="192" stream_type="generic" tags="bossa nova,jazz,piano jazz" homepage="https://ashiya.radio/",AshiyaRadio〜アシヤ・ラヂヲ〜
 https://s3.radio.co/sc8d895604/listen
-#EXTINF:0,Gensokyo Radio country="Japan" countrycode="JP" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english" tvg-logo="https://gensokyoradio.net/favicon.ico" country="Japan" codec="MP3" bitrate="256" stream_type="generic" tags="anime,touhou" homepage="https://gensokyoradio.net/",Gensokyo Radio
 https://stream.gensokyoradio.net/3
-#EXTINF:0,stereo anime country="Japan" countrycode="JP" language="english,japanese,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese,spanish" tvg-logo="https://www.stereoanime.com/favicon.ico" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="anime,anime endings,anime openings,anime radio,pop,j-rock,japonese anime soundtracks,video game music,video games,videogame music" homepage="https://www.stereoanime.com/",stereo anime
 https://radio.stereoanime.com/listen/stereoanime/128
-#EXTINF:0,J-Club Club Bandstand country="Japan" countrycode="JP" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="1930s,1940s,big band,jazz" homepage="https://asiadreamradio.com/",J-Club Club Bandstand
 https://cast1.torontocast.com:2060/;.mp3
-#EXTINF:0,Chifuru! country="Japan" countrycode="JP" language="japanese" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://cdn.comic.studio/avatars/37112.3f07b3e0a35911883b8180c5658acbe0.png" country="Japan" codec="OGG" tags="anime radio,japanese music,pop" homepage="https://157.254.194.202/rajio/nanahira/",Chifuru!
 https://157.254.194.202/stream/nanahira@256
-#EXTINF:0,Neko-Network Radio: Anime/Japanese country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="http://anime-radio.neko-network.net/images/logo.png" country="Japan" codec="MP3" bitrate="320" stream_type="mp3_direct" homepage="http://anime-radio.neko-network.net/",Neko-Network Radio: Anime/Japanese
 http://listen.nekonetwork.moe:8400/anime.mp3
-#EXTINF:0,J1 HITS country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://mmo.aiircdn.com/387/5e763985f1dab.png" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.j1fm.tokyo/",J1 HITS
 https://jenny.torontocast.com:2000/stream/J1HITS?_=184325
-#EXTINF:0,Vaporwave country="Japan" countrycode="JP" language="vaporwave" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-language="vaporwave" tvg-logo="https://plaza.one/icons/circle.png" country="Japan" codec="OGG" bitrate="64" stream_type="generic" tags="vaporwave" homepage="https://plaza.one/",Vaporwave
 http://radio.plaza.one/ogg
-#EXTINF:0,REPLAY NEWS - 日本語 5分ごとのニュースラジオ country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO REPLAY NEWS-JA.png" country="Japan" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - 日本語 5分ごとのニュースラジオ
 https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
-#EXTINF:0,Gotanno FM 89.2 country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://stcat.com/",Gotanno FM 89.2
 https://radio.gotanno.love/;
-#EXTINF:0,R/a/dio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="http://r-a-d.io/assets/images/logo_image_small.png" country="Japan" codec="MP3" stream_type="mp3_direct" tags="anime,pop" homepage="http://r-a-d.io/",R/a/dio
 https://relay0.r-a-d.io/main.mp3
-#EXTINF:0,Kawaii Anime Radio country="Japan" countrycode="JP" codec="AAC+"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="AAC+" bitrate="32" stream_type="generic" tags="anime" homepage="https://www.150141.xyz/",Kawaii Anime Radio
 http://158.69.227.214:8137/stream
-#EXTINF:0,J-Pop Powerplay country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="128" tags="pop" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",J-Pop Powerplay
 https://kathy.torontocast.com:3560/;
-#EXTINF:0,Retro PC GAME MUSIC Streaming Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="256" stream_type="icecast" tags="chiptune,retro games,soundtracks,video game" homepage="http://gyusyabu.ddo.jp/MP3/MP3.html",Retro PC GAME MUSIC Streaming Radio
 http://gyusyabu.ddo.jp:8000/
-#EXTINF:0,Miku Radio country="Japan" countrycode="JP" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://miku.fm/static/uploads/browser_icon/60.1740888865.png" country="Japan" codec="AAC" bitrate="320" stream_type="generic" homepage="https://miku.fm/public/miku",Miku Radio
 https://miku.fm/listen/miku/mp3-128
-#EXTINF:0,AFN GO TOKYO country="Japan" countrycode="JP" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english" tvg-logo="https://afngo.net/favicon.ico" country="Japan" codec="MP3" bitrate="96" stream_type="generic" tags="military" homepage="https://afngo.net/afnpacific/Tokyo",AFN GO TOKYO
 http://22963.live.streamtheworld.com/AFNP_TKO_SC
-#EXTINF:0,NHK WORLD RADIO 11 country="Japan" countrycode="JP" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" country="Japan" codec="AAC" bitrate="66" hls="1" stream_type="hls" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/ja/",NHK WORLD RADIO 11
 https://master.nhkworld.jp/nhkworld-radio/playlist/gs2/live.m3u8
-#EXTINF:0,大富ラジオ country="Japan" countrycode="JP" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="chinese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.daifutv.com/j/",大富ラジオ
 https://stream.zeno.fm/oaxp6mswcqltv
-#EXTINF:0,Listen.moe J-Pop (MP3) country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://listen.moe/favicon.ico" country="Japan" codec="MP3" bitrate="192" stream_type="generic" tags="classical" homepage="https://listen.moe/",Listen.moe J-Pop (MP3)
 https://listen.moe/fallback
-#EXTINF:0,J-Rock Powerplay(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="music,pop" homepage="http://asiadreamradio.torontocast.stream/stations/en/index.html",J-Rock Powerplay(Asia DREAM Radio)
 https://kathy.torontocast.com:3340/;?shoutcast
-#EXTINF:0,Moon Mission Recordings， Tokyo Deep and Electronic country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://static.wixstatic.com/media/b4e9b8_d568257bd6474ac0ad5ea280d38461e4~mv2.png/v1/fill/w_403,h_406,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MOON%20MISSION%202_0%20%E3%83%AD%E3%82%B4%E3%80%80%E9%BB%92%E3%80%801000x1000.png" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.moonmission.jp/",Moon Mission Recordings, Tokyo Deep and Electronic
 https://uk5.internet-radio.com/proxy/mmr?mp=/stream;
-#EXTINF:0,Ottava country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://ottava.jp/img/common/touch_icon.png" country="Japan" codec="MP3" bitrate="128" stream_type="icecast" tags="classical" homepage="https://ottava.jp/",Ottava
 http://ottava2.out.airtime.pro:8000/ottava2_a
-#EXTINF:0,NHK WORLD RADIO 12 country="Japan" countrycode="JP" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/ja/assets/images/common/bnr_rj.png" country="Japan" codec="AAC" bitrate="66" hls="1" stream_type="hls" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/",NHK WORLD RADIO 12
 https://master.nhkworld.jp/nhkworld-radio/playlist/kai/live.m3u8
-#EXTINF:0,A Radio for ACG & others country="Japan" countrycode="JP" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://hkradio.myaddr.io/api/station/new_radio/art/a6ea0df6141aff3b0519c707-1744450585.jpg" country="Japan" codec="AAC" bitrate="64" stream_type="generic" homepage="https://hkradio.myaddr.io/public/new_radio",A Radio for ACG & others
 https://hkradio.myaddr.io/listen/new_radio/radio.mp3
-#EXTINF:0,J1 Gold (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://en.j1fm.tokyo/",J1 Gold (HTTP)
 http://jenny.torontocast.com:8062/
-#EXTINF:0,NHK WORLD RADIO 5 country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" country="Japan" codec="MP3" bitrate="112" stream_type="generic" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/",NHK WORLD RADIO 5
 http://shoutcast.wrn.org:8025/nhk41right
-#EXTINF:0,Súper Tokio Radio country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://supertokio.com/favicon.ico" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="international" homepage="https://supertokio.com/",Súper Tokio Radio
 https://streamer.radio.co/s83eb8ff39/listen
-#EXTINF:0,JPHiP Radio country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="http://jphip.com/jphip.ico" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop,japanese,japanese music" homepage="http://jphip.com/radio.html",JPHiP Radio
 http://radio.jphip.com:8800/
-#EXTINF:0,RadiCro country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www.radicro.com/images/company/main.jpg" country="Japan" codec="MP3" bitrate="192" homepage="https://www.radicro.com/#01",RadiCro
 https://radicrojapan.out.airtime.pro/radicrojapan_b
-#EXTINF:0,yamanakako from Fuji Iyashinomori Woodland Study Center， The University of Tokyo Forests (Yamanakako， Yamanashi) country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="185" stream_type="mp3_direct" tags="relax" homepage="http://cyberforest.nenv.k.u-tokyo.ac.jp/#contact",yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)
 http://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3
-#EXTINF:0,MILCpod country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://booth.pximg.net/1b3b1730-3c83-47fb-bb90-5043af605d63/i/8135483/4636d6a4-f95b-45b3-abd8-cad490173211_base_resized.jpg" country="Japan" codec="AAC" bitrate="211" hls="1" tags="music,video games" homepage="https://radio.milradio.info/",MILCpod
 https://radio.milradio.info:9000/milcpod.m3u8
-#EXTINF:0,Animenfo country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2014/11/Animenfo-Radio.jpg" country="Japan" codec="MP3" bitrate="192" tags="pop" homepage="https://radiofm.novawap.com/",Animenfo
 https://stream.zenolive.com/xwa8ckz7mzzuv.aac
-#EXTINF:0,J-Pop Christmas country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://moremalc.com/jc512.jpeg" country="Japan" codec="MP3" bitrate="128" tags="christmas,pop,japanese" homepage="https://asiadreamradio.com/",J-Pop Christmas
 https://cast3.torontocast.com:1170/;
-#EXTINF:0,Retro PC Game Music Streaming Radio for Gyusyabu country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="256" homepage="http://gyusyabu.ddo.jp/MP3/MP3.html",Retro PC Game Music Streaming Radio for Gyusyabu
 http://gyusyabu.ddo.jp:8000/;stream.mp3
-#EXTINF:0,JPopsuki Radio country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="192" stream_type="generic" homepage="https://jpopsuki.eu/",JPopsuki Radio
 http://65.21.170.149:8000/stream
-#EXTINF:0,NHK WORLD RADIO 3 country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" country="Japan" codec="MP3" bitrate="112" stream_type="generic" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/",NHK WORLD RADIO 3
 http://shoutcast.wrn.org:8025/nhk41left
-#EXTINF:0,Chiafuru country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://cdn.comic.studio/avatars/37112.3f07b3e0a35911883b8180c5658acbe0.png" country="Japan" codec="OGG" tags="anime radio,denpa,japanese music,pop" homepage="https://157.254.194.202/rajio/nanahira-releases/",Chiafuru
 https://chiafuru.fun/stream/nanahira-releases@128
-#EXTINF:0,VRC放送局 country="Japan" countrycode="JP" language="japanese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vrctv.jp/&size=128" country="Japan" codec="AAC" bitrate="1352" hls="1" stream_type="generic" tags="video games" homepage="https://vrctv.jp/",VRC放送局
 https://vrc.gate.vrtv.jp/live?p=g&u=d
-#EXTINF:0,Nightwave Plaza (HLS) country="Japan" countrycode="JP" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://plaza.one/icons/apple-touch-icon.png" country="Japan" codec="AAC" bitrate="70" hls="1" stream_type="generic" tags="future funk,vaporwave" homepage="https://plaza.one/",Nightwave Plaza (HLS)
 http://radio.plaza.one/hls
-#EXTINF:0,Nightwave Plaza (Opus 64) country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://plaza.one/icons/apple-touch-icon.png" country="Japan" codec="OGG" bitrate="96" stream_type="generic" tags="future funk,synthwave,vaporwave" homepage="https://plaza.one/",Nightwave Plaza (Opus 64)
 http://radio.plaza.one/ogg_low
-#EXTINF:0,Justplay country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://assets.laut.fm/e2ba4c2950bdc47c7af05acebcdb9661" country="Japan" codec="MP3" bitrate="128" tags="pop,pop-rock" homepage="https://radiostream.novawap.com/",Justplay
 https://justplay.stream.laut.fm/justplay
-#EXTINF:0,J-Club Powerplay HipHop(Asia DREAM Radio) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="http://asiadreamradio.torontocast.stream/stations/en/index.html",J-Club Powerplay HipHop(Asia DREAM Radio)
 https://kathy.torontocast.com:3350/;?shoutcast
-#EXTINF:0,Jazz Sakura country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",Jazz Sakura
 https://kathy.torontocast.com:3330/;
-#EXTINF:0,Moon Mission Recordings country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" tags="house,techno" homepage="https://www.moonmission.jp/",Moon Mission Recordings
 http://uk5.internet-radio.com:8306/
-#EXTINF:0,J-Rock PowerPlay country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://asiadreamradio.torontocast.stream/stations/en/index.html",J-Rock PowerPlay
 https://kathy.torontocast.com:3340/stream
-#EXTINF:0,WREP country="Japan" countrycode="JP" language="english,japanese" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" country="Japan" codec="AAC" bitrate="48" stream_type="generic" tags="hip-hop" homepage="https://wrep.jp/",WREP
 http://c13.radioboss.fm:8200/stream
-#EXTINF:0,NFRS Radio country="Japan" countrycode="JP" language="english,japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english,japanese" tvg-logo="https://static.wixstatic.com/media/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg" country="Japan" codec="MP3" bitrate="96" stream_type="generic" tags="country,dj sets,pop" homepage="https://www.nfrsradio.com/",NFRS Radio
 https://securestreams.autopo.st:2592/stream?t=1769818665235
-#EXTINF:0,RadiCro (レディクロ) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="192" homepage="https://www.radicro.com/",RadiCro (レディクロ)
 https://radicrojapan.out.airtime.pro/radicrojapan_a
-#EXTINF:0,Opening Radio country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://zeno.fm/static/icons/apple-icon-120x120.png" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/opening-radio/",Opening Radio
 http://stream.zeno.fm/tza2ayy47qruv
-#EXTINF:0,NHK WORLD RADIO 6 country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" country="Japan" codec="MP3" bitrate="112" stream_type="generic" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/",NHK WORLD RADIO 6
 http://streaming.edmradio.online:8025/nhk41right
-#EXTINF:0,Radio Hayama country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/3gzybhgwj45v.png" country="Japan" codec="MP3" bitrate="192" homepage="https://radiohayama.com/",Radio Hayama
 https://server10.reliastream.com/proxy/radiohayama
-#EXTINF:0,J1 Hits (HTTP) country="Japan" countrycode="JP" language="japanese" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="japanese" country="Japan" codec="MP3" bitrate="128" stream_type="generic" homepage="https://en.j1fm.tokyo/",J1 Hits (HTTP)
 http://jenny.torontocast.com:8056/
-#EXTINF:0,羊飼いラジオ(Hitsujikai Radio / Shepherd radio) country="Japan" countrycode="JP" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://images.radio.co/station_logos/se4a8e6a93.jpg" country="Japan" codec="AAC" bitrate="64" stream_type="generic" homepage="https://www.hitsujikai-radio.com/",羊飼いラジオ(Hitsujikai Radio / Shepherd radio)
 https://streaming.radio.co/se4a8e6a93/low
-#EXTINF:0,NHK WORLD RADIO 8 country="Japan" countrycode="JP" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://www3.nhk.or.jp/nhkworld/ja/assets/images/common/bnr_rj.png" country="Japan" codec="AAC" bitrate="66" hls="1" stream_type="hls" tags="international" homepage="https://www3.nhk.or.jp/nhkworld/ja/",NHK WORLD RADIO 8
 https://master.nhkworld.jp/nhkworld-radio/playlist/rs5/live.m3u8
-#EXTINF:0,tilderadio country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="OGG" bitrate="192" stream_type="generic" tags="internacional,music,tilde,tildeverse" homepage="https://tilderadio.org/",tilderadio
 https://tilderadio.org/listen
-#EXTINF:0,XWave Radio country="Japan" countrycode="JP" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOR7cP5IK-Znc_XP1IzQQmLE0eQFSfpLKTanmC9NqZ-bRenKauIZvw6lQ&s=10" country="Japan" codec="MP3" bitrate="128" tags="darkwave,ebm,gothic,industrial,post-punk" homepage="http://xwaveradio.org/",XWave Radio
 http://vps-260b74e9.vps.ovh.net:8000/;stream.mp3
-#EXTINF:0,Nightwave Plaza OPUS 96 country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="OGG" bitrate="64" stream_type="generic" tags="aesthetic,chillwave,futurefunk,lofi,vaporwave" homepage="http://radio.plaza.one/",Nightwave Plaza OPUS 96
 http://radio.plaza.one/opus
-#EXTINF:0,Gensokyo Radio (OGG) country="Japan" countrycode="JP" codec="OGG"
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://stream.gensokyoradio.net/images/logo.png" country="Japan" codec="OGG" stream_type="generic" homepage="https://stream.gensokyoradio.net/",Gensokyo Radio (OGG)
 https://stream.gensokyoradio.net/2
-#EXTINF:0,OnlyHit Japan country="Japan" countrycode="JP"
+#EXTINF:-1 tvg-country="JP" country="Japan" tags="jpop",OnlyHit Japan
 http://ais-sa3.cdnstream1.com/2629_64.aac
-#EXTINF:0,Moon Mission Recordings， Tokyo Deep and Electronic - 128 kbit/s country="Japan" countrycode="JP"
+#EXTINF:-1 tvg-country="JP" country="Japan" tags="electronic",Moon Mission Recordings, Tokyo Deep and Electronic - 128 kbit/s
 http://uk5.internet-radio.com:8306/stream/1/
-#EXTINF:0,WVVV V96.9 country="Japan" countrycode="JP" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="JP" tvg-language="english" tvg-logo="https://img1.wsimg.com/isteam/ip/fc3d1b44-9881-4eb0-98a3-9594c00a2ffa/v96%20500x500%20logo%20for%20app.png/:/rs=w:114,h:114,m" country="Japan" codec="MP3" bitrate="64" stream_type="generic" tags="pop" homepage="https://www.v969radio.net/",WVVV V96.9
 https://ice5.securenetsystems.net/WVVVFM
-#EXTINF:0,Rainwave All country="Japan" countrycode="JP" codec="MP3"
+#EXTINF:-1 tvg-country="JP" country="Japan" codec="MP3" stream_type="generic" homepage="https://rainwave.cc/all/",Rainwave All
 https://relay.rainwave.cc/all.mp3?1:MF0d8GHw2d
-#EXTINF:0,Radio for Humans country="Japan" countrycode="JP"
+#EXTINF:-1 tvg-country="JP" country="Japan" tags="jpop",Radio for Humans
 https://das-edge13-live365-dal02.cdnstream.com/a61089
-#EXTINF:0,J-Pop Powerplay Kawaii - 128 kbit/s country="Japan" countrycode="JP"
+#EXTINF:-1 tvg-country="JP" country="Japan" tags="jpop",J-Pop Powerplay Kawaii - 128 kbit/s
 https://kathy.torontocast.com:3060/stream/1/

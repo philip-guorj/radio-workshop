@@ -1,348 +1,348 @@
 #EXTM3U
 # PACK: 泰米尔语电台包
-#EXTINF:0,90’s Tamil Melodies country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/90-tamil-melody.jpg" country="India" codec="MP3" bitrate="128" stream_type="aac_direct",90’s Tamil Melodies
 https://stream.zeno.fm/tqnws2eafwzuv.aac
-#EXTINF:0,89.4 Tamil FM country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/02/tamil-fm-894.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",89.4 Tamil FM
 https://centova.aarenworld.com/proxy/894tamilfm/stream
-#EXTINF:0,Big FM Tamil country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/02/big-fm-tamil.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",Big FM Tamil
 https://stream.zeno.fm/r2gn1pgm4qruv
-#EXTINF:0,Tamil Old Hits FM country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/a9-old-hits.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Tamil Old Hits FM
 https://a9oldhits-a9media.radioca.st/stream
-#EXTINF:0,80’s Tamil Hits country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/80-TamilHits.jpg" country="India" codec="MP3" stream_type="aac_direct",80’s Tamil Hits
 https://stream.zeno.fm/48w230kx8vzuv.aac
-#EXTINF:0,Sooriyan FM country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/01/Sooriyan_FM_tamil.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Sooriyan FM
 https://radio.lotustechnologieslk.net:8006/;stream.mp3
-#EXTINF:0,tamil-sun-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamil-sun-fm-new-logo.jpg" country="India" codec="MP3" bitrate="320" homepage="https://tamilsunradio.com/",tamil-sun-fm
 https://usa2.fastcast4u.com/proxy/tamilsun?mp=/;
-#EXTINF:0,Tamil Panpalai Gold country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/Tamil-Panpalai.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="panpalai,south india,tamil" homepage="https://liveradios.in/tamil-panpalai.html",Tamil Panpalai Gold
 https://tamilpanpalai.radioca.st/ind
-#EXTINF:0,Air Tamil country="India" countrycode="IN" language="Tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/airtamil.jpg" country="India" codec="AAC+" bitrate="78" hls="1" stream_type="hls" tags="classical" homepage="https://newsonair.com/live/",Air Tamil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8
-#EXTINF:0,g-tamil-fm country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/gtrtamil-1.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",g-tamil-fm
 https://gtr-unicast2u.radioca.st/stream
-#EXTINF:0,tamilcomedyradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/tamilcomedyradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamilcomedyradio
 https://stream.zeno.fm/tmgktm50dzzuv
-#EXTINF:0,Tube Tamil FM Radio டியூப் தமிழ் எஃப்.எம் பண்பலை ரேடியோ country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" country="Sri Lanka" codec="MP3" bitrate="64" stream_type="generic" tags="indian music,jaffna,south indian,sri lanka,tamil,tamil fm,tamil music,tamil songs,tube tamil" homepage="https://tubetamil.fm/",Tube Tamil FM Radio டியூப் தமிழ் எஃப்.எம் பண்பலை ரேடியோ
 http://s2.voscast.com:12084/;stream1619441439791/1
-#EXTINF:0,JN FM TAMIL country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://www.wix.com/favicon.ico" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music radio" homepage="https://jnfmtamil.wixsite.com/jnfmtamil",JN FM TAMIL
 http://stream.zeno.fm/0wck59rarchvv
-#EXTINF:0,CJRK-FM 102.7 "East FM" Toronto， ON country="Canada" countrycode="CA" language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="+7 languages,hindi,korean,persian,punjabi,tagalog,tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/CJRK_EastFM102.7_logo.png/220px-CJRK_EastFM102.7_logo.png" country="Canada" codec="MP3" bitrate="128" tags="multicultural,multilingual" homepage="http://www.eastfm.ca/",CJRK-FM 102.7 "East FM" Toronto, ON
 https://centova.radioservers.biz/proxy/eastfmc1/stream
-#EXTINF:0,TRT Tamil Oli FM country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/TRT-Tamil-Oli.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",TRT Tamil Oli FM
 https://radio13.pro-fhi.net:19236/stream.mp3
-#EXTINF:0,Vasantham FM country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://www.vasanthamfm.lk/wp-content/uploads/2023/05/Vasantham-FM.svg" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="tamil melody songs,tamil music,tamil songs" homepage="https://www.vasanthamfm.lk/",Vasantham FM
 https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
-#EXTINF:0,AIR Nagercoil country="India" countrycode="IN" language="tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://www.radioindialive.com//uploads/radios/nagercoilkumarifm.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="nagercoil,tamil" homepage="https://www.radioindialive.com/air-nagercoil-live-all-india-radio",AIR Nagercoil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
-#EXTINF:0,Minnal FM country="India" countrycode="IN" language="Tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/minnal-fm.jpg" country="India" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://rtmklik.rtm.gov.my/radio/nasional/32964",Minnal FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.aac
-#EXTINF:0,Raagam AIR 24*7 country="India" countrycode="IN" language="Hindi, Kannada, Malayalam, Tamil, Telugu, Urdu" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Hindi, Kannada, Malayalam, Tamil, Telugu, Urdu" tvg-logo="https://radiosindia.com/images/raagam.jpg" country="India" codec="AAC+" bitrate="32" hls="1" stream_type="hls" tags="carnatic,hindustani" homepage="https://newsonair.com/live/",Raagam AIR 24*7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8
-#EXTINF:0,Jei FM Klang Tamil Radio country="Malaysia" countrycode="MY" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="tamil" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="klang,kollywood,malaysia,panpalai,south indian,tamil,tamil music,tamil radio" homepage="http://www.jeifm.com/",Jei FM Klang Tamil Radio
 https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
-#EXTINF:0,M S Viswanathan FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwqztnsBno8KcNO7blVqWQwgYK0VMOoE2Nh5js4eh2vu2BBMkOs-D5fb5JQe_gCaSI5Tv0incU7YSEBg1nOleOwOquq8xJkJoxewYYcafwtOM_0ghnmc6EGWs1BfCLs42c2amLKlz79IBz9yevPZxAYfRYo_CIT4al4f0rDZrweo5dv4hGHvgIkfOXR78/s320/msv.png" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="m s viswanathan hits,msv,msviswanathan,tamil,tamil cinema music,tamil fm,tamil melody songs,tamil music,tamil songs" homepage="https://www.vsvptech.com/",M S Viswanathan FM
 http://stream.zeno.fm/x7wc1xgllvsvv
-#EXTINF:0,AIR PUDUCHERRY FM country="India" countrycode="IN" language="Tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="puducherry,south india,tamil,tamil fm" homepage="https://liveradios.in/fm-rainbow-puducherry.html",AIR PUDUCHERRY FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/chunklist.m3u8
-#EXTINF:0,eyetamilradio country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/itamilradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",eyetamilradio
 https://streams.radio.co/s937ac5492/listen
-#EXTINF:0,kodaifm country="India" countrycode="IN" language="tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/kodaifm.jpg" country="India" codec="AAC+" bitrate="78" hls="1",kodaifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/master.m3u8
-#EXTINF:0,thaalamfm country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/thaalamfm3.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="multicultural" homepage="https://thaalam.fm/",thaalamfm
 https://ec4.yesstreaming.net:1990/stream
-#EXTINF:0,AIR KODAI FM country="India" countrycode="IN" language="tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="kodaikanal,tamil" homepage="https://liveradios.in/kodai-fm-100-5-mhz.html",AIR KODAI FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8
-#EXTINF:0,swisstamilradio country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/swisstamilradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",swisstamilradio
 https://usa19.fastcast4u.com/swiss
-#EXTINF:0,Kalai Fm-TAMIL country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="MP3" bitrate="128" stream_type="aac_direct" tags="entertainment,fun" homepage="http://kalaifm.in/",Kalai Fm-TAMIL
 https://stream.zenolive.com/2vghnwshsqzuv.aac
-#EXTINF:0,KS CHITRA country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="AAC" bitrate="128" stream_type="generic" tags="chitra,south india,tamil" homepage="https://liveradios.in/ks-chitra-radio.html",KS CHITRA
 https://stream-46.zeno.fm/aad4e51qz7zuv?zs=KFvl1-YuQkuqY2m7VeO4hQ
-#EXTINF:0,Sahara FM Tamil country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/sahara-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Sahara FM Tamil
 https://azuracast.vibesounds.in:8000/radio.mp3
-#EXTINF:0,Oli 96.8 FM country="Singapore" countrycode="SG" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="tamil" tvg-logo="https://www.melisten.sg/static/apple-touch-icon.png?v=2023" country="Singapore" codec="AAC+" bitrate="48" stream_type="aac_direct" homepage="https://www.melisten.sg/radio/oli968?c=968fm",Oli 96.8 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
-#EXTINF:0,VSVP Tech FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb6SQ3SwkBgpTzvgG26sWwo0dNi1LgJRDFo6LBuTqjpKP7Ow2EARBTVblwtCkTUVaJU0RaPgpq9My68oxICT4Erj8S9318ZIdjmUsXYzlQcxrSGMm6iE6D9s_orL_VMklRGXNm5W_fHFf1lL4U4yJm-DHGs15-VX5d_LSzKYDB-p8kPcKsDIA_HcJHu4E/s170/image%20(1).png" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="melody,tamil,tamil cinema music,tamil fm,tamil hits,tamil melody songs,tamil radio,tamil songs" homepage="https://www.vsvptech.com/",VSVP Tech FM
 http://stream.zeno.fm/egprld1sdsvvv
-#EXTINF:0,harrisjayarajradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/harrisjayaraj.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",harrisjayarajradio
 https://stream.zeno.fm/0bhsthssutzuv
-#EXTINF:0,Radio Paramankurichi Tamil country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/radioparamankurichi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioparamankurichi.in/",Radio Paramankurichi Tamil
 https://vpmurugun.radioca.st/stream
-#EXTINF:0,Vividh Bharati Chennai country="India" countrycode="IN" language="Tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://liveradios.in/vividh-bharati-chennai.html",Vividh Bharati Chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8
-#EXTINF:0,thenaruvifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/thenaruvifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thenaruvifm
 https://thenaruvivaanoli.radioca.st/stream
-#EXTINF:0,Tamil Amuthu Radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/tamil-amuthu-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Tamil Amuthu Radio
 https://stream.zeno.fm/p88vvwd0gm0uv
-#EXTINF:0,AIT Tirunelveli FM country="India" countrycode="IN" language="tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="south india,tamil,tamil fm,tirunelveli" homepage="https://liveradios.in/fm-rainbow-tirunelveli.html",AIT Tirunelveli FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8
-#EXTINF:0,AIR Madurai FM country="India" countrycode="IN" language="tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="UNKNOWN" hls="1" stream_type="hls" tags="madurai,south india,tamil,tamil fm" homepage="https://www.tamilradios.com/air-madurai-fm-103-3",AIR Madurai FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8
-#EXTINF:0,ajith-fm country="India" countrycode="IN" language="Tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/ajith-fm.jpg" country="India" codec="AAC" stream_type="generic",ajith-fm
 https://stream.zeno.fm/ntkhu40k17zuv
-#EXTINF:0,ibctamil country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/ibctamil.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",ibctamil
 https://rbx2.hnux.com/http://10454.cloudrad.io:6176/;stream.mp3
-#EXTINF:0,sirpi-fm country="India" countrycode="IN" language="Tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/sirpifm.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",sirpi-fm
 https://sirpifmhd-unicast2u.radioca.st/stream
-#EXTINF:0,Sooriyan Fm Sri Lanka country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40bvCXRsbm7s4PsgviovVSUdInoLIyvZpCQvUCLRnv0OuOAyBko_Cv4k&s=10" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="generic" tags="jazz,news,tamil" homepage="https://www.sooriyanfm.lk/listenlive.php",Sooriyan Fm Sri Lanka
 https://radio.lotustechnologieslk.net:8006/
-#EXTINF:0,AIR FM Gold Chennai country="India" countrycode="IN" language="Tamil" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr1u48y8Icyu65A9PXWsBMWVXPWfYTEEDzRudk5akMlt1OgLx2RpaoQyVi" country="India" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://prasarbharati.gov.in/",AIR FM Gold Chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8
-#EXTINF:0,magizhchi-fm country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/magizhchifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",magizhchi-fm
 https://usa15.fastcast4u.com/proxy/magizhchifm?mp=/1
-#EXTINF:0,Catholic Tamil Radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="MP3" bitrate="128" tags="24/7 catholic radio featuring holy mass,and catechism in tamil and english.,bible reflections,catholic tamil music,christian,divine mercy chaplet,family programs,gospel readings,rosary,youth programs" homepage="https://divinewisdomministries.com/mmicatholicradio/",Catholic Tamil Radio
 https://165.22.217.209:8010/radio.mp3
-#EXTINF:0,vaanam-fm-hd country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/vaanamfmhd.jpg" country="India" codec="MP3" bitrate="320" stream_type="generic",vaanam-fm-hd
 https://fra-ranger01.dedicateware.com:8008/stream
-#EXTINF:0,Dharisanam FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/Dharisanam-FM-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Dharisanam FM
 https://stream.zeno.fm/b741tfumhm8uv
-#EXTINF:0,kathiravanfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/kathiravanfm.jpg" country="India" codec="MP3" bitrate="128" tags="classical",kathiravanfm
 https://kathiravanfm-prabak78.radioca.st/stream
-#EXTINF:0,akaramradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/akaramradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="mp3_direct",akaramradio
 https://globalwebmusic.com/akaram.mp3
-#EXTINF:0,chellam-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/chellamfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",chellam-fm
 https://sugu.radioca.st/stream/;stream/1
-#EXTINF:0,friendstamilfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/friendstamilfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",friendstamilfm
 https://usa15.fastcast4u.com/proxy/tammus00?mp=/;
-#EXTINF:0,sivan-radio country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/sivanradio.jpg" country="India" codec="MP3" bitrate="320" homepage="https://sivanradio.com/index.php",sivan-radio
 https://sivanradio.radioca.st/stream
-#EXTINF:0,AIR Tuticorin country="India" countrycode="IN" language="tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/1200px-Logo_of_AIR.svg_.png" country="India" codec="AAC+" bitrate="79" hls="1" stream_type="hls" tags="news,tamil music,tamil songs" homepage="https://liveradios.in/air-madurai-1269-am.html",AIR Tuticorin
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8
-#EXTINF:0,Vijay FM Mayiladuthurai country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://kommodo.ai/i/P31FmhG8trygHfTjHmrk" country="India" codec="MP3" bitrate="128" homepage="https://www.vijayfm.com/",Vijay FM Mayiladuthurai
 http://136.243.44.41:8513/stream
-#EXTINF:0,sun-tamil-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/suntamilradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="aac_direct",sun-tamil-radio
 https://stream.zeno.fm/yavek61461zuv.aac
-#EXTINF:0,inbathamiloli country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/inbathamiloli.jpg" country="India" codec="MP3" bitrate="56" stream_type="generic",inbathamiloli
 https://usa7.fastcast4u.com/proxy/ozmediae?mp=/1
-#EXTINF:0,Shiva Tattvam country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://shaivam.org/images/shaivam-logo-2015.png" country="India" codec="MP3" bitrate="128" tags="spirituals" homepage="https://shaivam.org/",Shiva Tattvam
 https://radio.shaivam.org/listen/shiva-tattvam/radio.mp3
-#EXTINF:0,thavakalai-radio country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/Thavakalai-Radio.jpg" country="India" codec="MP3" bitrate="128",thavakalai-radio
 https://mars.streamerr.co/8274/stream
-#EXTINF:0,Nanban FM country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/nanban-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Nanban FM
 https://nanbanfm-unicast2u.radioca.st/stream
-#EXTINF:0,tirunelvelifmrainbow country="India" countrycode="IN" language="Tamil" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/fmrainbowtirunelveli.jpg" country="India" codec="MP3" bitrate="126" hls="1" stream_type="hls",tirunelvelifmrainbow
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/playlist.m3u8
-#EXTINF:0,isaiyaruvi-fm country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/isai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",isaiyaruvi-fm
 https://cp1.hostcrate.com/8910/stream
-#EXTINF:0,eagle-fm-hd country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/eaglefm.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic",eagle-fm-hd
 https://streaming.radio.co/sf833cd785/listen
-#EXTINF:0,ttrfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/ttrfm.jpg" country="India" codec="MP3" bitrate="64",ttrfm
 https://radio.massstream.net/8010/stream
-#EXTINF:0,radio-paramakurichi country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/radioparamakurichi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",radio-paramakurichi
 https://vpmurugun.radioca.st/autodj
-#EXTINF:0,abctamil country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="MP3" bitrate="32" stream_type="generic",abctamil
 https://eu8.fastcast4u.com/proxy/ailevdcu?mp=/;
-#EXTINF:0,Radio Suno Tamil country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/radio-suno-tamil.jpg" country="India" codec="MP3" bitrate="96" stream_type="mp3_direct",Radio Suno Tamil
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_TAMIL_S01.mp3
-#EXTINF:0,Vanavilfm - Radio Maestro country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://vanavilfm.com/wp-content/uploads/2020/10/vanavilfmlogo-Z-300x104.png" country="India" codec="AAC+" bitrate="192" stream_type="generic" tags="retro,tamil cinema music" homepage="https://vanavilfm.com/",Vanavilfm - Radio Maestro
 https://s7.yesstreaming.net:8092/stream
-#EXTINF:0,ks-chitra-radio country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/ks-chitra.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",ks-chitra-radio
 https://stream.zeno.fm/aad4e51qz7zuv
-#EXTINF:0,Thandora FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="MP3" bitrate="128" tags="tamil" homepage="https://thandorafm.in/",Thandora FM
 https://stream-152.zeno.fm/7us8bucomafvv?zs=yRwr3HQaTluoJBVRZ_grUA
-#EXTINF:0,Shakthi Fm country="Sri Lanka" countrycode="LK" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://shakthifm.com/images/logo.webp" country="Sri Lanka" codec="AAC+" bitrate="64" stream_type="generic" tags="news,music,tamil music" homepage="https://shakthifm.com/",Shakthi Fm
 https://mbc.thestreamtech.com:8086/stream
-#EXTINF:0,Air Karaikal country="India" countrycode="IN" language="tamil" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://airdco.pc.cdn.bitgravity.com/images/RADIO_850420.jpg" country="India" codec="MP3" bitrate="147" hls="1" stream_type="hls" homepage="https://akashvani.gov.in/radio/live.php",Air Karaikal
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8
-#EXTINF:0,Mohan Radio country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" country="India" codec="AAC+" bitrate="48" stream_type="generic" tags="mohan hits,tamil" homepage="https://www.tamilradios.com/mohan-hits-radio",Mohan Radio
 https://psrlive4.listenon.in/mohan?station=mohanradio
-#EXTINF:0,Om Radio Singapore country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/om-radio.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",Om Radio Singapore
 https://playerservices.streamtheworld.com/api/livestream-redirect/OMRADIO_S01AAC_SC
-#EXTINF:0,JN FM TAMIL CLASSIC country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://www.wix.com/favicon.ico" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="music radio" homepage="https://jnfmtamil.wixsite.com/jnfmtamil",JN FM TAMIL CLASSIC
 http://stream.zeno.fm/qkdmq6d7kfhvv
-#EXTINF:0,tamilragam country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/tamilragam.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic",tamilragam
 https://cast4.asurahosting.com/proxy/neville/stream
-#EXTINF:0,arumbu-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/arumbufm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",arumbu-fm
 https://stream.zeno.fm/22db1xmde2zuv
-#EXTINF:0,cityfmtamil country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/cityfmtamil.jpg" country="India" codec="AAC" bitrate="112" stream_type="generic",cityfmtamil
 https://stream.zeno.fm/r4znzpvskchvv
-#EXTINF:0,lankasrifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/lankasrifm.jpg" country="India" codec="MP3" bitrate="128",lankasrifm
 https://rbx2.hnux.com/http://5984.cloudrad.io:8032/;stream.mp3
-#EXTINF:0,ullasam-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/ullasam-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",ullasam-fm
 https://eu10.fastcast4u.com:6740/stream
-#EXTINF:0,friendstamilchatfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/friendstamilchatfm.jpg" country="India" codec="MP3" bitrate="128",friendstamilchatfm
 https://usa3.fastcast4u.com/proxy/dhayanib?mp=/;
-#EXTINF:0,thuli-vaanoli country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://liveradios.in/wp-content/uploads/thulifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thuli-vaanoli
 https://s4.voscast.com:8735/stream
-#EXTINF:0,Yet Radio country="United States" countrycode="US" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="tamil" tvg-logo="https://yetradio.com/assets/logo/yet_radio_tamil.png" country="United States" codec="MP3" bitrate="192" tags="indian,music,tamil" homepage="https://yetradio.com/",Yet Radio
 https://play.yetradio.com/stream/yetradio
-#EXTINF:0,Thiruneriya Thamizhosai country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://shaivam.org/images/shaivam-logo-2015.png" country="India" codec="MP3" bitrate="128" tags="spirituals" homepage="https://shaivam.org/",Thiruneriya Thamizhosai
 https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3
-#EXTINF:0,britishindiantamilradio country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/britishindian.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",britishindiantamilradio
 https://hello.citrus3.com:2020/stream/britishindiantamilradio
-#EXTINF:0,evergreen-tamil-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/evergreen-tamil-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",evergreen-tamil-radio
 https://stream.zeno.fm/2fhh49f3zf8uv
-#EXTINF:0,thentamilradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/thentamilfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thentamilradio
 https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;
-#EXTINF:0,Amma-Fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://images.zeno.fm/LBa3-iD_YzkYdb80YXX2ASA4odD3tfCzurKoYYcNj-o/rs:fill:288:288/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHd6NG05Z0FrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHc5OFNXdEFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTY3MTU2OTAwMA.webp" country="India" codec="MP3" bitrate="128" tags="tamil,tamilnadu" homepage="https://images.zeno.fm/LBa3-iD_YzkYdb80YXX2ASA4odD3tfCzurKoYYcNj-o/rs:fill:288:288/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHd6NG05Z0FrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHc5OFNXdEFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTY3MTU2OTAwMA.webp",Amma-Fm
 https://stream-176.surfernetwork.com/amp1qadecchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhbXAxcWFkZWNjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJfUHA1bE93NlNRMk55bTg2bG9uMHV3IiwiaWF0IjoxNzg0NTI2Mjg1LCJleHAiOjE3ODQ1MjYzNDV9.Ofe0vRsrMX41iMh9rZe_LNXFMu99ZReEIt6qaY8Pzjw
-#EXTINF:0,Tamizen country="Mauritius" countrycode="MU" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="MU" tvg-language="tamil" country="Mauritius" codec="MP3" bitrate="192" stream_type="generic" homepage="https://c34.radioboss.fm:18023/stream",Tamizen
 https://c34.radioboss.fm:18023/stream
-#EXTINF:0,lifefmkarur country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/lifefmkarur.jpg" country="India" codec="MP3" bitrate="96" stream_type="generic",lifefmkarur
 https://stream.zeno.fm/k0qrmtts91zuv
-#EXTINF:0,tamil-amuthu-bakthi-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamilamuthubhakthi.jpg" country="India" codec="MP3" bitrate="32" stream_type="generic",tamil-amuthu-bakthi-radio
 https://stream.zeno.fm/bpc3ucypmm0uv
-#EXTINF:0,radiovaanam country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/radiovaanam.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",radiovaanam
 https://sathees.radioca.st/;
-#EXTINF:0,Lankasri fm country="Sri Lanka" countrycode="LK" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="LK" tvg-language="tamil" tvg-logo="https://assets.ibcstack.com/web/bravo/rl/img/ico/apple-touch-icon-120x120.png" country="Sri Lanka" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="tamil music" homepage="https://lankasri.fm/",Lankasri fm
 http://media2.lankasri.fm/;stream.mp3
-#EXTINF:0,Boom Tamil country="Canada" countrycode="CA" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="tamil" tvg-logo="https://music.boomtamil.com/covers/boom_tamil_logo.jpg" country="Canada" codec="MP3" bitrate="192" tags="cinema,india,kollywood,pop,superhits,tamil,tamil hits,toronto" homepage="https://www.boomtamil.com/",Boom Tamil
 https://streaming.boomtamil.com/Toronto
-#EXTINF:0,tamilrockyfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/tamilrockyfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamilrockyfm
 https://centova71.instainternet.com/proxy/tamilrockyfm?mp=/stream
-#EXTINF:0,isai-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/isai-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",isai-fm
 https://stream.zeno.fm/7b78sdv2x1zuv
-#EXTINF:0,instrumental-music-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/instrumental.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",instrumental-music-radio
 https://azuracast.vibesounds.in:8030/radio.mp3
-#EXTINF:0,tamil-amuthu-covai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/kovai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-covai-radio
 https://stream.zeno.fm/dzxv07vktp8uv
-#EXTINF:0,Covai FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/covai-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",Covai FM
 https://stream.zeno.fm/kzd2e3tx24zuv
-#EXTINF:0,bakthi-malai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/bakthimalai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",bakthi-malai-radio
 https://bakthiisai-unicast2u.radioca.st/stream
-#EXTINF:0,Ilayaraja Lite Radio country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://southradios.com/assets/images/logo/logo90.webp" country="India" codec="AAC+" bitrate="64" tags="tamil cinema music,tamil music" homepage="https://southradios.com/",Ilayaraja Lite Radio
 https://psrlive2.listenon.in/irlite?ah=0e81749e37789e5fb8c290926ce87e3f
-#EXTINF:0,tamil-amuthu-trichy-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/trichy.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-trichy-radio
 https://stream.zeno.fm/feyrkb9htp8uv
-#EXTINF:0,a9radionewhits country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/a9radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",a9radionewhits
 https://a9newhits-a9media.radioca.st/stream
-#EXTINF:0,tamilkaterumbufm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/tamilkaterumbufm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamilkaterumbufm
 https://tamilkaterumbufm-prabak78.radioca.st/stream
-#EXTINF:0,Athavan Radio country="United Kingdom" countrycode="GB" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="tamil" tvg-logo="https://athavanradio.com/wp-content/uploads/2022/09/arlogo.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" homepage="https://athavanradio.com/uk/",Athavan Radio
 http://s1.voscast.com:9038/
-#EXTINF:0,vasantha-ragam-fm country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/vasantha-ragam.jpg" country="India" codec="AAC" bitrate="112" stream_type="generic",vasantha-ragam-fm
 https://stream.zeno.fm/xpbsngksa2zuv
-#EXTINF:0,tubetamilfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/tubetamilfm.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic",tubetamilfm
 http://stream.zeno.fm/p5k41f436qzuv
-#EXTINF:0,vagai-tamil-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/vtfm.gif" country="India" codec="MP3" bitrate="96" stream_type="generic",vagai-tamil-fm
 https://vtfm2020-vtfm.radioca.st/stream
-#EXTINF:0,mellisai-fm country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/mellisaifm.jpg" country="India" codec="AAC" bitrate="96" stream_type="generic",mellisai-fm
 https://stream.zeno.fm/e9hsbbbey4zuv
-#EXTINF:0,fmrainbowtamil country="India" countrycode="IN" language="tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/fmrainbowchennai.jpg" country="India" codec="AAC+" bitrate="78" hls="1" stream_type="hls",fmrainbowtamil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8
-#EXTINF:0,tamil-amuthu-chennai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/Tamil-Amuthu-Chennai-Radio.jpg" country="India" codec="MP3" bitrate="32" stream_type="generic",tamil-amuthu-chennai-radio
 https://stream.zeno.fm/k9e5pmbktp8uv
-#EXTINF:0,Papa John's Pizza Pakistan country="Pakistan" countrycode="PK" language="english,hindi,sindhi,spanish,tamil,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="PK" tvg-language="english,hindi,sindhi,spanish,tamil,urdu" tvg-logo="https://media.licdn.com/dms/image/C4D0BAQEI7mldY8HjDQ/company-logo_200_200/0/1646142095845/papajohnspk_logo?e=2147483647&v=beta&t=RFodNsVeiGcT4jU520HdsgjnHcfRiyJMk0WoLbBQ4XY" country="Pakistan" codec="MP3" bitrate="48" stream_type="generic" homepage="https://www/papajohns.com.pk",Papa John's Pizza Pakistan
 http://162.252.85.85:7086/
-#EXTINF:0,OLI 968 country="Singapore" countrycode="SG" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="SG" tvg-language="tamil" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/oli-968.png" country="Singapore" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="melisten" homepage="https://www.melisten.sg/radio/oli-968",OLI 968
 https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac
-#EXTINF:0,Anurata_FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFkPApjpWuNSD-Xwpi_S2W5j9wme-MznmNv4T8NacqQ&s=10" country="India" codec="MP3" bitrate="128" tags="anuratafm,srilanka radio,tamil,tamil hits,tamil radio,tamil songs,tamilnadu" homepage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFkPApjpWuNSD-Xwpi_S2W5j9wme-MznmNv4T8NacqQ&s=10",Anurata_FM
 https://stream-175.surfernetwork.com/ozta21if4wiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvenRhMjFpZjR3aXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyUkd6M0tLZFNyMlBZZGsyVnhnZjVnIiwiaWF0IjoxNzg0NTMwMTc0LCJleHAiOjE3ODQ1MzAyMzR9.Khjm_0DYMavj313kQ8M2rYQZDPcBu-rj5u9LKtSdsw8
-#EXTINF:0,vividhbharathitamil country="India" countrycode="IN" language="tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/vividhbharathi.jpg" country="India" codec="AAC+" bitrate="78" hls="1" stream_type="hls",vividhbharathitamil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8
-#EXTINF:0,mazhai-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/mazhai-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",mazhai-fm
 https://stream.zeno.fm/yu4c9ms3h2zuv
-#EXTINF:0,tamil-amuthu-madurai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamil-amauthu-madurai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-madurai-radio
 https://stream-156.zeno.fm/utmhndkgtp8uv?zs=J185Dl-ASQW-m1uTNJ2mUg
-#EXTINF:0,tamil-amuthu-nellai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamilamuthunellai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-nellai-radio
 https://stream.zeno.fm/gdkvpstgtp8uv
-#EXTINF:0,leaderfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/theleaderfm.jpg" country="India" codec="MP3" bitrate="192" stream_type="generic",leaderfm
 https://stream.zeno.fm/wg4b845c2wzuv
-#EXTINF:0,anbu-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/anbufm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",anbu-fm
 https://stream.zeno.fm/c2p4f1np4bruv
-#EXTINF:0,Tamil_Murasam FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamilmurasam.jpg" country="India" codec="MP3" bitrate="160" tags="tamil,tamilnadu" homepage="https://liveradios.in/wp-content/uploads/tamilmurasam.jpg",Tamil_Murasam FM
 https://tamilmurasam.radioca.st/live
-#EXTINF:0,imaifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/imaifm.jpg" country="India" codec="MP3" bitrate="320" stream_type="generic",imaifm
 https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream
-#EXTINF:0,jehovahrapha-fm country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/512-X-512.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",jehovahrapha-fm
 https://c22.radioboss.fm:8532/jehovahrapha
-#EXTINF:0,subikshafm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/subikshafm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",subikshafm
 https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
-#EXTINF:0,Aanmeega_Sudar country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://www.google.com/imgres?q=aanmeega%20sudar%20fm&imgurl=https%3A%2F%2Fproxy.zeno.fm%2Fcontent%2Fstations%2Fagxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ8c3ahAgMCxIOU3RhdGlvblByb2ZpbGUYgICQ8aiZnwgMogEEemVubw%2Fimage%2F%3Fu%3D1661709382000&imgrefurl=https%3A%2F%2Fzeno.fm%2Fradio%2Faanmeegasudar%2F&docid=bRQzw-00D1i9uM&tbnid=LiGtr8lbU8oYHM&vet=12ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA..i&w=1000&h=1000&hcb=2&itg=1&ved=2ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA" country="India" codec="MP3" bitrate="128" homepage="https://www.google.com/imgres?q=aanmeega%20sudar%20fm&imgurl=https%3A%2F%2Fproxy.zeno.fm%2Fcontent%2Fstations%2Fagxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ8c3ahAgMCxIOU3RhdGlvblByb2ZpbGUYgICQ8aiZnwgMogEEemVubw%2Fimage%2F%3Fu%3D1661709382000&imgrefurl=https%3A%2F%2Fzeno.fm%2Fradio%2Faanmeegasudar%2F&docid=bRQzw-00D1i9uM&tbnid=LiGtr8lbU8oYHM&vet=12ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA..i&w=1000&h=1000&hcb=2&itg=1&ved=2ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA",Aanmeega_Sudar
 https://stream-289.surfernetwork.com/ymkr7th4f2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bWtyN3RoNGYyenV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJZNmNQQ3AteVJVbXRTSks2dVdlNXVBIiwiaWF0IjoxNzg0NTI4NzY1LCJleHAiOjE3ODQ1Mjg4MjV9.-PYWGdeUiHa1nlERt-tUNoOnxWj-FgqTK3i2Oi5sQ9s
-#EXTINF:0,aby_tamil_fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgG0-mkZWSz55cuZQNW2Mth-ZLvW3CpzFJzqExJNOgog&s=10" country="India" codec="MP3" bitrate="128" tags="tamil,tamil cinema music,tamil fm,tamil music,tamil radio" homepage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgG0-mkZWSz55cuZQNW2Mth-ZLvW3CpzFJzqExJNOgog&s=10",aby_tamil_fm
 https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE
-#EXTINF:0,yaazhisai-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/yaazhisai.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",yaazhisai-fm
 https://stream.zeno.fm/nxb2dpmmhm8uv
-#EXTINF:0,asal-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/asalfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",asal-fm
 https://stream.zeno.fm/pzgws1kc41zuv
-#EXTINF:0,tamil-amuthu-sivakasi-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/sivakasi.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-sivakasi-radio
 https://stream.zeno.fm/nxggffwgtp8uv
-#EXTINF:0,tamil-amuthu-mellisai-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/mellisai.jpg" country="India" codec="MP3" bitrate="128",tamil-amuthu-mellisai-radio
 https://stream.zeno.fm/bfh4ywts2f8uv
-#EXTINF:0,pudugai-isai-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/pudugaiisaifm.jpg" country="India" codec="MP3" bitrate="128",pudugai-isai-fm
 https://pudhugaisaifm-prabak78.radioca.st/stream
-#EXTINF:0,slbc-tamil-national-service country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/slbctamil.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",slbc-tamil-national-service
 https://stream.zeno.fm/xekhrn4zetzuv
-#EXTINF:0,Universal Health Radio (தமிழ்) country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://universalhealthradio.org/favicon.png" country="India" codec="MP3" tags="cdc,education,fda,health,news,public health,tamil,who" homepage="https://universalhealthradio.org/",Universal Health Radio (தமிழ்)
 https://radio.universalhealthradio.org/uhr-ta.mp3
-#EXTINF:0,tamil-amuthu-kovilpatti-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/kovilpatti.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-amuthu-kovilpatti-radio
 https://stream.zeno.fm/4cmhxc3ktp8uv
-#EXTINF:0,vadivelucomedyradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/vadivelucomedy.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",vadivelucomedyradio
 https://stream.zeno.fm/02n962ezyp8uv
-#EXTINF:0,tamil-2021-latest-hits country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/hdlogo.jpg" country="India" codec="MP3" bitrate="128" stream_type="aac_direct",tamil-2021-latest-hits
 https://stream.zeno.fm/dkxftg6k7tzuv.aac
-#EXTINF:0,nesaganam country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/nesaganam.jpg" country="India" codec="MP3" bitrate="96",nesaganam
 https://usa9.fastcast4u.com/proxy/nesaganam?mp=/1
-#EXTINF:0,cheemaifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/cheemaifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",cheemaifm
 https://stream.zeno.fm/oogj1rc9cdctv
-#EXTINF:0,kummalamradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/kummalamradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",kummalamradio
 https://kummalam.stream.laut.fm/kummalam
-#EXTINF:0,abinayamfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/abinayamfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",abinayamfm
 https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;
-#EXTINF:0,tamil-latest-hits-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/tamillatesthits.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",tamil-latest-hits-radio
 https://stream.zeno.fm/dkxftg6k7tzuv
-#EXTINF:0,thendral-fm-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/thendral-fm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thendral-fm-radio
 https://stream.zeno.fm/xzt706p3h2zuv
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (AAC+) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="AAC+" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
-#EXTINF:0,yugamradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/yugamradio.jpg" country="India" codec="MP3" bitrate="128",yugamradio
 https://s6.yesstreaming.net:19012/stream;
-#EXTINF:0,arnicityfm country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/arnicityfm.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",arnicityfm
 https://usa9.fastcast4u.com/proxy/arnifm?mp=/1
-#EXTINF:0,fmgoldtamil country="India" countrycode="IN" language="tamil" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/fmgold.jpg" country="India" codec="AAC+" bitrate="78" hls="1" stream_type="hls",fmgoldtamil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8
-#EXTINF:0,isaiolifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/isaiolifmnew.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",isaiolifm
 https://centova71.instainternet.com/proxy/isaiolifmadmin?mp=/stream&1691245966241
-#EXTINF:0,Vallamaiyin Alaikal - Waves of Power country="Canada" countrycode="CA" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="tamil" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="christian praise&worship,tamil,tamil christian radio,tamil music" homepage="https://www.wavesofpower.com/",Vallamaiyin Alaikal - Waves of Power
 http://radio.pixelinmedia.com/vallamai
-#EXTINF:0,roobamfm country="India" countrycode="IN" language="Tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="Tamil" tvg-logo="https://radiosindia.com/images/roobamfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",roobamfm
 https://s3.radio.co/sadfae7495/listen
-#EXTINF:0,Geethavani FM country="Canada" countrycode="CA" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="tamil" country="Canada" codec="MP3" bitrate="128" tags="tamil cinema music" homepage="https://www.geethavaani.com/",Geethavani FM
 http://149.56.234.138:8037/stream
-#EXTINF:0,fmrainbowpuducherry country="India" countrycode="IN" language="tamil" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/fmrainbowpuducherry.jpg" country="India" codec="AAC" bitrate="119" hls="1" stream_type="hls",fmrainbowpuducherry
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/playlist.m3u8
-#EXTINF:0,Sweety FM country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/sweety-fm.jpg" country="India" codec="MP3" bitrate="160" stream_type="generic",Sweety FM
 https://centova71.instainternet.com/proxy/sweetyfm?mp=/stream2
-#EXTINF:0,muthamilradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/muthamilradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",muthamilradio
 https://ec2.yesstreaming.net:2540/stream
-#EXTINF:0,the-leader-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/the-leader-fm.jpg" country="India" codec="MP3" bitrate="192",the-leader-fm
 https://stream.zeno.fm/whwy245c2wzuv
-#EXTINF:0,mukil-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/mukilfm.jpg" country="India" codec="MP3" bitrate="128",mukil-fm
 https://stream.zeno.fm/9s8119m1rzzuv
-#EXTINF:0,valipokan-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/valipokan1.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",valipokan-fm
 https://stream.zeno.fm/dcts7v7sef9uv
-#EXTINF:0,thambi-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/thambifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thambi-fm
 https://stream.zeno.fm/zsmqq429e2zuv
-#EXTINF:0,pollachifm country="India" countrycode="IN" language="tamil" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/pollachifm.jpg" country="India" codec="AAC" bitrate="128" stream_type="generic",pollachifm
 https://stream.zeno.fm/f29eh57d3qzuv
-#EXTINF:0,life-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/life-fm.jpg" country="India" codec="MP3" bitrate="96",life-fm
 https://stream.zeno.fm/37tsftts91zuv
-#EXTINF:0,devaprasannam-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/devaprasannam.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",devaprasannam-radio
 https://devaprasannam-a9media.radioca.st/stream
-#EXTINF:0,eastcoastradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/eastcoastradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",eastcoastradio
 https://ecrfm-prabak78.radioca.st/stream
-#EXTINF:0,healer-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/Healer.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic",healer-radio
 https://c13.radioboss.fm:8552/healerradio
-#EXTINF:0,maduraifm country="India" countrycode="IN" language="tamil" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/air.jpg" country="India" codec="AAC" bitrate="119" hls="1" stream_type="hls",maduraifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
-#EXTINF:0,Plenty Valley FM - Mill Park， Melbourne - 88.6 FM (MP3) country="Australia" countrycode="AU" language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english,fijian hindi,lebanese,macedonian,palestinian,punjab,romany,samoan,sinhalese,tamil" tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" country="Australia" codec="MP3" bitrate="128" tags="community radio,local" homepage="https://www.pvfm.org.au/",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3
-#EXTINF:0,yugam-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/yugamradio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",yugam-radio
 https://s6.yesstreaming.net:19012/stream
-#EXTINF:0,thendralradio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/thendralfm.jpg" country="India" codec="MP3" bitrate="96" stream_type="generic",thendralradio
 https://thenralw.radioca.st/LiveStream
-#EXTINF:0,mohanhits country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/mohan-radio.jpg" country="India" codec="MP3" bitrate="64" stream_type="generic",mohanhits
 https://stream.zeno.fm/wkqvzsg1238uv
-#EXTINF:0,mtrfm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/mtrfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",mtrfm
 https://radio.mediacp.eu/stream/mtr-fm/stream
-#EXTINF:0,time-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/timefm.jpg" country="India" codec="MP3" bitrate="128" stream_type="icecast",time-fm
 https://neramfm.com:8000/stream
-#EXTINF:0,nakshatraradio country="India" countrycode="IN" language="tamil" codec="AAC+"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/nakshatraradio.jpg" country="India" codec="AAC+" bitrate="64" stream_type="generic",nakshatraradio
 https://playerservices.streamtheworld.com/api/livestream-redirect/NAKSHATRA_S01AAC_SC
-#EXTINF:0,mukil-fm-radio country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/mukil-fm-radio.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",mukil-fm-radio
 https://stream.zeno.fm/phv06yfkwzzuv
-#EXTINF:0,pozhil-fm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://liveradios.in/wp-content/uploads/pozhilfm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",pozhil-fm
 https://stream.zeno.fm/ssnf4ya44d0uv
-#EXTINF:0,thambifm country="India" countrycode="IN" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="tamil" tvg-logo="https://radiosindia.com/images/thambifm.jpg" country="India" codec="MP3" bitrate="128" stream_type="generic",thambifm
 https://stream.zeno.fm/r1m0u429e2zuv

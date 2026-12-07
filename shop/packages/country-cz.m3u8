@@ -1,426 +1,426 @@
 #EXTM3U
 # PACK: 捷克电台包
-#EXTINF:0,Радио Свобода country="Czechia" countrycode="CZ" language="язык: русский" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="язык: русский" tvg-logo="https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png" country="Czechia" codec="AAC" bitrate="140" hls="1" stream_type="hls" tags="новости,политика,разговорное" homepage="https://www.svoboda.org/",Радио Свобода
 https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8
-#EXTINF:0,Evropa 2 - Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://i.postimg.cc/9MPpLH6b/6067b0e51f4e27fc0549b36ac5c01f91.jpg" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="88.2" homepage="https://www.evropa2.cz/",Evropa 2 - Radio
 https://ice.actve.net/fm-evropa2-128
-#EXTINF:0,Radio Cas Rock country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://casrock.cz/wp-content/themes/frontheme/assets/img/favicon/apple-touch-icon-120x120.png?v002=" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="https://www.casrock.cz/",Radio Cas Rock
 http://icecast6.play.cz/casrock128.mp3
-#EXTINF:0,Cesky Rozhlas Classical Lossless FLAC Stream country="Czechia" countrycode="CZ" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://d-dur.rozhlas.cz/favicon.ico" country="Czechia" codec="OGG" stream_type="icecast" tags="classical" homepage="https://d-dur.rozhlas.cz/",Cesky Rozhlas Classical Lossless FLAC Stream
 http://amp.cesnet.cz:8000/cro-d-dur.flac
-#EXTINF:0,Radio Beat country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="rock,metal" homepage="http://www.radiobeat.cz/",Radio Beat
 http://icecast2.play.cz/radiobeat128.mp3
-#EXTINF:0,ČRo Jazz country="Czechia" countrycode="CZ" language="czech" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://jazz.rozhlas.cz/sites/default/files/favicon_jazz.ico" country="Czechia" codec="OGG" stream_type="icecast" tags="flac,jazz,lossless,public radio,cesky rozhlas" homepage="https://www.rozhlas.cz/jazz/",ČRo Jazz
 http://amp.cesnet.cz:8000/cro-jazz.flac
-#EXTINF:0,Kiss Radio - 128MP3 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.kiss.cz/assets/favicon/apple-touch-icon.png" country="Czechia" codec="MP3" stream_type="mp3_direct" homepage="https://kiss.cz/",Kiss Radio - 128MP3
 https://icecast1.play.cz/kissdelta128.mp3
-#EXTINF:0,Kiss Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="dance,nineties" homepage="https://www.kiss.cz/",Kiss Radio
 http://icecast4.play.cz/kiss128.mp3
-#EXTINF:0,Радио Свобода (Radio Svoboda， RFE/RL Russian， ch. 4) country="Czechia" countrycode="CZ" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="russian" tvg-logo="http://www.svoboda.org/Content/responsive/RFE/img/top_logo_news.png" country="Czechia" codec="MP3" tags="cultural,music,news,prague,rfe-rl,talk" homepage="http://www.svoboda.org/",Радио Свобода (Radio Svoboda, RFE/RL Russian, ch. 4)
 http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04.m3u
-#EXTINF:0,ČRo Radiožurnál country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news,public radio,cesky rozhlas" homepage="http://www.rozhlas.cz/radiozurnal/",ČRo Radiožurnál
 http://icecast8.play.cz/cro1-128.mp3
-#EXTINF:0,JB Radio country="Czechia" countrycode="CZ" language="english" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" country="Czechia" codec="OGG" bitrate="99" stream_type="generic" tags="eclectic rock blues other" homepage="https://www.radiob.cz",JB Radio
 http://mediacp.jb-radio.net:8001/flac
-#EXTINF:0,Expres FM country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="https://www.expresfm.cz/app/mu-plugins/expresfm/assets/favicons/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop,top 40" homepage="http://www.expresfm.cz/",Expres FM
 http://icecast8.play.cz/expres128mp3
-#EXTINF:0,Oldies Rádio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://www.oldiesradio.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies" homepage="http://www.oldiesradio.cz/",Oldies Rádio
 http://ice.abradio.cz/oldiesradio128.mp3
-#EXTINF:0,Radio Humor country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/static/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="humor" homepage="http://www.abradio.cz/",Radio Humor
 http://mp3stream4.abradio.cz:8000/humor128.mp3
-#EXTINF:0,Comedy Club R@dio DIANA country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="comedy,talk" homepage="http://www.radiodiana.cz/",Comedy Club R@dio DIANA
 https://westradio.cz/radio/8010/radio.mp3
-#EXTINF:0,RFE/RL Radio Farda country="Czechia" countrycode="CZ" language="persian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="persian" tvg-logo="http://www.radiofarda.com//Content/responsive/RFE/img/webApp/favicon.ico" country="Czechia" codec="MP3" stream_type="generic" tags="music,news,persian,rfe-rl,talk" homepage="http://www.radiofarda.com/",RFE/RL Radio Farda
 http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
-#EXTINF:0,FREKVENCE 1 country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v138" country="Czechia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.frekvence1.cz/",FREKVENCE 1
 https://playerservices.streamtheworld.com/api/livestream-redirect/FREKVENCE1.mp3
-#EXTINF:0,Radio Depeche Mode country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_246_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/radio/22/radio-depeche-mode/",Radio Depeche Mode
 http://mp3stream4.abradio.cz/depeche128.mp3
-#EXTINF:0,povídka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://ice3.abradio.cz/povidka128.mp3",povídka
 https://ice3.abradio.cz/povidka128.mp3
-#EXTINF:0,Rádio Beat (128 AAC) country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.radiobeat.cz/img/logo@2x.png" country="Czechia" codec="AAC" stream_type="generic" tags="rock" homepage="https://www.radiobeat.cz/",Rádio Beat (128 AAC)
 https://icecast2.play.cz/beat128aac
-#EXTINF:0,Rádio 7 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" tags="christian,christmas" homepage="http://www.radio7.cz/",Rádio 7
 http://icecast8.play.cz/radio7-128.mp3
-#EXTINF:0,ČRo Dvojka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://dvojka.rozhlas.cz/sites/default/files/favicon_dvojka.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="public radio,talk,cesky rozhlas" homepage="http://www.rozhlas.cz/dvojka/",ČRo Dvojka
 http://icecast6.play.cz/cro2-128.mp3
-#EXTINF:0,Rádio pohádka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_25_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/en/radio/46/radio-pohadka/",Rádio pohádka
 http://ice3.abradio.cz/pohadka128.mp3
-#EXTINF:0,Fajn Rádio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.fajnradio.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.fajnradio.cz/",Fajn Rádio
 http://ice.abradio.cz/fajn128.mp3
-#EXTINF:0,Český rozhlas České Budějovice country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://budejovice.rozhlas.cz/" country="Czechia" codec="AAC" bitrate="192" stream_type="aac_direct" tags="regional" homepage="https://budejovice.rozhlas.cz/",Český rozhlas České Budějovice
 https://rozhlas.stream/ceske_budejovice_high.aac
-#EXTINF:0,Hitrádio Devadesátka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_492_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="90s,pop" homepage="http://www.abradio.cz/radio/125/hitradio-90tka/",Hitrádio Devadesátka
 http://ice.abradio.cz/hit90128.mp3
-#EXTINF:0,HIT Rádio Orion country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hits" homepage="http://www.hitradioorion.cz/",HIT Rádio Orion
 http://ice.abradio.cz/orion128.mp3
-#EXTINF:0,Hit PopRock country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://radia.cz/radio-hitradio-poprock-playlist",Hit PopRock
 http://ice.abradio.cz/hitpoprock128.mp3
-#EXTINF:0,Rádio Blaník živé country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.radioblanik.cz/",Rádio Blaník živé
 http://ice.abradio.cz/blanikfm128.mp3
-#EXTINF:0,ČRO Radiožurnál Sport country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC" bitrate="192" stream_type="aac_direct" tags="news,public radio,sport,talk" homepage="https://rozhlas.cz/",ČRO Radiožurnál Sport
 https://rozhlas.stream/radiozurnal_sport_high.aac
-#EXTINF:0,Rádio Energic country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="192" tags="hits" homepage="https://radioenergic.cz/",Rádio Energic
 https://icecast9.play.cz/energic.mp3
-#EXTINF:0,Hitrádio Černá Hora country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://hitradiocernahora.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="80s,90s,pop rock" homepage="https://hitradiocernahora.cz/",Hitrádio Černá Hora
 http://ice.abradio.cz/cernahora128.mp3
-#EXTINF:0,Free Rádio 107，0 FM Brno country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://www.freeradio.cz/img/ico_vcelka_32_32_6.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="90s,dance,hip-hop,house,pop,rnb,trance" homepage="http://www.freeradio.cz/",Free Rádio 107,0 FM Brno
 http://icecast8.play.cz/freeradio128.mp3
-#EXTINF:0,City FM country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="https://hitradiocity.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,hits,top100" homepage="https://hitradiocity.cz/",City FM
 http://ice.abradio.cz/cityfm128.mp3
-#EXTINF:0,ČRo Wave country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://api.play.cz/static/radio_logo/t200/crowave.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="cultural news,young adults" homepage="https://wave.rozhlas.cz/",ČRo Wave
 https://rozhlas.stream/wave_mp3_256.mp3
-#EXTINF:0,Dance Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.danceradio.cz/favicons/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="320kbps" homepage="https://www.danceradio.cz/",Dance Radio
 http://ice.actve.net/dance-radio320.mp3
-#EXTINF:0,Radio Krokodyl country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://krokodyl.cz/www/upload/favicons/144/20210218010709604.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://krokodyl.cz/",Radio Krokodyl
 http://icecast-u2.play.cz:8000/krokodyl128.mp3
-#EXTINF:0,Radio Čas country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://casradio.cz/wp-content/themes/frontheme_woo/assets/img/logos/radio-cas5.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies,pop,regional" homepage="https://casradio.cz/",Radio Čas
 http://icecast6.play.cz/casradio128.mp3
-#EXTINF:0,Rádio Relax country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop,rock" homepage="http://radio-relax.cz/",Rádio Relax
 http://icecast7.play.cz/relax128.mp3
-#EXTINF:0,Rádio Blaník CZ Webové rádio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.radioblanik.cz/",Rádio Blaník CZ Webové rádio
 http://ice.abradio.cz/blanikcz128.mp3
-#EXTINF:0,Rock Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://rockovyradio.cz/design/img/logo.svg" country="Czechia" codec="MP3" bitrate="128" tags="rock" homepage="https://rockovyradio.cz/",Rock Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_128.mp3
-#EXTINF:0,Evropa 2 - aac country="Czechia" countrycode="CZ" language="czech" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Evropa_2_Logo.png/200px-Evropa_2_Logo.png" country="Czechia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="pop" homepage="https://www.evropa2.cz/",Evropa 2 - aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac
-#EXTINF:0,Radio MB country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://radiomb.cz/wp-content/uploads/2026/06/Logo-MB.jpg" country="Czechia" codec="MP3" bitrate="128" tags="2000's,90s" homepage="https://radiomb.cz/",Radio MB
 https://ice3.abradio.cz/radiomb128.mp3
-#EXTINF:0,Kiss 98 FM country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC" stream_type="icecast" tags="pop" homepage="http://www.kiss98.cz/",Kiss 98 FM
 http://icecast2.play.cz:8000/kiss128aac
-#EXTINF:0,Signál Rádio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="oldies,pop" homepage="http://www.signalradio.cz/",Signál Rádio
 http://icecast1.play.cz/signal128.mp3
-#EXTINF:0,Hitrádio Osmdesátka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_490_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="80s" homepage="http://www.abradio.cz/radio/124/hitradio-80tka/",Hitrádio Osmdesátka
 http://ice.abradio.cz/hit80128.mp3
-#EXTINF:0,Netro Life Radio 100，8 FM country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.netroliferadio.cz/files/resize/128/128/netro-favicon-top-0.png" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="dance,dj sets" homepage="https://www.netroliferadio.cz/",Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
-#EXTINF:0,Český rozhlas Hradec Králové country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia-online.com/files/styles/180/public/logo/cesky-rozhlas-hradec-kralove.jpg" country="Czechia" codec="MP3" bitrate="128" tags="public radio" homepage="https://hradec.rozhlas.cz/",Český rozhlas Hradec Králové
 https://rozhlas.stream/hradec_kralove.mp3
-#EXTINF:0,Rádio Blaník Oldies country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="oldies" homepage="https://radioblanik.cz/",Rádio Blaník Oldies
 https://ice.radia.cz/oldiesradio128.mp3
-#EXTINF:0,Cesky Rozhlas D-dur country="Czechia" countrycode="CZ" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://d-dur.rozhlas.cz/sites/all/themes/custom/e7/apple-touch-icon-precomposed-144x144.png" country="Czechia" codec="OGG" stream_type="icecast" homepage="https://d-dur.rozhlas.cz/",Cesky Rozhlas D-dur
 http://amp.cesnet.cz:8000/cro-d-dur-256.ogg
-#EXTINF:0,County country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.countryradio.cz/assets/favicon/apple-touch-icon.png" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="country" homepage="https://www.countryradio.cz/",County
 http://icecast4.play.cz/country128.mp3
-#EXTINF:0,Metalománie country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_65_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/radio/151/metalomanie/",Metalománie
 http://ice.abradio.cz/metalomanie128.mp3
-#EXTINF:0,Radio JIH Cimbalka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://naladit.radiocimbalka.cz/favicon/favicon-96x96.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://naladit.radiocimbalka.cz/",Radio JIH Cimbalka
 http://icecast6.play.cz/jihcimbalka128.mp3
-#EXTINF:0,Rádio Bonton country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.radiobonton.cz/favicons/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="klidek,pohoda,relax" homepage="https://www.radiobonton.cz/",Rádio Bonton
 http://ice.actve.net/fm-bonton-128
-#EXTINF:0,Rocková zábava country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_69_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="czech rock" homepage="http://www.abradio.cz/radio/157/rockova-zabava/",Rocková zábava
 http://ice.abradio.cz/rockzabava128.mp3
-#EXTINF:0,Rádio Jih country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop",Rádio Jih
 http://icecast6.play.cz/jih128.mp3
-#EXTINF:0,Hitrádio Faktor country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://cdn-profiles.tunein.com/s10545/images/logog.jpg" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://hitradiofaktor.cz/",Hitrádio Faktor
 https://ice.abradio.cz/faktor128.mp3
-#EXTINF:0,Pigy.cz – Pohádky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="fairytales,kids" homepage="https://www.pigy.cz/radia/",Pigy.cz – Pohádky
 http://ice.actve.net/web-pg-pohadky
-#EXTINF:0,Radio SPIN 96.2 FM country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="hip-hop" homepage="https://www.radiospin.cz/",Radio SPIN 96.2 FM
 http://icecast-u2.play.cz:8000/spin128.mp3
-#EXTINF:0,Rádio humor 2 country="Czechia" countrycode="CZ" language="czech" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="humor" homepage="https://www.abradio.cz/",Rádio humor 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac
-#EXTINF:0,Čro Vltava Flac country="Czechia" countrycode="CZ" language="czech" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="OGG" stream_type="generic" homepage="https://vltava.rozhlas.cz/",Čro Vltava Flac
 https://amp.cesnet.cz:8443/cro3.flac
-#EXTINF:0,Evropa 2 - mp3 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Evropa_2_Logo.png/200px-Evropa_2_Logo.png" country="Czechia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.evropa2.cz/",Evropa 2 - mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3
-#EXTINF:0,ČRo Vltava country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://api.play.cz/static/radio_logo/t200/cro3.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classical,public radio,cesky rozhlas" homepage="http://www.rozhlas.cz/vltava/",ČRo Vltava
 http://icecast5.play.cz/cro3-128.mp3
-#EXTINF:0,Color Music Radio country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="https://radiocolor.cz/image/color_logo500x500.jpg" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="funk,hip-hop,rnb,soul" homepage="https://radiocolor.cz/",Color Music Radio
 http://sc.ipip.cz:8206/;stream
-#EXTINF:0,Shinto country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radikombinator.github.io/r-k/" country="Czechia" codec="MP3" bitrate="192" homepage="https://radikombinator.github.io/r-k/",Shinto
 https://s49.myradiostream.com/8142/listen.mp3
-#EXTINF:0,Pigy.cz – Disko Trysko country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,kids" homepage="https://www.pigy.cz/radia/",Pigy.cz – Disko Trysko
 http://ice.actve.net/web-pg-disko
-#EXTINF:0,Classic Praha country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://www.classicpraha.cz/static/images/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.classicpraha.cz/",Classic Praha
 http://icecast8.play.cz/classic128.mp3
-#EXTINF:0,Radio Svoboda Rus country="Czechia" countrycode="CZ" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="russian" tvg-logo="https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png" country="Czechia" codec="MP3" stream_type="generic" tags="news,talk,rfe" homepage="https://www.svoboda.org/",Radio Svoboda Rus
 http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04
-#EXTINF:0,HARDCORERADIO.CZ country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="https://gdppoqdqiuwrfvhindnu.supabase.co/storage/v1/object/public/bck/favicon.ico" country="Czechia" codec="MP3" tags="frenchcore,punk,tekkno,uptempo" homepage="https://www.hardcoreradio.cz/",HARDCORERADIO.CZ
 https://radio.hardcoreradio.cz/listen/hardcore_radio/radio.mp3
-#EXTINF:0,Rádio Orlicko country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.radioorlicko.cz/" country="Czechia" codec="MP3" homepage="https://www.radioorlicko.cz/",Rádio Orlicko
 https://mediaservice.radioorlicko.cz/stream192.mp3
-#EXTINF:0,Radio Svoboda (ru) (official stream) country="Czechia" countrycode="CZ" language="russian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="russian" tvg-logo="https://svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png" country="Czechia" codec="MP3" stream_type="generic" homepage="https://svoboda.org/",Radio Svoboda (ru) (official stream)
 https://stream.radiojar.com/hcrb063nn3quv
-#EXTINF:0,Zoner Underground Network country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://digital.rozhlas.cz/sites/default/files/styles/lightbox/public/images/f32b1e9c03da1b0a6fa3c92c11396f91.jpg" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="house" homepage="https://zunradio.cz/",Zoner Underground Network
 https://stream.zunradio.cz/zun3.mp3
-#EXTINF:0,Rádio folk Czech country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radiofolk.cz/wp-content/uploads/2022/01/cropped-logo-folk-mensi-1.jpg" country="Czechia" codec="MP3" bitrate="320" stream_type="mp3_direct" tags="folk" homepage="https://radiofolk.cz/",Rádio folk Czech
 http://mp3stream2.abradio.cz:8000/folk320.mp3
-#EXTINF:0,Pigy.cz – Písničky z pohádek country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="childrens music" homepage="https://www.pigy.cz/radia/",Pigy.cz – Písničky z pohádek
 http://ice.actve.net/web-pg-pisnicky
-#EXTINF:0,Radio Life Trance country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/584/radio-life-trance-fm.0acf6a9e.jpg" country="Czechia" codec="MP3" bitrate="192" tags="dance,electronic,trance" homepage="https://www.radiolife.cz/",Radio Life Trance
 http://65.108.105.26:7709/stream
-#EXTINF:0,Rock rádio – CZ Rock country="Czechia" countrycode="CZ" language="czech" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/f1a30ba0ae3a38a7b2ceef8a16375700196275f2.svg" country="Czechia" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="rock" homepage="https://rockovyradio.cz/",Rock rádio – CZ Rock
 https://ice2.radia.cz/rockzabava128.aac
-#EXTINF:0,KWPX Cowpoke Classic Country Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/79863.v4.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="country western music americana folk" homepage="https://www.countryradio.cz",KWPX Cowpoke Classic Country Radio
 http://pavo.prostreaming.net:8034/stream
-#EXTINF:0,Český rozhlas Brno country="Czechia" countrycode="CZ" language="česky" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="česky" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="local" homepage="https://rozhlas.stream/brno.mp3",Český rozhlas Brno
 https://rozhlas.stream/brno.mp3
-#EXTINF:0,WeHouseRadio country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="funky house,house,jackin house,nu-disco" homepage="https://www.wehouseradio.com/",WeHouseRadio
 https://icecast9.play.cz/zun192.mp3
-#EXTINF:0,Rádio Sázava country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://radiosazava.cz/porady/sazava_logo_vlnka.png" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://radiosazava.cz/dnes.php",Rádio Sázava
 https://icecast8.play.cz/sazava192.mp3
-#EXTINF:0,We House Radio (AAC+ High) country="Czechia" countrycode="CZ" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" country="Czechia" codec="AAC" bitrate="128" stream_type="generic" tags="funky house,house,jackin house,nu-disco" homepage="https://www.wehouseradio.com/",We House Radio (AAC+ High)
 https://stream.zunradio.cz/zun1.aac
-#EXTINF:0,Hvězda country="Czechia" countrycode="CZ" language="czech" hls="1" codec="MP4"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP4" bitrate="128000" hls="1" stream_type="hls" homepage="https://hvezda.info/",Hvězda
 https://hls.hvezda.info/session01/128k/s.m3u8
-#EXTINF:0,Astra Radio country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://astraradio.cz/favicon.png" country="Czechia" codec="AAC" bitrate="192" stream_type="generic" homepage="https://astraradio.cz/",Astra Radio
 https://icecast.astraradio.cz/192
-#EXTINF:0,Deecibel One Radio country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://stream.deecibel.com/one_logo.png" country="Czechia" codec="MP3" bitrate="160" tags="2000s,90s,dance,dancefloor,electronic,house,techno" homepage="https://deecibel.com/",Deecibel One Radio
 https://stream.deecibel.com/one
-#EXTINF:0,Deecibel Rock Radio country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://stream.deecibel.com/rock_logo.png" country="Czechia" codec="MP3" bitrate="160" tags="rock,metal" homepage="https://deecibel.com/",Deecibel Rock Radio
 https://stream.deecibel.com/rock
-#EXTINF:0,Rádio Xaver country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radioxaver.cz/assets/img/Xradio-logo-x.svg" country="Czechia" codec="AAC" stream_type="aac_direct" tags="talk" homepage="https://radioxaver.cz/",Rádio Xaver
 https://icecast6.play.cz/radio-xaver.aac
-#EXTINF:0,svobodne-radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.svobodne-radio.cz/",svobodne-radio
 http://svobodneradio.radioca.st:8859/stream
-#EXTINF:0,Rádio G6 country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" homepage="https://radiog6.cz/",Rádio G6
 http://mpc1.mediacp.eu:8098/stream
-#EXTINF:0,Fed's Trap Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://fedstrapradio.com/img/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="hip-hop" homepage="https://fedstrapradio.com/",Fed's Trap Radio
 https://backend.fedstrapradio.com:8000/radio.mp3
-#EXTINF:0,Radio Folk country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radiofolk.cz/wp-content/uploads/2022/01/cropped-logo-folk-mensi-1.jpg" country="Czechia" codec="AAC" bitrate="64" tags="czech folk music,folk" homepage="https://radiofolk.cz/",Radio Folk
 http://ice2.abradio.cz/folk64a.aac
-#EXTINF:0,Big B Radio #CPOP country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="64" stream_type="generic" tags="cpop" homepage="https://www.radiob.cz",Big B Radio #CPOP
 http://antares.dribbcast.com:4095/s2_autodj
-#EXTINF:0,ROCK MAX country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="http://www.rockmax.cz/",ROCK MAX
 http://ice.abradio.cz/rockmax256.mp3
-#EXTINF:0,Radio ROCK country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock",Radio ROCK
 http://ice.abradio.cz/rockradio128.mp3
-#EXTINF:0,hitradio City zona Lasky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://hitradiocity.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="romantic,pop" homepage="http://hitradiocity.cz/",hitradio City zona Lasky
 http://ice.abradio.cz/cityzl128.mp3
-#EXTINF:0,Крым.Реалии country="Czechia" countrycode="CZ" language="russian,ukrainian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="russian,ukrainian" tvg-logo="https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png" country="Czechia" codec="AAC" bitrate="140" hls="1" stream_type="hls" tags="news,talk" homepage="https://ru.krymr.com/",Крым.Реалии
 https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8
-#EXTINF:0,ČRo Sever country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://sever.rozhlas.cz/sites/all/themes/custom/e7/images/logo/sever_colored-white.svg" country="Czechia" codec="AAC" bitrate="192" stream_type="aac_direct" tags="severni cechy,cesky rozhlas" homepage="https://sever.rozhlas.cz/",ČRo Sever
 https://rozhlas.stream/sever_high.aac
-#EXTINF:0,Frekvence 1 - Youradio Legendy country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v130" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="nostalgia,nostalgic,nostalgico,nostalgie" homepage="https://www.frekvence1.cz/radio/webova-radia",Frekvence 1 - Youradio Legendy
 http://ice.actve.net/web-f1-legendy
-#EXTINF:0,SeeJay Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://api.play.cz/static/radio_logo/t200/seejay-radio.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="https://www.play.cz/radio/seejay-radio/",SeeJay Radio
 http://icecast6.play.cz/seejay128.mp3
-#EXTINF:0,Šlágr Rádio country="Czechia" countrycode="CZ" language="czech,slovak" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,slovak" tvg-logo="https://slagr-radio.cz/logo.webp" country="Czechia" codec="MP3" bitrate="128" tags="pop" homepage="https://slagr-radio.cz/",Šlágr Rádio
 https://stream.slagr-radio.cz/mp3
-#EXTINF:0,Calimeroclub Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.calimeroclub.eu/img/picture/192/logo-calimero.jpg" country="Czechia" codec="MP3" bitrate="192" stream_type="icecast" tags="club,dance" homepage="https://www.calimeroclub.eu/",Calimeroclub Radio
 http://live.topradio.cz:8000/calimero192
-#EXTINF:0,Rádio Samson country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="country,folk,rock" homepage="http://www.radiosamson.cz/content/text/cz/",Rádio Samson
 http://icecast8.play.cz/samsonfm128.mp3
-#EXTINF:0,ABradio Chillout country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://radia.cz/static/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="chillout,electronic,trip hop" homepage="http://www.abradio.cz/",ABradio Chillout
 http://mp3stream4.abradio.cz/chillout128.mp3
-#EXTINF:0,Óčko Star country="Czechia" countrycode="CZ" language="czech" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="UNKNOWN" bitrate="928" hls="1" stream_type="hls" tags="oldies,music" homepage="https://ocko.tv/",Óčko Star
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
-#EXTINF:0,RADIO1 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.radio1.cz/favicon.ico" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="alternative" homepage="https://www.radio1.cz/",RADIO1
 http://icecast2.play.cz/radio1-64.mp3
-#EXTINF:0,Radio Blaník Morava a Slezsko country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop",Radio Blaník Morava a Slezsko
 https://ice.abradio.cz/blanikmorava128.mp3?gdpr=1&gdpr_consent=Q084aEUyaE84aEUyaEFjQUJCRU5BX0NnQVBfQUFIX0FBQVlnRjVvQmhEeEVCU0ZDQUdKb1lOa2dBQUFXeHdBQUFDQUNBQUFBb0FBQUFCb0FBQVFBQUFBQUFBQWdCQUFBQUJJQUlBSUFBQUJBR0VBQUFBQUFBQUFBQUFBQUFFQUFBQUFBSVFBQUFBQUFBQ0JBQUFBQUFBQUFBQUFBQUFBQVFBQUFnWG5BZUFBV0FCVUFDNEFIQUFRQUFxQUJvQURrQUlnQVRBQW5nQlZBQzRBRjhBTVFBaElCRUFFVUFLVUFXSUF5d0Jtd0R1QU84QWhBQkZnQzBnRjFBTUNBYXdCTm9DOHdBQUFBLllBQUFBQUFBQUFBQQ==
-#EXTINF:0,Helax 93，7 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/thumb_442_images_w200.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/radio/32/helax-937/",Helax 93,7
 http://ice.abradio.cz/helax128.mp3
-#EXTINF:0,Fajn Fresh Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="64" stream_type="mp3_direct" tags="dance,house,pop" homepage="https://radia.cz/radio-fajn-radio-fresh-playlist",Fajn Fresh Radio
 http://mp3stream4.abradio.cz/fajnfresh64.mp3
-#EXTINF:0,Rádio Písnička country="Czechia" countrycode="CZ" language="czech,slovak" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,slovak" tvg-logo="https://slagr-radio.cz/logo-pisnicka.webp" country="Czechia" codec="MP3" tags="pop" homepage="https://slagr-radio.cz/",Rádio Písnička
 https://stream.slagr-radio.cz/pisnicka
-#EXTINF:0,ČRo Olomouc country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" bitrate="64" stream_type="aac_direct" homepage="https://olomouc.rozhlas.cz/",ČRo Olomouc
 https://rozhlas.stream/olomouc_low.aac
-#EXTINF:0,Čro Dvojka (256k ogg) country="Czechia" countrycode="CZ" language="czech" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://oetpai.fra1.digitaloceanspaces.com/new_images/radioapp_88672.png" country="Czechia" codec="OGG" stream_type="icecast" tags="news" homepage="https://dvojka.rozhlas.cz/",Čro Dvojka (256k ogg)
 http://amp1.cesnet.cz:8000/cro2-256.ogg
-#EXTINF:0,Gold Impuls country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" homepage="https://www.impuls.cz/online/gold-impuls/",Gold Impuls
 https://stream.sepia.sk/gold128.mp3
-#EXTINF:0,Rádio Čas Rock (192 kbps) country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://casrock.cz/",Rádio Čas Rock (192 kbps)
 https://icecast9.play.cz/casrock192.mp3
-#EXTINF:0,FREERAVE.CZ country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://freerave.cz/imgz/favicon32.png" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="hardtechno,techno" homepage="https://freerave.cz/",FREERAVE.CZ
 http://164.68.122.137:8061/
-#EXTINF:0,Fajn Fresh country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://fajnradio.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://fajnradio.cz/",Fajn Fresh
 http://ice.abradio.cz/fajnfresh128.mp3
-#EXTINF:0,Čas Rock Natvrdo country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://natvrdo.casrock.cz/",Čas Rock Natvrdo
 https://stream.sepia.sk:8000/rnt128.mp3
-#EXTINF:0,ZUN rádio country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" bitrate="64" stream_type="aac_direct" homepage="https://zunradio.cz/",ZUN rádio
 https://icecast9.play.cz/zun48.aac
-#EXTINF:0,Hitrádio City 93.7 FM country="Czechia" countrycode="CZ" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://hitradiocity.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://hitradiocity.cz/",Hitrádio City 93.7 FM
 http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
-#EXTINF:0,Rádio Junior country="Czechia" countrycode="CZ" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://junior.rozhlas.cz/sites/default/files/favicon.ico" country="Czechia" codec="OGG" stream_type="icecast" homepage="http://www.rozhlas.cz/radiojunior/",Rádio Junior
 http://amp.cesnet.cz:8000/cro-radio-junior-256.ogg
-#EXTINF:0,Radio Otava country="Czechia" countrycode="CZ" language="česky" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="česky" tvg-logo="http://www.radiootava.cz/player/final_logo-web.png" country="Czechia" codec="MP3" stream_type="generic" homepage="https://www.radiootava.cz/",Radio Otava
 https://radiootava.trefcon.cz:8889/radio.mp3
-#EXTINF:0,Rádio Nostalgie country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="rock,dance,oldies,pop" homepage="https://www.radionostalgie.cz/",Rádio Nostalgie
 https://icecast3.play.cz/radio-nostalgie128.mp3
-#EXTINF:0,Rádio Hády country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="320" stream_type="icecast" tags="hits,pop" homepage="https://radiohady.com/",Rádio Hády
 http://46.36.36.149:8000/live
-#EXTINF:0,Radia.cz - Train country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" stream_type="aac_direct" homepage="https://radia.cz/",Radia.cz - Train
 https://ice2.radia.cz/relax-train64.aac
-#EXTINF:0,HEY rádio country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="http://heyradio.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://heyradio.cz/",HEY rádio
 http://icecast3.play.cz/hey-radio128.mp3
-#EXTINF:0,Rádio Blaník country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radioblanik.cz/",Rádio Blaník
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK_128.mp3
-#EXTINF:0,BIKERS RADIO DOUPE country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://bikersradiodoupe.cz/favicon.png" country="Czechia" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="80s,90s" homepage="https://motorkarskydoupe.cz/radio/",BIKERS RADIO DOUPE
 https://icecast7.play.cz/bikersradiodoupe128.mp3
-#EXTINF:0,RADIO KISS country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.kiss.cz/assets/favicon/apple-touch-icon.png" country="Czechia" codec="AAC" homepage="https://www.kiss.cz/",RADIO KISS
 https://stream.rcs.revma.com/asn0cmvb938uv
-#EXTINF:0,Radia.cz - Birds country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" stream_type="aac_direct" homepage="https://radia.cz/",Radia.cz - Birds
 https://ice2.radia.cz/relax-morning-birds64.aac
-#EXTINF:0,Radio Ostravan country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://www.radioostravan.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="variety" homepage="http://www.radioostravan.cz/",Radio Ostravan
 http://icecast9.play.cz/radio-ostravan-256.mp3
-#EXTINF:0,Retro Music Television country="Czechia" countrycode="CZ" language="czech,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" country="Czechia" codec="AAC" bitrate="3196" hls="1" stream_type="hls" tags="oldies,rock,pop classic,retro,rock classics" homepage="https://retromusic.cz/",Retro Music Television
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:0,PHONK RADIO country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://zeno.fm/static/icons/apple-icon-152x152.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="phonk" homepage="https://zeno.fm/radio/phonk-radio/",PHONK RADIO
 https://stream-43.zeno.fm/90fvpb27u18uv?zs=vRvgZYxuSUWsgBGCbKMLnA
-#EXTINF:0,Frekvence 1 - Youradio Osmdesátky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v130" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="80s" homepage="https://www.frekvence1.cz/radio/webova-radia",Frekvence 1 - Youradio Osmdesátky
 http://ice.actve.net/web-80
-#EXTINF:0,Rádio Dechovka 256 kbps country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="256" stream_type="mp3_direct" tags="czech folk music,folk" homepage="https://radiodechovka.cz/",Rádio Dechovka 256 kbps
 http://37.46.208.57:8000/stream_cra_256.mp3
-#EXTINF:0,Fresh radio 103.6 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.freshradio.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,electronic" homepage="https://www.freshradio.cz/",Fresh radio 103.6
 https://icecast.beatzone.cz/radio/8000/128.mp3
-#EXTINF:0,Chat R�dio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://chatradio.cz/assets/img/chat-radio-circle-512x512.png" country="Czechia" codec="MP3" bitrate="128" tags="80s,90s,chat,czech,hits,oldies,pop,rock" homepage="https://chatradio.cz/",Chat R�dio
 https://radio.chatradio.cz/chatradio
-#EXTINF:0,Black Hornet Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="rock" homepage="http://bhradio.cz/",Black Hornet Radio
 http://icecast2.play.cz/bhradio-192.mp3
-#EXTINF:0,Evropa2 Youradio Flashbacky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://m.actve.net/e2/favicon/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="90s,retro" homepage="https://evropa2.cz/",Evropa2 Youradio Flashbacky
 https://ice.actve.net/web-e2-flashback
-#EXTINF:0,NONSTOPRADIO CZ country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="#80s,#90s,2000s,dance" homepage="http://www.nonstopradio.cz/",NONSTOPRADIO CZ
 http://stream.nonstopradio.cz:8080/
-#EXTINF:0,SKYROCK country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://api.play.cz/static/radio_logo/t200/skyrock.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="czech rock,rock" homepage="http://www.skyrock.cz/",SKYROCK
 http://icecast8.play.cz/skyrock128.mp3
-#EXTINF:0,Radio Helax country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://helax.cz/",Radio Helax
 http://ice.abradio.cz:8000/helax128.mp3?type=.mp3/;stream.mp3
-#EXTINF:0,CRo Vysocina country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.mujrozhlas.cz/themes/mr_frontend/img/favicons/apple-touch-icon.png" country="Czechia" codec="AAC" bitrate="192" stream_type="aac_direct" homepage="https://www.mujrozhlas.cz/zive/vysocina",CRo Vysocina
 https://rozhlas.stream/vysocina_high.aac
-#EXTINF:0,RADIO.IPIP.CZ: Cherry80 country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.cherry80.cz/images/logo.png" country="Czechia" codec="MP3" bitrate="256" stream_type="mp3_direct" homepage="https://www.cherry80.cz/",RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
-#EXTINF:0,Rádio Click & Country country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.clickandcountry.com/images/favicon/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="country" homepage="https://www.clickandcountry.com/",Rádio Click & Country
 http://radio.clickandcountry.cz:8000/clickandcountry.mp3
-#EXTINF:0,Hitrádio Contact country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://hitradiocontact.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://hitradiocontact.cz/",Hitrádio Contact
 https://ice3.abradio.cz/hitradiocontact128.mp3
-#EXTINF:0,Dance Club Radio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance,house,trance" homepage="https://radia.cz/radio-dance-radio-info",Dance Club Radio
 https://ice4.abradio.cz/dance128.mp3
-#EXTINF:0,Flash radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="256" stream_type="generic" homepage="http://flashradio.cz/",Flash radio
 http://185.47.222.75:8750/
-#EXTINF:0,Metal Heart Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.metalheartradio.com/assets/images/cd.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.metalheartradio.com/cs/",Metal Heart Radio
 https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
-#EXTINF:0,Dance rádio cz country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" tvg-logo="https://www.danceradio.cz/favicons/apple-touch-icon.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="fm 89.0" homepage="https://www.danceradio.cz/",Dance rádio cz
 https://ice.actve.net/dance-radio128.mp3
-#EXTINF:0,Frekvence 1 - Youradio Československé hity country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v108" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.frekvence1.cz/radio/webova-radia",Frekvence 1 - Youradio Československé hity
 http://ice.actve.net/web-e2-csweb
-#EXTINF:0,Metal Heart country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" bitrate="64" stream_type="icecast" tags="metal,rock" homepage="https://www.metalheartradio.com/cs/",Metal Heart
 http://fr.radio-streamhosting.com:8000/metalheartradio64aac
-#EXTINF:0,WorldRadio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://worldradio.eu/wp-content/uploads/2023/11/worldradio_lopta_112.png" country="Czechia" codec="MP3" bitrate="320" stream_type="generic" homepage="https://worldradio.eu/#",WorldRadio
 https://worldradio100.radioca.st/stream
-#EXTINF:0,ČRo Ostrava country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://ostrava.rozhlas.cz/favicon.ico" country="Czechia" codec="AAC" bitrate="192" stream_type="aac_direct" tags="regional radio" homepage="https://ostrava.rozhlas.cz/",ČRo Ostrava
 https://rozhlas.stream/ostrava_high.aac
-#EXTINF:0,čro Radiožurnál Sport AdHoc stream 1 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://sport.rozhlas.cz/",čro Radiožurnál Sport AdHoc stream 1
 https://rozhlas.stream/radiozurnal_sport_adhoc_1_high.mp3
-#EXTINF:0,Hit FM Plus country="Czechia" countrycode="CZ" language="czech" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="pop" homepage="https://hitradiofmplus.cz/",Hit FM Plus
 http://ice.abradio.cz:8000/fmplus64.aac
-#EXTINF:0,Kiss Delta country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="hits,pop" homepage="http://www.kissdelta.cz/",Kiss Delta
 http://icecast1.play.cz:8000/kissdelta192.mp3
-#EXTINF:0,Radio O106 country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.radioo106.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radioo106.cz/",Radio O106
 https://listen.radioking.com/radio/442799/stream/497147
-#EXTINF:0,Expresradio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="icecast",Expresradio
 http://icecast5.play.cz:8000/expres128mp3
-#EXTINF:0,Plzeň TV country="Czechia" countrycode="CZ" language="czech" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://tv.plzen.cz/templates/theme3241/images/plzentv-icon.svg" country="Czechia" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,regional" homepage="https://tv.plzen.cz/",Plzeň TV
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
-#EXTINF:0,Známka Punku country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="punk" homepage="https://radia.cz/radio-znamka-punku-playlist",Známka Punku
 https://ice.abradio.cz/znamkapunku128.mp3
-#EXTINF:0,Kiss Publikum country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC" stream_type="icecast" tags="hits,pop" homepage="http://www.kisspublikum.cz/",Kiss Publikum
 http://icecast1.play.cz:8000/kisspublikum128aac
-#EXTINF:0,Mňau TV country="Czechia" countrycode="CZ" language="czech" hls="1" codec="AAC,H.264"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://imnau.cz/wp-content/uploads/2018/11/imnau_logo.png" country="Czechia" codec="AAC,H.264" bitrate="3311" hls="1" stream_type="hls" tags="tv" homepage="https://imnau.cz/",Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
-#EXTINF:0,BojlerRoom country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://bojlerroom.cz/assets/images/bez-nzvu-1-220x218.png" country="Czechia" codec="AAC" stream_type="aac_direct" tags="club,dance,house,trance" homepage="http://bojlerroom.cz/",BojlerRoom
 https://ice4.abradio.cz/bojler_room_128.aac
-#EXTINF:0,City Milenium country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://http//www.hitradiocity.cz",City Milenium
 http://ice.abradio.cz:8000/citymi128.mp3
-#EXTINF:0,Sunrise Radio (Czechia) country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" tvg-logo="https://i.ibb.co/0GVxMgd/sunshineradio.png" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,future house,house,liquid dnb" homepage="https://laut.fm/radio-dance-eu",Sunrise Radio (Czechia)
 https://stream.laut.fm/radio-dance-eu
-#EXTINF:0,JČ1 - Televize jižní Čechy country="Czechia" countrycode="CZ" language="czech" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://jc1.cz/templates/jc12_2022_v2/favicon.ico" country="Czechia" codec="UNKNOWN" hls="1" stream_type="hls" tags="news,regional" homepage="https://jc1.cz/",JČ1 - Televize jižní Čechy
 https://stream.jc1.cz/hls/jc1.m3u8
-#EXTINF:0,Ghost Rádios country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" stream_type="generic" homepage="https://www.ghostradios.com/",Ghost Rádios
 http://servidor39.brlogic.com:8252/live?type=.m3u
-#EXTINF:0,WebRadio Epigon country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="cz sk,czech rock,metal,rock,university radio" homepage="http://www.epigon.info/",WebRadio Epigon
 http://ice3.abradio.cz/epigon128.mp3
-#EXTINF:0,Rock Rádio Šumava country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock" homepage="http://www.radiosumava.cz/",Rock Rádio Šumava
 http://ice.abradio.cz/sumava128.mp3
-#EXTINF:0,Hitrádio FM Crystal country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="local,pop" homepage="https://hitradiofm.cz/",Hitrádio FM Crystal
 http://ice.abradio.cz/crystal128.mp3
-#EXTINF:0,Hitrádio FM country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/static/favicon.ico" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/radio/114/hitradio-fm/",Hitrádio FM
 http://ice.abradio.cz/hitradiofm128.mp3
-#EXTINF:0,Hitrádio Vysočina country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://hitradiovysocina.cz/design/favicons/favicon-32x32.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://hitradiovysocina.cz/",Hitrádio Vysočina
 http://ice5.abradio.cz/hitvysocina128.mp3
-#EXTINF:0,Queenradio.net country="Czechia" countrycode="CZ" language="czech,english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech,english" country="Czechia" codec="MP3" stream_type="generic" tags="queen,rock" homepage="http://www.queenradio.net/",Queenradio.net
 http://stream.radiojar.com/4gw72qm8u68uv
-#EXTINF:0,Hitradio Zlín country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://radia.cz/media/images/0001/01/c74730db0152b88c98e2e7d26dae3ab823128cf8.svg" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="cz sk,hits,modern,pop" homepage="https://hitradiozlin.cz/",Hitradio Zlín
 https://ice.radia.cz/radiozlin128.mp3
-#EXTINF:0,Fajn rock music country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="rock,czech rock" homepage="https://www.fajnrockmusic.cz/",Fajn rock music
 http://icecast2.play.cz/fajnrock192.mp3
-#EXTINF:0,Radio Prostor country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="cultural news,economic news,news,sports,talk" homepage="https://radioprostor.cz/",Radio Prostor
 https://bcast.spmmedia.cz/prostor-mp3
-#EXTINF:0,Hitrádio City Brno country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://hitradiocitybrno.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://hitradiocitybrno.cz/",Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
-#EXTINF:0,Haná country="Czechia" countrycode="CZ" language="česky" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="česky" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radiohana.cz/",Haná
 http://icecast8.play.cz/hana128.mp3
-#EXTINF:0,Retro Music TV country="Czechia" countrycode="CZ" language="czech" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://retromusic.cz/wp-content/themes/swanxy/assets/images/favicon/favicon-32x32.png" country="Czechia" codec="UNKNOWN" hls="1" stream_type="hls" tags="pop,retro" homepage="https://retromusic.cz/",Retro Music TV
 http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
-#EXTINF:0,Čro3 Vltava country="Czechia" countrycode="CZ" language="czech" codec="OGG"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="OGG" stream_type="icecast" homepage="https://vltava.rozhlas.cz/",Čro3 Vltava
 http://amp.cesnet.cz:8000/cro3-256.ogg
-#EXTINF:0,Radio Slobodna Evropa country="Czechia" countrycode="CZ" language="bosnian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="bosnian" tvg-logo="https://www.slobodnaevropa.org/Content/responsive/RFE/sh-SH/img/logo.svg" country="Czechia" codec="MP3" homepage="https://www.slobodnaevropa.org/",Radio Slobodna Evropa
 https://n08.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABikFH4NsAib8tua7OjeefLg
-#EXTINF:0,ELLIS country="Czechia" countrycode="CZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="english" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://revenge.neocities.org/",ELLIS
 http://stream.laut.fm/ellis
-#EXTINF:0,Rádio Povádka country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" homepage="https://radia.cz/radia/radio-povidka",Rádio Povádka
 https://ice3.radia.cz/povidka128.mp3
-#EXTINF:0,Крым Реалии (rus， ukr) (official stream) country="Czechia" countrycode="CZ" language="russian,ukrainian" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="russian,ukrainian" tvg-logo="https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png" country="Czechia" codec="MP3" stream_type="generic" homepage="https://ru.krymr.com/",Крым Реалии (rus, ukr) (official stream)
 https://stream.radiojar.com/wm9sntcpn3quv
-#EXTINF:0,Rádio DNB TV country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="http://www.abradio.cz/radio/71/drumandbass-radio-shadowbox/",Rádio DNB TV
 https://ice3.abradio.cz/shadowbox128.mp3
-#EXTINF:0,Kiss Hady country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="http://www.kisshady.cz/",Kiss Hady
 http://icecast8.play.cz/kisshady128.mp3
-#EXTINF:0,LA RADIO PLUS ANNECY country="Czechia" countrycode="CZ" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://www.laradioplus.com/media/option/thumb/69x54_logo-laradioplus-88602.webp" country="Czechia" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://www.laradioplus.com/",LA RADIO PLUS ANNECY
 https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
-#EXTINF:0,Rádio 7 32kb country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="32" stream_type="mp3_direct" homepage="https://radio7.cz/",Rádio 7 32kb
 http://icecast1.play.cz:8000/radio7cz32.mp3
-#EXTINF:0,Radia.cz - Fire country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC" stream_type="aac_direct" tags="ambient" homepage="https://radia.cz/",Radia.cz - Fire
 https://ice2.radia.cz/relax-fire64.aac
-#EXTINF:0,MOI Web Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="320" stream_type="generic" tags="funk disco jazz" homepage="https://www.radiob.cz",MOI Web Radio
 http://everestcast.streams.ovh:1560/stream
-#EXTINF:0,Radio Bullet country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="320" stream_type="generic" tags="Various" homepage="https://www.radiob.cz",Radio Bullet
 http://cast.accessweb.be:4090/stream
-#EXTINF:0,Coni-OnAir Web Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="soul jazz" homepage="https://www.radiob.cz",Coni-OnAir Web Radio
 http://streams.radiomast.io/01fc3a97-3029-4f16-aa3e-ef242b042ff5
-#EXTINF:0,Play 4 You Web Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" tags="pop rock dance italiana" homepage="https://www.radiob.cz",Play 4 You Web Radio
 http://sr11.inmystream.it:8089/autodj
-#EXTINF:0,Webradio Béthanie country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="320" stream_type="generic" tags="louanges amp parole biblique" homepage="https://www.radiob.cz",Webradio Béthanie
 http://webradiobethanie.fr:1880/stream
-#EXTINF:0,Radio Briviesca country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="256" stream_type="generic" tags="Various" homepage="https://www.radiob.cz",Radio Briviesca
 http://topradio.uno:8084/stream
-#EXTINF:0,Luc Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/573/luc-radio.272c4417.png" country="Czechia" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.lucradio.com/",Luc Radio
 https://cast1.torontocast.com:3800/stream
-#EXTINF:0,Studiorock Max Variety country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="320" stream_type="generic" tags="pop adult hits" homepage="http://www.rockmax.cz/",Studiorock Max Variety
 http://kathy.torontocast.com:2980/stream
-#EXTINF:0,Bird Dog's Classic Country Radio country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" bitrate="128" stream_type="generic" tags="classic country" homepage="https://www.countryradio.cz",Bird Dog's Classic Country Radio
 http://s5.citrus3.com:8006/stream
-#EXTINF:0,GenWave Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://genwave-radio.com/static/uploads/browser_icon/192.1766877076.png" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" homepage="https://genwave-radio.com/public/genwave",GenWave Radio
 https://genwave-radio.com/listen/genwave/radio.mp3
-#EXTINF:0,Lafamilia-Radio Country country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="various" homepage="https://www.countryradio.cz",Lafamilia-Radio Country
 http://media1.lafamilia-radio.de:8500/90s.mp3
-#EXTINF:0,korinthos web radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="ellinikos laikos stathmos" homepage="https://www.radiob.cz",korinthos web radio
 http://168.119.74.185:9550/autodj
-#EXTINF:0,Ultimate Oldies Radio country="Czechia" countrycode="CZ" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC+" bitrate="320" stream_type="generic" homepage="http://www.oldiesradio.cz/",Ultimate Oldies Radio
 http://puma.streemlion.com:1780/stream
-#EXTINF:0,Crazy Rádio country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="https://www.crazyradio.cz/templates/dd_club_39/favicon.ico" country="Czechia" codec="MP3" bitrate="192" stream_type="icecast" homepage="https://www.crazyradio.cz/",Crazy Rádio
 http://live.topradio.cz:8000/crazy128
-#EXTINF:0,True Life in God Radio Czech country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-logo="https://stream.tligradio.org/favicon.ico" country="Czechia" codec="MP3" tags="spiritual",True Life in God Radio Czech
 https://stream.tligradio.org/listen/czech/radio.mp3
-#EXTINF:0,Radio Bautista Redención country="Czechia" countrycode="CZ" codec="AAC+"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC+" bitrate="48" stream_type="generic" tags="bautista" homepage="https://www.radiob.cz",Radio Bautista Redención
 http://c32.radioboss.fm:8462/autodj
-#EXTINF:0,Dance Club FM country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="dance" homepage="https://radia.cz/seznam-radii",Dance Club FM
 http://mp3stream4.abradio.cz/dance128.mp3
-#EXTINF:0,87.3 Tomb Radio country="Czechia" countrycode="CZ" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="MP3" bitrate="128" stream_type="generic" tags="rock" homepage="https://www.radiob.cz",87.3 Tomb Radio
 http://radio.tombnetwork.ca:18278/stream
-#EXTINF:0,Signál Rádio Brno country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="oldies,pop" homepage="http://www.signalradio.cz/",Signál Rádio Brno
 http://icecast6.play.cz/signal-brno128.mp3
-#EXTINF:0,Samson country="Czechia" countrycode="CZ" language="czech" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="AAC" bitrate="128" stream_type="icecast" homepage="https://radiosamson.cz/content/text/cz/",Samson
 http://icecast2.play.cz:8000/samsonfm128aac
-#EXTINF:0,Retro Music TV - 0 - Czechia - pop - retro - tv country="Czechia" countrycode="CZ"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" tags="retro",Retro Music TV - 0 - Czechia - pop - retro - tv
 http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist w627639048.m3u8
-#EXTINF:0,Óčko country="Czechia" countrycode="CZ" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,pop" homepage="https://ocko.tv/",Óčko
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
-#EXTINF:0,Óčko Expres country="Czechia" countrycode="CZ" language="czech" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music" homepage="https://ocko.tv/",Óčko Expres
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8
-#EXTINF:0,Rádio Applaus country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" country="Czechia" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="http://www.radioapplaus.com/",Rádio Applaus
 http://mp3stream3.abradio.cz/applaus128.mp3
-#EXTINF:0,Radia.cz - Sea country="Czechia" countrycode="CZ" codec="AAC"
+#EXTINF:-1 tvg-country="CZ" country="Czechia" codec="AAC" stream_type="aac_direct" homepage="https://radia.cz/",Radia.cz - Sea
 https://ice2.radia.cz/relax-sea64.aac

@@ -1,66 +1,66 @@
 #EXTM3U
 # PACK: 静夜安眠电台包
-#EXTINF:0,Ambient Sleeping Pill country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="256" stream_type="generic" tags="ambient,meditation,sleep" homepage="http://ambientsleepingpill.com/",Ambient Sleeping Pill
 http://radio.stereoscenic.com/asp-h
-#EXTINF:0,Cryosleep country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.echoesofbluemars.org/images/favicon.ico" country="United States" codec="MP3" bitrate="128" stream_type="icecast" tags="ambient,calm,music,nobeat,sleep,space" homepage="http://www.echoesofbluemars.org/cryosleep.php",Cryosleep
 http://streams.echoesofbluemars.org:8000/cryosleep
-#EXTINF:0,SomaFM Groove Salad (128k MP3) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (128k MP3)
 https://ice5.somafm.com/groovesalad-128-mp3
-#EXTINF:0,sleep radio country="New Zealand" countrycode="NZ" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="NZ" tvg-language="english" tvg-logo="https://static.wixstatic.com/media/02acb2_6cce978449504683b9d9a5b6861b25e3.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/02acb2_6cce978449504683b9d9a5b6861b25e3.png" country="New Zealand" codec="MP3" bitrate="256" stream_type="generic" tags="sleep relaxation" homepage="https://www.sleepradio.co.nz/",sleep radio
 http://65.109.81.84:9851/stream
-#EXTINF:0,dinamo.fm sleep country="Turkey" countrycode="TR" language="english,turkish" codec="MP3"
+#EXTINF:-1 tvg-country="TR" tvg-language="english,turkish" tvg-logo="https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg" country="Turkey" codec="MP3" bitrate="320" tags="ambient,chillout,lullaby,sleep,zen" homepage="http://www.dinamo.fm/",dinamo.fm sleep
 http://channels.dinamo.fm/sleep-mp3
-#EXTINF:0,NATURE RADIO SLEEP country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ambient,bird,city,easy listening,forest,italy,meditation,natura,natural,nature,new age,ocean,rain,relax,rome,sleep,soft,suoni" homepage="https://natureradiosleep.weebly.com/",NATURE RADIO SLEEP
 https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
-#EXTINF:0,Positively Sleep Baby -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/ee7a91c9-47e7-4931-9bb3-d35e222c7d71.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,baby,lullaby,piano" homepage="https://play.you.radio/station/1146",Positively Sleep Baby -om
 https://streaming.positivity.radio/pr/sleepbaby/icecast.audio
-#EXTINF:0,SomaFM Groove Salad (128k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="128" stream_type="generic" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (128k AAC)
 https://ice5.somafm.com/groovesalad-128-aac
-#EXTINF:0,SomaFM Groove Salad (HLS FLAC) country="United States" countrycode="US" language="english" hls="1" codec="MP4"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="MP4" hls="1" stream_type="hls" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (HLS FLAC)
 https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
-#EXTINF:0,Radio Art - Guitar for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn.radioart.com/images/channels/138_guitar_for_s-600x400.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="guitar,instrumental,relax,sleep" homepage="https://www.radioart.com/",Radio Art - Guitar for Sleep
 https://air.radioart.online/fGuitar_for_sleep.mp3
-#EXTINF:0,Positively Sleep Classical -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/3176fe92-b3c4-4c03-a69b-85712502e83c.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,classics,sleep" homepage="https://play.you.radio/station/1149",Positively Sleep Classical -om
 https://streaming.positivity.radio/pr/sleepclassical/icecast.audio
-#EXTINF:0,Positively Sleep Max Richter -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/cea14a8d-e13f-4370-9feb-77df48b3b3cc.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,sleep" homepage="https://play.you.radio/station/1148",Positively Sleep Max Richter -om
 https://streaming.positivity.radio/pr/maxrichter/icecast.audio
-#EXTINF:0,ГУСЬ-Релакс country="Russia" countrycode="RU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="RU" tvg-language="english" tvg-logo="https://radiogoose.ru/res/logo/relax.png" country="Russia" codec="AAC" bitrate="128" tags="chillout,easy listening,new age,relax,sleepingpill" homepage="https://radiogoose.ru/relax",ГУСЬ-Релакс
 https://stream4.radiogoose.ru/listen/relax/play
-#EXTINF:0,雨声 country="China" countrycode="CN" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="CN" tvg-language="chinese" tvg-logo="https://zeno.fm/favicon.ico" country="China" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,relax,sleep" homepage="https://zeno.fm/radio/rain-sounds/",雨声
 https://stream.zeno.fm/ckptaagp6x8uv
-#EXTINF:0,Radio Art - Baby Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn.radioart.com/images/channels/140_baby_sleep-600x400.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="baby,instrumental,music,relax,sleep" homepage="https://www.radioart.com/",Radio Art - Baby Sleep
 https://air.radioart.online/fBaby_sleep.mp3
-#EXTINF:0,Luxury Lounge Radio - Late Night， Deep Sleep and Meditation country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" country="Russia" codec="MP3" bitrate="192" stream_type="icecast" tags="chillout,deep sleep,late night,lounge,meditation" homepage="https://lounge.luxury/",Luxury Lounge Radio - Late Night, Deep Sleep and Meditation
 http://188.40.109.114:8000/ices3
-#EXTINF:0,SomaFM Groove Salad (16k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="16" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (16k AAC)
 https://ice1.somafm.com/groovesalad-16-aac
-#EXTINF:0,Brown Noise country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="64" stream_type="generic" tags="ambient,noise,relax,sleep" homepage="http://uk1.internet-radio.com/",Brown Noise
 http://uk1.internet-radio.com:8280/listen.pls&t=.m3u
-#EXTINF:0,Radio Art - Piano for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/137_piano_for_s-600x400.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="classical,piano,sleep" homepage="https://www.radioart.com/",Radio Art - Piano for Sleep
 http://air.radioart.com/fPiano_for_sleep.mp3
-#EXTINF:0,Radio Art - Sleep(2) country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://cdn-profiles.tunein.com/s187594/images/logoq.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ambient,classical sleep,instrumental,sleep" homepage="http://www.radioart.com/",Radio Art - Sleep(2)
 http://air.radioart.com/fSleep.mp3
-#EXTINF:0,Positively Sleep Kids -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/94d1af8b-a87c-49d3-96cd-a6727ac5eaed.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="ambient,kids,sleep" homepage="https://play.you.radio/station/1147",Positively Sleep Kids -om
 https://streaming.positivity.radio/pr/sleepkids/icecast.audio
-#EXTINF:0,Positively Sleep Tones -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/13b4a62d-6af3-4150-b1d6-7bfb768608ef.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="sleep,sleepingpill" homepage="https://play.you.radio/station/1150",Positively Sleep Tones -om
 https://streaming.positivity.radio/pr/sleeptones/icecast.audio
-#EXTINF:0,Calm N Chill Radio country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://cloud-4shg5daq1-hack-club-bot.vercel.app/0calm_n_chill_radio_logo.png" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="calm,chillout,sleep,relax" homepage="https://theresmarty.pages.dev/",Calm N Chill Radio
 https://stream.zeno.fm/yvcddifycietv
-#EXTINF:0,R.SA Das Schnarchnasenradio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" tags="ambient,calm,sleep" homepage="http://www.rsa-sachsen.de/",R.SA Das Schnarchnasenradio
 http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6n88on92%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1787345554
-#EXTINF:0,Positively Sleepy -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/47b15c2e-423c-4648-bb2f-7bef025e5ba4.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="sleep" homepage="https://play.you.radio/station/1151",Positively Sleepy -om
 https://streaming.positivity.radio/pr/posisleepy/icecast.audio
-#EXTINF:0,Alswin Ambient Music country="Netherlands" countrycode="NL" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="NL" tvg-language="english" tvg-logo="https://alswin.nl/favicon.ico" country="Netherlands" codec="AAC" bitrate="64" stream_type="generic" tags="ambient,cinematic,instrumental,meditation,sleep" homepage="https://alswin.nl/music.aspx",Alswin Ambient Music
 https://server7.radio-streams.net/proxy/jwoiiktx/stream
-#EXTINF:0,Radio Art - Lullaby country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/11_Lullaby.jpg" country="Greece" codec="MP3" bitrate="96" tags="absolute music,relax,sleep" homepage="https://www.radioart.com/",Radio Art - Lullaby
 http://air.radioart.com/fLullaby.mp3
-#EXTINF:0,FluxFM traumerei | 64k AAC country="Germany" countrycode="DE" language="german" codec="AAC"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large" country="Germany" codec="AAC" tags="ambient,calm,dream pop,dreamy,electronic,music only,reading,sleep" homepage="https://www.fluxfm.de/channels/145ed775-a18c-4c0c-8153-39f71690f457",FluxFM traumerei | 64k AAC
 https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.aac?quality=1
-#EXTINF:0,Real World Sounds country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://www.internet-radio.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="128" tags="internetradiodotcom,melatonin,realworld,seashellradio,sleepingpill,soundscape,thimbleradio" homepage="https://www.internet-radio.com/",Real World Sounds
 http://uk5.internet-radio.com:8260/;stream
-#EXTINF:0,FluxFM traumerei | 64k MP3 country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large" country="Germany" codec="MP3" tags="ambient,calm,dream pop,dreamy,electronic,music only,reading,sleep" homepage="https://www.fluxfm.de/channels/145ed775-a18c-4c0c-8153-39f71690f457",FluxFM traumerei | 64k MP3
 https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.mp3?quality=1
-#EXTINF:0,SomaFM Groove Salad (64k AAC) country="United States" countrycode="US" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" country="United States" codec="AAC" bitrate="64" tags="ambient,chillout,downtempo,soul,lounge,sleep" homepage="https://somafm.com/groovesalad/",SomaFM Groove Salad (64k AAC)
 https://ice2.somafm.com/groovesalad-64-aac
-#EXTINF:0,Radio Art - Jazz for Sleep country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/131_jazz_for_sl-600x400.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="jazz,relax,ambient,sleep" homepage="https://www.radioart.com/",Radio Art - Jazz for Sleep
 http://air.radioart.com/fJazz_for_sleep.mp3

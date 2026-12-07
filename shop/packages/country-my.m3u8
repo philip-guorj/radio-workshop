@@ -1,136 +1,136 @@
 #EXTM3U
 # PACK: 马来西亚电台包
-#EXTINF:0,Sinar FM country="Malaysia" countrycode="MY" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://radio-online.my/storage/radios/8384/45312/conversions/aKWaLIfLRFuSBriZVWgA3q2vOUg8II-metac2luYXIxMTEucG5n--lg.webp" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music" homepage="https://audio1.syok.my/sinar",Sinar FM
 https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8
-#EXTINF:0,Slow Rock 90' country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FrKtC0NpB5ZmSBUWmZtAUn1sM1w_Owj9kNo-Xuc310Ak%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzg3MzhjNDA0LTMzODItNDgxMC04YWE3LTEwZjE3MjE2ZGRjZC9pbWFnZS8_dXBkYXRlZD0xNzAyNjMxMzU2MDAw.webp&w=750&q=100" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="90s,rock,slow rock" homepage="https://zeno.fm/",Slow Rock 90'
 https://stream.zeno.fm/hiut6cwfoneuv
-#EXTINF:0,THR Gegar Pilihan #1 Pantai Timur country="Malaysia" countrycode="MY" language="Malay" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" tvg-logo="https://cdn-profiles.tunein.com/s3129/images/logod.jpg" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" tags="#1 pilihan pantai timur,entertaining segments,mix genres" homepage="https://gegar.syok.my/",THR Gegar Pilihan #1 Pantai Timur
 https://stream-eu-a.rcs.revma.com/cn0zcqsbv4uvv/36_1nbhrvq7qpz1h02/playlist.m3u8
-#EXTINF:0,Powermix FM country="Malaysia" countrycode="MY" language="師傅傅" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="師傅傅" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="90s trance hiphop house 80s rave eurodance" homepage="https://www.fmmix.cl",Powermix FM
 https://cast.iplayradio.net/listen/powermixfm/stream
-#EXTINF:0,ERA FM country="Malaysia" countrycode="MY" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://www.google.com/url?sa=i&url=https%3A%2F%2Fastromedia.com.my%2Four_brands%2Fdigital-advertising%2Fera%2F&psig=AOvVaw0_msqzV89WfcT2jzgWU5lK&ust=1736822940550000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCls-XX8YoDFQAAAAAdAAAAABAE" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://era.syok.my/",ERA FM
 https://n17a-eu.rcs.revma.com/crec9cmbv4uvv/23_11p2ghidfhj2d02/playlist.m3u8?rj-ttl=5&rj-tok=AAABlF2WiCgAJUPufokb6G0b3Q
-#EXTINF:0,988 FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://www.988.com.my/wp-content/themes/988_web/assets/988-logo.png" country="Malaysia" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://www.988.com.my/on-air/",988 FM
 https://28103.live.streamtheworld.com/988_FMAAC.aac
-#EXTINF:0,Klasik FM 101，1 MHz country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://radioklasik.rtm.gov.my/",Klasik FM 101,1 MHz
 http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3
-#EXTINF:0,TraXXFM [90.3 / 100.1] country="Malaysia" countrycode="MY" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="english" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/traxx-kuala-lumpur.png" country="Malaysia" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://traxxfm.rtm.gov.my/",TraXXFM [90.3 / 100.1]
 https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC
-#EXTINF:0,WAI FM IBAN country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://play-lh.googleusercontent.com/uxM8yNfSSSXXmrI2Jft9Md3V-SrlyBl8XYk1YrnEXykn71l3AK8g8_kjQsFk1lLi-hM=w600-h300-pc0xffffff-pd" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ethnic,local music,news,pop" homepage="https://rtm.gov.my/",WAI FM IBAN
 http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3
-#EXTINF:0,Jei FM Klang Tamil Radio country="Malaysia" countrycode="MY" language="tamil" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="tamil" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="klang,kollywood,malaysia,panpalai,south indian,tamil,tamil music,tamil radio" homepage="http://www.jeifm.com/",Jei FM Klang Tamil Radio
 https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
-#EXTINF:0,Jazz Lounge country="Malaysia" countrycode="MY" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="english" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="320kbps,classic jazz,jazz" homepage="http://shoutcast.flashradio.info/#/Jazz/1292701/",Jazz Lounge
 http://eu8.fastcast4u.com:5068/;
-#EXTINF:0,Kelantan FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/XZGnRuLMS4.jpg" country="Malaysia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="local music,old music,slow rock" homepage="https://kelantanfm.rtm.gov.my/",Kelantan FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac
-#EXTINF:0,Raaga country="Malaysia" countrycode="MY" codec="AAC"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="AAC" stream_type="generic" homepage="https://raaga.syok.my/",Raaga
 https://n06.rcs.revma.com/1ut6qwtbv4uvv
-#EXTINF:0,Nasional FM 88，5 MHz country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://nasionalfm.rtm.gov.my/",Nasional FM 88,5 MHz
 http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3
-#EXTINF:0,Gegar Musik FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://3.bp.blogspot.com/-lnJT1kMFO34/XMbKVtofavI/AAAAAAAAAHY/CarM8YkIw2E9o7QNXD2QF5YG27KfDkxFQCLcBGAs/s1600/received_1034045073452429.png" country="Malaysia" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://gegarmuzikfm.blogspot.com/2018/04/gegarmuzikfm.html?m=1",Gegar Musik FM
 http://167.114.131.90:5316/stream/1/
-#EXTINF:0,REDfm country="Malaysia" countrycode="MY" language="chinese,english" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="chinese,english" tvg-logo="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" country="Malaysia" codec="AAC+" bitrate="64" tags="adult contemporary,oldies,classical,contemporary pop,easy listening,feel good,news,man,mandopop,pop,ambient,rock,top 40" homepage="https://radio.rtm.gov.my/station/red-fm",REDfm
 https://22273.live.streamtheworld.com/RED_FMAAC.aac
-#EXTINF:0,Radio country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" tags="all of edm and all of music,music,rock",Radio
 http://ssl.geckohost.nz:9191/autodj
-#EXTINF:0,FFM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDwIFRZHu0NNH_WMStgQ4YqD6jSgnwQnMbP65ZbEMU8RSF6A1hsBTNbmc&s=10" country="Malaysia" codec="AAC+" bitrate="128" stream_type="generic" tags="alternative,oldies,rock,local music,news,pop rock,hits" homepage="https://www.facebook.com/",FFM
 http://167.114.131.90:5968/ffm
-#EXTINF:0,Sabah FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="https://sabahfm.rtm.gov.my/",Sabah FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac
-#EXTINF:0,KCFM Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="128" stream_type="icecast" tags="ballads,malaysia,malaysian pop,pop,rnb,rock" homepage="http://www.kcfm.org/",KCFM Radio
 http://www.kcfm.org:8000/stream
-#EXTINF:0,DJ DUGEM country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fv0G0z5HIjhNybkdJzkLl4uSR_Fr72eWbKEvZ7eqiM6c%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzQ3YTM4MWQ0LWM2NjgtNGFiNC04NGFmLWU1MTgzZmM0ZTA2NC9pbWFnZS8_dXBkYXRlZD0xNzA0OTgzODcxMDAw.webp&w=750&q=100" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,easy listening,local music,pop,pop rock" homepage="https://zeno.fm/",DJ DUGEM
 https://stream.zeno.fm/ooaqxeogpfdvv
-#EXTINF:0,MyFriends Station country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrUvNKvz5C-uACMOrwvTwbg9MXwZwMHCh5A&usqp=CAU" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="rock,local music,pop rock" homepage="https://myfriendsstation.blogspot.com/",MyFriends Station
 https://cast3.asurahosting.com/proxy/myfriend/stream
-#EXTINF:0,Terengganu FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw" country="Malaysia" codec="AAC+" bitrate="64" stream_type="generic" tags="rock,local government,local music,local radio,pop" homepage="https://terengganufm.rtm.gov.my/",Terengganu FM
 https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC
-#EXTINF:0,Asyik FM country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b3/Asyik_FM_Logo.PNG" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="alternative,local music,pop,pop rock,hits" homepage="https://rtm.gov.my/",Asyik FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3
-#EXTINF:0,GeGar Muzik FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie__OgjMEpFaTgcnehruvZX0UvTWmnEQr1JWK4MJ2HewULVmoSLWT_iRv8v008duMvIIvDD5a-egT6iKOSTmeXhe_Grabae9GUpgvKJBAbu6sW9_wnTRjTgvCmlom_UHeg5Hw5r5WcxCY/s72-c/received_2119351704769153.png" country="Malaysia" codec="AAC+" bitrate="128" stream_type="generic" homepage="http://gegarmuzikfm.blogspot.com/?m=1",GeGar Muzik FM
 https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1
-#EXTINF:0,ILA FM country="Malaysia" countrycode="MY" language="Malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfkBlRKXTqKKyA-0V9Qcaw829xznVjBujAww&usqp=CAU" country="Malaysia" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://ilafm.blogspot.com/",ILA FM
 http://s1.cmesolution.my:5442/
-#EXTINF:0,Radio Rosak country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="AAC+" bitrate="48" stream_type="generic" tags="rock,jazz,pop" homepage="http://radiorosak.com/",Radio Rosak
 https://radiorosak.radioca.st/stream
-#EXTINF:0,goXuan country="Malaysia" countrycode="MY" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://media2.fishtank.my/app_themes/goxuan/assets/images/landscape_goxuan.png" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://goxuan.syok.my/",goXuan
 https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8?rj-ttl=5&rj-tok=AAABkBoH3fsAEu93wxYlLEnxBQ
-#EXTINF:0,Nasheed FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtFms2E4wIYv9qfuFtZQzUBd5RinlGvaN5A&usqp=CAU" country="Malaysia" codec="AAC+" bitrate="128" stream_type="icecast" tags="islamic,islamic music" homepage="https://www.nasyidfm.com/",Nasheed FM
 http://stereo.nasyidfm.com:8000/
-#EXTINF:0,Rentak Pelangi MuzikFM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="http://www.rentakpelangifm.com/favicon.ico" country="Malaysia" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.rentakpelangifm.com/?m=1",Rentak Pelangi MuzikFM
 http://stream.tujuh.my/proxy/rpmfm/stream
-#EXTINF:0,Dunia Muzik FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="AAC+" bitrate="128" stream_type="generic" tags="oldies,rock" homepage="https://xat.com/duniamuzikfm",Dunia Muzik FM
 http://185.109.169.80:8009/stream
-#EXTINF:0,Amboi FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib54xrfaC80eyBw6RaeV3k4RJeZWMuBgkSl6yEuBftL4OMEFAoWzNVdxzoFmT7Gifvi_k4O9Gm8oBnqDSdG66ENvUSOIlZxl_SXS8LuTocBjClSuIO5ATe66ecVLYdBUky6RPFc7rfISc/s1600/Logo3+edited.jpg" country="Malaysia" codec="AAC+" bitrate="128" homepage="http://amboifm.blogspot.com/?m=0",Amboi FM
 http://amboifm.iradio.work:8000/stream
-#EXTINF:0,MIB radio country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",MIB radio
 https://stream.zeno.fm/bm557kzmr18uv
-#EXTINF:0,Wadah FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="rock,local music,news,pop" homepage="https://www.facebook.com/",Wadah FM
 https://19183.live.streamtheworld.com/WARNA942FMAAC.aac
-#EXTINF:0,Vision.FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://cdn-radiotime-logos.tunein.com/s84847d.png" country="Malaysia" codec="AAC+" bitrate="48" stream_type="mp3_direct" tags="malaysian pop,music,pop" homepage="http://www.fmradiovision.com/",Vision.FM
 http://cloud.tujuh.my:8018/stream?type=.mp3/
-#EXTINF:0,Gold country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="96" homepage="https://radiomalaysia.net/gold-fm.html",Gold
 https://ss1.audiorama.com.mx:6584/https://radiomalaysia.net/gold-fm.html
-#EXTINF:0,Wheelerz Net Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://play-lh.googleusercontent.com/593oaY3vi9R50zM2fnUvyIPEdaljbnuGbB_95NM1VCCB_09roetib1ont2AvHSSY1A=w600-h300-pc0xffffff-pd" country="Malaysia" codec="MP3" bitrate="320" stream_type="generic" tags="hits,alternative,easy listening,pop,pop rock,rock" homepage="http://www.wheelerzradio.net/",Wheelerz Net Radio
 http://167.114.131.90:5448/stream/
-#EXTINF:0,Alam Seni FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://1.bp.blogspot.com/-HXYprU2Y6L0/YYuqPQufTkI/AAAAAAAAbDs/PGH5B1paV3QGhoGrC4Q-3Ju4fahuGJnUACLcBGAsYHQ/s400/aseni2021.png" country="Malaysia" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="folk" homepage="https://alamsenifm.blogspot.com/",Alam Seni FM
 http://s1.cmesolution.my:6178/stream.mp3
-#EXTINF:0,Gemersik FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7fWHlrzQLf54yfgOeC8pdgj63XSwcXZCFQ&usqp=CAU" country="Malaysia" codec="MP3" bitrate="128" stream_type="icecast" homepage="http://gemersikfm.iradio.work/",Gemersik FM
 http://gemersikfm.iradio.work:8000/;
-#EXTINF:0,LTFM Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="128" stream_type="icecast" tags="ballads,rock,malaysia,malaysian pop,rnb" homepage="http://ltfmonline.com/",LTFM Radio
 http://live.ltfmonline.com:8000/stream
-#EXTINF:0,Impian FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="64" stream_type="generic" tags="rock,etnic" homepage="http://impianfm.blogspot.com/",Impian FM
 http://167.114.131.90:6156/stream/1/
-#EXTINF:0,ALL FM [91.9] country="Malaysia" countrycode="MY" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="english" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FQPWwAYST1PLLnVKiDmft7aU5zIvvnpmWHliin96PyrI%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzA3ZDU5OTIyLTI1NWUtNGJlOS1hNjA3LWY0NzVkOTU5NDMxOS9pbWFnZS8_dXBkYXRlZD0xNzExOTYxNzY3MDAw.webp&w=1920&q=100" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/all-fm-91-9-mhz/",ALL FM [91.9]
 https://stream.zeno.fm/srrbpsu3tbdvv
-#EXTINF:0,Red FM country="Malaysia" countrycode="MY" language="chinese,english" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="chinese,english" tvg-logo="https://zuiai.tv/zb_users/upload/2026/2/2026021770053457_mini.jpg" country="Malaysia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="full service" homepage="https://so.zuiai.tv/link/?s=https://www.rtm.gov.my/",Red FM
 https://22253.live.streamtheworld.com/RED_FMAAC.aac
-#EXTINF:0,ANAstation country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",ANAstation
 https://stream.zeno.fm/tf79rp6qg48uv
-#EXTINF:0,TMM2 FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",TMM2 FM
 https://stream.zeno.fm/mq0pxfsf0chvv
-#EXTINF:0,Stay.FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusYGyHO1SmhC2EZnxiKmaJOrBz0WaYzn04PhKXgJChNkDYFlu5RNxxk3p&s=10" country="Malaysia" codec="MP3" bitrate="192" stream_type="generic" tags="easy listening,hits,jazz,music,pop,soul" homepage="https://stayfm.com/",Stay.FM
 https://stayfm.com:8443/archive
-#EXTINF:0,THR Gegar country="Malaysia" countrycode="MY" language="English, Malay" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-language="English, Malay" tvg-logo="https://n09.rcs.revma.com/favicon.ico" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://gegar.syok.my/",THR Gegar
 https://n09.rcs.revma.com/cn0zcqsbv4uvv/9_1i7eg69ua9k0u02/playlist.m3u8
-#EXTINF:0,Zayan country="Malaysia" countrycode="MY" language="malay" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://zayan.syok.my/",Zayan
 https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8
-#EXTINF:0,Ceritera FM country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7mr6C53XYWJoBsWLkU873LZx6GjruZ4111A&usqp=CAU" country="Malaysia" codec="AAC+" bitrate="128" stream_type="icecast" tags="rock,local music,news,pop" homepage="http://ceriterafm.my/",Ceritera FM
 http://live.ceriterafm.my:8000/
-#EXTINF:0,Radio KPKT country="Malaysia" countrycode="MY" language="malay" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw2Ur73-svkvRxuUP9Ob3WQhspOkLSFHJ8Fg&usqp=CAU" country="Malaysia" codec="AAC+" bitrate="64" stream_type="icecast" tags="adult contemporary,hits,alternative,local government,news,malaysian pop,pop,rap hiphop rnb" homepage="http://radio.kpkt.gov.my/",Radio KPKT
 http://listen.kpkt.gov.my:8000/stream
-#EXTINF:0,Radio Maya Online country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,jazz,latin salsa,music,pop" homepage="https://www.facebook.com/",Radio Maya Online
 http://s1.cmesolution.my:5266/
-#EXTINF:0,LTR FM Radio Music country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://zeno.fm/favicon.ico" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",LTR FM Radio Music
 https://stream.zeno.fm/p1ddt1trwchvv
-#EXTINF:0,Alam MayaFM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="http://www.liveonlineradio.net/wp-content/uploads/2018/02/Alam-MayaFM.jpg" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://alammayafm.blogspot.my/",Alam MayaFM
 http://192.99.8.192:3142/;
-#EXTINF:0,WAI FM Bidayuh country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8pbcoyYJNxHDp-knMnAy2Nolw0_8MjY5DRQ&usqp=CAU" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="oldies,rock,easy listening,jazz,local government,news,pop,pop rock,hits" homepage="https://waifmbidayuh.rtm.gov.my/",WAI FM Bidayuh
 http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
-#EXTINF:0,Repair Segala country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",Repair Segala
 https://stream.zeno.fm/0245ew03ekhvv
-#EXTINF:0,Delima FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" tvg-logo="http://delimafm.blogspot.com/favicon.ico" country="Malaysia" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://delimafm.blogspot.com/",Delima FM
 http://167.114.131.90:5610/;
-#EXTINF:0,FAKHRULNOIR FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://zeno.fm/favicon.ico" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",FAKHRULNOIR FM
 https://stream.zeno.fm/z53ycf1iwhnvv
-#EXTINF:0,Rentak Pelangi Muzik FM country="Malaysia" countrycode="MY" codec="AAC+"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.rentakpelangifm.com/?m=1",Rentak Pelangi Muzik FM
 http://stream.tujuh.my:8006/stream
-#EXTINF:0,gong fm Best of 2000 country="Malaysia" countrycode="MY" codec="AAC"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://frontend.streamonkey.net/favicon.ico" country="Malaysia" codec="AAC" stream_type="generic" tags="pop" homepage="http://www.bestfm.sk",gong fm Best of 2000
 http://frontend.streamonkey.net/gongfm-bestof2000/stream/aacp?aggregator=icecastdirectory
-#EXTINF:0,Langkawi FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://langkawifm.rtm.gov.my/",Langkawi FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3
-#EXTINF:0,Keningau FM country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://keningaufm.rtm.gov.my/",Keningau FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3
-#EXTINF:0,era sarawak country="Malaysia" countrycode="MY" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://n10.rcs.revma.com/favicon.ico" country="Malaysia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://audio1.syok.my/amp-era-kch",era sarawak
 https://n10.rcs.revma.com/bkqfqkrbv4uvv/10_6dkcmkt5m85u02/playlist.m3u8
-#EXTINF:0,CITYPlus FM country="Malaysia" countrycode="MY" language="chinese,mandarin" codec="AAC"
+#EXTINF:-1 tvg-country="MY" tvg-language="chinese,mandarin" tvg-logo="https://cityplusfm.my/wp-content/uploads/2025/07/LOGO_画板-1-300x300.png" country="Malaysia" codec="AAC" stream_type="generic" homepage="https://cityplusfm.my/",CITYPlus FM
 https://stream.rcs.revma.com/9ykdmcawe1bwv
-#EXTINF:0,Lounge Jazz country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="various" homepage="https://www.facebook.com/LCHDJ/",Lounge Jazz
 http://mnlvmradio1.pro-fhi.net:1890/stream
-#EXTINF:0,PBN Radio Nurani country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/",PBN Radio Nurani
 https://stream.zeno.fm/2uyfsr25sm0uv
-#EXTINF:0,..:: REMIX FM ::.. AMG RADIO country="Malaysia" countrycode="MY" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-logo="https://dirxiph.amgradio.ru/favicon.ico" country="Malaysia" codec="MP3" bitrate="128" stream_type="generic" tags="russian hits top40 dance radio amg_radio" homepage="https://www.fmmix.cl",..:: REMIX FM ::.. AMG RADIO
 https://dirxiph.amgradio.ru/RemixFM?dirxiph
-#EXTINF:0,Cats FM country="Malaysia" countrycode="MY" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="MY" tvg-language="english" country="Malaysia" codec="AAC" homepage="https://www.catsfm.my/",Cats FM
 https://stream.rcs.revma.com/51qe53rv0y3vv.m4a

@@ -1,556 +1,556 @@
 #EXTM3U
 # PACK: 塞尔维亚电台包
-#EXTINF:0,Naxi 80e country="Serbia" countrycode="RS" language="english,others,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,others,serbian" tvg-logo="https://www.naxi.rs/filemanager/digital/Digatal%20male%20slike/80e-mala.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="80s" homepage="https://www.naxi.rs/80e",Naxi 80e
 https://naxidigital-80s128ssl.streaming.rs:8042/;
-#EXTINF:0,Hit FM Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://hitfm.rs/wp-content/uploads/2026/01/Hit-FM-logo250px.png" country="Serbia" codec="AAC" stream_type="icecast" tags="serbian music" homepage="http://hitfm.rs/",Hit FM Radio
 http://streaming.hitfm.rs:8000/hit
-#EXTINF:0,РТС - Радио Београд - 1 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="art,culture,music,news,sport,talk" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - 1
 https://rtsradio-live.morescreens.com/RTS_2_001/audio/chunklist.m3u8
-#EXTINF:0,PLAY radio country="Serbia" countrycode="RS" language="english,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://playradio.rs/assets/images/play-navigation.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="pop" homepage="https://www.playradio.rs/",PLAY radio
 https://stream.playradio.rs:8443/play.mp3
-#EXTINF:0,Cool Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://coolradio.rs/images/logo/logo_500x500.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.coolradio.rs/",Cool Radio
 http://176.9.30.66/cool64
-#EXTINF:0,rock beograd country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" tags="rock" homepage="https://rockradio.rs/",rock beograd
 https://edge9.pink.rs/rockstream
-#EXTINF:0,Radio S EX YU country="Serbia" countrycode="RS" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC" bitrate="43" hls="1" stream_type="hls" tags="bosnia,croatia,evergreen,ex-yu,macedonia,montenegro,pop,rock,serbia,slovenia" homepage="https://www.radios.rs/digitalni-radio/36/radio-s-ex-yu",Radio S EX YU
 https://53a7ed211fc32.streamlock.net/asmedia/radio_s_ex_yu/playlist.m3u8
-#EXTINF:0,Radio LOLA country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://player.radiolola.rs/img/CD/cd-lola.png" country="Serbia" codec="MP3" stream_type="mp3_direct" homepage="https://player.radiolola.rs/",Radio LOLA
 http://streaming.tdiradio.com/radiolola.mp3
-#EXTINF:0,Naxi Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.naxi.rs/images/naxi_favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="serbian music" homepage="http://www.naxi.rs/",Naxi Radio
 http://naxi128.streaming.rs:9150/
-#EXTINF:0,Naxi Radio Rock country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="zabavna - rock" homepage="https://www.naxi.rs/",Naxi Radio Rock
 https://naxidigital-rock128ssl.streaming.rs:8182/;
-#EXTINF:0,OK radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.okradio.net/wp-content/uploads/2021/11/ok-logo-m.png" country="Serbia" codec="AAC+" bitrate="128" stream_type="generic" homepage="https://www.okradio.net/",OK radio
 https://sslstream.okradio.net/;?type=http&nocache=8804
-#EXTINF:0,Naxi country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.naxi.rs/files/img/logos/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="naxi,pop,rock,serbian music,zabavna" homepage="https://www.naxi.rs/",Naxi
 https://naxi128ssl.streaming.rs:9152/
-#EXTINF:0,UnderGRAND Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://img.sedoparking.com/templates/logos/sedo_logo.png" country="Serbia" codec="MP3" bitrate="320" stream_type="generic" tags="alternative,blues,funk,rock,jazz,metal,post rock,punk,underground" homepage="https://undergrandradio.dotkomsite.com/",UnderGRAND Radio
 http://stream.zeno.fm/rp1swb5pgzzuv
-#EXTINF:0,Pink Radio country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.pinkradio.rs/favicon.ico" country="Serbia" codec="UNKNOWN" bitrate="964" hls="1" stream_type="hls" tags="folk" homepage="http://www.pinkradio.rs/",Pink Radio
 http://edge1.pink.rs:1935/radiopinkfta/pink61.smil/playlist.m3u8
-#EXTINF:0,Radio Beograd 202 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" tags="mix - national" homepage="http://www.radiobeograd.rs/",Radio Beograd 202
 https://rtsradio-live.morescreens.com/RTS_2_004/playlist.m3u8
-#EXTINF:0,Radio Stari Grad country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.rsg.rs/",Radio Stari Grad
 https://stream.rsg.rs/live/
-#EXTINF:0,TDI BEZ REKLAMA country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://tdiradio.com/wp-content/uploads/2022/05/TDI-crna-Logo-png-e1647953245156.png" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hits,oldies,pop rock" homepage="https://tdiradio.com/",TDI BEZ REKLAMA
 https://streaming.tdiradio.com/tdiradiobezreklama.mp3
-#EXTINF:0,Naxi Kids Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" tags="kids",Naxi Kids Radio
 https://naxidigital-kids128ssl.streaming.rs:8052/;
-#EXTINF:0,Cool Radio Serbia country="Serbia" countrycode="RS" language="english,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://coolradio.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="320" stream_type="generic" tags="hits,oldies,pop,rock" homepage="https://coolradio.rs/",Cool Radio Serbia
 http://live.coolradio.rs/cool320
-#EXTINF:0,Radio S2 country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/footerlogo/s2.png" country="Serbia" codec="AAC+" bitrate="64" tags="pop,zabavna" homepage="https://www.radios.rs/",Radio S2
 https://stream.radios.rs:9002/;
-#EXTINF:0,Radio Karolina country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://player.karolina.rs/img/CD/cd-karolina.png" country="Serbia" codec="MP3" stream_type="mp3_direct" homepage="https://player.karolina.rs/",Radio Karolina
 https://streaming.karolina.rs/karolina.mp3
-#EXTINF:0,Naxi Cafe Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/cafe",Naxi Cafe Radio
 https://naxidigital-cafe128ssl.streaming.rs:8022/;
-#EXTINF:0,TDI Radio CRNA GORA country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://player.tdiradio.com/wp-content/uploads/sites/10/2025/06/TDI-CRNAGORA.jpg" country="Serbia" codec="MP3" tags="pop - house - dance" homepage="https://player.tdiradio.com/?station=tdi-cg",TDI Radio CRNA GORA
 https://streaming.tdiradio.com/crnagora.mp3
-#EXTINF:0,Radio Nostalgija country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.nostalgija.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="oldies" homepage="http://www.nostalgija.rs/",Radio Nostalgija
 http://nostalgie128.streaming.rs:9250/
-#EXTINF:0,Radio Morava country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct",Radio Morava
 https://e3.radiomorava.rs/radio/8000/radiomorava128.mp3
-#EXTINF:0,NAŠ MM Radio 97.8 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://nasradiomm.com/wp-content/uploads/2023/12/cropped-logo-nas-radio-MM-png.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk,pop" homepage="https://nasradiomm.com/",NAŠ MM Radio 97.8
 https://radio.dukahosting.com:7045/stream
-#EXTINF:0,РТС - Радио Београд - Рокенролер country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,rock" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - Рокенролер
 https://rtsradio-live.morescreens.com/RTS_2_006/audio/chunklist.m3u8
-#EXTINF:0,Dženarika country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" tags="zabavna - narodna - mix - ex-yu" homepage="http://www.dzenarika.net/",Dženarika
 http://stream.dzenarika.net:8000/stream
-#EXTINF:0,TDI Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC" stream_type="icecast" tags="club,pop,top 40" homepage="http://www.tdiradio.com/",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
-#EXTINF:0,Karolina country="Serbia" countrycode="RS" language="serbian" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC" stream_type="icecast" tags="lounge,music" homepage="http://karolina.rs/",Karolina
 http://streaming.karolina.rs:8000/karolina
-#EXTINF:0,Tempo Naxi Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" homepage="https://temporadio.rs/",Tempo Naxi Radio
 https://tempo.ipradio.rs:9034/
-#EXTINF:0,Naxi Ex-Yu Rock Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/",Naxi Ex-Yu Rock Radio
 http://naxidigital-exyurock128.streaming.rs:8400/
-#EXTINF:0,Radio Ritam Srca country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="narodna - folk" homepage="https://www.radioritamsrca.com/uzivo",Radio Ritam Srca
 https://s4.radio.co/s0f65dad2d/listen
-#EXTINF:0,Super FM Beograd country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://superfm.rs/",Super FM Beograd
 https://onair.superfm.rs/superfm.mp3
-#EXTINF:0,JAT Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="mp3_direct" tags="pop" homepage="https://radiojat.rs/",JAT Radio
 https://streaming.radiojat.rs/radiojat.mp3
-#EXTINF:0,Radio S Rock Ballads country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/RockBalads1000px%20(1).png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="2000s,80s,90s,rock,rock ballads" homepage="https://www.radios.rs/digitalni-radio/59/rock-ballads",Radio S Rock Ballads
 https://stream.radios.rs:9058/stream
-#EXTINF:0,Radio S 2000-te Folk country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/2000-te%20Folk1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="2000s folk,folk" homepage="https://www.radios.rs/digitalni-radio/61/2000-te-folk",Radio S 2000-te Folk
 https://stream.radios.rs:9060/stream
-#EXTINF:0,RADIO AS FM country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radioas.fm/favicon.ico" country="Serbia" codec="MP3" bitrate="128" tags="dance,hits,pop,top 40" homepage="https://radioas.fm/",RADIO AS FM
 https://asfmonair-masterasfm.radioca.st/stream
-#EXTINF:0,Radio VIP country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" tags="world,manele si petrecere,muzica de petrecere,petrecere" homepage="http://www.radiovip.info/",Radio VIP
 http://vip128.streaming.rs:8110/
-#EXTINF:0,Radio S4 country="Serbia" countrycode="RS" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.radios.rs/media/footerlogo/s4.png" country="Serbia" codec="AAC" bitrate="43" hls="1" stream_type="hls" tags="dance,house,pop,rock" homepage="https://www.radios.rs/radio/21/radio-s4",Radio S4
 https://53a7ed211fc32.streamlock.net/asmedia/gradski/playlist.m3u8
-#EXTINF:0,Radio S3 Južni country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" homepage="https://www.radios.rs/digitalni-radio/20/juzni",Radio S3 Južni
 https://stream.radios.rs:9038/;*.mp3
-#EXTINF:0,Lotel2 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://lotel.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://lotel.rs/",Lotel2
 https://s1.skeletor.rs/lotel
-#EXTINF:0,Radio S3 Trap And Rap country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/images/radios/favicon/apple-icon-120x120.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="narodna - mix - rap - trap" homepage="https://www.radios.rs/",Radio S3 Trap And Rap
 https://stream.radios.rs:9030/;
-#EXTINF:0,OK Radio Prelo country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.okradio.net/wp-content/uploads/2021/11/ok-logo-m.png" country="Serbia" codec="AAC+" bitrate="128" stream_type="mp3_direct" homepage="https://www.okradio.net/prelo/",OK Radio Prelo
 http://live.okplus.rs:8050/;*.mp3
-#EXTINF:0,Naxi EXYU rock country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.naxi.rs/favicon.ico" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" tags="exyu,rock" homepage="https://www.naxi.rs/live",Naxi EXYU rock
 http://naxidigital-exyurock48.streaming.rs:8405/
-#EXTINF:0,Naxi Boem Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/boem",Naxi Boem Radio
 https://naxidigital-boem128ssl.streaming.rs:8162/;
-#EXTINF:0,Naxi House Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/house",Naxi House Radio
 https://naxidigital-house128ssl.streaming.rs:8002/;
-#EXTINF:0,Radio S3 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="http://www.radios3.rs/",Radio S3
 http://edge-rs-01.maksnet.tv/asmedia/pingvin/chunklist_w12686921.m3u8
-#EXTINF:0,SKC country="Serbia" countrycode="RS" language="serbian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC" bitrate="52" hls="1" tags="serbia" homepage="https://skc.fm/",SKC
 https://skc.fm/hls/skc_radio/live.m3u8
-#EXTINF:0,Radio Sremac 102.7 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radiosremac.rs/wp-content/uploads/2025/05/radio-sremac-portal-2.png" country="Serbia" codec="MP3" bitrate="256" tags="folk music,pop music" homepage="https://radiosremac.rs/",Radio Sremac 102.7
 https://mpc2.mediacp.eu:8282/sremac
-#EXTINF:0,BB Radio Sombor country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://bbradio.co.rs/assets/img/logo.png" country="Serbia" codec="MP3" bitrate="256" stream_type="generic" tags="folk" homepage="https://bbradio.co.rs/",BB Radio Sombor
 https://mhpanel.mediahosting025.com/radio/8383/;
-#EXTINF:0,Yu Eco Subotica 100.6 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://yueco.rs/wp-content/uploads/2022/11/logo-white.png" country="Serbia" codec="MP3" bitrate="128" tags="pop,rock" homepage="https://yueco.rs/",Yu Eco Subotica 100.6
 https://s1.skeletor.rs/yueco
-#EXTINF:0,Radio S3 Folk stars country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/images/radios/favicon/apple-icon-120x120.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="folk" homepage="https://www.radios.rs/",Radio S3 Folk stars
 https://stream.radios.rs:9024/;
-#EXTINF:0,Radio S Rock country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Rock-500px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="rock" homepage="https://www.radios.rs/digitalni-radio/12/s-rock",Radio S Rock
 https://stream.radios.rs:9032/stream
-#EXTINF:0,KISS FM EX YU country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="pop rock,rock" homepage="https://zeno.fm/radio/kiss-fm-ex-yu/",KISS FM EX YU
 https://stream.zeno.fm/abn3hm6w768uv
-#EXTINF:0,Radio IN Beograd country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radioinbeograd.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="64" stream_type="generic" tags="folk,music,pop,world" homepage="https://www.radioinbeograd.rs/",Radio IN Beograd
 https://radio3-64ssl.streaming.rs:9212/;*.mp3
-#EXTINF:0,Radio S Južni country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Juzni-500px.png" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" tags="folk" homepage="https://www.radios.rs/digitalni-radio/20/juzni",Radio S Južni
 https://stream.radios.rs:9038/stream
-#EXTINF:0,RTV - Radio Novi Sad 3 country="Serbia" countrycode="RS" language="bulgarian,carpatho-rusyn,croatian,czech,german,macedonian,romani,romanian,slovak,ukrainian" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="bulgarian,carpatho-rusyn,croatian,czech,german,macedonian,romani,romanian,slovak,ukrainian" country="Serbia" codec="MP3" bitrate="96" hls="1" stream_type="hls" tags="ethnic programming,minority,multilingual,public radio" homepage="https://www.rtv.rs/sr_ci/program/program-na-jezicima-nacionalnih-zajednica",RTV - Radio Novi Sad 3
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
-#EXTINF:0,Radio Subotica 104.4 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.vojvodjanski.com/mediji/3_tvsubotica.jpg" country="Serbia" codec="MP3" bitrate="128" tags="folk music,pop music" homepage="https://www.vojvodjanski.com/tvsubotica",Radio Subotica 104.4
 https://vojvodjanski.com/radiosubotica
-#EXTINF:0,Folk Radio Beograd country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Folk Radio Beograd
 http://usa6.fastcast4u.com:5010/stream
-#EXTINF:0,Radio 021 country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="80" stream_type="generic" homepage="https://radio021.rs/",Radio 021
 https://radio.dukahosting.com/8006/stream
-#EXTINF:0,DENSOMANIAK Radio country="Serbia" countrycode="RS" language="english,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.densomaniak.com/wp-content/uploads/2020/02/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="90s,devedesete" homepage="https://www.densomaniak.com/",DENSOMANIAK Radio
 https://stream.iradio.pro/proxy/densomaniak?mp=/stream
-#EXTINF:0,Radio Delta 31 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.radio-delta.com/forum/delta1.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="narodna - folk" homepage="http://www.radio-delta.com/forum/",Radio Delta 31
 https://cast4.asurahosting.com/proxy/dejan/stream
-#EXTINF:0,Radio S Gym country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Gym1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,electronic,gym,pop,rock,strana,upbeat,urban" homepage="https://www.radios.rs/digitalni-radio/68/gym",Radio S Gym
 https://stream.radios.rs:9068/stream
-#EXTINF:0,Radio Banker country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="rock - pop-rock" homepage="https://radiobanker.rs/",Radio Banker
 http://banker96-naxinacional.streaming.rs:8540/;
-#EXTINF:0,Radio Šumadinac country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic" tags="zabavna - narodna" homepage="https://www.radiosumadinac.org/forum.php",Radio Šumadinac
 https://media.srb-streaming.com/stream/radio-sumadinac-uzivo
-#EXTINF:0,Zrenjanin 103.6 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radiozrenjanin.rs/wp-content/uploads/2024/11/LOGO-RADIO-ZRENJANIN.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="exyu,folk" homepage="https://radiozrenjanin.rs/",Zrenjanin 103.6
 https://radio.dukahosting.com:7031/stream
-#EXTINF:0,Psychedelic Travel Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://ptpimg.me/ibo76q.png" country="Serbia" codec="MP3" stream_type="generic" tags="forest psytrance,progressive psytrance,rock,psytrance,trance" homepage="https://www.instagram.com/dj_alchemist_official",Psychedelic Travel Radio
 https://e20.yesstreaming.net:6148/stream
-#EXTINF:0,Nostalgie Radio Belgrade - 105，2 Mhz country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://nostalgija.rs/wp-content/uploads/2019/08/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.nostalgija.rs/",Nostalgie Radio Belgrade - 105,2 Mhz
 https://nostalgie128ssl.streaming.rs:9252/;stream.mp3
-#EXTINF:0,OK Prelo Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="narodna - krajiska" homepage="http://www.okradio.net/",OK Prelo Radio
 https://stream.okplus.rs/listen/prelo/radio.mp3
-#EXTINF:0,Zeleni Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://zeleniradio.zelenidogovor.org/static/uploads/zeleni-cover.png" country="Serbia" codec="MP3" homepage="https://zeleniradio.zelenidogovor.org/public/zeleni_radio",Zeleni Radio
 https://zeleniradio.zelenidogovor.org/listen/zeleni_radio/radio.mp3
-#EXTINF:0,Bum Bum Radio country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://bumbumradio.rs/wp-content/uploads/2024/05/bum-bum-radio-logo-beograd.jpg" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://bumbumradio.rs/",Bum Bum Radio
 https://bumbum.nlnet.rs:8443/bumbum?download=false
-#EXTINF:0,Radio Levač country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://radiolevac.rs/wp-content/uploads/2019/04/logo150radiolevac.png" country="Serbia" codec="MP3" bitrate="256" stream_type="generic" tags="folk" homepage="https://radiolevac.rs/",Radio Levač
 http://213.239.205.210:8046/index.html/
-#EXTINF:0,Radio 4P Narodna Muzika country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png" country="Serbia" codec="MP3" bitrate="320" stream_type="generic" homepage="https://onlineradiobox.com/rs/bgdfolk4/?lang=en",Radio 4P Narodna Muzika
 http://server4p.com:8002/stream
-#EXTINF:0,Radio Kolo country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radiokolo.net/favicon.ico" country="Serbia" codec="MP3" bitrate="320" stream_type="generic" homepage="https://radiokolo.net/",Radio Kolo
 https://mars.streamerr.co/8280/stream
-#EXTINF:0,Radio Studio B country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://studiob.rs/wp-content/uploads/2016/05/favicon-194x194-102x102.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="jazz,news,urban" homepage="http://studiob.rs/",Radio Studio B
 http://radio.studiob.rs:8004/
-#EXTINF:0,RTV - Radio Novi Sad 1 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="224" hls="1" stream_type="hls" tags="public radio" homepage="https://www.rtv.rs/sr_ci/program/program-na-srpskom-jeziku",RTV - Radio Novi Sad 1
 http://212.200.230.50:1935/rns1/prviprogram/livestream/stream.m3u8
-#EXTINF:0,Fan Radio Bajina Bašta country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.rem.rs/uploads/attachment/pruzalac/923/thumb_fan_radio_bajina_ba_ta.jpg.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://www.facebook.com/fanradiobb/?locale=sr_RS",Fan Radio Bajina Bašta
 http://stream.fanradio.info:9000/
-#EXTINF:0,Radio S Folk Stars country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Folk-Stars-500px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="folk,serbian music" homepage="https://www.radios.rs/digitalni-radio/19/folk-stars",Radio S Folk Stars
 https://stream.radios.rs:9024/stream
-#EXTINF:0,Radio S Lounge country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Lounge1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="chillout,domaca,lounge,soft electronic,strana" homepage="https://www.radios.rs/digitalni-radio/63/lounge",Radio S Lounge
 https://stream.radios.rs:9062/stream
-#EXTINF:0,Radio S Chill country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Chill1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="ambient,chillout,domaca,pop,relax,rock,strana" homepage="https://www.radios.rs/digitalni-radio/15/chill",Radio S Chill
 https://stream.radios.rs:9066/stream
-#EXTINF:0,Kiss FM Narodni country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://zeno.fm/radio/kiss-fm-narodni/",Kiss FM Narodni
 https://stream.zeno.fm/q8252338t68uv
-#EXTINF:0,Big Noise country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://files.catbox.moe/omnh8e.png" country="Serbia" codec="MP3" bitrate="128" tags="rock" homepage="http://bignoise.club/",Big Noise
 http://radio.bignoise.club:8000/nonstop
-#EXTINF:0,Radio Trstenik 94.2 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.rtvtrstenik.rs/media/2019/02/rtv-trstenik-logo.png" country="Serbia" codec="MP3" bitrate="128" tags="pop,rock" homepage="https://www.rtvtrstenik.rs/",Radio Trstenik 94.2
 http://stream.unlimited.rs:8091/;stream.mp3
-#EXTINF:0,vajdaságretro country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="192" tags="oldies & retro hits 70s 80s 90s 00s" homepage="https://www.vajdasagretro.com/",vajdaságretro
 https://sp1.19cloudsnetwork.gr/8032/stream
-#EXTINF:0,BANKER country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radiobanker.rs/wp-content/uploads/2018/11/cropped-BANKER-radio-LOGO-512px-270x270.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiobanker.rs/",BANKER
 http://banker96-naxinacional.streaming.rs:8540/
-#EXTINF:0,Radio Šumadinac Južni Vetar country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="narodna - folk" homepage="https://www.radiosumadinac.org/forum.php",Radio Šumadinac Južni Vetar
 https://media.srb-streaming.com/stream/radio-sumadinac-juzni
-#EXTINF:0,Radio S Starogradski country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Starogradski500px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="kafanska,starogradska,tamburasi" homepage="https://www.radios.rs/digitalni-radio/65/starogradski",Radio S Starogradski
 https://stream.radios.rs:9064/stream
-#EXTINF:0,Lolipop country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://llp.rs/assets/logo.png" country="Serbia" codec="MP3" bitrate="128" tags="pop folk" homepage="https://llp.rs/",Lolipop
 https://streaming.tdiradio.com/lollipop.mp3
-#EXTINF:0,Radio Tavor country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://eparhijabacka.info/favicon.ico" country="Serbia" codec="MP3" bitrate="128" tags="christian,orthodox church" homepage="https://eparhijabacka.info/",Radio Tavor
 http://radio.eparhijabacka.info:8000/RadioTavor
-#EXTINF:0,Radio S Kids country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Kids-350x350px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="kids" homepage="https://www.radios.rs/digitalni-radio/7/radio-s-kids",Radio S Kids
 https://stream.radios.rs:9022/stream
-#EXTINF:0,Radio S Cafe country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Cafe-500px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="cafe" homepage="https://www.radios.rs/digitalni-radio/13/s-cafe",Radio S Cafe
 https://stream.radios.rs:9012/stream
-#EXTINF:0,Radio S 80e country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/500px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="80s" homepage="https://www.radios.rs/digitalni-radio/48/80-e",Radio S 80e
 https://stream.radios.rs:9036/stream
-#EXTINF:0,Radio Balkan Narodna country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radiobalkan.live/assets/icons/favicon.png" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radiobalkan.live/",Radio Balkan Narodna
 https://radiobalkan.live/radio/live/narodna.mp3
-#EXTINF:0,Radio Šumadija Aranđelovac country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.rtvsumadija.com/wp-content/uploads/2016/01/logo-tv-sumadija.png" country="Serbia" codec="MP3" bitrate="128" tags="folk,pop" homepage="http://www.rtvsumadija.com/",Radio Šumadija Aranđelovac
 https://media.srb-streaming.com/stream/radio-sumadija
-#EXTINF:0,Radio S XTRA country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.radiofm.rs/images/radio/sxtra-big.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" homepage="http://www.radios.rs/",Radio S XTRA
 https://stream.radios.rs:9026/;*.mp3
-#EXTINF:0,Radio Vrnjačka Banja country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://rtvvrnjackabanja.com/wp-content/themes/vrt/assets/img/VRT-logo-2024.png" country="Serbia" codec="MP3" bitrate="128" tags="pop,rock" homepage="https://rtvvrnjackabanja.com/",Radio Vrnjačka Banja
 https://live.rtvvrnjackabanja.com/rvb.mp3
-#EXTINF:0,РТС - Радио Београд - Плетеница country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,native" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - Плетеница
 https://rtsradio-live.morescreens.com/RTS_2_005/audio/chunklist.m3u8
-#EXTINF:0,Resavski radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://www.resavski.rs/",Resavski radio
 https://e3.radiomorava.rs/radio/8010/resavskiradio128.mp3
-#EXTINF:0,Radio Balkan Zabavna country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radiobalkan.live/",Radio Balkan Zabavna
 https://radiobalkan.live/radio/live/zabavna.mp3
-#EXTINF:0,Naxi Kids country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" tags="kids",Naxi Kids
 https://naxidigital-kids128ssl.streaming.rs:8052/
-#EXTINF:0,Radio Kruševac 93.2 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.rtk.rs/wp-content/uploads/2025/05/logoTrans.png" country="Serbia" codec="MP3" bitrate="96" tags="folk,pop music" homepage="https://www.rtk.rs/",Radio Kruševac 93.2
 https://krusevac.ipradio.rs:9014/;stream.mp3
-#EXTINF:0,RADIO.D59B country="Serbia" countrycode="RS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english" tvg-logo="https://www.radio.d59b.com/h-content/uploads/2019/01/cropped-favicon-color-180x180.png" country="Serbia" codec="MP3" stream_type="generic" homepage="https://www.radio.d59b.com/",RADIO.D59B
 http://n10.radiojar.com/gn6dqzhf9mzuv
-#EXTINF:0,Pink sr country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="192" homepage="https://edge9.pink.rs/pinkstream",Pink sr
 https://edge9.pink.rs/pinkstream
-#EXTINF:0,Naxi Clubbing Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/clubbing",Naxi Clubbing Radio
 https://naxidigital-clubbing128ssl.streaming.rs:8092/;
-#EXTINF:0,Internet Radio Pingvin country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="64" stream_type="generic" tags="pop - zabavna - mix" homepage="https://www.radiopingvin.com/",Internet Radio Pingvin
 https://uzivo.radiopingvin.com/domaci1
-#EXTINF:0,Radio Požega 94.7 country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://cdn.onlineradiobox.com/img/l/7/66827.v16.png" country="Serbia" codec="AAC+" bitrate="64" tags="pop,rock" homepage="https://radiopozega.rs/",Radio Požega 94.7
 https://radio.dukahosting.com:7033/
-#EXTINF:0,Nas Radio 107，80 Zabalj country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://nasradio.rs/wp-content/uploads/2020/06/cropped-Logotipovi-za-radio1078-2.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://nasradio.rs/",Nas Radio 107,80 Zabalj
 https://radio.dukahosting.com:7043/
-#EXTINF:0,Radio Starcevo country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtvstarcevo.in.rs/wp-content/uploads/2021/11/cropped-cropped-LogoMakr_6BC2kZ-copy.png" country="Serbia" codec="AAC+" bitrate="320" stream_type="generic" tags="vlaska uzivo" homepage="http://www.rtvstarcevo.in.rs/",Radio Starcevo
 http://mpc2.mediacp.eu:8350/stream
-#EXTINF:0,Domus Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://domusradio.com/wp-content/uploads/2025/12/domus_favicon_new2.png" country="Serbia" codec="MP3" bitrate="256" stream_type="generic" tags="alternative,local music" homepage="https://domusradio.com/",Domus Radio
 https://libretime.domusradio.com/icecast/main
-#EXTINF:0,Radio SKAY country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://www.radioskay.com/favicon.ico" country="Serbia" codec="MP3" bitrate="192" stream_type="icecast" tags="zabavna - folk" homepage="http://www.radioskay.com/",Radio SKAY
 http://185.119.89.63:8000/;
-#EXTINF:0,Radio Futog Krajina country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.uzivoradio.net/wp-content/uploads/2023/05/futog-krajina.jpg" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="folk" homepage="https://www.radiofutog.rs/",Radio Futog Krajina
 https://centova.dukahosting.com/proxy/futog/stream
-#EXTINF:0,Bela Crkva country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="http://radiobelacrkva.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk,zabavna" homepage="http://radiobelacrkva.rs/",Bela Crkva
 http://belacrkva32.streaming.rs:8140/
-#EXTINF:0,Radio Novosti Ex-Yu country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radionovosti.com/favicon.ico" country="Serbia" codec="MP3" bitrate="140" stream_type="generic" tags="pop - zabavna - rock - mix - ex-yu" homepage="https://radionovosti.com/",Radio Novosti Ex-Yu
 http://novosti.radiostreaming.rs/novosti2
-#EXTINF:0,Radio S Pop & Rock country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Pop-and-Rock-350x350px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="pop rock,rock" homepage="https://www.radios.rs/digitalni-radio/8/radio-s-poprock",Radio S Pop & Rock
 https://stream.radios.rs:9028/stream
-#EXTINF:0,Radio S Pop Ballads country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/PopBalads1000px%20(1).png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,nostalgic,pop ballads,romantic,strana" homepage="https://www.radios.rs/digitalni-radio/57/pop-ballads",Radio S Pop Ballads
 https://stream.radios.rs:9056/stream
-#EXTINF:0,Gudalo i Struna country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="gusle,izvorna,folk" homepage="https://www.gudaloistruna.com/",Gudalo i Struna
 https://stream.zeno.fm/kpcnnvbdfjtvv
-#EXTINF:0,Radio As country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" tags="narodna - folk - izvorna - krajiška starogradska" homepage="http://www.rtvas.rs/",Radio As
 http://185.102.239.216:8000/;
-#EXTINF:0,Hype.FM country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://hypeproductionserbia-my.sharepoint.com/:i:/g/personal/nikolavukajlovic_hypeproductionserbia_onmicrosoft_com/EcILdeBEbaZCvj9RubxWsXsBdN6sOdjy5dYjFhdY2RnApg?e=tN8c1R" country="Serbia" codec="MP3" bitrate="320" stream_type="icecast" tags="90.8 fm,hype fm,hype showtime,hype.fm,narodna muzika,radio hype,zajecar" homepage="https://hypefm.rs/",Hype.FM
 https://93.87.22.105:8000/hypefm
-#EXTINF:0,Mugadavanje country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://mugadavanje.rs/wp-content/uploads/2022/08/flamingtext__28276465349303853.png" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" tags="psychedelic trance" homepage="https://mugadavanje.rs/",Mugadavanje
 https://radio.mugadavanje.rs/listen/mugadavanje/mugadavanje
-#EXTINF:0,Original Fast Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://az-de-01.worldradiobeat.com/static/uploads/browser_icon/192.1732244547.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="blues,country,funk,pop,reggae,rock" homepage="https://worldradiobeat.com/",Original Fast Radio
 https://az-de-01.worldradiobeat.com/listen/originalfastradio/live
-#EXTINF:0,Nisville Online Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radio.nisville.com/static/uploads/live/album_art.1711725908.jpg" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio.nisville.com/public/live",Nisville Online Radio
 https://radio.nisville.com/listen/live/live
-#EXTINF:0,Radio Maestro country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radio-maestro.com/images/logos/maestroplavi.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio-maestro.com/index.php",Radio Maestro
 https://radio-maestro.com:8443/stream.mp3
-#EXTINF:0,Radio Beseda country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" tags="christian,orthodox church" homepage="https://eparhijabacka.info/",Radio Beseda
 http://radio.eparhijabacka.info:8000/RadioBeseda
-#EXTINF:0,Nostalgija Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="evergreen" homepage="https://www.nostalgija.rs/",Nostalgija Radio
 http://nostalgie128.streaming.rs:9250/;
-#EXTINF:0,Radio S Easy country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/radio/Easy.png" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" tags="ballads,domaca,easy listening,soft pop,strana" homepage="https://www.radios.rs/digitalni-radio/41/easy",Radio S Easy
 https://stream.radios.rs:9044/stream
-#EXTINF:0,Dharmar Goa country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://mugadavanje.rs/wp-content/uploads/2024/01/cropped-SLOVA-SAMO1111-768x197.png" country="Serbia" codec="MP3" bitrate="192" homepage="https://dharmar.net/",Dharmar Goa
 https://radio.mugadavanje.rs/listen/dharmar_goa/dharmar
-#EXTINF:0,Radio S3 Narodni country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="folk" homepage="https://www.radios.rs/",Radio S3 Narodni
 https://stream.radios.rs:9016/;
-#EXTINF:0,OK Plus Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="rock - pop-rock" homepage="https://okplus.rs/",OK Plus Radio
 https://stream.okplus.rs/listen/plus/radio.mp3
-#EXTINF:0,Bravo FM 103.7MHz country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.bravofm.net/",Bravo FM 103.7MHz
 http://91.221.134.252:8002/;*.mp3
-#EXTINF:0,WTF Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="hits,pop" homepage="http://wtfradio.rs/",WTF Radio
 http://live.wtfradio.rs/wtfradio.mp3
-#EXTINF:0,Play Radio Rock country="Serbia" countrycode="RS" language="english,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="belgrade,music,rock" homepage="https://playradio.rs/",Play Radio Rock
 https://stream.playradio.rs:8443/rock.mp3
-#EXTINF:0,РТС - Радио Београд - Џубокс country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - Џубокс
 https://rtsradio-live.morescreens.com/RTS_2_007/audio/chunklist.m3u8
-#EXTINF:0,021 caffe country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radio021.rs/wp-content/uploads/2021/07/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio021.rs/station/caffe/",021 caffe
 https://centova.dukahosting.com/proxy/021kafe/stream
-#EXTINF:0,RADIO KROV country="Serbia" countrycode="RS" codec="OGG"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://raw.githubusercontent.com/nikolaign/dckrovlogos/main/forest_rk2.png" country="Serbia" codec="OGG" bitrate="128" homepage="https://dckrov.rs/",RADIO KROV
 https://radio.dckrov.rs/listen/krov/radio.flac
-#EXTINF:0,OK radio plus country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="128" stream_type="icecast" homepage="https://okplus.rs/",OK radio plus
 http://live.okplus.rs:8000/;stream.nsv
-#EXTINF:0,Radio Beograd 2 link 2 country="Serbia" countrycode="RS" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" tags="misc",Radio Beograd 2 link 2
 https://rtsradio-live.morescreens.com/RTS_2_002/playlist.m3u8
-#EXTINF:0,Radio Zlatousti country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="http://radiozlatousti.rs/wp-content/uploads/2015/06/radiozlatousti1.jpg" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radiozlatousti.rs/",Radio Zlatousti
 http://stream.unlimited.rs:8076/live
-#EXTINF:0,*KISS FM RS* country="Serbia" countrycode="RS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop" homepage="https://zeno.fm/radio/kiss-fm-rs/",*KISS FM RS*
 https://stream.zeno.fm/v148h04dztzuv
-#EXTINF:0,Moj Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" homepage="https://www.mojradio.net/",Moj Radio
 https://eu4.fastcast4u.com/proxy/svidakov?mp=/1
-#EXTINF:0,B92 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://b92s.net/",B92
 http://stream.b92.net:7999/radio-b92.mp3
-#EXTINF:0,Radio Podrinje Loznica country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast",Radio Podrinje Loznica
 http://s1.skeletor.rs:8000/podrinje
-#EXTINF:0,Krajiski LiD Rafio country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC+" bitrate="128" homepage="https://www.lidradio.in.rs/",Krajiski LiD Rafio
 https://mojaudio.stream/proxy/lidradio/stream
-#EXTINF:0,Radio Apatin country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="generic" tags="pop" homepage="http://www.radioapatin.com/",Radio Apatin
 http://apatin96-naxinacional.streaming.rs:8500/
-#EXTINF:0,РТС - Радио Београд - 3 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,talk" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - 3
 https://rtsradio-live.morescreens.com/RTS_2_003/audio/chunklist.m3u8
-#EXTINF:0,iFM Narodni Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic",iFM Narodni Radio
 http://91.228.254.72:7000/;stream.nsv
-#EXTINF:0,TOP FM Belgrade - 106，8 MHz country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://topfm.rs/wp-content/uploads/2017/08/topfmlogoweb.png" country="Serbia" codec="MP3" bitrate="64" stream_type="generic" homepage="https://www.topfm.rs/",TOP FM Belgrade - 106,8 MHz
 https://topfm64ssl.streaming.rs:9287/;stream.mp3
-#EXTINF:0,Active Radio Bečej country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="generic" tags="local programming" homepage="http://www.radioactive.rs/",Active Radio Bečej
 http://active96-naxinacional.streaming.rs:8555/
-#EXTINF:0,Play country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="64" stream_type="aac_direct" homepage="http://www.playradio.rs/",Play
 http://stream.playradio.rs:8001/play.aac
-#EXTINF:0,Oradio RTV Novi Sad country="Serbia" countrycode="RS" language="serbian" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://oradio.rs/files/assets/ui/default-theme/img/streaming-player/oradio-white.png" country="Serbia" codec="MP3" bitrate="224" hls="1" stream_type="hls" tags="alternative,pop" homepage="http://www.oradio.rs/",Oradio RTV Novi Sad
 http://212.200.230.50:1935/oradio/oradio/oradio/playlist.m3u8
-#EXTINF:0,Radio Bubonja country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.uzivoradio.net/wp-content/uploads/2013/07/bubonja-ljig-1.jpg" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://www.instagram.com/radio_bubonja/",Radio Bubonja
 http://213.239.205.210:8094/stream
-#EXTINF:0,Egata Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://egetaradiobrzapalanka.weebly.com/uploads/9/5/5/7/95576032/prst1_orig.gif" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="serbian" homepage="http://egetaradiobrzapalanka.weebly.com/",Egata Radio
 http://stream.zeno.fm/kcn3b5gfuhruv
-#EXTINF:0,Zlatiborski 106 Kosjerić country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmjX5g-ri41n2NTzwQwe5buyT_TIzZ0U5O3A&s" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.106.rs/",Zlatiborski 106 Kosjerić
 http://213.239.205.210:8082/stream
-#EXTINF:0,RTV - Radio Novi Sad 2 (Újvidéki Rádió) country="Serbia" countrycode="RS" language="hungarian" hls="1" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="hungarian" country="Serbia" codec="MP3" bitrate="224" hls="1" stream_type="hls" tags="public radio" homepage="https://www.rtv.rs/hu/program/magyar-nyelvu-adas",RTV - Radio Novi Sad 2 (Újvidéki Rádió)
 http://212.200.230.50:1935/rns2/drugiprogram/livestream/stream.m3u8
-#EXTINF:0,Potok Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.potokradio.net/wp-content/uploads/2016/04/POTOKRADIO-bez-pozadine-e1461426316708.png" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.potokradio.net/",Potok Radio
 http://51.195.100.203:15895/;
-#EXTINF:0,Radio Podrinje country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtvpodrinje.rs/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="zabavna - narodna" homepage="https://rtvpodrinje.rs/",Radio Podrinje
 https://s1.skeletor.rs/podrinje
-#EXTINF:0,Radio Sombor 97.5 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radiosombor.rs/wp-content/uploads/2020/06/Radio-Sombor-b.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk,pop" homepage="https://radiosombor.rs/",Radio Sombor 97.5
 https://radio.dukahosting.com/8344/stream
-#EXTINF:0,Čivijaš Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="128" stream_type="generic" tags="folk" homepage="https://www.civijasradio.com/",Čivijaš Radio
 http://media.srb-streaming.com:9078/stream
-#EXTINF:0,Radio Slavoslovlje country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://eparhijabacka.info/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" tags="christian,orthodox church" homepage="https://eparhijabacka.info/",Radio Slavoslovlje
 http://radio.eparhijabacka.info:8000/RadioSlavoslovlje
-#EXTINF:0,Radio KISS Lazarevac 106.1 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radiofm.rs/images/radio/kissfm-big.png" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" tags="folk,pop" homepage="https://kissinfo.rs/",Radio KISS Lazarevac 106.1
 https://cast2.asurahosting.com/proxy/kissdoog/stream
-#EXTINF:0,Naxi Kids SERBIA country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="misc",Naxi Kids SERBIA
 http://naxidigital-kids128.streaming.rs:8050/
-#EXTINF:0,Retro Plus FM 80s country="Serbia" countrycode="RS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="80s" homepage="https://zeno.fm/radio/retro-plus-fm-80s/",Retro Plus FM 80s
 https://stream.zeno.fm/qz4m0f6w768uv
-#EXTINF:0,Radio Banja 2 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="pop - narodna - folk- uživo - starogradska" homepage="https://banja2.com/",Radio Banja 2
 https://stream.iradio.pro/proxy/radiobanja2?mp=/stream
-#EXTINF:0,Dasko i Mladja country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.daskoimladja.com/apple-touch-icon-120x120.png" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" homepage="https://www.daskoimladja.com/",Dasko i Mladja
 http://172.105.250.193:8000/stream
-#EXTINF:0,Radio S 2000-e country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Strimovi/2000e1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="2000s,dance,pop" homepage="https://www.radios.rs/digitalni-radio/55/2000-e",Radio S 2000-e
 https://stream.radios.rs:9052/stream
-#EXTINF:0,Radio S Trap & Rap country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-TrapRap-500px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,hip-hop,strana" homepage="https://www.radios.rs/digitalni-radio/17/trap-rap",Radio S Trap & Rap
 https://stream.radios.rs:9030/stream
-#EXTINF:0,Radio S Sport Urban country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/SportUrban1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,hip-hop,pop,rnb,sport,strana,urban" homepage="https://www.radios.rs/digitalni-radio/78/sport-urban",Radio S Sport Urban
 https://stream.radios.rs:9080/stream
-#EXTINF:0,Radio S Pop Folk country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Folk500px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="pop folk" homepage="https://www.radios.rs/digitalni-radio/51/pop-folk",Radio S Pop Folk
 https://stream.radios.rs:9046/stream
-#EXTINF:0,Radio 012 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="zabavna - narodna" homepage="https://radio-012.tk/",Radio 012
 http://144.76.219.22:8762/;
-#EXTINF:0,Deluxe Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="320" stream_type="mp3_direct",Deluxe Radio
 http://cmr-hosting.com:8408/;*.mp3
-#EXTINF:0,Radio S Sport country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/Sport1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="dance,domaca,pop,rock,strana,training,upbeat" homepage="https://www.radios.rs/digitalni-radio/76/radio-s-sport",Radio S Sport
 https://stream.radios.rs:9078/stream
-#EXTINF:0,Radio Šumadinac Krajiška country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="narodna - krajiska" homepage="https://www.radiosumadinac.org/forum.php",Radio Šumadinac Krajiška
 https://media.srb-streaming.com/stream/radio-sumadinac-krajiska
-#EXTINF:0,RADIO MARIA SERBIA country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="catholic,religion,talk" homepage="http://radiomarija.rs/",RADIO MARIA SERBIA
 http://dreamsiteradiocp.com:8012/stream
-#EXTINF:0,Radio Šumadinac Narodna country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic" tags="narodna - etno" homepage="https://www.radiosumadinac.org/forum.php",Radio Šumadinac Narodna
 https://media.srb-streaming.com/stream/radio-sumadinac-narodna
-#EXTINF:0,Radio In country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radioin.co.rs/wp-content/uploads/2017/12/cropped-favicon-300x300.png" country="Serbia" codec="MP3" bitrate="128" tags="zabavna - narodna" homepage="https://radioin.co.rs/",Radio In
 https://radioinnis-naxinacional.streaming.rs:8622/;
-#EXTINF:0,Mária Rádió Szerbia country="Serbia" countrycode="RS" language="hungarian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="hungarian" country="Serbia" codec="AAC+" bitrate="128" stream_type="generic" tags="catholic,minority,religion" homepage="http://www.mariaradio.rs/",Mária Rádió Szerbia
 http://dreamsiteradiocp.com:8014/;
-#EXTINF:0,Radio Ruf country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="128" stream_type="icecast" tags="folk" homepage="http://www.rufrtv.com/",Radio Ruf
 http://77.46.153.156:8000/;
-#EXTINF:0,Radio Vladimirci country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" tags="narodna - folk" homepage="http://www.radiovladimirci.com/",Radio Vladimirci
 http://icecast.astratelekom.com:8000/vladimirci
-#EXTINF:0,Radio Stara Čaršija country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="http://radiostaracarsija.com/w/wp-content/uploads/2021/12/cropped-262820517_105086078685288_3306002469503262989_n-1-180x180.png" country="Serbia" codec="MP3" bitrate="112" stream_type="generic" tags="folk" homepage="http://radiostaracarsija.com/w/",Radio Stara Čaršija
 http://radio.dukahosting.com:8026/;
-#EXTINF:0,Radio Klas country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://img.sedoparking.com/templates/logos/sedo_logo.png" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" tags="mix" homepage="https://www.radioklas.net/",Radio Klas
 http://195.201.172.217:9014/;
-#EXTINF:0,Kiss Club FM country="Serbia" countrycode="RS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,electronic,house" homepage="https://zeno.fm/radio/kiss-club-fm/",Kiss Club FM
 https://stream.zeno.fm/572ugg75ztzuv
-#EXTINF:0,Radio Arilje country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://www.rem.rs/uploads/attachment/pruzalac/739/thumb_arilje_radio.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="https://radioarilje.com/",Radio Arilje
 https://radio.dukahosting.com:7022/stream
-#EXTINF:0,Naxi M Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="http://www.mradiokv.com/img/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.mradiokv.com/",Naxi M Radio
 http://mradio96-naxinacional.streaming.rs:8550/
-#EXTINF:0,Radio 021 Rock country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radio021.rs/wp-content/uploads/2021/07/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio021.rs/station/rock/",Radio 021 Rock
 https://centova.dukahosting.com/proxy/rock/stream
-#EXTINF:0,Radio S Latino country="Serbia" countrycode="RS" language="latino,serbian,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="latino,serbian,spanish" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Strimovi/Latino1000px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="latin" homepage="https://www.radios.rs/digitalni-radio/53/latino",Radio S Latino
 https://stream.radios.rs:9054/stream
-#EXTINF:0,Radio TRI country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radiotri.rs/wp-content/uploads/2022/10/radiotri-header-logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radiotri.rs/",Radio TRI
 https://radiotri-128.streaming.rs:9302/;stream.mp3
-#EXTINF:0,Lux Naxi Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.luxradio.net/templates/lux/images/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.luxradio.net/",Lux Naxi Radio
 http://lux-naxinacional.streaming.rs:8605/
-#EXTINF:0,Radio S Mix country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Mix500px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="folk,pop,rock,zabavna" homepage="https://www.radios.rs/digitalni-radio/43/mix",Radio S Mix
 https://stream.radios.rs:9010/stream
-#EXTINF:0,Radio S Dance country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20logotipi/Radio-S-Dance-500px.png" country="Serbia" codec="AAC+" bitrate="36" stream_type="generic" tags="dance" homepage="https://www.radios.rs/digitalni-radio/14/dance",Radio S Dance
 https://stream.radios.rs:9014/stream
-#EXTINF:0,Radio S Modern Classic country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/ModernClassic1000px.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,modern pop,modern rock,strana" homepage="https://www.radios.rs/digitalni-radio/70/radio-s-modern-classic",Radio S Modern Classic
 https://stream.radios.rs:9072/stream
-#EXTINF:0,Radio Pančevo country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop" homepage="https://rtvpancevo.rs/",Radio Pančevo
 http://s29.myradiostream.com:16654/;
-#EXTINF:0,Radio S Gold country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Gold-350x350px.png" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" tags="60s,70s,80s,evergreen,oldies,pop,rock" homepage="https://www.radios.rs/digitalni-radio/9/gold",Radio S Gold
 https://stream.radios.rs:9020/stream
-#EXTINF:0,Radio Gaga Vlasotince country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.vlasotince.tv/radio-gaga",Radio Gaga Vlasotince
 http://stream1.srvnetplus.com:8074/stream
-#EXTINF:0,Radio Fruska Gora country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Radio Fruska Gora
 https://stream.iradio.pro/proxy/radiofruskagora?mp=/stream
-#EXTINF:0,Radio Razbibriga country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Radio Razbibriga
 http://213.239.205.210:8001/stream
-#EXTINF:0,Naxi Radio - Lounge country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/lounge",Naxi Radio - Lounge
 http://naxidigital-lounge128.streaming.rs:8250/
-#EXTINF:0,Naxi ex YU country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Naxi ex YU
 https://naxidigital-exyu128ssl.streaming.rs:8242/
-#EXTINF:0,Naxi 70e country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/70e",Naxi 70e
 https://naxidigital-70s128ssl.streaming.rs:8042/;
-#EXTINF:0,Radio Sunset country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Radio Sunset
 http://cmr-hosting.com:8425/stream
-#EXTINF:0,Play Radio Balkan country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="balkan,hip-hop,urban" homepage="https://www.playradio.rs/",Play Radio Balkan
 https://stream.playradio.rs:8443/balkan.mp3
-#EXTINF:0,Yu Novi Pazar country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://yuradio.rs/assets/images/500-118x175.png" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic" tags="zabavna - narodna" homepage="https://yuradio.rs/",Yu Novi Pazar
 https://yuradio.ipradio.rs:9036/;
-#EXTINF:0,Play Radio Party country="Serbia" countrycode="RS" language="english,serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="english,party,serbia" homepage="https://playradio.rs/",Play Radio Party
 https://stream.playradio.rs:8443/party.mp3
-#EXTINF:0,Play Radio Urban country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,rock,urban" homepage="https://www.playradio.rs/",Play Radio Urban
 https://stream.playradio.rs:8443/urban.mp3
-#EXTINF:0,РТС - Радио Београд - 202 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - 202
 https://rtsradio-live.morescreens.com/RTS_2_004/audio/chunklist.m3u8
-#EXTINF:0,РТС - Радио Београд - Вртешка country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="childrens music" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - Вртешка
 https://rtsradio-live.morescreens.com/RTS_2_008/audio/chunklist.m3u8
-#EXTINF:0,Radio 3 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop" homepage="http://www.radio3.rs/",Radio 3
 http://radio3-128.streaming.rs:9200/
-#EXTINF:0,mr.chem fm country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://ptpimg.me/25mrpr.jpg" country="Serbia" codec="MP3" stream_type="generic" tags="chillout,downtempo,electronic,house,techno" homepage="https://www.mrchem-fm.com/",mr.chem fm
 https://e20.yesstreaming.net:6217/stream
-#EXTINF:0,Radio Sloboda Kraljevo country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" homepage="https://radiosloboda.rs/",Radio Sloboda Kraljevo
 https://audio.slobodafm.com:8000/radio.mp3
-#EXTINF:0,Radio Pingvin country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="64" stream_type="generic" tags="najvise muzike" homepage="https://www.radiopingvin.com/",Radio Pingvin
 http://uzivo4.radiopingvin.com:8187/domaci1
-#EXTINF:0,Naxi Radio 016 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="http://radio016.net/wp-content/uploads/2018/10/cropped-headerlogo_r016_2.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://radio016.net/",Naxi Radio 016
 https://naxiradio016-naxinacional.streaming.rs:8637/;.mp3?_=1
-#EXTINF:0,Radio San Loznica country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Radio San Loznica
 https://s1.skeletor.rs/san
-#EXTINF:0,Radio Klik Arilje country="Serbia" countrycode="RS" codec="AAC"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/radio-klik-arilje-srbija/",Radio Klik Arilje
 https://stream.zeno.fm/mhuilnb3yoxuv
-#EXTINF:0,Radio Šajkaška country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="icecast" tags="local music" homepage="http://www.radiosajkaska.com/",Radio Šajkaška
 http://91.228.254.120:8000/;
-#EXTINF:0,Radio BG1 country="Serbia" countrycode="RS" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="UNKNOWN" bitrate="128" hls="1" stream_type="hls" tags="news",Radio BG1
 https://rtsradio-live.morescreens.com/RTS_2_001/playlist.m3u8
-#EXTINF:0,Radio Kulska Komuna country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="256" stream_type="icecast",Radio Kulska Komuna
 http://as.q-media.rs:8000/mp3
-#EXTINF:0,MansionNET Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" stream_type="mp3_direct" tags="alternative,electronic,metal,rock" homepage="https://radio.inthemansion.com/",MansionNET Radio
 https://radio.inthemansion.com/listen/mansionnet/radio.mp3
-#EXTINF:0,Ami Naxi Radio Kikinda country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="local programming" homepage="http://www.amiradio.rs/",Ami Naxi Radio Kikinda
 http://185.119.88.88:8005/
-#EXTINF:0,Laguna country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiolaguna.rs/",Laguna
 https://live.radiolaguna.rs/laguna
-#EXTINF:0,Puls country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.radiopuls.rs/",Puls
 http://stream.iradio.pro:8074/;*.mp3
-#EXTINF:0,Radio Mačkica country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct",Radio Mačkica
 http://cast2.name.ba:8153/;*.mp3
-#EXTINF:0,Radio 34 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct",Radio 34
 http://stream.radio34.rs:8889/;*.mp3
-#EXTINF:0,Naxi Radio Chillwave country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/chillwave",Naxi Radio Chillwave
 http://naxidigital-chillwave128.streaming.rs:8320/
-#EXTINF:0,Vladix 4 Rok country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic",Vladix 4 Rok
 http://vladix.dukahosting.com:8010/;stream.nsv
-#EXTINF:0,РТС - Радио Београд - 2 country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://rtsplaneta.rs/favicon.ico" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://rtsplaneta.rs/",РТС - Радио Београд - 2
 https://rtsradio-live.morescreens.com/RTS_2_002/audio/chunklist.m3u8
-#EXTINF:0,Jack radio Varvarin country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://postimg.cc/BPT5749p" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://jackfolkradio.weebly.com/jack-radio-varvarin.html",Jack radio Varvarin
 https://media.radioexs.com/stream/jackradio
-#EXTINF:0,Radio 021 100% domaće country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://radio021.rs/wp-content/uploads/2021/07/logo.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radio021.rs/station/100-posto-domace/",Radio 021 100% domaće
 https://centova.dukahosting.com/proxy/021domaca/stream
-#EXTINF:0,Radio Balkan Trending country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radiobalkan.live/assets/icons/favicon.png" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://radiobalkan.live/",Radio Balkan Trending
 https://radiobalkan.live/radio/live/trending.mp3
-#EXTINF:0,Naxi Dance Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",Naxi Dance Radio
 https://naxidigital-dance128ssl.streaming.rs:8112/;
-#EXTINF:0,Luna Radio country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.radioluna.info/wp-content/uploads/2020/12/300lunalogo.png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://www.radioluna.info/",Luna Radio
 https://eu10.fastcast4u.com:6110/stream/7/
-#EXTINF:0,KLAS Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.radioklas.net/",KLAS Radio
 http://media.srb-streaming.com:9014/stream
-#EXTINF:0,Naxi Planeta Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="generic" tags="zabavna - narodna" homepage="https://radioplaneta.co.rs/",Naxi Planeta Radio
 http://planeta96-naxinacional.streaming.rs:8520/;
-#EXTINF:0,LiD Radio country="Serbia" countrycode="RS" language="Serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="Serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://213.239.205.210:8064/",LiD Radio
 http://213.239.205.210:8064/
-#EXTINF:0,Naxi Evergreen Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/evergreen",Naxi Evergreen Radio
 https://naxidigital-evergreen128ssl.streaming.rs:8012/;
-#EXTINF:0,Naxi Love Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/love",Naxi Love Radio
 https://naxidigital-love128ssl.streaming.rs:8102/;
-#EXTINF:0,Radio JAT country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://player.radiojat.rs/img/CD/cd-jat.png" country="Serbia" codec="MP3" stream_type="mp3_direct" homepage="https://player.radiojat.rs/",Radio JAT
 https://streaming.tdiradio.com/radiojat.mp3
-#EXTINF:0,Radio 996FM country="Serbia" countrycode="RS" language="american english,english,serbian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="american english,english,serbian,spanish" tvg-logo="https://radio996fm.rs/wp-content/uploads/2020/03/996fm-mobile-2.png" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock,pop" homepage="https://radio996fm.rs/",Radio 996FM
 https://radio.en.rs/radio/8000/radio.mp3
-#EXTINF:0,Naxi ExYu Radio HTTP country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" homepage="https://www.naxi.rs/exyu",Naxi ExYu Radio HTTP
 http://naxidigital-exyu48.streaming.rs:8245/
-#EXTINF:0,Radio Nostalgija AAC country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC+" bitrate="48" stream_type="generic" homepage="http://www.nostalgija.rs/",Radio Nostalgija AAC
 http://nostalgie48.streaming.rs:9270/
-#EXTINF:0,iFM Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="icecast",iFM Radio
 http://91.228.254.72:8000/;stream.nsv
-#EXTINF:0,NAS Radio 97.8 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://nasradiomm.com/",NAS Radio 97.8
 https://radio.dukahosting.com:7045/;
-#EXTINF:0,RSG Relax country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",RSG Relax
 https://stream.rsg.rs/relax/
-#EXTINF:0,Radio grand country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://play-lh.googleusercontent.com/JEEN84ymLgeKD64k6OzgUEerWvo8UXNd0Goomv2WHwb3-jKlwXABB769yYjS06xlG8s" country="Serbia" codec="MP3" bitrate="192" stream_type="generic" homepage="https://www.radio-grand.com/",Radio grand
 https://s9.yesstreaming.net:7080/
-#EXTINF:0,Radio Futog country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://radiofutog.rs/wp-content/uploads/2022/10/cropped-radio-futog-logo-180x180.png" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://radiofutog.rs/",Radio Futog
 https://radio.dukahosting.com:7001/
-#EXTINF:0,Naxi Active Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://www.radioactive.rs/img/logo.png" country="Serbia" codec="MP3" stream_type="generic" homepage="https://www.radioactive.rs/",Naxi Active Radio
 https://active96-naxinacional.streaming.rs:8557/
-#EXTINF:0,Red radio Beograd country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="192" stream_type="generic",Red radio Beograd
 https://stream.redradio.rs/sid=1
-#EXTINF:0,Focus Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="192" stream_type="generic",Focus Radio
 https://streamer.radio.co/s34d2c17d8/listen
-#EXTINF:0,Fox Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="mp3_direct",Fox Radio
 http://stream.foxradio.rs:8545/;stream.mp3
-#EXTINF:0,skc slobodni country="Serbia" countrycode="RS" language="serbian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="UNKNOWN" hls="1" stream_type="hls" homepage="https://skc.fm/",skc slobodni
 https://skc.fm/hls/skc_radio/aac_hifi.m3u8
-#EXTINF:0,Sun Radio Novi Sad country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" stream_type="mp3_direct",Sun Radio Novi Sad
 http://stream.radiojar.com/4qawu2xta2zuv.mp3
-#EXTINF:0,Kojok Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="320" stream_type="generic" tags="christian" homepage="https://bopaak.com/station/kojok-radio/",Kojok Radio
 http://puma.streemlion.com:4910/stream
-#EXTINF:0,Op Top Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="pop - mix" homepage="https://optop.rs/",Op Top Radio
 http://213.239.205.210:8112/;
-#EXTINF:0,MEGA RADIO 95.3 FM country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="tropical" homepage="https://www.atvbl.rs/radio",MEGA RADIO 95.3 FM
 http://c18.radioboss.fm:8191/autodj
-#EXTINF:0,Ušće Shoping Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="icecast" tags="mix" homepage="https://www.naxi.rs/",Ušće Shoping Radio
 http://109.206.96.18:8000/;
-#EXTINF:0,Retro Plus FM country="Serbia" countrycode="RS" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="english" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="80s,90s" homepage="https://zeno.fm/radio/retro-plus-fm/",Retro Plus FM
 https://stream.zeno.fm/sq0b3qx5ztzuv
-#EXTINF:0,Radio Cer country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk" homepage="http://www.radiocer.net/",Radio Cer
 http://stream1.contrateam.com:8040/
-#EXTINF:0,Radio D country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="folk,local music,pop" homepage="http://www.radiod-lucani.com/",Radio D
 http://213.239.205.210:6010/
-#EXTINF:0,Kiss FM country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="192" tags="zabavna - narodna - folk" homepage="https://kissinfo.rs/",Kiss FM
 https://cast2.my-control-panel.com/proxy/kissdoog/stream
-#EXTINF:0,Muzicki Radio 101 country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.radio101.rs/",Muzicki Radio 101
 https://as1.radioserveri.com:8090/radio.mp3
-#EXTINF:0,Magnum Radio Zajecar country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop" homepage="http://magnum-radio.rs/",Magnum Radio Zajecar
 http://magnum.web-srbija.net:8121/;
-#EXTINF:0,Muzički Radio Fan country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="http://www.radio-fan.org/",Muzički Radio Fan
 http://stream.fanradio.info:9000/;
-#EXTINF:0,dj canic radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://stream.zeno.fm/5xbihv8cky7tv",dj canic radio
 https://stream.zeno.fm/5xbihv8cky7tv
-#EXTINF:0,Play Radio SOFT country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="easy,soft" homepage="https://www.playradio.rs/",Play Radio SOFT
 https://stream.playradio.rs:8443/soft.mp3
-#EXTINF:0,Lux Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" tags="zabavna - narodna" homepage="https://www.luxradio.net/",Lux Radio
 https://lux-naxinacional.streaming.rs:8607/;
-#EXTINF:0,Naxi Hype Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/hype",Naxi Hype Radio
 https://naxidigital-hype128ssl.streaming.rs:8272/;
-#EXTINF:0,Naxi Classic Radio country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/classic",Naxi Classic Radio
 https://naxidigital-classic128ssl.streaming.rs:8032/;
-#EXTINF:0,Radio KCN Šid country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" tvg-logo="https://sid.kcnonline.rs/fileadmin/_processed_/3/8/csm_KCN_S_e33f17a88d.png" country="Serbia" codec="MP3" bitrate="24" tags="folk" homepage="https://sid.kcnonline.rs/",Radio KCN Šid
 http://82.145.41.8:37185/
-#EXTINF:0,Naxi 70-e 3 country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.naxi.rs/",Naxi 70-e 3
 https://naxidigital-70s128ssl.streaming.rs:8382/;
-#EXTINF:0,Smooth Jazz DeLuxe Radio country="Serbia" countrycode="RS" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://serv2657.doscast.com/favicon.ico" country="Serbia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="jazz" homepage="http://www.radioe.net",Smooth Jazz DeLuxe Radio
 https://serv2657.doscast.com/listen/smooth_jazz_lux_radio/radio.mp3
-#EXTINF:0,VIP Radio HD Live country="Serbia" countrycode="RS" codec="AAC"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC" stream_type="generic" tags="top 40" homepage="http://viponlineradio.com/",VIP Radio HD Live
 http://s02.whooshserver.net:8054/vip
-#EXTINF:0,Play Urban [Mobile] country="Serbia" countrycode="RS" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="hip-hop rap r&amp;b" homepage="https://playradio.org",Play Urban [Mobile]
 http://live2.playradio.org:9090/UrbanMobile
-#EXTINF:0,Vladix 2 Rock country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="generic",Vladix 2 Rock
 http://vladix.dukahosting.com:8022/;stream.nsv
-#EXTINF:0,Vladix Radio country="Serbia" countrycode="RS" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC+" bitrate="96" stream_type="icecast",Vladix Radio
 http://vladix.dukahosting.com:8000/;stream.nsv
-#EXTINF:0,RSG Party time country="Serbia" countrycode="RS" language="serbian" codec="MP3"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="MP3" bitrate="128" stream_type="generic",RSG Party time
 https://stream.rsg.rs/partytime/
-#EXTINF:0,Radio S country="Serbia" countrycode="RS" language="serbian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="RS" tvg-language="serbian" country="Serbia" codec="AAC" bitrate="43" hls="1" tags="dance,pop,rock",Radio S
 https://53be5ef2d13aa.streamlock.net/asmedia/radios/playlist.m3u8
-#EXTINF:0,Ok Plus - 256 kbit/s country="Serbia" countrycode="RS"
+#EXTINF:-1 tvg-country="RS" country="Serbia" tags="90s",Ok Plus - 256 kbit/s
 http://live.okplus.rs:8000/stream/1/
-#EXTINF:0,RADIO MARIA SERBIA - HUNGARIAN country="Serbia" countrycode="RS"
+#EXTINF:-1 tvg-country="RS" country="Serbia" tags="christian",RADIO MARIA SERBIA - HUNGARIAN
 http://dreamsiteradiocp.com:8014/
-#EXTINF:0,MIX radio Beograd country="Serbia" countrycode="RS"
+#EXTINF:-1 tvg-country="RS" tvg-logo="https://folkbgd.radioca.st/favicon.ico" country="Serbia" tags="rap",MIX radio Beograd
 https://folkbgd.radioca.st/streams/128kbps

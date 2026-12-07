@@ -1,102 +1,102 @@
 #EXTM3U
 # PACK: 中国香港电台包
-#EXTINF:0,RTHK Radio 2 country="Hong Kong" countrycode="HK" codec="MP3"
+#EXTINF:-1 tvg-country="HK" country="Hong Kong" codec="MP3" tags="entertainment,pop" homepage="https://www.rthk.hk/",RTHK Radio 2
 http://stm2.rthk.hk/radio2
-#EXTINF:0,香港電台第二台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R2_cNam_01.svg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="culture,music" homepage="https://www.rthk.hk/",香港電台第二台
 https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
-#EXTINF:0,Metro Plus 1044 AM country="Hong Kong" countrycode="HK" language="english,mandarin" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="english,mandarin" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNMHNUQklLiwV95JbCYaxW22hy5mMqCqxm1w&usqp=CAU" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" tags="music,news" homepage="https://www.metroradio.com.hk/",Metro Plus 1044 AM
 http://162.220.162.10:8011/stream
-#EXTINF:0,香港電台第一台 country="Hong Kong" countrycode="HK" language="cantonese,china" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese,china" tvg-logo="https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R1_cNam_01.svg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="news" homepage="http://www.rthk.org.hk/",香港電台第一台
 https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8
-#EXTINF:0,RTHK Radio 1 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://cdn.webrad.io/images/logos/radios-hk/rthk-1.png" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="news" homepage="http://www.rthk.org.hk/channel/radio1/",RTHK Radio 1
 https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8
-#EXTINF:0,香港新城电台财经台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://sao.fm/wp-content/uploads/20220401142443934-150x150.jpeg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="culture,economics" homepage="https://www.metroradio.com.hk/superhome/LiveMF.aspx",香港新城电台财经台
 https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8
-#EXTINF:0,香港电台第三台 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese,english" tvg-logo="https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R3_cNam_01.svg" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="international" homepage="https://www.rthk.hk/radio",香港电台第三台
 https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8
-#EXTINF:0,ZENO FM 良友同行频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_288x288/https://images.zeno.fm/LGQOOUaEo3MLF9_bx1RaFEBCpjbxXevZx_ELbWE9Zyw/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZDk3NGI4MDMtYTdmMi00N2FhLTkwOTUtYTQwNjNlNDMxYzEyL2ltYWdlLz91PTE3Mjk1NjE0MjYwMDA.webp" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://729ly.net/",ZENO FM 良友同行频道
 https://stream.zeno.fm/2uvcyzjw38ivv
-#EXTINF:0,RTHK Radio-3 country="Hong Kong" countrycode="HK" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://webstatic.rthk.hk/img/apple-icon-114x114.png" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="hong kong" homepage="https://www.rthk.hk/radio/radio3?lang=en",RTHK Radio-3
 https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8
-#EXTINF:0,香港普通话台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://www.rthk.hk/img/apple-icon-114x114.png" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="news,public radio" homepage="https://www.rthk.hk/radio/pth",香港普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
-#EXTINF:0,香港新城电台知讯台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://sao.fm/wp-content/uploads/20220401142443934-150x150.jpeg" country="Hong Kong" codec="AAC" bitrate="100" hls="1" stream_type="hls" tags="culture,music,news" homepage="https://www.metroradio.com.hk/superhome/",香港新城电台知讯台
 https://1603884249.rsc.cdn77.org/1603884249/index.m3u8
-#EXTINF:0,RTHK Radio 6 央廣香港之聲 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="public radio" homepage="http://www.cnr.cn/",RTHK Radio 6 央廣香港之聲
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
-#EXTINF:0,RTHK Radio 4 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese,english" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="97.6,97.6 fm,classical" homepage="http://www.rthk.org.hk/",RTHK Radio 4
 https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
-#EXTINF:0,第四台 country="Hong Kong" countrycode="HK" language="1" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="1" tvg-logo="https://www.rthk.hk/img/apple-icon-114x114.png" country="Hong Kong" codec="AAC" bitrate="70" hls="1" homepage="https://www.rthk.hk/radio/radio4/",第四台
 https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
-#EXTINF:0,中山環保旅遊之聲 country="Hong Kong" countrycode="HK" language="cantonese,chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese,chinese" tvg-logo="http://pic.qingting.fm/2017/0811/20170811095134.jpeg" country="Hong Kong" codec="MP3" stream_type="hls" tags="entertainment" homepage="http://www.zsbtv.com.cn/",中山環保旅遊之聲
 https://ls.qingting.fm/live/1278/64k.m3u8
-#EXTINF:0,香港電台第五台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R5_cNam_01.svg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="culture" homepage="https://www.rthk.hk/",香港電台第五台
 https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8
-#EXTINF:0,香港電台第四台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R4_cNam_01.svg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="music" homepage="https://www.rthk.hk/",香港電台第四台
 https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8
-#EXTINF:0,AXR Hong Kong country="Hong Kong" countrycode="HK" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="HK" tvg-language="english" country="Hong Kong" codec="AAC+" bitrate="64" stream_type="generic" tags="news,sport" homepage="http://axr.co/",AXR Hong Kong
 http://hongkongstream.axr.online/
-#EXTINF:0,香港新城电台采讯台 country="Hong Kong" countrycode="HK" language="cantonese,english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese,english" tvg-logo="http://radio.nettvpro.xyz/uploads/26/1-260224022026125.jpg" country="Hong Kong" codec="AAC" bitrate="80" hls="1" stream_type="hls" homepage="https://www.metroradio.com.hk/superhome/LiveMF.aspx",香港新城电台采讯台
 https://1946218710.rsc.cdn77.org/1946218710/index.m3u8
-#EXTINF:0,香港電台第七台 普通话台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://sao.fm/wp-content/uploads/20220923022632737.jpg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="full service" homepage="http://www.rthk.org.hk/",香港電台第七台 普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
-#EXTINF:0,良友电台同行频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/LGQOOUaEo3MLF9_bx1RaFEBCpjbxXevZx_ELbWE9Zyw/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZDk3NGI4MDMtYTdmMi00N2FhLTkwOTUtYTQwNjNlNDMxYzEyL2ltYWdlLz91PTE3Mjk1NjE0MjYwMDA.webp" country="Hong Kong" codec="MP3" bitrate="64" stream_type="generic" homepage="https://r1.lyradio.net/ly-platforms",良友电台同行频道
 https://c23.radioboss.fm/stream/194
-#EXTINF:0,深圳音樂廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t016784d7db69638713.jpg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="music" homepage="https://www.sztv.com.cn/",深圳音樂廣播
 http://ls.qingting.fm/live/1271.m3u8
-#EXTINF:0,華語 HITS country="Hong Kong" countrycode="HK" codec="AAC+"
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://new.brg-radio.com/wp-content/themes/brg-wp/img/logo.png" country="Hong Kong" codec="AAC+" bitrate="320" homepage="https://new.brg-radio.com/",華語 HITS
 https://das-edge14-live365-dal02.cdnstream.com/a57743_2
-#EXTINF:0,Universal Health Radio (粵語) country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://universalhealthradio.org/favicon.png" country="Hong Kong" codec="MP3" tags="cdc,chinese,education,fda,health,news,public health,who" homepage="https://universalhealthradio.org/",Universal Health Radio (粵語)
 https://radio.universalhealthradio.org/uhr-yue.mp3
-#EXTINF:0,D-100 country="Hong Kong" countrycode="HK" language="cantonce" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonce" tvg-logo="https://www.d100.net/" country="Hong Kong" codec="MP3" bitrate="96" stream_type="icecast" homepage="https://www.d100.net/",D-100
 http://59.152.232.107:8000/Channel1-128MP3
-#EXTINF:0,CNR-14 香港之声 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://cnvod.cnr.cn/audio2017/ondemand/img/1100/20230612/1686554792374.png" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="news" homepage="http://www.cnr.cn/",CNR-14 香港之声
 http://ngcdn002.cnr.cn/live/xgzs/index.m3u8
-#EXTINF:0,香港電台第六台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://ytmedia.radio.cn/CCYT/202306/12/18/1E202306121836.jpg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="full service" homepage="http://www.rthk.org.hk/",香港電台第六台
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
-#EXTINF:0,FM Belowground country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="english" tvg-logo="https://belowground.fm/wp-content/uploads/2026/01/YETIOUT_FMBELOWGROUND_NEW-03-i.png" country="Hong Kong" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="electronic,music" homepage="https://belowground.fm/",FM Belowground
 https://listen.belowground.fm/radio/8000/radio.mp3
-#EXTINF:0,夜空傳情 country="Hong Kong" countrycode="HK" language="cantonese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2021/04/sunnys-music-show-220x108.jpg" country="Hong Kong" codec="MP3" bitrate="160" stream_type="mp3_direct" tags="music" homepage="https://open.spotify.com/show/08hLUNwvOdIXJjlXHiWm1r",夜空傳情
 http://procyon.shoutca.st:8492/listen.mp3
-#EXTINF:0,大嶼山廣播電台 RADIO LANTAU country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="english" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2017/08/Radio-Lantau.jpg" country="Hong Kong" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="rock,funk,instrumental,jazz,music,power pop,punk,soul,surf" homepage="https://radiolantau.com/",大嶼山廣播電台 RADIO LANTAU
 https://radio.dripfeed.net/listen/radiolantau/radio.mp3
-#EXTINF:0,华藏多元文化台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" country="Hong Kong" codec="AAC" bitrate="993" hls="1" stream_type="hls" tags="culture" homepage="https://www.hwadzan.tv/",华藏多元文化台
 https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
-#EXTINF:0,熱血時報 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" country="Hong Kong" codec="AAC" bitrate="1900" hls="1" stream_type="hls" tags="internet radio" homepage="http://passiontimes.hk/4.0/index.php",熱血時報
 https://ptmirror3.passiontimes.hk/hls3/stream.m3u8
-#EXTINF:0,悟道法师讲经台 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" country="Hong Kong" codec="UNKNOWN" bitrate="828" hls="1" stream_type="hls" homepage="https://www.hwadzan.tv/",悟道法师讲经台
 https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
-#EXTINF:0,深圳交通廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t016784d7db69638713.jpg" country="Hong Kong" codec="MP3" stream_type="mp3_direct" tags="traffic" homepage="https://www.sztv.com.cn/",深圳交通廣播
 https://lhttp-hw.qtfm.cn/live/1272/64k.mp3
-#EXTINF:0,珠海環保經濟廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="http://pic.qtfm.cn/2022/1229/20221229110525.jpeg!200" country="Hong Kong" codec="MP3" stream_type="mp3_direct" homepage="https://www.hizh.cn/",珠海環保經濟廣播
 https://lhttp-hw.qtfm.cn/live/1275/64k.mp3
-#EXTINF:0,Fing Radio country="Hong Kong" countrycode="HK" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" tags="news,pop,talk" homepage="https://onlineradiobox.com/",Fing Radio
 https://bluesfan.stream.laut.fm/bluesfan?t302=2020-11-06_13-46-59&uuid=28a2f040-51e1-44fe-899f-3519cbd5d4e9
-#EXTINF:0,RTHK Radio 8 央廣粵港澳大灣區之聲 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="http://ytdem.radio.cn/oldres/cnvod/audio2017/ondemand/media/1100/20201230/1609294853242.jpg" country="Hong Kong" codec="AAC" bitrate="70" hls="1" stream_type="hls" tags="102.8,102.8 fm,public radio" homepage="http://www.cnr.cn/",RTHK Radio 8 央廣粵港澳大灣區之聲
 https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/master.m3u8
-#EXTINF:0,La French Radio Honk-Kong et Macao country="Hong Kong" countrycode="HK" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" homepage="https://onlineradiobox.com/",La French Radio Honk-Kong et Macao
 https://listen.radioking.com/radio/333865/stream/382282
-#EXTINF:0,网络念佛堂 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" country="Hong Kong" codec="UNKNOWN" bitrate="828" hls="1" stream_type="hls" homepage="https://www.hwadzan.tv/",网络念佛堂
 https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
-#EXTINF:0,大連都市之聲廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://pic.baike.soso.com/ugc/baikepic2/17726/20160809183723-1630520041.jpg/0" country="Hong Kong" codec="MP3" stream_type="mp3_direct" tags="urban" homepage="http://www.dltv.cn/",大連都市之聲廣播
 https://lhttp-hw.qtfm.cn/live/1086/64k.mp3
-#EXTINF:0,良友电台友音乐频道 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/Rfga_aqdyJTHhOUeOVe5z-j4fmTXNe9avbyWEoQX32I/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMTNlYmQ5M2UtMGIzOS00ODk0LTlmNmQtYjIwNGMzMzEwZDk5L2ltYWdlLz91PTE3Mjk1NjEzNDMwMDA.webp" country="Hong Kong" codec="MP3" bitrate="64" stream_type="generic" tags="music" homepage="https://r1.lyradio.net/ly-platforms",良友电台友音乐频道
 https://c25.radioboss.fm:8334/stream
-#EXTINF:0,珠海綜合廣播 country="Hong Kong" countrycode="HK" language="chinese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="http://pic.qingting.fm/2022/0815/20220815031908.png" country="Hong Kong" codec="MP3" stream_type="mp3_direct" homepage="https://www.hizh.cn/",珠海綜合廣播
 https://lhttp-hw.qtfm.cn/live/1274/64k.mp3
-#EXTINF:0,大連交通廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://pic.baike.soso.com/ugc/baikepic2/17726/20160809183723-1630520041.jpg/0" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="full service" homepage="http://www.dltv.cn/",大連交通廣播
 http://live.ximalaya.com/radio-first-page-app/live/2817/64.m3u8
-#EXTINF:0,Originalradio country="Hong Kong" countrycode="HK" codec="MP3"
+#EXTINF:-1 tvg-country="HK" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" tags="variety" homepage="https://originalradio.org/",Originalradio
 https://stream.zeno.fm/rzwzgu0dd8zuv
-#EXTINF:0,Highfun Radios ( shows) country="Hong Kong" countrycode="HK" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="english" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/SZeUK7-psWOBw1I245_SMIaEwn3jcW85NO8xLGu8hm8/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHdnSTJKaUFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdrT3loMVFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY0ODY5MzI1MjAwMA.webp" country="Hong Kong" codec="MP3" bitrate="128" stream_type="generic" homepage="https://zeno.fm/radio/highfun-radios-shows/",Highfun Radios ( shows)
 https://stream.zeno.fm/vzgtzzs0x68uv
-#EXTINF:0,三时系念 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" country="Hong Kong" codec="UNKNOWN" bitrate="828" hls="1" stream_type="hls" homepage="https://www.hwadzan.tv/",三时系念
 https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8
-#EXTINF:0,双溪法会 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" country="Hong Kong" codec="UNKNOWN" bitrate="928" hls="1" stream_type="hls" homepage="https://www.hwadzan.tv/",双溪法会
 https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8
-#EXTINF:0,香港電台第八台 country="Hong Kong" countrycode="HK" language="cantonese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="https://ytmedia.radio.cn/CCYT/202306/12/18/zmco8RqfK6wcZu7BZCv2023061218737.jpg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="full service" homepage="http://www.rthk.org.hk/",香港電台第八台
 https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/index_64_a.m3u8
-#EXTINF:0,台山電台 country="Hong Kong" countrycode="HK" language="cantonese" codec="MP3"
+#EXTINF:-1 tvg-country="HK" tvg-language="cantonese" tvg-logo="http://pic.qingting.fm/2019/0313/20190313010126.jpeg" country="Hong Kong" codec="MP3" stream_type="mp3_direct" homepage="http://www.jmnews.com.cn/a/content/2024-03/21/content_2679562.htm",台山電台
 https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3
-#EXTINF:0,深圳生活廣播 country="Hong Kong" countrycode="HK" language="chinese" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="HK" tvg-language="chinese" tvg-logo="https://so1.360tres.com/t016784d7db69638713.jpg" country="Hong Kong" codec="UNKNOWN" hls="1" stream_type="hls" tags="lifestyle" homepage="https://www.sztv.com.cn/",深圳生活廣播
 http://ls.qingting.fm/live/1273.m3u8

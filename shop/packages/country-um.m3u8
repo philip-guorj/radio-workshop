@@ -1,42 +1,42 @@
 #EXTM3U
 # PACK: The United States Minor Outlying Islands电台包
-#EXTINF:0,amR country="The United States Minor Outlying Islands" countrycode="UM" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-logo="https://c25.radioboss.fm/stationlogo/425.jpg" country="The United States Minor Outlying Islands" codec="MP3" bitrate="320" tags="rock pop" homepage="https://amr-radio.de/",amR
 https://c25.radioboss.fm:8425/stream
-#EXTINF:0,Y 105 FM country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC+"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://townsquare.media/site/715/files/2021/09/attachment-256.png" country="The United States Minor Outlying Islands" codec="AAC+" bitrate="64" hls="1" tags="pop,variety" homepage="https://y105fm.com/",Y 105 FM
 https://prod-52-55-242-202.amperwave.net/townsquare-kybafmaac-hlsc3.m3u8?
-#EXTINF:0,Rockin' the Suburbs Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i0.wp.com/www.suburbspod.com/wp-content/uploads/2022/01/rts-radio-web_thumb.jpg" country="The United States Minor Outlying Islands" codec="MP3" bitrate="192" stream_type="generic" tags="rock" homepage="https://www.suburbspod.com/radio/",Rockin' the Suburbs Radio
 https://streaming.radio.co/sca22d43b1/listen
-#EXTINF:0,WSNR.US country="The United States Minor Outlying Islands" countrycode="UM" codec="AAC+"
+#EXTINF:-1 tvg-country="UM" country="The United States Minor Outlying Islands" codec="AAC+" bitrate="128" stream_type="generic" tags="rnb,jazz,soul" homepage="http://wsnr.us/",WSNR.US
 https://www.stepnorthdigitalradio.com:6008/stream
-#EXTINF:0,X Transmission FM country="The United States Minor Outlying Islands" countrycode="UM" codec="MP3"
+#EXTINF:-1 tvg-country="UM" country="The United States Minor Outlying Islands" codec="MP3" bitrate="192" tags="alternative,metal,doom metal,goth,electronic,rock" homepage="http://xtransmissionfm.com/",X Transmission FM
 http://custom-azura1.my-control-panel.com/listen/x_transmission_fm/radio.mp3
-#EXTINF:0,Fun 104 country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://townsquare.media/site/720/files/2021/09/attachment-256.png" country="The United States Minor Outlying Islands" codec="MP3" bitrate="160" tags="70s,80s,greatest hits" homepage="https://fun1043.com/",Fun 104
 https://prod-52-91-27-46.amperwave.net/townsquare-kfnlfmmp3-ibc3?session-id=526240798c02759a1fdc495c2f40c299
-#EXTINF:0,PhoenixFireFM country="The United States Minor Outlying Islands" countrycode="UM" codec="MP3"
+#EXTINF:-1 tvg-country="UM" country="The United States Minor Outlying Islands" codec="MP3" bitrate="192" tags="comedy,country,hip-hop,oldies,pop,r and b,rock" homepage="https://request.jjhof.com/",PhoenixFireFM
 http://listen.jjhof.com:6969/stream
-#EXTINF:0,Grits Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" country="The United States Minor Outlying Islands" codec="MP3" bitrate="128" stream_type="generic" tags="eclectic obscure wbcq" homepage="http://gritsradio.pmlol.com/",Grits Radio
 http://169.61.85.22/grits
-#EXTINF:0,Minnesota Music Channel country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://mmo.aiircdn.com/1620/66ce09d8549fa.jpg" country="The United States Minor Outlying Islands" codec="MP3" bitrate="128" tags="the station focuses entirely on music tied to minnesota's history and culture" homepage="https://mankato.mnsu.edu/kmsu-radio/mn-music-channel2/",Minnesota Music Channel
 https://stream-01.aiir.com/vtrrdk83knmuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2dHJyZGs4M2tubXV2IiwiaG9zdCI6InN0cmVhbS0wMS5haWlyLmNvbSIsInJ0dGwiOjUsImp0aSI6ImRZQjlQQXZ4VHZhMjc3Y1ZCMVpGSFEiLCJpYXQiOjE3ODY5MTUyNTMsImV4cCI6MTc4NjkxNTMxM30.1fezl3hfb1bfcJKpN-0Zzh_X-bYb78PDSir0Se7f2oo
-#EXTINF:0,KRPR 89.9 FM country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://krpr.org/wp-content/uploads/elementor/thumbs/KRPR899_7_FB-ozojv790vzlns0zrotdrewg5439ynvkxkep1y5t5vk.jpg" country="The United States Minor Outlying Islands" codec="AAC+" bitrate="64" tags="rock" homepage="https://krpr.org/",KRPR 89.9 FM
 https://ice23.securenetsystems.net/KRPR
-#EXTINF:0,940 Gospel Radio country="The United States Minor Outlying Islands" countrycode="UM" codec="AAC+"
+#EXTINF:-1 tvg-country="UM" tvg-logo="https://www.940gospelradio.com/" country="The United States Minor Outlying Islands" codec="AAC+" bitrate="64" stream_type="generic" tags="christian-gospel,gospel,gospel music" homepage="http://www.940gospelradio.com/",940 Gospel Radio
 https://servidor26.brlogic.com:7088/live
-#EXTINF:0,iHeart 70s Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6884224207fd7649591e3d1f" country="The United States Minor Outlying Islands" codec="AAC" bitrate="24" hls="1" tags="70s,hits,pop" homepage="https://www.iheart.com/",iHeart 70s Radio
 https://n2cb-e2.revma.ihrhls.com/zc6843/hls.m3u8?rj-ttl=5&rj-tok=AAABoAubRgEAC7zvsAIPlRf8Ag
-#EXTINF:0,Workout Time country="The United States Minor Outlying Islands" countrycode="UM" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://images.zeno.fm/YXeTLa2e7erckTN9hbes5qKpEgFrFTqNJ7gmwdAEa3g/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNmRhMTUwYjgtNTkwYS00ODU5LWExZmMtY2NhMGRlZDM2NzM2L2ltYWdlLz91PTE3MDEyODA4ODUwMDA" country="The United States Minor Outlying Islands" codec="MP3" bitrate="128" tags="electronic,workout" homepage="https://workouttime.mdn.live/radio-landing/workouttime/",Workout Time
 https://stream-175.surfernetwork.com/60pg6mi67hytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MHBnNm1pNjdoeXR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrX0dzOEU3Q1JKU0piU2NoZFYwY0NBIiwiaWF0IjoxNzg2OTIwNTgzLCJleHAiOjE3ODY5MjA2NDN9.EVpOGXMTOtGNydRMlQzIUO8rfhG5KYRyBSNaF6kU46s
-#EXTINF:0,The Breeze country="The United States Minor Outlying Islands" countrycode="UM" codec="MP3"
+#EXTINF:-1 tvg-country="UM" country="The United States Minor Outlying Islands" codec="MP3" bitrate="320" homepage="http://bjornstadamerica.com/",The Breeze
 http://65.108.105.26:7617/stream
-#EXTINF:0,MXTR FM country="The United States Minor Outlying Islands" countrycode="UM" codec="MP3"
+#EXTINF:-1 tvg-country="UM" country="The United States Minor Outlying Islands" codec="MP3" bitrate="128" stream_type="generic" homepage="https://mxtrfm.webstarts.com/",MXTR FM
 https://streaming.live365.com/a03037
-#EXTINF:0,iHeart 80s Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6884220b07fd7649591e3d1b" country="The United States Minor Outlying Islands" codec="AAC" bitrate="24" hls="1" tags="80s,hits,pop" homepage="https://www.iheart.com/",iHeart 80s Radio
 https://n22b-e2.revma.ihrhls.com/zc5060/hls.m3u8?rj-ttl=5&rj-tok=AAABoAvF0cgA9IKCFYKaKbyoGA
-#EXTINF:0,WTMB 94.5 FM country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" country="The United States Minor Outlying Islands" codec="AAC" bitrate="48" hls="1" stream_type="hls" tags="rock" homepage="http://www.classicrockwtmb.com/",WTMB 94.5 FM
 https://prod-23-20-60-37.amperwave.net/magnumbroadcasting-wtmbfmaac-hlsc1.m3u8
-#EXTINF:0,Laser 101.7 country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.brands/641a20a13c8c9a1eed30d60f?ops=gravity(%22center%22),contain(0,200)&quality=80" country="The United States Minor Outlying Islands" codec="AAC" bitrate="24" hls="1" tags="rock" homepage="https://laser1017.iheart.com/",Laser 101.7
 https://n08b-e2.revma.ihrhls.com/zc4463/hls.m3u8?rj-ttl=5&rj-tok=AAABoAxy-JgA-hSyk0bZIzTTJA
-#EXTINF:0,iHeart 2000s Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6884213a07fd7649591e3d10" country="The United States Minor Outlying Islands" codec="AAC" bitrate="24" hls="1" tags="2000s,hits,pop" homepage="https://www.iheart.com/",iHeart 2000s Radio
 https://n23b-e2.revma.ihrhls.com/zc6850/hls.m3u8?rj-ttl=5&rj-tok=AAABoAtx4zgAWafLS3OZolBX9Q
-#EXTINF:0,iHeart 90s Radio country="The United States Minor Outlying Islands" countrycode="UM" language="english" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="UM" tvg-language="english" tvg-logo="https://i.iheart.com/v3/re/assets.streams/688421c507fd7649591e3d17" country="The United States Minor Outlying Islands" codec="AAC" bitrate="24" hls="1" tags="90s,hits,pop" homepage="https://www.iheart.com/",iHeart 90s Radio
 https://n17b-e2.revma.ihrhls.com/zc6834/hls.m3u8?rj-ttl=5&rj-tok=AAABoAvTY-IA1MznGDOHc3T55A

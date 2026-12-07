@@ -1,74 +1,74 @@
 #EXTM3U
 # PACK: Montenegro电台包
-#EXTINF:0,Radio Krš Podgorica country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="320" tags="alternative" homepage="https://radiokrs.com/",Radio Krš Podgorica
 https://stream.radiokrs.me:8443/lq.mp3
-#EXTINF:0,Radio Porto Montenegro country="Montenegro" countrycode="ME" language="english,montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="english,montenegrin" country="Montenegro" codec="MP3" bitrate="320" stream_type="generic" tags="dance,electronic,house" homepage="https://radio-portomontenegro.com/",Radio Porto Montenegro
 https://malta1491.startdedicated.de:8443/main
-#EXTINF:0,Antena M country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-logo="http://antenam.net/assets-web/images/favicon.ico" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" homepage="http://antenam.net/",Antena M
 http://radioservis.me:8010/antenamlive
-#EXTINF:0,Radio Elmag Evergreen country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="evergreen" homepage="https://www.elmag.me/",Radio Elmag Evergreen
 https://radio.elmag.me/evergreen.mp3
-#EXTINF:0,Drugačija Radio Stanica country="Montenegro" countrycode="ME" language="montenegro" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="AAC+" bitrate="96" stream_type="generic" tags="zabavna" homepage="http://drugacija.me/",Drugačija Radio Stanica
 https://eu2.fastcast4u.com/proxy/mic0?mp=/stream
-#EXTINF:0,Radio Svetigora country="Montenegro" countrycode="ME" language="serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="serbian" tvg-logo="https://svetigora.com/wp-content/uploads/2017/08/cropped-svetigora_logo-3-150x150.png" country="Montenegro" codec="AAC+" bitrate="96" stream_type="generic" tags="christian,orthodox,religion" homepage="http://www.svetigora.com/",Radio Svetigora
 http://svetigoralive.com:8879/;
-#EXTINF:0,Mag radio country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" tvg-logo="https://www.magradio.me/wp-content/uploads/2018/01/favicon-114.png" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://www.magradio.me/",Mag radio
 http://radio.elmag.me/mag.mp3
-#EXTINF:0,Radio Elmag Pop Rock EX YU country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" tvg-logo="https://www.elmag.me/wp-content/uploads/2018/01/favicon-114.png" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop-rock" homepage="https://www.elmag.me/",Radio Elmag Pop Rock EX YU
 https://radio.elmag.me/poprock.mp3
-#EXTINF:0,Radio Kotor country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="192" stream_type="generic" tags="zabavna" homepage="https://radiokotor.info/",Radio Kotor
 https://stream.iradio.pro/proxy/radiokotor?mp=/stream
-#EXTINF:0,Reggaeneracija Montenegro country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" country="Montenegro" codec="MP3" bitrate="320" stream_type="icecast" tags="reggae",Reggaeneracija Montenegro
 http://5.189.179.77:8000/stream
-#EXTINF:0,Radio Elmag Nostalgija country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop - 80s - 90s" homepage="https://www.elmag.me/",Radio Elmag Nostalgija
 https://radio.elmag.me/nostalgija.mp3
-#EXTINF:0,Radio Boka News country="Montenegro" countrycode="ME" language="montenegro" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="AAC+" bitrate="48" stream_type="icecast" tags="zabavna" homepage="https://bokanews.me/",Radio Boka News
 http://bokanews.me:8000/source
-#EXTINF:0,Radio Bijelo Polje country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="local" homepage="http://www.radiobijelopolje.me/",Radio Bijelo Polje
 http://136.243.134.202:8122/stream
-#EXTINF:0,Radio Budva country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="pop - zabavna - vesti" homepage="https://www.rtvbudva.me/",Radio Budva
 https://c8.radioboss.fm:18199/stream
-#EXTINF:0,Radio S1 Crna Gora country="Montenegro" countrycode="ME" language="montenegro" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" tvg-logo="https://www.radios.rs/images/radios/favicon/apple-icon-120x120.png" country="Montenegro" codec="AAC+" bitrate="64" stream_type="generic" tags="zabavna" homepage="https://www.radios.rs/",Radio S1 Crna Gora
 https://stream.radios.rs:9008/;
-#EXTINF:0,Radio Cetinje country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" tvg-logo="http://www.exyuradio.net/pub/catalog/radio-cetinje-uzivo.jpg" country="Montenegro" codec="MP3" bitrate="64" stream_type="generic" tags="dance,electronic,folk" homepage="https://cetinjskilist.com/",Radio Cetinje
 http://78.129.228.187:8007/stream
-#EXTINF:0,El Radio Podgorica country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-logo="https://imgur.com/2gniGAq" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" homepage="https://www.elradio.me/",El Radio Podgorica
 https://radio.elmag.me/el.mp3
-#EXTINF:0,Radio Berane country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="lokalni" homepage="https://stream.iradio.pro/proxy/radioberane?mp=/stream;",Radio Berane
 https://stream.iradio.pro/proxy/radioberane?mp=/stream;
-#EXTINF:0,Radio Elmag Izvorne i Starogradske country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="narodna - izvorna - starogradska" homepage="https://www.elmag.me/",Radio Elmag Izvorne i Starogradske
 https://radio.elmag.me/izvorne.mp3
-#EXTINF:0,Radio Elmag Party country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="house - electro - club music - techno" homepage="https://www.elmag.me/",Radio Elmag Party
 https://radio.elmag.me/party.mp3
-#EXTINF:0,Radio Fatih country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="duhovna muzika" homepage="http://www.radiofatih.me/",Radio Fatih
 https://radioservis.me/radio/8070/radiofatih?1702660538716
-#EXTINF:0,Radio Elmag Caffe country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="zabavna - pop - rock" homepage="https://www.elmag.me/",Radio Elmag Caffe
 https://radio.elmag.me/cafe.mp3
-#EXTINF:0,Radio S2 Crna Gora country="Montenegro" countrycode="ME" language="montenegro" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" tvg-logo="https://www.radios.rs/images/radios/favicon/apple-icon-120x120.png" country="Montenegro" codec="AAC+" bitrate="36" stream_type="generic" tags="pop - zabavna" homepage="https://www.radios.rs/",Radio S2 Crna Gora
 https://stream.radios.rs:9010/;
-#EXTINF:0,Play Radio MNE Party country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="dance,pop,rock" homepage="https://www.playradio.me/",Play Radio MNE Party
 https://stream.playradio.me:8443/party.mp3
-#EXTINF:0,Play Radio Montenegro country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="pop - zabavna - rock" homepage="https://www.playradio.me/",Play Radio Montenegro
 https://stream.playradio.me:8443/play-me.mp3
-#EXTINF:0,Play Radio MNE Soft country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,soft music" homepage="https://www.playradio.me/",Play Radio MNE Soft
 https://stream.playradio.me:8443/soft.mp3
-#EXTINF:0,Play Radio MNE Balkan country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="balkan,hip-hop" homepage="https://www.playradio.me/",Play Radio MNE Balkan
 https://stream.playradio.me:8443/balkan.mp3
-#EXTINF:0,Arena Radio country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" country="Montenegro" codec="MP3" bitrate="128" homepage="https://radio.elmag.me/",Arena Radio
 https://radio.elmag.me/arena.mp3
-#EXTINF:0,Bruškin country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-logo="https://i0.wp.com/radiobruskin.me/wp-content/uploads/2020/10/cropped-favicon-bruskin.png?fit=180%2c180&#038;ssl=1" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="hits,pop,rock" homepage="https://radiobruskin.me/",Bruškin
 https://player.radiobruskin.me/proxy/radiobruskin/stream
-#EXTINF:0,Novi Elmag radio country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="pop" homepage="https://www.elmag.me/",Novi Elmag radio
 http://radio.elmag.me/elmag.mp3
-#EXTINF:0,Radio Elmag Folk Gold country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="folk" homepage="https://www.elmag.me/",Radio Elmag Folk Gold
 https://radio.elmag.me/folkgold.mp3
-#EXTINF:0,Radio Elmag Kids country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="muzika za decu" homepage="https://www.elmag.me/",Radio Elmag Kids
 https://radio.elmag.me/kids.mp3
-#EXTINF:0,Radio Elmag Love country="Montenegro" countrycode="ME" language="montenegro" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="zabavna - lagana" homepage="https://www.elmag.me/",Radio Elmag Love
 https://radio.elmag.me/love.mp3
-#EXTINF:0,Play Radio MNE Urban country="Montenegro" countrycode="ME" language="montenegrin" codec="MP3"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegrin" country="Montenegro" codec="MP3" bitrate="128" stream_type="generic" tags="dance,urban" homepage="https://www.playradio.me/",Play Radio MNE Urban
 https://stream.playradio.me:8443/urban.mp3
-#EXTINF:0,Radio Andrijevica country="Montenegro" countrycode="ME" codec="MP3"
+#EXTINF:-1 tvg-country="ME" country="Montenegro" codec="MP3" bitrate="64" stream_type="generic" tags="folk",Radio Andrijevica
 https://mpc2.mediacp.eu/stream/andrijevica/stream
-#EXTINF:0,City Radio country="Montenegro" countrycode="ME" language="montenegro" codec="AAC+"
+#EXTINF:-1 tvg-country="ME" tvg-language="montenegro" country="Montenegro" codec="AAC+" bitrate="64" tags="zabavna - pop-rock" homepage="http://www.cityradio.me/",City Radio
 http://eu7.fastcast4u.com:6166/;

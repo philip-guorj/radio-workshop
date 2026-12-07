@@ -1,722 +1,722 @@
 #EXTM3U
 # PACK: 浪漫时刻电台包
-#EXTINF:0,Love FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo Radio SA - Veracruz， Veracruz country="Mexico" countrycode="MX" language="Spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s91984/images/logod.png" country="Mexico" codec="AAC" bitrate="98" hls="1" tags="103.7 fm,amor solo musica romantica,boca del rio,classics,entertainment,spanish,grupo radiosa,love,love fm,music,romantic,pop,pop clasico,pop rock,radio sa,retro,solo musica romantica,veracruz city" homepage="https://maxplay.com.mx/radios/love-veracruz-1037-fm/",Love FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo Radio SA - Veracruz, Veracruz
 https://mdstrm.com/audio/66a01759c5aa2b85d66b5933/live.m3u8
-#EXTINF:0,Mirchi Love country="India" countrycode="IN" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-logo="http://mirchi.in/favicon-196x196.png" country="India" codec="MP3" bitrate="128" stream_type="generic" tags="india,love,mirchi,pop,romantic" homepage="http://mirchi.in/",Mirchi Love
 https://nl4.mystreaming.net/uber/bollywoodlove/icecast.audio
-#EXTINF:0,=KECO=ROCK BALLADS country="Australia" countrycode="AU" language="engilsh" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="engilsh" country="Australia" codec="MP3" bitrate="320" stream_type="generic" tags="70s rock ballads" homepage="http://online.radioroks.ua/RadioROKS_Ballads_HD",=KECO=ROCK BALLADS
 http://online.radioroks.ua/RadioROKS_Ballads_HD
-#EXTINF:0,690 El Fonógrafo (CDMX) - 690 AM - XEN-AM - Grupo Radio Centro - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s16514/images/logod.jpg" country="Mexico" codec="AAC+" bitrate="128" stream_type="aac_direct" tags="2000s en espanol,2010s en espanol,690 am,80s en espanol,90s en espanol,ballads,classics,el fonografo,entertainment,spanish,grupo radio centro,music,oldies,romantic,variety,pop clasico,pop,radio centro,retro,rock" homepage="https://elfonografo.mx/",690 El Fonógrafo (CDMX) - 690 AM - XEN-AM - Grupo Radio Centro - Ciudad de México
 https://15693.live.streamtheworld.com:443/XEN_AMAAC.aac
-#EXTINF:0,Estéreo Romance 100.7 (La Paz) - 100.7 FM - XHZPL-FM - Promomedios California - La Paz， Baja California country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/6f/05/6f05ecfc4cf5950491ee6086035ae0ed.jpg" country="Mexico" codec="AAC" bitrate="96" tags="100.7 fm,ballads,romantic,entertainment,spanish,estereo romance,music,promomedios california,spanish adult contemporary" homepage="https://www.estereoromance.com/",Estéreo Romance 100.7 (La Paz) - 100.7 FM - XHZPL-FM - Promomedios California - La Paz, Baja California
 https://stream.zeno.fm/rkh7xul6uf8vv
-#EXTINF:0,93.7 Joya (CDMX) - 93.7 FM - XEJP-FM - Grupo Radio Centro - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s24508/images/logod.jpg" country="Mexico" codec="AAC+" bitrate="128" tags="93.7 fm,ballads,romantic,entertainment,spanish,grupo radio centro,joya,music,oldies,pop,pop clasico" homepage="https://www.joya937.mx/",93.7 Joya (CDMX) - 93.7 FM - XEJP-FM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC.aac
-#EXTINF:0,Amor En Concierto (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://www.iheart.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="amor,amor solo musica romantica,entertainment,spanish,live concert,romantic,romance,romantik,solo musica romantica" homepage="https://www.iheart.com/live/amor-en-concierto-8316/",Amor En Concierto (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR39_s01AAC.aac
-#EXTINF:0,1030 Radio Centro (CDMX) - 1030 AM - XEQR-AM - Grupo Radio Centro - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/rF53CtTp/radiocentro.webp" country="Mexico" codec="AAC+" bitrate="128" tags="1030 am,ballads,classics,entertainment,spanish,grupo radio centro,music,oldies,radio centro,retro" homepage="https://radiocentro1030.mx/",1030 Radio Centro (CDMX) - 1030 AM - XEQR-AM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_AMAAC.aac
-#EXTINF:0,Classic FM Calm country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="classical,romantic" homepage="https://www.classicfm.com/calm/",Classic FM Calm
 https://media-ice.musicradio.com/ClassicFMCalmMP3
-#EXTINF:0,LOVE RADIO Only Love Songs 70s80s90s - www.love.radio country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="192" stream_type="generic" tags="70s,80s,90s,easy listening,romantic" homepage="https://love.radio/",LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
 http://shoutcast3.streamingmedia.it:3162/
-#EXTINF:0,Oldies Internet Radio - Online - www.oldiesinternetradio.com - Grupo Digital Retroland - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/dwdxek9by6tq.jpg" country="Mexico" codec="AAC" bitrate="128" stream_type="generic" tags="70s,80s,adult contemporary,hits,charts,oldies,rock,classics,entertainment,spanish,grupo digital retroland,romantic,music,only music,pop en ingles,retro" homepage="https://oldiesinternetradio.com/",Oldies Internet Radio - Online - www.oldiesinternetradio.com - Grupo Digital Retroland - Monterrey, Nuevo León
 https://panel.retrolandigital.com/listen/oldies_internet_radio/listen
-#EXTINF:0,Amor Xalapa - 91.7 FM - XHOZ-FM - Quatro Media - Xalapa， Veracruz country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://amor917xalapa.com/images/logo.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="91.7 fm,amor,amor solo musica romantica,ballads,romantic,classics,entertainment,spanish,la hora de luis miguel,music,oldies,pop,pop rock,quatro media,romantica y femenina,solo musica romantica,xalapa" homepage="https://amor917xalapa.com/",Amor Xalapa - 91.7 FM - XHOZ-FM - Quatro Media - Xalapa, Veracruz
 https://streaming.servicioswebmx.com/8126/stream
-#EXTINF:0,Romantica Radio (RomanticaRadio Web) country="Italy" countrycode="IT" language="italian" codec="AAC+"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://romanticaradio.it/wp-content/uploads/2022/05/cropped-favicon_romantica-180x180.png" country="Italy" codec="AAC+" bitrate="64" stream_type="generic" tags="60s,64 kbps,64 kbps aac+,64kbps,70s,80s,90s,aac+,canzoni,canzoni d'amore,canzoni romantiche,classics,italian,pop,love,romantic,italiana,romantic songs,webradio" homepage="https://www.romanticaradio.it/",Romantica Radio (RomanticaRadio Web)
 https://vetrina.multi-radio.com/romanticaradio
-#EXTINF:0,ITALIAN RADIO - Only (romantic) Italian Music country="Italy" countrycode="IT" language="italian" codec="AAC+"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="AAC+" bitrate="101" stream_type="generic" tags="classic italian pop,romantic" homepage="http://italian.radio/",ITALIAN RADIO - Only (romantic) Italian Music
 https://italianradio.streamingmedia.it/play
-#EXTINF:0,Ellinikos 93.2 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://www.ellinikos932.fm/favicon.ico" country="Greece" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,greek" homepage="http://www.ellinikos932.fm/",Ellinikos 93.2
 http://netradio.live24.gr/orange9320
-#EXTINF:0,88.7 Arroba FM (GDL) - 88.7 FM - XHGDL-FM - Radiorama de Occidente - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/XN5QgXp2/arrobafmguadalajara.webp" country="Mexico" codec="MP3" tags="88.7 fm,@fm,@fm te conecta,arroba fm,arroba fm te conecta,ballads,entertainment,spanish,youth,latin,music,pop,pop en espanol e ingles,pop rock,radiorama de occidente,te conecta,top,top 40,hits" homepage="https://arroba887.com/",88.7 Arroba FM (GDL) - 88.7 FM - XHGDL-FM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream.zeno.fm/es06s1g9d78uv
-#EXTINF:0,Fórmula Melódica (Guadalajara) - 97.9 FM - XETIA-FM - Grupo Unidifusión - Guadalajara， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s1626d.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="97.9,97.9 fm,ballads,formula melodica,grupo unidifusion,music,clasica romantica,latin,romantic,oldies,spanish,pop,notisistema,romance" homepage="https://www.notisistema.com/formulamelodica/",Fórmula Melódica (Guadalajara) - 97.9 FM - XETIA-FM - Grupo Unidifusión - Guadalajara, JC
 https://s2.yesstreaming.net:9085/stream
-#EXTINF:0,96.9 Joya (Xalapa) - 96.9 FM - XHTZ-FM - Valanci Media Group - Xalapa， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cHq6p856/xhvv.png" country="Mexico" codec="MP3" bitrate="64" tags="96.9 fm,ballads,classics,entertainment,spanish,grupo radio digital,joya,la hora nacional,music,oldies,pop,pop rock,valanci media group" homepage="https://joyaxalapa.com/",96.9 Joya (Xalapa) - 96.9 FM - XHTZ-FM - Valanci Media Group - Xalapa, Veracruz
 https://playradio.mx/proxy/joya?mp=/stream
-#EXTINF:0,Elissa FM country="Egypt" countrycode="EG" language="arabic" codec="MP3"
+#EXTINF:-1 tvg-country="EG" tvg-language="arabic" country="Egypt" codec="MP3" bitrate="128" stream_type="generic" tags="romance" homepage="https://zeno.fm/",Elissa FM
 https://stream.zeno.fm/v7n499m8ckhvv
-#EXTINF:0,Radio Capital Soft country="Italy" countrycode="IT" language="italian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-soft-320x320.jpg" country="Italy" codec="AAC" bitrate="128" hls="1" stream_type="hls" tags="love,romantic,soft,soft music,soft pop" homepage="https://www.capital.it/",Radio Capital Soft
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalsoft/playlist.m3u8
-#EXTINF:0,La Lupe Guadalajara 99.9 FM country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://imagenes.mmradio.com/uploads/2024/01/23/65b0618243e74.svg" country="Mexico" codec="AAC" bitrate="93" stream_type="generic" tags="80s en espanol,ballads,banda,boleros,cumbia,grupera,la lupe,mariachi,regional mexican,norteño,salsa,spanish adult hits" homepage="https://www.mmradio.com/",La Lupe Guadalajara 99.9 FM
 https://mdstrm.com/audio/6737875eb61ca2fa731a2891/icecast.audio
-#EXTINF:0,Biloela 4BRZ 89.7MHz FM The Breeze Central Queensland country="Australia" countrycode="AU" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="https://thebreeze.com.au/wp-content/uploads/2022/06/breeze-favicon-500x500-1-100x100.png" country="Australia" codec="AAC" bitrate="64" tags="ballads,country,news,old skool,soft rock,weather" homepage="https://thebreeze.com.au/",Biloela 4BRZ 89.7MHz FM The Breeze Central Queensland
 https://s8.yesstreaming.net:17065/BrzCNQ
-#EXTINF:0,RADIO VARIEDADES 103.5 (Los Mochis) - 103.5 FM - XHPNK-FM - Cadena OIR - Los Mochis， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/PrXxJ9wk/radiovariedades.jpg" country="Mexico" codec="AAC" bitrate="64" tags="103.5 fm,ballads,classics,entertainment,spanish,grupo oir,grupo radio centro,los mochis,music,oldies,romantic,variety,radio variedades,spanish adult hits" homepage="https://www.facebook.com/radiovariedades103.5fm/",RADIO VARIEDADES 103.5 (Los Mochis) - 103.5 FM - XHPNK-FM - Cadena OIR - Los Mochis, Sinaloa
 https://radios.blumhost.es/8126/;
-#EXTINF:0,RADIO RELAX Italia country="Italy" countrycode="IT" codec="AAC+"
+#EXTINF:-1 tvg-country="IT" country="Italy" codec="AAC+" bitrate="195" stream_type="generic" tags="80s,90s,classic italian pop,easy listening,italian music,pop,romantic,relax,relax music,ambient" homepage="https://radiorel.ax/",RADIO RELAX Italia
 https://radiorelax.streamingmedia.it/play
-#EXTINF:0,Romántica (Culiacán) - 89.5 FM / 750 AM - XHCSI-FM / XECSI-AM - Radiorama Sinaloa - Culiacán， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="http://www.radioramasinaloa.mx/Logo%20Romantica.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="89.5 fm,ballads,culiacan,entertainment,spanish,music,oldies,pop,romantic,radiorama sinaloa,romantica y femenina" homepage="http://www.radioramasinaloa.mx/Romantica.html",Romántica (Culiacán) - 89.5 FM / 750 AM - XHCSI-FM / XECSI-AM - Radiorama Sinaloa - Culiacán, Sinaloa
 https://stream-204.surfernetwork.com/3195h8s3ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzMTk1aDhzM2VraHZ2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVYc1ZGWUg2VE1PWWxyR1IwSGt6QWciLCJpYXQiOjE3OTA0MDg1MDEsImV4cCI6MTc5MDQwODU2MX0.XTuxPQeohFeQKXs6GkVYUSCTG0DJ6G4NcFVgIXfhQfM
-#EXTINF:0,ROMÁNTICA 1380 (CDMX) - 1380 AM - XECO-AM - Radiorama Valle de México - Ciudad de México country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://kuasark.com/files/stations-logos/romantica-ciudad-de-mexico-1380-am-xeco-am-radiorama-ciudad-de-mexico.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="1380 am,ballads,romantic,entertainment,spanish,music,oldies,pop,pop clasico" homepage="https://www.audiorama.mx/estacion/romantica/valle-de-mexico/1380AM",ROMÁNTICA 1380 (CDMX) - 1380 AM - XECO-AM - Radiorama Valle de México - Ciudad de México
 https://cdn1.onstream.audio/proxy/xeco/stream
-#EXTINF:0,Radio Volami nel Cuore country="Italy" countrycode="IT" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://canaleitalia.it/wp-content/uploads/2021/07/radio-volami-nel-cuore-ascolta.jpg" country="Italy" codec="AAC" stream_type="generic" tags="60s,70s,80s,90s,oldies,rock,hits,greatest hits,international,pop,romantic,non stop,non-stop music,singer-songwriter" homepage="https://canaleitalia.it/radio/radio-volami-nel-cuore/",Radio Volami nel Cuore
 https://rci.canaleitalia.tv:8009/;
-#EXTINF:0,Radio 100 country="Denmark" countrycode="DK" language="danish,english" codec="MP3"
+#EXTINF:-1 tvg-country="DK" tvg-language="danish,english" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/178.svg" country="Denmark" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,romantic,music" homepage="https://radioplay.dk/radio-100/",Radio 100
 https://live-bauerdk.sharp-stream.com/radio100_dk_mp3
-#EXTINF:0,AMOR 101 101.3 (Guaymas) - 101.3 FM - XHFX-FM - Grupo ASVA - Guaymas， Sonora country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://thumbnail.anii.io/mx/radio-amor-101-101-3-fm-sonora-mexico.webp" country="Mexico" codec="AAC+" bitrate="128" stream_type="generic" tags="101.3 fm,630 am,amor 101,ballads,romantic,entertainment,spanish,grupo asva,guaymas,latin,music,oldies,pop" homepage="https://amor101.com/",AMOR 101 101.3 (Guaymas) - 101.3 FM - XHFX-FM - Grupo ASVA - Guaymas, Sonora
 https://sp3.servidorrprivado.com/4474/stream
-#EXTINF:0,Disco 89 88.9 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://disco89fm.com/themes/disco89/assets/img/logodiscoext.png" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ballads,music,romantic" homepage="https://disco89fm.com/",Disco 89 88.9 FM
 https://rgradio.net/disco89/disco89.mp3
-#EXTINF:0,AMOR 103.1 (León) - 103.1 FM - XHXF-FM - Grupo ACIR - León， Guanajuato country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://www.iheart.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="103.1 fm,amor,amor solo musica romantica,ballads,romantic,entertainment,spanish,la hora de luis miguel,latin,leon,music,pop,pop rock,romantica y femenina,solo musica romantica" homepage="https://www.iheart.com/live/amor-1031-leon-8107/",AMOR 103.1 (León) - 103.1 FM - XHXF-FM - Grupo ACIR - León, Guanajuato
 https://14623.live.streamtheworld.com:443/XHXFAAC.aac
-#EXTINF:0,80s80s Love country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" stream_type="generic" tags="80s,love,romantic" homepage="http://www.80s80s.de/",80s80s Love
 http://streams.80s80s.de/love/mp3-192/streams.80s80s.de/
-#EXTINF:0,Irish Pub Radio country="Ireland" countrycode="IE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IE" tvg-language="english" country="Ireland" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,celtic,irish folk,irish music,irish traditional" homepage="https://www.irishpubradio.com/index.php",Irish Pub Radio
 http://solid24.streamupsolutions.com:8026/stream
-#EXTINF:0,Amor Puebla - 103.3 FM - XHRH-FM - Grupo ACIR - Puebla， PU country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5bce05d59803f27603c24984?ops=fit(240%2C240)" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="103.3,103.3 fm,amor,amor solo musica romantica,ballads,la hora de luis miguel,la hora nacional,luna de amor,music,solo musica romantica" homepage="https://www.iheart.com/live/amor-1033-6572/",Amor Puebla - 103.3 FM - XHRH-FM - Grupo ACIR - Puebla, PU
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHRHFMAAC.aac
-#EXTINF:0,Globo 99.7 (Ciudad Acuña) - 99.7 FM - XHPL-FM - RCG Media - Ciudad Acuña， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90720/images/logod.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="2000s,80s en espanol,90s,99.7 fm,ballads,romantic,ciudad acuna,entertainment,spanish,fm globo,globo,latin,music,oldies,pop,variety,pop clasico,rcg,retro,romance" homepage="https://fmglobo.com/plaza/cd-acuna/",Globo 99.7 (Ciudad Acuña) - 99.7 FM - XHPL-FM - RCG Media - Ciudad Acuña, Coahuila
 http://radio.rcg.com.mx:8016/
-#EXTINF:0,VOX FM Radio Hits 96.5 (Villahermosa) - 96.5 FM - XHOP-FM - Grupo Radio Cañón - Villahermosa， Tabasco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/HsXBYwFD/vox965.png" country="Mexico" codec="MP3" bitrate="128" tags="2000s,90s,96.5 fm,ballads,classics,clasicos en espanol e ingles,entertainment,spanish,music,oldies,pop,pop en espanol e ingles,pop rock,tabasco,vhsa,villahermosa,vox,vox fm,vox love station,vox radio hits" homepage="https://grupo-rc.mx/estaciones/vox-96-5-fm-villahermosa-tabasco/",VOX FM Radio Hits 96.5 (Villahermosa) - 96.5 FM - XHOP-FM - Grupo Radio Cañón - Villahermosa, Tabasco
 https://streaming.servicioswebmx.com/8298/stream
-#EXTINF:0,Mousikos 98，6 country="Greece" countrycode="GR" language="Greek" codec="AAC"
+#EXTINF:-1 tvg-country="GR" tvg-language="Greek" tvg-logo="https://mousikosradio.gr/wp-content/uploads/2024/01/cropped-Vector.png" country="Greece" codec="AAC" bitrate="160" stream_type="generic" tags="ballads,greek" homepage="https://mousikos986.gr/",Mousikos 98,6
 https://netradio.live24.gr/mousikos986
-#EXTINF:0,Radio Madhoshi country="India" countrycode="IN" language="hindi,urdu" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="hindi,urdu" tvg-logo="https://i.imgur.com/A63NmLk.png" country="India" codec="MP3" bitrate="128" tags="world,bollywood hits,bollywood music,hindi bollywood,romantic" homepage="https://madhoshi.vercel.app/",Radio Madhoshi
 https://stream.zeno.fm/7rsl8fsccf8uv
-#EXTINF:0,89.9 Radio Tecnológico de Celaya (Celaya) - 89.9 FM - XHITC-FM - Instituto Tecnológico de Celaya - Celaya， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/MHcMtcHQ/radiotecnologicodecelaya.jpg" country="Mexico" codec="AAC+" bitrate="48" tags="89.9 fm,blues,bossa nova,celaya,culture,spanish,instituto tecnologico de celaya,instrumental,music,alternativa,classical,regional mexican,romantic,variety,radio tecnologico de celaya,university radio,rock,universitaria,university,world" homepage="https://sites.google.com/itcelaya.edu.mx/xhitc/inicio",89.9 Radio Tecnológico de Celaya (Celaya) - 89.9 FM - XHITC-FM - Instituto Tecnológico de Celaya - Celaya, Guanajuato
 https://radios.radiohd.com.mx/8282/;
-#EXTINF:0,LA PODEROSA 860 (Tijuana) - 860 AM - XEMO-AM - Uniradio - Tijuana， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s24512/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="860 am,ballads,classics,entertainment,spanish,music,oldies,san diego,tijuana,uniradio" homepage="http://www.lapoderosa860.com/",LA PODEROSA 860 (Tijuana) - 860 AM - XEMO-AM - Uniradio - Tijuana, Baja California
 https://streamingcwsradio30.com:7024/stream
-#EXTINF:0,0R - HOTEL LOUNGE || Chill， Jazz， Smooth， Relax， Soft Music， Acoustic， Background， Dinner， Romantic， Evening， Calm， Cafe， Instrumental， Soft Pop country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" country="Germany" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,ambiental,background,calm,chamber,chillout,lounge,easy listening,easy music,instrumental,lounge radio,romantic,smooth lounge,soft pop" homepage="https://plus.rm.fm/",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
 https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
-#EXTINF:0,PASIÓN FM 104.3 (Puebla) - 104.3 FM - XHPUE-FM - Cinco Radio - Puebla， Puebla country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s8302/images/logog.jpg" country="Mexico" codec="MP3" tags="104.3 fm,90s,2000s,2000s en espanol,2000s hits,2000s pop,2010s,2010s en espanol,2010s music,90s pop,90s y mas,ballads,romantic,cinco radio,classics,clasicos en espanol e ingles,entertainment,spanish,la hora nacional,music,oldies,variety,pasion fm,pop en espanol e ingles" homepage="https://pasion.fm/",PASIÓN FM 104.3 (Puebla) - 104.3 FM - XHPUE-FM - Cinco Radio - Puebla, Puebla
 https://stream.zeno.fm/1qhuwrman5zuv
-#EXTINF:0,LOVE FM 93.1 (Hermosillo) - 93.1 FM - XHEPB-FM - Grupo RADIO SA - Hermosillo， Sonora country="Mexico" countrycode="MX" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/PJ9dpgpn/lovefm931.jpg" country="Mexico" codec="AAC" bitrate="98" hls="1" tags="93.1 fm,ballads,romantic,classics,entertainment,spanish,grupo radiosa,hermosillo,love,love fm,music,oldies,pop,pop clasico,pop latino,pop rock,retro" homepage="https://maxplay.com.mx/radios/love-931-fm",LOVE FM 93.1 (Hermosillo) - 93.1 FM - XHEPB-FM - Grupo RADIO SA - Hermosillo, Sonora
 https://mdstrm.com/audio/66b0f440b47ad3416c6a654a/live.m3u8
-#EXTINF:0,Amor Toluca - 92.5 FM - XHRJ-FM - Grupo ACIR - Toluca， EM country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/5bce05eb9803f27603c24986?ops=fit(240%2C240)" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="92.5,92.5 fm,amor,amor solo musica romantica,ballads,la hora de luis miguel,la hora nacional,luna de amor,music,solo musica romantica,toluca" homepage="https://www.iheart.com/live/amor-925-6573/",Amor Toluca - 92.5 FM - XHRJ-FM - Grupo ACIR - Toluca, EM
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHRJFMAAC.aac
-#EXTINF:0,LaRadioDeLosLentos - Just Ballads country="Argentina" countrycode="AR" language="english" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="english" country="Argentina" codec="AAC" bitrate="32" stream_type="generic" tags="ballads" homepage="http://laradiodeloslentos.com/",LaRadioDeLosLentos - Just Ballads
 https://01.solumedia.com.ar:7828/stream
-#EXTINF:0,DIGITAL2RADIO country="France" countrycode="FR" language="French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="French" tvg-logo="https://www.digital2radio.com/assets/digital2-logo-carre.png" country="France" codec="MP3" bitrate="320" tags="70s,80s,90s,2000's,2010s,2020s,oldies,lovesongs,hits" homepage="https://www.digital2radio.com/",DIGITAL2RADIO
 https://ecmanager4.pro-fhi.net:2315/stream
-#EXTINF:0,AMOR ES 99.3 (Zacatecas) - 99.3 FM - XHZAZ-FM - Grupo Radiofónico ZER - Zacatecas， Zacatecas country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://cdn-profiles.tunein.com/s212551/images/logod.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="99.3 fm,amor es,ballads,romantic,entertainment,spanish,grupo radiofonico zer,grupo zer,music,oldies,pop,variety,pop latino,zacatecas,zacatecas city" homepage="https://grupozer.mx/portada.php?id=802",AMOR ES 99.3 (Zacatecas) - 99.3 FM - XHZAZ-FM - Grupo Radiofónico ZER - Zacatecas, Zacatecas
 https://cast.zuperdns.net/8002/stream/
-#EXTINF:0,Softlife Afrofusion Radio country="Nigeria" countrycode="NG" language="english,pigin" codec="MP3"
+#EXTINF:-1 tvg-country="NG" tvg-language="english,pigin" tvg-logo="https://forwardmystream.com/stations/300/softlifeafrofusionradio-6653.jpg" country="Nigeria" codec="MP3" bitrate="128" stream_type="generic" tags="afro r&b,world,afrofusion,amapioano,romantic" homepage="https://sites.google.com/view/softlife-afrofusion-radio/home",Softlife Afrofusion Radio
 https://a10.asurahosting.com:7540/radio.mp3
-#EXTINF:0,Buenisiima (Mexicali) - 850 AM - XEZF-AM - Grupo Audiorama Comunicaciones -  Mexicali， BC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-web.tunein.com/assets/img/apple-touch-icon-180.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="850,850 am,hits,buenisiima,oldies,exitos,latin,latino america,mexicali,music,romantic,spanish,variety,recuerdo" homepage="https://tunein.com/radio/Buenisiima-850-s12595/",Buenisiima (Mexicali) - 850 AM - XEZF-AM - Grupo Audiorama Comunicaciones -  Mexicali, BC
 https://ss1.audiorama.com.mx:6594/stream
-#EXTINF:0,Rock Fm Ballads country="Romania" countrycode="RO" language="romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="AAC" bitrate="80" stream_type="generic" tags="ballads,rock" homepage="https://www.rockfm.ro/",Rock Fm Ballads
 https://live.rockfm.ro/ballads.rock
-#EXTINF:0,FM Globo Tijuana - 99.3 FM - XHOCL-FM - MVS Radio - Tijuana， BC country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.fmglobo.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="99.3,99.3 fm,ballads,fm globo,pop,romantic,tijuana" homepage="https://www.fmglobo.com/tijuana/",FM Globo Tijuana - 99.3 FM - XHOCL-FM - MVS Radio - Tijuana, BC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHOCLAAC.aac
-#EXTINF:0,90s90s.de lovesongs country="Germany" countrycode="DE" language="low german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="low german" country="Germany" codec="MP3" tags="lovesongs" homepage="https://www.90s90s.de/radios/lovesongs",90s90s.de lovesongs
 https://streams.90s90s.de/love/mp3-192/streams.90s90s.de/
-#EXTINF:0,104.5 Radio Latina (Tijuana) - 104.5 FM - XHLTN-FM - Grupo Imagen - Tijuana， Baja California country="Mexico" countrycode="MX" language="spanish" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s44443/images/logod.png" country="Mexico" codec="AAC" bitrate="148" hls="1" stream_type="hls" tags="104.5 fm,80s en espanol,ballads,classics,entertainment,spanish,grupo imagen,latina,latinamerican music,latin,latino-pop,music,pop,pop clasico,pop latino,radio latina,san diego,tijuana" homepage="https://1045radiolatina.com/",104.5 Radio Latina (Tijuana) - 104.5 FM - XHLTN-FM - Grupo Imagen - Tijuana, Baja California
 https://mdstrm.com/audio/698f8c71e9899b0d0ceab9c0/live.m3u8
-#EXTINF:0,105 DIGITAL 105.3 (Aguascalientes) - 105.3 FM - XHUZ-FM - Radiogrupo - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://radiogrupo.com/wp-content/uploads/2020/06/Grupo-2882@2x-1024x687.png" country="Mexico" codec="MP3" stream_type="generic" tags="105 digital,105.3 fm,aguascalientes city,ballads,romantic,entertainment,spanish,music,oldies,pop,radiogrupo" homepage="https://radiogrupo.com/105digital/",105 DIGITAL 105.3 (Aguascalientes) - 105.3 FM - XHUZ-FM - Radiogrupo - Aguascalientes, Aguascalientes
 http://201.159.48.106:8080/
-#EXTINF:0,2 Love Radio country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ballads,hits" homepage="https://mytuner-radio.com/es/emisora/2-love-radio-442729/",2 Love Radio
 https://ais-sa2.cdnstream1.com/2210_128.mp3
-#EXTINF:0,0R - DINNER LOUNGE || Lounge， Chill， Jazz， Soft Music， Acoustic， Easy Listening， Background， Romantic， Dinner， Smooth， Instrumental， Evening， Relax， Calm， Cafe country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/JjYRX77z/Dinner-Lounge.png" country="Germany" codec="MP3" bitrate="192" tags="ambient,lounge,easy listening,instrumental,romantic,jazz,smooth lounge" homepage="https://plus.rm.fm/",0R - DINNER LOUNGE || Lounge, Chill, Jazz, Soft Music, Acoustic, Easy Listening, Background, Romantic, Dinner, Smooth, Instrumental, Evening, Relax, Calm, Cafe
 https://0nlineradio.radioho.st/lounge-dinner-lounge?ref=radio-browser26
-#EXTINF:0,TORi Live Radio country="India" countrycode="IN" language="telugu" codec="MP3"
+#EXTINF:-1 tvg-country="IN" tvg-language="telugu" country="India" codec="MP3" bitrate="64" stream_type="generic" tags="chillout,country,hyderabad,romantic,top 40,worldbeat" homepage="http://www.teluguoneradio.com/",TORi Live Radio
 http://173.203.133.187:9700/;
-#EXTINF:0,LAS LLEGADORAS de Radio Felicidad: Baladas románticas de los 60s y 70s country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68c1b270941ec01dfd9a1ddd" country="Mexico" codec="AAC+" bitrate="48" stream_type="aac_direct" tags="60s,70s,ballads,romantic,classics,entertainment,spanish,music" homepage="https://www.iheart.com/live/las-llegadoras-de-felicidad-8060/",LAS LLEGADORAS de Radio Felicidad: Baladas románticas de los 60s y 70s
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR19_s01AAC.aac
-#EXTINF:0,Mellow Bangla country="Bangladesh" countrycode="BD" language="bengali,english,hindi" codec="MP3"
+#EXTINF:-1 tvg-country="BD" tvg-language="bengali,english,hindi" tvg-logo="https://www.mellowbangla.com/icon.png" country="Bangladesh" codec="MP3" bitrate="192" stream_type="generic" tags="bangla,bangla fm,bangla music,bangla radio,bangladesh,bengali,bengali music,folk,romantic" homepage="https://www.mellowbangla.com/",Mellow Bangla
 https://radio.mellowbangla.com/stream
-#EXTINF:0,Rádio Studio Flashback country="Brazil" countrycode="BR" language="brazilian portuguese" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese" tvg-logo="https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&name=240x240" country="Brazil" codec="AAC" bitrate="128" stream_type="generic" tags="00's,2000s,2000's,70s,80s,90s,adult contemporary,hits,oldies,rock,classics,flash back,retro,romantic,new classics,pop" homepage="https://studioflashback.com.br/",Rádio Studio Flashback
 https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA
-#EXTINF:0,Génesis 98.1 (Monterrey) - 98.1 FM - XHRL-FM - Núcleo Radio Monterrey - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://genesis981.com.mx/wp-content/themes/genesis/images/genesis-logo.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="98.1 fm,ballads,romantic,entertainment,spanish,latin,music,oldies,pop,variety,nucleo radio monterrey,pop rock,exitos" homepage="https://genesis981.com.mx/",Génesis 98.1 (Monterrey) - 98.1 FM - XHRL-FM - Núcleo Radio Monterrey - Monterrey, Nuevo León
 https://streamingcwsradio30.com/8238/stream
-#EXTINF:0,EUFORIA 92.9 (Cuauhtémoc) - 92.9 FM - XHER-FM - JB Multimedia - Cuauhtémoc， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://er.gbmradio.com/img/er.png?45" country="Mexico" codec="MP3" bitrate="128" tags="92.9 fm,ballads,cuauhtemoc,entertainment,spanish,euforia,jb multimedia,music,pop,pop rock" homepage="https://er.gbmradio.com/",EUFORIA 92.9 (Cuauhtémoc) - 92.9 FM - XHER-FM - JB Multimedia - Cuauhtémoc, Chihuahua
 https://stream.zeno.fm/wvrc9yr2974tv
-#EXTINF:0,Love Radio 97.5 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="192" stream_type="generic" tags="ballads,greek" homepage="http://www.loveradio.gr/",Love Radio 97.5
 http://netradio.live24.gr/loveradio-1000
-#EXTINF:0,Emotions country="Philippines" countrycode="PH" language="english,tagalog" codec="MP3"
+#EXTINF:-1 tvg-country="PH" tvg-language="english,tagalog" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/114755.v5.png" country="Philippines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="classics,romantic" homepage="https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",Emotions
 https://stream.zeno.fm/03v7z8edgphvv.mp3
-#EXTINF:0,Virgin Radio Rock Ballads country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ballads" homepage="https://www.virginradio.it/sezioni/2015/virgin-radio-rock-ballads",Virgin Radio Rock Ballads
 http://icy.unitedradio.it/Virgin_06.mp3
-#EXTINF:0,Deejay One Love country="Italy" countrycode="IT" language="Italian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-language="Italian" tvg-logo="https://cdn.gelestatic.it/deejay/sites/2/2016/02/webradio_deejay_one_love-320x320.png" country="Italy" codec="AAC" bitrate="128" hls="1" tags="love,romantic,lovesongs" homepage="https://www.deejay.it/",Deejay One Love
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonelove/playlist.m3u8
-#EXTINF:0,Amor de mis Amores (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.iheart.com/favicon.ico" country="Mexico" codec="AAC+" bitrate="48" tags="amor,amor solo musica romantica,ciudad mexico,decadas,fmmusica romantica,clasica romantica,romantic,romance,romantik,solo musica romantica" homepage="https://www.iheart.com/live/amor-de-mis-amores-8062/",Amor de mis Amores (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR21_s01AAC.aac
-#EXTINF:0,Romantic Radio country="Romania" countrycode="RO" language="english,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian,spanish" tvg-logo="https://radio-romantic.ro/www.radio-romantic.ro.jpg" country="Romania" codec="MP3" stream_type="generic" tags="oldies,music,pop,pop rock,retro,romantic" homepage="https://radio-romantic.ro/",Romantic Radio
 https://radio-romantic.ro/stream
-#EXTINF:0,Baladas Rs country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/vHd7JN0tysokZBScd0_N9WVaPZRFIrR3sRM1SRY7x8A/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1F1ZVhxMndnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtWi05NmdrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTg5OTQ2MzAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,romantic,pop" homepage="https://zeno.fm/radio/baladas-rs/",Baladas Rs
 https://stream.zeno.fm/fxzt1r5rp2zuv
-#EXTINF:0,#1 RdMix Love Songs country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="00's,2000s,70s,80s,90s,oldies,love,love song,romantic,lovesongs,music,pop,public radio,regional,relax,ambient,rnb,adult contemporary,soft music,soft pop,rock" homepage="https://radiodimensionemix.torontocast.stream/",#1 RdMix Love Songs
 https://maggie.torontocast.com:2020/stream/rdmixlovesongs
-#EXTINF:0,AMOR ES 104.5 (Aguascalientes) - 104.5 FM - XHDC-FM - Grupo Radiofónico ZER - Aguascalientes， Aguascalientes country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s216186/images/logod.png" country="Mexico" codec="MP3" bitrate="56" tags="104.5 fm,80s en espanol,amor es,ballads,romantic,entertainment,spanish,grupo radiofonico zer,grupo zer,music,oldies,pop,variety,pop latino" homepage="https://grupozer.mx/portada.php?id=100",AMOR ES 104.5 (Aguascalientes) - 104.5 FM - XHDC-FM - Grupo Radiofónico ZER - Aguascalientes, Aguascalientes
 https://cast.zuperdns.net/8026/stream/
-#EXTINF:0,Oreja FM 105.7 Oaxaca country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://grupoasradio.com.mx/api/v4/app/view/image/station/logo/name/6fe5f21f-6245-4c8c-bc88-6b3f8c7d144f_Oreja-105,7.jpg" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,grupo as,romantic,spanish,oaxaca,oaxaca city,oreja fm,pop" homepage="https://grupoasradio.com/",Oreja FM 105.7 Oaxaca
 https://stream.zeno.fm/5yaxrwzln6ouv
-#EXTINF:0,Radio Corazón (94.3 FM Lima) country="Peru" countrycode="PE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="https://eaudioplayer.radio-grpp.io/static/dist/img/favicons/apple-touch-icon.png?v=2016063020297" country="Peru" codec="AAC" bitrate="128" stream_type="generic" tags="ballads,romantic" homepage="https://audioplayer.pe/corazon",Radio Corazón (94.3 FM Lima)
 https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio
-#EXTINF:0,Love FM country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://www.lovefm.it/themes/default/assets/img_c/favicon.ico" country="Italy" codec="MP3" bitrate="128" tags="canosa di puglia,love songs,soft adult contemporary,soft music" homepage="http://www.lovefm.it/",Love FM
 http://wma07.fluidstream.net:7600/;stream.mp3
-#EXTINF:0,Cómplice FM 99.7 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC+" bitrate="40" tags="ballads,entertainment,news,romantic,talk" homepage="https://complicefm.com/",Cómplice FM 99.7 FM
 https://dattavolt.com/8422/stream
-#EXTINF:0,VertigeRadio Love country="France" countrycode="FR" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://studio10.vestaradio.com/uploads/temp/logos/logo_1_483_1781885972_15dfc1.jpg" country="France" codec="MP3" bitrate="320" tags="romantic" homepage="https://www.vertigeradio.com/",VertigeRadio Love
 https://stream10.vestaradio.com/VertigeRadioLove
-#EXTINF:0,STEREO CRISTAL 96.7 (Celaya) - 96.7 FM - XHY-FM - Grupo Radar - Celaya， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/assets.streams/65c430f7e0d5b6bdb0583cf5" country="Mexico" codec="AAC+" bitrate="64" tags="96.7 fm,ballads,romantic,celaya,classics,corporacion bajio comunicaciones,entertainment,spanish,grupo radar,pop,stereo cristal" homepage="https://stereocristal.mx/",STEREO CRISTAL 96.7 (Celaya) - 96.7 FM - XHY-FM - Grupo Radar - Celaya, Guanajuato
 https://radios.radiohd.com.mx:8264/stream
-#EXTINF:0,LOVE RADIO Only Love Songs 70s80s90s country="United States" countrycode="US" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="US" tvg-language="english" country="United States" codec="AAC+" bitrate="194" stream_type="generic" tags="love,romantic,lovesongs" homepage="https://love.radio/",LOVE RADIO Only Love Songs 70s80s90s
 https://loveradio.streamingmedia.it/usa
-#EXTINF:0,1.FM - Love Classics Radio country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/2731.v5.png" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="romantic" homepage="http://www.1.fm/",1.FM - Love Classics Radio
 https://strmreg.1.fm/loveclassics_mobile_mp3
-#EXTINF:0,Diesi Cyprus 101.1 country="Cyprus" countrycode="CY" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="CY" tvg-language="greek" tvg-logo="https://tpc.googlesyndication.com/simgad/9820055778066934470" country="Cyprus" codec="MP3" bitrate="56" stream_type="generic" tags="ballads,pop" homepage="http://www.megatv.com.cy/cgibin/hweb?-A=133&-V=ologos",Diesi Cyprus 101.1
 http://r1.cloudskep.com/radio/diesi/icecast.audio
-#EXTINF:0,Slowly Radio country="France" countrycode="FR" language="English, French" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="English, French" tvg-logo="https://slowlyradio.com/wp-content/uploads/2023/06/slowlyradio-iconlogo_v-2_4.png" country="France" codec="MP3" bitrate="192" stream_type="generic" tags="ambient,cool music seduction,easy listening,love,love songs,slow,slow radio,slowly musics,soft adult contemporary" homepage="https://slowlyradio.com/",Slowly Radio
 https://stream.slowlyradio.com/
-#EXTINF:0,Viva FM Smart country="Peru" countrycode="PE" codec="AAC+"
+#EXTINF:-1 tvg-country="PE" tvg-logo="https://play-lh.googleusercontent.com/Jqd4TU6MWM7c1NDHjqjJzlW7nr3zeXUtSnNRE4Fkfzz2Bbq1QuXcwvJefxuBqKfc61zU" country="Peru" codec="AAC+" bitrate="128" tags="spanish,latin,romantic,pop" homepage="https://vivafm.com.pe/",Viva FM Smart
 https://tupanel.info:8780/stream
-#EXTINF:0,LA BUENA ONDA 101.9 (GDL) - 101.9 FM - XEAD-FM - Grupo Unidifusión - Guadalajara， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-radiotime-logos.tunein.com/s87889d.png" country="Mexico" codec="MP3" bitrate="64" stream_type="generic" tags="101.9 fm,ballads,romantic,entertainment,spanish,la buena onda,music,oldies,pop,notisistema,romance" homepage="https://www.notisistema.com/buenaonda/",LA BUENA ONDA 101.9 (GDL) - 101.9 FM - XEAD-FM - Grupo Unidifusión - Guadalajara, Jalisco
 https://s2.yesstreaming.net:9094/stream
-#EXTINF:0,93.1 Bella Música (Tuxtla) - 93.1 FM - XHREZ-FM - Valanci Media Group - Tuxtla Gutiérrez， Chiapas country="Mexico" countrycode="MX" language="Spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.postimg.cc/dtpM4L5b/bellamusica931.png" country="Mexico" codec="AAC" tags="93.1 fm,ballads,romantic,baladas en espanol e ingles,bella musica,chiapas,entertainment,spanish,grupo radio digital,music,oldies,variety,pop en espanol e ingles,social,valanci media group" homepage="https://bellamusicatuxtla.com/",93.1 Bella Música (Tuxtla) - 93.1 FM - XHREZ-FM - Valanci Media Group - Tuxtla Gutiérrez, Chiapas
 https://stream.zeno.fm/ayrbxv13gd0uv
-#EXTINF:0,El Fonógrafo， Música las 24 horas (elfonografo.mx) - Online - Grupo Radio Centro - Ciudad de México country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="48" stream_type="generic" tags="ciudad mexico,el fonografo,spanish,grupo radio centro,latin,local music,music,romantic,oldies,pop,variety" homepage="https://www.elfonografo.mx/",El Fonógrafo, Música las 24 horas (elfonografo.mx) - Online - Grupo Radio Centro - Ciudad de México
 https://14553.live.streamtheworld.com:443/XEJP_AM_SC
-#EXTINF:0,RADIO RECUERDO 860 (MTY) - 860 AM - XENL-AM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90693/images/logog.png" country="Mexico" codec="AAC" bitrate="93" stream_type="generic" tags="860 am,ballads,bolero,classics,entertainment,spanish,mty,multimedios,music,oldies,romantic,variety,radio recuerdo,trios" homepage="https://www.mmradio.com/estaciones/radio-recuerdo-860-am-monterrey",RADIO RECUERDO 860 (MTY) - 860 AM - XENL-AM - Multimedios Radio - Monterrey, Nuevo León
 https://mdstrm.com/audio/672a5df773078862801f389f/icecast.audio
-#EXTINF:0,Radio Romántica country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/HmGGK-crpk6b7dfMJrUq1l2aFM2q3Y6ib0Y9UmmIvRA/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvY2JkZGRjODgtNmQzOC00NzgyLWI4NTAtNDI3NmE2ZGU2NzA5L2ltYWdlLz91PTE3MjUxNTQ0OTkwMDA.webp" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,baladas en ingles,romantic" homepage="https://zeno.fm/radio/radio-romantica-pqgv/",Radio Romántica
 https://stream-204.surfernetwork.com/cploshirboutv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjcGxvc2hpcmJvdXR2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ii1qa2t3aDBWUjg2UzZXN0oxRVFyOHciLCJpYXQiOjE3OTAzOTc1NDUsImV4cCI6MTc5MDM5NzYwNX0.Cvz3DTxHqhlTXXKARbUXQm3e2WpiNTHjl3H9ZJFOGN8
-#EXTINF:0,ESTÉREO VIDA 90.5 (Zihuatanejo) - 90.5 FM - XHZIH-FM - Radiorama - Zihuatanejo， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s356741/images/logod.jpg" country="Mexico" codec="AAC+" bitrate="64" tags="90.5 fm,ballads,romantic,enfoque noticias,estereo vida,guerrero,ixtapa-zihuatanejo,latin,music,spanish,pop,news,noticias en espanol,pop rock,zihuatanejo" homepage="https://www.radiorama.mx/aradios.php?id=140",ESTÉREO VIDA 90.5 (Zihuatanejo) - 90.5 FM - XHZIH-FM - Radiorama - Zihuatanejo, Guerrero
 https://secure.radiorama.mx:2073/
-#EXTINF:0,- 0 N - Love on Radio country="Germany" countrycode="DE" language="German" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="German" tvg-logo="https://www.0nradio.com/logos/0n-love_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="balladen,romantic,pop,soft pop,rock" homepage="http://www.0nradio.com/",- 0 N - Love on Radio
 https://0n-love.radionetz.de/0n-love.mp3
-#EXTINF:0,- 0 N - Soft Pop on Radio country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.0nradio.com/logos/0n-soft-pop_600x600.jpg" country="Germany" codec="MP3" bitrate="128" tags="balladen,lovesongs,pop,soft pop,rock" homepage="http://www.0nradio.com/",- 0 N - Soft Pop on Radio
 https://0n-softpop.radionetz.de/0n-softpop.mp3
-#EXTINF:0,Israeli voice radio country="Israel" countrycode="IL" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="IL" tvg-language="english" tvg-logo="https://israelivoiceradio.co.il/wp-content/webp-express/webp-images/uploads/2025/01/site-top.png.webp" country="Israel" codec="MP3" bitrate="192" stream_type="generic" tags="60s,70s,80s,90's pop,rock and ballads" homepage="https://israelivoiceradio.co.il/",Israeli voice radio
 https://icecast.live/ivr
-#EXTINF:0,KCCR ON AIR | That’s The Way The Cookie Crumbles country="United States" countrycode="US" codec="AAC"
+#EXTINF:-1 tvg-country="US" tvg-logo="https://www.kccrcookiecrumbles.com/uploads/1/5/5/1/155167881/kccr-on-air-logo-master-1254x1254.png" country="United States" codec="AAC" bitrate="320" tags="70s rock ballads,70s soft rock,oldies,greatest hits,music 70s 80s 90s,oldies & retro hits 70s 80s 90s 00s" homepage="https://www.kccrcookiecrumbles.com/",KCCR ON AIR | That’s The Way The Cookie Crumbles
 https://s5.radio.co/s8e4882ae6/listen
-#EXTINF:0,Radio Romantic country="Romania" countrycode="RO" language="english,french,german,italian,romanian,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,french,german,italian,romanian,spanish" country="Romania" codec="MP3" bitrate="320" tags="romantic,retro" homepage="http://www.radio-romantic.ro/",Radio Romantic
 http://stream.zeno.fm/72k4a597rs8uv
-#EXTINF:0,99.5 Vida Azul (Tuxpan) - 99.5 FM - XHTVR-FM - Radiorama - Tuxpan， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cLHBSx7n/vidaazul.png" country="Mexico" codec="MP3" bitrate="128" tags="99.5 fm,ballads,romantic,classics,entertainment,spanish,music,pop,pop latino,pop rock,tuxpan,vida azul" homepage="https://vidaazulenlinea.com/",99.5 Vida Azul (Tuxpan) - 99.5 FM - XHTVR-FM - Radiorama - Tuxpan, Veracruz
 http://stream.zeno.fm/47zpzaa0fkhvv
-#EXTINF:0,95.3 Waöh (San Luis Potosí) - 95.3 FM - XHNB-FM - Cadena RASA - San Luis Potosí， San Luis Potosí country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/Pqr13Jy5/waoh.png" country="Mexico" codec="MP3" bitrate="128" tags="95.3 fm,ballads,romantic,cadena rasa,classics,entertainment,spanish,music,oldies,pop,variety,pop rock,san luis potosi,slp,waoh" homepage="https://zeno.fm/radio/WAOH_953SLP/",95.3 Waöh (San Luis Potosí) - 95.3 FM - XHNB-FM - Cadena RASA - San Luis Potosí, San Luis Potosí
 https://stream.zenolive.com/be10ijonibvuv
-#EXTINF:0,103.9 La Zamorana (Zamora) - 103.9 FM - XHEZM-FM - Cadena RASA - Zamora， Michoacán country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/6QL8D7MV/lazamorana.png" country="Mexico" codec="MP3" bitrate="128" tags="103.9 fm,ballads,romantic,boleros,boleros mexicanos,cadena rasa,entertainment,spanish,grupo radio zamora,la zamorana,local,music,news,noticieros,local radio,ranchera,regional,regional mexican,regional music,regional radio,zamora" homepage="https://cadenarasa.com/michoacan/zamora/la-zamorana",103.9 La Zamorana (Zamora) - 103.9 FM - XHEZM-FM - Cadena RASA - Zamora, Michoacán
 https://stream.zeno.fm/pscbnbk7sk8uv
-#EXTINF:0,Baladas Inglés... RDC Radio country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/D9mFdm6xusntsz4FTOKyqEwqq119UFVcNv_Hjmp1aB0/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvODM2Mjg4YzEtYjlmNC00YjQzLTk0NDItYmM0YjM2ODg1OGU0L2ltYWdlLz91PTE3Mzc0OTc2NzAwMDA.webp" country="Colombia" codec="AAC" bitrate="128" stream_type="generic" tags="amor,baladas en ingles,romantic,music" homepage="https://rdc-radio.webnode.com.co/",Baladas Inglés... RDC Radio
 https://stream-286.surfernetwork.com/a0zv4rck04gvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHp2NHJjazA0Z3Z2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkF2ZTBIWFpjVG55WDlQMWlNaUN5RWciLCJpYXQiOjE3OTA0MTM0NTQsImV4cCI6MTc5MDQxMzUxNH0.Y64H2sy9JZVTAJLt3sc97vzXIVqRkJcr69Sqkoj33fc
-#EXTINF:0,80s80s ROMANTIC ROCK country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://www.80s80s.de/radios/romantic-rock" country="Germany" codec="MP3" stream_type="generic" tags="80s,rock,romantic" homepage="https://www.80s80s.de/radios/romantic-rock",80s80s ROMANTIC ROCK
 https://regiocast.streamabc.net/regc-80s80sromanticrock-mp3-192-9217287?sABC=67s4p4p0%231%233rpo65p39o4340pqn62q3pr54r85qn01%23ubzrcntr&mode=preroll&aw_0_1st.skey=1744094400&cb=136753649&listenerid=3ecb65c39b4340cda62d3ce54e85da01&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1744094400
-#EXTINF:0,RMC Love Songs country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="romantic,adult contemporary,soft music" homepage="http://www.radiomontecarlo.net/",RMC Love Songs
 http://edge.radiomontecarlo.net/rmcweb006
-#EXTINF:0,Amor FM country="Spain" countrycode="ES" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/ab/5a/62ab5a5f-ad24-16ec-0efe-11485fe724f5/196871634533.jpg/1000x1000bb.jpg" country="Spain" codec="AAC" bitrate="320" tags="balada en español,musica,musica romantica,romantic" homepage="https://amorfm.es/",Amor FM
 https://stream.zeno.fm/fqmu9c005hhvv
-#EXTINF:0,VIDA ROMÁNTICA 105.5 (Piedras Negras) - 105.5 FM - XHRE-FM - Radiorama Piedras Negras - Piedras Negras， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/TP315xCz/Vida-Rom-ntica-Piedras-Negras.jpg" country="Mexico" codec="MP3" bitrate="128" tags="105.5 fm,ballads,romantic,entertainment,spanish,music,oldies,pop,piedras negras,radiorama piedras negras,vida romantica" homepage="https://vidaromanticaenlinea.com/",VIDA ROMÁNTICA 105.5 (Piedras Negras) - 105.5 FM - XHRE-FM - Radiorama Piedras Negras - Piedras Negras, Coahuila
 https://stream-204.surfernetwork.com/8e2a8v35dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4ZTJhOHYzNWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9FTnUzOXdGUnFTbDVlT1VKem1FcnciLCJpYXQiOjE3OTAzODM1OTcsImV4cCI6MTc5MDM4MzY1N30.iOC-0EzZB38ghW6vgUMd6dL4R3R8KInSvsiTCX_sPRo
-#EXTINF:0,KCFM Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="128" stream_type="icecast" tags="ballads,malaysia,malaysian pop,pop,rnb,rock" homepage="http://www.kcfm.org/",KCFM Radio
 http://www.kcfm.org:8000/stream
-#EXTINF:0,Radio S Rock Ballads country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/RockBalads1000px%20(1).png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="2000s,80s,90s,rock,rock ballads" homepage="https://www.radios.rs/digitalni-radio/59/rock-ballads",Radio S Rock Ballads
 https://stream.radios.rs:9058/stream
-#EXTINF:0,Magic FM Love country="Romania" countrycode="RO" language="english,romanian" codec="AAC"
+#EXTINF:-1 tvg-country="RO" tvg-language="english,romanian" tvg-logo="https://api.magicfm.ro/resized/streams/2025/02/02/magic-love-941500_47c3934c256efc85b54b9442adaf0cb3.jpg?w=120&h=120&c=1" country="Romania" codec="AAC" bitrate="128" stream_type="generic" tags="classics,love,love radio,romantic,magic fm" homepage="https://www.magicfm.ro/magic-love",Magic FM Love
 https://dc.digi.live.kissfm.ro/magiclove
-#EXTINF:0,ROMANTIC PIANO by Epic Piano country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="classics,classical,classical piano,instrumental,piano,piano jazz,romantic" homepage="https://epic-piano.com/",ROMANTIC PIANO by Epic Piano
 https://stream.epic-piano.com/romantic-piano?ref=radiobrowser
-#EXTINF:0,Blue Radio Web country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/0aon0WUNkvaY0cNeN9ru3ed9XUnWW_U2UEIKEVnAT_A/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOWIyNTE4Y2MtN2M1Mi00YWM5LTlhMTYtY2QxYjc4ODc1MmVmL2ltYWdlLz91PTE3MzMyMzAxNDYwMDA.webp" country="Venezuela" codec="AAC" bitrate="128" stream_type="generic" tags="merengue,romantic,pop,salsa,variety" homepage="https://zeno.fm/radio/blue-radio-web/",Blue Radio Web
 https://stream.zeno.fm/m8s8m3oflj8uv
-#EXTINF:0,VOX FM Radio Hits 96.7 (Puerto Vallarta) - 96.7 FM - XHCCBA-FM - Grupo Radio Cañón - Puerto Vallarta， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.ibb.co/HLn34nWC/vox967.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,90s,96.7 fm,ballads,classics,clasicos en espanol e ingles,entertainment,spanish,music,oldies,pop,pop en espanol e ingles,pop rock,puerto vallarta,star group,star radio,vox,vox fm,vox love station,vox radio hits" homepage="https://grupo-rc.mx/estaciones/vox-puertovallarta-1/",VOX FM Radio Hits 96.7 (Puerto Vallarta) - 96.7 FM - XHCCBA-FM - Grupo Radio Cañón - Puerto Vallarta, Jalisco
 https://streaming.servicioswebmx.com/8142/stream
-#EXTINF:0,ROMÁNTICA 93.1 (San Luis Potosí) - 93.1 FM - XHEI-FM - Grupo AS Comunicación / Radiorama - San Luis Potosí， San Luis Potosí country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/W1MPH21N/romantica931.png" country="Mexico" codec="MP3" bitrate="128" tags="93.1 fm,ballads,romantic,entertainment,spanish,grupo as,music,pop,san luis potosi,san luis potosi city,slp" homepage="https://grupoasradio.com/",ROMÁNTICA 93.1 (San Luis Potosí) - 93.1 FM - XHEI-FM - Grupo AS Comunicación / Radiorama - San Luis Potosí, San Luis Potosí
 https://stream.zeno.fm/uzejcai7evcvv
-#EXTINF:0,Rádio I Love anos 80's country="Brazil" countrycode="BR" language="portugues do brasil" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="portugues do brasil" tvg-logo="https://uploaddeimagens.com.br/images/004/753/770/thumb/apple-touch-icon.png" country="Brazil" codec="MP3" bitrate="128" stream_type="generic" tags="rock,anos 80,romantic" homepage="https://radioiloveanos80.blogspot.com/",Rádio I Love anos 80's
 https://shit-is-merda.stream.laut.fm/shit-is-merda
-#EXTINF:0,__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://christmas-channel.com/wp-content/themes/christmaschannel2020/img/favicon.png" country="Germany" codec="MP3" bitrate="192" tags="ballads,christmas,holiday,klassik weihnachten christmas,seasonal,weihnachten" homepage="https://christmas-channel.com/",__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm)
 https://christmas-high.rautemusik.fm/?ref=radiobrowser
-#EXTINF:0,Romantica 103.FM country="Dominican Republic" countrycode="DO" language="castellano. español,español españa" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="castellano. español,español españa" country="Dominican Republic" codec="MP3" bitrate="128" tags="romantic" homepage="https://romantica103fm.blogspot.com/",Romantica 103.FM
 https://radio.dominiserver.com/proxy/romantica103fm/stream
-#EXTINF:0,1 Slow-Radio - laut.fm country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="60er,70s,80s,90s,easy listening,lovesongs,oldies,pop,slow" homepage="https://laut.fm/1_slowradio",1 Slow-Radio - laut.fm
 https://1slowradio.stream.laut.fm/1_slowradio
-#EXTINF:0,89 MAGICBLUE Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" country="Germany" codec="MP3" bitrate="128" tags="80s,charts,local radio,romantic,news,pop" homepage="https://www.magicblue.de/",89 MAGICBLUE Radio
 http://stream.laut.fm/mbn
-#EXTINF:0,99.3 Vida Romántica (Tampico) - 99.3 FM - XHETU-FM - Radio Resultados - Tampico， Tamaulipas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/MKS1T7dN/vidaromantica993.jpg" country="Mexico" codec="MP3" bitrate="112" tags="99.3 fm,ballads,romantic,entertainment,spanish,music,oldies,pop,pueblo viejo,radio resultados,tampico,vida romantica" homepage="https://www.radioresultados.com/",99.3 Vida Romántica (Tampico) - 99.3 FM - XHETU-FM - Radio Resultados - Tampico, Tamaulipas
 https://stream-285.surfernetwork.com/621e7h6zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MjFlN2g2emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikcza2dZZGhfUkxXSk1rVnh4dEowbGciLCJpYXQiOjE3ODk4MDQ4MDQsImV4cCI6MTc4OTgwNDg2NH0.R-94hiY7cMwRpQEVNMAPnWkSRVEC82sd0dCOiaGdD1E
-#EXTINF:0,Vibra (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisorascolombianas.online/logos/vibra-bogota.png" country="Colombia" codec="MP3" bitrate="96" tags="ballads,romantic" homepage="https://emisorascolombianas.online/vibra-bogota/",Vibra (Bogotá)
 https://playerservices.streamtheworld.com/api/livestream-redirect/VIBRA_SC
-#EXTINF:0,Nuevaolera country="Peru" countrycode="PE" language="español - latinoamerica,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="español - latinoamerica,spanish" tvg-logo="https://static-media.streema.com/media/cache/64/58/6458c2a23d87f451ea14bfca81e8a69a.jpg" country="Peru" codec="MP3" bitrate="320" stream_type="generic" tags="60s,ballads,oldies" homepage="https://www.flashback.rdp.com.pe/",Nuevaolera
 https://stream.zeno.fm/4q99spjike0uv
-#EXTINF:0,+Exclusively Adele country="Mexico" countrycode="MX" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="english" tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/f045db74-8996-498a-a3a9-c0c677ece874.jpg" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,2010s,2020s,adele,baladas en ingles,ballads,exclusively,music,pop,pop en ingles" homepage="https://play.you.radio/",+Exclusively Adele
 https://streaming.exclusive.radio/er-app/adele/icecast.audio
-#EXTINF:0,Radio Love Live New York country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="romantic,new york city,rsl" homepage="http://www.radiolovelive.com/",Radio Love Live New York
 https://streaming.radiostreamlive.com/radiolovelive_devices
-#EXTINF:0,6.90 RADIO ROMANTICAS country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/5J_wBpDSaikw0Pnx7exAbgO6EBQ3kUwiB9zEWIVVz4I/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRFE1X204bVFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3d1WlRjMGdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTczNTM2MDUwODAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,romantic,oldies" homepage="https://zeno.fm/radio/r-6-90-radio-romanticas/",6.90 RADIO ROMANTICAS
 https://stream.zeno.fm/wdg5vb9hwy8uv
-#EXTINF:0,Radio La Romantica country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/DjYp_OR2CCDutCHOdv6zBebZIK9Y8wxbmRPZOQDWzSs/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc2TDNWalFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdtUFhTM1FnTW9nRUVlbVZ1YncvaW1hZ2Uv.webp" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,romantic,spanish" homepage="https://zeno.fm/radio/radiolaromantica/",Radio La Romantica
 https://stream.zeno.fm/28hgnyp8568uv
-#EXTINF:0,Rádio Bateu Saudade country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do braasil,portuguese,português  brasil" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do braasil,portuguese,português  brasil" tvg-logo="https://www.radiobateusaudade.com.br/favicon.png" country="Brazil" codec="MP3" bitrate="128" tags="80's,90s,anos 80,anos 90,flashback,love songs,lovesongs,romantic,romantica" homepage="https://www.radiobateusaudade.com.br/",Rádio Bateu Saudade
 https://kauankubaski.stream.laut.fm/kauankubaski
-#EXTINF:0,__LOVEHITS__ by rautemusik (rm.fm) country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://i.ibb.co/thKTGN3/lovehits.jpg" country="Germany" codec="MP3" bitrate="192" tags="hits,hot hits,liebe,liebeslieder,love,romantic" homepage="https://www.rm.fm/lovehits",__LOVEHITS__ by rautemusik (rm.fm)
 https://lovehits-high.rautemusik.fm/?ref=radiobrowser
-#EXTINF:0,LOVE.radio Only Love Songs 70s80s90s country="United Kingdom" countrycode="GB" language="english" codec="AAC+"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="AAC+" bitrate="195" stream_type="generic" tags="love,romantic,lovesongs" homepage="https://love.radio/",LOVE.radio Only Love Songs 70s80s90s
 https://loveradio.streamingmedia.it/england
-#EXTINF:0,Amor Stereo country="Colombia" countrycode="CO" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-logo="https://static.wixstatic.com/media/67da2a_592955147c934717b1bb543a14fb60c3~mv2.png/v1/fill/w_571,h_478,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Amor%20Estereo2.png" country="Colombia" codec="AAC" bitrate="128" stream_type="generic" tags="60s,70s,80s,90s,amor,ballads,romantic,music" homepage="https://amorstereopas.wixsite.com/amores",Amor Stereo
 https://stream.zeno.fm/aycnet07h0hvv
-#EXTINF:0,EPIC CLASSICAL - Classical Romance country="Germany" countrycode="DE" language="american english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="chillout,classical,classical piano,jazz,klassik,piano,romance,romantic" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Romance
 https://stream.epic-classical.com/classical-romance
-#EXTINF:0,Heart Love country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="adult contemporary,romantic,middle of the road" homepage="https://www.heart.co.uk/love/",Heart Love
 https://media-ice.musicradio.com/HeartLoveMP3
-#EXTINF:0,Viejitas pero Bonitas Radio country="Colombia" countrycode="CO" language="español - latinoamerica" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="español - latinoamerica" country="Colombia" codec="AAC" bitrate="112" stream_type="generic" tags="music,romantic" homepage="https://stream.zeno.fm/fpzw6c6ootzvv",Viejitas pero Bonitas Radio
 https://stream.zeno.fm/fpzw6c6ootzvv
-#EXTINF:0,Namoro Web Rádio country="Brazil" countrycode="BR" language="brazilian portuguese,portugues do brasil" codec="AAC"
+#EXTINF:-1 tvg-country="BR" tvg-language="brazilian portuguese,portugues do brasil" country="Brazil" codec="AAC" bitrate="96" tags="70s,70s 80s 90s music,80s,90s,anos 70,anos 80,anos 90,retro,music 70s 80s 90s,romantic,oldies & retro hits 70s 80s 90s 00s" homepage="https://www.namorowebradio.com.br/",Namoro Web Rádio
 https://stream.namorowebradio.com.br/listen/namoro_webradio/namorowebradio.aac
-#EXTINF:0,Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco， Guerrero country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="89.7 fm,acapulco,entertainment,spanish,guerrero,latin,latina,latino-pop,romantic,music,vida" homepage="https://www.facebook.com/Vida897Aca",Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero
 https://ss1.audiorama.com.mx:6610/
-#EXTINF:0,Stereo Beso 94.5 FM country="Nicaragua" countrycode="NI" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="NI" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s240544/images/logod.png" country="Nicaragua" codec="MP3" bitrate="320" stream_type="generic" tags="bachata,ballads,banda,latin,mariachi,pop,ranchera,reggaeton,salsa,spanish" homepage="https://radiobeso.net/",Stereo Beso 94.5 FM
 https://a9.asurahosting.com:7140/radio.mp3
-#EXTINF:0,GLOBO 97.9 (Mazatlán) - 97.9 FM - XHMMS-FM - Grupo RSN - Mazatlán， Sinaloa country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s238644/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="97.9 fm,ballads,clasicos en espanol e ingles,entertainment,spanish,globo,grupo rsn,hits,mazatlan,music,oldies,pop,news,pop clasico,pop en espanol e ingles,pop rock,retro" homepage="https://fmglobo.com/plaza/mazatlan/",GLOBO 97.9 (Mazatlán) - 97.9 FM - XHMMS-FM - Grupo RSN - Mazatlán, Sinaloa
 https://a6.asurahosting.com:8130/radio.mp3
-#EXTINF:0,Special-Radio country="Germany" countrycode="DE" language="english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="english,german" tvg-logo="https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120" country="Germany" codec="MP3" bitrate="128" tags="alternative,cafe,cafe lounge,chill-out,chillout,classics,easy listening,entspannung,filmmusik,focustime,home office,jazz,jazzbar,klassik,lo-fi,lofi,lounge,love,lovemusic,lovesongs,meditation,movie,movies,night,nightbar,orchestral,relax,series,soundtracks" homepage="https://www.anmacha.de/special-radio",Special-Radio
 https://special-radio.stream.laut.fm/special-radio?t302=2026-03-24_22-09-25&uuid=bbf6c4db-2005-4024-9674-9ccb3a4d3d90
-#EXTINF:0,Super Clásica country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="http://superclasica.com/wp/wp-content/uploads/2013/11/logo-peq-color-mini.bmp" country="Colombia" codec="AAC+" bitrate="96" stream_type="generic" tags="ballads,romantic,spanish pop" homepage="http://www.superclasica.com/",Super Clásica
 http://sclasica-stream.sytes.net:8012/;
-#EXTINF:0,El Portal del amor 96.5 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/7GV74t_5iNCbRfrM26RKSMgMzbtkLbimqmWv5JHNSI8/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRFE4S0tLclFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFE4T2JkbWdrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcxNzg1OTcyMjAwMA.webp" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,local radio,music,romantic" homepage="https://zeno.fm/radio/el-portal-del-amor/",El Portal del amor 96.5 FM
 https://stream.zeno.fm/ufgm3qr2pa0uv
-#EXTINF:0,Discos Guardados country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s298784/images/logod.jpg?t=636473766297430000" country="Mexico" codec="MP3" bitrate="128" tags="exitos,oldies,romantic,viejitas" homepage="http://www.zenolive.com/discosguardados",Discos Guardados
 http://stream-151.zeno.fm/1nx2aume9zquv?zs=_wOIfEHbRUueCOW9I8aUNg
-#EXTINF:0,SOLO BALADAS RADIO country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/uiEX5f3riP9L3JBvMp8lOfxTBebRA78lMFfrjbQi0yk/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYjM3MDc5OTItNzY4Zi00MmU4LThiNjctMDYzY2I4YTE0M2YxL2ltYWdlLz91PTE2NjU1Mjg1MzIwMDA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,romantic" homepage="https://zeno.fm/radio/solobaladas-radio/",SOLO BALADAS RADIO
 https://stream.zeno.fm/fnsco8ngeszvv
-#EXTINF:0,LOVERADIO247 country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" tvg-logo="https://loveradio247.com/favicon.ico" country="United Kingdom" codec="MP3" bitrate="192" tags="adult contemporary,ballads,easy listening,love songs,oldies,pop,romantic,soul" homepage="https://loveradio247.com/",LOVERADIO247
 https://a5.asurahosting.com/listen/loveradio247/radio.mp3
-#EXTINF:0,radio buenaventura 1240 am country="Colombia" countrycode="CO" codec="AAC"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="AAC" bitrate="128" tags="ballads,caracol radio,catolica,christian,crossover,news,pop,romantic" homepage="https://diocesisdebuenaventura.org/radiobuenaventura/",radio buenaventura 1240 am
 https://panel2.intermediahost.co:8050/stream
-#EXTINF:0,Radio baladas y algo mas country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/wc4B5Mt_fpjEV7K7lRQwfxZU6ullPYBCLHtWf1-INpc/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ2d1b0hvcHdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ2dodTNPOWdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4NDYwMjA0NDAwMA.webp" country="Venezuela" codec="AAC" bitrate="64" stream_type="generic" tags="amor,ballads,spanish" homepage="https://zeno.fm/radio/radio-baladasyalgomas/",Radio baladas y algo mas
 https://stream.zeno.fm/02dze40162quv
-#EXTINF:0,Radio Románticas Inolvidables (FMLima) country="Peru" countrycode="PE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="https://i.imgur.com/JG1kYZ7.png" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,bolero,romantic,soft music" homepage="https://inolvidable.fmlima.com/",Radio Románticas Inolvidables (FMLima)
 https://stream-289.surfernetwork.com/6m1ba7yt3vduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2bTFiYTd5dDN2ZHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVQOGY5YUF0VG9LVmtSOUxFaFJUNUEiLCJpYXQiOjE3OTA0MDcyNDcsImV4cCI6MTc5MDQwNzMwN30.PXMqpAVNsGcXBP9c0uywQ5gaaQMUq9fIAosqiHhqi6A
-#EXTINF:0,Crooner Radio Love (Romantique) country="France" countrycode="FR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="FR" tvg-language="english" tvg-logo="https://www.croonerradio.fr/wp-content/uploads/2023/02/LOGO-CROONER-RADIO-WR-LOVE.jpg" country="France" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="crooner,crooner radio,crooners,romantic,oldies,romantique,easy listening,smoothest songs,jazz" homepage="https://www.croonerradio.fr/stations-de-radio/crooner-radio-love-webradio/",Crooner Radio Love (Romantique)
 http://croonerradio_love.ice.infomaniak.ch/croonerradio-love-midfi.mp3
-#EXTINF:0,Esencia Radio 107.1 FM country="Mexico" countrycode="MX" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://en-vivo.radiozitacuaro.com/images/esencia.png" country="Mexico" codec="MP3" stream_type="generic" tags="2000s,70s,80s,90s,ballads,romantic,spanish" homepage="https://en-vivo.radiozitacuaro.com/",Esencia Radio 107.1 FM
 http://stream.zeno.fm/tou6mhyhcueuv
-#EXTINF:0,0nlineradio AMERICAN CHRISTMAS country="Germany" countrycode="DE" language="american english,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,english,german" country="Germany" codec="MP3" bitrate="192" tags="country,ballads,christian,christmas,holiday,seasonal" homepage="https://0nlineradio.com/",0nlineradio AMERICAN CHRISTMAS
 https://stream.0nlineradio.com/us-christmas?ref=radiobrowser
-#EXTINF:0,Top Balada Radio country="Dominican Republic" countrycode="DO" language="español internacional" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="español internacional" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,boleros" homepage="https://latina104.net/top-balada-radio/",Top Balada Radio
 https://radio.dominiserver.com/proxy/topbaladaradio?mp=/stream
-#EXTINF:0,BELLA MÚSICA 90.9 (Veracruz) - 90.9 FM - XHVER-FM - Valanci Media Group - Boca del Río， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s286395/images/logod.png" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="90.9 fm,ballads,romantic,bella musica,boca del rio,entertainment,spanish,grupo radio digital,music,oldies,variety,social,valanci media group,veracruz city" homepage="https://bellamusicaveracruz.com/",BELLA MÚSICA 90.9 (Veracruz) - 90.9 FM - XHVER-FM - Valanci Media Group - Boca del Río, Veracruz
 https://stream.zeno.fm/reqz9p23gd0uv
-#EXTINF:0,RMF Ballady country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ballads,nostalgia" homepage="http://www.rmfon.pl/play,93",RMF Ballady
 http://195.150.20.7/NOSTALGIA
-#EXTINF:0,Radio ROKS (Moldova) - Rock Ballads country="Moldova" countrycode="MD" codec="AAC"
+#EXTINF:-1 tvg-country="MD" tvg-logo="https://radioroks.md/front-assets/favicons/favicon-96x96.png" country="Moldova" codec="AAC" bitrate="128" tags="rock ballads" homepage="https://radioroks.md/",Radio ROKS (Moldova) - Rock Ballads
 https://radio6.dixi.md/listen/rock_ballads/rockballads128.aac
-#EXTINF:0,Diana D 102.1 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/120323.v2.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000s,80s,90s,oldies,rock,classics,latin,popular,romantic,spanish,pop,pop en espanol e ingles" homepage="https://dianadfm.com/",Diana D 102.1 FM
 https://cesarradio.realserver.es/listen/diana_d_/radio.mp3
-#EXTINF:0,STEREO FRESNILLO 91.1 (Fresnillo) - 91.1 FM - XHRRA-FM - Grupo Radiofónico ZER - Fresnillo， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/k4ntM98G/stereofresnillo.jpg" country="Mexico" codec="MP3" bitrate="56" tags="91.1 fm,ballads,romantic,classics,entertainment,spanish,fresnillo,grupo radiofonico zer,grupo zer,music,oldies,zacatecas" homepage="https://grupozer.mx/",STEREO FRESNILLO 91.1 (Fresnillo) - 91.1 FM - XHRRA-FM - Grupo Radiofónico ZER - Fresnillo, Zacatecas
 https://cast.zuperdns.net/8018/stream/
-#EXTINF:0,Radio Regenbogen Kuschelrock country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" tvg-logo="https://image.atsw.de/atsw/production/2022-12/1600x1600_3.jpg" country="Germany" codec="MP3" stream_type="generic" tags="kuschelrock,romantic,rock" homepage="https://www.regenbogen.de/",Radio Regenbogen Kuschelrock
 https://stream.regenbogen.de/kuschelrock/mp3-128/radiobrowser
-#EXTINF:0,Corazón FM 89.2 country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="ballads,romantic" homepage="https://www.emisorasmusicales.net/emisoras/corazon-fm/",Corazón FM 89.2
 https://stream2.emisorasmusicales.net/listen/corazon_fm/corazonfm.mp3
-#EXTINF:0,La Voz del Cipres de las Guaitecas country="Chile" countrycode="CL" language="spanish" codec="OGG"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://lavozdelcipres.cl/favicon.ico" country="Chile" codec="OGG" bitrate="96" stream_type="generic" tags="ballads,community,pop,ranchera,talk" homepage="https://lavozdelcipres.cl/",La Voz del Cipres de las Guaitecas
 https://live.lavozdelcipres.cl/radiomelinka.ogv
-#EXTINF:0,Inolvidable (Jerez) - 90.7 FM - XHJRZ-FM - Grupo Radiofónico ZER - Jerez， Zacatecas country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="24" stream_type="generic" tags="90.7 fm,ballads,entertainment,spanish,grupo radiofonico zer,inolvidable,jerez,music,oldies,romantic,zacatecas" homepage="https://grupozer.mx/portada.php?id=807",Inolvidable (Jerez) - 90.7 FM - XHJRZ-FM - Grupo Radiofónico ZER - Jerez, Zacatecas
 https://cast.zuperdns.net/8014/stream
-#EXTINF:0,DrGnu - Soft Rock country="Germany" countrycode="DE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="English" country="Germany" codec="MP3" tags="80s,90s,2000s,2010s,20th century,21st century,aerosmith,alternative,bon jovi,bryan adams,europe,internetradio,kuschelrock,livestream,romantic,modern,pop,pop-rock,prog / symphonic rock (e.g. yes),reo speedwagon,rock,sunrise avenue,u2" homepage="https://www.radiobob.de/",DrGnu - Soft Rock
 http://streams.radiobob.de/bob-kuschelrock/mp3-192/mediaplayer
-#EXTINF:0,Romance Radio Cali country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-logo="https://i.imgur.com/sGc027P.png" country="Colombia" codec="MP3" bitrate="192" tags="ballads,romantic,pop" homepage="https://romanceradiofm.com/",Romance Radio Cali
 https://davidflorproducciones.fasthostunlimited.com/listen/romance_cali/radio.mp3
-#EXTINF:0,Amor FM 91.9 country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://amorfm91.com/imgs/amorfm/favicon.ico" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,entertainment,music,romantic" homepage="https://amorfm91.com/",Amor FM 91.9
 http://radio.domiplay.net:9190/;
-#EXTINF:0,La Jefa Radio El Salvador country="El Salvador" countrycode="SV" language="latin,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="SV" tvg-language="latin,spanish" tvg-logo="https://lajefaradio.blogspot.com/favicon.ico" country="El Salvador" codec="MP3" bitrate="128" stream_type="generic" tags="banda,grupera,romantic,variety" homepage="https://lajefaradio.blogspot.com/?m=0",La Jefa Radio El Salvador
 http://stream.zeno.fm/b264csn0sy8uv
-#EXTINF:0,181.FM - The Heart (Love Songs) country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.181.fm/favicon.ico" country="United States" codec="MP3" bitrate="128" tags="romantic" homepage="http://www.181.fm/",181.FM - The Heart (Love Songs)
 http://listen.181fm.com/181-heart_128k.mp3
-#EXTINF:0,Rumba 104.9 Anzoategui FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://plugmedia.co/play/wp-content/uploads/2021/01/Logo_Anzoategui.png" country="Venezuela" codec="AAC+" bitrate="128" stream_type="generic" tags="entertainment,latin,romantic,variety,pop,talk,reggaeton" homepage="https://rumbavenezuela.fm/",Rumba 104.9 Anzoategui FM
 https://cast10.plugstreaming.com:2020/stream/r1049/;
-#EXTINF:0,Exclusively Lana Del Rey country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2022/05/Exclusively-Lana-Del-Rey-220x108.webp" country="United States" codec="MP3" bitrate="128" tags="country,ballads,beautiful music,cinematic,downtempo,female vocalists,femalevocals,jazz,pop,pop ballads,sadcore,slow,soft,soft pop" homepage="https://play.exclusive.radio/",Exclusively Lana Del Rey
 https://streaming.exclusive.radio/er/lanadelrey/icecast.audio
-#EXTINF:0,Big R Radio - The Love Channel country="United States" countrycode="US" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="english" tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" country="United States" codec="MP3" bitrate="128" tags="romantic,adult contemporary" homepage="http://www.bigrradio.com/",Big R Radio - The Love Channel
 http://bigrradio.cdnstream1.com/5207_128
-#EXTINF:0,Mas Baladas Stereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEin9v2oVnnUGmMGRYHFjIxE5Pvjv3LeCObKb6EvycT1wGIgQnJ1VwLvvLJrhYeIar9vxgaChhQbyM-oRL_f_mknk4GKP6ucBJFuz-_dAymEViRjVkksj5wx2LqQgRoXzQHfl0pRCieMDX2XyOo-bHVCfpSsqpvv-La9JsnpT4Up7tih5ojOMKJfHSwQogVB=w800" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,romantic,spanish,retro" homepage="https://www.masbaladasstereo.com/",Mas Baladas Stereo
 https://stream-280.surfernetwork.com/5mqdcrn07pkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1bXFkY3JuMDdwa3V2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InYtclBZdVNSVG4yZ1VJRERGaUo0YVEiLCJpYXQiOjE3OTA0MTMxNTUsImV4cCI6MTc5MDQxMzIxNX0.C-w72gtD8hFJlR2eqhZ9JTg_o31yfYx4zCYbAs3fsWc
-#EXTINF:0,Azul Radio country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://domiplay.net/imgs/isotipo.svg" country="Dominican Republic" codec="MP3" bitrate="80" stream_type="generic" tags="ballads,romantic,pop" homepage="https://domiplay.net/escuchar/azul-radio",Azul Radio
 http://radio.domiplay.net:9300/;
-#EXTINF:0,Radio Gamma Gioiosa Lovesongs country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" tags="romantic" homepage="http://www.gammagioiosa.net/",Radio Gamma Gioiosa Lovesongs
 http://95.110.186.253:8000/gammalove.mp3
-#EXTINF:0,Radio Art - Romantic Period country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="classical,culture,romantic period" homepage="https://www.radioart.com/",Radio Art - Romantic Period
 http://air.radioart.com/fRomantic_period.mp3
-#EXTINF:0,Quechua FM country="Bolivia" countrycode="BO" language="quechua,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="quechua,spanish" tvg-logo="https://img.webme.com/pic/q/quechuafm/FB_IMG_1656200719278.jpg" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,culture,entertainment,folk,latin" homepage="https://quechuafm.es.tl/",Quechua FM
 https://stream-174.zeno.fm/e78z1h3drd0uv?zs=ikWueaMmSDeduBx58DWGtQ
-#EXTINF:0,Sky Radio Lovesongs country="Netherlands" countrycode="NL" language="dutch" codec="AAC+"
+#EXTINF:-1 tvg-country="NL" tvg-language="dutch" tvg-logo="http://www.skyradio.nl/favicon.ico" country="Netherlands" codec="AAC+" bitrate="64" stream_type="generic" tags="romantic" homepage="http://www.skyradio.nl/",Sky Radio Lovesongs
 http://22323.live.streamtheworld.com:3690/SRGSTR03AAC_SC
-#EXTINF:0,Planeta 105.3 Caracas FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://plugmedia.co/play/wp-content/uploads/2021/01/Logo-Planeta-Original-en-PNG.png" country="Venezuela" codec="AAC+" bitrate="96" stream_type="generic" tags="entertainment,romantic,pop,talk,reggaeton,salsa,urban" homepage="https://rumbavenezuela.fm/",Planeta 105.3 Caracas FM
 https://cast10.plugstreaming.com:2020/stream/planetafm/;
-#EXTINF:0,Caribbean Love Radio country="Saint Vincent and the Grenadines" countrycode="VC" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="VC" tvg-language="english" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSobJ0NuRpqbLUi11IhhjyRC-ZutW7XxTll7TD4oM7RuTu1TjZ24kY0zrA&s=10" country="Saint Vincent and the Grenadines" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="romantic" homepage="https://cariloveradio.weebly.com/",Caribbean Love Radio
 https://radio.sttreams.cc/listen/cariloveradio/radio.mp3
-#EXTINF:0,Serenata FM country="United States" countrycode="US" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="US" tvg-language="Spanish" country="United States" codec="MP3" bitrate="128" tags="ballads,latin,romantic,recuerdos,romantic pop" homepage="https://dosritmos.lovable.app/",Serenata FM
 http://falcon.shoutca.st:8254/
-#EXTINF:0,Velvet Ballads 96.8 country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://radiodune.com/api/logos/96_8_velvet_fm___ballads_web.jpg" country="Greece" codec="MP3" bitrate="128" tags="ballads" homepage="https://velvet968.gr/",Velvet Ballads 96.8
 https://metromedia.live24.gr/velvetbaladsthess
-#EXTINF:0,Late Night Jazz country="United Kingdom" countrycode="GB" language="british english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="british english" country="United Kingdom" codec="MP3" tags="ballads,jazz,ambient" homepage="https://hearme.fm/radio/late-night-jazz/",Late Night Jazz
 https://radio.hearme.fm:8710/stream
-#EXTINF:0,HearMe - Love songs country="United Kingdom" countrycode="GB" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="english" country="United Kingdom" codec="MP3" stream_type="generic" tags="romantic" homepage="https://hearme.fm/",HearMe - Love songs
 https://radio.hearme.fm:8140/stream
-#EXTINF:0,Los Ochentas y Noventas: Éxitos pop español de los 80s y 90s country="Mexico" countrycode="MX" language="español mexico" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC+" bitrate="48" tags="80s en espanol,90s en espanol,ballads,spanish,pop,rock" homepage="https://www.iheart.com/live/los-ochentas-y-noventas-8069/",Los Ochentas y Noventas: Éxitos pop español de los 80s y 90s
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR29_S01AAC.aac
-#EXTINF:0,La Z 98.5 Ciudad Obregón country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="128" tags="ballads,ciudad obregon,la z,latin,spanish,variety,pop,pop latino,reggaeton,uniradio" homepage="https://www.lazeta985.com/",La Z 98.5 Ciudad Obregón
 https://streamingcwsradio30.com:7030/stream
-#EXTINF:0,La Romantica 88.9 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" country="Venezuela" codec="AAC" bitrate="128" tags="ballads,caracas,fm center,la romantica,pop,romantic" homepage="https://fmcenter.com.ve/",La Romantica 88.9 FM
 https://acp2.lorini.net:58100/stream
-#EXTINF:0,Música para ver llover country="Ecuador" countrycode="EC" language="castellano. español" codec="MP3"
+#EXTINF:-1 tvg-country="EC" tvg-language="castellano. español" tvg-logo="https://radio.lien.tv/favicon.ico" country="Ecuador" codec="MP3" bitrate="192" stream_type="generic" tags="ballads,latin,romantic" homepage="https://www.lien.tv/",Música para ver llover
 https://stream-287.surfernetwork.com/8ekvqc5urfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4ZWt2cWM1dXJmaHZ2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklXWmhmQ01SUU4tQjlrZ2ZfcVg1bkEiLCJpYXQiOjE3OTA3OTg0MzgsImV4cCI6MTc5MDc5ODQ5OH0.eI55mQVuU35BV9tCnT36IrM5h19lafiqkotNDbfOnx8
-#EXTINF:0,LA GRAN AW 101.3 (MTY) - 101.3 FM - XHAW-FM - Multimedios Radio - Monterrey， Nuevo León country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/62a92c5f8df38373f2253e23" country="Mexico" codec="AAC" bitrate="93" tags="101.3 fm,ballads,romantic,classics,entertainment,spanish,la gran aw,mty,multimedios,music,oldies,news,pop,telediario" homepage="https://www.mmradio.com/estaciones/aw-1013-fm-monterrey",LA GRAN AW 101.3 (MTY) - 101.3 FM - XHAW-FM - Multimedios Radio - Monterrey, Nuevo León
 https://mdstrm.com/audio/67378ab60639b6fb47c91763/icecast.audio
-#EXTINF:0,laut.fm Dark-Mythos country="Germany" countrycode="DE" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="german" country="Germany" codec="MP3" bitrate="128" tags="ebm,electronic,gothic,new wave,romance" homepage="http://laut.fm/dark-mythos",laut.fm Dark-Mythos
 http://stream.laut.fm/dark-mythos
-#EXTINF:0,JVM la Estación (Cusco) country="Peru" countrycode="PE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="ballads" homepage="http://laut.fm/jvmlaestacion",JVM la Estación (Cusco)
 https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2026-01-15_04-34-56&uuid=09ed593b-f76a-4a34-98b6-daca2d17a37b
-#EXTINF:0,hitradio City zona Lasky country="Czechia" countrycode="CZ" language="czech" codec="MP3"
+#EXTINF:-1 tvg-country="CZ" tvg-language="czech" tvg-logo="http://hitradiocity.cz/design/favicons/apple-icon-120x120.png" country="Czechia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="romantic,pop" homepage="http://hitradiocity.cz/",hitradio City zona Lasky
 http://ice.abradio.cz/cityzl128.mp3
-#EXTINF:0,Chérie Belgique country="Belgium" countrycode="BE" language="french" codec="AAC"
+#EXTINF:-1 tvg-country="BE" tvg-language="french" tvg-logo="https://www.cheriebelgique.be/build/images/favicon.png" country="Belgium" codec="AAC" stream_type="generic" tags="64kbps,lovesongs,soft pop" homepage="https://www.cheriebelgique.be/",Chérie Belgique
 https://stream.rcs.revma.com/r3cprzsqtg0uv
-#EXTINF:0,Frecuencia Feeling 97.1 FM country="Venezuela" countrycode="VE" language="español - latinoamerica,spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="español - latinoamerica,spanish" tvg-logo="https://frecuenciafeling.com/logo.jpg" country="Venezuela" codec="AAC+" bitrate="48" stream_type="generic" tags="ballads,latina" homepage="https://www.frecuenciafeling.com/",Frecuencia Feeling 97.1 FM
 https://server6.globalhostla.com:9332/stream
-#EXTINF:0,100.1 Mágica (Parral) - 100.1 FM - XHHPC-FM - Hidalgo del Parral， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/9FPp1Lx1/magica.jpg" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="100.1 fm,ballads,romantic,entertainment,spanish,hidalgo del parral,music,magica,oldies,pop,variety,parral,pop rock" homepage="https://www.radiorama.mx/aradios.php?id=291",100.1 Mágica (Parral) - 100.1 FM - XHHPC-FM - Hidalgo del Parral, Chihuahua
 https://secure.radiorama.mx:2042/
-#EXTINF:0,Radio Art - After Midnight country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ballads,music" homepage="https://www.radioart.com/",Radio Art - After Midnight
 http://air.radioart.com/fAfter_midnight.mp3
-#EXTINF:0,Love FM (León) - 101.5 FM - XHVLO-FM - Grupo Audiorama Comunicaciones - León， Guanajuato country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="101.5,101.5 fm,ballads,spanish,latino america,love,love fm,romantic,lovesongs,music,clasica romantica,latin,oldies,pop,romance" homepage="https://www.radiorama.mx/aradios.php?id=129",Love FM (León) - 101.5 FM - XHVLO-FM - Grupo Audiorama Comunicaciones - León, Guanajuato
 https://ss1.audiorama.com.mx:6632/lovefm
-#EXTINF:0,La romántica Puebla 92.9 FM HD2 country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://www.laromantica.com.mx/wp-content/uploads/2022/02/logo_la-romantica_2ago2021_186_hd2.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="ballads,grupo oro,la romantica,spanish,romantic,puebla city" homepage="https://www.laromantica.com.mx/",La romántica Puebla 92.9 FM HD2
 https://stream.zeno.fm/q5f7ne3sb18uv
-#EXTINF:0,Melodia Stereo 93.5 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" country="Venezuela" codec="AAC+" bitrate="48" tags="ballads,caracas,instrumental,melodia stereo,pop,romantic" homepage="https://circuitomelodiastereo.com/",Melodia Stereo 93.5 FM
 https://server6.globalhostla.com:9266/stream
-#EXTINF:0,Clasic Radio_Love -București country="Romania" countrycode="RO" language="română" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="română" tvg-logo="https://www.clasicradio.ro/logo/love.jpg" country="Romania" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="love,romantic" homepage="https://www.clasicradio.ro/",Clasic Radio_Love -București
 https://live.radioclasic.com/listen/radio_clasic_love/live.mp3
-#EXTINF:0,1.FM Top 40 Ballads Radio country="Switzerland" countrycode="CH" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://www.radio.fr/images/broadcasts/ea/8f/1380/2/c300.png" country="Switzerland" codec="MP3" bitrate="256" stream_type="generic" tags="ballads,hits,pop,top 40" homepage="https://www.1.fm/station/top40ballads",1.FM Top 40 Ballads Radio
 http://strm112.1.fm/top40ballads_mobile_mp3
-#EXTINF:0,La Enamorada FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://laenamoradafm.com/wp-content/uploads/2024/02/cropped-Logo-La-Enamorada-FM-2000x2000-1-1.jpg" country="Colombia" codec="MP3" bitrate="192" stream_type="generic" tags="amor,ballads,romantic,music" homepage="https://laenamoradafm.com/",La Enamorada FM
 https://laenamoradafm.com/live/
-#EXTINF:0,Donka Estereo country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://assets.clrd.net/uploads/logos/autodj/019fcfaf-f970-7d40-888f-aba7b24a5754/2161e57e-2bcd-4cdf-847f-72d15f563e8d.webp" country="Colombia" codec="MP3" bitrate="128" tags="guascas,romantic,tango" homepage="https://donkaestereo.com/",Donka Estereo
 https://icy.cloudrad.io/b24a5754
-#EXTINF:0,Lider 104.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sZ-kvsjIk5FsOPuX611wqAVmWu1kPf3lb1JSbo3--6vW1aInvJ2M98SWLeAwbcVBNWlEdjyTFmltgcmwiue-yinOJ9sHAPJOKcPof73Ez7oUK2gZ6ICK9pwaMz6C1k0O0B=s0-d" country="Venezuela" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,80s,90s,amor,ballads,baladas en ingles,music" homepage="https://www.lider104.com.ve/",Lider 104.7 FM
 https://stream.zeno.fm/89mx0qh1trhvv
-#EXTINF:0,Radio Linea Love country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="192" stream_type="generic" tags="romantic" homepage="https://www.radiolinea.it/",Radio Linea Love
 https://rblive.it:8120//radio.mp3
-#EXTINF:0,Exclusively Backstreet Boys country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="90s,boy band,romantic,pop,teen pop,vocal pop" homepage="https://play.exclusive.radio/",Exclusively Backstreet Boys
 https://streaming.exclusive.radio/er/backstreetboys/icecast.audio
-#EXTINF:0,Rock Radio Best Ballads SLO country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" tvg-logo="https://radijskepostaje.si/uploads/img/rock-radio.jpg" country="Slovenia" codec="MP3" bitrate="128" stream_type="generic" tags="rock,rock ballads" homepage="https://www.rockradio.si/",Rock Radio Best Ballads SLO
 https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
-#EXTINF:0,Rclasicos 96.9 FM country="Mexico" countrycode="MX" language="español mexico,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico,spanish" tvg-logo="https://rclasicos.com/logohd2022.png" country="Mexico" codec="MP3" bitrate="192" stream_type="generic" tags="amor,classics,romantic,po,pop,pop latino,rclasicos,romantico" homepage="https://rclasicos.com/",Rclasicos 96.9 FM
 https://s5.mexside.net:8100/stream
-#EXTINF:0,LOVETIMES - Romantic Music Hits country="Brazil" countrycode="BR" codec="MP3"
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://radiolovetimes.com/radio-lovetimes-images/radio-lovetimes-icon.png" country="Brazil" codec="MP3" bitrate="192" tags="adult contemporary,ballads,love songs" homepage="https://radiolovetimes.com/",LOVETIMES - Romantic Music Hits
 https://c15.radioboss.fm:8152/stream
-#EXTINF:0,Nueva Fabuestéreo 88.1FM y Quetzaltenango 89.5FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://static.emisorasunidas.com/uploads/2023/10/emisoras-unidas-nueva-fabuestereo-desktop-2x.webp" country="Guatemala" codec="MP3" bitrate="160" stream_type="generic" tags="amor,ballads,romantic,spanish" homepage="https://emisorasunidas.com/radios/nueva-fabuestereo/",Nueva Fabuestéreo 88.1FM y Quetzaltenango 89.5FM
 https://stream.zeno.fm/vs325dhm8ueuv
-#EXTINF:0,Radio Romance country="Guatemala" countrycode="GT" language="español internacional" codec="AAC"
+#EXTINF:-1 tvg-country="GT" tvg-language="español internacional" country="Guatemala" codec="AAC" bitrate="128" stream_type="generic" tags="romantic" homepage="https://arcangelvoiceover.blogspot.com/?m=1",Radio Romance
 https://stream.zeno.fm/gnkysrxv3a0uv
-#EXTINF:0,Radio S Pop Ballads country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Novi%20strimovi/PopBalads1000px%20(1).png" country="Serbia" codec="AAC+" bitrate="64" stream_type="generic" tags="domaca,nostalgic,pop ballads,romantic,strana" homepage="https://www.radios.rs/digitalni-radio/57/pop-ballads",Radio S Pop Ballads
 https://stream.radios.rs:9056/stream
-#EXTINF:0,Australian Digital Radio Network - Love Songs (MP3) country="Australia" countrycode="AU" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AU" tvg-language="english" tvg-logo="http://www.australiandigitalradio.com/favicon.ico" country="Australia" codec="MP3" bitrate="128" stream_type="icecast" tags="romantic" homepage="http://www.australiandigitalradio.com/",Australian Digital Radio Network - Love Songs (MP3)
 http://abm21.com.au:8000/CONTAINER25
-#EXTINF:0,Radio Dulce CASABLANCA 97.9 FM country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://dulcefm.cl/wp-content/uploads/elementor/thumbs/logo-web-q0val34wkm3p6wh8gop0g4apeqxdpct5lleoaa1omg.png" country="Chile" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,entertainment,romantic,spanish,news,talk" homepage="https://dulcefm.cl/",Radio Dulce CASABLANCA 97.9 FM
 https://stream.zeno.fm/yo6udiulqhbvv
-#EXTINF:0,RadioDoamna -Bacău country="Romania" countrycode="RO" language="românä" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="românä" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/l8tRrZXCL_yuFmYPow7IfmWNuggCDM0rmsW6tYpcDDw/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRElnTWJzd0FvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRElvUFhjaEFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY1Mzk4MzM2OTAwMA.webp" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,pop,romantic" homepage="https://zeno.fm/radio/radiodoamna/",RadioDoamna -Bacău
 https://stream.zeno.fm/qu8nargeashvv
-#EXTINF:0,LTFM Radio country="Malaysia" countrycode="MY" language="malay" codec="MP3"
+#EXTINF:-1 tvg-country="MY" tvg-language="malay" country="Malaysia" codec="MP3" bitrate="128" stream_type="icecast" tags="ballads,rock,malaysia,malaysian pop,rnb" homepage="http://ltfmonline.com/",LTFM Radio
 http://live.ltfmonline.com:8000/stream
-#EXTINF:0,AMOR ES 95.1 (Ciudad Guzmán) - 95.1 FM - XHBC-FM - Grupo Radiofónico ZER - Ciudad Guzmán， Jalisco country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static-media.streema.com/media/cache/a8/11/a8110ce21f9a3e47cdaee0af71319321.jpg" country="Mexico" codec="MP3" bitrate="64" tags="95.1 fm,amor es,ballads,romantic,ciudad guzman,entertainment,spanish,grupo radiofonico zer,grupo zer,music,oldies,pop,variety,pop latino" homepage="https://grupozer.mx/portada.php?id=401",AMOR ES 95.1 (Ciudad Guzmán) - 95.1 FM - XHBC-FM - Grupo Radiofónico ZER - Ciudad Guzmán, Jalisco
 https://cast.zuperdns.net/9510/stream/
-#EXTINF:0,Radio Art - Jazz Ballads country="Greece" countrycode="GR" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="english" tvg-logo="https://www.radioart.com/images/channels/Jazz_ballads.jpg" country="Greece" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="ballads,jazz" homepage="https://www.radioart.com/",Radio Art - Jazz Ballads
 https://live.radioart.com/fJazz_ballads.mp3
-#EXTINF:0,JOYA 101.7 (Tuxtla) - 101.7 FM - XHVV-FM - Valanci Media Group - Tuxtla Gutiérrez， Chiapas country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.postimg.cc/cHq6p856/xhvv.png" country="Mexico" codec="AAC" bitrate="80" tags="101.7 fm,ballads,chiapas,entertainment,spanish,grupo radio digital,joya,music,pop,pop rock,tuxtla,tuxtla gutierrez,valanci media group" homepage="https://stereojoyatuxtla.com/",JOYA 101.7 (Tuxtla) - 101.7 FM - XHVV-FM - Valanci Media Group - Tuxtla Gutiérrez, Chiapas
 https://stream.zeno.fm/extbc8p9na0uv
-#EXTINF:0,Eres Radio 98.5 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" country="Bolivia" codec="MP3" bitrate="128" stream_type="generic" tags="80s,90s,ballads,oldies,rock,classics,commentary,culture,interviews,latin,live show,spanish,pop,pop en espanol e ingles,sports" homepage="https://eresradio.bo/",Eres Radio 98.5 FM
 https://sp5.servidorrprivado.com/8789/stream
-#EXTINF:0,Radio Caprice - LOVE SONGS country="Russia" countrycode="RU" codec="AAC+"
+#EXTINF:-1 tvg-country="RU" tvg-logo="http://radcap.ru/graf2/radcaplogo.png" country="Russia" codec="AAC+" bitrate="48" stream_type="generic" tags="romantic" homepage="http://radcap.ru/",Radio Caprice - LOVE SONGS
 http://213.141.131.10:8002/lovesongs
-#EXTINF:0,LOVE RADIO - LOVE.radio country="Spain" countrycode="ES" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="AAC+" bitrate="195" stream_type="generic" tags="amor solo musica romantica,love,romantic,lovesongs" homepage="https://love.radio/",LOVE RADIO - LOVE.radio
 https://loveradio.streamingmedia.it/espana
-#EXTINF:0,Radio Mille Baci country="Italy" countrycode="IT" language="english,italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="english,italian" country="Italy" codec="MP3" bitrate="80" tags="hits,romantic,pop" homepage="https://radiomillebaci.com/",Radio Mille Baci
 https://stream-154.zeno.fm/6qzpb1exszzuv
-#EXTINF:0,Vis de Taină country="Romania" countrycode="RO" language="romania" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romania" country="Romania" codec="MP3" bitrate="128" stream_type="icecast" tags="acoustic,ambient,electric blues,oldies,romantic" homepage="https://www.facebook.com/p/Radio-Vis-de-Taina-100037915787404/",Vis de Taină
 http://89.39.189.44:8000/;
-#EXTINF:0,Switch 105.9 Ciudad Juárez country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="128" tags="00s en espanol,80s en espanol,90s en espanol,ballads,ciudad juarez,latin,megaradio,pop,pop en espanol e ingles,reggaeton,switch" homepage="https://megaradio.mx/",Switch 105.9 Ciudad Juárez
 https://stream.zeno.fm/xgb5q6s71rhvv
-#EXTINF:0,Arabella Lovesongs country="Austria" countrycode="AT" codec="MP3"
+#EXTINF:-1 tvg-country="AT" country="Austria" codec="MP3" bitrate="128" stream_type="generic" tags="lovesongs" homepage="https://arabella.at/",Arabella Lovesongs
 https://frontend.streams.arabella.at/arabella-lovesongs/stream/mp3?aggregator=arabella-playlistfile
-#EXTINF:0,Radio S Easy country="Serbia" countrycode="RS" language="english,serbian" codec="AAC+"
+#EXTINF:-1 tvg-country="RS" tvg-language="english,serbian" tvg-logo="https://www.radios.rs/media/radio/Easy.png" country="Serbia" codec="AAC+" bitrate="32" stream_type="generic" tags="ballads,domaca,easy listening,soft pop,strana" homepage="https://www.radios.rs/digitalni-radio/41/easy",Radio S Easy
 https://stream.radios.rs:9044/stream
-#EXTINF:0,FM Buenos Aires 104.1 country="Uruguay" countrycode="UY" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="UY" tvg-language="spanish" tvg-logo="https://fmbuenosaires.net/FMBA%20CXC281B2.png" country="Uruguay" codec="AAC+" bitrate="96" stream_type="generic" tags="ballads,hits,romantic,spanish,variety" homepage="https://fmbuenosaires.net/",FM Buenos Aires 104.1
 http://radio.solumedia.com.ar:8352/stream
-#EXTINF:0,Stereo Cristal (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar / Corporación Bajío Comunicaciones - Querétaro， Querétaro country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://stereocristal.mx/favicon.ico" country="Mexico" codec="AAC+" bitrate="64" stream_type="generic" tags="101.1 fm,corporacion bajio comunicaciones,entertainment,spanish,grupo radar,music,oldies,romantic,news,queretaro,queretaro city,stereo cristal" homepage="https://stereocristal.mx/",Stereo Cristal (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar / Corporación Bajío Comunicaciones - Querétaro, Querétaro
 https://radios.radiohd.com.mx/8274/stream
-#EXTINF:0,RMF Ballady + FAKTY country="Poland" countrycode="PL" language="polish" codec="AAC+"
+#EXTINF:-1 tvg-country="PL" tvg-language="polish" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" country="Poland" codec="AAC+" bitrate="64" stream_type="generic" tags="ballads,nostalgia" homepage="http://www.rmfon.pl/play,93",RMF Ballady + FAKTY
 http://195.150.20.7/NOSTALGIAF
-#EXTINF:0,Causes FM 89.1 country="Uruguay" countrycode="UY" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="UY" tvg-language="spanish" tvg-logo="https://ss-static-001.esmsv.com/r/content/host1/6820fb3e32772eece15e2c7c6ce7fd7a/favicon/uMkSfsqrbY-32.png" country="Uruguay" codec="AAC+" bitrate="32" stream_type="generic" tags="ballads,sports,entertainment,music,romantic,pop,variety" homepage="https://caucesfm.uy/",Causes FM 89.1
 https://streaming.radiosenlinea.com.ar/8870/stream
-#EXTINF:0,ESTUDIO 97.9 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/34152.v7.png" country="Dominican Republic" codec="MP3" bitrate="60" stream_type="generic" tags="ballads,music,romantic" homepage="https://www.facebook.com/estudio97.9fm",ESTUDIO 97.9 FM
 http://paginas.moisespaulino.com:8067/stream
-#EXTINF:0,Radio Lattemiele Cagliari country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXgiKnkF2bPVbsxaazvxELUYsW5TTB2tqLgTkywIOkNQ&s" country="Italy" codec="MP3" bitrate="192" tags="ballads,italian,oldies,pop" homepage="https://www.lattemiele.com/",Radio Lattemiele Cagliari
 https://ice09.fluidstream.net/lm_cagliari.mp3?FLID=8
-#EXTINF:0,La Inolvidable (Perote) - 101.1 FM - XHPER-FM - RRADIOTL， A.C. - Perote， VE country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://lainolvidabledeperote.com/wp-content/uploads/2024/11/cropped-cropped-lain2-180x180.png" country="Mexico" codec="MP3" bitrate="128" tags="101.1,101.1 fm,avanradio,ballads,fmmusica romantica,la inolvidable,music,latin,romantic,oldies,spanish,new romantic,perote" homepage="https://www.lainolvidabledeperote.com/",La Inolvidable (Perote) - 101.1 FM - XHPER-FM - RRADIOTL, A.C. - Perote, VE
 https://streaming.servicioswebmx.com/8078/stream
-#EXTINF:0,RMC Romantic Rock country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,rock" homepage="http://www.radiomontecarlo.net/sezioni/1898/romantic-rock",RMC Romantic Rock
 http://edge.radiomontecarlo.net/rmcweb015
-#EXTINF:0,Subasio Per un'ora d'amore country="Italy" countrycode="IT" language="italian" codec="MP3"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="assisi,romantic,adult contemporary" homepage="http://www.radiosubasio.it/",Subasio Per un'ora d'amore
 http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3
-#EXTINF:0,Χρώμα 91.9 country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" country="Greece" codec="MP3" bitrate="128" tags="ballads,greek,pop,sophisticated" homepage="https://hroma.gr/",Χρώμα 91.9
 http://netradio.live24.gr/hroma918
-#EXTINF:0,EPIC CLASSICAL - Classical Love Music country="Germany" countrycode="DE" language="american english,british english,deutsch fränkisch,english,german" codec="MP3"
+#EXTINF:-1 tvg-country="DE" tvg-language="american english,british english,deutsch fränkisch,english,german" country="Germany" codec="MP3" bitrate="192" tags="ambient,classics,classical,klassik,love,romantic,lovesongs" homepage="https://epic-classical.com/",EPIC CLASSICAL - Classical Love Music
 https://stream.epic-classical.com/classical-love-music
-#EXTINF:0,Rocola 9-90 (Mexicali) - 990 AM - XECL-AM - Radiorama Mexicali - Mexicali， Baja California country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="990 am,ballads,calexico,classics,entertainment,spanish,mexicali,music,oldies,pop clasico,pop,radiorama mexicali,retro,rock,rocola" homepage="http://radioramamexicali.com/rocola/",Rocola 9-90 (Mexicali) - 990 AM - XECL-AM - Radiorama Mexicali - Mexicali, Baja California
 http://stream.zeno.fm/bcbs57s5dkhvv
-#EXTINF:0,Radio Bohemia country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="MP3" bitrate="128" tags="romantic" homepage="https://radiobohemia.cl/",Radio Bohemia
 https://audio.streaminghd.cl:2000/stream/bohemia-memoria-eterna/;stream.mp3
-#EXTINF:0,CFMZ 96.3 "The New Classical FM" country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" tvg-logo="https://classicalfm.ca/favicon.ico" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="baroque,classical,easy listening,opera,orchestral,romantic" homepage="https://classicalfm.ca/",CFMZ 96.3 "The New Classical FM"
 https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2
-#EXTINF:0,Radio Cadena Hispana country="Dominican Republic" countrycode="DO" language="español - latinoamerica" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="español - latinoamerica" tvg-logo="https://emisoras.net/wp/radio-cadena-hispana.jpg" country="Dominican Republic" codec="MP3" bitrate="128" tags="ballads,electronic,latin,pop,pop rock" homepage="https://www.emisoras.net/",Radio Cadena Hispana
 https://stream-282.surfernetwork.com/w68mzwkwfzzuv
-#EXTINF:0,STEREO SALTILLO 93.5 (Saltillo) - 93.5 FM - XHQC-FM - Multimedios Radio - Saltillo， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90986/images/logod.png" country="Mexico" codec="AAC" bitrate="93" tags="93.5 fm,adult spanish hits,ballads,classics,entertainment,spanish,hits,hits fm,multimedios,music,oldies,pop,pop clasico,saltillo,spanish adult contemporary,spanish adult hits,spanish oldies,spanish pop" homepage="https://www.mmradio.com/estaciones/stereo-saltillo-935-fm",STEREO SALTILLO 93.5 (Saltillo) - 93.5 FM - XHQC-FM - Multimedios Radio - Saltillo, Coahuila
 https://mdstrm.com/audio/6737a5d1405919f792cf355e/icecast.audio
-#EXTINF:0,Romantik SES Sakarya country="Turkey" countrycode="TR" codec="AAC+"
+#EXTINF:-1 tvg-country="TR" country="Turkey" codec="AAC+" bitrate="64" stream_type="generic" tags="romantic,slow,slow radio" homepage="https://www.romantikses.com/",Romantik SES Sakarya
 https://radyo.romantikses.com/romantiksessakary/stream
-#EXTINF:0,HITS FM (Chihuahua) - Online - www.mmradio.com - Multimedios Radio - Chihuahua， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/278/hits-fm-1045.8f8d4bf8.png" country="Mexico" codec="AAC" bitrate="93" stream_type="generic" tags="adult spanish hits,ballads,chihuahua city,classics,entertainment,spanish,hits,hits fm,latin,multimedios,music,oldies,pop,online radio,pop clasico,pop latino,spanish adult contemporary,spanish adult hits,spanish oldies,spanish pop" homepage="https://www.mmradio.com/estaciones/hits-1037-fm-chihuahua",HITS FM (Chihuahua) - Online - www.mmradio.com - Multimedios Radio - Chihuahua, Chihuahua
 https://mdstrm.com/audio/672cf08df19248c08339a8f4/icecast.audio
-#EXTINF:0,Azul 99.9 FM country="Costa Rica" countrycode="CR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://mmo.aiircdn.com/943/63d062c6d0e2c.png" country="Costa Rica" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="ballads,entertainment,romantic,pop" homepage="https://www.crc.cr/crc999/",Azul 99.9 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
-#EXTINF:0,Bésame country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisorascolombianas.online/logos/besame.png" country="Colombia" codec="AAC+" bitrate="64" tags="romantic" homepage="https://emisorascolombianas.online/besame/",Bésame
 https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC_SC
-#EXTINF:0,Bésame FM (Bogotá) country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisorascolombianas.online/logos/besame-bogota.png" country="Colombia" codec="MP3" bitrate="128" tags="romantic" homepage="https://emisorascolombianas.online/besame-bogota/",Bésame FM (Bogotá)
 https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA_SC
-#EXTINF:0,Sky LoveSongs country="Netherlands" countrycode="NL" codec="MP3"
+#EXTINF:-1 tvg-country="NL" tvg-logo="https://www.skyradio.nl/favicon.ico" country="Netherlands" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="romantic" homepage="https://skyradio.nl/",Sky LoveSongs
 https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR03.mp3
-#EXTINF:0,Radio Onda Positiva 94.1 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" country="Ecuador" codec="AAC+" bitrate="128" stream_type="generic" tags="latin,merengue,music,romantic,news,religion,salsa,urban music" homepage="https://radioondapositiva.com/",Radio Onda Positiva 94.1 FM
 https://streamingecuador.net:8011/radioondapositiva
-#EXTINF:0,Radio Prado Sur country="Uruguay" countrycode="UY" codec="MP3"
+#EXTINF:-1 tvg-country="UY" tvg-logo="https://radiopradosur.com/wp-content/uploads/2022/06/cropped-faviconrps-270x270.png" country="Uruguay" codec="MP3" bitrate="96" stream_type="generic" tags="ballads,rock,jazz,oldies,pop,pop rock" homepage="https://radiopradosur.com/",Radio Prado Sur
 https://usa2.fastcast4u.com/proxy/wqzjjais?mp=/;
-#EXTINF:0,Baladas de Oro country="Venezuela" countrycode="VE" codec="MP3"
+#EXTINF:-1 tvg-country="VE" tvg-logo="https://baladasdeoro.carrd.co/assets/images/image01.jpg?v=69b56b5c" country="Venezuela" codec="MP3" bitrate="96" tags="amor sólo música romántica,baladas en español,romance" homepage="https://baladasdeoro.carrd.co/",Baladas de Oro
 https://usa3.fastcast4u.com/proxy/hwmgkabt/stream
-#EXTINF:0,Ultra (Tulancingo) - 102.9 FM - XHTNO-FM - Grupo ULTRA - Tulancingo， Hidalgo country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://www.ultralaradio.mx/icon-normal.png" country="Mexico" codec="AAC" bitrate="40" tags="102.9 fm,ballads,hits,entertainment,spanish,grupo ultra,hidalgo,youth,latin,music,pop,news,pop en espanol e ingles,pop rock,top,top 40,tulancingo,ultra" homepage="https://tulancingo.ultralaradio.mx/",Ultra (Tulancingo) - 102.9 FM - XHTNO-FM - Grupo ULTRA - Tulancingo, Hidalgo
 https://icecastultra.duckdns.org/livetul
-#EXTINF:0,Bésame 90.7 FM Armenia country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.besame.fm/wp-content/uploads/2020/11/cropped-favicon-besame-32x32.png" country="Colombia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="ballads,entertainment,music,romantic" homepage="https://www.besame.fm/",Bésame 90.7 FM Armenia
 https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_ARMENIAAAC.aac
-#EXTINF:0,Hits 106.1 FM Monterrey country="Mexico" countrycode="MX" language="español mexico" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC" bitrate="93" tags="ballads,hits,latin,spanish,variety,pop,spanish adult hits,spanish hits" homepage="https://www.mmradio.com/",Hits 106.1 FM Monterrey
 https://mdstrm.com/audio/67378c85b95cc90e1003e224/icecast.audio
-#EXTINF:0,Love FM (Tepic) - 96.1 FM - XHEOO-FM - Grupo Audiorama Comunicaciones - Tepic， Nayarit country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="48" tags="96.1 fm,ballads,romantic,entertainment,spanish,love fm,music,oldies,pop,variety,nayarit,tepic" homepage="https://www.audiorama.mx/estacion/love-fm/tepic/96.1FM",Love FM (Tepic) - 96.1 FM - XHEOO-FM - Grupo Audiorama Comunicaciones - Tepic, Nayarit
 https://ss1.audiorama.com.mx:6684/stream
-#EXTINF:0,La Bonita X101 country="Canada" countrycode="CA" language="espanish,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="espanish,spanish" country="Canada" codec="MP3" bitrate="128" tags="2000s,70s,80s,90s,exitos,latin,regional mexican,romantic,oldies,spanish adult hits,spanish oldies,variedad" homepage="https://www.labonita.sitiolink.com/",La Bonita X101
 https://listen.labonita.torontocast.stream/
-#EXTINF:0,Romántica FM country="Chile" countrycode="CL" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" country="Chile" codec="AAC" bitrate="125" tags="romantic" homepage="http://romantica.cl/",Romántica FM
 https://mdstrm.com/audio/639b78f7ff35df084fa7f964/icecast.audio
-#EXTINF:0,Boyaca Radio Balada Pop country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://emisorascolombianas.online/logos/boyaca-balada-pop.png" country="Colombia" codec="MP3" bitrate="128" tags="ballads,romantic" homepage="https://emisorascolombianas.online/boyaca-balada-pop/",Boyaca Radio Balada Pop
 https://impactodigitalcol.com:8010/stream/1/
-#EXTINF:0,Love FM (Guanajuato) - 101.5 FM - XHVLO-FM - Grupo Audiorama Comunicaciones - Guanajuato， GT country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" tags="101.5,101.5 fm,love,love fm,romantic,lovesongs,music,clasica romantica,oldies,spanish,pop,romance" homepage="http://www.audioramabajio.mx/love/",Love FM (Guanajuato) - 101.5 FM - XHVLO-FM - Grupo Audiorama Comunicaciones - Guanajuato, GT
 https://ss1.audiorama.com.mx:6632/
-#EXTINF:0,La Ola (Tuxpan) - 91.5 FM - XHTL-FM - Tuxpan， VE country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://radioola.com.mx/wp-content/uploads/2021/11/cropped-icono-180x180.png" country="Mexico" codec="AAC" bitrate="320" stream_type="generic" tags="91.5,91.5 fm,ballads,entertainment,spanish,youth,latin,music,pop,pop divas,pop espanol,pop latino,pop rock,spanish pop,tuxpan" homepage="https://www.radioola.com.mx/",La Ola (Tuxpan) - 91.5 FM - XHTL-FM - Tuxpan, VE
 https://sp3.servidorrprivado.com:10972/
-#EXTINF:0,Celeste Estéreo 105.4 FM country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.celesteestereofm.com/wp-content/uploads/2021/06/Logo-Celeste-Estereo-3-e1624487052306.png" country="Colombia" codec="AAC+" bitrate="128" stream_type="generic" tags="ballads,crossover,popular,community radio,talk,regional mexican,religion" homepage="https://www.celesteestereofm.com/",Celeste Estéreo 105.4 FM
 https://play8.tikast.com/proxy/celeste?mp=/stream
-#EXTINF:0,Fm 106.1 Estacion 2 country="Argentina" countrycode="AR" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaSewJK0SPUoZbmeNE-IaGVLg4zUOFRyIVF4WjR7HnOoUrKJpHm1tJQptWA26iTg-jttCI5jNiYgRy8z08i5M34x3fw-rNj-w8bxcRpw-RELclNh7PBFlbTALSEg6ZwqWnzNL9R1m_SgDLg7T2f1t3Shn0Mz_x1nsOkNycbNYFYJBsy6HEG3xD5MXK/s320/1-logo%20top%20top%202023.jpg" country="Argentina" codec="AAC+" bitrate="128" stream_type="generic" tags="bolero,cuarteto,cumbia,entertainment,romantic" homepage="https://estacion2palmira.blogspot.com/",Fm 106.1 Estacion 2
 https://emisora.zonasinergia.com/8068/stream
-#EXTINF:0,estéreo vida 95.3 Tepic country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://radioramanayarit.mx/img/stereovida.png?v2" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,esterio vida,romantic,nayarit,pop,radiorama nayarit,tepic" homepage="https://radioramanayarit.mx/",estéreo vida 95.3 Tepic
 https://stream.zeno.fm/xx20nxypu98uv
-#EXTINF:0,Café Estéreo 92.1 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FJHR1CF99DwKfzr3SWJZSnmiLWIFCO2NVJCEGnTIimNw%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURneDhuM3Nnb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRd3FHQ3Znb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2NjE1NDgzNzMwMDA.webp&w=1920&q=70" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,crossover,cumbia,popular,community radio,talk,vallenato" homepage="https://zeno.fm/radio/cafe-estereow8kz3gfedd0uv/",Café Estéreo 92.1 FM
 https://stream.zeno.fm/vwiypsezvanvv
-#EXTINF:0,Radio del Amor country="Peru" countrycode="PE" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="spanish" tvg-logo="https://fmlima.com/radio-del-amor/img/apple-touch-icon.png" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,latin,romantic" homepage="https://fmlima.com/radio-del-amor/",Radio del Amor
 https://stream.zeno.fm/z7re4u64gd0uv
-#EXTINF:0,Positively Love -om country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" tvg-logo="https://manager.uber.radio/static/uploads/station/48e55773-dd51-472f-bbf6-0aa8b91b36f8.png" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="romantic" homepage="https://play.you.radio/station/1167",Positively Love -om
 https://streaming.positivity.radio/pr/posilove/icecast.audio
-#EXTINF:0,Free FM Love country="Spain" countrycode="ES" language="english,japanese,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="ES" tvg-language="english,japanese,spanish" tvg-logo="https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg" country="Spain" codec="AAC" bitrate="128" stream_type="generic" tags="free fm,free radio,love,love song,romantic,lovesongs" homepage="http://freefmradio.net/",Free FM Love
 http://stream.zeno.fm/umsptm6rvy8uv
-#EXTINF:0,Radio Zet Love -om country="Poland" countrycode="PL" language="english,polish" codec="MP3"
+#EXTINF:-1 tvg-country="PL" tvg-language="english,polish" tvg-logo="https://gfx-player.radiozet.pl/var/player/storage/images/player-radio-zet/kanaly-muzyczne/radio-zet-love/684881-14-pol-PL/Radio-ZET-Love_social_share.png" country="Poland" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="lovesongs" homepage="https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-Love",Radio Zet Love -om
 https://zt06.cdn.eurozet.pl/ZETLOV.mp3?t=1709719922445?redirected=06
-#EXTINF:0,Star Classic Radio GR country="Greece" countrycode="GR" language="Greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="Greek" tvg-logo="https://starclassic.gr/wp-content/uploads/2023/03/starclassic_logo_long_40-px_white_bgr.jpg" country="Greece" codec="MP3" bitrate="128" tags="ballads,slow,soft music" homepage="https://starclassic.gr/",Star Classic Radio GR
 https://starclassicserver2021.radioca.st/stream
-#EXTINF:0,LA CLÁSICA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEi6xF6Rwknssj9nbpmEKolsJYub__amnZdhqMDddJDirjQRO0DouPdt1hoSx0ZgwpUwdZVjGP9GMUcQcF55UXsH04kNk40zKoOt2opr98BkvdPEhLscFYTONoJwTTkDlw6Du4JoUa4fMinmIj0xn9QTsjoCJUk_DqZSwytGX4XsFBBYaPZ9Yj__U1DjxZBZ=s668" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="60s,70s,80s,ballads,oldies,romantic,retro" homepage="https://www.laclasicastereo.online/",LA CLÁSICA
 https://stream-284.surfernetwork.com/vbp236a2qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2YnAyMzZhMnF6enV2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlUcXJuVExMU3FXWFBsMXM0TTRCTnciLCJpYXQiOjE3OTAzNjkxMjMsImV4cCI6MTc5MDM2OTE4M30.tyS3sqXcGHDg9qTxzxRZj4R5bLeVcvq-svFvjjHgO5s
-#EXTINF:0,Radio Amiga Fm 100.7 country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://amigafm.cl/wp/wp-content/uploads/2019/08/cropped-Captura-de-Pantalla-2019-08-03-a-las-10.59.01_002.jpg" country="Chile" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,spanish,variety,retro,romantic" homepage="https://amigafm.cl/wp/",Radio Amiga Fm 100.7
 https://streams.radiomast.io/aff8c0f0-5d0c-41d6-83b2-71daff574701
-#EXTINF:0,Especial 93.5 FM country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F4d2dOWTbfQvm26YMeThBU5yVWfbZ8FhpQbAeqWhSsdc%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURndXFhYTh3c01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJNEpERm53c01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2ODIzOTU5OTAwMDA.webp&w=1920&q=70" country="Dominican Republic" codec="MP3" bitrate="320" stream_type="generic" tags="ballads,baladas en ingles,music,romantic" homepage="https://zeno.fm/radio/especialfm/",Especial 93.5 FM
 https://stream.zeno.fm/uhkv3smxuchvv
-#EXTINF:0,Radio Dulce SAN FELIPE y LOS ANDES 100.3 FM country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://dulcefm.cl/wp-content/uploads/elementor/thumbs/logo-web-q0val34wkm3p6wh8gop0g4apeqxdpct5lleoaa1omg.png" country="Chile" codec="MP3" bitrate="192" stream_type="generic" tags="adult contemporary,entertainment,romantic,spanish,news,talk" homepage="https://dulcefm.cl/",Radio Dulce SAN FELIPE y LOS ANDES 100.3 FM
 https://stream.zeno.fm/dzvavezs85ouv
-#EXTINF:0,Brisa FM 93.1 country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-logo="https://brisafm.net/wp-content/uploads/2023/04/Brisa-FM-93.1-300x127.jpg" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,crossover,popular,community radio,talk,regional mexican,vallenato" homepage="https://brisafm.net/",Brisa FM 93.1
 https://radio25.virtualtronics.com:20057/;
-#EXTINF:0,Miss 104 FM country="Dominican Republic" countrycode="DO" language="español internacional" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="español internacional" tvg-logo="https://latina104.net/wp-content/uploads/2021/06/miss-104-fm-756x680.jpg" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,romantic,pop latino" homepage="https://latina104.net/miss-104-fm/",Miss 104 FM
 https://radio.dominiserver.com/proxy/miss104fm?mp=/stream
-#EXTINF:0,VIDA ROMÁNTICA 100.9 (Poza Rica) - 100.9 FM - XHEJD-FM - Radiorama Poza Rica - Poza Rica， Veracruz country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://radioramapozarica.mx/wp-content/uploads/2020/05/vida-romantica.png" country="Mexico" codec="MP3" bitrate="128" tags="100.9 fm,ballads,romantic,entertainment,spanish,music,oldies,pop,poza rica,radiorama poza rica,vida romantica" homepage="https://vidaromanticaenlinea.com/",VIDA ROMÁNTICA 100.9 (Poza Rica) - 100.9 FM - XHEJD-FM - Radiorama Poza Rica - Poza Rica, Veracruz
 https://stream-204.surfernetwork.com/ub9sy68zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjlzeTY4emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImZGNmpfVDl1UzJpRVNrb245NXpYaEEiLCJpYXQiOjE3OTAzODg1MDcsImV4cCI6MTc5MDM4ODU2N30.PrP0FLRi1KhoxbpA5fixMX7dxIbFYcgXLzfjKwoKc_0
-#EXTINF:0,RDMIX LOVE SONGS country="Canada" countrycode="CA" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="english" country="Canada" codec="MP3" bitrate="128" tags="love,love song,romantic,relax" homepage="https://radiodimensionemix.torontocast.stream/",RDMIX LOVE SONGS
 http://maggie.torontocast.com:8022/stream
-#EXTINF:0,Radio A 94.9 country="Peru" countrycode="PE" language="español - latinoamerica" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="español - latinoamerica" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/065/radio-a-949-fm.c1838600.png" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,oldies" homepage="https://fmlima.com/radio-a/",Radio A 94.9
 https://stream-160.zeno.fm/qxsaiqu7pn4tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeHNhaXF1N3BuNHR2IiwiaG9zdCI6InN0cmVhbS0xNjAuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoieEJJZWhCM0dSSnFxaDhNVXU2WnFTZyIsImlhdCI6MTc2ODQ0ODA4NSwiZXhwIjoxNzY4NDQ4MTQ1fQ.CVofIZunfYFFob8eq8dgyfMr6VUuX8ZpHW5wCL0VlqA
-#EXTINF:0,Radio Estrella 93.1 FM country="Bolivia" countrycode="BO" language="english,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="BO" tvg-language="english,spanish" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/4382ymgqkex8.png" country="Bolivia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="2000s,70s,80s,90s,rock,ballads,oldies,classics,entertainment,latin,spanish,pop,pop en espanol e ingles,pop latino,pop rock" homepage="https://www.facebook.com/RadioEstrella93",Radio Estrella 93.1 FM
 https://cesarradio.realserver.es/listen/lne_93.1/radio.mp3
-#EXTINF:0,Cartago Stereo 89.0 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://i0.wp.com/cartagostereo.com/wp-content/uploads/2020/08/cropped-logo-pagina-02.png?w=1920" country="Colombia" codec="MP3" bitrate="192" stream_type="generic" tags="ballads,crossover,cumbia,entertainment,popular,community radio,vallenato" homepage="https://cartagostereo.com/",Cartago Stereo 89.0 FM
 http://radio40.virtualtronics.com:8584/;
-#EXTINF:0,Radio Capris LOVE country="Slovenia" countrycode="SI" language="slovenian" codec="MP3"
+#EXTINF:-1 tvg-country="SI" tvg-language="slovenian" country="Slovenia" codec="MP3" bitrate="128" stream_type="icecast" tags="romantic" homepage="https://www.radiocapris.si/",Radio Capris LOVE
 http://stream02.exit.si:8000/LOVE?
-#EXTINF:0,Radio Dulce CALERA - QUILLOTA 95.7 FM country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://dulcefm.cl/wp-content/uploads/elementor/thumbs/logo-web-q0val34wkm3p6wh8gop0g4apeqxdpct5lleoaa1omg.png" country="Chile" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,entertainment,romantic,spanish,news,talk" homepage="https://dulcefm.cl/",Radio Dulce CALERA - QUILLOTA 95.7 FM
 https://stream.zeno.fm/bx6zuwssrnjvv
-#EXTINF:0,Radio Dulce ILLAPEL 98.3 FM country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://dulcefm.cl/wp-content/uploads/elementor/thumbs/logo-web-q0val34wkm3p6wh8gop0g4apeqxdpct5lleoaa1omg.png" country="Chile" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,entertainment,romantic,spanish,news,talk" homepage="https://dulcefm.cl/",Radio Dulce ILLAPEL 98.3 FM
 https://stream.zeno.fm/kc5hofr05tavv
-#EXTINF:0,Love Radio - Romantic Piano country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="piano,pop,romance,romantic" homepage="https://loveradio.love/",Love Radio - Romantic Piano
 https://drive.uber.radio/uber/lrromanticpiano/icecast.audio
-#EXTINF:0,Radio Moscatel 107.1 FM Axarquía - España country="Spain" countrycode="ES" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="spanish" country="Spain" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="70s,80s,romantic,pop" homepage="https://www.radiomoscatel.com/",Radio Moscatel 107.1 FM Axarquía - España
 https://axarquia.emisiononline.es/radio/8040/radio.mp3
-#EXTINF:0,Stereo uno 94.1 Culiacán country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://blob.luznoticias.mx/img/rediseno/logos_culiacan_38x48.png" country="Mexico" codec="MP3" bitrate="96" tags="2000s,2010s,2020s,80s,90s,adult contemporary,ballads,culiacan,hits,luznetwork,pop,pop latino,retro,stereo uno,top 40" homepage="https://luznoticias.mx/",Stereo uno 94.1 Culiacán
 https://audiostreaming.luz.network/stream/7/;
-#EXTINF:0,Europa Plus Light country="Russia" countrycode="RU" codec="MP3"
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://europaplus.ru/favicon.ico" country="Russia" codec="MP3" bitrate="128" tags="ballads,europe,pop,relax,romantic" homepage="https://europaplus.ru/playlist?channel=light",Europa Plus Light
 http://emg02.hostingradio.ru/ep-light128.mp3
-#EXTINF:0,STEREO CRISTAL 101.1 (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar - Querétaro， Querétaro country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://i.iheart.com/v3/re/new_assets/624f52a70315729495f3b4fe" country="Mexico" codec="AAC+" bitrate="64" stream_type="generic" tags="101.1 fm,ballads,romantic,classics,corporacion bajio comunicaciones,entertainment,spanish,grupo radar,oldies,pop,queretaro,queretaro city,stereo cristal" homepage="https://stereocristal.mx/",STEREO CRISTAL 101.1 (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar - Querétaro, Querétaro
 https://radios.radiohd.com.mx:8274/stream
-#EXTINF:0,Rádio Musical country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" country="Brazil" codec="AAC+" bitrate="96" stream_type="generic" tags="anos 2000,anos 80,anos 90,ecletica,romantic,musicas atuais" homepage="http://radiomusical.net/",Rádio Musical
 http://stm21.conectastm.com:6892/stream
-#EXTINF:0,FIESTA ESTEREO VALLENATA country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/t0-jflE1hH5sP1ACypf_mslbPIusNoR5udtUrKyKjIg/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0EzN0h2d1FzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ2dudFhJcHdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MDg2NjQ0ODAwMA.webp" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="amor,music,romantic,vallenato" homepage="https://zeno.fm/radio/fiestaestereovallenata/",FIESTA ESTEREO VALLENATA
 https://stream.zeno.fm/c9bc24nmp3quv
-#EXTINF:0,Angular Stereo 97.2 FM country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEh0LBP4U1ZUGEcf_lDuz7nsmHpCoH6JCIcH3i90nzzKR9a0aNB3deUE7wxgCNJhRvohC_USPbX0_-2tzggdjXjHLBc6AnoymI6oQFzA_AKZ4_Xf5VyVhhQI4S7pgQVFfzhFncNnOPOmOeG_wF1yzQVHzKJW485vDZPxJ0Gjv6d8uUYQ3K-VEmhf_TxTCQ=s222" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="70s,80s,90s,ballads,romantic" homepage="https://www.angularstereo.com/",Angular Stereo 97.2 FM
 https://colombiawebs.com.co/proxy/juanpabl/stream
-#EXTINF:0,Melodia Para Dos country="Spain" countrycode="ES" codec="MP3"
+#EXTINF:-1 tvg-country="ES" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="romantic" homepage="https://melodiaparados.es/",Melodia Para Dos
 https://sp.totalstreaming.net:8170/stream
-#EXTINF:0,Latidos FM - Online - www.lunamedios.com - Luna Medios - Colima， Colima country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="colima,colima city,latidos fm,luna medios,music,oldies,spanish,pop,romantic" homepage="http://www.lunamedios.mx/",Latidos FM - Online - www.lunamedios.com - Luna Medios - Colima, Colima
 https://rr5100.globalhost1.com/8002/stream
-#EXTINF:0,FM Club Patagonia 88.9 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/116488.v5.png" country="Argentina" codec="MP3" bitrate="128" stream_type="generic" tags="2000s,80s,90s,ballads,baladas en ingles,oldies,music,pop" homepage="https://www.facebook.com/FMCLUBPATAGONIA/",FM Club Patagonia 88.9
 https://radio01.ferozo.com/proxy/ra01000872?mp=/stream
-#EXTINF:0,Artistas del Ayer country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="http://delayerfm.com/images/logo-artistas.png" country="Dominican Republic" codec="MP3" bitrate="160" stream_type="generic" tags="2000s,70s,80s,90s,ballads,boleros,retro" homepage="http://delayerfm.com/",Artistas del Ayer
 https://streamfgh.com:8285/;
-#EXTINF:0,Like Radio - LOVE (MP3) country="United Kingdom" countrycode="GB" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GB" tvg-language="English" tvg-logo="https://i.ibb.co/M2Hjg17/like-love-1.png" country="United Kingdom" codec="MP3" bitrate="128" tags="romantic,pop" homepage="https://like.radio/likelove/",Like Radio - LOVE (MP3)
 http://likeradiostream.com/likelove
-#EXTINF:0,99.7 Globo (Ciudad Acuña) - 99.7 FM - XHPL-FM - RCG Media - Ciudad Acuña， Coahuila country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s90720/images/logod.png" country="Mexico" codec="MP3" bitrate="96" tags="2000s,2000s en espanol,80s,80s en espanol,90s,90s en espanol,99.7 fm,ballads,romantic,ciudad acuna,entertainment,spanish,fm globo,globo,hits,latin,music,oldies,pop,variety,pop clasico,rcg,retro,romance,romantica y femenina" homepage="https://fmglobo.com/",99.7 Globo (Ciudad Acuña) - 99.7 FM - XHPL-FM - RCG Media - Ciudad Acuña, Coahuila
 http://radio.rcg.com.mx:8016/stream
-#EXTINF:0,C-Oye 89.1 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://www.insuperable891fm.com.ve/images/logo%20coye%20fm.png?crc=3915360359" country="Venezuela" codec="AAC+" bitrate="48" stream_type="generic" tags="2000s,80s,90s,ballads,entertainment,hits,latin,spanish,pop,reggaeton,urban" homepage="https://www.insuperable891fm.com.ve/",C-Oye 89.1 FM
 http://streamingned.com:7146/;
-#EXTINF:0,Siempre 101.3 FM Los Mochis country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://blob.luznoticias.mx/img/rediseno/siempre1013.png" country="Mexico" codec="MP3" bitrate="96" tags="ballads,los mochis,luznetwork,romantic,spanish,siempre,stereo uno" homepage="https://luznoticias.mx/",Siempre 101.3 FM Los Mochis
 https://audiostreaming.luz.network/stream/4/;?type=http&nocache=936439
-#EXTINF:0,Radio Art - Love Songs country="Greece" countrycode="GR" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="English" tvg-logo="https://www.radioart.com/favicon.ico" country="Greece" codec="MP3" bitrate="96" tags="love,romantic,music" homepage="https://www.radioart.com/",Radio Art - Love Songs
 https://live.radioart.com/fLove_songs.mp3
-#EXTINF:0,auténtica radio 97.1 el copey cesar country="Colombia" countrycode="CO" codec="MP3"
+#EXTINF:-1 tvg-country="CO" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="crossover,news,romantic,tropical,vallenato" homepage="https://www.autentica.com.co/",auténtica radio 97.1 el copey cesar
 https://radio35.virtualtronics.com/proxy/autenticaradio?mp=/stream
-#EXTINF:0,Romántica 101.9 Tepic country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,romantic,nayarit,radiorama nayarit,ranchera,tepic" homepage="https://radioramanayarit.mx/",Romántica 101.9 Tepic
 https://stream.zeno.fm/wfz2auypu98uv
-#EXTINF:0,Love Radio - Romance country="United Arab Emirates" countrycode="AE" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="AE" tvg-language="english" country="United Arab Emirates" codec="MP3" bitrate="128" stream_type="generic" tags="pop,romance,romantic" homepage="https://loveradio.love/",Love Radio - Romance
 https://drive.uber.radio/uber/lrromance/icecast.audio
-#EXTINF:0,Romántica Ciudad Victoria 96.1 FM country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="128" stream_type="generic" tags="hits,ballads,ciudad victoria,grupo as,romantic,spanish,variety" homepage="https://grupoasradio.com/estacion?sigla=XHTAM",Romántica Ciudad Victoria 96.1 FM
 https://stream-157.zeno.fm/g1uslmxk9j4vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnMXVzbG14azlqNHZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiamhNNWpwWDVRZEM1djNDYmpiWGJuQSIsImlhdCI6MTc3NDgzMzQzOSwiZXhwIjoxNzc0ODMzNDk5fQ.AVMfk-66xcZ1_NtGU19hggt0EaVx7TXmQ8xeYVgboYc
-#EXTINF:0,Radio Amiga 93.3 FM country="Guatemala" countrycode="GT" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="GT" tvg-language="spanish" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/rZq3pt23v9.jpg" country="Guatemala" codec="MP3" bitrate="48" stream_type="generic" tags="2000s,90s,amor,ballads,romantic,retro" homepage="http://radiolatina.live:8072/",Radio Amiga 93.3 FM
 http://radiolatina.live:8072/;
-#EXTINF:0,Radio Leve - Santos country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://www.radioleve.com.br/favicon.ico" country="Brazil" codec="AAC+" bitrate="128" stream_type="generic" tags="adulta,retro,romantic,webradio" homepage="https://www.radioleve.com/",Radio Leve - Santos
 https://s09.maxcast.com.br:8098/live
-#EXTINF:0,Durisima Radio Online country="Colombia" countrycode="CO" language="español internacional,spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="español internacional,spanish" tvg-logo="https://www.wix.com/favicon.ico" country="Colombia" codec="MP3" bitrate="128" tags="guagunco,latin,montuno,otros,romantic,salsa,timba" homepage="https://durisima20.wixsite.com/misitio",Durisima Radio Online
 http://stream.laut.fm/durisimaradio
-#EXTINF:0,Rádio Futebol FM country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio89770_1736166164.png" country="Brazil" codec="AAC+" bitrate="128" tags="ecletica,esportes,romantic" homepage="https://radiofutebolfm.com.br/",Rádio Futebol FM
 https://stm14.xcast.com.br:9116/stream?1771935389390
-#EXTINF:0,Estereo Sur 91.3 FM country="Honduras" countrycode="HN" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://images.radiovolna.net/_files/images/stations/428799/f8aac16829ee95b1e5949009a47f3461_165x165.webp" country="Honduras" codec="AAC" bitrate="64" stream_type="generic" tags="oldies,romantic,spanish,religion" homepage="https://radiovolna.net/en/428799-estereo-sur.html",Estereo Sur 91.3 FM
 https://cast.az-streamingserver.com/proxy/estereosur2?mp=/stream
-#EXTINF:0,Radio Amor por Cable country="Peru" countrycode="PE" language="Spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PE" tvg-language="Spanish" tvg-logo="https://axcradio.com/radio/img/logo.png" country="Peru" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,music,romantic,pop,reggaeton,urban" homepage="https://axcradio.com/radio/",Radio Amor por Cable
 https://conectperu.com:7111/;
-#EXTINF:0,Kiss FM (Campeche) - 101.9 FM - XHCAM-FM - Grupo SIPSE Radio - Campeche， Campeche country="Mexico" countrycode="MX" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC" bitrate="96" tags="101.9 fm,ballads,campeche,campeche city,classics,clasicos en espanol e ingles,entertainment,spanish,grupo sipse,grupo sipse radio,kiss fm,kiss fm mexico,music,pop,oldies" homepage="https://sipseplay.com/kiss-101-9-campeche/",Kiss FM (Campeche) - 101.9 FM - XHCAM-FM - Grupo SIPSE Radio - Campeche, Campeche
 https://cast4.my-control-panel.com/proxy/televis2/kisscampeche
-#EXTINF:0,LOVE MOMENTS RADIO country="Canada" countrycode="CA" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="English" tvg-logo="https://radiosuitenetwork.torontocast.stream/favicon.ico" country="Canada" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,pop" homepage="https://radiosuitenetwork.torontocast.stream/love-moments-radio/",LOVE MOMENTS RADIO
 https://radio.mediacp.eu/stream/lovemomentsradio
-#EXTINF:0,Romántica (Delicias) - 102.1 FM - XHJK-FM - Sigma Radio - Delicias， CH country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="http://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png" country="Mexico" codec="MP3" bitrate="96" tags="102.1,102.1 fm,80s en espanol,ballads,delicias,entertainment,spanish,latin,latino america,music,clasica romantica,romantic,pop latino,sigma radio" homepage="http://sigmaradiodelicias.com/",Romántica (Delicias) - 102.1 FM - XHJK-FM - Sigma Radio - Delicias, CH
 http://sigmaradio.stream:9000/index
-#EXTINF:0,Radio San Rafael 92.5 FM country="Bolivia" countrycode="BO" language="quechua,spanish" codec="AAC"
+#EXTINF:-1 tvg-country="BO" tvg-language="quechua,spanish" tvg-logo="https://radiosanrafael.com.bo/wp-content/uploads/2022/06/logo-san-rafael-simple.jpg" country="Bolivia" codec="AAC" bitrate="48" stream_type="generic" tags="ballads,cumbia,folkloric,news,pop" homepage="https://radiosanrafael.com.bo/",Radio San Rafael 92.5 FM
 https://guri.tepuyserver.net:7098/stream
-#EXTINF:0,FM Anta 96.1 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://radioinfo.ar/archivos/clientes_logos/16235499488.jpg" country="Argentina" codec="MP3" bitrate="64" stream_type="generic" tags="adult contemporary,sports,entertainment,romantic,spanish" homepage="https://fmanta.com.ar/",FM Anta 96.1
 https://stream.radioinfo.ar/p/8092/stream
-#EXTINF:0,Radio Sinaloa 94.5， 93.9 y 92.5 country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://radiosinaloa.mx/wp-content/uploads/2020/01/cropped-Logo-Radio-Sinaloa-Barra-superior.png" country="Mexico" codec="MP3" bitrate="48" tags="ballads,banda,bolero,classics,culiacan,culture,govi,news,latin,los mochis,mazatlan,regional mexican,norteño,pop,public radio,retro" homepage="https://radiosinaloa.mx/",Radio Sinaloa 94.5, 93.9 y 92.5
 https://stream20.usastreams.com/8156/stream
-#EXTINF:0,gofm.ro country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="chansons francaises,rock,romantic,news,oldies,romania,pop" homepage="http://www.gofm.ro/",gofm.ro
 http://live.gofm.ro:9128/
-#EXTINF:0,Caricias FM country="Dominican Republic" countrycode="DO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" country="Dominican Republic" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,hits,romantic,pop" homepage="http://cariciasfm.com/",Caricias FM
 https://streamfgh.com:8915/;
-#EXTINF:0,BANDERA 105.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://banderafm.net.ve/images/logo-bandera-fm.png?crc=304081514" country="Venezuela" codec="AAC+" bitrate="48" stream_type="generic" tags="ballads,entertainment,romantic,talk,retro,variety" homepage="https://banderafm.net.ve/",BANDERA 105.7 FM
 http://streamingned.com:7148/;
-#EXTINF:0,La Q Guanajuato 1590 San Francisco Del Rincón/1290 Salvatierra country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="224" tags="ballads,banda,grupera,gruperas del recuerdo,la q,mariachi,oldies,regional mexican,norteño,salsa" homepage="https://grupo-rc.mx/estaciones/la-q-salvatierra/",La Q Guanajuato 1590 San Francisco Del Rincón/1290 Salvatierra
 https://streaming.servicioswebmx.com/8202/stream
-#EXTINF:0,Only Romantic Radio country="Spain" countrycode="ES" language="english" codec="MP3"
+#EXTINF:-1 tvg-country="ES" tvg-language="english" tvg-logo="https://assets.laut.fm/93a555fdbfdebbd23ad4d262bf03881f?t=_80x80" country="Spain" codec="MP3" bitrate="128" stream_type="generic" tags="easy listening,lovesongs,pop" homepage="https://laut.fm/",Only Romantic Radio
 https://stream.laut.fm/only-romantic-radio
-#EXTINF:0,La Lupe Ciudad Victoria 95.3 FM country="Mexico" countrycode="MX" language="español mexico" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC" bitrate="93" tags="hits,ballads,banda,boleros,ciudad victoria,cumbia,gruperas del recuerdo,la lupe,mariachi,latin,regional mexican,variety,norteño,ranchera,regional del recuerdo,salsa,spanish adult hits" homepage="https://www.mmradio.com/",La Lupe Ciudad Victoria 95.3 FM
 https://mdstrm.com/audio/67379e3e9cbec50af5c979ac/icecast.audio
-#EXTINF:0,sensacion 95.9 fm country="Venezuela" countrycode="VE" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/_K_P5qwBkBKgNcvuQ25W6RkfwninpAOXtVctcaliR7Y/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvODZlYjZhNTEtNmQyYS00Zjc0LWExZDgtN2MxYzc2ODZmNWZmL2ltYWdlLz91PTE3MjUxNTIyMDgwMDA.webp" country="Venezuela" codec="AAC" bitrate="28" stream_type="generic" tags="amor,ballads,entertainment,music,romantic,spanish" homepage="https://zeno.fm/radio/sensacion-95-9-fm/",sensacion 95.9 fm
 https://stream-177.zeno.fm/fz3rkbb3uouvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmejNya2JiM3VvdXZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiaXhtQWZCc0JRbUMzWHRHQzRuNzdhZyIsImlhdCI6MTc2ODQ1MzQzMiwiZXhwIjoxNzY4NDUzNDkyfQ.IxGFT-uJk-N82IUe2OkqevAIZyB6FndqCn3Ajgbt9CA
-#EXTINF:0,Radio FM-103 - 103.5 country="Dominican Republic" countrycode="DO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="DO" tvg-language="spanish" tvg-logo="https://www.fm103.com.do/wp-content/themes/fm103/images/logo.png" country="Dominican Republic" codec="AAC+" bitrate="32" stream_type="generic" tags="ballads,entertainment,familia,spanish,pop" homepage="https://www.fm103.com.do/",Radio FM-103 - 103.5
 https://radio.radiord.net/8008/;
-#EXTINF:0,La Q cadereita 93.5 FM country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="MP3" bitrate="128" tags="ballads,banda,cadereyta,globalmedia,grupera,gruperas del recuerdo,la q,mariachi,oldies,regional mexican,norteño,queretaro,salsa" homepage="https://grupo-rc.mx/estaciones/la-q-cadereyta/",La Q cadereita 93.5 FM
 https://playradio.mx/proxy/qcaderyta?mp=/stream
-#EXTINF:0,Midnight Silk Eros country="Sweden" countrycode="SE" language="English" codec="MP3"
+#EXTINF:-1 tvg-country="SE" tvg-language="English" tvg-logo="https://madmix.se/images/logo.jpg" country="Sweden" codec="MP3" stream_type="mp3_direct" tags="rnb,romantic,slow jams,soul" homepage="https://madmix.se/",Midnight Silk Eros
 https://mml1.prostream.se/listen/midnight_silk_eros/radio.mp3
-#EXTINF:0,Cadena Radial del Centro 89.7 FM country="Honduras" countrycode="HN" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="HN" tvg-language="spanish" tvg-logo="https://static.wixstatic.com/media/d122c2_81a0b7f03bfc47aa90399fee5bbfad6e~mv2.jpg/v1/fill/w_178,h_176,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/cadena.jpg" country="Honduras" codec="MP3" bitrate="128" stream_type="generic" tags="bachata,ballads,entertainment,grupera,latin,merengue,variety,news,regional mexican,salsa" homepage="https://www.rcrcyorohn.net/programas-de-radio",Cadena Radial del Centro 89.7 FM
 https://sonic.portalfoxmix.cl/8442/stream
-#EXTINF:0,XHSH-FM "Amor 95.3" Mexico City， DF country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="48" stream_type="generic" tags="ciudad mexico,romantic" homepage="https://amorfm.mx/amor-nacional/amor-df/programacion-amor-df/",XHSH-FM "Amor 95.3" Mexico City, DF
 http://18393.live.streamtheworld.com:3690/XHSHFMAAC_SC
-#EXTINF:0,Love FM (Chihuahua) - 90.1 FM - XHUA-FM - Grupo Audiorama Comunicaciones -  Chihuahua， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="96" tags="90.1 fm,ballads,romantic,chihuahua city,entertainment,spanish,love fm,music,oldies,pop,variety" homepage="https://www.audiorama.mx/estacion/love-fm/chihuahua/90.1FM",Love FM (Chihuahua) - 90.1 FM - XHUA-FM - Grupo Audiorama Comunicaciones -  Chihuahua, Chihuahua
 https://ss1.audiorama.com.mx:6650/stream
-#EXTINF:0,Floyd Server (Rock Ballad...From 09/25/05) country="South Korea" countrycode="KR" language="korean" codec="MP3"
+#EXTINF:-1 tvg-country="KR" tvg-language="korean" country="South Korea" codec="MP3" bitrate="64" stream_type="icecast" tags="rock ballads" homepage="http://online-radio.eu/radio/10169-floyd-server-rock-ballad-from-09-25-05",Floyd Server (Rock Ballad...From 09/25/05)
 http://1.uicl.co.kr:8000/;
-#EXTINF:0,Romantik Ses ISPARTA country="Turkey" countrycode="TR" language="turkish" codec="AAC+"
+#EXTINF:-1 tvg-country="TR" tvg-language="turkish" country="Turkey" codec="AAC+" bitrate="96" stream_type="generic" tags="pop,romantic,slow" homepage="https://www.romantikses.com/",Romantik Ses ISPARTA
 https://radyo.romantikses.com/romantiksesispart/stream
-#EXTINF:0,R101 Your Love country="Italy" countrycode="IT" language="italian" codec="AAC"
+#EXTINF:-1 tvg-country="IT" tvg-language="italian" country="Italy" codec="AAC" bitrate="96" stream_type="aac_direct" tags="romantic" homepage="http://www.r101.it/",R101 Your Love
 http://icy.unitedradio.it/R101YourLove.aac
-#EXTINF:0,Columbia Estéreo 92.7 FM country="Costa Rica" countrycode="CR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CR" tvg-language="spanish" tvg-logo="https://columbiaestereo.com/wp-content/uploads/2022/09/fndo-rosa-05-2-768x244.png" country="Costa Rica" codec="MP3" bitrate="96" stream_type="generic" tags="ballads,baladas en ingles,romantic" homepage="https://columbiaestereo.com/",Columbia Estéreo 92.7 FM
 https://s5.radio.co/sca838cc60/listen
-#EXTINF:0,El y Ella 103.7 FM country="Mexico" countrycode="MX" language="Spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="Spanish" tvg-logo="https://elyella.mx/wp-content/uploads/logoelyella2023.png" country="Mexico" codec="AAC+" bitrate="64" tags="ballads,entertainment,music,romantic,pop" homepage="https://elyella.mx/",El y Ella 103.7 FM
 https://radios.radiohd.com.mx/8272/;
-#EXTINF:0,Bésame 91.7 FM Manizales country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.besame.fm/wp-content/uploads/2020/11/cropped-favicon-besame-32x32.png" country="Colombia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="ballads,entertainment,romantic,pop" homepage="https://www.besame.fm/",Bésame 91.7 FM Manizales
 https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MANIZALESAAC.aac
-#EXTINF:0,Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones  - Acapulco， GR country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="MP3" bitrate="128" tags="89.7,89.7 fm,acapulco,entertainment,guerrero,latin,latina,latino america,latino-pop,music,clasica romantica,romantic,spanish,pop,pop latino,radios latinoamericanas,romance,vida" homepage="http://www.audioramaguerrero.mx/vida/",Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones  - Acapulco, GR
 https://ss1.audiorama.com.mx:6610/vida
-#EXTINF:0,XHRJ-FM "Amor 92.5" Toluca， MX country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="48" stream_type="generic" tags="romantic,toluca" homepage="https://amorfm.mx/amor-nacional/amor-toluca/programacion-amor-toluca/",XHRJ-FM "Amor 92.5" Toluca, MX
 http://18443.live.streamtheworld.com:3690/XHRJFMAAC_SC
-#EXTINF:0,FB Radio 105.7 FM country="Ecuador" countrycode="EC" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="EC" tvg-language="spanish" tvg-logo="https://fbradio.ec/wp-content/uploads/thegem-logos/logo_0335860a0b7f69ccdc4ff35cd20eb201_1x.png" country="Ecuador" codec="AAC+" bitrate="64" stream_type="generic" tags="amor,ballads,romantic,spanish" homepage="https://fbradio.ec/",FB Radio 105.7 FM
 https://streamingecuador.com:7032/stream
-#EXTINF:0,Bésame 106.9 FM Popayán country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.besame.fm/wp-content/uploads/2020/11/cropped-favicon-besame-32x32.png" country="Colombia" codec="AAC+" bitrate="64" stream_type="aac_direct" tags="ballads,entertainment,romantic,pop" homepage="https://www.besame.fm/",Bésame 106.9 FM Popayán
 https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_POPAYANAAC.aac
-#EXTINF:0,La Lupe 105.3 FM Monterrey country="Mexico" countrycode="MX" language="español mexico" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC" bitrate="93" stream_type="generic" tags="hits,ballads,banda,bolero,cumbia,la lupe,mariachi,oldies,spanish,variety,norteño,ranchera,regional del recuerdo,salsa" homepage="https://www.mmradio.com/",La Lupe 105.3 FM Monterrey
 https://mdstrm.com/audio/6737993c9422ca09f9b9ea70/icecast.audio
-#EXTINF:0,G Radio (Garavelas Radio) country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://www.gradio.gr/wp-content/themes/vice-child/images/favico/apple-icon-57x57.png" country="Greece" codec="MP3" tags="ballads,country,romantic" homepage="https://www.gradio.gr/",G Radio (Garavelas Radio)
 https://n06.radiojar.com/garavelas-radio-gr.m4a
-#EXTINF:0,WRadio Colombia country="Colombia" countrycode="CO" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.wradio.com.co/pf/resources/wradio-colombia/touch-icon-iphone-retina.png?d=204" country="Colombia" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="ballads,classics,rock" homepage="https://www.wradio.com.co/",WRadio Colombia
 https://27403.live.streamtheworld.com/WRADIOAAC.aac?csegid=2000&dist=wradio_co-web-playperm-live_str_play&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=a073ee70-7fed-4b4c-80d2-7a4d57fe52f6
-#EXTINF:0,FM Globo Guadalajara - 98.7 FM - XHLC-FM - MVS Radio - Guadalajara， JC country="Mexico" countrycode="MX" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" tvg-logo="https://cdn-profiles.tunein.com/s306609/images/logod.png" country="Mexico" codec="MP3" bitrate="96" stream_type="generic" tags="98.7,98.7 fm,ballads,classics,spanish,fm globo,hits,latin,romantic,music,oldies,pop,variety,pop clasico,radios latinoamericanas,retro,romance" homepage="https://www.fmglobo.com/guadalajara/",FM Globo Guadalajara - 98.7 FM - XHLC-FM - MVS Radio - Guadalajara, JC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHLCFM_SC
-#EXTINF:0,FM Corazón 102.5 country="Panama" countrycode="PA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="PA" tvg-language="spanish" tvg-logo="https://fmcorazonellenguajedelamor.com/wp-content/uploads/2024/04/fmcorazon-150x150.jpeg" country="Panama" codec="MP3" bitrate="128" stream_type="generic" tags="amor,ballads,music,romantic" homepage="https://fmcorazonellenguajedelamor.com/",FM Corazón 102.5
 https://sp4.colombiatelecom.com.co/8006/stream
-#EXTINF:0,Garavelas country="Greece" countrycode="GR" language="greek" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-language="greek" tvg-logo="http://resources.live24.gr/resources/images/stations/0eaf6067-b051-4a9c-88f0-a7ca96cdbea7.png" country="Greece" codec="MP3" stream_type="generic" tags="ballads" homepage="https://www.gradio.gr/",Garavelas
 https://n0e.radiojar.com/garavelas-radio-gr?rj-ttl=5&rj-tok=AAABeK42LeQA8G2zyOZSZXxhnA
-#EXTINF:0,Ritmo X99 country="Canada" countrycode="CA" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CA" tvg-language="spanish" country="Canada" codec="MP3" bitrate="128" tags="adult contemporary,ballads,pop,pop latino,reggaeton,hits,spanish hits,top 40" homepage="http://www.ritmox99.com/",Ritmo X99
 https://listen.ritmo.torontocast.stream/
-#EXTINF:0,La Lupe 90.7 FM Culiacán country="Mexico" countrycode="MX" language="español mexico" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC" bitrate="93" tags="hits,ballads,banda,boleros,culiacan,cumbia,la lupe,mariachi,oldies,spanish,variety,norteño,ranchera,regional del recuerdo,salsa" homepage="https://www.mmradio.com/",La Lupe 90.7 FM Culiacán
 https://mdstrm.com/audio/6737870cf12274fb020c287a/icecast.audio?property=mmradio
-#EXTINF:0,La Lupe 92.1 FM Mazatlán country="Mexico" countrycode="MX" language="español mexico" codec="AAC"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" country="Mexico" codec="AAC" bitrate="125" tags="hits,ballads,banda,boleros,cumbia,la lupe,mariachi,mazatlan,oldies,spanish,variety,norteño,ranchera,regional del recuerdo,salsa" homepage="https://www.mmradio.com/",La Lupe 92.1 FM Mazatlán
 https://mdstrm.com/audio/6737954c58fddafa2d93f0fb/icecast.audio?property=mmradio
-#EXTINF:0,Ρυθμός Ballads country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://api.soundis.gr/resized/streams/2024/01/09/8rythmos-ballads_6ae1237e2a81f57b4e94ccc64bcfd848.jpg?w=120&h=120&c=1" country="Greece" codec="MP3" tags="ballads,pop" homepage="https://www.soundis.gr/",Ρυθμός Ballads
 https://n43a-eu.rcs.revma.com/dm9td34r4a0uv?rj-ttl=5&rj-tok=AAABnSF3GscA_ycXIcHcH5wvWg
-#EXTINF:0,Easy Love country="Greece" countrycode="GR" codec="MP3"
+#EXTINF:-1 tvg-country="GR" tvg-logo="https://api.soundis.gr/resized/streams/2024/01/09/3easy-love_1d87b4c2e649ccae5c8a5c483c217dcf.jpg?w=120&h=120&c=1" country="Greece" codec="MP3" stream_type="generic" tags="ballads,romantic" homepage="https://www.soundis.gr/",Easy Love
 https://n38a-eu.rcs.revma.com/bptnk55r4a0uv?rj-ttl=5&rj-tok=AAABnSFc6w8A1ss5-tQkut_jyA
-#EXTINF:0,XHPI-FM "Amor 93.1" Guadalajara， JA country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="48" tags="romantic" homepage="https://amorfm.mx/amor-nacional/amor-guadalajara/programacion-amor-guadalajara/",XHPI-FM "Amor 93.1" Guadalajara, JA
 http://15313.live.streamtheworld.com:3690/XHPIFMAAC_SC
-#EXTINF:0,La J Mexicana - 970 AM - XEJ-AM - Grupo Audiorama Comunicaciones - Ciudad Juárez， Chihuahua country="Mexico" countrycode="MX" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="MX" tvg-language="spanish" country="Mexico" codec="AAC+" bitrate="32" stream_type="aac_direct" tags="970 am,ballads,romantic,ciudad juarez,el paso,entertainment,spanish,music,oldies,texas" homepage="https://www.audiorama.mx/estacion/la-j-mexicana/juarez/970AM",La J Mexicana - 970 AM - XEJ-AM - Grupo Audiorama Comunicaciones - Ciudad Juárez, Chihuahua
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEJ_AMAAC.aac
-#EXTINF:0,FM Emoción 98.1 country="Argentina" countrycode="AR" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" tvg-logo="https://fmemosion.com.ar//logo192.png" country="Argentina" codec="MP3" bitrate="112" stream_type="generic" tags="ballads,cumbia,spanish,variety,tango" homepage="https://fmemosion.com.ar/",FM Emoción 98.1
 https://streaming.escuchanosonline.com:7229/;
-#EXTINF:0,TAME FM STEREO 88.3 country="Colombia" countrycode="CO" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://tamefmstereo.com/wp-content/uploads/2024/04/cropped-cropped-logo-emisora-fCE-1-224x118.png" country="Colombia" codec="MP3" bitrate="128" stream_type="generic" tags="ballads,crossover,entertainment,music,popular,ranchera,vallenato" homepage="https://tamefmstereo.com/",TAME FM STEREO 88.3
 https://stream.zeno.fm/yxhbza3fndpuv
-#EXTINF:0,Cerros Estéreo 107.4 Fm country="Colombia" countrycode="CO" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="CO" tvg-language="spanish" tvg-logo="https://www.redecosura.org/wp-content/uploads/elementor/thumbs/Logo-Cerros_St_23--q31kevvj92n9yd31up7fcddycjunhgcz79er1ypsps.jpg" country="Colombia" codec="AAC" bitrate="128" stream_type="generic" tags="ballads,crossover,entertainment,popular,community radio,talk,social,vallenato" homepage="https://www.redecosura.org/nuestras-emisoras/cerros-estereo/",Cerros Estéreo 107.4 Fm
 https://stream-285.surfernetwork.com/m543v7sds2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtNTQzdjdzZHMyenV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNwVnNzOXlfVGQ2NXdXQlhxYW9OM3ciLCJpYXQiOjE3OTA4NzUzMDUsImV4cCI6MTc5MDg3NTM2NX0.xbP32RWQD3Qng384OPAlgRvpWp_W0SFwRVDsPf0qquM
-#EXTINF:0,Radio 80 Spain country="Italy" countrycode="IT" codec="MP3"
+#EXTINF:-1 tvg-country="IT" country="Italy" codec="MP3" bitrate="320" stream_type="generic" tags="oldies &amp; love classics ballads" homepage="https://www.radio80.it",Radio 80 Spain
 http://c20.radioboss.fm:8612/autodj
-#EXTINF:0,Radio Dulce PETORCA- -CABILDO 104.7 FM country="Chile" countrycode="CL" language="spanish" codec="MP3"
+#EXTINF:-1 tvg-country="CL" tvg-language="spanish" tvg-logo="https://dulcefm.cl/wp-content/uploads/elementor/thumbs/logo-web-q0val34wkm3p6wh8gop0g4apeqxdpct5lleoaa1omg.png" country="Chile" codec="MP3" bitrate="160" stream_type="generic" tags="adult contemporary,entertainment,romantic,spanish,news,talk" homepage="https://dulcefm.cl/",Radio Dulce PETORCA- -CABILDO 104.7 FM
 https://stream.zeno.fm/uftblekcpxguv
-#EXTINF:0,Dia de las Madres country="United Kingdom" countrycode="GB" codec="MP3"
+#EXTINF:-1 tvg-country="GB" country="United Kingdom" codec="MP3" bitrate="128" stream_type="generic" tags="romantic" homepage="https://dealradio.co.uk",Dia de las Madres
 http://radio.amgroupmkt.com:1650/stream
-#EXTINF:0,my105 - Love country="Switzerland" countrycode="CH" language="german" codec="MP3"
+#EXTINF:-1 tvg-country="CH" tvg-language="german" country="Switzerland" codec="MP3" bitrate="192" stream_type="mp3_direct" tags="romantic" homepage="http://www.my105.ch/love",my105 - Love
 http://stream01.my105.ch/my105love.mp3
-#EXTINF:0,Siempre 100.3 HD4 Mazatlán country="Mexico" countrycode="MX" language="español mexico" codec="MP3"
+#EXTINF:-1 tvg-country="MX" tvg-language="español mexico" tvg-logo="https://blob.luznoticias.mx/img/rediseno/LOGOS_53X53_MZT_SIEMPRE_100_3.png" country="Mexico" codec="MP3" bitrate="96" tags="ballads,hd radio,luznetwork,mazatlan,romantic,pop,siempre,stereo uno" homepage="https://luznoticias.mx/",Siempre 100.3 HD4 Mazatlán
 https://audiostreaming.luz.network/stream/16/;
-#EXTINF:0,DIGITAL 2 countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="320" stream_type="generic" tags="classic hits pop love songs hits",DIGITAL 2
 http://ecmanager4.pro-fhi.net:2310/stream
-#EXTINF:0,Rádio Good Times country="Brazil" countrycode="BR" language="portuguese" codec="AAC+"
+#EXTINF:-1 tvg-country="BR" tvg-language="portuguese" tvg-logo="https://img.radios.com.br/radio/lg/radio42444_1589543490.jpg" country="Brazil" codec="AAC+" bitrate="64" stream_type="generic" tags="romantic" homepage="https://radiodgoodtimes.blogspot.com/",Rádio Good Times
 https://stm3.xcast.com.br:11480/stream?1771880605743
-#EXTINF:0,Slow Radio (love songs and romance) country="Germany" countrycode="DE" codec="MP3"
+#EXTINF:-1 tvg-country="DE" country="Germany" codec="MP3" bitrate="192" stream_type="generic" tags="romantic" homepage="http://www.slowradio.net",Slow Radio (love songs and romance)
 http://quincy.torontocast.com:1760/stream
-#EXTINF:0,Kuschelrock countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="kuschelrock softrock lovesongs lovehits",Kuschelrock
 http://kuschelrock.stream.laut.fm/kuschelrock
-#EXTINF:0,Radio Bella Eomania country="Romania" countrycode="RO" language="romanian" codec="MP3"
+#EXTINF:-1 tvg-country="RO" tvg-language="romanian" country="Romania" codec="MP3" bitrate="128" stream_type="generic" tags="romantic" homepage="https://radiobella.ro/",Radio Bella Eomania
 https://ssl.asculta.live/radiobella/stream
-#EXTINF:0,sun galaxy soft countrycode="XX" codec="MP3"
+#EXTINF:-1 tvg-country="XX" codec="MP3" bitrate="128" stream_type="generic" tags="lovesongs",sun galaxy soft
 http://sungalaxysoft.stream.laut.fm/sungalaxysoft
-#EXTINF:0,Classical Music countrycode="XX" codec="OGG"
+#EXTINF:-1 tvg-country="XX" codec="OGG" bitrate="128" stream_type="icecast" tags="Classical Baroque Romantic Symphony Instrumental Opera",Classical Music
 http://wirelesspt.net:8000/classical
-#EXTINF:0,COSTERA 102.7 FM country="Venezuela" countrycode="VE" language="spanish" codec="AAC+"
+#EXTINF:-1 tvg-country="VE" tvg-language="spanish" tvg-logo="https://costera1027fm.com/wp-content/uploads/2021/07/faviconcostera.png" country="Venezuela" codec="AAC+" bitrate="48" stream_type="generic" tags="bachata,entertainment,latin,local radio,romantic,variety,salsa" homepage="https://costera1027fm.com/",COSTERA 102.7 FM
 https://streamingned.com:7112/stream
-#EXTINF:0,Otvoreni Radio - Love country="Croatia" countrycode="HR" language="croatian" codec="AAC"
+#EXTINF:-1 tvg-country="HR" tvg-language="croatian" country="Croatia" codec="AAC" bitrate="48" stream_type="generic" tags="romantic" homepage="https://www.otvoreni.hr/",Otvoreni Radio - Love
 https://stream.otvoreni.hr/love
-#EXTINF:0,La Radio 93.5 country="Argentina" countrycode="AR" language="spanish" codec="AAC"
+#EXTINF:-1 tvg-country="AR" tvg-language="spanish" country="Argentina" codec="AAC" bitrate="128" stream_type="generic" tags="ballads,romantic,spanish,news,talk" homepage="https://laradio.com.ar/",La Radio 93.5
 https://01.solumedia.com.ar:8494/stream

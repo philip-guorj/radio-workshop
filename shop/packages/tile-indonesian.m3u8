@@ -1,262 +1,262 @@
 #EXTM3U
 # PACK: 印尼语电台包
-#EXTINF:0,Kis 95.1 FM Jakarta country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="chillout,relax music" homepage="https://kis951fm.com/streaming",Kis 95.1 FM Jakarta
 http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist.m3u8
-#EXTINF:0,Gen 98.7 FM Jakarta country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4VecqCqeZwK-c0osq91dVt4J3xf2ksm1U4g&usqp=CAU" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://gen987fm.com/",Gen 98.7 FM Jakarta
 http://103.246.184.62:1935/noice_genfm/genfm/chunklist_w279187457.m3u8
-#EXTINF:0,Jak 101 FM country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://jak101fm.com/wp-content/uploads/2020/08/cropped-logo-jak-bar-1-180x180.png" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://jak101fm.com/",Jak 101 FM
 http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8
-#EXTINF:0,Hardrock 87.6 FM Jakarta country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://hardrockfm.com/favicon.ico" country="Indonesia" codec="MP3" stream_type="generic" homepage="https://hardrockfm.com/",Hardrock 87.6 FM Jakarta
 http://stream.radiojar.com/7csmg90fuqruv
-#EXTINF:0,Campursari FM Jakarta country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/Campursari_FM_892.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="campursari,dangdut,koplo" homepage="https://www.campursarifm.com/",Campursari FM Jakarta
 https://streaming.campursarifm.com/listen/campursari/campursari892
-#EXTINF:0,Gen 98.7 FM country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbOar4cPXVK8MrnO6gP7fUc8fQVpkLRFPdCQ&s" country="Indonesia" codec="AAC+" bitrate="32" tags="indonesia,indonesian,pop,pop rock" homepage="https://gen987fm.com/",Gen 98.7 FM
 https://ic.mari.co.id:8443/genfm
-#EXTINF:0,Prambors FM Jakarta 102.2 country="Indonesia" countrycode="ID" language="English, Indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="English, Indonesian" tvg-logo="https://static.wixstatic.com/media/f66dc6_9dc6cbfe361c4cb0bddbe39262ec761d~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/f66dc6_9dc6cbfe361c4cb0bddbe39262ec761d~mv2.png" country="Indonesia" codec="AAC+" bitrate="128" stream_type="generic" tags="hits,music,songs,youth" homepage="http://www.pramborsfm.com/",Prambors FM Jakarta 102.2
 http://103.24.105.90:9300/pjkt
-#EXTINF:0,SB FM tembang kenangan country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsvhuPMFD_2DOKsTyBEUtR2KoFa56Xk0FU_Q&usqp=CAU" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="oldies,pop" homepage="https://sbfmparepare.radio12345.com/",SB FM tembang kenangan
 https://stream.zeno.fm/d16n50mkzhhvv
-#EXTINF:0,Sunda Radio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/60EsDSg.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="indonesia,pop,sunda" homepage="https://www.sundaradio.com/",Sunda Radio
 https://sundaradio.com/live/sundaradio
-#EXTINF:0,RRI Pro 1 Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxAVchA7W7pwb5nosknbS35vA9LVwsgvNrPA&s" country="Indonesia" codec="AAC+" bitrate="128" tags="news" homepage="https://www.rri.co.id/",RRI Pro 1 Jakarta
 https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3
-#EXTINF:0,Wijaya FM 103.5 FM Surabaya country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://radiowijayafm.com/wp-content/uploads/2017/10/favicon.png" country="Indonesia" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://radiowijayafm.com/",Wijaya FM 103.5 FM Surabaya
 http://wijayafm.onlivestreaming.net:9880/stream?
-#EXTINF:0,RRI Pro 2 92.1 FM Tanjungpinang country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e9/RRI_Pro_2_Tanjung_Pinang.png" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="news,local music,local radio,talk,local weather,talk show radio" homepage="https://rri.co.id/tanjungpinang",RRI Pro 2 92.1 FM Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro2.mp3
-#EXTINF:0,Mandarin station FM 98.3 country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC+" bitrate="64" stream_type="generic" tags="mandarin" homepage="https://mandarinstation983.com/",Mandarin station FM 98.3
 https://stream01-ssl.arenastreaming.com:8043/stream
-#EXTINF:0,Kis 95.1 FM country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://kis951fm.com/assets/img/favicon.ico" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://kis951fm.com/",Kis 95.1 FM
 http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist_w1678859544.m3u8
-#EXTINF:0,RAS country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241110_200404387.jpg?alt=media&token=2e644c7b-e474-4658-8852-9f725608e5cb" country="Indonesia" codec="MP3" bitrate="48" tags="religi" homepage="https://rasfmjakarta.com/",RAS
 https://i.klikhost.com/9006/stream
-#EXTINF:0,Most 105.8 FM Jakarta country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://images.noiceid.cc/catalog/content-1614529804201.jpg" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="90s,culture,greatest hits,80s" homepage="https://most1058fm.com/",Most 105.8 FM Jakarta
 https://wz.mari.co.id:1936/web_mostfm/mostfm/chunklist_w405836415.m3u8
-#EXTINF:0,Galau Jikan FM - Indonesia country="Indonesia" countrycode="ID" language="english,indonesian,japanese" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian,japanese" tvg-logo="https://gjfm.my.id/logo.png" country="Indonesia" codec="AAC" bitrate="80" tags="talks and music" homepage="https://gjfm.my.id/",Galau Jikan FM - Indonesia
 https://radio.gjfm.my.id/listen/gjfm/siaran
-#EXTINF:0,Pejuang Kopi country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FsOfjIWRv4-5ZrxZ8IQTZ4VNWGwiL9yNhOdFDQEUe1nQ%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURRX1BTWHBRZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRdk1EZzhBa01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2OTIwMTUwMDA.webp&w=750&q=100" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,rock,local music,pop,pop rock" homepage="https://zeno.fm/",Pejuang Kopi
 https://stream.zeno.fm/sthgzynfcd0uv
-#EXTINF:0,Suara Soneta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" bitrate="48" stream_type="mp3_direct" tags="dangdut,melayu" homepage="https://www.suarasoneta.com/",Suara Soneta
 https://a2.siar.us//listen//suarasoneta//radio.mp3
-#EXTINF:0,Mustang 88.0 country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://www.mahakax.com/wp-content/uploads/2022/06/logo-mustang.png" country="Indonesia" codec="AAC+" bitrate="32" tags="hits,teens,top 40,young" homepage="https://mustang88fm.com/",Mustang 88.0
 https://ic.mari.co.id:8443/mustangfm
-#EXTINF:0,Radio Sholawat country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbNBG5NvUTwrCiRWp7fuzobqInbh3431c_4w5a4pmNgEqbnH8QdWpGgaTR_QbkxfYcnVEWy_hbnbSTgR7IR9VoEQaNG_9N_1WXYebMMBfzWfs4IRdBqq-cn0pQyHBJZkRX7aMLpkdZptptTRD_r3On5JdkSuRMOFtUdXyjMOAnmGEASEd5nDBKWWVT9g/s320/radio%20sholawat.jpg" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="religion,sholawat" homepage="http://temborocity.blogspot.com/2019/11/radio-sholawat.html?m=1",Radio Sholawat
 https://stream.zeno.fm/us5bsznu3rptv
-#EXTINF:0,CLASSY NetRadio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://classynetradio.com/wp-content/uploads/2020/06/favclassy.png" country="Indonesia" codec="AAC" bitrate="80" stream_type="icecast" tags="adult contemporary,easy listening,pop,jazz" homepage="https://classynetradio.com/",CLASSY NetRadio
 https://streaming.classynetradio.com:8000/classySD
-#EXTINF:0,Andika FM Kediri country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" homepage="https://www.andikafm.com/",Andika FM Kediri
 http://andikafm.onlivestreaming.net:1057/stream
-#EXTINF:0,Mosh Head Black Metal ID country="Indonesia" countrycode="ID" language="english,german,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,german,indonesian" tvg-logo="https://i.imgur.com/ldM8wDn.jpeg" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="metal" homepage="https://moshhead.org/",Mosh Head Black Metal ID
 https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal
-#EXTINF:0,Iradio FM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://iradiofm.com/wp-content/uploads/2022/08/favicon-newtra-150x150.png" country="Indonesia" codec="MP3" stream_type="generic" tags="rock" homepage="https://iradiofm.com/streaming/",Iradio FM
 http://n03.radiojar.com/4ywdgup3bnzuv
-#EXTINF:0,Most Radio Jakarta country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-co-id/lite-jakarta.png" country="Indonesia" codec="AAC" bitrate="43" hls="1" stream_type="hls" homepage="https://most1058fm.com/streaming",Most Radio Jakarta
 https://wz.mari.co.id:1936/web_mostfm/mostfm/playlist.m3u8
-#EXTINF:0,Hot 93.2 FM country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafsfnt77RQ7mCjBKKimH__-YITkokUF9bfQ&usqp=CAU" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://hot932fm.com/",Hot 93.2 FM
 http://103.246.184.62:1935/noice_hotfm/hotfm/chunklist_w167204702.m3u8
-#EXTINF:0,Cosmo Radio 101.9 FM Bandung country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_288x288/https://images.zeno.fm/glLcKdCqSmBZZ7r9WF8p5lNyczaoX264kYSBBZzl3sE/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZjNlODFhNGEtZGQ3OS00ZTlmLTk4NDktMTg5ZmZhMTIzMjE5L2ltYWdlLz91PTE3MTM5MDUzNjMwMDA.webp" country="Indonesia" codec="AAC+" bitrate="48" stream_type="generic" tags="pop" homepage="https://www.instagram.com/cosmoradio.id/",Cosmo Radio 101.9 FM Bandung
 http://scg.streamingmurah.com:8074/stream
-#EXTINF:0,Mettaswara Dangdut country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" homepage="https://mettaswara.com/",Mettaswara Dangdut
 https://mettaswara.com:8700/d4d
-#EXTINF:0,KLCBS New Age country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon.png" country="Indonesia" codec="AAC" bitrate="192" stream_type="generic" tags="jazz,new age" homepage="https://klcbsofficial.com/",KLCBS New Age
 https://streaming.klcbsofficial.com/listen/newage/klcbs-newage
-#EXTINF:0,RDI 97.1 FM Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://i.imgur.com/4abdtyl.jpeg" country="Indonesia" codec="MP3" bitrate="192" stream_type="icecast" tags="dangdut,music,news,talk" homepage="http://rdifm.co.id/",RDI 97.1 FM Jakarta
 http://202.147.199.99:8000/stream
-#EXTINF:0,Gajahmada FM Semarang country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/CpvRgznUmJ.jpg" country="Indonesia" codec="AAC" bitrate="64" tags="chillout,local,local radio,news,pop,semarang" homepage="http://www.gajahmadafm.co.id/",Gajahmada FM Semarang
 https://server.radioimeldafm.co.id/radio/8040/gajahmadafm
-#EXTINF:0,RRI Pro 2 Jakarta 105 FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_2.png/276134" country="Indonesia" codec="AAC+" bitrate="64" tags="hits" homepage="https://www.rri.co.id/",RRI Pro 2 Jakarta 105 FM
 http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3
-#EXTINF:0,RRI Pro 4 Jakarta 92.8 FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_4.png/276134" country="Indonesia" codec="AAC+" bitrate="64" tags="culture" homepage="https://www.rri.co.id/",RRI Pro 4 Jakarta 92.8 FM
 http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3
-#EXTINF:0,Radio Bantul 89.10 FM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJF8y-O1ocSyEUCPv1J5NK_8-DFS1U9pHWp7PMQUGfdUDjL5-5iF-E51w&s=10" country="Indonesia" codec="MP3" bitrate="96" tags="pop" homepage="https://www.swadesifm.com/",Radio Bantul 89.10 FM
 https://stream.swadesifm.com/radio/8130/radio.mp3
-#EXTINF:0,mettaswara slow rock country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="ballad" homepage="https://mettaswara.com/",mettaswara slow rock
 https://mettaswara.com:8700//slowrock
-#EXTINF:0,ISTARA FM SURABAYA country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/ToiFPP2.jpg" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="rock'n'roll" homepage="https://www.radioistara.com/",ISTARA FM SURABAYA
 https://live.radioistara.com/listen/radioistara/radioistara
-#EXTINF:0,Hard Rock FM country="Indonesia" countrycode="ID" language="english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/ez3L8yD3b3.png" country="Indonesia" codec="MP3" stream_type="generic" tags="rock" homepage="https://hardrockfm.com/",Hard Rock FM
 https://n06.radiojar.com/7csmg90fuqruv
-#EXTINF:0,RRI Channel 5 country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240321_200416756.jpg?alt=media&token=1371f1d7-7170-4c52-80e2-0df87f504281" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="2000s,60s,70s,80s,90s" homepage="https://radio-online.id/rri-channel5",RRI Channel 5
 https://stream-node1.rri.co.id/streaming/41/8941/chlima.mp3
-#EXTINF:0,GOLDEN HITS FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/09/LOGO-GOLDEN-HITS-FM-DESEMBER-2025-ACC.png" country="Indonesia" codec="AAC+" bitrate="64" tags="golden" homepage="https://cppradionet.com/golden-hits-fm/",GOLDEN HITS FM
 https://i.klikhost.com:9134/stream
-#EXTINF:0,Cosmopolitan FM country="Indonesia" countrycode="ID" language="Indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.ibb.co/sypbbhj/untitled-design-2.png" country="Indonesia" codec="AAC" stream_type="generic" tags="family" homepage="https://cosmopolitanfm.com/",Cosmopolitan FM
 https://n0c.radiojar.com/u7d8heq3bnzuv
-#EXTINF:0,Cosmopolitan 90.4 FM Jakarta country="Indonesia" countrycode="ID" language="Indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.ibb.co/sypbbhj/untitled-design-2.png" country="Indonesia" codec="AAC" stream_type="generic" homepage="https://cosmopolitanfm.com/",Cosmopolitan 90.4 FM Jakarta
 http://stream.radiojar.com/u7d8heq3bnzuv
-#EXTINF:0,BIMASAKTI FM KEBUMEN country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/bimasakti-768x768.jpg" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/radio-keluarga-indonesia/",BIMASAKTI FM KEBUMEN
 https://i.klikhost.com:9622/stream
-#EXTINF:0,CANDISEWU FM KLATEN country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/popfm-3.png" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/radio-keluarga-indonesia/",CANDISEWU FM KLATEN
 https://i.klikhost.com:9614/stream
-#EXTINF:0,Radio Bola country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/jWiTHyJ.jpeg" country="Indonesia" codec="AAC" bitrate="128" tags="pop,sport,talk" homepage="https://radiobola.co.id/",Radio Bola
 https://live.radiobola.co.id/listen/radiobola/stream
-#EXTINF:0,VOKS Radio Bali 102 FM country="Indonesia" countrycode="ID" language="indonesian" codec="OGG"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/543/voks-radio-bali-102-fm.a66dc9b5.png" country="Indonesia" codec="OGG" bitrate="128" tags="hits" homepage="https://voksradiobali.com/",VOKS Radio Bali 102 FM
 https://a3.alhastream.com:4010/radio
-#EXTINF:0,Beat Radio Indonesia country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://beatradioid.com/images/logo.png" country="Indonesia" codec="AAC" bitrate="128" tags="hits" homepage="https://beatradioid.com/index.html",Beat Radio Indonesia
 https://stream.beatradioid.com:8000/stream
-#EXTINF:0,Radio Losta FM Blitar 89.2 MHz country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIEzZXn0s9WCJ5CxIaN_bhoC7eRPHm5CGM7S2a9mwUnXf9FfZXb6f1MugDmsgp7cSIuS2bbYTzbhbztqZwY_zb8xPoH8H2VOzhQ1QAipp5jLAaj8uj4syCnbuE4ruW_h9SkBtytcHduk13/s1600/WhatsApp+Image+2020-02-01+at+07.07.40.jpeg" country="Indonesia" codec="MP3" bitrate="96" stream_type="generic" tags="alternative,dangdut,hits,koplo,news,local radio,pop" homepage="https://radiolostasetia.blogspot.com/",Radio Losta FM Blitar 89.2 MHz
 https://stream.zeno.fm/ar3nv92ahfhvv
-#EXTINF:0,Bintan Radio (96.5 FM) country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://965fm.bintankab.go.id/upload/profil_web/logo.png" country="Indonesia" codec="MP3" bitrate="128" tags="dangdut,jazz,melayu,pop" homepage="https://965fm.bintankab.go.id/",Bintan Radio (96.5 FM)
 http://202.43.230.4:8000/live
-#EXTINF:0,ananda radio bandung country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" tags="edukation" homepage="https://www.anandaradiobandung.com/",ananda radio bandung
 http://sx.alhasmedia.com/radio/8220/radio
-#EXTINF:0,Camajaya FM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="32" tags="pop" homepage="https://radiocamajaya.com/",Camajaya FM
 https://ssg.streamingmurah.com:8078/;
-#EXTINF:0,Voks Radio Jogja 105.3 FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://images.noiceid.cc/catalog/300x300/content-1665646151940" country="Indonesia" codec="AAC" bitrate="256" tags="pop,rock" homepage="https://www.voksradiojogja.com/",Voks Radio Jogja 105.3 FM
 https://svara-stream.radioddns.net/yogyakarta_voksradio
-#EXTINF:0,VOKS Radio Bali country="Indonesia" countrycode="ID" language="indonesian" codec="OGG"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/544/voks-radio-bali-993-fm.e48e3a67.png" country="Indonesia" codec="OGG" bitrate="128" tags="indonesian" homepage="https://voksradiobali.com/",VOKS Radio Bali
 https://a3.alhastream.com:4000/radio
-#EXTINF:0,Nur FM Rembang country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa jawa,indonesian,java,javanese,jawa" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,bahasa jawa,indonesian,java,javanese,jawa" tvg-logo="https://www.nurfmrembang.com/wp-content/uploads/2020/01/logo.png" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="religion" homepage="https://live.nurfmrembang.com/",Nur FM Rembang
 https://ssi.streamingmurah.com:8002/live
-#EXTINF:0,Amandit 93.9 FM country="Indonesia" countrycode="ID" language="banjar,indonesian" codec="OGG"
+#EXTINF:-1 tvg-country="ID" tvg-language="banjar,indonesian" tvg-logo="https://s3-id-jkt-1.kilatstorage.id/ssnet/partners/e0fd6e5d697dea5eb9903e41441e07a2.jpeg" country="Indonesia" codec="OGG" bitrate="320" tags="dangdut,pop dangdut ethnic,pop,pop rock,talkshow,top 40" homepage="https://amanditmedia.id/",Amandit 93.9 FM
 https://b.alhastream.com:5035/radio
-#EXTINF:0,KRADIO HSS country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/MIalWN9.png" country="Indonesia" codec="AAC" bitrate="80" tags="pop" homepage="https://kradionews.com/",KRADIO HSS
 https://live.kradionews.com/listen/kradio/stream
-#EXTINF:0,ARB FM JAKARTA country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/5s5EbCjR42.jpg" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="hits,easy listening,music,pop" homepage="https://arbfmbogor.blogspot.com/",ARB FM JAKARTA
 https://void.idserverhost.com/8018/stream
-#EXTINF:0,Al-Faruq Purwokerto Banyumas <24kb aac+> country="Indonesia" countrycode="ID" language="arabic,bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="arabic,bahasa indonesia,indonesian" tvg-logo="https://i0.wp.com/alfaruq.net/wp-content/uploads/2018/08/PIC-INFO.png?zoom=2&resize=230%2C230&ssl=1" country="Indonesia" codec="AAC+" bitrate="48" stream_type="generic" tags="banyumas,islamic,salaf,salafi,salafy,sunnah" homepage="https://alfaruq.net/",Al-Faruq Purwokerto Banyumas <24kb aac+>
 http://alfaruq.radioislam.my.id:12000/
-#EXTINF:0,Radio Kita Tasikmalaya country="Indonesia" countrycode="ID" language="bahasa indonesia,english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,english,indonesian" tvg-logo="https://radiokita.my.id/favicon.ico" country="Indonesia" codec="AAC" bitrate="96" tags="hits,indonesia,nostalgia,pop" homepage="https://radiokita.my.id/",Radio Kita Tasikmalaya
 https://stream.radiokita.my.id/listen/radiokita/radiokita
-#EXTINF:0,RRI Pro 1 Yogyakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_1.png/276134" country="Indonesia" codec="AAC+" bitrate="64" tags="pop,rock" homepage="https://www.rri.co.id/",RRI Pro 1 Yogyakarta
 https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro1.mp3
-#EXTINF:0,RRI Pro 1 Bandung country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="news,music,national,talk" homepage="https://www.rri.co.id/",RRI Pro 1 Bandung
 https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3
-#EXTINF:0,Gadingharjo Core country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.io/CDE49Yr.jpeg?maxwidth=640" country="Indonesia" codec="AAC+" bitrate="48" stream_type="generic" tags="metal,symphonic black metal" homepage="https://gadingharjo-core.live/",Gadingharjo Core
 http://79.120.77.11:8002/blackmetal
-#EXTINF:0,Slawi FM Tegal country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://slawifm.id/wp-content/uploads/2021/01/slawi-fm-1.png" country="Indonesia" codec="MP3" bitrate="128" homepage="https://slawifm.id/",Slawi FM Tegal
 https://i.klikhost.com/9032/;
-#EXTINF:0,Koplo FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://seed-mix-image.spotifycdn.com/v6/img/desc/Dangdut%20Koplo/en/default" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="dangdut,koplo" homepage="https://www.radio-browser.info/add",Koplo FM
 https://stream.zeno.fm/uvlmugvqrnkvv
-#EXTINF:0,YASIKA FM JOGJA country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2026/02/logo-yasika-2025-shadow-transparant.png" country="Indonesia" codec="AAC+" bitrate="64" tags="hits" homepage="https://cppradionet.com/yasika-fm-jogja/",YASIKA FM JOGJA
 https://i.klikhost.com:9610/stream
-#EXTINF:0,Radio Swara Semarang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbO3GhqbU6aFrxog5dD_oSs-8f-G-ovTSJamwgi0WANW_DK9EFaALIko&s=10" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="local music,news,local radio,talk" homepage="https://radioswarasemarangfm.co.id/",Radio Swara Semarang
 https://server.radioimeldafm.co.id/radio/8010/swarasemarang
-#EXTINF:0,Joss 885 AM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://swadesifm.com/stream-now/",Joss 885 AM
 https://stream.swadesifm.com/radio/8000/radio.mp3
-#EXTINF:0,Radio Islam Malang 1 country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="24" stream_type="generic" tags="music" homepage="http://malang.radioislam.my.id:11132/index.html?sid=1",Radio Islam Malang 1
 http://malang.radioislam.my.id:11132/
-#EXTINF:0,Radio Hang FM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="64" stream_type="icecast" tags="islamic,salafy,sunnah" homepage="https://www.hangmedia.co.id/",Radio Hang FM
 http://185.47.62.52:8000/
-#EXTINF:0,ELPAS RADIO country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/HnGOXjC.jpeg" country="Indonesia" codec="AAC" bitrate="64" tags="pop dangdut ethnic" homepage="http://www.elpasradio.com/",ELPAS RADIO
 https://live.elpasradio.com/listen/elpasradio/stream
-#EXTINF:0,KLCBS Tropical country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon-100x100.png" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" tags="bossanova,jazz" homepage="https://klcbsofficial.com/",KLCBS Tropical
 https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical
-#EXTINF:0,deHills Radio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/jXvNwDm.jpeg" country="Indonesia" codec="AAC" bitrate="94" tags="jazz,pop,top 40" homepage="https://dehills.id/",deHills Radio
 https://live.dehills.id/listen/dehills/stream
-#EXTINF:0,PAS FM Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsubCdRTyqGsUEtzBTE6iJh35oWDCdEMY6Xw&s" country="Indonesia" codec="AAC+" bitrate="64" stream_type="generic" tags="business,finance,news" homepage="https://pasfm.com/",PAS FM Jakarta
 https://i.klikhost.com/8266/stream
-#EXTINF:0,Damu Lumajang country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://radiodakwahmustofa.com/wp-content/uploads/2022/11/Logo-Radio-Warna-Plong-Emboss-Cloudradio-150x150@2x.png" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="islamic,religion" homepage="https://radiodakwahmustofa.com/",Damu Lumajang
 https://stream.radiodakwahmustofa.com:8724/damu
-#EXTINF:0,Style 94.6 FM Tasikmalaya country="Indonesia" countrycode="ID" language="bahasa indonesia,english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,english,indonesian" tvg-logo="https://stylefmtasik.com/wp-content/uploads/2026/06/logo-com.png" country="Indonesia" codec="MP3" bitrate="128" tags="hits,indonesia,pop,top 40" homepage="https://stylefmtasik.com/",Style 94.6 FM Tasikmalaya
 https://stream.stylefmtasik.com/listen/stylefmtasik/stream
-#EXTINF:0,Onix Radio country="Indonesia" countrycode="ID" language="bahasa indonesia,english,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,english,indonesian" tvg-logo="https://onixradio.id/images/onix1.png" country="Indonesia" codec="AAC+" bitrate="128" tags="hits,local music,pop" homepage="https://onixradio.id/",Onix Radio
 https://pu.klikhost.com/proxy/onixradio/stream
-#EXTINF:0,RRI Pro 4 Yogyakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_4.png/276134" country="Indonesia" codec="AAC+" bitrate="64" tags="culture" homepage="https://www.rri.co.id/",RRI Pro 4 Yogyakarta
 https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro4.mp3
-#EXTINF:0,Arif Channel country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="MP3" bitrate="128" tags="2000s,pop,top 40" homepage="https://arifchannellive.blogspot.com/",Arif Channel
 https://ig.idstreamer.com/listen/arif_channel/stream
-#EXTINF:0,SmartRadio Indonesia country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://i0.wp.com/www.forumcerdas.net/wp-content/uploads/2021/04/cropped-SmartRadio.jpg?fit=192%2C192" country="Indonesia" codec="AAC+" bitrate="32" stream_type="icecast" tags="community radio,yogyakarta" homepage="http://www.forumcerdas.net/",SmartRadio Indonesia
 http://radio.forumcerdas.net:8000/
-#EXTINF:0,Loker Musik Indonesia country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://cdn-profiles.tunein.com/s299056/images/logod.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="indonesia,pop" homepage="https://www.lokermusik.com/",Loker Musik Indonesia
 https://stream.lokermusik.com/listen/lokermusik/lokermusik
-#EXTINF:0,JPI FM Solo country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/JPI-LOGO-1000-x-1000-px-768x768.png" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/radio-keluarga-indonesia/",JPI FM Solo
 https://i.klikhost.com/9618/stream
-#EXTINF:0,POLARIS FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2026/01/POLARIS-1.png" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/streamingpolarisfm/",POLARIS FM
 https://i.klikhost.com/9604/stream.aac
-#EXTINF:0,Ada Radio Online country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/Kjo8NzL.jpeg" country="Indonesia" codec="AAC" bitrate="64" tags="indonesia,pop,top 40" homepage="https://google.com/",Ada Radio Online
 https://adaradio.kradionews.com/listen/adaradio/stream
-#EXTINF:0,POP FM Jogja country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/09/POP-Jogja-2023.png" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/pop-jogja/",POP FM Jogja
 https://i.klikhost.com:9154/stream
-#EXTINF:0,POP FM Semarang country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/POP-Semarang-2023.png" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/pop-fm-semarang/",POP FM Semarang
 https://i.klikhost.com:9612/stream.aac
-#EXTINF:0,Bandung Death Metal Syndicate country="Indonesia" countrycode="ID" language="english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i0.wp.com/metallagi.com/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-31-at-11.44.37.jpeg?w=720" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="metal,trash metal" homepage="https://zonacadas.blogspot.com/",Bandung Death Metal Syndicate
 https://stream.zeno.fm/t9wdzppre5zuv
-#EXTINF:0,RRI Pro 2 Yogyakarta country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_2.png/276134" country="Indonesia" codec="AAC+" bitrate="64" tags="hits" homepage="https://www.rri.co.id/",RRI Pro 2 Yogyakarta
 https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro2.mp3
-#EXTINF:0,SUARA SALIRA country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/NV4Irpq.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="hits,indonesia,nostalgia,pop" homepage="https://suarasalira.com/",SUARA SALIRA
 https://live.suarasalira.com/listen/suarasalira/stream
-#EXTINF:0,Radio Indah Siar Cirebon country="Indonesia" countrycode="ID" language="arabic,bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="arabic,bahasa indonesia,indonesian" tvg-logo="https://i0.wp.com/www.salafycirebon.com/wp-content/uploads/2017/10/cropped-logo-sccom8.png?fit=180%2c180&#038;ssl=1" country="Indonesia" codec="AAC+" bitrate="32" stream_type="generic" tags="dakwah,islamic,quran" homepage="https://www.salafycirebon.com/",Radio Indah Siar Cirebon
 https://az2.radioislam.my.id:8150/;stream.nsv
-#EXTINF:0,Wawa Radio 101.2 country="Indonesia" countrycode="ID" language="english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="alternative,pop,rock" homepage="https://xn--tmz.xn--tnz/?",Wawa Radio 101.2
 https://securestream.casthost.net:8219/stream
-#EXTINF:0,Radio Music Indonesia country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://images.zeno.fm/-Ea1rjQTxAHife8N24O2nvrDN-ECWUcg2EI7s8vHKfo/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNjU1OTRmYTEtYzE4NS00ZTlmLWJjMDctYTQ3MDFjM2UyZTkwL2ltYWdlLz91PTE3NjY5ODc2MzMwMDA.webp" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" homepage="https://radiofm.novawap.com/",Radio Music Indonesia
 https://stream.zeno.fm/wvq442iwm6ztv
-#EXTINF:0,Radar CBS Tegal country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="http://radio.radarcbs.com/wp-content/uploads/2023/01/Logo-Radio-Radar-CBS.png" country="Indonesia" codec="AAC" bitrate="48" stream_type="generic" homepage="https://radarcbs.com/",Radar CBS Tegal
 https://a5.siar.us/radio/8010/radio
-#EXTINF:0,Kis FM 95.1 country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://www.mahakax.com/wp-content/uploads/2022/06/logo-kisfm.png" country="Indonesia" codec="AAC+" bitrate="32" tags="2000s,2010s,90s,hits,woman,women" homepage="https://www.kis951fm.com/",Kis FM 95.1
 https://ic.mari.co.id:8443/kisfm
-#EXTINF:0,Trangkil FM country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVsPlfF14llRw3JLf9RskjvpKjXlvKLoMud7AO-QsM9_RLFh2J5FbZ5xcXe3qW_WvU8GEPGJbvb9f12P_QL0W4NMylEQiWz9RyPVJc1i0vjHnaDY9uYSWAFtfj1wiN6JX7ToqY4DoiyTJX/s200/lambang+pondok+temboro.jpg" country="Indonesia" codec="MP3" bitrate="48" stream_type="generic" tags="islamic,religion" homepage="https://trangkilfm.net/",Trangkil FM
 https://i.klikhost.com/8228/;radio
-#EXTINF:0,Most Radio 105.8 FM country="Indonesia" countrycode="ID" language="indonesian" hls="1" codec="UNKNOWN"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://images.noiceid.cc/catalog/compressed/content-1614529804201.jpg" country="Indonesia" codec="UNKNOWN" hls="1" stream_type="hls" tags="music,news,talk" homepage="https://most1058fm.com/",Most Radio 105.8 FM
 http://103.246.184.62:1935/noice_mostfm/mostfm/chunklist_w118038145.m3u8
-#EXTINF:0,Brava Radio country="Indonesia" countrycode="ID" language="Indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://bravaradio.com/wp-content/uploads/2014/12/logo.gif" country="Indonesia" codec="MP3" stream_type="generic" tags="pop" homepage="https://bravaradio.com/",Brava Radio
 https://stream.radiojar.com/5k7t0rq3bnzuv
-#EXTINF:0,Most 1058 country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://radio-online.id/assets/image/radio/180/most1058.jpg" country="Indonesia" codec="AAC+" bitrate="32" tags="80s,90s,hits,music,news" homepage="https://www.most1058fm.com/",Most 1058
 https://ic.mari.co.id:8443/mostfm
-#EXTINF:0,Radio Hidayah 103.4 FM country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=156,fit=crop,q=95/A1aJ336ZE7C9eMO3/logo-hidayah-mePn28yZvkf6J0jy.png" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="islamic,salafy,sunnah" homepage="https://www.radiohidayah.com/",Radio Hidayah 103.4 FM
 https://radioislamindonesia.com/radiohidayah.mp3
-#EXTINF:0,Kharisma FM Kediri country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" country="Indonesia" codec="AAC+" bitrate="32" stream_type="generic" homepage="http://kharismafm.com/",Kharisma FM Kediri
 http://stream.kharismafm.com:9550/kharismafm
-#EXTINF:0,REPLAY NEWS - Bahasa Indonesia country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-ID.png" country="Indonesia" codec="MP3" bitrate="128" stream_type="mp3_direct" tags="news" homepage="https://www.replaynews.net/",REPLAY NEWS - Bahasa Indonesia
 https://replaynewsin.ice.infomaniak.ch/replaynewsin-128.mp3
-#EXTINF:0,Delta FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/854/delta-fm.57e81899.png" country="Indonesia" codec="AAC" tags="hits" homepage="https://deltafm.net/",Delta FM
 https://stream.rcs.revma.com/k02rmq48kxcwv
-#EXTINF:0,hard rock FM surabaya country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" stream_type="generic" tags="adul,hits,top 40" homepage="https://hardrockfm.com/hardrock-fm-surabaya/",hard rock FM surabaya
 https://n0c.radiojar.com/yg8ne2v80k8uv
-#EXTINF:0,KLCBS Fusion country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon.png" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" tags="fusion,jazz,jazz fusion" homepage="https://klcbsofficial.com/",KLCBS Fusion
 https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion
-#EXTINF:0,RRI Pro 1 Manado country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://www.rri.co.id/assets/v2/img/pro1.png" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="pop manado" homepage="https://rri.co.id/manado",RRI Pro 1 Manado
 https://stream-node1.rri.co.id/streaming/40/9040/rrimanadopro1.mp3
-#EXTINF:0,666 Forgotten Castle country="Indonesia" countrycode="ID" language="english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/QRawyJG.jpeg" country="Indonesia" codec="MP3" bitrate="128" stream_type="generic" tags="metal,trash metal" homepage="https://malangundergroundfest.wordpress.com/",666 Forgotten Castle
 https://stream.zeno.fm/j9tx7izezf4vv
-#EXTINF:0,RRI Pro 2 Bandung country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="music,talk,youth" homepage="https://www.rri.co.id/",RRI Pro 2 Bandung
 https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro2.mp3
-#EXTINF:0,Delta FM Bandung country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://radio-online.id/assets/image/radio/180/delta_bandung.png" country="Indonesia" codec="AAC" bitrate="64" tags="hits" homepage="https://www.deltafm.net/",Delta FM Bandung
 https://stream-pd-bdg.dimasalfaridzi.my.id/delta
-#EXTINF:0,ZENITH FM SALATIGA country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/zenith-768x768.jpg" country="Indonesia" codec="AAC+" bitrate="64" tags="pop" homepage="https://cppradionet.com/radio-keluarga-indonesia/",ZENITH FM SALATIGA
 https://i.klikhost.com:9616/stream
-#EXTINF:0,RADIO SALVATOR country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://radiosalvator.com/wp-content/uploads/2024/06/logo-salvator.png" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="oldies,pop,religion" homepage="https://www.radiosalvator.com/",RADIO SALVATOR
 https://live.radiosalvator.com/listen/radiosalvator/radiosalvator
-#EXTINF:0,Prambors Bandung 98.4 FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Prambors_%28logo%29.svg/250px-Prambors_%28logo%29.svg.png" country="Indonesia" codec="AAC" bitrate="64" tags="hits" homepage="https://www.pramborsfm.com/",Prambors Bandung 98.4 FM
 https://stream-pd-bdg.dimasalfaridzi.my.id/prambors
-#EXTINF:0,RRI Pro 1 98.3 FM Tanjungpinang country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/de/RRI_Pro_1_Tanjung_Pinang.png" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" tags="local government,news,local music,local radio,talk,talk show radio" homepage="https://rri.co.id/tanjungpinang",RRI Pro 1 98.3 FM Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3
-#EXTINF:0,radio pensiunan country="Indonesia" countrycode="ID" language="indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" tags="nostalgia" homepage="https://radiopensiunan.com/",radio pensiunan
 https://pu.klikhost.com/proxy/radiopensiunan/stream
-#EXTINF:0,Global Radio Jakarta country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://images.noiceid.cc/catalog/300x300/content-1692812546691" country="Indonesia" codec="MP3" bitrate="256" stream_type="generic" homepage="http://www.globalradio.co.id/",Global Radio Jakarta
 http://202.147.199.98/;?1737921496499
-#EXTINF:0,Start Radio Tangerang country="Indonesia" countrycode="ID" language="indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://www.staradio1073fm.com/wp-content/uploads/2023/03/Group-210-1.png" country="Indonesia" codec="MP3" bitrate="64" stream_type="generic" tags="pop" homepage="https://www.staradio1073fm.com/#",Start Radio Tangerang
 http://listen.staradio1073fm.net:8070/stream
-#EXTINF:0,RRI Pro 1 - Kupang country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" tags="culture,education,entertainment,news" homepage="https://www.rri.co.id/stream/radio#",RRI Pro 1 - Kupang
 https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3
-#EXTINF:0,Hitz 91.2 FM Belitung country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/J37C5xS.png" country="Indonesia" codec="AAC" bitrate="94" stream_type="generic" tags="hits" homepage="https://hitzfmbelitung.com/",Hitz 91.2 FM Belitung
 https://play.bilitonesefm.com/listen/radiohitzfm/stream
-#EXTINF:0,Sebayu FM Tegal country="Indonesia" countrycode="ID" language="indonesian,javanese" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,javanese" tvg-logo="https://sebayufm.tegalkota.go.id/wp-content/uploads/2020/07/sebayu.png" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" tags="pop" homepage="https://sebayufm.tegalkota.go.id/",Sebayu FM Tegal
 https://radio-streaming.tegalkota.go.id/stream.mp3
-#EXTINF:0,Harley Digital Radio country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/ObPAKbZ.jpeg" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="world musics" homepage="https://harleyradioshow.com/",Harley Digital Radio
 https://live.harleyradioshow.com/listen/harleyradio/harleyradio
-#EXTINF:0,BRAYA RADIO country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/o0y6tmP.jpeg" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="world hits" homepage="http://www.brayaradio.com/",BRAYA RADIO
 https://live.brayaradio.com/listen/brayaradio/stream
-#EXTINF:0,Rajawali Radio - Bandung， Indonesia country="Indonesia" countrycode="ID" language="Indonesian, English" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="Indonesian, English" country="Indonesia" codec="AAC+" bitrate="96" stream_type="generic" tags="pop" homepage="https://rajawaliradio.com/",Rajawali Radio - Bandung, Indonesia
 http://128.199.251.123:1027/;
-#EXTINF:0,RRI Pro 4 Bandung country="Indonesia" countrycode="ID" language="bahasa indonesia,bahasa sunda,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,bahasa sunda,indonesian" country="Indonesia" codec="AAC+" bitrate="128" stream_type="mp3_direct" homepage="https://www.rri.co.id/",RRI Pro 4 Bandung
 https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro4.mp3
-#EXTINF:0,96.1 FM - Radio Bravo FM Kebumen country="Indonesia" countrycode="ID" language="indonesian,jawa" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian,jawa" country="Indonesia" codec="MP3" bitrate="96" stream_type="mp3_direct" homepage="https://www.swadesifm.com/",96.1 FM - Radio Bravo FM Kebumen
 https://stream.swadesifm.com/radio/8090/radio.mp3
-#EXTINF:0,RRI Pro 1 Sungailiat country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" homepage="https://www.rri.go.id/sungailiat",RRI Pro 1 Sungailiat
 https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3
-#EXTINF:0,Jiz 89.5 FM country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" country="Indonesia" codec="AAC+" bitrate="64" stream_type="generic" homepage="https://895jizfm.com/",Jiz 89.5 FM
 https://pu.klikhost.com/proxy/jizfm/stream
-#EXTINF:0,RRI Pro 4 Ambon country="Indonesia" countrycode="ID" language="bahasa indonesia,indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,indonesian" country="Indonesia" codec="AAC+" bitrate="32" stream_type="mp3_direct" tags="culture,network,news,pop,public" homepage="https://rri.co.id/",RRI Pro 4 Ambon
 https://stream-node2.rri.co.id/streaming/15/9315/rriambonpro4.mp3
-#EXTINF:0,Synchronize Radio country="Indonesia" countrycode="ID" language="bahasa indonesia,english,indonesian" codec="MP3"
+#EXTINF:-1 tvg-country="ID" tvg-language="bahasa indonesia,english,indonesian" tvg-logo="https://yt3.googleusercontent.com/nk7HZqK2vEKIluM1JMsoOwmdY7iz89HvWxmFVc9KFn5l8_LPk6tchbbRYERDfUiKJLex0hjTzg=s900-c-k-c0x00ffffff-no-rj" country="Indonesia" codec="MP3" bitrate="96" stream_type="generic" homepage="https://synchronizeradio.com/home",Synchronize Radio
 https://streaming.shoutcast.com/synchronizeradio
-#EXTINF:0,B 104.6 FM country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/wdzguAM.png" country="Indonesia" codec="AAC" bitrate="128" stream_type="generic" tags="indonesia,pop,top 40" homepage="https://bilitonesefm.com/",B 104.6 FM
 https://play.bilitonesefm.com/listen/radiobfm/stream
-#EXTINF:0,COCOJO RADIO country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/EewJI7x.jpeg" country="Indonesia" codec="AAC" bitrate="64" stream_type="generic" tags="world hits" homepage="https://cocojoradio.com/",COCOJO RADIO
 https://live.cocojoradio.com/listen/cocojoradio/cocojoradio
-#EXTINF:0,Tarakan FM country="Indonesia" countrycode="ID" language="english,indonesian" codec="AAC"
+#EXTINF:-1 tvg-country="ID" tvg-language="english,indonesian" tvg-logo="https://i.imgur.com/rRhPIKf.jpeg" country="Indonesia" codec="AAC" bitrate="80" stream_type="generic" tags="mix hits" homepage="http://www.tarakanfm.com/",Tarakan FM
 https://live.tarakanfm.com/listen/tarakanfm/stream
-#EXTINF:0,RRI Pro 2 Sungailiat country="Indonesia" countrycode="ID" language="indonesian" codec="AAC+"
+#EXTINF:-1 tvg-country="ID" tvg-language="indonesian" tvg-logo="https://www.rri.co.id/assets/images/favicon-rri.ico" country="Indonesia" codec="AAC+" bitrate="64" stream_type="mp3_direct" homepage="https://www.rri.co.id/sungailiat",RRI Pro 2 Sungailiat
 https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro2.mp3

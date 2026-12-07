@@ -192,14 +192,12 @@ function handleTouchMove(e) {
     var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     var isHome = (typeof window.getCurrentPage === 'function' && window.getCurrentPage() === 'home');
     if (!ptrRefreshing && isHome && scrollTop === 0 && deltaY > 10 && Math.abs(deltaY) > Math.abs(deltaX)) {
-        e.preventDefault();
         ptrActive = true;
         ptrDistance = deltaY;
         updatePtrUI();
         return;
     }
     if (ptrActive && deltaY > 0) {
-        e.preventDefault();
         ptrDistance = deltaY;
         updatePtrUI();
         return;
@@ -211,8 +209,6 @@ function handleTouchMove(e) {
         
         // 从边缘向内滑动 > 30px，且横向滑动大于纵向滑动
         if (absDeltaX > 30 && absDeltaX > Math.abs(deltaY)) {
-            if (e.preventDefault) e.preventDefault();
-            
             edgeSwipeInProgress = true;
             setTimeout(function() { edgeSwipeInProgress = false; }, 500);
             
@@ -372,7 +368,7 @@ function shareStation(station) {
     try { window.trackBehavior && window.trackBehavior.event('share', station.id || station.uuid, { channel: 'native' }); } catch(e) {}
 
     const shareData = {
-        title: station.name || 'GlobalBreezeRadio',
+        title: station.name || 'RadioWorkshop',
         text: '分享一个很棒的电台给你：【' + (station.name || '未知电台') + '】',
         url: window.location.href
     };

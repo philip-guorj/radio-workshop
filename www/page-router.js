@@ -70,7 +70,20 @@
         var pageHome = document.getElementById('pageHome');
         if (stationsSection) stationsSection.style.display = 'none'; // 旧列表始终隐藏，使用分类视图
         if (categoryTabs) categoryTabs.style.display = isHome ? '' : 'none';
-        if (pageHome) pageHome.style.display = isHome ? '' : 'none';
+        if (pageHome) pageHome.style.display = isHome ? 'block' : 'none';
+        if (isHome) {
+            // 首页可交互兜底：恢复主内容区与 body 的点击能力，并关闭分享/探索这类
+            // 真正的临时浮层。注意：绝不能在这里隐藏 #rwOnboarding ——
+            // 它不是"残留遮挡"，而是本地库为空时唯一的正式界面（导入引导）。
+            // 之前误当作残留层关掉，导致空库首页一片空白、也没有任何可点元素。
+            var mainContent = document.getElementById('mainContent');
+            if (mainContent) mainContent.style.pointerEvents = 'auto';
+            document.body.style.pointerEvents = '';
+            ['_shareOverlay', 'exploreOverlay'].forEach(function(id) {
+                var el = document.getElementById(id);
+                if (el && el.style.display !== 'none') el.style.display = 'none';
+            });
+        }
 
         // 同步顶部分类标签高亮：主页高亮当前分类，其余页面维持原状
         if (categoryTabs && isHome && typeof window._syncCategoryTabs === 'function') {
