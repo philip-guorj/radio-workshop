@@ -244,8 +244,8 @@ const translations = {
         regionSourceGps: '当前位置',
         regionSourceIp: '网络定位',
         settingsClose: '关闭',
-        vipRequired: '需要 VIP 会员',
-        buyVip: '开通会员',
+
+
         settingsHotUpdateDownloading: '后台下载中，完成后将提示重启更新...',
         settingsHotDlProgress: '⬇ 热更下载中 {0}',
         settingsHotDlUnzip: '📦 解压中，请稍候...',
@@ -442,11 +442,11 @@ const translations = {
         restorePurchase: '恢复已购',
         maybeLater: '以后再说',
         iapNoIAP: '当前环境不支持内购',
-        iapNoIAPTip: '当前环境不支持应用内购买，请在 App 内操作。',
-        iapNoRestore: '当前环境不支持恢复购买',
+
+
         iapRestoringBusy: '正在恢复，请稍候…',
-        iapRestored: '已成功恢复你的 VIP',
-        iapRestoreNone: '没有找到可恢复的购买',
+
+
         iapRestoreHint: '请先登录购买时的账号',
         iapLoading: '正在从 App Store 获取商品信息…',
         iapSubNote: '订阅说明：新用户可享 7 天免费试用；试用期结束前未取消，将自动转为付费订阅并按 App Store 显示价格扣款（每年自动续订），可随时在系统「订阅」设置中取消。',

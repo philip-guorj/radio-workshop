@@ -41,73 +41,7 @@
     }
     setInterval(_refreshListenStats, 5 * 60 * 1000);
 
-    // 邀请码窗口限制：仅在会员到期前 N 日内可用（充值订阅/Apple IAP 不受此限制）。
-    // 返回不可用原因文案，可用时返回 ''。
-    function _inviteBlockMessage() {
-        if (window.Entitlement && typeof window.Entitlement.inviteBlockMessage === 'function') {
-            return window.Entitlement.inviteBlockMessage() || '';
-        }
-        return '';
-    }
-
-    /** 按当前资格刷新弹窗内输入/按钮状态。返回不可用文案（可用时 ''）。 */
-    function _syncInviteModalState() {
-        var blk = _inviteBlockMessage();
-        var ii = document.getElementById('mineInviteInput');
-        var ib = document.getElementById('mineInviteBtn');
-        var is = document.getElementById('mineInviteStatus');
-        if (ii) {
-            ii.disabled = !!blk;
-            ii.style.opacity = blk ? '0.6' : '';
-            if (blk) ii.placeholder = blk;
-        }
-        if (ib) {
-            ib.disabled = !!blk;
-            ib.style.opacity = blk ? '0.45' : '';
-            ib.style.cursor = blk ? 'not-allowed' : 'pointer';
-        }
-        if (is) { is.style.color = blk ? '#999' : '#e4393c'; is.textContent = blk || ''; }
-        return blk;
-    }
-
-    /** 窗口外点击「邀请码输入」时的提示（不可用时 toast，可用时才开弹窗）。 */
-    window.notifyInviteBlocked = function () {
-        var msg = _inviteBlockMessage();
-        if (!msg) { if (window.openInviteModal) window.openInviteModal(); return; }
-    };
-
-    // 邀请码录入弹窗：点击「邀请码输入」按钮唤起，录入后时长累加至 VIP
-    window.openInviteModal = function () {
-        var existing = document.getElementById('brInviteModal');
-        if (existing) {
-            existing.style.display = 'flex';
-            var _blk0 = _syncInviteModalState();
-            var fi0 = document.getElementById('mineInviteInput');
-            if (fi0 && !_blk0) fi0.focus();
-            return;
-        }
-        var overlay = document.createElement('div');
-        overlay.id = 'brInviteModal';
-        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center;z-index:9999;';
-        overlay.onclick = function (e) { if (e.target === overlay) overlay.style.display = 'none'; };
-        overlay.innerHTML =
-            '<div style="background:#fff;border-radius:16px;padding:20px;width:86%;max-width:340px;box-shadow:0 8px 30px rgba(0,0,0,.25);">'
-            + '<div style="font-size:16px;font-weight:600;margin-bottom:4px;color:#1a1a1a;">' + (window.brT ? window.brT('mineInviteInputTitle', '🎟 邀请码输入') : '🎟 邀请码输入') + '</div>'
-            + '<div style="font-size:12px;color:#888;margin-bottom:12px;">' + (window.brT ? window.brT('mineInviteInputHint', '输入邀请码，VIP 时长将累加') : '输入邀请码，VIP 时长将累加') + '</div>'
-            // 来源说明（中性表述：官方免费发放、无需付费，用于审核定性）
-            + '<div style="font-size:12px;color:#a0a0a6;line-height:1.5;margin:-6px 0 12px;">' + (window.brT ? window.brT('mineInviteSourceNote', '邀请码由官方免费发放（活动奖励或客服赠予），无需付费。') : '邀请码由官方免费发放（活动奖励或客服赠予），无需付费。') + '</div>'
-            + '<input id="mineInviteInput" type="text" maxlength="32" placeholder="' + (window.brT ? window.brT('mineInvitePlaceholder', '输入邀请码') : '输入邀请码') + '" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #d9d9e3;border-radius:10px;font-size:15px;outline:none;text-align:center;letter-spacing:1px;">'
-            + '<div id="mineInviteStatus" style="font-size:12px;color:#e4393c;min-height:16px;margin-top:6px;"></div>'
-            + '<div style="display:flex;gap:8px;margin-top:8px;">'
-            + '<button type="button" onclick="document.getElementById(\'brInviteModal\').style.display=\'none\'" style="flex:1;padding:10px;border:1px solid #d9d9e3;background:#f5f5f7;border-radius:10px;font-size:14px;cursor:pointer;">' + (window.brT ? window.brT('cancel', '取消') : '取消') + '</button>'
-            + '<button id="mineInviteBtn" type="button" onclick="mineRedeemInvite()" style="flex:1;padding:10px;background:var(--primary);color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;">' + (window.brT ? window.brT('mineInviteRedeem', '兑换') : '兑换') + '</button>'
-            + '</div>'
-            + '</div>';
-        document.body.appendChild(overlay);
-        var _blk = _syncInviteModalState();
-        var fi = document.getElementById('mineInviteInput');
-        if (fi && !_blk) fi.focus();
-    };
+;
 
     /**
      * 刷新我的页面
@@ -123,98 +57,19 @@
         // ======== 1. 账号信息 ========
         var accountInfo = document.getElementById('mineAccountInfo');
         if (accountInfo) {
-            var loggedIn = window.isLoggedIn && window.isLoggedIn();
-            if (loggedIn) {
-                var userInfo = window.getUserInfo ? window.getUserInfo() : null;
-                var name = userInfo ? (userInfo.name || _mt('mineAccountUser', '用户')) : _mt('mineAccountUser', '用户');
-                var email = userInfo ? (userInfo.email || '') : '';
-                var createdStr = _formatDate(userInfo ? userInfo.createdAt : null);
-                var lastStr = _formatDate(userInfo ? userInfo.lastLoginAt : null);
-                // VIP 剩余日数 + 提前 1 周续订提醒
-                var _vipLabel = '<span style="color:var(--gray-500);">' + _mt('mineAccountFree', '普通用户') + '</span>';
-                var _vipReminder = '';
-                var _trialBanner = '';
-                if (window.Entitlement && window.Entitlement.isVip()) {
-                    var _isTrial = !!(window.Entitlement.isTrial && window.Entitlement.isTrial());
-                    var _exp = (typeof window.Entitlement.getVipExpire === 'function')
-                        ? window.Entitlement.getVipExpire() : null;
-                    if (_exp) {
-                        var _remainMs = _exp - Date.now();
-                        var _remainDays = Math.ceil(_remainMs / 86400000);
-                        var _d = new Date(_exp);
-                        var _p2 = function (n) { return (n < 10 ? '0' : '') + n; };
-                        var _dateStr = _d.getFullYear() + '-' + _p2(_d.getMonth() + 1) + '-' + _p2(_d.getDate());
-                        if (_isTrial) {
-                            // 7天免费体验：显示「体验中」而非「会员」，避免用户误解为正式会员；
-                            // 剩余 ≤48h 时出「升级正式会员」banner。
-                            _vipLabel = '<span style="color:#f0764f;font-weight:600;">'
-                                + _mt('mineAccountTrialUntil', '🎁 VIP 体验中 · {0} 到期').replace('{0}', _dateStr) + '</span>';
-                            if (_remainMs <= 2 * 86400000) {
-                                var _remT = Math.max(0, _remainDays);
-                                _trialBanner = '<div onclick="if(window.Entitlement&&window.Entitlement.showVipPrompt)window.Entitlement.showVipPrompt(\'升级会员\');" '
-                                    + 'style="margin:10px 0 4px;padding:10px 12px;background:rgba(255,149,0,.14);border:1px solid rgba(255,149,0,.4);border-radius:10px;font-size:12px;color:#8a5a00;line-height:1.5;cursor:pointer;">'
-                                    + _mt('trialExpireBanner', '🎁 VIP 体验还剩 {0} 天，升级正式会员畅享全部权益 →').replace('{0}', _remT)
-                                    + '</div>';
-                            }
-                        } else if (_remainDays > 0) {
-                            // 显示具体到期日期（服务端 /api/v2/me/entitlement 返回 expires_at）
-                            _vipLabel = '<span style="color:#d5432f;font-weight:600;">' + _mt('mineAccountVipUntil', 'VIP 会员 · {0} 到期').replace('{0}', _dateStr) + '</span>';
-                        } else {
-                            _vipLabel = '<span style="color:#d5432f;font-weight:600;">' + _mt('mineAccountVipExpired', 'VIP 会员 · 已过期') + '</span>';
-                        }
-                        // 非 trial 会员：提前 1 周（含已过期）提醒续订，点击直接唤起开通引导
-                        if (!_isTrial && _remainMs <= 7 * 86400000) {
-                            _vipReminder = '<div onclick="if(window.Entitlement&&window.Entitlement.showVipPrompt)window.Entitlement.showVipPrompt();" '
-                                + 'style="cursor:pointer;padding:2px 0 3px 22px;font-size:12px;color:#f0764f;line-height:1.4;">'
-                                + ( _remainMs > 0
-                                    ? _mt('mineVipRenewSoon', '⚠️ 会员还剩 {0} 天到期，点此续费').replace('{0}', _remainDays)
-                                    : _mt('mineVipRenewExpired', '⚠️ 会员已过期，点此续费以继续使用 VIP 权益') )
-                                + '</div>';
-                        }
-                    } else {
-                        // 会员但没有到期时间 = 永久会员（服务端 vip_permanent / expires_at=null）
-                        _vipLabel = '<span style="color:#d5432f;font-weight:600;">' + _mt('mineAccountVipPermanent', 'VIP 会员 · 永久') + '</span>';
-                    }
-                }
-                accountInfo.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">'
-                    + '<span style="font-size:32px;">👤</span>'
-                    + '<button onclick="window.logout&&window.logout()" style="padding:4px 12px;font-size:12px;border-radius:8px;background:rgba(239,68,68,0.15);color:#ef4444;border:1px solid rgba(239,68,68,0.3);cursor:pointer;">' + _mt('mineAccountLogout', '退出登录') + '</button>'
-                    + '</div>'
-                    + _trialBanner
-                    + '<div style="display:flex;align-items:center;gap:6px;padding:3px 0;font-size:13px;color:var(--gray-600);">'
-                    + '<span>✉️</span><span>' + _escapeHtml(email) + '</span></div>'
-                    + '<div style="display:flex;align-items:center;gap:6px;padding:3px 0;font-size:13px;color:var(--gray-600);">'
-                    + '<span>👤</span><span style="color:var(--gray-500);">' + _mt('mineAccountNicknameLabel', '昵称:') + '</span><span style="color:var(--gray-700);">' + _escapeHtml(name) + '</span></div>'
-                    + '<div style="display:flex;align-items:center;gap:6px;padding:3px 0;font-size:13px;color:var(--gray-600);">'
-                    + '<span>⭐</span><span style="color:var(--gray-500);">' + _mt('mineAccountMemberLabel', '会员:') + '</span>'
-                    + _vipLabel
-                    + '</div>'
-                    + '<div style="display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 2px;">'
-                    // 充值订阅入口：非 iOS 端（Android + Web）均显示微信扫码开通；iOS 走 App Store IAP
-                    + (window.VipWechat && window.VipWechat.isSupported && window.VipWechat.isSupported()
-                        ? '<button type="button" onclick="if(window.VipWechat)window.VipWechat.open();" '
-                          + 'style="padding:8px 14px;background:var(--ios-blue,#007aff);color:#fff;border:0;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;">'
-                          + _mt('mineSubscribeBtn', '充值订阅') + '</button>'
-                        : '')
-                    // 邀请码已下线：VIP 走「注册 7 天试用」+「后台按邮箱延期」，App 内不再展示邀请码输入
-                    // 自助注销账号（App Store 5.1.1(v)：有账号就必须能删；删的是云端数据，须双确认）
-                    + '<button type="button" onclick="if(window.deleteAccount)window.deleteAccount();" '
-                      + 'style="padding:8px 14px;background:#fff;color:#ef4444;border:1px solid rgba(239,68,68,0.4);border-radius:10px;font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer;">'
-                      + _mt('mineAccountDeleteBtn', '注销账号') + '</button>'
-                    + '</div>'
-                    + _vipReminder
-                    + '<div style="display:flex;flex-wrap:wrap;gap:8px;padding:3px 0;font-size:12px;color:var(--gray-500);">'
-                    + '<span>' + _mt('mineAccountFirstLogin', '📅 首次登录: ') + createdStr + '</span>'
-                    + '<span>' + _mt('mineAccountLastLogin', '📅 上次登录: ') + lastStr + '</span></div>'
-            } else {
-                accountInfo.innerHTML = '<div style="text-align:center;padding:8px 0;">'
-                    + '<div style="font-size:14px;color:var(--gray-500);margin-bottom:10px;">' + _mt('mineAccountGuest', '未登录') + '</div>'
-                    + '<button onclick="window.showLogin&&window.showLogin()" style="padding:8px 24px;background:var(--primary);color:#fff;border:none;border-radius:10px;cursor:pointer;font-size:14px;">' + _mt('mineAccountLoginBtn', '登录 / 注册') + '</button>'
-                    + '</div>';
-            }
+            // 电台工坊无账号体系（rw-local.js：isLoggedIn 恒 false）：
+            // 统一渲染「游客 · 本地库」占位（电台工坊无账号体系）
+            accountInfo.innerHTML = '<div style="display:flex;align-items:center;gap:10px;margin:8px 0 4px;">'
+                + '<span style="font-size:32px;">👤</span>'
+                + '<div>'
+                + '<div style="font-size:14px;font-weight:600;color:var(--gray-700);">' + _mt('mineAccountGuest', '未登录') + '</div>'
+                + '<div style="font-size:12px;color:var(--gray-500);line-height:1.5;margin-top:2px;">'
+                + _mt('mineAccountLocalNote', '电台工坊无账号体系：电台库、收藏与播放历史均保存在本机') + '</div>'
+                + '</div>'
+                + '</div>';
         }
 
-        // ======== 2.5 音量稳定（VIP 权益） ========
+        // ======== 2.5 音量稳定（本地功能，对所有用户开放） ========
         // 现在作为「播放设置」组里的一个子项，直接展示开关，不再单独折叠。
         function renderVolStabCard() {
             var card = document.getElementById('mineVolStabCard');
@@ -241,30 +96,10 @@
                         if (window.refreshMineSummaries) { try { window.refreshMineSummaries(); } catch (e) {} }
                     };
                 }
-            } else {
-                card.innerHTML =
-                    '<div class="mine-sub-head">🔊 ' + _mt('mineVolStabTitle', '音量稳定')
-                    + '<span class="mine-vip-badge">VIP 🔒</span></div>'
-                    + '<div class="mine-sub-body" id="mineVolStabBody">'
-                    + '<div id="mineVolStabUnlock" style="cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--gray-500);line-height:1.5;">'
-                    + '<span>' + _mt('mineVolStabLocked', '开通 VIP 解锁自动音量平衡') + '</span>'
-                    + '<span style="color:var(--gray-400);font-size:16px;">›</span>'
-                    + '</div>'
-                    + '</div>';
-                var unlock = document.getElementById('mineVolStabUnlock');
-                if (unlock) {
-                    unlock.onclick = function() {
-                        if (window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip()) {
-                            renderVolStabCard();
-                        } else if (window.Entitlement && window.Entitlement.showVipPrompt) {
-                            window.Entitlement.showVipPrompt('音量稳定');
-                        }
-                    };
-                }
             }
         }
         renderVolStabCard();
-        // 会员状态（登录 / VIP 刷新）就绪后重渲染卡片，避免一直停在锁定态
+        // 权益事件钩子：保留重渲染路径（电台工坊无会员状态翻转）
         if (!window.__volStabBound) {
             window.__volStabBound = true;
             window.addEventListener('br:entitlement-changed', function () { try { if (window.applyVolumeStabilization) window.applyVolumeStabilization(); renderVolStabCard(); } catch (e) {} });
@@ -1351,10 +1186,7 @@
             if (statusEl) statusEl.textContent = parts.join('、');
         }).catch(function(err) {
             console.error('[sync] 同步收藏失败:', err);
-            var vip = window.FavGroupsSync && window.FavGroupsSync.isVipBlocked && window.FavGroupsSync.isVipBlocked();
-            if (statusEl) statusEl.textContent = vip
-                ? (_t('fgSyncVip') || '分组云同步为会员功能')
-                : (_t('mineSyncFailed') || '同步失败');
+            if (statusEl) statusEl.textContent = (_t('mineSyncFailed') || '同步失败');
         });
     };
 
@@ -1501,7 +1333,7 @@
     var DARK_MODE_KEY = 'brDarkModePreference'; // system | light | dark
     var COLOR_THEME_KEY = 'brColorTheme'; // default | tianbi | zhusha | zhuqing | qiuxiang | xuance
     var FONT_SCALE_KEY = 'brFontScale'; // '0.9' | '1' | '1.1' | '1.2' | '1.3'
-    // 文字大小五档预设（用户自选，免费，无 VIP 门控）
+    // 文字大小五档预设（用户自选，对所有用户开放）
     var FONT_SCALE_PRESETS = [
         { key: 'fsPresetS',  v: 0.9 },
         { key: 'fsPresetM',  v: 1.0 },
@@ -1523,50 +1355,32 @@
         royal:    { primary: '#2563eb', primaryDark: '#1e3a8a', primaryLight: '#93c5fd', primaryLightest: '#dbeafe', rgb: '37,99,235' },
     };
 
-    // 主题色 VIP 权益：品牌红(default) 免费，其余古典色 / 蓝系为会员专属
+    // 主题色（电台工坊无门控：全部主题色对所有用户开放）
     var PREMIUM_THEMES = {
         tianbi: true, zhusha: true, zhuqing: true, qiuxiang: true, xuance: true,
         trust: true, klein: true, electric: true, royal: true
     };
     function _isThemePremium(theme) { return !!PREMIUM_THEMES[theme]; }
-    // 当前用户能否使用某主题：免费色人人可用；付费色需会员或门控关闭
+    // 能否使用某主题：电台工坊无门控，恒放行（保留函数名兼容调用点）
     function _canUseTheme(theme) {
-        if (!_isThemePremium(theme)) return true;
-        if (!window.Entitlement) return true;
-        return window.Entitlement.isVip() || !window.Entitlement.isEnforced();
+        // 电台工坊无会员体系（Entitlement.isVip 恒 true）：全色放行（保留函数名兼容调用点）
+        return true;
     }
 
-    // VIP 用户的默认主题色：仅在「我的 → 配色方案」里从未显式选过（无存储）时生效。
-    // 边界：
-    //   - 显式选择永远优先 —— setColorTheme 连 default 也会写入存储，故「存过 = 选过」；
-    //   - VIP 过期/注销 → _canUseTheme('qiuxiang') 失败 → 自动回落品牌红，无需清理存储；
-    //   - VIP 状态晚到（启动后异步拉到）→ br:entitlement-changed / _onDomReady 会重算着色；
-    //     首帧可能先看到品牌红、VIP 判定回来后变为秋香（属预期，不阻塞首绘）。
-    var COLOR_THEME_VIP_DEFAULT = 'qiuxiang';
 
     window.getColorTheme = function() {
         var stored = localStorage.getItem(COLOR_THEME_KEY);
         var t = stored;
         if (!t || !COLOR_THEMES[t]) {
-            // 未选择 / 存储值失效 → 兜底默认：VIP 秋香，非 VIP 品牌红（门控关闭时 _canUseTheme 全放行，行为不变）
-            var vip = false;
-            try { vip = !!(window.Entitlement && window.Entitlement.isVip && window.Entitlement.isVip()); } catch (e) {}
-            t = vip ? COLOR_THEME_VIP_DEFAULT : 'default';
+            // 未选择 / 存储值失效 → 兜底品牌红
+            t = 'default';
         }
         // 免费用户（门控开启时）不得保留付费主题，回退默认，避免越权显示
-        if (!_canUseTheme(t)) return 'default';
         return t;
     };
 
     window.setColorTheme = function(theme) {
         if (!COLOR_THEMES[theme]) return;
-        // 主题色 VIP 门控：免费用户（门控开启时）点击付费色 → 弹升级引导，不切换
-        if (!_canUseTheme(theme)) {
-            if (typeof window.Entitlement.showVipPrompt === 'function') {
-                window.Entitlement.showVipPrompt('主题颜色');
-            }
-            return;
-        }
         localStorage.setItem(COLOR_THEME_KEY, theme);
         _applyColorTheme();
         _updateColorThemeButtons(theme);
@@ -1698,24 +1512,7 @@
         _syncThemeVisibility();
     };
 
-    // 依据会员状态刷新主题色网格的 VIP 锁标（免费 + 门控开启 → 付费色加锁）
-    function _refreshThemeLocks() {
-        var items = document.querySelectorAll('.color-theme-item');
-        for (var i = 0; i < items.length; i++) {
-            var th = items[i].getAttribute('data-theme');
-            var locked = !_canUseTheme(th);
-            items[i].classList.toggle('theme-locked', !!locked);
-            var badge = items[i].querySelector('.theme-lock-badge');
-            if (locked && !badge) {
-                badge = document.createElement('span');
-                badge.className = 'theme-lock-badge';
-                badge.textContent = 'VIP 🔒';
-                items[i].appendChild(badge);
-            } else if (!locked && badge) {
-                badge.remove();
-            }
-        }
-    }
+
 
     window.getDarkModePreference = function() {
         return localStorage.getItem(DARK_MODE_KEY) || 'system';
@@ -1783,8 +1580,7 @@
         _applyDarkMode();
         _applyColorTheme();
         _updateColorThemeButtons(window.getColorTheme());
-        _refreshThemeLocks();
-        // 强制配色方案选项横排（绕过SW缓存）
+                // 强制配色方案选项横排（绕过SW缓存）
         var opts = document.getElementById('mineThemeOptions');
         if (opts) opts.style.flexDirection = 'row';
         // 用户自选文字大小：读档位写 --font-scale，再渲染卡片按钮选中态
@@ -1825,20 +1621,13 @@
     if(document.readyState === 'complete') _initCompact();
     else window.addEventListener('DOMContentLoaded', _initCompact);
 
-    // 会员状态变化
-
-    // 会员状态变化（登录 / 购买 / 定时刷新）后：刷新锁标并依门控重算当前主题
+    // 权益事件钩子（电台工坊无账号体系，仅保留主题重算）
     window.addEventListener('br:entitlement-changed', function () {
-        _refreshThemeLocks();
         _applyColorTheme();
         _updateColorThemeButtons(window.getColorTheme());
     });
 
-    // 就绪后再刷新一次锁标：本文件（defer）先于 entitlement.js（defer，位于其后）执行，
-    // 初始化那一刻 window.Entitlement 尚未定义，_canUseTheme() 会把付费色一律判为可用
-    // → 锁标全部缺失。不能只靠 br:entitlement-changed 兜底：该事件仅在 vip 翻转时派发，
-    // 若首次 /me/entitlement 请求失败（_apply 未被调用）就永远不会到来。
-    // defer 脚本按序执行完才轮到 DOMContentLoaded，故此刻 Entitlement 必然已就绪。
+    // 就绪钩子：defer 脚本执行时 readyState 已是 interactive，用 DOMContentLoaded 兜底。
     function _onDomReady(fn) {
         // ⚠️ 不能用 readyState === 'loading' 判定：defer 脚本执行时解析已完成，
         //    readyState 已是 'interactive'（此时 DOMContentLoaded 尚未触发），
@@ -1848,8 +1637,7 @@
         else document.addEventListener('DOMContentLoaded', fn);
     }
     _onDomReady(function () {
-        _refreshThemeLocks();
-        _updateColorThemeButtons(window.getColorTheme());
+                _updateColorThemeButtons(window.getColorTheme());
     });
 
     // ============ 卡片 contextmenu ============
