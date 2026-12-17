@@ -22,6 +22,7 @@ const fs = require('fs');
 const path = require('path');
 const gateway = require('./gateway');
 const license = require('./license');
+const crypto = require('crypto');
 
 const SHOP = path.join(__dirname, '..');
 const WEB = path.join(SHOP, 'web');
@@ -57,6 +58,34 @@ function loadOrders() {
 function saveOrders(list) {
   fs.mkdirSync(path.dirname(ORDERS), { recursive: true });
   fs.writeFileSync(ORDERS, JSON.stringify(list, null, 2));
+}
+
+// 订单内各包的当前版本（被 /api/order/packs 与 /api/app/* 共用）
+function orderPacks(rec, cat) {
+  cat = cat || loadCatalog();
+  const catById = {};
+  (cat.packs || []).forEach(x => { catById[x.id] = x; });
+  // 兼容老单：只有 pack / dlToken，没有 downloads[]
+  let items = rec.downloads || [];
+  if (!items.length && rec.pack) {
+    items = [{ packId: rec.pack, title: rec.title, url: '/download/' + rec.dlToken, kind: rec.kind || 'stations' }];
+  }
+  return items.map(d => {
+    const c = catById[d.packId] || {};
+    let updated = null;
+    ['.m3u8', '.json'].forEach(ext => {
+      try {
+        const m = fs.statSync(path.join(PACKAGES, d.packId + ext)).mtime.toISOString();
+        if (!updated || m > updated) updated = m;
+      } catch (e) {}
+    });
+    return {
+      packId: d.packId, title: d.title, url: d.url, kind: d.kind || 'stations',
+      count: c.count != null ? c.count : null,
+      lossless_count: c.lossless_count != null ? c.lossless_count : null,
+      updated_at: updated,
+    };
+  });
 }
 // 读原始 body（不解析 JSON，用于接收买家上传的截图）
 function readRawBody(req, limit) {
@@ -135,7 +164,9 @@ http.createServer(async (req, res) => {
     if (!packs.length || packs.some(x => !x)) {
       return sendJSON(res, 404, { error: 'unknown pack(s): ' + JSON.stringify(ids) });
     }
-    const result = gateway.orderBatch(packs, body.payer, GATEWAY);
+    const result = gateway.orderBatch(packs, body.payer, GATEWAY, {
+      notifyOptIn: body.notifyOptIn === true,
+    });
     return sendJSON(res, 200, { packIds: ids, packId: ids[0], gateway: GATEWAY, ...result });
   }
 
@@ -144,6 +175,107 @@ http.createServer(async (req, res) => {
     const orderId = u.searchParams.get('orderId') || '';
     const s = gateway.status(orderId, GATEWAY);
     return sendJSON(res, s.found ? 200 : 404, s);
+  }
+
+  // 订单内各包的「当前版本」信息 —— 支撑「一次购买，终身免费更新」：
+  // 下载链接不变，内容由每日重建覆盖，此接口让买家看到每包最新更新日期与台数。
+  if (p === '/api/order/packs' && req.method === 'GET') {
+    const orderId = u.searchParams.get('orderId') || '';
+    const rec = loadOrders().find(o => o.orderId === orderId);
+    if (!rec || rec.status !== 'paid') return sendJSON(res, 404, { found: false });
+    const cat = loadCatalog();
+    return sendJSON(res, 200, {
+      found: true, orderId,
+      snapshot: (cat.stats && cat.stats.snapshot) || null,
+      packs: orderPacks(rec, cat),
+      bundleUrl: rec.bundleToken ? '/download-all/' + rec.bundleToken : null,
+    });
+  }
+
+  // ── 站 → App 消息通道（App 拉取式：不依赖 FCM/APNs，零推送证书）──
+  // POST /api/app/bind { orderId } → 用订单号兑换长期订阅凭证 notifyToken
+  // 订单号可枚举性不足以作为长期凭证，因此绑定后签发 40 hex 随机 token 交 App 保存。
+  if (p === '/api/app/bind' && req.method === 'POST') {
+    const body = await readBody(req);
+    const orderId = String(body.orderId || '').trim().toUpperCase();
+    if (!orderId) return sendJSON(res, 400, { ok: false, error: 'missing_order' });
+    const list = loadOrders();
+    const rec = list.find(o => String(o.orderId || '').toUpperCase() === orderId);
+    if (!rec) return sendJSON(res, 404, { ok: false, error: 'order_not_found' });
+    if (rec.status !== 'paid') return sendJSON(res, 403, { ok: false, error: 'order_not_paid' });
+    // 更新通知需结账时显式授权；未授权的订单不建立订阅关系（可在 App 内二次同意后开通）
+    if (rec.notifyOptIn !== true) {
+      return sendJSON(res, 403, { ok: false, error: 'order_no_optin', canOptIn: true, orderId: rec.orderId });
+    }
+    if (!rec.notifyToken) {
+      rec.notifyToken = crypto.randomBytes(20).toString('hex');
+      rec.notifyBoundAt = new Date().toISOString();
+      saveOrders(list);
+    }
+    const cat = loadCatalog();
+    return sendJSON(res, 200, {
+      ok: true, orderId: rec.orderId, notifyToken: rec.notifyToken,
+      snapshot: (cat.stats && cat.stats.snapshot) || null,
+      packs: orderPacks(rec, cat),
+    });
+  }
+
+  // POST /api/app/optin { orderId, consent:true } → 事后补开通更新通知
+  // 买家在 App 内二次明确同意才允许；服务端记录来源与时间，可追溯。
+  if (p === '/api/app/optin' && req.method === 'POST') {
+    const body = await readBody(req);
+    const orderId = String(body.orderId || '').trim().toUpperCase();
+    if (!orderId) return sendJSON(res, 400, { ok: false, error: 'missing_order' });
+    if (body.consent !== true) return sendJSON(res, 400, { ok: false, error: 'consent_required' });
+    const list = loadOrders();
+    const rec = list.find(o => String(o.orderId || '').toUpperCase() === orderId);
+    if (!rec) return sendJSON(res, 404, { ok: false, error: 'order_not_found' });
+    if (rec.status !== 'paid') return sendJSON(res, 403, { ok: false, error: 'order_not_paid' });
+    rec.notifyOptIn = true;
+    rec.notifyOptInAt = new Date().toISOString();
+    rec.notifyOptInSource = 'app';
+    if (!rec.notifyToken) rec.notifyToken = crypto.randomBytes(20).toString('hex');
+    saveOrders(list);
+    const cat = loadCatalog();
+    return sendJSON(res, 200, {
+      ok: true, orderId: rec.orderId, notifyToken: rec.notifyToken,
+      snapshot: (cat.stats && cat.stats.snapshot) || null,
+      packs: orderPacks(rec, cat),
+    });
+  }
+
+  // GET /api/app/notices?nt=<notifyToken>[&ack=1] → 各包最新版本 + 是否较上次确认有更新
+  if (p === '/api/app/notices' && req.method === 'GET') {
+    const nt = u.searchParams.get('nt') || '';
+    if (!nt) return sendJSON(res, 400, { ok: false, error: 'missing_token' });
+    const rec = loadOrders().find(o => o.notifyToken === nt);
+    if (!rec || rec.status !== 'paid') return sendJSON(res, 404, { ok: false, error: 'invalid_token' });
+    const cat = loadCatalog();
+    const packs = orderPacks(rec, cat);
+    const ack = rec.notifyAck || {};
+    let changed = 0;
+    packs.forEach(pk => {
+      pk.is_new = !!(pk.updated_at && (!ack[pk.packId] || pk.updated_at > ack[pk.packId]));
+      if (pk.is_new) changed++;
+    });
+    // ack=1：把当前版本记为「已读」，下次只提示真正的新变化
+    if (u.searchParams.get('ack') === '1') {
+      const fresh = loadOrders();
+      const r2 = fresh.find(o => o.notifyToken === nt);
+      if (r2) {
+        r2.notifyAck = {};
+        packs.forEach(pk => { if (pk.updated_at) r2.notifyAck[pk.packId] = pk.updated_at; });
+        r2.notifyAckAt = new Date().toISOString();
+        saveOrders(fresh);
+      }
+    }
+    return sendJSON(res, 200, {
+      ok: true, orderId: rec.orderId,
+      snapshot: (cat.stats && cat.stats.snapshot) || null,
+      hasUpdate: changed > 0, changedCount: changed,
+      packs,
+      bundleUrl: rec.bundleToken ? '/download-all/' + rec.bundleToken : null,
+    });
   }
 
   // 卖家核账（个人收款码：核到账后放行）；必须带 ADMIN_TOKEN 才允许，防买家自助解锁
@@ -270,6 +402,8 @@ http.createServer(async (req, res) => {
   }
 
   // ── 一次性下载 /download/<token>?fmt= ──
+  // 永久有效：token 存于订单不过期，且每次都读当前磁盘上的最新包文件，
+  // 因此「一次购买 = 终身免费更新」（每日重建覆盖同 id 文件后，老链接自动拿到新版）。
   if (/^\/download\//.test(p)) {
     const dlToken = p.split('/')[2];
     // 老单：rec.dlToken；购物车多包单：rec.downloads[].url
@@ -279,17 +413,23 @@ http.createServer(async (req, res) => {
       const hit = (o.downloads || []).find(d => d.url === '/download/' + dlToken);
       if (hit) { rec = o; packId = hit.packId; break; }
     }
-    if (!rec) return sendJSON(res, 404, { error: 'invalid or expired download link' });
+    // 必须已付款：防止未核账/已撤销订单凭 token 下载
+    if (!rec || rec.status !== 'paid') return sendJSON(res, 404, { error: 'invalid or expired download link' });
     const pack = findPack(packId);
     // 字幕包只有 JSON；即便传了 fmt=m3u8 也强制回 json
     const fmt = (pack && pack.kind === 'subtitle') ? 'json'
       : (u.searchParams.get('fmt') === 'm3u8' ? 'm3u8' : 'json');
     const file = path.join(PACKAGES, packId + '.' + fmt);
     if (!fs.existsSync(file)) return sendJSON(res, 404, { error: 'pack file missing: ' + packId + '.' + fmt });
+    let mtime = '';
+    try { mtime = fs.statSync(file).mtime.toISOString(); } catch (e) {}
     res.writeHead(200, {
       'Content-Type': MIME[fmt === 'm3u8' ? '.m3u8' : '.json'],
       'Content-Disposition': 'attachment; filename="' + packId + '.' + fmt + '"',
       'Access-Control-Allow-Origin': '*',
+      'Cache-Control': 'no-store',
+      'X-Pack-Id': packId,
+      'X-Pack-Updated-At': mtime,
     });
     return res.end(fs.readFileSync(file));
   }

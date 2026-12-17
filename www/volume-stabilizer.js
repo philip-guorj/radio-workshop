@@ -75,7 +75,8 @@ function updateStabilization() {
     const vars = getSharedVars();
 
     // ExoPlayer 模式：增益已由 GainAudioProcessor 在 PCM 层面处理，此处只设置用户音量
-    if (vars.isUsingExoPlayer && window.RadioPlayer) {
+    if (vars.isUsingExoPlayer && window.RadioPlayer
+        && typeof window.RadioPlayer.setVolume === 'function') {
         window.RadioPlayer.setVolume(vars.savedVolume);
         return;
     }
@@ -180,7 +181,7 @@ function applyVolumeStabilization() {
             // 注意：原生 resetGain() 会重新启用 AGC（导致关不掉），必须用 setGainDb(0) 关 AGC 且增益归 1
             if (window.RadioPlayer.enableAGC) window.RadioPlayer.enableAGC(false);
             if (window.RadioPlayer.setGainDb) window.RadioPlayer.setGainDb(0);
-            window.RadioPlayer.setVolume(vol);
+            if (typeof window.RadioPlayer.setVolume === 'function') window.RadioPlayer.setVolume(vol);
         } else if (typeof gainNode !== 'undefined' && gainNode && typeof audioContext !== 'undefined' && audioContext) {
             gainNode.gain.setValueAtTime(vol, audioContext.currentTime);
         }

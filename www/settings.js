@@ -158,6 +158,24 @@
     window.RW_SOURCES = SOURCES;
     window.RW_SRC_OPEN_EXTERNAL = openExternal;
 
+    // 「电台来源」面板里的本地电台数量：异步取 LocalDB 计数，失败不阻塞面板
+    function fillSourcesCount(el) {
+        if (!el) return;
+        function num(n) { return Number(n || 0).toLocaleString('en-US'); }
+        if (!window.LocalDB || typeof window.LocalDB.count !== 'function') {
+            el.textContent = _srcText('rwSrcLocalCountEmpty', '本地电台库：0 台 · 可先导入一份清单');
+            return;
+        }
+        el.textContent = '…';
+        window.LocalDB.count().then(function (n) {
+            el.textContent = n
+                ? _srcText('rwSrcLocalCount', '本地电台库：{n} 台').replace('{n}', num(n))
+                : _srcText('rwSrcLocalCountEmpty', '本地电台库：0 台 · 可先导入一份清单');
+        }).catch(function () {
+            el.textContent = _srcText('rwSrcLocalCountEmpty', '本地电台库：0 台 · 可先导入一份清单');
+        });
+    }
+
     window.showSourcesPanel = function() {
         // 用 DOM 查询判断是否已打开（闭包变量 sourcesOverlay 可能被 gesture-handler
         // 的全局关闭器 remove 掉而没置 null，导致 stale 引用；以 DOM 实际状态为准）。
@@ -196,6 +214,16 @@
         title.textContent = _srcText('sourcesPanelTitle', '电台来源');
         panel.appendChild(closeBtn);
         panel.appendChild(title);
+
+        // 本地电台数量：让用户先知道库里有多少台，再决定是补充来源还是重复导入
+        var countEl = document.createElement('div');
+        countEl.className = 'help-item';
+        countEl.style.cssText = 'margin-bottom:10px;';
+        countEl.innerHTML = '<span class="help-item-icon">📊</span>'
+            + '<span class="help-item-text" id="rwSrcLocalCount" '
+            + 'style="color:#f0f4f8;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;"></span>';
+        panel.appendChild(countEl);
+        fillSourcesCount(countEl.querySelector('#rwSrcLocalCount'));
 
         // 描述
         var desc = document.createElement('div');
@@ -461,18 +489,19 @@
         }
     };
 
-    // ============ 隐私政策 ============
+    // ============ 用户协议 / 隐私政策 ============
 
-    // 在线地址：电台工坊官网
+    // 2026-12-08：两份文本拆分为独立页面——terms.html（用户协议）/ privacy.html（隐私政策），
+    // 各自为完整双语文档（zh/en 由页面内切换器控制），不再依赖锚点区分。
+    // legal.html 保留为索引页，legal.html#terms / #privacy 等旧链接仍可落到索引页再进入；
+    // user-agreement.html / privacy-policy.html 保留为跳转页，避免已对外公布
+    // （App Store Connect 元数据、旧邮件）的链接失效。
     if (!window.BR_PRIVACY_URL) {
-        window.BR_PRIVACY_URL = 'https://radioworkshop.ccbreeze.cloud/privacy-policy.html';
+        window.BR_PRIVACY_URL = 'https://radioworkshop.ccbreeze.cloud/privacy.html';
     }
 
-    // 用户协议（EULA）：与隐私政策同一套平台分支打开逻辑；
-    // 页面为 App 内静态页（www/user-agreement.html），线上地址与 App Store
-    // Connect 元数据可填 <https://radioworkshop.ccbreeze.cloud/user-agreement.html>
     if (!window.BR_EULA_URL) {
-        window.BR_EULA_URL = 'https://radioworkshop.ccbreeze.cloud/user-agreement.html';
+        window.BR_EULA_URL = 'https://radioworkshop.ccbreeze.cloud/terms.html';
     }
     if (!window.BR_HELP_URL) {
         window.BR_HELP_URL = 'https://radioworkshop.ccbreeze.cloud/usage-help.html';
@@ -522,13 +551,31 @@
             }
         } catch (e) { /* 无插件，降级到平台分支 */ }
 
-        if (window.RadioPlayer) {          // Android 原生壳
-            window.location.href = target;
-            return;
+        // 原生壳（Android/iOS）：用 location.href 交给系统浏览器。
+        // 早期以 window.RadioPlayer 存在与否判断原生端，但电台工坊壳内该桥不一定存在，
+        // 缺失时会落到 window.open——而 Capacitor 的 WebView 未实现 onCreateWindow，
+        // window.open 静默失效，表现为「点了没反应」。改用 Capacitor 平台判断更可靠。
+        if (settingsIsNativeShell()) {
+            try { window.location.href = target; return; } catch (e2) {}
         }
 
-        window.open(target, '_blank');     // iOS / Web
+        window.open(target, '_blank');     // Web / PWA
     };
+
+    /** 是否运行在 Capacitor 原生壳内（不依赖业务桥是否存在） */
+    function settingsIsNativeShell() {
+        try {
+            var c = window.Capacitor;
+            if (!c) return false;
+            if (typeof c.isNativePlatform === 'function') return !!c.isNativePlatform();
+            if (typeof c.getPlatform === 'function') {
+                var p = String(c.getPlatform() || '').toLowerCase();
+                return p === 'android' || p === 'ios';
+            }
+        } catch (e) {}
+        // 兜底：仍有旧版全局桥时视为原生
+        return !!window.RadioPlayer;
+    }
 
     // ============ APP 更新检查 ============
 
@@ -564,10 +611,23 @@
         try {
             if (window.RadioPlayer && typeof window.RadioPlayer.getUpdateHost === 'function') {
                 var h = String(window.RadioPlayer.getUpdateHost() || '');
-                if (/^https:\/\/[a-z0-9.-]+/i.test(h)) return h.replace(/\/+$/, '');
+                // 允许 http 仅为 debug 联调（模拟器 → 宿主机本地服务）；
+                // 安全性由热更包本身的 ECDSA 签名保证，不依赖传输层协议，
+                // 且 release 构建的桥只会返回 https 生产域。
+                if (/^https?:\/\/[a-z0-9.:-]+/i.test(h)) return h.replace(/\/+$/, '');
             }
         } catch (e) { /* 桥异常 → 回退 */ }
-        // 电台工坊：更新清单在自家域；本地开发环境（浏览器冒烟测试）走同源，避免跨域被拦
+        // 原生容器优先：Capacitor 从内置 bundle 加载时 origin 就是 https://localhost，
+        // 若沿用「localhost → 同源」的回退，清单会请求 https://localhost/app-version.json（404），
+        // 而 checkForAppUpdate 把 404 视作「无更新」—— 表现为「永远已是最新」。
+        // 这正是改造为本地 bundle 加载后「检查更新」失效的根因（2026-12-08 定位）。
+        try {
+            if (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function'
+                && window.Capacitor.isNativePlatform()) {
+                return 'https://radioworkshop.ccbreeze.cloud';
+            }
+        } catch (e) {}
+        // 浏览器：本地开发（冒烟测试）走同源，避免跨域被拦
         try {
             var host = String(location.hostname || '');
             if (host === 'localhost' || host === '127.0.0.1') return '';
@@ -622,6 +682,7 @@
         var meta = m ? (parseInt(m.getAttribute('content'), 10) || 0) : 0;
         r.serverCode = server;
         r.nativeCode = native;
+        r.metaCode = meta;   // 供诊断：needHot 的判定依据是 meta vs server，缺它无法定位「为何不热更」
         r.apkCode = apkCode;
         r.minApkCode = minApk;
         var forceApk = minApk > 0 && native < minApk;

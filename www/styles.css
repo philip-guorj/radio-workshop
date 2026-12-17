@@ -1309,11 +1309,15 @@
         /* 下载管理 — 区域标题 & 进行中 */
 
         /* ============ 帮助面板 ============ */
+        /* z-index 100001：必须高于启动导入引导层 #rwOnboarding(100000) 与认证浮层，
+           否则「电台来源」面板建在下面被完全遮挡 —— 首次点击看似无反应，
+           第二次点击才走内联兜底(999999)显现，表现为「要点两次」。
+           仍低于导入进度浮层 .rw-prog(100002)，导入过程提示不会被面板压住。 */
         .help-overlay {
             position: fixed;
             top: 0; left: 0; right: 0; bottom: 0;
             background: rgba(0,0,0,0.55);
-            z-index: 20000;
+            z-index: 100001;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -2819,6 +2823,13 @@
         .spp-rec-flag {
             color: #888; font-weight: 500;
         }
+        /* 播放热度：与 station-card-heat 同口径（clickcount → 火焰档位 + 数量），无数据不渲染 */
+        .spp-rec-heat {
+            font-size: var(--font-9);
+            color: #888;
+            line-height: 1;
+            white-space: nowrap;
+        }
         .spp-rec-dot {
             width: 7px; height: 7px; border-radius: 50%;
             flex-shrink: 0;
@@ -3763,6 +3774,38 @@
         }
         .mine-group .mine-card-title .mine-card-arrow {
             margin: 0 0 0 2px;
+        }
+        /* 导入卡标题行的本地电台数量：常驻可见，用等宽数字避免跳动 */
+        .mine-count {
+            flex: none;
+            /* 标题行是 flex 且 gap 为 0：用外边距保证与文案、箭头之间留白 */
+            margin-left: 8px;
+            margin-right: 6px;
+            padding: 3px 9px;
+            border-radius: 999px;
+            background: rgba(176, 71, 47, .10);
+            color: var(--accent, #b0472f);
+            font-size: var(--font-12);
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+            max-width: 46%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .mine-count:empty { display: none; }
+        .mine-count.is-empty {
+            background: var(--surface, rgba(15, 23, 42, .045));
+            color: var(--gray-500);
+            font-weight: 400;
+        }
+        html.br-dark-mode .mine-count {
+            background: rgba(240, 177, 132, .14);
+            color: var(--on-glass-accent, #f0b184);
+        }
+        html.br-dark-mode .mine-count.is-empty {
+            background: rgba(255, 255, 255, .08);
+            color: var(--gray-400, #9ca3af);
         }
         .mine-row-value {
             margin-left: auto;
@@ -7733,7 +7776,7 @@ html.br-dark-mode #pageHome .category-grid:not(#favGrid):not(.fav-group-grid) .s
 }
 #pageHome .recommend-grid .recommend-card-meta > :not(.q-tag):not(.recommend-card-dot),
 #pageHome .category-grid:not(#favGrid):not(.fav-group-grid) .station-card-meta > :not(.q-tag):not(.station-card-dot),
-.explore-results .category-grid .category-card-meta > :not(.q-tag):not(.category-card-dot) {
+.explore-results .category-grid .category-card-meta > :not(.q-tag):not(.category-card-dot):not(.station-card-heat) {
     display: none;
 }
 .recommend-card-meta .q-tag,
@@ -8930,6 +8973,11 @@ html.br-car-mode .pl-view.pl-embed .pl-dial-q { color: #7cc0ff; }
     transition: width .18s ease-out;
 }
 .rw-prog-fill.err { background: linear-gradient(90deg, #c0392b, #e74c3c); }
+.rw-prog-base {
+    font-size: 12px; font-weight: 600; color: var(--gray-600, #6f675e);
+    font-variant-numeric: tabular-nums; margin-bottom: 10px;
+}
+.rw-prog-base:empty { display: none; }
 .rw-prog-stats {
     font-size: 12px; color: var(--gray-500, #756c62);
     font-variant-numeric: tabular-nums; min-height: 16px;
@@ -8944,6 +8992,7 @@ html.br-car-mode .pl-view.pl-embed .pl-dial-q { color: #7cc0ff; }
 .rw-prog-btn.primary { background: var(--primary, #b0472f); color: #fff; }
 html.br-dark-mode .rw-prog-card { background: #1b1a19; color: var(--gray-100, #f9f7f4); }
 html.br-dark-mode .rw-prog-bar { background: #33302d; }
+html.br-dark-mode .rw-prog-base { color: var(--gray-300, #d8d2c9); }
 html.br-dark-mode .rw-prog-btn.ghost { color: var(--gray-400, #c2bab0); border-color: #3a3733; }
 
 /* 主列表分块渲染：底部「继续加载」提示 */
@@ -8957,3 +9006,8 @@ html.br-dark-mode .rw-prog-btn.ghost { color: var(--gray-400, #c2bab0); border-c
     color: var(--gray-700, #4c463f); font-size: 13px; min-height: 40px;
 }
 html.br-dark-mode .rw-more button { border-color: #3a3733; color: var(--gray-300, #dcd7cf); }
+
+/* 站→App 更新横幅：仅未 hidden 时显示。
+   不能把 display:flex 写进元素内联样式——内联会覆盖 [hidden]{display:none}，
+   导致横幅隐藏后仍残留一条空红色横条（见 index.html #rwUpdateBanner 注释）。 */
+#rwUpdateBanner:not([hidden]) { display: flex; }

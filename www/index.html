@@ -26,24 +26,24 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="电台工坊">
     <meta name="mobile-web-app-capable" content="yes">
-    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=0.18.26">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=0.18.38">
     <!-- P0.1 iPhone Duo：通用兜底启动图（无 media，全设备匹配；置于精确组之前，Apple「多匹配取靠后者」规则保证精确设备仍用精确图；未列新设备落 428×926@3x 兜底，零新资源） -->
-    <link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1170x2532.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1125x2436.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1080x2340.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-828x1792.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-750x1334.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1284x2778.png?v=0.18.26">
-    <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1179x2556.png?v=0.18.26">
+    <link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1170x2532.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1125x2436.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1080x2340.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-828x1792.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)" href="icons/splash-750x1334.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1284x2778.png?v=0.18.38">
+    <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="icons/splash-1179x2556.png?v=0.18.38">
     <meta name="description" content="电台工坊 - 自建电台信息工具">
-    <meta name="version" content="0.18.26">
-    <meta name="app-version-code" content="45">
+    <meta name="version" content="0.18.38">
+    <meta name="app-version-code" content="57">
     <title>电台工坊</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.18.26&sb=rw">
+    <link id="manifestLink" rel="manifest" href="manifest.json?v=0.18.38&sb=rw">
     <script>
         // 全局 JS 错误捕获（用于诊断闪退）
         window.onerror = function(msg, url, line, col, err) {
@@ -165,70 +165,81 @@
          - 已桩掉：api-manager / local-db（由 rw-local*.js 提供同名全局）
     -->
     <!-- 启动提速：hls.js(530KB) 不在首屏加载，由 station-hls.js 的 _ensureHlsLoaded() 按需拉取。 -->
-    <script src="engine/sqlite-schema.js?v=0.18.26"></script>
-    <script src="engine/station-store.js?v=0.18.26"></script>
-    <script src="engine/m3u-parse.js?v=0.18.26"></script>
-    <script src="engine/batch-parse.js?v=0.18.26"></script>
-    <script src="engine/stream-diagnose.js?v=0.18.26"></script>
-    <script src="rw-local.js?v=0.18.26"></script>
-    <script src="rw-local-db.js?v=0.18.26"></script>
-    <script src="rw-bridge.js?v=0.18.26"></script>
+    <script src="engine/sqlite-schema.js?v=0.18.38"></script>
+    <script src="engine/station-store.js?v=0.18.38"></script>
+    <script src="engine/m3u-parse.js?v=0.18.38"></script>
+    <script src="engine/batch-parse.js?v=0.18.38"></script>
+    <script src="engine/stream-diagnose.js?v=0.18.38"></script>
+    <script src="rw-local.js?v=0.18.38"></script>
+    <script src="rw-local-db.js?v=0.18.38"></script>
+    <script src="rw-latency.js?v=0.18.38"></script>
+    <script src="rw-bridge.js?v=0.18.38"></script>
+    <script src="rw-notify.js?v=0.18.38"></script>
 
-    <script defer src="proxy-config.js?v=0.18.26"></script>
-    <script defer src="stream-router.js?v=0.18.26"></script>
-    <script defer src="audio-prefetch.js?v=0.18.26"></script>
-    <script defer src="event-bus.js?v=0.18.26"></script>
-    <script defer src="i18n-manager.js?v=0.18.26"></script>
-    <script defer src="safe-sources.js?v=0.18.26"></script>
-    <script defer src="language-prefs.js?v=0.18.26"></script>
-    <script defer src="audio-context.js?v=0.18.26"></script>
-    <script defer src="visualization.js?v=0.18.26"></script>
-    <script defer src="volume-stabilizer.js?v=0.18.26"></script>
-    <script defer src="station-hls.js?v=0.18.26"></script>
-    <script defer src="station-util.js?v=0.18.26"></script>
-    <script defer src="station-state.js?v=0.18.26"></script>
-    <script defer src="modules/player-core.js?v=0.18.26"></script>
-    <script defer src="install-hint.js?v=0.18.26"></script>
-    <script defer src="quality-tiers.js?v=0.18.26"></script>
-    <script defer src="station-media.js?v=0.18.26"></script>
-    <script defer src="station-player-page.js?v=0.18.26"></script>
-    <script defer src="station-data.js?v=0.18.26"></script>
-    <script defer src="station-share.js?v=0.18.26"></script>
-    <script defer src="widget-station-sync.js?v=0.18.26"></script>
-    <script defer src="query-en.js?v=0.18.26"></script>
-    <script defer src="station-categories.js?v=0.18.26"></script>
-    <script defer src="station-categories-1.js?v=0.18.26"></script>
-    <script defer src="station-categories-2.js?v=0.18.26"></script>
-    <script defer src="station-categories-3.js?v=0.18.26"></script>
-    <script defer src="favicon-resolver.js?v=0.18.26"></script>
-    <script defer src="station-renderer.js?v=0.18.26"></script>
-    <script defer src="station-favorites.js?v=0.18.26"></script>
-    <script defer src="station-groups.js?v=0.18.26"></script>
-    <script defer src="sleep-timer.js?v=0.18.26"></script>
-    <script defer src="settings.js?v=0.18.26"></script>
-    <script defer src="rw-config.js?v=0.18.26"></script>
-    <script defer src="rw-iap.js?v=0.18.26"></script>
-    <script defer src="rw-license.js?v=0.18.26"></script>
-    <script defer src="subtitle-client.js?v=0.18.26"></script>
-    <script defer src="rw-subtitle.js?v=0.18.26"></script>
-    <script defer src="mine-page.js?v=0.18.26"></script>
-    <script defer src="gesture-handler.js?v=0.18.26"></script>
-    <script defer src="longpress-favorite.js?v=0.18.26"></script>
-    <script defer src="page-router.js?v=0.18.26"></script>
-    <script defer src="station-history.js?v=0.18.26"></script>
-    <script defer src="playlists_data.js?v=0.18.26"></script>
-    <script defer src="data-saver.js?v=0.18.26"></script>
+    <script defer src="proxy-config.js?v=0.18.38"></script>
+    <script defer src="stream-router.js?v=0.18.38"></script>
+    <script defer src="audio-prefetch.js?v=0.18.38"></script>
+    <script defer src="event-bus.js?v=0.18.38"></script>
+    <script defer src="i18n-manager.js?v=0.18.38"></script>
+    <script defer src="safe-sources.js?v=0.18.38"></script>
+    <script defer src="language-prefs.js?v=0.18.38"></script>
+    <script defer src="audio-context.js?v=0.18.38"></script>
+    <script defer src="visualization.js?v=0.18.38"></script>
+    <script defer src="volume-stabilizer.js?v=0.18.38"></script>
+    <script defer src="station-hls.js?v=0.18.38"></script>
+    <script defer src="station-util.js?v=0.18.38"></script>
+    <script defer src="station-state.js?v=0.18.38"></script>
+    <script defer src="modules/player-core.js?v=0.18.38"></script>
+    <script defer src="install-hint.js?v=0.18.38"></script>
+    <script defer src="quality-tiers.js?v=0.18.38"></script>
+    <script defer src="station-media.js?v=0.18.38"></script>
+    <script defer src="station-player-page.js?v=0.18.38"></script>
+    <script defer src="station-data.js?v=0.18.38"></script>
+    <script defer src="station-share.js?v=0.18.38"></script>
+    <script defer src="widget-station-sync.js?v=0.18.38"></script>
+    <script defer src="query-en.js?v=0.18.38"></script>
+    <script defer src="station-categories.js?v=0.18.38"></script>
+    <script defer src="station-categories-1.js?v=0.18.38"></script>
+    <script defer src="station-categories-2.js?v=0.18.38"></script>
+    <script defer src="station-categories-3.js?v=0.18.38"></script>
+    <script defer src="favicon-resolver.js?v=0.18.38"></script>
+    <script defer src="station-renderer.js?v=0.18.38"></script>
+    <script defer src="station-favorites.js?v=0.18.38"></script>
+    <script defer src="station-groups.js?v=0.18.38"></script>
+    <script defer src="sleep-timer.js?v=0.18.38"></script>
+    <script defer src="settings.js?v=0.18.38"></script>
+    <script defer src="rw-config.js?v=0.18.38"></script>
+    <script defer src="rw-iap.js?v=0.18.38"></script>
+    <script defer src="rw-license.js?v=0.18.38"></script>
+    <script defer src="subtitle-client.js?v=0.18.38"></script>
+    <script defer src="rw-subtitle.js?v=0.18.38"></script>
+    <script defer src="mine-page.js?v=0.18.38"></script>
+    <!-- 自动热更：心跳 + 静默检查 + 后台下载（仅 Android 原生；浏览器/iOS 自动跳过） -->
+    <script defer src="rw-hot-auto.js?v=0.18.38"></script>
+    <script defer src="gesture-handler.js?v=0.18.38"></script>
+    <script defer src="longpress-favorite.js?v=0.18.38"></script>
+    <script defer src="page-router.js?v=0.18.38"></script>
+    <script defer src="station-history.js?v=0.18.38"></script>
+    <script defer src="playlists_data.js?v=0.18.38"></script>
+    <script defer src="data-saver.js?v=0.18.38"></script>
     <script>
         // ============ showStatusMsg - 已禁用（所有状态栏消息直接忽略）============
         window.showStatusMsg = function() {};
         // ============ Toast 通知 - 已禁用（产品决定：弹出式通知不再展示，保留函数签名兼容调用方）============
         window.showToast = function() {};
     </script>
-    <link rel="stylesheet" href="styles.css?v=0.18.26&sb=rw">
+    <link rel="stylesheet" href="styles.css?v=0.18.38&sb=rw">
 
 
 </head>
 <body>
+<!-- 站→App 更新提示：仅当已绑定订单且所购包有新版本时显示（rw-notify.js 控制）
+     注意：display 不写在 style 里，改由 styles.css 的 `#rwUpdateBanner:not([hidden])`
+     提供 flex。内联 display 会覆盖 [hidden]{display:none}，导致横幅逻辑上已隐藏
+     （hidden=true、内容为空）却仍留一条空红色横条在页面顶部。 -->
+<div id="rwUpdateBanner" hidden style="position:fixed;left:8px;right:8px;top:calc(env(safe-area-inset-top, 0px) + 8px);
+     z-index:9998;align-items:center;gap:8px;padding:9px 12px;background:#b0472f;color:#fff;
+     border-radius:11px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.18)"></div>
 <!-- RW 首次启动空库引导：无任何内置电台，必须先导入清单。用户点按钮才弹文件选择器
      （浏览器/WebView 要求 input.click() 由用户手势触发）；?skipOnboarding=1 供自动化测试跳过。 -->
 <div id="rwOnboarding" class="rw-onboard" style="display:flex;">
@@ -248,6 +259,8 @@
     <div class="rw-prog-card" role="dialog" aria-modal="true" aria-labelledby="rwProgTitle">
         <div class="rw-prog-title" id="rwProgTitle">正在导入…</div>
         <div class="rw-prog-phase" id="rwProgPhase">准备中</div>
+        <!-- 本地电台数量：导入前显示当前库量，导入后显示「原有 → 导入后」 -->
+        <div class="rw-prog-base" id="rwProgBase" aria-live="polite"></div>
         <div class="rw-prog-bar"><div class="rw-prog-fill" id="rwProgFill"></div></div>
         <div class="rw-prog-stats" id="rwProgStats"></div>
         <div class="rw-prog-actions">
@@ -331,27 +344,17 @@
                             <span class="mine-acct-name" id="rwImportTitle" data-i18n="rwImportTitle">📥 导入电台清单</span>
                             <span class="mine-acct-sub" id="rwImportSub" data-i18n="rwImportSub" style="font-size:12px;color:var(--gray-500);font-weight:400;">M3U / M3U8 / JSON / CSV · 点按选择文件</span>
                         </span>
+                        <!-- 本地电台数量：标题行右侧常驻，不必展开即可看到 -->
+                        <span class="mine-count" id="rwImportCount" aria-live="polite"></span>
                         <span class="mine-card-arrow">▸</span>
                     </div>
                     <div class="mine-card-body" id="rwImportInfo">
-                        <div id="rwImportStats" data-i18n="rwImportStatsLoading" style="font-size:12px;color:var(--gray-500);margin-bottom:8px;">本地电台库：加载中…</div>
-                        <button type="button" id="rwPickFileBtn" onclick="if(window.rwPickImportFile)window.rwPickImportFile()" style="width:100%;padding:11px;margin-bottom:8px;background:#b0472f;color:#fff;border:none;border-radius:9px;font-size:14px;font-weight:600;">📥 导入电台</button>
-                        <button type="button" id="rwSourcesBtn" onclick="(function(){window.rwOpenSourcesSmart ? window.rwOpenSourcesSmart() : (window.showSourcesPanel ? window.showSourcesPanel() : alert('来源未加载'));})()" style="width:100%;padding:9px;margin-bottom:8px;background:transparent;color:var(--gray-600,#64748b);border:1px solid var(--gray-300,#d1d5db);border-radius:9px;font-size:13px;">📻 电台来源 · 目录与清单</button>
+                        <div id="rwImportStats" style="font-size:12px;color:var(--gray-500);margin-bottom:8px;">本地电台库：加载中…</div>
+                        <button type="button" id="rwPickFileBtn" data-i18n="rwPickFileBtn" onclick="if(window.rwPickImportFile)window.rwPickImportFile()" style="width:100%;padding:11px;margin-bottom:8px;background:#b0472f;color:#fff;border:none;border-radius:9px;font-size:14px;font-weight:600;">📥 导入电台</button>
+                        <button type="button" id="rwSourcesBtn" data-i18n="rwSourcesBtn" onclick="(function(){window.rwOpenSourcesSmart ? window.rwOpenSourcesSmart() : (window.showSourcesPanel ? window.showSourcesPanel() : alert('来源未加载'));})()" style="width:100%;padding:9px;margin-bottom:8px;background:transparent;color:var(--gray-600,#64748b);border:1px solid var(--gray-300,#d1d5db);border-radius:9px;font-size:13px;">📻 电台来源 · 目录与清单</button>
                         <button type="button" id="rwClearBtn" data-i18n="rwClearLibrary" onclick="if(window.rwClearLibrary)window.rwClearLibrary()" style="width:100%;padding:9px;background:transparent;color:var(--gray-500);border:1px solid var(--gray-300);border-radius:9px;font-size:13px;">清空本地电台库</button>
                     </div>
                     <input type="file" id="rwImportFile" accept=".m3u,.m3u8,.json,.csv,.txt" style="display:none;" onchange="if(window.rwImportFileChange)window.rwImportFileChange(this)">
-                </div>
-
-                <!-- 电台来源：独立入口，紧邻导入卡片下方，与「关于与支持」解耦 -->
-                <div class="mine-card" id="mineSourcesCard">
-                    <div class="mine-card-title mine-card-clickable" onclick="(function(){window.rwOpenSourcesSmart ? window.rwOpenSourcesSmart() : (window.showSourcesPanel ? window.showSourcesPanel() : null);})()">
-                        <span class="mine-card-ico" aria-hidden="true"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><line x1='2' y1='12' x2='22' y2='12'/><path d='M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'/></svg></span>
-                        <span class="mine-acct-main">
-                            <span class="mine-acct-name" id="mineSourcesTitle" data-i18n="mineSourcesTitle">📻 电台来源</span>
-                            <span class="mine-acct-sub" id="mineSourcesSub" data-i18n="mineSourcesSub" style="font-size:12px;color:var(--gray-500);font-weight:400;">官方目录 · 免费公开来源 · 点按打开</span>
-                        </span>
-                        <span class="mine-card-arrow">▸</span>
-                    </div>
                 </div>
 
                 <!-- 实时英文字幕（高级功能）
@@ -503,7 +506,7 @@
                                 <span>皇家蓝</span>
                             </div>
                         </div>
-                        <button type="button" class="mine-more-themes" id="moreThemesBtn" onclick="window._toggleMoreThemes()">更多主题</button>
+                        <button type="button" class="mine-more-themes" id="moreThemesBtn" data-i18n="moreThemes" onclick="window._toggleMoreThemes()">更多主题</button>
                     </div>
                 </div>
                 <div class="mine-card" id="mineFontSizeCard" data-mine-collapse>
@@ -600,6 +603,20 @@
         </div>
     </div>
     
+
+                    <!-- 包更新（站→App 消息）：置于「关于与支持」上方，与购买/下载相关操作聚拢。
+                         默认为折叠态：与「我的」页其他栏目一致，进入页面时不展开正文。 -->
+                    <div class="mine-card" id="rwNotifyCard" data-mine-collapse data-mine-collapsed="1">
+                        <div class="mine-card-title mine-title-row">
+                            <span class="mine-card-ico" aria-hidden="true">🔔</span>
+                            <span class="mine-acct-main">
+                                <span class="mine-acct-name" id="rwNotifyTitle" data-i18n="rwNotifyTitle">包更新</span>
+                                <span class="mine-acct-sub" id="rwNotifySub" data-i18n="rwNotifySub" style="font-size:12px;color:var(--gray-500);font-weight:400;">绑定订单后自动检查更新</span>
+                            </span>
+                            <span class="mine-card-arrow">▸</span>
+                        </div>
+                        <div class="mine-card-body" id="rwNotifyBody"></div>
+                    </div>
 
                     <!-- 关于与支持 -->
                     <div class="mine-card" id="mineGroupAboutCard" data-mine-collapse>
@@ -910,9 +927,13 @@
 
             // 首次加载后通知原生层当前语言的应用名（等待桥接初始化）
             setTimeout(function() {
-                if (window.RadioPlayer) {
-                    window.RadioPlayer.setAppName(t('appTitle'));
-                }
+                // 桥方法可能因版本差异缺失：此处必须自我保护，
+                // 否则未捕获异常会中断同一脚本块后续的初始化逻辑。
+                try {
+                    if (window.RadioPlayer && typeof window.RadioPlayer.setAppName === 'function') {
+                        window.RadioPlayer.setAppName(t('appTitle'));
+                    }
+                } catch (e) { /* 旧版 APK 无此方法 */ }
             }, 800);
 
             // 检查 APP 更新（对比 app-version.json 版本号），LocalStorage 防重复
@@ -973,7 +994,7 @@
             // 原生环境 hostname=localhost 不会注册 SW；本地预览同样跳过避免缓存干扰开发。
             if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1'
                 && !(window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())) {
-                navigator.serviceWorker.register('sw.js?v=0.18.26', { scope: './', updateViaCache: 'none' })
+                navigator.serviceWorker.register('sw.js?v=0.18.38', { scope: './', updateViaCache: 'none' })
                     .then(function(reg) {
                         console.log('[SW] 注册成功, scope:', reg.scope);
                     })

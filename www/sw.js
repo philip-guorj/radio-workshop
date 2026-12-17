@@ -13,7 +13,7 @@
  */
 'use strict';
 
-var CACHE_VERSION = 'v46'; // 与 App 版本同步：发版必须改这里，旧缓存整批失效
+var CACHE_VERSION = 'v49'; // 与 App 版本同步：发版必须改这里，旧缓存整批失效
 var CACHE_NAME = 'rw-shell-' + CACHE_VERSION;
 
 // 首屏最小集：这些是解析首帧前必须有的文件，install 时一次性预取。

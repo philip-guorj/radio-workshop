@@ -1446,14 +1446,18 @@
         var content = document.createElement('div');
         content.style.cssText = 'font-size:14px;line-height:1.7;color:var(--gray-700);';
         // 使用 i18n 翻译构建内容（章节配置数组驱动；新增/调整条目只需改 i18n key + 此数组）
+        // 分节归属：qs 为问答编号。
+        // 28「如何停止播放」与 30「音量稳定在哪里开关」原误置于 sec7（关于与支持），
+        // 二者实属播放行为与播放设置，归入 sec2「播放与控制」——紧跟「如何定时关闭」之后，
+        // 因为 28 的答案本身涉及定时关闭，30 的路径也在「播放设置」内。
         var HELP_SECTIONS = [
             { sec: 'helpSec1', qs: [1, 2] },
-            { sec: 'helpSec2', qs: [3, 4, 5, 6, 7, 8, 9] },
+            { sec: 'helpSec2', qs: [3, 4, 5, 6, 7, 8, 9, 28, 30] },
             { sec: 'helpSec3', qs: [10, 11, 12, 13] },
             { sec: 'helpSec4', qs: [14, 15, 16] },
             { sec: 'helpSec5', qs: [17, 18, 19] },
             { sec: 'helpSec6', qs: [20, 21, 22, 23, 24] },
-            { sec: 'helpSec7', qs: [25, 26, 27, 28, 29, 30] }
+            { sec: 'helpSec7', qs: [25, 26, 27, 29] }
         ];
         // 1596：开通方式随平台不同，必须按平台选答案键——
         // iOS 走 App Store 订阅；Play 版走 Google Play 订阅；Android（非 Play）/Web 走微信扫码。
@@ -1786,6 +1790,14 @@
         // 用户自选文字大小：读档位写 --font-scale，再渲染卡片按钮选中态
         _applyFontSizeScale();
         _renderFontSizeCard();
+        // 语言切换后重绘：字号说明由 t('mineFontSizeDesc') 现取，不重绘会停留在旧语言
+        try {
+            if (window.eventBus && typeof window.eventBus.on === 'function') {
+                window.eventBus.on('language-changed', function () {
+                    try { _renderFontSizeCard(); } catch (e) {}
+                });
+            }
+        } catch (e) {}
     })();
     // 紧凑视图：自选卡片一档缩小（「我的」→外观）
     // 2026-11-19：默认开启。仅当用户显式关闭（存 '0'）时才关；未设置或旧值为 '1' 均视为开。
@@ -1980,6 +1992,27 @@
 
         // 供动态重建（音量稳定卡片）后重新绑定
         window._mineCollapseApply = applyAll;
+
+        /**
+         * 程序化展开某张卡片（供深链、首页横幅「查看」等定向跳转使用）。
+         * 折叠默认值是「收起」，但用户点了「查看」这类明确指向该卡片的动作，
+         * 若仍停在收起态会显得没反应，故这里主动展开。
+         * 手风琴语义与手动点击保持一致：展开前先收起其他卡片。
+         */
+        window._mineCollapseExpand = function (cardOrId) {
+            var card = typeof cardOrId === 'string' ? document.getElementById(cardOrId) : cardOrId;
+            if (!card || !card.hasAttribute('data-mine-collapse')) return false;
+            if (!isCollapsed(card)) return true;   // 已展开，无需处理
+            var allCards = document.querySelectorAll('#pageMine .mine-card[data-mine-collapse]');
+            for (var i = 0; i < allCards.length; i++) {
+                if (allCards[i] !== card && !isCollapsed(allCards[i])) {
+                    setState(allCards[i], false, true);
+                }
+            }
+            bind(card);
+            setState(card, true);
+            return true;
+        };
         // 「我的」一级只保留 5 行：账号 + 语言 / 收听 / 外观 / 数据与关于。
         // 原卡片与 ID 全部保留，移入可键盘操作的 details 分组，避免把设置项全铺在首屏。
         function _hubText(k, fb) {

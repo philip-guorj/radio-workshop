@@ -7,9 +7,9 @@ scripts/tile-rules.json 固化的服务端口径切出：
   · 67 个探索页磁贴包（场景/音乐/内容/语言/洲）
   · 104 个国家包（audio_ok 台数 ≥ 20）
   · 104 个国家包所含台之外的「小国合集」包（<20 台的国家，统一打包）
-定价（2026-11-30 用户定稿，向上靠档）：
-  全库 ¥99 / >2000 台 ¥10 / 500–2000 台 ¥5 / 200–500 台 ¥1 /
-  100–200 台 ¥0.5 / <100 台 免费。字幕包独立定价，不按台数。
+定价（2026-12-08 用户定稿：电台包底价 1 元，向上靠档）：
+  全库 ¥99 / >2000 台 ¥10 / 500–2000 台 ¥5 / <500 台 ¥1。
+  字幕/激活码包独立定价，不按台数。
 每包标注 lossless_count（无损）与 normal_count（普通）；
 分类包（磁贴+国家）上限 2000 台，另出 1 个全库包 + 1 个 5000 台精选包。
 
@@ -20,6 +20,7 @@ scripts/tile-rules.json 固化的服务端口径切出：
 隔离：纯本地文件处理，不连 br-api、不写库；产物是离线文件，用户手动导入。
 """
 import argparse
+import datetime
 import json
 import os
 import re
@@ -32,17 +33,15 @@ PACKS = os.path.join(BASE, 'shop/packs.json')
 CATALOG = os.path.join(BASE, 'shop/catalog.json')
 OUTDIR = os.path.join(BASE, 'shop/packages')
 
-# 台数分档定价（用户 2026-11-30 定稿 + 向上靠档）
-#   <100 免费 / 100-200 ¥0.5 / 200-500 ¥1 /
-#   500-2000 ¥5（向上靠 2000 锚点）/ 2000-5000 ¥10（向上靠 5000 锚点）/ >5000 ¥99（全库）
+# 台数分档定价（用户 2026-12-08 定稿：底价 1 元 + 向上靠档）
+#   <500 台 ¥1 / 500-2000 台 ¥5（向上靠 2000 锚点）/ 2000-5000 台 ¥10（向上靠 5000 锚点）
+#   >5000 台 ¥99（全库）
 # 边界：500 归 1 元档、2000 归 5 元档、5000 归 10 元档、全库 46992 归 99。
 def price_for(n):
     if n > 5000: return 99
     if n > 2000: return 10
     if n > 500: return 5
-    if n >= 200: return 1
-    if n >= 100: return 0.5
-    return 0
+    return 1
 
 
 # 无损判定：与寰宇听风 _LOSSLESS_COND / quality_tier 同源
@@ -371,14 +370,19 @@ def main():
                 print('  warning: %s 包文件读取/重写失败: %s' % (p['id'], e))
         new_price = (p.get('price_cny', 0) if p.get('kind') in ('subtitle', 'license')
                      else price_for(pcount))
+        # 授权时长：catalog 用 license_hours 展示（count 是占位）。缺 license_hours 时
+        # 回退 license_days×24，避免历史上被剥成 None 后写入 0 台（2026-12-07 事故）。
+        lh = p.get('license_hours')
+        if lh in (None, '', 0) and p.get('license_days'):
+            lh = int(p['license_days']) * 24
         catalog_packs.append({
             'id': p['id'], 'title': p['title'], 'title_en': p.get('title_en', p['title']),
             'type': p.get('type'), 'kind': p.get('kind', 'stations'), 'group': keep_group(p),
             'category': p.get('category'), 'category_en': p.get('category_en', p.get('category')),
             'price_cny': new_price, 'desc': p.get('desc', ''),
             'desc_en': p.get('desc_en', p.get('desc', '')),
-            'count': pcount, **qcount,
-            'license_type': p.get('license_type'), 'license_hours': p.get('license_hours'),
+            **qcount, 'count': pcount,
+            'license_type': p.get('license_type'), 'license_hours': lh,
             'commercial_sensitivity': p.get('commercial_sensitivity', 'normal'),
             'files': ['packages/%s.m3u8' % p['id'], 'packages/%s.json' % p['id']]
             if p.get('kind') not in ('subtitle', 'license')
@@ -397,19 +401,14 @@ def main():
         g.pop('_uuid')
         catalog_packs.append({k: v for k, v in g.items() if k != 'commercial_sensitivity' or True})
 
-    # ── 价格修正（2026-11-30 用户追加）──
-    # ① 免费包（type=free）保持 ¥0；② 其余 ¥0 的包统一改 ¥0.1；
-    # ③ 音乐类包（catMusic 组 + 精选里的 classical-jazz/pop-rock）至少 ¥1。
-    MUSIC_IDS = {'classical-jazz', 'pop-rock'}
+    # ── 价格修正（2026-12-08 用户定稿：电台包底价 1 元）──
+    # ① 免费包（type=free）保持 ¥0；② 其余一律至少 ¥1。
     for p in catalog_packs:
-        is_free = p.get('type') == 'free'
-        if is_free:
+        if p.get('type') == 'free':
+            p['price_cny'] = 0
             continue
-        if p['price_cny'] == 0:
-            p['price_cny'] = 0.1
-        if p.get('group') == 'catMusic' or p['id'] in MUSIC_IDS:
-            if p['price_cny'] < 1:
-                p['price_cny'] = 1
+        if p['price_cny'] < 1:
+            p['price_cny'] = 1
 
     # 写 packs.json（保留原结构 + 新增 pack 条目，去掉 count/files 由 catalog 承担）
     packs_out = []
@@ -417,8 +416,35 @@ def main():
         packs_out.append({k: v for k, v in p.items() if k not in ('count', 'files')})
     with open(PACKS, 'w', encoding='utf-8') as f:
         json.dump({'shop': old['shop'], 'master': 'shop/master/rw-full.json', 'packs': packs_out}, f, ensure_ascii=False, indent=2)
+
+    # ── 动态统计（商店首屏数字锚点 hero stats 用）──
+    # 口径：master 全池（audio_ok=TRUE AND is_active=TRUE 的导出快照）
+    #   stations  = 池内总台数
+    #   countries = 去重 countrycode（排除空与 XX）
+    #   lossless  = is_lossless() 同口径（≥320k 或 FLAC/ALAC/WAV，排除视频编码）
+    #   languages = 去重语言代码（languagecodes 逗号拆分）
+    _codes, _ccs, _lossless = set(), set(), 0
+    for s in stations:
+        cc = str(s.get('countrycode') or '').upper()
+        if cc and cc != 'XX':
+            _ccs.add(cc)
+        for c in str(s.get('languagecodes') or '').split(','):
+            c = c.strip()
+            if c:
+                _codes.add(c)
+        if is_lossless(s):
+            _lossless += 1
+    stats = {
+        'snapshot': datetime.date.today().isoformat(),
+        'stations': len(stations),
+        'countries': len(_ccs),
+        'lossless': _lossless,
+        'languages': len(_codes),
+    }
+    print('stats:', stats)
+
     with open(CATALOG, 'w', encoding='utf-8') as f:
-        json.dump({'shop': old['shop'], 'packs': catalog_packs}, f, ensure_ascii=False, indent=2)
+        json.dump({'shop': old['shop'], 'stats': stats, 'packs': catalog_packs}, f, ensure_ascii=False, indent=2)
     print('✅ 生成 %d 个包（磁贴 %d + 国家 %d + 全库/精选 2 + 原有 %d）' %
           (len(catalog_packs),
            sum(1 for g in groups.values() if g.get('group') not in ('catCountry', 'featured')),

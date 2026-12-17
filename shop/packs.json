@@ -24,8 +24,8 @@
       "price_cny": 0,
       "desc": "公共广播 / 非商业 / 互联网台精选，零风险上手，感受电台工坊的导入与播放。",
       "desc_en": "A hand-picked mix of public-broadcast, non-commercial and internet stations. Zero-risk way to try import and playback in RadioWorkshop.",
-      "lossless_count": 19,
-      "normal_count": 11,
+      "lossless_count": 16,
+      "normal_count": 9,
       "license_type": null,
       "license_hours": null,
       "commercial_sensitivity": "normal"
@@ -39,7 +39,7 @@
       "group": "catContent",
       "category": "新闻",
       "category_en": "News",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "desc": "全球新闻与谈话台（低商业敏感度，版权风险相对最低）。",
       "desc_en": "World news & talk stations (low commercial sensitivity, lowest copyright exposure).",
       "lossless_count": 7,
@@ -229,7 +229,7 @@
       "category_en": "Holiday",
       "desc": "探索页「节日欢庆」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Holiday\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 129,
       "commercial_sensitivity": "normal"
@@ -245,7 +245,7 @@
       "category_en": "Workout",
       "desc": "探索页「健身运动」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Workout\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 21,
       "commercial_sensitivity": "normal"
@@ -277,7 +277,7 @@
       "category_en": "Meditation",
       "desc": "探索页「冥想内观」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Meditation\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 9,
       "normal_count": 189,
       "commercial_sensitivity": "normal"
@@ -293,7 +293,7 @@
       "category_en": "White Noise",
       "desc": "探索页「白噪静心」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"White Noise\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 22,
       "commercial_sensitivity": "normal"
@@ -309,7 +309,7 @@
       "category_en": "Sleep",
       "desc": "探索页「静夜安眠」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Sleep\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 31,
       "commercial_sensitivity": "normal"
@@ -485,7 +485,7 @@
       "category_en": "Economy",
       "desc": "探索页「财经」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Economy\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 76,
       "commercial_sensitivity": "normal"
@@ -581,7 +581,7 @@
       "category_en": "Kids",
       "desc": "探索页「儿童」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Kids\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 6,
       "normal_count": 106,
       "commercial_sensitivity": "normal"
@@ -597,7 +597,7 @@
       "category_en": "General",
       "desc": "探索页「综合」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"General\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 8,
       "normal_count": 164,
       "commercial_sensitivity": "normal"
@@ -661,7 +661,7 @@
       "category_en": "Japanese",
       "desc": "探索页「日语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Japanese\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 12,
       "normal_count": 143,
       "commercial_sensitivity": "normal"
@@ -677,7 +677,7 @@
       "category_en": "Korean",
       "desc": "探索页「韩语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Korean\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 11,
       "normal_count": 51,
       "commercial_sensitivity": "normal"
@@ -805,7 +805,7 @@
       "category_en": "Persian",
       "desc": "探索页「波斯语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Persian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 28,
       "commercial_sensitivity": "normal"
@@ -821,7 +821,7 @@
       "category_en": "Vietnamese",
       "desc": "探索页「越南语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Vietnamese\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 69,
       "commercial_sensitivity": "normal"
@@ -837,7 +837,7 @@
       "category_en": "Thai",
       "desc": "探索页「泰语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Thai\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 13,
       "normal_count": 72,
       "commercial_sensitivity": "normal"
@@ -949,7 +949,7 @@
       "category_en": "Tamil",
       "desc": "探索页「泰米尔语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Tamil\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 5,
       "normal_count": 168,
       "commercial_sensitivity": "normal"
@@ -965,7 +965,7 @@
       "category_en": "Turkish",
       "desc": "探索页「土耳其语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Turkish\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 10,
       "normal_count": 167,
       "commercial_sensitivity": "normal"
@@ -981,7 +981,7 @@
       "category_en": "Ukrainian",
       "desc": "探索页「乌克兰语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Ukrainian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 44,
       "normal_count": 105,
       "commercial_sensitivity": "normal"
@@ -997,7 +997,7 @@
       "category_en": "Hungarian",
       "desc": "探索页「匈牙利语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Hungarian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 13,
       "normal_count": 165,
       "commercial_sensitivity": "normal"
@@ -1013,7 +1013,7 @@
       "category_en": "Indonesian",
       "desc": "探索页「印尼语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Indonesian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 129,
       "commercial_sensitivity": "normal"
@@ -1029,7 +1029,7 @@
       "category_en": "Czech",
       "desc": "探索页「捷克语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Czech\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 5,
       "normal_count": 135,
       "commercial_sensitivity": "normal"
@@ -1045,7 +1045,7 @@
       "category_en": "Croatian",
       "desc": "探索页「克罗地亚语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Croatian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 5,
       "normal_count": 107,
       "commercial_sensitivity": "normal"
@@ -1061,7 +1061,7 @@
       "category_en": "Bulgarian",
       "desc": "探索页「保加利亚语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Bulgarian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 14,
       "normal_count": 79,
       "commercial_sensitivity": "normal"
@@ -1077,7 +1077,7 @@
       "category_en": "Bosnian",
       "desc": "探索页「波斯尼亚语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Bosnian\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 82,
       "commercial_sensitivity": "normal"
@@ -1093,7 +1093,7 @@
       "category_en": "Akan",
       "desc": "探索页「阿坎语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Akan\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 49,
       "commercial_sensitivity": "normal"
@@ -1109,7 +1109,7 @@
       "category_en": "Swahili",
       "desc": "探索页「斯瓦希里语」磁贴同口径筛选，按热度与质量排序；下载后导入电台工坊 App 即可收听。",
       "desc_en": "Same filter as the \"Swahili\" tile in Explore, sorted by popularity and quality. Import into RadioWorkshop.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 26,
       "commercial_sensitivity": "normal"
@@ -1783,7 +1783,7 @@
       "category_en": "Bosnia and Herzegovina",
       "desc": "波黑（BA）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Bosnia and Herzegovina (BA), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 11,
       "normal_count": 180,
       "commercial_sensitivity": "normal"
@@ -1800,7 +1800,7 @@
       "category_en": "Peru",
       "desc": "秘鲁（PE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Peru (PE), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 12,
       "normal_count": 172,
       "commercial_sensitivity": "normal"
@@ -1817,7 +1817,7 @@
       "category_en": "Croatia",
       "desc": "克罗地亚（HR）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Croatia (HR), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 21,
       "normal_count": 143,
       "commercial_sensitivity": "normal"
@@ -1834,7 +1834,7 @@
       "category_en": "Sweden",
       "desc": "瑞典（SE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Sweden (SE), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 7,
       "normal_count": 149,
       "commercial_sensitivity": "normal"
@@ -1851,7 +1851,7 @@
       "category_en": "New Zealand",
       "desc": "新西兰（NZ）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from New Zealand (NZ), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 154,
       "commercial_sensitivity": "normal"
@@ -1868,7 +1868,7 @@
       "category_en": "South Africa",
       "desc": "南非（ZA）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from South Africa (ZA), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 5,
       "normal_count": 147,
       "commercial_sensitivity": "normal"
@@ -1885,7 +1885,7 @@
       "category_en": "Venezuela",
       "desc": "委内瑞拉（VE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Venezuela (VE), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 137,
       "commercial_sensitivity": "normal"
@@ -1902,7 +1902,7 @@
       "category_en": "Taiwan, Province of China",
       "desc": "中国台湾（TW）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Taiwan, Province of China (TW), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 136,
       "commercial_sensitivity": "normal"
@@ -1919,7 +1919,7 @@
       "category_en": "Denmark",
       "desc": "丹麦（DK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Denmark (DK), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 6,
       "normal_count": 126,
       "commercial_sensitivity": "normal"
@@ -1936,7 +1936,7 @@
       "category_en": "Ecuador",
       "desc": "Ecuador（EC）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Ecuador (EC), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 127,
       "commercial_sensitivity": "normal"
@@ -1953,7 +1953,7 @@
       "category_en": "Ireland",
       "desc": "爱尔兰（IE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Ireland (IE), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 12,
       "normal_count": 114,
       "commercial_sensitivity": "normal"
@@ -1970,7 +1970,7 @@
       "category_en": "Norway",
       "desc": "挪威（NO）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Norway (NO), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 105,
       "commercial_sensitivity": "normal"
@@ -1987,7 +1987,7 @@
       "category_en": "Slovenia",
       "desc": "斯洛文尼亚（SI）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Slovenia (SI), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 6,
       "normal_count": 98,
       "commercial_sensitivity": "normal"
@@ -2004,7 +2004,7 @@
       "category_en": "Uganda",
       "desc": "Uganda（UG）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Uganda (UG), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 102,
       "commercial_sensitivity": "normal"
@@ -2021,7 +2021,7 @@
       "category_en": "Finland",
       "desc": "芬兰（FI）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Finland (FI), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 10,
       "normal_count": 91,
       "commercial_sensitivity": "normal"
@@ -2038,7 +2038,7 @@
       "category_en": "Uruguay",
       "desc": "乌拉圭（UY）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Uruguay (UY), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 4,
       "normal_count": 97,
       "commercial_sensitivity": "normal"
@@ -2055,7 +2055,7 @@
       "category_en": "Israel",
       "desc": "以色列（IL）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Israel (IL), sorted by popularity and quality.",
-      "price_cny": 0.5,
+      "price_cny": 1,
       "lossless_count": 6,
       "normal_count": 94,
       "commercial_sensitivity": "normal"
@@ -2072,7 +2072,7 @@
       "category_en": "Slovakia",
       "desc": "斯洛伐克（SK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Slovakia (SK), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 88,
       "commercial_sensitivity": "normal"
@@ -2089,7 +2089,7 @@
       "category_en": "Dominican Republic",
       "desc": "多米尼加（DO）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Dominican Republic (DO), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 87,
       "commercial_sensitivity": "normal"
@@ -2106,7 +2106,7 @@
       "category_en": "Latvia",
       "desc": "拉脱维亚（LV）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Latvia (LV), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 7,
       "normal_count": 80,
       "commercial_sensitivity": "normal"
@@ -2123,7 +2123,7 @@
       "category_en": "Thailand",
       "desc": "泰国（TH）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Thailand (TH), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 21,
       "normal_count": 63,
       "commercial_sensitivity": "normal"
@@ -2140,7 +2140,7 @@
       "category_en": "Estonia",
       "desc": "爱沙尼亚（EE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Estonia (EE), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 14,
       "normal_count": 65,
       "commercial_sensitivity": "normal"
@@ -2157,7 +2157,7 @@
       "category_en": "Ghana",
       "desc": "Ghana（GH）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Ghana (GH), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 76,
       "commercial_sensitivity": "normal"
@@ -2174,7 +2174,7 @@
       "category_en": "Japan",
       "desc": "日本（JP）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Japan (JP), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 69,
       "commercial_sensitivity": "normal"
@@ -2191,7 +2191,7 @@
       "category_en": "Moldova",
       "desc": "Moldova（MD）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Moldova (MD), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 68,
       "commercial_sensitivity": "normal"
@@ -2208,7 +2208,7 @@
       "category_en": "Malaysia",
       "desc": "马来西亚（MY）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Malaysia (MY), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 4,
       "normal_count": 63,
       "commercial_sensitivity": "normal"
@@ -2225,7 +2225,7 @@
       "category_en": "Lithuania",
       "desc": "立陶宛（LT）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Lithuania (LT), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 9,
       "normal_count": 52,
       "commercial_sensitivity": "normal"
@@ -2242,7 +2242,7 @@
       "category_en": "Afghanistan",
       "desc": "阿富汗（AF）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Afghanistan (AF), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 57,
       "commercial_sensitivity": "normal"
@@ -2259,7 +2259,7 @@
       "category_en": "Guatemala",
       "desc": "危地马拉（GT）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Guatemala (GT), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 54,
       "commercial_sensitivity": "normal"
@@ -2276,7 +2276,7 @@
       "category_en": "Saudi Arabia",
       "desc": "沙特（SA）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Saudi Arabia (SA), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 51,
       "commercial_sensitivity": "normal"
@@ -2293,7 +2293,7 @@
       "category_en": "South Korea",
       "desc": "韩国（KR）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from South Korea (KR), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 12,
       "normal_count": 40,
       "commercial_sensitivity": "normal"
@@ -2310,7 +2310,7 @@
       "category_en": "Algeria",
       "desc": "Algeria（DZ）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Algeria (DZ), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 51,
       "commercial_sensitivity": "normal"
@@ -2327,7 +2327,7 @@
       "category_en": "Hong Kong",
       "desc": "中国香港（HK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Hong Kong (HK), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 7,
       "normal_count": 43,
       "commercial_sensitivity": "normal"
@@ -2344,7 +2344,7 @@
       "category_en": "Bolivia",
       "desc": "Bolivia（BO）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Bolivia (BO), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 49,
       "commercial_sensitivity": "normal"
@@ -2361,7 +2361,7 @@
       "category_en": "Sri Lanka",
       "desc": "斯里兰卡（LK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Sri Lanka (LK), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 4,
       "normal_count": 45,
       "commercial_sensitivity": "normal"
@@ -2378,7 +2378,7 @@
       "category_en": "Morocco",
       "desc": "Morocco（MA）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Morocco (MA), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 46,
       "commercial_sensitivity": "normal"
@@ -2395,7 +2395,7 @@
       "category_en": "Singapore",
       "desc": "新加坡（SG）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Singapore (SG), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 47,
       "commercial_sensitivity": "normal"
@@ -2412,7 +2412,7 @@
       "category_en": "Lebanon",
       "desc": "黎巴嫩（LB）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Lebanon (LB), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 45,
       "commercial_sensitivity": "normal"
@@ -2429,7 +2429,7 @@
       "category_en": "Nigeria",
       "desc": "尼日利亚（NG）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Nigeria (NG), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 47,
       "commercial_sensitivity": "normal"
@@ -2446,7 +2446,7 @@
       "category_en": "El Salvador",
       "desc": "El Salvador（SV）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from El Salvador (SV), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 45,
       "commercial_sensitivity": "normal"
@@ -2463,7 +2463,7 @@
       "category_en": "Kenya",
       "desc": "肯尼亚（KE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Kenya (KE), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 43,
       "commercial_sensitivity": "normal"
@@ -2480,7 +2480,7 @@
       "category_en": "Pakistan",
       "desc": "巴基斯坦（PK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Pakistan (PK), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 42,
       "commercial_sensitivity": "normal"
@@ -2497,7 +2497,7 @@
       "category_en": "Belarus",
       "desc": "Belarus（BY）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Belarus (BY), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 40,
       "commercial_sensitivity": "normal"
@@ -2514,7 +2514,7 @@
       "category_en": "Tunisia",
       "desc": "Tunisia（TN）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Tunisia (TN), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 40,
       "commercial_sensitivity": "normal"
@@ -2531,7 +2531,7 @@
       "category_en": "Costa Rica",
       "desc": "哥斯达黎加（CR）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Costa Rica (CR), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 39,
       "commercial_sensitivity": "normal"
@@ -2548,7 +2548,7 @@
       "category_en": "Puerto Rico",
       "desc": "Puerto Rico（PR）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Puerto Rico (PR), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 40,
       "commercial_sensitivity": "normal"
@@ -2565,7 +2565,7 @@
       "category_en": "Palestine",
       "desc": "Palestine（PS）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Palestine (PS), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 6,
       "normal_count": 32,
       "commercial_sensitivity": "normal"
@@ -2582,7 +2582,7 @@
       "category_en": "Cyprus",
       "desc": "塞浦路斯（CY）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Cyprus (CY), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 35,
       "commercial_sensitivity": "normal"
@@ -2599,7 +2599,7 @@
       "category_en": "Montenegro",
       "desc": "Montenegro（ME）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Montenegro (ME), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 3,
       "normal_count": 33,
       "commercial_sensitivity": "normal"
@@ -2616,7 +2616,7 @@
       "category_en": "North Macedonia",
       "desc": "北马其顿（MK）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from North Macedonia (MK), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 4,
       "normal_count": 30,
       "commercial_sensitivity": "normal"
@@ -2633,7 +2633,7 @@
       "category_en": "Paraguay",
       "desc": "Paraguay（PY）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Paraguay (PY), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 31,
       "commercial_sensitivity": "normal"
@@ -2650,7 +2650,7 @@
       "category_en": "Egypt",
       "desc": "埃及（EG）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Egypt (EG), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 31,
       "commercial_sensitivity": "normal"
@@ -2667,7 +2667,7 @@
       "category_en": "Albania",
       "desc": "阿尔巴尼亚（AL）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Albania (AL), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 29,
       "commercial_sensitivity": "normal"
@@ -2684,7 +2684,7 @@
       "category_en": "Jamaica",
       "desc": "牙买加（JM）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Jamaica (JM), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 29,
       "commercial_sensitivity": "normal"
@@ -2701,7 +2701,7 @@
       "category_en": "Reunion",
       "desc": "Reunion（RE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Reunion (RE), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 4,
       "normal_count": 24,
       "commercial_sensitivity": "normal"
@@ -2718,7 +2718,7 @@
       "category_en": "Kazakhstan",
       "desc": "哈萨克斯坦（KZ）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Kazakhstan (KZ), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 25,
       "commercial_sensitivity": "normal"
@@ -2735,7 +2735,7 @@
       "category_en": "Senegal",
       "desc": "Senegal（SN）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Senegal (SN), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 27,
       "commercial_sensitivity": "normal"
@@ -2752,7 +2752,7 @@
       "category_en": "Honduras",
       "desc": "Honduras（HN）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Honduras (HN), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 25,
       "commercial_sensitivity": "normal"
@@ -2769,7 +2769,7 @@
       "category_en": "Panama",
       "desc": "巴拿马（PA）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Panama (PA), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 25,
       "commercial_sensitivity": "normal"
@@ -2786,7 +2786,7 @@
       "category_en": "Vietnam",
       "desc": "越南（VN）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Vietnam (VN), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 22,
       "commercial_sensitivity": "normal"
@@ -2803,7 +2803,7 @@
       "category_en": "Azerbaijan",
       "desc": "阿塞拜疆（AZ）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Azerbaijan (AZ), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 23,
       "commercial_sensitivity": "normal"
@@ -2820,7 +2820,7 @@
       "category_en": "Iran",
       "desc": "伊朗（IR）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Iran (IR), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 22,
       "commercial_sensitivity": "normal"
@@ -2837,7 +2837,7 @@
       "category_en": "Haiti",
       "desc": "Haiti（HT）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Haiti (HT), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 22,
       "commercial_sensitivity": "normal"
@@ -2854,7 +2854,7 @@
       "category_en": "Nepal",
       "desc": "尼泊尔（NP）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Nepal (NP), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 21,
       "commercial_sensitivity": "normal"
@@ -2871,7 +2871,7 @@
       "category_en": "Ethiopia",
       "desc": "Ethiopia（ET）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Ethiopia (ET), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 20,
       "commercial_sensitivity": "normal"
@@ -2888,7 +2888,7 @@
       "category_en": "Iceland",
       "desc": "冰岛（IS）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Iceland (IS), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 20,
       "commercial_sensitivity": "normal"
@@ -2905,7 +2905,7 @@
       "category_en": "Bangladesh",
       "desc": "孟加拉国（BD）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Bangladesh (BD), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 21,
       "commercial_sensitivity": "normal"
@@ -2922,7 +2922,7 @@
       "category_en": "Georgia",
       "desc": "格鲁吉亚（GE）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Georgia (GE), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 0,
       "normal_count": 21,
       "commercial_sensitivity": "normal"
@@ -2939,7 +2939,7 @@
       "category_en": "Iraq",
       "desc": "伊拉克（IQ）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Iraq (IQ), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 1,
       "normal_count": 19,
       "commercial_sensitivity": "normal"
@@ -2956,7 +2956,7 @@
       "category_en": "Trinidad and Tobago",
       "desc": "Trinidad and Tobago（TT）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from Trinidad and Tobago (TT), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 18,
       "commercial_sensitivity": "normal"
@@ -2973,7 +2973,7 @@
       "category_en": "The United States Minor Outlying Islands",
       "desc": "The United States Minor Outlying Islands（UM）可出声电台，按热度与质量排序。",
       "desc_en": "Audio-verified stations from The United States Minor Outlying Islands (UM), sorted by popularity and quality.",
-      "price_cny": 0.1,
+      "price_cny": 1,
       "lossless_count": 2,
       "normal_count": 18,
       "commercial_sensitivity": "normal"

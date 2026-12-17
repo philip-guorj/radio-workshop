@@ -14,13 +14,13 @@ mkdir -p "$DEST"
 
 SRV=$(grep -E '^BR_SSH_SERVER=' "$ENV" | cut -d= -f2- | tr -d '\r')
 USR=$(grep -E '^BR_SSH_USER=' "$ENV" | cut -d= -f2- | tr -d '\r')
-PASS=$(grep -E '^BR_SSH_PASSWORD=' "$ENV" | cut -d= -f2- | tr -d '\r')
-[ -n "$SRV" ] && [ -n "$USR" ] && [ -n "$PASS" ] || { echo "缺凭据（$ENV）"; exit 1; }
+# 认证已改为 SSH 密钥（~/.ssh/config → 43.156.54.117 → rw-server），不再读取密码
+[ -n "$SRV" ] && [ -n "$USR" ] || { echo "缺凭据（$ENV）"; exit 1; }
 
-SSHOPTS=(-o StrictHostKeyChecking=no -o PubkeyAuthentication=no -o PreferredAuthentications=password -o ConnectTimeout=30)
+SSHOPTS=(-o StrictHostKeyChecking=no -o ConnectTimeout=30)
 
 list_remote() {
-  sshpass -p "$PASS" ssh "${SSHOPTS[@]}" "$USR@$SRV" \
+  ssh "${SSHOPTS[@]}" "$USR@$SRV" \
     "ls -1 /home/ubuntu/server-backups/$1 2>/dev/null" 2>/dev/null
 }
 
@@ -32,7 +32,7 @@ for pat in 'www-*.tar.gz' 'db-*.sql.gz' 'config-*.tar.gz' 'crontab-ubuntu-*.txt'
     base=$(basename "$f")
     if [ ! -f "$DEST/$base" ]; then
       echo "  拉取 $base"
-      if sshpass -p "$PASS" scp "${SSHOPTS[@]}" "$USR@$SRV:/home/ubuntu/server-backups/$base" "$DEST/$base" 2>/dev/null; then
+      if scp "${SSHOPTS[@]}" "$USR@$SRV:/home/ubuntu/server-backups/$base" "$DEST/$base" 2>/dev/null; then
         echo "    ✓ $(du -h "$DEST/$base" | cut -f1)"
       else
         echo "    ✗ 拉取失败 $base"

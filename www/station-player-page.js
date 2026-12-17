@@ -160,8 +160,8 @@
             let dotCls = 'dot-gray';
             if (isOnline) {
                 // 按全站延迟分位着色；未测到延迟（delayMs=0）落灰，不冒充"很慢"
-                if (delayMs > 0 && delayMs < delayStats.p33) dotCls = 'dot-green';
-                else if (delayMs >= delayStats.p33 && delayMs < delayStats.p66) dotCls = 'dot-orange';
+                if (delayMs > 0 && delayMs <= delayStats.p33) dotCls = 'dot-green';
+                else if (delayMs > delayStats.p33 && delayMs <= delayStats.p66) dotCls = 'dot-orange';
                 else if (delayMs > 0) dotCls = 'dot-red';
                 else dotCls = 'dot-gray';
             } else if (isFresh && (st.lastcheckok === false || st.lastcheckok === 0)) {
@@ -169,12 +169,18 @@
             }
             const dotTitle = (window.t ? window.t('delay') : '延迟') + ': ' + (delayMs > 0 ? delayMs + 'ms' : '--');
             var flagText = st.countrycode || st.country ? (st.countrycode || st.country || '').substring(0, 2).toUpperCase() : '';
+            // 播放热度：与首页/探索页同一套 clickcount → 火焰档位 + 格式化点击量；无数据不渲染
+            var _clicks = st.clickcount || st.cl || 0;
+            var _heatHtml = (_clicks > 0 && typeof window.heatLevel === 'function' && typeof window.formatClicks === 'function')
+                ? '<span class="spp-rec-heat" title="' + (window.t ? window.t('clicks') : '点击量') + ': ' + _clicks + '">' + window.heatLevel(_clicks) + window.formatClicks(_clicks) + '</span>'
+                : '';
             var suid = st.station_uuid || st.station_id || st.id || '';
             html += '<button type="button" class="spp-rec-item" data-idx="' + r.index + '" data-uuid="' + (suid || '').replace(/"/g, '&quot;') + '">'
                 + window._faviconImgTag(st.favicon, 'spp-rec-logo', '', '', st)
                 + '<span class="spp-rec-name-wrap"><span class="spp-rec-name">' + name + '</span></span>'
                 + '<span class="spp-rec-meta">'
                 + (flagText ? '<span class="spp-rec-flag">' + flagText + '</span>' : '')
+                + _heatHtml
                 + '</span>'
                 + '</button>';
         });

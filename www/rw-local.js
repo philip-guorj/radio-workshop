@@ -333,7 +333,9 @@
       }
       return s;
     });
-    var res = await window.LocalDB.bulkImport(rows, { onProgress: onProgress, token: opts.token });
+    var res = await window.LocalDB.bulkImport(rows, {
+      onProgress: onProgress, token: opts.token, replace: !!opts.replace,
+    });
     return { added: res.imported, skipped: res.skipped, total: rows.length, cancelled: !!res.cancelled };
   };
 
@@ -348,7 +350,7 @@
   }
 
   // ── 导入进度浮层（全库 4.7 万台时，必须让用户看见「在动、还要多久、能取消」）──
-  var _prog = { token: null, t0: 0, lastPaint: 0, openTimer: null, visible: false };
+  var _prog = { token: null, t0: 0, lastPaint: 0, openTimer: null, visible: false, beforeCount: null };
 
   function _p(id) { return document.getElementById(id); }
 
@@ -363,6 +365,41 @@
     el.hidden = false;
     el.classList.add('show');
     _prog.visible = true;
+  }
+
+  // ── 本地电台数量（浮层用）──
+  function _progSetBase(text) {
+    var el = _p('rwProgBase');
+    if (el) el.textContent = text || '';
+  }
+  function _progFmtNum(n) { return Number(n || 0).toLocaleString('en-US'); }
+
+  // 打开浮层时取一次「导入前」基线；若计数未就绪则不写死 0，等完成时再兜底
+  function _progLoadBase() {
+    var tok = _prog.token;
+    if (!window.LocalDB || typeof window.LocalDB.count !== 'function') return;
+    window.LocalDB.count().then(function (n) {
+      if (_prog.token !== tok) return;                 // 已换一轮导入，丢弃过期结果
+      if (_prog.beforeCount == null) _prog.beforeCount = Number(n || 0);
+      _progSetBase(_rwTr('rwProgBase', { n: _progFmtNum(_prog.beforeCount) }));
+    }).catch(function () {});
+  }
+
+  // 完成/取消后：把「原有 → 导入后（增量）」写进浮层
+  function _progShowTotals() {
+    if (!window.LocalDB || typeof window.LocalDB.count !== 'function') return;
+    window.LocalDB.count().then(function (n) {
+      var after = Number(n || 0);
+      if (_prog.beforeCount == null) {                 // 基线没取到（计数很慢）：只显示当前量
+        _progSetBase(_rwTr('rwProgBase', { n: _progFmtNum(after) }));
+        return;
+      }
+      var d = after - _prog.beforeCount;
+      var delta = d > 0 ? '+' + _progFmtNum(d) : (d === 0 ? '±0' : String(d));
+      _progSetBase(_rwTr('rwProgAfter', {
+        n: _progFmtNum(_prog.beforeCount), m: _progFmtNum(after), d: delta,
+      }));
+    }).catch(function () {});
   }
 
   function _progHide() {
@@ -384,6 +421,9 @@
     if (phase) phase.textContent = _rwTr('rwProgReading');
     var stats = _p('rwProgStats');
     if (stats) stats.textContent = '';
+    _prog.beforeCount = null;
+    _progSetBase('');
+    _progLoadBase();
     _progFill(0);
     var c = _p('rwProgCancel'), k = _p('rwProgClose');
     if (c) { c.hidden = false; c.disabled = false; c.textContent = _rwTr('rwProgCancel'); }
@@ -442,6 +482,9 @@
       if (stats) stats.textContent = '';
       _progFill(100);
       var f0 = _p('rwProgFill'); if (f0) f0.classList.add('err');
+      // 失败时库内容未变：只回显当前量，不写成 N → N（±0）以免误读为「导入了 0 台」
+      if (_prog.beforeCount == null) _progShowTotals();
+      else _progSetBase(_rwTr('rwProgBase', { n: _progFmtNum(_prog.beforeCount) }));
     } else {
       var secs = ((Date.now() - _prog.t0) / 1000).toFixed(1);
       if (title) title.textContent = res.cancelled ? _rwTr('rwProgCancelled') : _rwTr('rwProgDone');
@@ -449,6 +492,7 @@
         added: res.added, skipped: res.skipped, secs: secs,
       });
       if (stats) stats.textContent = _rwTr('rwProgResultTotal', { total: res.total });
+      _progShowTotals();
       _progFill(100);
     }
     if (c) c.hidden = true;
@@ -697,15 +741,58 @@
 
   function rwRefreshStats() {
     var el = document.getElementById('rwImportStats');
-    if (!el || !window.LocalDB) return;
+    var badge = document.getElementById('rwImportCount');
+    // 该元素已脱离 data-i18n（避免数字被「加载中」覆盖），
+    // 故查询期间先自行写一次本地化占位，避免英文界面闪中文
+    if (el && !el.dataset.filled) el.textContent = _rwTr('rwImportStatsLoading');
+    if (!window.LocalDB) return;
     window.LocalDB.count().then(function (n) {
-      el.textContent = n
-        ? _rwTr('rwImportStats', { n: n })
-        : _rwTr('rwImportStatsEmpty', {});
-    }).catch(function () { el.textContent = _rwTr('rwImportStatsError'); });
+      var num = Number(n || 0).toLocaleString('en-US');   // 千分位，4.7 万台时不至于看成 46992
+      if (el) {
+        el.textContent = n
+          ? _rwTr('rwImportStats', { n: num })
+          : _rwTr('rwImportStatsEmpty', {});
+        el.dataset.filled = '1';
+      }
+      // 标题行常驻数量：0 台时也显示，让「空库」这个事实一眼可见
+      if (badge) {
+        badge.textContent = _rwTr('rwImportCount', { n: num });
+        badge.setAttribute('aria-label', _rwTr('rwImportCountAria', { n: num }));
+        badge.classList.toggle('is-empty', !n);
+      }
+    }).catch(function () {
+      if (el) el.textContent = _rwTr('rwImportStatsError');
+      if (badge) { badge.textContent = '—'; badge.classList.add('is-empty'); }
+    });
   }
   window.rwRefreshStats = rwRefreshStats;
-  document.addEventListener('DOMContentLoaded', function () { setTimeout(rwRefreshStats, 300); });
+  document.addEventListener('DOMContentLoaded', function () {
+    // 本文件在 i18n-manager.js 之前执行，此刻 window.t 尚不存在；
+    // 而 defer 脚本先于 DOMContentLoaded 执行，故在这里本地化初始占位最合适。
+    try {
+      var el = document.getElementById('rwImportStats');
+      if (el && !el.dataset.filled && window.t) el.textContent = _rwTr('rwImportStatsLoading');
+    } catch (e) {}
+    setTimeout(rwRefreshStats, 300);
+  });
+
+  // 语言切换后重新取词：统计文案由 _rwTr 现取，且该元素已脱离 data-i18n，
+  // 不会被 applyTranslations 自动覆盖，必须在此主动刷新。
+  (function () {
+    function attach() {
+      if (window.eventBus && typeof window.eventBus.on === 'function') {
+        window.eventBus.on('language-changed', function () { try { rwRefreshStats(); } catch (e) {} });
+        return true;
+      }
+      return false;
+    }
+    if (!attach()) {
+      document.addEventListener('DOMContentLoaded', attach);
+      setTimeout(attach, 0);
+      setTimeout(attach, 400);
+      setTimeout(attach, 1500);
+    }
+  })();
 
   // ============ 首次启动空库引导：无内置电台，必须先导入 ============
   // 浏览器 / WebView 都要求 file input 的 click() 由用户手势触发，无法纯自动弹窗；
@@ -750,9 +837,23 @@
   // 带 data-src-panel 的面板是否【真正可见】，不可见就改用内联样式自建（不依赖 styles.css）。
   window.rwOpenSourcesSmart = function () {
     try { if (window.RW_diag) window.RW_diag('src', 'smart-open'); } catch (e0) {}
+    // 已打开 → 关闭（含内联兜底面版）。若不早退，showSourcesPanel 的关闭分支执行后
+    // 300ms 检测不到面板，会再建一个内联面板 —— 表现为「再点一次关不掉，反而重新弹出」。
+    var inlineOpen = document.querySelector('[data-rw-src-inline="1"]');
+    var panelOpen = document.querySelector('.help-panel[data-src-panel="1"]');
+    if (inlineOpen || panelOpen) {
+      if (inlineOpen) inlineOpen.remove();
+      if (typeof window.closeSourcesPanel === 'function') {
+        try { window.closeSourcesPanel(); } catch (eC) {}
+      } else if (panelOpen && panelOpen.parentElement) {
+        panelOpen.parentElement.remove();
+      }
+      try { if (window.RW_diag) window.RW_diag('src', 'smart-close'); } catch (e1) {}
+      return;
+    }
     var used = false;
     if (window.showSourcesPanel) {
-      try { window.showSourcesPanel(); used = true; } catch (e1) { used = false; }
+      try { window.showSourcesPanel(); used = true; } catch (e2) { used = false; }
     }
     setTimeout(function () {
       // 找 settings.js 建出的来源面板
@@ -763,7 +864,17 @@
       // 这种情况即使元素在 DOM 里，也要走内联兜底（内联样式自带定位，不依赖 styles.css）。
       var cssOk = ov && getComputedStyle(ov).display === 'flex';
       var visible = !!(panel && cssOk && ov.offsetWidth > 0 && ov.offsetHeight > 0);
-      if (used && visible) { try { if (window.RW_diag) window.RW_diag('src', 'smart-ok'); } catch (e2) {} return; }
+      // 遮挡检测：元素存在且尺寸正常，仍可能被更高 z-index 的层压住（如启动引导层
+      // #rwOnboarding 100000、认证浮层）。用面板中心点的命中测试判断是否真的可见，
+      // 被遮挡时按不可见处理 → 走内联兜底，避免「首次点击看似无反应、需点两次」。
+      if (visible) {
+        try {
+          var rc = panel.getBoundingClientRect();
+          var hit = document.elementFromPoint(rc.left + rc.width / 2, rc.top + rc.height / 2);
+          if (!hit || !(hit === panel || panel.contains(hit))) visible = false;
+        } catch (eOcc) {}
+      }
+      if (used && visible) { try { if (window.RW_diag) window.RW_diag('src', 'smart-ok'); } catch (e3) {} return; }
       // 不可见（旧 CSS 缺样式）或函数缺失 → 兜底内联自建
       if (used) {
         // 只移除那个不可见的来源 overlay，不动其它 help-overlay（关于/设置）
@@ -789,6 +900,8 @@
       return (v && v !== key) ? v : def;
     }
     var ov = document.createElement('div');
+    // 标记内联兜底面板，供 rwOpenSourcesSmart 判定「已打开 → 关闭」（否则再点会重复弹出）
+    ov.setAttribute('data-rw-src-inline', '1');
     ov.style.cssText = 'position:fixed;inset:0;z-index:999999;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;';
     ov.onclick = function (e) { if (e.target === ov) ov.remove(); };
     var box = document.createElement('div');
@@ -801,6 +914,22 @@
     h.textContent = t('sourcesPanelTitle', '电台来源');
     h.style.cssText = 'color:#f0f4f8;font-size:16px;font-weight:700;margin-bottom:10px;';
     box.appendChild(closeB); box.appendChild(h);
+    // 本地电台数量（与 settings.js 主面板一致，兜底面板也不能缺）
+    var cnt = document.createElement('div');
+    cnt.id = 'rwSrcLocalCountInline';
+    cnt.setAttribute('aria-live', 'polite');
+    cnt.style.cssText = 'color:#f0f4f8;font-size:13px;font-weight:600;margin-bottom:12px;font-variant-numeric:tabular-nums;';
+    cnt.textContent = '…';
+    box.appendChild(cnt);
+    (function () {
+      var num = function (n) { return Number(n || 0).toLocaleString('en-US'); };
+      if (!window.LocalDB || typeof window.LocalDB.count !== 'function') return;
+      window.LocalDB.count().then(function (n) {
+        cnt.textContent = n
+          ? t('rwSrcLocalCount', '本地电台库：{n} 台').replace('{n}', num(n))
+          : t('rwSrcLocalCountEmpty', '本地电台库：0 台 · 可先导入一份清单');
+      }).catch(function () {});
+    })();
     rows.forEach(function (s) {
       var isImport = s.action === 'import';
       var r = document.createElement('div');

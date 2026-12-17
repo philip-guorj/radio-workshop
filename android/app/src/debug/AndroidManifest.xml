@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  仅 debug 构建生效：允许明文 HTTP。
+  用途：在模拟器上通过 10.0.2.2 连接宿主机本地服务，验证热更全链路。
+  release 构建不含此文件，生产仍强制 HTTPS。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>

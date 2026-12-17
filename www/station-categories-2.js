@@ -25,6 +25,11 @@
             var url = resolveStreamUrl(st) || '';
             var isFav = isFavorite({url: st.url, url_resolved: st.url_resolved});
             var _qHtml = (window.qualityTagHtml ? window.qualityTagHtml(st) : '');
+            // 播放热度：与首页方卡同一套 clickcount → 火焰档位 + 格式化点击量；无数据不渲染
+            var _clicks = st.clickcount || st.cl || 0;
+            var _heatHtml = (_clicks > 0 && typeof window.heatLevel === 'function' && typeof window.formatClicks === 'function')
+                ? '<span class="station-card-heat" title="' + _t('clicks', '点击量') + ': ' + _clicks + '">' + window.heatLevel(_clicks) + window.formatClicks(_clicks) + '</span>'
+                : '';
             grid.innerHTML += '<div class="category-card' + (isFav ? ' favorited' : '') + '" data-url="' + url + '" data-station-id="' + sid + '" data-station="' + _stationDataAttr(st) + '" data-favicon="' + (st.favicon || '') + '" data-delay-ms="' + delayMs + '" data-countrycode="' + (st.countrycode || '') + '" onclick="window.playStationByEl(this);event.stopPropagation();">'
                 + window._faviconImgTag(st.favicon, 'category-card-icon', '', '', st)
                 + '<div class="category-card-name" title="' + name + '">' + name + '</div>'
@@ -33,6 +38,8 @@
                 + '<span class="category-card-dot ' + delayCls + '" title="' + (window.t ? window.t('delay') : '延迟') + ': ' + (delayMs > 0 ? delayMs + 'ms' : '--') + '">' + (isFav ? '★' : '●') + '</span>'
                 // 1449：音质短标（探索/搜索结果卡；无编码也无码率的台不显示）
                 + (_qHtml || '')
+                // 播放热度：🔥 档位 + 点击量（clickcount 无数据时不渲染）
+                + _heatHtml
                 + '</div>'
                 + '</div>';
         });
@@ -121,6 +128,9 @@
         var q = String(kw || '').toLowerCase();
         var filtered = all.filter(function(s) {
             if (!s) return false;
+            // 实测离线的台不显示（与主列表口径一致；未测过的台不受影响）
+            if (window.RWLatency && typeof window.RWLatency.isOffline === 'function'
+                && window.RWLatency.isOffline(s)) return false;
             // 有磁贴筛选态时按筛选（category 对应 tags，language/country/continent 对应字段）
             if (hasFilter) {
                 if (_exploreState.category) {

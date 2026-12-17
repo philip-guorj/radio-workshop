@@ -913,8 +913,8 @@ function _refreshIconCardsFor(favicon, localUrl) {
 // 延迟等级（基于服务端下发的动态百分位阈值）
 function delayClass(ms) {
     if (!ms || ms === 0) return 'delay-unknown';
-    if (ms < delayStats.p33) return 'delay-good';
-    if (ms < delayStats.p66) return 'delay-warn';
+    if (ms <= delayStats.p33) return 'delay-good';
+    if (ms <= delayStats.p66) return 'delay-warn';
     return 'delay-bad';
 }
 window.delayClass = delayClass;
@@ -1108,14 +1108,13 @@ function markStationConnected(station) {
     if (typeof window.showSppMini === 'function') {
         window.showSppMini(station);
     }
-    // A1：成功连接 → 实时回写延迟/成败到后端（纠正"绿点只增不减"）
-    if (typeof window.reportPlayback === 'function') {
-        window.reportPlayback(station, (station && station.delay_ms) || 0, true);
-    }
+    // 成功连接 → 用「真实起播耗时」回写（下方按 playbackStartTime 计算）。
+    // 不再把库里既有的 delay_ms 当作新测量上报：那会把过期数据刷成"刚测过"，
+    // 让 24h 新鲜度判断失效（旧值永久装绿）。
     var sid = station && (station.stationuuid || station.id);
     if (sid && playbackStartTime > 0) {
         var now = Date.now();
-        reportPlayback(station, now - playbackStartTime);
+        reportPlayback(station, now - playbackStartTime, true);
         playbackStartTime = 0;
     }
 }
@@ -1153,8 +1152,8 @@ function updateStationDelayDisplay(station) {
         _isFresh = _age < 36 * 3600 * 1000;
     }
     var _dotClass = 'dot-gray';
-    if (_isFresh && delayMs > 0 && delayMs < delayStats.p33) _dotClass = 'dot-green';
-    else if (_isFresh && delayMs >= delayStats.p33 && delayMs < delayStats.p66) _dotClass = 'dot-orange';
+    if (_isFresh && delayMs > 0 && delayMs <= delayStats.p33) _dotClass = 'dot-green';
+    else if (_isFresh && delayMs > delayStats.p33 && delayMs <= delayStats.p66) _dotClass = 'dot-orange';
     else if (_isFresh && delayMs > 0) _dotClass = 'dot-red';
     else _dotClass = 'dot-gray';
 
@@ -1243,8 +1242,8 @@ function renderStationItemHTML(station, opts) {
     let dotLabel = '';
     if (isOnline) {
         // 近 6h 实测在线 → 按延迟着色；未测到延迟（delayMs=0）落灰，不冒充"很慢"
-        if (delayMs > 0 && delayMs < delayStats.p33) { dotColorClass = 'dot-green'; }
-        else if (delayMs >= delayStats.p33 && delayMs < delayStats.p66) { dotColorClass = 'dot-orange'; }
+        if (delayMs > 0 && delayMs <= delayStats.p33) { dotColorClass = 'dot-green'; }
+        else if (delayMs > delayStats.p33 && delayMs <= delayStats.p66) { dotColorClass = 'dot-orange'; }
         else if (delayMs > 0) { dotColorClass = 'dot-red'; }
         else { dotColorClass = 'dot-gray'; }
         dotLabel = '●';
@@ -1490,6 +1489,16 @@ function displayStations(stationList, showMoreButton, forceShow) {
 
     // 过滤服务端标记不可用的
     validStations = validStations.filter(function(s) { return s && s.is_active !== false; });
+
+    // 过滤「实测离线」的电台（2026-12-08 产品决定：离线台不再显示）。
+    // 严格三条件：测过（lastchecktime 非空）+ 数据新鲜（24h 内）+ 失败。
+    // 未测过的台永远保留——绝不能因为"还没测"就让用户导入的电台凭空消失。
+    validStations = validStations.filter(function(s) {
+        if (window.RWLatency && typeof window.RWLatency.isOffline === 'function') {
+            return !window.RWLatency.isOffline(s);
+        }
+        return true;
+    });
 
     // 收藏筛选（ranking 已在上面早返回）
     if (_currentPage === 'favorites') {

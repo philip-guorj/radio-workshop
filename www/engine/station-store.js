@@ -32,6 +32,9 @@
     'tags', 'country', 'countrycode', 'state', 'language', 'languagecodes',
     'codec', 'bitrate', 'hls', 'votes', 'clickcount', 'lastcheckok',
     'content_type', 'stream_type', 'is_active', 'quality_score', 'audio_ok', 'audio_type', 'delay_ms',
+    // lastchecktime：卡片圆点着色靠它判「数据是否新鲜」。缺此列 → checkAge 恒为 Infinity
+    // → isFresh 恒 false → 即使 delay_ms 有值也一律落灰（2026-12-08 修）。
+    'lastchecktime',
   ];
 
   var isNative = !!(global.Capacitor && global.Capacitor.isNativePlatform && global.Capacitor.isNativePlatform());
@@ -242,7 +245,7 @@
 
     // 一批 station → 单条多行 INSERT（列取并集，缺列交给 SQLite 默认值）
     // 多行 VALUES 比逐条 run 少几个数量级的 bridge 往返：4.7 万条约 24 次调用即可写完。
-    function buildInsertStmt(rows) {
+    function buildInsertStmt(rows, replace) {
       var cols = [], seen = {};
       var vals = rows.map(function (r) {
         var v = insertValues(r);
@@ -251,7 +254,9 @@
         });
         return v;
       });
-      var sql = 'INSERT OR IGNORE INTO stations (' + cols.join(',') + ') VALUES ' +
+      // replace=true：同一 station_uuid 已存在时用新数据覆盖（用于「电台包更新」）。
+      // 默认 IGNORE：重复导入同一份清单时不改动已有行（保留旧行为）。
+      var sql = (replace ? 'INSERT OR REPLACE INTO stations (' : 'INSERT OR IGNORE INTO stations (') + cols.join(',') + ') VALUES ' +
         vals.map(function () {
           return '(' + cols.map(function () { return '?'; }).join(',') + ')';
         }).join(',');
@@ -441,7 +446,7 @@
             var slice = pending.slice(pos, pos + ROWS_PER_STMT * STMTS_PER_CALL);
             var set = [];
             for (var j = 0; j < slice.length; j += ROWS_PER_STMT) {
-              var stmt = buildInsertStmt(slice.slice(j, j + ROWS_PER_STMT));
+              var stmt = buildInsertStmt(slice.slice(j, j + ROWS_PER_STMT), !!opts.replace);
               set.push({ statement: stmt.statement, values: stmt.values });
             }
             var done = pos + slice.length;
@@ -637,8 +642,7 @@
               if (!s) { skipped++; continue; }
               var key = normUrl(s.url);
               s.uuid = s.uuid || s.station_uuid || uuidOf(s.url, s.name);
-              if (have[key]) { skipped++; continue; }
-              have[key] = 1;
+              if (have[key]) { if (!opts.replace) { skipped++; continue; } } else { have[key] = 1; }
               s.updatedAt = Date.now();
               pending.push(s);
             }

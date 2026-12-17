@@ -446,9 +446,27 @@
         }, _NETWORK_STABLE_DELAY);
     }
 
-    // ==================== 回传统计上报（电台工坊：本地库无上报） ====================
+    // ==================== 播放结果回写（本地库，无服务端上报） ====================
+    // 不做任何网络上报，只把「真实起播耗时 / 成败」写回本地库，供卡片圆点着色。
+    // 这是最可信的延迟来源：它是用户实际听到声音的时间，而非探测估算。
+    // 注意：delayMs 为 0/负数时不要写——那通常表示「未测到」，写 0 会把圆点从绿打回灰。
     function reportPlayback(station, delayMs, success) {
-        // 保留函数签名兼容调用方；本地库形态不向任何服务端上报
+        try {
+            var ms = Number(delayMs) || 0;
+            var ok = (success === undefined) ? true : !!success;   // 两参调用视为成功
+            if (!station) return;
+            // 失败：记一次失败，让离线电台能被隐藏（isOffline 要求 lastchecktime 新鲜）
+            if (!ok) {
+                if (window.RWLatency && window.RWLatency._writeOne) {
+                    window.RWLatency._writeOne(station, false, 0);
+                }
+                return;
+            }
+            if (ms <= 0) return;   // 未测到真实耗时，不覆盖既有数据
+            if (window.RWLatency && window.RWLatency._writeOne) {
+                window.RWLatency._writeOne(station, true, ms);
+            }
+        } catch (e) {}
     }
 
     // ==================== 导出 ====================

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 电台工坊</title>
+<meta name="description" content="电台工坊 (RadioWorkshop) · 最近更新：2026 年 12 月 8 日">
+<link rel="canonical" href="https://radioworkshop.ccbreeze.cloud/privacy.html">
+<style>
+  :root { --brand:#b0472f; --text:#2c3138; --muted:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#faf7f4; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Noto Sans SC", sans-serif; margin:0; color:var(--text); background:var(--bg); line-height:1.8; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:760px; margin:0 auto; padding:68px 20px 72px; }
+  h1 { font-size:26px; margin:0 0 6px; letter-spacing:-.3px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:20px; }
+  h2 { font-size:16px; margin:24px 0 8px; scroll-margin-top:76px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; }
+  a { color:var(--brand); text-decoration:none; word-break:break-all; }
+  a:hover { text-decoration:underline; }
+  .note { background:#fff8f3; border-left:3px solid var(--brand); border-radius:0 8px 8px 0; padding:10px 14px; font-size:14px; margin:14px 0; }
+  .note-inline { color:var(--muted); }
+  code { background:var(--soft); border:1px solid var(--line); border-radius:4px; padding:1px 5px; font-size:13px; }
+  .lang-en { display:none; }
+  body.en .lang-en { display:block; }
+  body.en .lang-zh { display:none; }
+  .lang-toggle { position:fixed; top:16px; right:16px; z-index:99; display:flex; gap:6px;
+                 background:rgba(255,255,255,.92); padding:4px; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+  .lang-toggle button { padding:7px 13px; border:1px solid var(--line); background:#fff; color:var(--text);
+                        border-radius:7px; font-size:13px; cursor:pointer; font-family:inherit; }
+  .lang-toggle button.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+  /* 两页互链，方便在两份文件之间跳转 */
+  .crossnav { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
+  .crossnav a { margin-right:16px; }
+  @media (max-width:420px) { .wrap { padding:64px 16px 64px; } h1 { font-size:23px; } }
+  @media print { .lang-toggle, .crossnav { display:none !important; } body { line-height:1.6; } }
+</style>
+</head>
+<body class="zh">
+<div class="lang-toggle">
+  <button id="zhBtn" class="active" onclick="setLang('zh')">中文</button>
+  <button id="enBtn" onclick="setLang('en')">EN</button>
+</div>
+<div class="wrap">
+  <h1 class="lang-zh">隐私政策</h1>
+  <h1 class="lang-en">Privacy Policy</h1>
+  <div class="meta lang-zh">电台工坊 (RadioWorkshop) · 最近更新：2026 年 12 月 8 日</div>
+  <div class="meta lang-en">RadioWorkshop · Last updated: December 8, 2026</div>
+
+<div class="lang-zh legal-body">
+  <div class="note">
+    <strong>一句话概括：</strong>本 App 没有账号体系、不收集个人身份信息、不上传你的电台清单；所有个人数据都保存在你自己的设备上。为播放跨域音频与检测电台连通性，App 会与第三方广播服务器及我们自建的转发服务发生必要的技术性网络请求，详见下文。
+  </div>
+
+  <h2>1. 我们不收集的信息</h2>
+  <ul>
+    <li><strong>无需注册</strong>：不要求手机号、邮箱、身份证或任何账号。</li>
+    <li><strong>不读取通讯录、短信、通话记录、照片、麦克风</strong>。</li>
+    <li><strong>不接入任何广告 SDK、统计分析 SDK 或第三方用户追踪工具</strong>。</li>
+    <li><strong>不进行用户画像、不跨应用追踪</strong>，不请求 App Tracking Transparency 授权，因为我们不做追踪。</li>
+  </ul>
+
+  <h2>2. 保存在你设备上的数据</h2>
+  <p>下列数据存储在设备本地数据库（SQLite / IndexedDB）与本地存储中，<strong>不会上传到我们的服务器</strong>：</p>
+  <ul>
+    <li>你导入或手动添加的电台清单及其元数据（名称、地址、国家、语言、标签等）；</li>
+    <li>播放历史、收藏、分组、排序与界面偏好设置；</li>
+    <li>电台连通性检测结果（响应耗时、可用状态、检测时间）；</li>
+    <li>界面语言、主题、音量等本地配置。</li>
+  </ul>
+  <p>这些数据仅在你本机可读。你可以随时在 App 内清除，或通过卸载 App 一并删除。</p>
+
+  <h2>3. 必要的网络请求与相应数据</h2>
+  <p>本 App 的核心功能依赖网络访问，以下请求会向外部服务器发出必要技术信息（不含你的电台清单全量内容）：</p>
+  <ul>
+    <li><strong>播放音频流</strong>：App 直接连接你清单中的电台地址。此时第三方广播服务器会接收到你的 IP 地址、请求时间与播放器标识（User-Agent），这是任何流媒体播放的固有行为，由该第三方按其隐私政策处理。</li>
+    <li><strong>跨域转发服务</strong>：部分电台未开放跨域访问或存在地区网络限制，App 会通过我们自建的转发服务（<code>breezeradio.com.cn</code>、<code>proxy.breezeradio.com.cn</code>）代为请求。转发过程中，该服务会看到被请求的<strong>电台地址</strong>与你的 <strong>IP 地址</strong>；我们<strong>不记录可识别个人身份的日志</strong>，也不将其与任何账号关联（本 App 没有账号）。</li>
+    <li><strong>电台连通性检测</strong>：为在卡片上以颜色标示延迟与可用性，App 会定期对你清单中的电台地址发起轻量探测请求（仅取极少量数据后立即中断），以测量响应耗时。该请求同样由你的设备直接发往第三方服务器。</li>
+    <li><strong>图标与封面加载</strong>：为显示台标，App 可能从电台提供的图标地址或公开图片源加载图片。</li>
+  </ul>
+
+  <h2>4. 定位权限（可选）</h2>
+  <p>当你使用「附近电台」筛选时，App 会请求定位权限以判断你所在的国家或省份。定位数据<strong>仅在你的设备上用于本地筛选</strong>，不上传、不长期保存，也不会与你的清单一起传输。你可以随时在系统设置中关闭该权限，仅影响附近筛选功能，不影响其他功能。</p>
+
+  <h2>5. 通知权限（可选）</h2>
+  <p>若你开启播放控制通知或小组件，App 会请求相应系统权限。这些权限仅用于在本机展示播放控制界面，不用于推送营销信息。</p>
+
+  <h2>6. 订单绑定与更新提醒（完全自愿）</h2>
+  <p>若你曾在我们官网购买电台数据包，可<strong>自愿</strong>在 App 内输入订单号，以接收该数据包的更新提醒。此功能需要你主动操作才会启用，启用后我们会向你输入的订单号对应的服务端发送你的<strong>订单号</strong>与一枚随机生成的<strong>订阅令牌</strong>，用于查询你已购数据包的版本。我们不会因此获得你的姓名、支付信息或设备标识。你可随时在 App 内「解除绑定」停止该功能。</p>
+
+  <h2>7. 数据共享与跨境传输</h2>
+  <p>我们<strong>不出售、不出租、不交换</strong>你的任何个人数据。除下列情形外，不向第三方提供：</p>
+  <ul>
+    <li>你自行导入清单中的电台地址所指向的第三方服务器（实现播放功能所必需）；</li>
+    <li>法律法规要求，或司法机关依法定程序要求提供。</li>
+  </ul>
+  <p>上述第三方服务器可能位于你所在国家/地区之外，其数据处理行为受该第三方隐私政策约束。</p>
+
+  <h2>8. 数据安全</h2>
+  <p>由于本 App 不收集个人身份信息、不建立账号，绝大多数个人数据始终留存于你的设备，风险面因此显著降低。对少量经我们服务器的请求，我们采取传输加密（HTTPS）、最小化记录、不留存可识别身份日志等措施。</p>
+
+  <h2>9. 未成年人隐私</h2>
+  <p>本 App 不面向未成年人收集个人信息。我们不会在知情情况下收集未满 14 周岁儿童（中国境内）或未满 13 周岁儿童（其他司法辖区）的个人信息。若你是监护人并认为我们持有此类信息，请联系我们，我们将予以删除。</p>
+
+  <h2>10. 你的权利</h2>
+  <ul>
+    <li><strong>查阅与导出</strong>：你的数据均在设备本地，可随时在 App 内查看。</li>
+    <li><strong>删除</strong>：在 App 内清除数据，或卸载 App，即可删除全部本地数据。我们服务器端不留存与你身份关联的数据，无需额外申请。</li>
+    <li><strong>撤回同意</strong>：随时关闭定位/通知权限，或解除订单绑定。</li>
+  </ul>
+
+  <h2>11. 政策更新</h2>
+  <p>若本政策发生实质性变更，我们将在本页面更新内容与日期；涉及重大变更时，会在 App 内以显著方式提示。</p>
+
+  <h2>12. 联系我们</h2>
+  <p>隐私相关问题、数据删除请求或投诉，请联系：<a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>。我们将在收到请求后 15 个工作日内答复。</p>
+
+  <div class="crossnav">
+    另见：<a href="terms.html">用户协议</a><a href="https://radioworkshop.ccbreeze.cloud">返回官网</a>
+  </div>
+</div>
+
+<div class="lang-en legal-body">
+  <div class="note">
+    <strong>In one sentence:</strong> there are no accounts, we do not collect personally identifiable information, and we do not upload your station lists. All personal data stays on your own device. To play cross-origin audio and to check stream reachability, the App makes necessary technical requests to third-party broadcast servers and to our own relay service, as described below.
+  </div>
+
+  <h2>1. What We Do Not Collect</h2>
+  <ul>
+    <li><strong>No registration</strong>: no phone number, email, ID document, or account of any kind.</li>
+    <li><strong>No access to</strong> your contacts, messages, call history, photos, or microphone.</li>
+    <li><strong>No advertising SDK, analytics SDK, or third-party tracking tool</strong> is integrated.</li>
+    <li><strong>No profiling and no cross-app tracking</strong>. We do not request App Tracking Transparency permission because we do not track you.</li>
+  </ul>
+
+  <h2>2. Data Stored on Your Device</h2>
+  <p>The following is stored in the on-device database (SQLite / IndexedDB) and local storage, and <strong>is never uploaded to our servers</strong>:</p>
+  <ul>
+    <li>station lists you imported or added, with their metadata (name, address, country, language, tags);</li>
+    <li>playback history, favourites, groups, sort order, and interface preferences;</li>
+    <li>stream reachability results (response time, availability, check time);</li>
+    <li>local settings such as interface language, theme, and volume.</li>
+  </ul>
+  <p>This data is readable only on your device. You may clear it in the App at any time, or delete it entirely by uninstalling the App.</p>
+
+  <h2>3. Necessary Network Requests and Associated Data</h2>
+  <p>Core functionality requires network access. The following requests send necessary technical information to external servers (never the full contents of your station list):</p>
+  <ul>
+    <li><strong>Streaming audio</strong>: the App connects directly to the station addresses in your list. The third-party broadcaster will therefore receive your IP address, request time, and a player identifier (User-Agent). This is inherent to any streaming playback and is handled by that third party under its own privacy policy.</li>
+    <li><strong>Cross-origin relay</strong>: some stations do not permit cross-origin access or are subject to regional network restrictions. For those, the App routes the request through our own relay service (<code>breezeradio.com.cn</code>, <code>proxy.breezeradio.com.cn</code>). In relaying, the service can see the <strong>station address being requested</strong> and your <strong>IP address</strong>. We <strong>do not keep logs that identify individuals</strong> and do not link them to any account (the App has no accounts).</li>
+    <li><strong>Reachability checks</strong>: to show latency and availability as a colour indicator on each card, the App periodically sends lightweight probe requests to station addresses in your list, aborting immediately after receiving only a minimal response, in order to measure response time. These requests are also made directly from your device to third-party servers.</li>
+    <li><strong>Logos and artwork</strong>: to display station logos, the App may load images from the icon address supplied by the station or from public image sources.</li>
+  </ul>
+
+  <h2>4. Location Permission (Optional)</h2>
+  <p>When you use "Nearby Stations" filtering, the App requests location permission to determine your country or region. Location data is used <strong>solely for local filtering on your device</strong>; it is not uploaded, not retained, and never transmitted alongside your station list. You may revoke this permission at any time in system settings; only the nearby filter is affected.</p>
+
+  <h2>5. Notification Permission (Optional)</h2>
+  <p>If you enable playback-control notifications or widgets, the App requests the corresponding system permissions. These are used only to display playback controls on your device, never for marketing push messages.</p>
+
+  <h2>6. Order Binding for Update Notices (Entirely Voluntary)</h2>
+  <p>If you have purchased a station data pack from our website, you may <strong>optionally</strong> enter your order number in the App to receive update notices for that pack. This feature is enabled only by your explicit action. Once enabled, we send your <strong>order number</strong> and a randomly generated <strong>subscription token</strong> to our server to look up the versions of the packs you purchased. We do not thereby obtain your name, payment details, or device identifiers. You may stop this at any time via "Unbind" in the App.</p>
+
+  <h2>7. Data Sharing and Cross-Border Transfer</h2>
+  <p>We <strong>do not sell, rent, or trade</strong> any of your personal data. We disclose data to third parties only in these cases:</p>
+  <ul>
+    <li>to the third-party servers addressed by stations in the lists you imported (necessary to provide playback);</li>
+    <li>where required by law or by a competent authority following due legal process.</li>
+  </ul>
+  <p>Those third-party servers may be located outside your country or region, and their handling of data is governed by their own privacy policies.</p>
+
+  <h2>8. Data Security</h2>
+  <p>Because the App collects no personally identifiable information and creates no accounts, the overwhelming majority of personal data never leaves your device, which substantially reduces exposure. For the limited requests that pass through our servers, we use encrypted transport (HTTPS), minimal logging, and no retention of identity-linked logs.</p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>The App does not collect personal information from children. We do not knowingly collect personal information from children under 14 (in mainland China) or under 13 (in other jurisdictions). If you are a guardian and believe we hold such information, please contact us and we will delete it.</p>
+
+  <h2>10. Your Rights</h2>
+  <ul>
+    <li><strong>Access and export</strong>: your data resides locally on your device and is visible in the App at any time.</li>
+    <li><strong>Erasure</strong>: clear data in the App, or uninstall it, to delete all local data. Our servers retain no identity-linked data, so no separate request is needed.</li>
+    <li><strong>Withdraw consent</strong>: revoke location or notification permission, or unbind your order, at any time.</li>
+  </ul>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>If this policy changes materially, we will update both the content and the date on this page, and will give prominent notice within the App for significant changes.</p>
+
+  <h2>12. Contact Us</h2>
+  <p>For privacy questions, data-deletion requests, or complaints: <a href="mailto:feedback@ccbreeze.cloud">feedback@ccbreeze.cloud</a>. We respond within 15 business days.</p>
+
+  <div class="crossnav">
+    See also: <a href="terms.html">Terms of Service</a><a href="https://radioworkshop.ccbreeze.cloud">Back to website</a>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  function detect() {
+    var saved = null;
+    try { saved = localStorage.getItem('rw_legal_lang'); } catch (e) {}
+    if (saved === 'zh' || saved === 'en') return saved;
+    var nav = (navigator.language || navigator.userLanguage || 'zh').toLowerCase();
+    return nav.indexOf('zh') === 0 ? 'zh' : 'en';
+  }
+  window.setLang = function (l) {
+    document.body.className = l;
+    document.documentElement.lang = (l === 'zh' ? 'zh-CN' : 'en');
+    var z = document.getElementById('zhBtn'), e = document.getElementById('enBtn');
+    if (z) z.classList.toggle('active', l === 'zh');
+    if (e) e.classList.toggle('active', l === 'en');
+    try { localStorage.setItem('rw_legal_lang', l); } catch (err) {}
+    try { window.scrollTo(0, 0); } catch (err) {}
+  };
+  setLang(detect());
+})();
+</script>
+</body>
+</html>

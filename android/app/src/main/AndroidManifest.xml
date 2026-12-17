@@ -22,6 +22,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
+            <!-- 深链：radioworkshop://bind?order=RW… 由商店「发送到 App」拉起并绑定订单 -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="radioworkshop" />
+            </intent-filter>
+
         </activity>
 
         <provider

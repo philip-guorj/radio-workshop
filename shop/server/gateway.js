@@ -82,6 +82,7 @@ function responseFor(rec, already) {
   return {
     found: true, already: !!already, orderId: rec.orderId, status: rec.status,
     gateway: rec.gateway, amount_cny: rec.amount_cny,
+    notifyOptIn: rec.notifyOptIn === true,
     kind: rec.kind || (downloads.length + licenseCodes.length > 1 ? 'bundle' : 'stations'),
     downloads: downloads, licenseCodes: licenseCodes,
     downloadUrl: downloads.length ? downloads[0].url : null,
@@ -94,8 +95,9 @@ function responseFor(rec, already) {
  * 批量下单：一个订单含 N 个包，金额 = 各包价格之和。
  * manual / 0 元直接签发；wechat 付费返回 pending + 收款码，等核账。
  */
-function orderBatch(packs, payerInfo, gatewayName) {
+function orderBatch(packs, payerInfo, gatewayName, opts) {
   if (!Array.isArray(packs) || !packs.length) return { orderId: null, status: 'error', note: '购物车为空' };
+  opts = opts || {};
   var gw = gatewayName || 'manual';
   if (gw !== 'manual' && gw !== 'wechat') {
     return {
@@ -118,6 +120,11 @@ function orderBatch(packs, payerInfo, gatewayName) {
     status: 'pending',
     kind: items.length === 1 ? items[0].kind : 'bundle',
     payer: payerInfo || {},
+    // 更新通知授权：结账页显式勾选才为 true。未授权时不建立订阅关系，
+    // App 绑定会被 /api/app/bind 拒绝（买家可在 App 内二次明确同意后开通）。
+    notifyOptIn: opts.notifyOptIn === true,
+    notifyOptInAt: opts.notifyOptIn === true ? new Date().toISOString() : null,
+    notifyOptInSource: opts.notifyOptIn === true ? 'checkout' : null,
     created_at: new Date().toISOString(),
   };
   if (gw === 'manual' || amount === 0) {
@@ -143,7 +150,7 @@ function orderBatch(packs, payerInfo, gatewayName) {
 }
 
 /** 单包下单（保留旧接口） */
-function order(pack, payerInfo, gatewayName) { return orderBatch([pack], payerInfo, gatewayName); }
+function order(pack, payerInfo, gatewayName, opts) { return orderBatch([pack], payerInfo, gatewayName, opts); }
 
 /** 查单：买家轮询 / 凭订单号取回下载 */
 function status(orderId, gatewayName) {
@@ -166,8 +173,8 @@ function confirm(orderId, gatewayName) {
 }
 
 const gateways = {
-  manual: { note: '手动发货：下单即签发下载链接', createOrder: function (packs, payer) { return orderBatch(packs, payer, 'manual'); } },
-  wechat: { note: '微信收款码：核账后签发', createOrder: function (packs, payer) { return orderBatch(packs, payer, 'wechat'); } },
+  manual: { note: '手动发货：下单即签发下载链接', createOrder: function (packs, payer, opts) { return orderBatch(packs, payer, 'manual', opts); } },
+  wechat: { note: '微信收款码：核账后签发', createOrder: function (packs, payer, opts) { return orderBatch(packs, payer, 'wechat', opts); } },
   stripe: { note: 'Stripe 未配置：需 STRIPE_SECRET_KEY + webhook 验签后才可签发下载链接。' },
   alipay: { note: '支付宝未配置：需应用公钥/私钥 + 回调验签后才可签发下载链接。' },
 };

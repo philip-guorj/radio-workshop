@@ -57,11 +57,16 @@ def ssh():
     import paramiko
     server = os.getenv('BR_SSH_SERVER', '<SERVER_IP>')
     user = os.getenv('BR_SSH_USER', 'ubuntu')
-    pwd = os.getenv('BR_SSH_PASSWORD', '')
-    key = os.getenv('BR_SSH_KEY') if not pwd else None
+    # 认证改为密钥优先（服务器已关闭 PasswordAuthentication）。
+    # 原写法 `key = BR_SSH_KEY if not pwd else None` 会在配置密码时反而禁用密钥，
+    # 密码失效后必然连接失败；现只要密钥文件存在就走密钥，与密码配置无关。
+    key = os.getenv('BR_SSH_KEY') or os.path.expanduser('~/.ssh/rw-server')
+    if not os.path.isfile(key):
+        key = None
+    pwd = None if key else os.getenv('BR_SSH_PASSWORD', '')
     c = paramiko.SSHClient()
     c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    print('🔌 连接 %s@%s ...' % (user, server))
+    print('🔌 连接 %s@%s ... 认证方式: %s' % (user, server, '密钥' if key else '密码（回退）'))
     c.connect(server, username=user, password=pwd, timeout=20,
               allow_agent=False, look_for_keys=False, key_filename=key)
     print('✅ SSH 连接成功')

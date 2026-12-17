@@ -1,9 +1,9 @@
 {
-  "version": 47,
-  "versionCode": 45,
-  "versionName": "0.18.26",
-  "apkCode": 27,
-  "apkUrl": "/radioworkshop-release.apk?v=27",
-  "note": "v47: 方案A——电台卡片对齐 BR 内容字段：_buildStationCard 的 meta 区新增 热度🔥(点击量) 与 语言🌐，均无数据不渲染、全显。不动网格布局与长按交互。",
-  "updatedAt": "2026-12-07T06:20:00Z"
+  "version": 49,
+  "versionCode": 49,
+  "versionName": "0.18.30",
+  "apkCode": 49,
+  "apkUrl": "/radioworkshop-release.apk?v=49",
+  "note": "v49: 探索页电台卡片显示播放热度——复用 heatLevel/formatClicks 口径（≥5万🔥🔥、≥1万🔥、≥1千/k、≥1万/万），无 clickcount 不渲染；探索页 meta 白名单放开 station-card-heat 防被隐藏；相似电台渲染同步加热度（当前版本该页面无入口，恢复后生效）。",
+  "updatedAt": "2026-12-08T01:45:00Z"
 }
