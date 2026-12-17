@@ -19,6 +19,9 @@
 #   - 凭据从仓库根 .env 读取：RW_APPLE_KEY_ID / RW_APPLE_ISSUER_ID /
 #     RW_APPLE_PRIVATE_KEY_PATH（.p8 私有密钥文件须落在该路径；*.p8 已 .gitignore）
 #     读不到时报错并提示，不做内置兜底（避免把别的 App 的 key 误用在电台工坊上）
+#   - App 的 Apple ID（ASC 后台的 Apple ID，如 6848497205）：altool 首次上传时按
+#     Bundle ID 反查 ASC 失败（旧 altool 的已知局限），须显式 --apple-id <id>。
+#     从 .env 的 RW_APPLE_ID 读取，缺失时自动走 altool 反查（新 key 首次可用）。
 # 说明：上传只会把 build 推到 ASC，不会自动提交审核；仍需到 ASC 后台选 build、补元数据、提交。
 # 注意：若 CFBundleVersion 已被使用过，重传同名 build 可能被拒，发版前请先自增 build 号。
 set -euo pipefail
@@ -34,6 +37,8 @@ P8_PATH="$(envval RW_APPLE_PRIVATE_KEY_PATH)"
 
 UPLOAD=0
 for a in "$@"; do [ "$a" = "--upload" ] && UPLOAD=1; done
+
+APPLE_ID="$(envval RW_APPLE_ID)"   # ASC 的 Apple ID（如 6848497205），可选
 
 # 清理陈旧产物：用 mv 挪到临时目录，不用 rm -rf（批量删除守卫会拦截）。
 # 注意：set -e 下此处必须用 if，不能写 `[ -e "$d" ] && mv ...`（最后一次条件为假会返回 1 导致退出）。
@@ -87,6 +92,9 @@ if [ "$UPLOAD" = "1" ]; then
   UPLOAD_ARGS=(xcrun altool --upload-app -f "$IPA" -t ios
                --apiKey "$API_KEY" --apiIssuer "$API_ISSUER"
                --p8-file-path "$P8_PATH")
+  if [ -n "$APPLE_ID" ]; then
+    UPLOAD_ARGS+=(--apple-id "$APPLE_ID")
+  fi
   "${UPLOAD_ARGS[@]}"
   echo "✅ 已上传到 App Store Connect。到 ASC 后台选中该 build、补全元数据后提交审核。"
 else
